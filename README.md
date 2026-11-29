@@ -6,118 +6,97 @@
   <a href="https://wisnia87r.github.io/Yakuza-Kenzan-PL/">
     <img src="https://img.shields.io/badge/🌐_EDYTOR_SPOLSZCZENIA_WWW-OTWÓRZ_W_PRZEGLĄDARCE-d9463e?style=for-the-badge" alt="Edytor Spolszczenia WWW" />
   </a>
-  <a href="#-instrukcja-instalacji-krok-po-kroku-pc--yakuzakenzanrecomp">
+  <a href="https://github.com/wisnia87r/Yakuza-Kenzan-PL/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/⬇_POBIERZ_SPOLSZCZENIE_PL-ZIP-2ea44f?style=for-the-badge" alt="Pobierz Spolszczenie PL" />
+  </a>
+  <a href="#-instalacja-na-pc-krok-po-kroku-4-proste-kroki">
     <img src="https://img.shields.io/badge/📖_INSTALACJA_PC-KROK_PO_KROKU-e5b961?style=for-the-badge" alt="Instrukcja instalacji" />
   </a>
 </p>
 
 # 龍 Like a Dragon: Kenzan! (Yakuza: Kenzan!) — Polskie Spolszczenie
 
-Kompletne, społecznościowe spolszczenie **Like a Dragon: Kenzan! (*Ryu ga Gotoku Kenzan!*, PS3 / PC przez YakuzaKenzanRecomp)** z pełną obsługą polskich znaków diakrytycznych (`ą ć ę ł ń ó ś ź ż`), przetłumaczonym interfejsem graficznym oraz otwartym edytorem WWW do zgłaszania poprawek!
+Kompletne, społecznościowe spolszczenie gry **Like a Dragon: Kenzan! (*Ryu ga Gotoku Kenzan!*)** działające na natywnym porcie PC **Yakuza-Kenzan-Recomp** (60 / 120 FPS, bez emulatora!) oraz na **RPCS3**.
 
-> 🌐 **[OTWÓRZ EDYTOR SPOLSZCZENIA W PRZEGLĄDARCE (popraw tłumaczenie bez instalowania czegokolwiek!)](https://wisnia87r.github.io/Yakuza-Kenzan-PL/)**
-
----
-
-## ✨ Co zawiera spolszczenie?
-
-* **100% przetłumaczonej zawartości (ponad 42 400 linii tekstu):**
-  * Wszystkie **159 przerywników filmowych** (napisy),
-  * Wszystkie **1 672 pliki dialogowe** fabuły głównej i zadań pobocznych (z poprawionymi formami męskimi i żeńskimi!),
-  * **1 064** uliczne chmurki NPC oraz napisy 3D w świecie gry,
-  * Menu główne, menu pauzy, ekwipunek, umiejętności, przedmioty, broń, **151 haseł Słownika**, **113 listów**, samouczki walki, sklepy, kowal, wyścigi żółwi, karuta, shogi i objawienia,
-  * **Natywna polska czcionka** z poprawnym kerningiem proporcjonalnym (VWF),
-  * **Przetłumaczone grafiki UI** (ekran tytułowy, `NACIŚNIJ PRZYCISK START`, menu pauzy, `△ Słownik`, 49 ikon akcji typu `Mów`, `Wejdź`, `Otwórz`, `Kup`, `Wróć`, `POMIŃ`).
-* **Bezpieczne i legalne:** repozytorium **nie zawiera żadnych oryginalnych plików gry firmy SEGA**. Instalator nakłada tłumaczenie lokalnie na Twoją kopię gry i automatycznie tworzy pełną kopię zapasową oryginału.
+* **100% gry po polsku** — ponad **42 400 linii**: cała fabuła, 159 przerywników filmowych, zadania poboczne, menu, przedmioty, umiejętności, słownik (151 haseł), listy, sklepy, samouczki i minigry.
+* **Pełna polska czcionka** (`ą ć ę ł ń ó ś ź ż`) + **przetłumaczone grafiki UI** (ekran tytułowy, menu pauzy, ikony akcji *Mów / Wejdź / Kup / Otwórz*).
+* **100% bezpieczne:** automatyczna kopia zapasowa oryginału i zero plików gry firmy SEGA w repozytorium.
 
 ---
 
-## 📖 Instrukcja instalacji krok po kroku (PC — YakuzaKenzanRecomp)
+## 📖 Instalacja na PC krok po kroku (4 proste kroki)
 
-Ten poradnik jest napisany maksymalnie prosto — **krok po kroku**, nawet jeśli nigdy wcześniej nie instalowałeś żadnych modów ani skryptów.
-
-### Co musisz mieć wcześniej?
-1. Zainstalowany i działający projekt **YakuzaKenzanRecomp** na PC z wgraną **angielską łatką tłumaczeniową** (spolszczenie bazuje na angielskiej wersji `BLJM60064`, w której są już poszerzone tablice tekstów i włączony proporcjonalny font).
-   * Twój folder gry wygląda mniej więcej tak:
-     ```text
-     RyuGaGotokuKenzan-YakuzaKenzanRecomp\
-     ├── engine\          (tu są pliki EBOOT_60.elf oraz EBOOT_120.elf)
-     ├── game\
-     │   └── PS3_GAME\
-     │       └── USRDIR\  (tu są pliki gry: bin\, EBOOT.BIN itd.)
-     └── ...
-     ```
-2. **Python 3.10 lub nowszy** (darmowy, instaluje się w 30 sekund):
-   * Pobierz ze strony: **https://www.python.org/downloads/**
-   * ⚠️ **BARDZO WAŻNE:** Na samym dole pierwszego ekranu instalatora Pythona **KONIECZNIE ZAZNACZ** kratkę:
-     > ✅ **`Add python.exe to PATH`**
-   * Potem kliknij **Install Now** i poczekaj do końca.
+### Co przygotować przed startem?
+Potrzebujesz **3 rzeczy**:
+1. Własną, legalną kopię gry **Ryu ga Gotoku Kenzan! (PS3, `BLJM60064`)** — plik `.iso` albo rozpakowany folder `PS3_GAME`.
+2. **Natywny port PC — Yakuza-Kenzan-Recomp:**
+   * 👉 Strona projektu: **[github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp](https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp)**
+   * 👉 Bezpośrednie pobranie (wybierz `Kenzan-Windows.zip`): **[Pobierz najnowszą wersję Yakuza-Kenzan-Recomp](https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp/releases/latest)**
+3. **Angielska łatka tłumaczeniowa** *(wymagana jako baza przez launcher Yakuza-Kenzan-Recomp)*:
+   * 👉 Pobierz z ModDB: **[Ryu ga Gotoku Kenzan! English Translation Patch (ModDB)](https://www.moddb.com/mods/ry-ga-gotoku-kenzan-english-translation-patch)**
 
 ---
 
-### Krok 1: Pobierz spolszczenie z GitHuba
-1. Na górze tej strony kliknij zielony przycisk **`<> Code`**.
-2. Kliknij **`Download ZIP`**.
-3. Rozpakuj pobrany plik `Yakuza-Kenzan-PL-main.zip` w dowolne miejsce (np. na Pulpit albo obok folderu z grą — **nie uruchamiaj plików prosto ze środka spakowanego ZIP-a!**).
+### Krok 1: Zainstaluj grę w Yakuza-Kenzan-Recomp
+1. Rozpakuj `Kenzan-Windows.zip` w proste miejsce na dysku, np. `C:\Games\Kenzan` *(nie wrzucaj do `Program Files`)*.
+2. Uruchom **`Kenzan Launcher.exe`** *(jeśli Windows zapyta — kliknij „Więcej informacji → Uruchom mimo to”)*.
+3. Wejdź w zakładkę **Install**, wskaż swoją kopię gry (`.iso` lub `PS3_GAME`) oraz pobraną **angielską łatkę** (`.7z` lub rozpakowany folder) i kliknij **Install**.
+4. Poczekaj kilka minut aż launcher skończy instalację — teraz gra działa już na PC w 60/120 FPS po angielsku. Zamknij launcher.
 
-### Krok 2: Uruchom graficzny instalator (1 kliknięcie!)
-1. Wejdź do rozpakowanego folderu `Yakuza-Kenzan-PL-main`.
-2. Kliknij dwukrotnie plik:
-   > **`Zainstaluj_Spolszczenie.bat`**
-3. Przy pierwszym uruchomieniu skrypt sam doinstaluje małą bibliotekę graficzną (`Pillow`), a po kilku sekundach otworzy się **okno Instalatora Spolszczenia po polsku**.
+### Krok 2: Zainstaluj darmowego Pythona (raz na zawsze)
+1. Pobierz Pythona: 👉 **[python.org/downloads](https://www.python.org/downloads/)**
+2. ⚠️ **NAJWAŻNIEJSZE:** Na pierwszym ekranie instalatora na samym dole **KONIECZNIE ZAZNACZ**:
+   > ✅ **`Add python.exe to PATH`**
+3. Kliknij **Install Now** i poczekaj do końca.
 
-### Krok 3: Wskaż folder z grą i kliknij „Zainstaluj”
-1. W oknie instalatora kliknij przycisk **`📂 Wybierz folder…`**.
-2. Wskaż swój główny folder **`YakuzaKenzanRecomp`** (ten, w którym znajdują się podfoldery `game` i `engine`).
-   * Pod paskiem pojawi się zielony napis: **`✅ Wykryto grę w: ... + wykryto silnik YakuzaKenzanRecomp`**.
-3. Kliknij duży czerwony przycisk:
-   > **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**
-4. Poczekaj ok. **15–30 sekund**, aż pasek skończy pracę i wyskoczy komunikat **„Sukces”**.
-   * Instalator automatycznie wykonał pełną kopię zapasową oryginalnych plików w folderze `_kopia_oryginalu_Kenzan_PL` wewnątrz katalogu gry!
-5. **Gotowe!** Odpal grę przez YakuzaKenzanRecomp tak jak zwykle — cała gra jest już po polsku!
+### Krok 3: Pobierz i rozpakuj nasze spolszczenie PL
+1. Kliknij tutaj: 👉 **[Pobierz spolszczenie Yakuza-Kenzan-PL (ZIP)](https://github.com/wisnia87r/Yakuza-Kenzan-PL/archive/refs/heads/main.zip)**
+2. **Rozpakuj pobrany plik ZIP** do osobnego folderu (np. na Pulpit — nie uruchamiaj nic prosto ze środka ZIP-a!).
 
----
-
-### 🔄 Jak zaktualizować spolszczenie, gdy pojawią się nowe poprawki?
-Nie musisz ponownie pobierać ZIP-a ze strony!
-1. Otwórz ponownie **`Zainstaluj_Spolszczenie.bat`**.
-2. Kliknij **`🔄 Pobierz najnowsze tłumaczenia z GitHuba`**.
-3. Następnie kliknij **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
-
-### ↺ Jak wrócić do oryginalnej wersji (odinstalować spolszczenie)?
-1. Otwórz **`Zainstaluj_Spolszczenie.bat`**.
-2. Kliknij **`↺ Przywróć oryginał`** — wszystkie zmodyfikowane pliki gry i `EBOOT` wrócą do stanu sprzed instalacji.
+### Krok 4: Kliknij i zainstaluj!
+1. Wejdź do rozpakowanego folderu i kliknij dwukrotnie **`Zainstaluj_Spolszczenie.bat`**.
+2. W oknie instalatora kliknij **`📂 Wybierz folder…`** i wskaż swój folder z **`Kenzan Launcher.exe`** (np. `C:\Games\Kenzan`).
+   * Pojawi się zielony napis **`✅ Wykryto grę... + wykryto silnik YakuzaKenzanRecomp`**.
+3. Kliknij duży czerwony przycisk **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
+4. Po ok. 20 sekundach pojawi się komunikat **„Sukces”**. Odpal **`Kenzan Launcher.exe` → Play** i graj po polsku!
 
 ---
 
-## 🛠 Najczęstsze problemy (FAQ)
+### 🔄 Aktualizacja i ↺ Odinstalowanie
+* **Nowe poprawki społeczności:** otwórz `Zainstaluj_Spolszczenie.bat` → kliknij **`🔄 Pobierz najnowsze tłumaczenia z GitHuba`** → kliknij **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
+* **Powrót do oryginału:** otwórz `Zainstaluj_Spolszczenie.bat` → kliknij **`↺ Przywróć oryginał`** (instalator przywróci pliki z automatycznej kopii zapasowej `_kopia_oryginalu_Kenzan_PL`).
 
-* **„Nie znaleziono Pythona w systemie”**
-  → Odinstaluj i zainstaluj ponownie Pythona ze strony [python.org](https://www.python.org/downloads/), pamiętając o zaznaczeniu **`Add python.exe to PATH`** na pierwszym ekranie!
-* **„W tym folderze nie ma podfolderu USRDIR/bin”**
-  → Wskaż folder nadrzędny `YakuzaKenzanRecomp` albo bezpośrednio podfolder `game\PS3_GAME`.
-* **„Windows SmartScreen zablokował plik `.bat`”**
-  → Kliknij **„Więcej informacji” → „Uruchom mimo to”** (plik `.bat` to zwykły tekst — możesz go otworzyć w Notatniku i sprawdzić każdą linijkę).
-* **„W grze dalej mam po angielsku!”**
-  → Upewnij się, że w instalatorze wskazałeś dokładnie ten folder `YakuzaKenzanRecomp`, z którego uruchamiasz grę (a nie zapasową kopię gry na innym dysku).
-
----
-
-## 🤝 Jak pomóc poprawiać tłumaczenie? (Zero programowania!)
-
-Zauważyłeś podczas gry literówkę, złą formę osobową (np. kobieta mówi w rodzaju męskim) albo dziwnie brzmiące zdanie? Możesz to poprawić w **30 sekund prosto w przeglądarce**:
-
-1. Wejdź na stronę edytora:
-   > 🌐 **https://wisnia87r.github.io/Yakuza-Kenzan-PL/**
-2. Wpisz w wyszukiwarkę fragment zdania z gry (po polsku lub angielsku) albo imię postaci.
-3. Kliknij **`✏ Popraw`**, wpisz lepszą wersję i sprawdź **podgląd w ramce dialogowej z gry** (edytor sam pilnuje limitu 3 linii i kolorowych tagów `<Color:...>`!).
-4. Kliknij **`💾 Zapisz do listy poprawek`** (możesz poprawić jedną albo kilkadziesiąt linijek za jednym razem).
-5. Kliknij u góry **`📤 Wyślij poprawki` → `🚀 Wyślij do akceptacji na GitHub`**.
-6. Otworzy się gotowe zgłoszenie na GitHubie — kliknij zielone **`Submit new issue`** (wymaga darmowego konta GitHub).
-7. Gdy opiekun projektu (`wisnia87r`) sprawdzi i zaakceptuje Twoje poprawki, **automatycznie trafią one do głównego repozytorium** i będą dostępne dla wszystkich graczy!
+### ⌨️ Przydatne skróty w Yakuza-Kenzan-Recomp
+| Klawisz | Funkcja |
+|---|---|
+| **`F1`** | Licznik FPS |
+| **`F2`** | Menu ustawień portu (rozdzielczość, grafika, sterowanie) |
+| **`F3`** | Porównanie grafiki z oryginałem PS3 |
+| **`Alt + Enter`** | Pełny ekran |
 
 ---
 
-## 📜 Licencja i zastrzeżenie prawne
-* Narzędzia oraz pliki polskiego tłumaczenia udostępniane są na licencji **MIT**.
-* *Ryu ga Gotoku Kenzan! / Like a Dragon: Kenzan!* jest własnością firmy **SEGA / Ryu Ga Gotoku Studio**. To nieoficjalny projekt fanowski i nie zawiera żadnych plików gry objętych prawem autorskim.
+## 🤝 Znalazłeś literówkę lub błąd? Popraw to w 30 sekund!
+
+Nie musisz nic instalować ani znać programowania:
+1. Wejdź w przeglądarce na 👉 **[wisnia87r.github.io/Yakuza-Kenzan-PL](https://wisnia87r.github.io/Yakuza-Kenzan-PL/)**.
+2. Wpisz w wyszukiwarkę fragment tekstu z gry i kliknij **`✏ Popraw`**.
+3. Sprawdź podgląd w ramce dialogowej z gry i kliknij **`💾 Zapisz do listy poprawek`**.
+4. Kliknij u góry **`📤 Wyślij poprawki` → `🚀 Wyślij do akceptacji na GitHub`** i zatwierdź zgłoszenie (`Submit new issue`).
+
+Po sprawdzeniu i akceptacji poprawki automatycznie trafiają do głównego spolszczenia dla wszystkich graczy!
+
+---
+
+## 🛠 Szybkie rozwiązywanie problemów (FAQ)
+* **„Nie znaleziono Pythona w systemie”** → Uruchom ponownie instalator Pythona i upewnij się, że zaznaczyłeś **`Add python.exe to PATH`**.
+* **„W tym folderze nie ma podfolderu USRDIR/bin”** → Wskaż folder, w którym leży `Kenzan Launcher.exe` (i pamiętaj, żeby wcześniej wykonać Krok 1 — instalację w launcherze!).
+* **Windows SmartScreen ostrzega przed `.bat`** → Kliknij *„Więcej informacji → Uruchom mimo to”*.
+
+---
+
+## 🙏 Podziękowania (Credits) & Zastrzeżenie prawne
+* **[Yakuza-Kenzan-Recomp](https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp)** — Ivan Barbosa Filho (natywny port PC, oparty na `ps3recomp`).
+* **[Like a Dragon: Kenzan! English Translation Patch](https://www.moddb.com/mods/ry-ga-gotoku-kenzan-english-translation-patch)** — **majDima, Arcodeaus, jurxd, PauseForTheCat, TheEdgyNerd** (angielskie tłumaczenie bazowe i narzędzia).
+* **Polskie spolszczenie i narzędzia społeczności** — `wisnia87r` oraz gracze zgłaszający poprawki (licencja **MIT**).
+* *Ryu ga Gotoku Kenzan! / Like a Dragon: Kenzan!* jest własnością **SEGA / Ryu Ga Gotoku Studio**. To nieoficjalny projekt fanowski — repozytorium nie zawiera żadnych plików gry.
