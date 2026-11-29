@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="docs/banner.jpg" alt="Yakuza: Kenzan! PL — Polskie Spolszczenie Społeczności" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://wisnia87r.github.io/Yakuza-Kenzan-PL/">
+    <img src="https://img.shields.io/badge/🌐_EDYTOR_SPOLSZCZENIA_WWW-OTWÓRZ_W_PRZEGLĄDARCE-d9463e?style=for-the-badge" alt="Edytor Spolszczenia WWW" />
+  </a>
+  <a href="#-instrukcja-instalacji-krok-po-kroku-pc--yakuzakenzanrecomp">
+    <img src="https://img.shields.io/badge/📖_INSTALACJA_PC-KROK_PO_KROKU-e5b961?style=for-the-badge" alt="Instrukcja instalacji" />
+  </a>
+</p>
+
 # 龍 Like a Dragon: Kenzan! (Yakuza: Kenzan!) — Polskie Spolszczenie
 
 Kompletne, społecznościowe spolszczenie **Like a Dragon: Kenzan! (*Ryu ga Gotoku Kenzan!*, PS3 / PC przez YakuzaKenzanRecomp)** z pełną obsługą polskich znaków diakrytycznych (`ą ć ę ł ń ó ś ź ż`), przetłumaczonym interfejsem graficznym oraz otwartym edytorem WWW do zgłaszania poprawek!
