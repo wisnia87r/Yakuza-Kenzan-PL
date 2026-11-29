@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000008.msg",
+  "speakers_hint": [
+    "Supposed Sword Saint"
+  ],
+  "line_count": 6,
+  "word_count": 70,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You there! Do you even realize who I am!?",
+      "pl": "Ej, ty! Wiesz w ogóle, kim ja jestem?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'm a master bugeisha...\nPeople from all over know me as a \"sword saint.\"\nI'm giving you the honor of facing off against me. Bring it on!!",
+      "pl": "Jestem mistrzem bushi...\nLudzie z całej krainy znają mnie jako „świętego miecza”.\nOddaję ci zaszczyt stoczenia ze mną walki. No, dawaj!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "S-Shit...\nI-I didn't know someone could even be that strong...",
+      "pl": "K-Cholera...\nN-Nie wiedziałem, że ktoś może być tak silny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I only lost 'cause my stomach's been killing me today...\nLater!!",
+      "pl": "Przegrałem tylko dlatego, że dziś strasznie boli mnie\nbrzuch...\nDo zobaczenia!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobądź <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I only lost 'cause my stomach's been killing me today...",
+      "pl": "Przegrałem tylko dlatego, że dziś strasznie boli mnie\nbrzuch..."
+    }
+  ]
+}

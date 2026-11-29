@@ -1,0 +1,4543 @@
+{
+  "file": "mail.bin",
+  "rel_path": "USRDIR/bin/scenario/mail.bin",
+  "count": 648,
+  "entries": [
+    {
+      "rec": 0,
+      "field": 0,
+      "orig_off": 6920,
+      "en": "Sake Nakanokura Owner",
+      "pl": "Właściciel Sklepu z Sake Nakanokura"
+    },
+    {
+      "rec": 0,
+      "field": 1,
+      "orig_off": 6942,
+      "en": "Debt Collection Request",
+      "pl": "Prośba o Windykację Długu"
+    },
+    {
+      "rec": 0,
+      "field": 2,
+      "orig_off": 6966,
+      "en": "There's a man who has run up a large tab with us who",
+      "pl": "Mamy dłużnika, który nagromadził u nas spory rachunek i"
+    },
+    {
+      "rec": 0,
+      "field": 3,
+      "orig_off": 7019,
+      "en": "becomes evasive whenever we ask him to pay up.",
+      "pl": "unika nas, gdy tylko prosimy go o zapłatę."
+    },
+    {
+      "rec": 0,
+      "field": 4,
+      "orig_off": 7066,
+      "en": "Might I request your assistance in recovering his debt?",
+      "pl": "Czy mógłbym prosić o pomoc w odzyskaniu długu?"
+    },
+    {
+      "rec": 0,
+      "field": 5,
+      "orig_off": 7122,
+      "en": "He resides just south of the blacksmith in Rakugai.",
+      "pl": "Mieszka na południe od kuźni w Rakugai."
+    },
+    {
+      "rec": 0,
+      "field": 6,
+      "orig_off": 7174,
+      "en": "Please drop by our establishment first.",
+      "pl": "Proszę najpierw odwiedzić naszą placówkę."
+    },
+    {
+      "rec": 1,
+      "field": 0,
+      "orig_off": 7224,
+      "en": "Tsubaki",
+      "pl": "Tsubaki"
+    },
+    {
+      "rec": 1,
+      "field": 1,
+      "orig_off": 7232,
+      "en": "Letter Assistance Request",
+      "pl": "Prośba o Pomoc w Pisaniu Listu"
+    },
+    {
+      "rec": 1,
+      "field": 2,
+      "orig_off": 7258,
+      "en": "Hello. I'm Tsubaki, a kamuro.",
+      "pl": "Witaj. Jestem Tsubaki, kamuro."
+    },
+    {
+      "rec": 1,
+      "field": 3,
+      "orig_off": 7288,
+      "en": "My neesan's top patron hasn't been visiting her at all recently.",
+      "pl": "Mój najważniejszy klient ostatnio w ogóle nie odwiedza mojej siostry."
+    },
+    {
+      "rec": 1,
+      "field": 4,
+      "orig_off": 7353,
+      "en": "I'd like your help writing a letter to bring him back.",
+      "pl": "Chciałabym prosić o pomoc w napisaniu listu, żeby go namówić do powrotu."
+    },
+    {
+      "rec": 1,
+      "field": 5,
+      "orig_off": 7408,
+      "en": "If you're up for the job, please meet me at the sakaya in Gion.",
+      "pl": "Jeśli panu to odpowiada, proszę spotkać się ze mną w sakeya w Gion."
+    },
+    {
+      "rec": 2,
+      "field": 0,
+      "orig_off": 7488,
+      "en": "Tsubaki",
+      "pl": "Tsubaki"
+    },
+    {
+      "rec": 2,
+      "field": 1,
+      "orig_off": 7496,
+      "en": "A New Letter",
+      "pl": "Nowy List"
+    },
+    {
+      "rec": 2,
+      "field": 2,
+      "orig_off": 7509,
+      "en": "This is Tsubaki, the kamuro you previously assisted with writing a letter.",
+      "pl": "To Tsubaki, kamuro, której pan wcześniej pomagał pisać list."
+    },
+    {
+      "rec": 2,
+      "field": 3,
+      "orig_off": 7584,
+      "en": "Unfortunately, my neesan's top patron still hasn't come to visit her.",
+      "pl": "Niestety, najważniejszy klient mojej neesan wciąż nie raczył jej odwiedzić."
+    },
+    {
+      "rec": 2,
+      "field": 4,
+      "orig_off": 7654,
+      "en": "I'm writing a second letter now, and I humbly request your advice again.",
+      "pl": "Piszę już drugi list i pokornie proszę o pana radę."
+    },
+    {
+      "rec": 3,
+      "field": 0,
+      "orig_off": 7733,
+      "en": "Tsubaki",
+      "pl": "Tsubaki"
+    },
+    {
+      "rec": 3,
+      "field": 1,
+      "orig_off": 7741,
+      "en": "My Final Letter",
+      "pl": "Mój Ostatni List"
+    },
+    {
+      "rec": 3,
+      "field": 2,
+      "orig_off": 7757,
+      "en": "This is Tsubaki the kamuro, whom you've been helping write letters.",
+      "pl": "To Tsubaki, kamuro, której pan pomagał pisać listy."
+    },
+    {
+      "rec": 3,
+      "field": 3,
+      "orig_off": 7825,
+      "en": "My neesan's top patron still hasn't shown his face.",
+      "pl": "Mój najważniejszy klient wciąż nie dał o sobie znać."
+    },
+    {
+      "rec": 3,
+      "field": 4,
+      "orig_off": 7877,
+      "en": "I'm going to write him one last letter.",
+      "pl": "Napisałam mu już ostatni list."
+    },
+    {
+      "rec": 3,
+      "field": 5,
+      "orig_off": 7917,
+      "en": "Your input would be greatly appreciated.",
+      "pl": "Byłbym bardzo wdzięczny za pańskie spostrzeżenia."
+    },
+    {
+      "rec": 4,
+      "field": 0,
+      "orig_off": 7962,
+      "en": "Tsubaki",
+      "pl": "Tsubaki"
+    },
+    {
+      "rec": 4,
+      "field": 1,
+      "orig_off": 7970,
+      "en": "He Finally Visited",
+      "pl": "Wreszcie się Zjawili"
+    },
+    {
+      "rec": 4,
+      "field": 2,
+      "orig_off": 7989,
+      "en": "Thanks to your help, Tatsuya-han, that man finally came to visit.",
+      "pl": "Dzięki pańskiej pomocy, Tatsuya-han, ten człowiek w końcu się pojawił."
+    },
+    {
+      "rec": 4,
+      "field": 3,
+      "orig_off": 8055,
+      "en": "My neesan was overjoyed, and I couldn't be happier myself.",
+      "pl": "Moja neesan była wniebowzięta, a ja nie mogłem być szczęśliwszy."
+    },
+    {
+      "rec": 4,
+      "field": 4,
+      "orig_off": 8114,
+      "en": "I've enclosed a small token of my gratitude.",
+      "pl": "Załączam mały upominek w podziękowaniu."
+    },
+    {
+      "rec": 4,
+      "field": 5,
+      "orig_off": 8159,
+      "en": "You have my sincerest thanks.",
+      "pl": "Serdecznie dziękuję."
+    },
+    {
+      "rec": 5,
+      "field": 0,
+      "orig_off": 8214,
+      "en": "Kikuya Head Clerk",
+      "pl": "Starszy Urzędnik Kikuya"
+    },
+    {
+      "rec": 5,
+      "field": 1,
+      "orig_off": 8232,
+      "en": "Please Catch Her",
+      "pl": "Proszę, dopilnuj jej"
+    },
+    {
+      "rec": 5,
+      "field": 2,
+      "orig_off": 8249,
+      "en": "I have a request for Tatsuya, the kakemawari.",
+      "pl": "Mam prośbę w sprawie Tatsuya, tego *kakemawari*."
+    },
+    {
+      "rec": 5,
+      "field": 3,
+      "orig_off": 8295,
+      "en": "I'd like you to catch the yujo who is trying to escape.",
+      "pl": "Chciałbym, żebyś złapał *yujo*, która próbuje uciec."
+    },
+    {
+      "rec": 5,
+      "field": 4,
+      "orig_off": 8351,
+      "en": "Please come to our ageya, \"Kikuya,\" so I can explain the details in person.",
+      "pl": "Proszę, zajrzyj do naszego *ageya*, \"Kikuya\", to wyjaśnię ci wszystko osobiście."
+    },
+    {
+      "rec": 5,
+      "field": 5,
+      "orig_off": 8427,
+      "en": "We're located on Nakatsuji Alley East.",
+      "pl": "Znajdujemy się przy Wąwozie Nakatsuji, wschodniej stronie."
+    },
+    {
+      "rec": 6,
+      "field": 0,
+      "orig_off": 8472,
+      "en": "Konkita",
+      "pl": "Konkita"
+    },
+    {
+      "rec": 6,
+      "field": 1,
+      "orig_off": 8480,
+      "en": "Food Request",
+      "pl": "Prośba o jedzenie"
+    },
+    {
+      "rec": 6,
+      "field": 2,
+      "orig_off": 8493,
+      "en": "Nice to meet you.",
+      "pl": "Miło mi cię poznać."
+    },
+    {
+      "rec": 6,
+      "field": 3,
+      "orig_off": 8511,
+      "en": "Due to certain circumstances, I've been locked inside an ageya for three days now.",
+      "pl": "Z powodu pewnych okoliczności jestem zamknięty w *ageya* już od trzech dni."
+    },
+    {
+      "rec": 6,
+      "field": 4,
+      "orig_off": 8594,
+      "en": "I'm so hungry, I can't take it anymore.",
+      "pl": "Jestem tak głodny, że dłużej nie dam rady."
+    },
+    {
+      "rec": 6,
+      "field": 5,
+      "orig_off": 8634,
+      "en": "Could you please bring me something to eat?",
+      "pl": "Czy mógłbyś przynieść mi coś do jedzenia?"
+    },
+    {
+      "rec": 6,
+      "field": 6,
+      "orig_off": 8678,
+      "en": "I'll be waiting for you in Monzen Alley.",
+      "pl": "Będę czekał na ciebie przy Alei Monzen."
+    },
+    {
+      "rec": 6,
+      "field": 7,
+      "orig_off": 8719,
+      "en": "I'm counting on you!",
+      "pl": "Na ciebie liczę!"
+    },
+    {
+      "rec": 7,
+      "field": 0,
+      "orig_off": 8750,
+      "en": "Konkita",
+      "pl": "Konkita"
+    },
+    {
+      "rec": 7,
+      "field": 1,
+      "orig_off": 8758,
+      "en": "From Konkita",
+      "pl": "Od Konkity"
+    },
+    {
+      "rec": 7,
+      "field": 2,
+      "orig_off": 8771,
+      "en": "Thanks!",
+      "pl": "Dziękuję!"
+    },
+    {
+      "rec": 7,
+      "field": 3,
+      "orig_off": 8779,
+      "en": "The food was delicious!",
+      "pl": "Jedzenie było przepyszne!"
+    },
+    {
+      "rec": 7,
+      "field": 4,
+      "orig_off": 8803,
+      "en": "I knew I could count on you, Kiryu-san.",
+      "pl": "Wiedziałem, że mogę na ciebie liczyć, Kiryu-san."
+    },
+    {
+      "rec": 7,
+      "field": 5,
+      "orig_off": 8843,
+      "en": "I might ask for your help again sometime, so be ready ⑮",
+      "pl": "Może jeszcze kiedyś poproszę cię o pomoc, więc bądź gotowy ⑮"
+    },
+    {
+      "rec": 8,
+      "field": 0,
+      "orig_off": 8904,
+      "en": "Konkita",
+      "pl": "Konkita"
+    },
+    {
+      "rec": 8,
+      "field": 1,
+      "orig_off": 8912,
+      "en": "Hairpin Request",
+      "pl": "Prośba o Spinkę do Włosów"
+    },
+    {
+      "rec": 8,
+      "field": 2,
+      "orig_off": 8928,
+      "en": "Helloooooo...",
+      "pl": "Halo..."
+    },
+    {
+      "rec": 8,
+      "field": 3,
+      "orig_off": 8942,
+      "en": "Mind if I ask for another favor?",
+      "pl": "Czy mogę prosić o jeszcze jedną przysługę?"
+    },
+    {
+      "rec": 8,
+      "field": 4,
+      "orig_off": 8975,
+      "en": "I need a gift for a lady this time.",
+      "pl": "Potrzebuję prezentu dla kobiety."
+    },
+    {
+      "rec": 8,
+      "field": 5,
+      "orig_off": 9011,
+      "en": "Could you find a nice hairpin and bring it over?",
+      "pl": "Czy mógłbyś znaleźć ładną spinkę do włosów i przynieść ją?"
+    },
+    {
+      "rec": 9,
+      "field": 0,
+      "orig_off": 9066,
+      "en": "Ebisuya Pawn Owner",
+      "pl": "Właściciel Domu Lombaradowego Ebisuya"
+    },
+    {
+      "rec": 9,
+      "field": 1,
+      "orig_off": 9085,
+      "en": "Request for a Yojimbo",
+      "pl": "Prośba o Yojimbo"
+    },
+    {
+      "rec": 9,
+      "field": 2,
+      "orig_off": 9107,
+      "en": "I'm having trouble with a customer who wants his pawned item returned for free.",
+      "pl": "Mam problem z klientem, który chce odzyskać zastawiony przedmiot za darmo."
+    },
+    {
+      "rec": 9,
+      "field": 3,
+      "orig_off": 9187,
+      "en": "If he shows up and starts making trouble, please kick him out.",
+      "pl": "Jeśli się pojawi i zacznie psocić, proszę go wyprosić."
+    },
+    {
+      "rec": 9,
+      "field": 4,
+      "orig_off": 9250,
+      "en": "I can offer you 1両 in exchange for your help.",
+      "pl": "Mogę zaoferować ci 1 ryo za pomoc."
+    },
+    {
+      "rec": 9,
+      "field": 5,
+      "orig_off": 9297,
+      "en": "As you may already know, Ebisuya is in Kadomachi.",
+      "pl": "Jak zapewne wiesz, Ebisuya znajduje się w dzielnicy Kadomachi."
+    },
+    {
+      "rec": 10,
+      "field": 0,
+      "orig_off": 9359,
+      "en": "Yosuke",
+      "pl": "Yosuke"
+    },
+    {
+      "rec": 10,
+      "field": 1,
+      "orig_off": 9366,
+      "en": "That Dog...",
+      "pl": "Ten pies..."
+    },
+    {
+      "rec": 10,
+      "field": 2,
+      "orig_off": 9378,
+      "en": "I'm not too good with dogs, and now there's one sitting right on top of my precious",
+      "pl": "Nie przepadam za psami, a teraz jeden usiadł mi prosto na"
+    },
+    {
+      "rec": 10,
+      "field": 3,
+      "orig_off": 9462,
+      "en": "cologne sachet!",
+      "pl": "cennej torebce z perfumami!"
+    },
+    {
+      "rec": 10,
+      "field": 4,
+      "orig_off": 9478,
+      "en": "Do you think you could help me out?",
+      "pl": "Czy mógłbyś mi jakoś pomóc?"
+    },
+    {
+      "rec": 10,
+      "field": 5,
+      "orig_off": 9514,
+      "en": "I'll be waiting in the clearing just off the Inari Shrine Path.",
+      "pl": "Będę czekał na polanie tuż przy ścieżce do świątyni Inari."
+    },
+    {
+      "rec": 11,
+      "field": 0,
+      "orig_off": 9582,
+      "en": "Chidoriya Owner",
+      "pl": "Właściciel Chidoriya"
+    },
+    {
+      "rec": 11,
+      "field": 1,
+      "orig_off": 9598,
+      "en": "A Man as Still as Stone",
+      "pl": "Człowiek Nieruchomy jak Skała"
+    },
+    {
+      "rec": 11,
+      "field": 2,
+      "orig_off": 9622,
+      "en": "I'm from the ageya \"Chidoriya.\"",
+      "pl": "Pochodzę z ageya \"Chidoriya\"."
+    },
+    {
+      "rec": 11,
+      "field": 3,
+      "orig_off": 9654,
+      "en": "A man has been sitting in front of our establishment and has refused to move for several days.",
+      "pl": "Od kilku dni przed naszym lokalem siedzi mężczyzna i nie chce się stamtąd ruszyć."
+    },
+    {
+      "rec": 11,
+      "field": 4,
+      "orig_off": 9749,
+      "en": "It's starting to affect our business, and we're at a loss as to what to do.",
+      "pl": "Zaczyna to przeszkadzać w interesach i nie wiemy, co robić."
+    },
+    {
+      "rec": 11,
+      "field": 5,
+      "orig_off": 9825,
+      "en": "We'll pay you 1両 if you can drive him away.",
+      "pl": "Zapłacimy ci 1 ryo, jeśli go stamtąd przegonisz."
+    },
+    {
+      "rec": 11,
+      "field": 6,
+      "orig_off": 9870,
+      "en": "We're located on Monzen Alley.",
+      "pl": "Znajdujemy się przy alei Monzen."
+    },
+    {
+      "rec": 12,
+      "field": 0,
+      "orig_off": 9915,
+      "en": "Mochizukiya Head Clerk",
+      "pl": "Starszy Urzędnik Mochizukiya"
+    },
+    {
+      "rec": 12,
+      "field": 1,
+      "orig_off": 9938,
+      "en": "Please Protect Our Yujo!",
+      "pl": "Proszę, obroń nasze yujo!"
+    },
+    {
+      "rec": 12,
+      "field": 2,
+      "orig_off": 9963,
+      "en": "We need Tatsuya's help!",
+      "pl": "Potrzebujemy pomocy Tatsuya!"
+    },
+    {
+      "rec": 12,
+      "field": 3,
+      "orig_off": 9987,
+      "en": "Someone is planning to kidnap our top girl, Sakuya!",
+      "pl": "Ktoś planuje porwać naszą najlepszą yujo, Sakuyę!"
+    },
+    {
+      "rec": 12,
+      "field": 4,
+      "orig_off": 10039,
+      "en": "Just hurry over to our shop, quick!",
+      "pl": "Po prostu pospiesz się i przyjdź do naszego lokalu!"
+    },
+    {
+      "rec": 13,
+      "field": 0,
+      "orig_off": 10077,
+      "en": "Yukizasaya Head Clerk",
+      "pl": "Starszy Urzędnik Yukizasaya"
+    },
+    {
+      "rec": 13,
+      "field": 1,
+      "orig_off": 10099,
+      "en": "Fee Collection",
+      "pl": "Ściąganie Opłat"
+    },
+    {
+      "rec": 13,
+      "field": 2,
+      "orig_off": 10114,
+      "en": "Please recover 2両 in entertainment charges from a customer who ran off.",
+      "pl": "Proszę odzyskać 2 ryo za rozrywkę od klienta, który zbiegł."
+    },
+    {
+      "rec": 13,
+      "field": 3,
+      "orig_off": 10187,
+      "en": "He's apparently at an udon shop in Rakugai.",
+      "pl": "Podobno przebywa w restauracji z udon w Rakugai."
+    },
+    {
+      "rec": 14,
+      "field": 0,
+      "orig_off": 10235,
+      "en": "???",
+      "pl": "???"
+    },
+    {
+      "rec": 14,
+      "field": 1,
+      "orig_off": 10239,
+      "en": "???",
+      "pl": "???"
+    },
+    {
+      "rec": 14,
+      "field": 2,
+      "orig_off": 10243,
+      "en": "Tatsuya... help",
+      "pl": "Tatsuya... pomóż"
+    },
+    {
+      "rec": 14,
+      "field": 3,
+      "orig_off": 10259,
+      "en": "Yayoi... murder",
+      "pl": "Yayoi... morderstwo"
+    },
+    {
+      "rec": 14,
+      "field": 4,
+      "orig_off": 10275,
+      "en": "Kadomachi... hurry",
+      "pl": "Kadomachi... spiesz się"
+    },
+    {
+      "rec": 15,
+      "field": 0,
+      "orig_off": 10294,
+      "en": "En no Ozuma",
+      "pl": "En no Ozuma"
+    },
+    {
+      "rec": 15,
+      "field": 1,
+      "orig_off": 10306,
+      "en": "Dear Young Man",
+      "pl": "Do Młodego Człowieka"
+    },
+    {
+      "rec": 15,
+      "field": 2,
+      "orig_off": 10321,
+      "en": "I have secret knowledge that I would like to impart to you.",
+      "pl": "Mam tajną wiedzę, którą pragnę ci przekazać."
+    },
+    {
+      "rec": 15,
+      "field": 3,
+      "orig_off": 10381,
+      "en": "Come to the Riverside Path.",
+      "pl": "Przyjdź na Ścieżkę Nadbrzeżną."
+    },
+    {
+      "rec": 16,
+      "field": 0,
+      "orig_off": 10411,
+      "en": "En no Ozuma",
+      "pl": "En no Ozuma"
+    },
+    {
+      "rec": 16,
+      "field": 1,
+      "orig_off": 10423,
+      "en": "Dear Young Man",
+      "pl": "Do Młodego Człowieka"
+    },
+    {
+      "rec": 16,
+      "field": 2,
+      "orig_off": 10438,
+      "en": "You're about to meet an old enemy in a decisive battle.",
+      "pl": "Stoisz w obliczu decydującej bitwy ze starym wrogiem."
+    },
+    {
+      "rec": 16,
+      "field": 3,
+      "orig_off": 10494,
+      "en": "As such, I have a great gift for you.",
+      "pl": "Z tej okazji mam dla ciebie wspaniały dar."
+    },
+    {
+      "rec": 16,
+      "field": 4,
+      "orig_off": 10532,
+      "en": "Come to the Riverside Path.",
+      "pl": "Przyjdź na Ścieżkę Nadbrzeżną."
+    },
+    {
+      "rec": 17,
+      "field": 0,
+      "orig_off": 10564,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz Zwierząt Shichigoro"
+    },
+    {
+      "rec": 17,
+      "field": 1,
+      "orig_off": 10590,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 17,
+      "field": 2,
+      "orig_off": 10605,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 17,
+      "field": 3,
+      "orig_off": 10631,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny w walce."
+    },
+    {
+      "rec": 17,
+      "field": 4,
+      "orig_off": 10672,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę o wizytę w Gion Inari."
+    },
+    {
+      "rec": 17,
+      "field": 5,
+      "orig_off": 10709,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 18,
+      "field": 0,
+      "orig_off": 10742,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz Zwierząt Shichigoro"
+    },
+    {
+      "rec": 18,
+      "field": 1,
+      "orig_off": 10768,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 18,
+      "field": 2,
+      "orig_off": 10783,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 18,
+      "field": 3,
+      "orig_off": 10809,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny w walce."
+    },
+    {
+      "rec": 18,
+      "field": 4,
+      "orig_off": 10850,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę o wizytę w Gion Inari."
+    },
+    {
+      "rec": 18,
+      "field": 5,
+      "orig_off": 10887,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 19,
+      "field": 0,
+      "orig_off": 10920,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz Zwierząt Shichigoro"
+    },
+    {
+      "rec": 19,
+      "field": 1,
+      "orig_off": 10946,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 19,
+      "field": 2,
+      "orig_off": 10961,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 19,
+      "field": 3,
+      "orig_off": 10987,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się on pomocny w walce."
+    },
+    {
+      "rec": 19,
+      "field": 4,
+      "orig_off": 11028,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę cię o wizytę w Gion Inari."
+    },
+    {
+      "rec": 19,
+      "field": 5,
+      "orig_off": 11065,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę na ciebie czekał."
+    },
+    {
+      "rec": 20,
+      "field": 0,
+      "orig_off": 11098,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 20,
+      "field": 1,
+      "orig_off": 11124,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 20,
+      "field": 2,
+      "orig_off": 11139,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 20,
+      "field": 3,
+      "orig_off": 11165,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się on pomocny w walce."
+    },
+    {
+      "rec": 20,
+      "field": 4,
+      "orig_off": 11206,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę cię o wizytę w Gion Inari."
+    },
+    {
+      "rec": 20,
+      "field": 5,
+      "orig_off": 11243,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę na ciebie czekał."
+    },
+    {
+      "rec": 21,
+      "field": 0,
+      "orig_off": 11276,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 21,
+      "field": 1,
+      "orig_off": 11302,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 21,
+      "field": 2,
+      "orig_off": 11317,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 21,
+      "field": 3,
+      "orig_off": 11343,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny dla twojego miecza."
+    },
+    {
+      "rec": 21,
+      "field": 4,
+      "orig_off": 11384,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjdź do Gion Inari."
+    },
+    {
+      "rec": 21,
+      "field": 5,
+      "orig_off": 11421,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę na ciebie czekał."
+    },
+    {
+      "rec": 22,
+      "field": 0,
+      "orig_off": 11454,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 22,
+      "field": 1,
+      "orig_off": 11480,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 22,
+      "field": 2,
+      "orig_off": 11495,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 22,
+      "field": 3,
+      "orig_off": 11521,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny dla twojego miecza."
+    },
+    {
+      "rec": 22,
+      "field": 4,
+      "orig_off": 11562,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjdź do Gion Inari."
+    },
+    {
+      "rec": 22,
+      "field": 5,
+      "orig_off": 11599,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 23,
+      "field": 0,
+      "orig_off": 11632,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 23,
+      "field": 1,
+      "orig_off": 11658,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 23,
+      "field": 2,
+      "orig_off": 11673,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 23,
+      "field": 3,
+      "orig_off": 11699,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny dla twojego miecza."
+    },
+    {
+      "rec": 23,
+      "field": 4,
+      "orig_off": 11740,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjdź do Gion Inari."
+    },
+    {
+      "rec": 23,
+      "field": 5,
+      "orig_off": 11777,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 24,
+      "field": 0,
+      "orig_off": 11810,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 24,
+      "field": 1,
+      "orig_off": 11836,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 24,
+      "field": 2,
+      "orig_off": 11851,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 24,
+      "field": 3,
+      "orig_off": 11877,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny dla twojego miecza."
+    },
+    {
+      "rec": 24,
+      "field": 4,
+      "orig_off": 11918,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjść do Gion Inari."
+    },
+    {
+      "rec": 24,
+      "field": 5,
+      "orig_off": 11955,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 25,
+      "field": 0,
+      "orig_off": 11988,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 25,
+      "field": 1,
+      "orig_off": 12014,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 25,
+      "field": 2,
+      "orig_off": 12029,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 25,
+      "field": 3,
+      "orig_off": 12055,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się pomocny dla twojego miecza."
+    },
+    {
+      "rec": 25,
+      "field": 4,
+      "orig_off": 12096,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjść do Gion Inari."
+    },
+    {
+      "rec": 25,
+      "field": 5,
+      "orig_off": 12133,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 26,
+      "field": 0,
+      "orig_off": 12166,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Malarz zwierząt Shichigoro"
+    },
+    {
+      "rec": 26,
+      "field": 1,
+      "orig_off": 12192,
+      "en": "To the Tatsuya",
+      "pl": "Do Tatsuya"
+    },
+    {
+      "rec": 26,
+      "field": 2,
+      "orig_off": 12207,
+      "en": "I've drawn a good sketch.",
+      "pl": "Namalowałem niezły szkic."
+    },
+    {
+      "rec": 26,
+      "field": 3,
+      "orig_off": 12233,
+      "en": "It will surely be of help to your sword.",
+      "pl": "Z pewnością okaże się on pomocny dla twojego miecza."
+    },
+    {
+      "rec": 26,
+      "field": 4,
+      "orig_off": 12274,
+      "en": "As usual, please come to Gion Inari.",
+      "pl": "Jak zwykle, proszę przyjść do Gion Inari."
+    },
+    {
+      "rec": 26,
+      "field": 5,
+      "orig_off": 12311,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę czekał."
+    },
+    {
+      "rec": 27,
+      "field": 0,
+      "orig_off": 12344,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 27,
+      "field": 1,
+      "orig_off": 12353,
+      "en": "Thank You Kindly For Today",
+      "pl": "Serdecznie dziękuję za dziś"
+    },
+    {
+      "rec": 27,
+      "field": 2,
+      "orig_off": 12380,
+      "en": "Thank you very much for requesting me today.",
+      "pl": "Dziękuję bardzo za zaproszenie mnie dziś."
+    },
+    {
+      "rec": 27,
+      "field": 3,
+      "orig_off": 12425,
+      "en": "Even though it was our first meeting, you carried an air of refinement unlike anyone else.",
+      "pl": "Nawet mimo iż to nasze pierwsze spotkanie, emanujesz wyrafinowaniem, jakiego jeszcze nie spotkałem."
+    },
+    {
+      "rec": 27,
+      "field": 4,
+      "orig_off": 12516,
+      "en": "I'm already longing to see you again. ",
+      "pl": "Już nie mogę się doczekać ponownego spotkania."
+    },
+    {
+      "rec": 28,
+      "field": 0,
+      "orig_off": 12565,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 28,
+      "field": 1,
+      "orig_off": 12575,
+      "en": "From Momochika",
+      "pl": "Od Momochiki"
+    },
+    {
+      "rec": 28,
+      "field": 2,
+      "orig_off": 12590,
+      "en": "This is Momochika from Yumejiya.",
+      "pl": "To Momochika z Yumejiya."
+    },
+    {
+      "rec": 28,
+      "field": 3,
+      "orig_off": 12623,
+      "en": "Thanks for requesting me today.",
+      "pl": "Dziękuję za zaproszenie mnie dziś."
+    },
+    {
+      "rec": 28,
+      "field": 4,
+      "orig_off": 12655,
+      "en": "I thought you were a bit of an odd customer, but I enjoyed it.",
+      "pl": "Uważałem cię za dość osobliwego gościa, ale dobrze się bawiłem."
+    },
+    {
+      "rec": 28,
+      "field": 5,
+      "orig_off": 12718,
+      "en": "Please come back again.",
+      "pl": "Wracaj do mnie."
+    },
+    {
+      "rec": 29,
+      "field": 0,
+      "orig_off": 12748,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 29,
+      "field": 1,
+      "orig_off": 12755,
+      "en": "To Kiryu-sama",
+      "pl": "Dla Kiryu-sama"
+    },
+    {
+      "rec": 29,
+      "field": 2,
+      "orig_off": 12769,
+      "en": "Thank you very much for visiting me today.",
+      "pl": "Dziękuję bardzo za dzisiejszą wizytę."
+    },
+    {
+      "rec": 29,
+      "field": 3,
+      "orig_off": 12812,
+      "en": "I sincerely appreciate your continued support.",
+      "pl": "Szczerze doceniam twoje dalsze wsparcie."
+    },
+    {
+      "rec": 30,
+      "field": 0,
+      "orig_off": 12863,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 30,
+      "field": 1,
+      "orig_off": 12872,
+      "en": "From Hina",
+      "pl": "Od Hiny"
+    },
+    {
+      "rec": 30,
+      "field": 2,
+      "orig_off": 12882,
+      "en": "I have a lot of fun meeting you for the first time today.",
+      "pl": "Bardzo miło było cię dziś poznać."
+    },
+    {
+      "rec": 30,
+      "field": 3,
+      "orig_off": 12940,
+      "en": "Will you come see me again?",
+      "pl": "Czy jeszcze mnie odwiedzisz?"
+    },
+    {
+      "rec": 30,
+      "field": 4,
+      "orig_off": 12968,
+      "en": "I'll be waiting for you, so please come soon.",
+      "pl": "Będę czekać, więc proszę, przyjdź jak najszybciej."
+    },
+    {
+      "rec": 30,
+      "field": 5,
+      "orig_off": 13014,
+      "en": "You have my word.",
+      "pl": "Możesz być pewien."
+    },
+    {
+      "rec": 31,
+      "field": 0,
+      "orig_off": 13038,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 31,
+      "field": 1,
+      "orig_off": 13047,
+      "en": "Thanks For Today",
+      "pl": "Za dzisiejszy wieczór"
+    },
+    {
+      "rec": 31,
+      "field": 2,
+      "orig_off": 13064,
+      "en": "Thanks for picking me tonight.",
+      "pl": "Dziękuję, że mnie wybrałaś dziś wieczorem."
+    },
+    {
+      "rec": 31,
+      "field": 3,
+      "orig_off": 13095,
+      "en": "You're an interesting person, Kiryu-han. ",
+      "pl": "Jesteś ciekawym człowiekiem, Kiryu-han."
+    },
+    {
+      "rec": 31,
+      "field": 4,
+      "orig_off": 13137,
+      "en": "I had a lot of fun today.",
+      "pl": "Dziś świetnie się bawiłem."
+    },
+    {
+      "rec": 31,
+      "field": 5,
+      "orig_off": 13163,
+      "en": "I'm always at the ageya, so come see me again, okay?",
+      "pl": "Zawsze jestem w ageya, więc śmiało wpadaj, dobrze?"
+    },
+    {
+      "rec": 32,
+      "field": 0,
+      "orig_off": 13220,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 32,
+      "field": 1,
+      "orig_off": 13230,
+      "en": "Thank You for Today",
+      "pl": "Dziękuję za dzisiejszy wieczór"
+    },
+    {
+      "rec": 32,
+      "field": 2,
+      "orig_off": 13250,
+      "en": "Although it was our first meeting, I sincerely enjoyed the time we shared.",
+      "pl": "Choć to nasze pierwsze spotkanie, szczerze cieszyłem się spędzonym z panem czasem."
+    },
+    {
+      "rec": 32,
+      "field": 3,
+      "orig_off": 13325,
+      "en": "Should you be so inclined, we would be delighted to welcome you again.",
+      "pl": "Jeśli panu będzie żywo, z radością powitam pana ponownie."
+    },
+    {
+      "rec": 32,
+      "field": 4,
+      "orig_off": 13396,
+      "en": "With that, please allow me to wish you the best.",
+      "pl": "Z tymi słowami życzę panu wszystkiego najlepszego."
+    },
+    {
+      "rec": 33,
+      "field": 0,
+      "orig_off": 13449,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 33,
+      "field": 1,
+      "orig_off": 13457,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 33,
+      "field": 2,
+      "orig_off": 13471,
+      "en": "Thank you very much for requesting me earlier today.",
+      "pl": "Dziękuję bardzo za zaproszenie mnie dziś wcześniej."
+    },
+    {
+      "rec": 33,
+      "field": 3,
+      "orig_off": 13524,
+      "en": "Though our encounter was brief, I truly enjoyed our time together.",
+      "pl": "Choć nasze spotkanie było krótkie, naprawdę cieszyłem się spędzonym z panem czasem."
+    },
+    {
+      "rec": 33,
+      "field": 4,
+      "orig_off": 13591,
+      "en": "I humbly ask for your continued patronage and support.",
+      "pl": "Pokornie proszę o dalszą łaskę i wsparcie."
+    },
+    {
+      "rec": 34,
+      "field": 0,
+      "orig_off": 13656,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 34,
+      "field": 1,
+      "orig_off": 13665,
+      "en": "To My Dear Regular Kiryu-han",
+      "pl": "Dla Mego Szanownego Stałego Klienta Kiryu-hana"
+    },
+    {
+      "rec": 34,
+      "field": 2,
+      "orig_off": 13694,
+      "en": "Thank you for always favoring me.",
+      "pl": "Dziękuję, że zawsze mnie wybierasz."
+    },
+    {
+      "rec": 34,
+      "field": 3,
+      "orig_off": 13728,
+      "en": "I humbly ask for your continued support from here on out.",
+      "pl": "Pokornie proszę o dalsze wsparcie w przyszłości."
+    },
+    {
+      "rec": 34,
+      "field": 4,
+      "orig_off": 13786,
+      "en": "Although I'm currently attending to another guest, I can't",
+      "pl": "Choć obecnie zajmuję się innym gościem, nie mogę"
+    },
+    {
+      "rec": 34,
+      "field": 5,
+      "orig_off": 13845,
+      "en": "stop thinking about you, Kiryu-han.",
+      "pl": "przestać o panu myśleć, Kiryu-han."
+    },
+    {
+      "rec": 34,
+      "field": 6,
+      "orig_off": 13881,
+      "en": "When will you come see me again?",
+      "pl": "Kiedy znów do mnie zajrzysz?"
+    },
+    {
+      "rec": 35,
+      "field": 0,
+      "orig_off": 13922,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 35,
+      "field": 1,
+      "orig_off": 13932,
+      "en": "To My Friend Kiryu-han",
+      "pl": "Dla Mego Przyjaciela Kiryu-hana"
+    },
+    {
+      "rec": 35,
+      "field": 2,
+      "orig_off": 13955,
+      "en": "We've gotten to know each other pretty well.",
+      "pl": "Już się trochę poznaliśmy."
+    },
+    {
+      "rec": 35,
+      "field": 3,
+      "orig_off": 14000,
+      "en": "I'm itching to meet you again.",
+      "pl": "Świerzbi mnie, żeby pana znowu zobaczyć."
+    },
+    {
+      "rec": 35,
+      "field": 4,
+      "orig_off": 14031,
+      "en": "Come visit soon, okay?",
+      "pl": "Wpadaj wkrótce, dobrze?"
+    },
+    {
+      "rec": 36,
+      "field": 0,
+      "orig_off": 14062,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 36,
+      "field": 1,
+      "orig_off": 14069,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 36,
+      "field": 2,
+      "orig_off": 14083,
+      "en": "I'm deeply grateful for your continued patronage.",
+      "pl": "Jestem głęboko wdzięczny za pańskie stałe wsparcie."
+    },
+    {
+      "rec": 36,
+      "field": 3,
+      "orig_off": 14133,
+      "en": "Having you as a regular, Kiryu-sama, is more than I ever could have hoped for.",
+      "pl": "Mieć pana jako stałego gościa, Kiryu-sama, to więcej, niż mogłem sobie wymarzyć."
+    },
+    {
+      "rec": 36,
+      "field": 4,
+      "orig_off": 14212,
+      "en": "It would be an honor to welcome you again in the future.",
+      "pl": "Byłoby dla mnie zaszczytem ponownie pana powitać."
+    },
+    {
+      "rec": 37,
+      "field": 0,
+      "orig_off": 14277,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 37,
+      "field": 1,
+      "orig_off": 14286,
+      "en": "My Good Friend Kiryu-han",
+      "pl": "Mój Dobry Przyjacielu Kiryu-han"
+    },
+    {
+      "rec": 37,
+      "field": 2,
+      "orig_off": 14311,
+      "en": "We've gotten to know each other well at last.",
+      "pl": "Wreszcie się trochę poznaliśmy."
+    },
+    {
+      "rec": 37,
+      "field": 3,
+      "orig_off": 14357,
+      "en": "But, if you think you can do whatever you want because we're familiar, you're mistaken.",
+      "pl": "Ale jeśli pan myśli, że może pan sobie pozwolić na wszystko, bo się znamy, to się myli."
+    },
+    {
+      "rec": 37,
+      "field": 4,
+      "orig_off": 14445,
+      "en": "I might have a certain look, but I'm a proud woman.",
+      "pl": "Może i wyglądam jak wyglądam, ale jestem dumną kobietą."
+    },
+    {
+      "rec": 38,
+      "field": 0,
+      "orig_off": 14505,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 38,
+      "field": 1,
+      "orig_off": 14514,
+      "en": "To My Beloved Kiryu-han",
+      "pl": "Dla Mego Ukochanego Kiryu-hana"
+    },
+    {
+      "rec": 38,
+      "field": 2,
+      "orig_off": 14538,
+      "en": "Thanks for always requesting me.",
+      "pl": "Dziękuję, że zawsze mnie wybierasz."
+    },
+    {
+      "rec": 38,
+      "field": 3,
+      "orig_off": 14571,
+      "en": "Having you as a regular makes my day.",
+      "pl": "Twój regularny wizyty bardzo mnie cieszą."
+    },
+    {
+      "rec": 38,
+      "field": 4,
+      "orig_off": 14609,
+      "en": "Keep coming back, yeah?",
+      "pl": "Wracaj, dobrze?"
+    },
+    {
+      "rec": 39,
+      "field": 0,
+      "orig_off": 14639,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 39,
+      "field": 1,
+      "orig_off": 14649,
+      "en": "Thank You for Your Support",
+      "pl": "Dziękuję za Twoje wsparcie"
+    },
+    {
+      "rec": 39,
+      "field": 2,
+      "orig_off": 14676,
+      "en": "I had a wonderful time with you at the ageya today.",
+      "pl": "Wspaniale spędziłam z tobą czas w ageya dziś."
+    },
+    {
+      "rec": 39,
+      "field": 3,
+      "orig_off": 14728,
+      "en": "I'm truly glad you've become a regular, Kiryu-han.",
+      "pl": "Jestem naprawdę szczęśliwa, że zostałeś moim stałym gościem, Kiryu-han."
+    },
+    {
+      "rec": 39,
+      "field": 4,
+      "orig_off": 14779,
+      "en": "I look forward to your continued patronage.",
+      "pl": "Liczę na twoje dalsze wizyty."
+    },
+    {
+      "rec": 40,
+      "field": 0,
+      "orig_off": 14831,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 40,
+      "field": 1,
+      "orig_off": 14839,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 40,
+      "field": 2,
+      "orig_off": 14853,
+      "en": "Thank you very much for becoming my regular guest.",
+      "pl": "Dziękuję bardzo, że zostałeś moim stałym gościem."
+    },
+    {
+      "rec": 40,
+      "field": 3,
+      "orig_off": 14904,
+      "en": "I'll strive to make each visit even more enjoyable for you.",
+      "pl": "Postaram się, by każda twoja wizyta była jeszcze przyjemniejsza."
+    },
+    {
+      "rec": 40,
+      "field": 4,
+      "orig_off": 14964,
+      "en": "I humbly ask for your continued patronage and support.",
+      "pl": "Pokornie proszę o dalsze wsparcie i zainteresowanie."
+    },
+    {
+      "rec": 41,
+      "field": 0,
+      "orig_off": 15029,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 41,
+      "field": 1,
+      "orig_off": 15038,
+      "en": "Thank You Kiryu-han",
+      "pl": "Dziękuję, Kiryu-han"
+    },
+    {
+      "rec": 41,
+      "field": 2,
+      "orig_off": 15058,
+      "en": "A woman starts to age quickly if she's not in love.",
+      "pl": "Kobieta szybko się starzeje, jeśli nie kocha."
+    },
+    {
+      "rec": 41,
+      "field": 3,
+      "orig_off": 15110,
+      "en": "But in that regard, I'm doing just fine.",
+      "pl": "Ale pod tym względem czuję się świetnie."
+    },
+    {
+      "rec": 41,
+      "field": 4,
+      "orig_off": 15151,
+      "en": "Because I love you, Kiryu-han.",
+      "pl": "Bo kocham cię, Kiryu-han."
+    },
+    {
+      "rec": 42,
+      "field": 0,
+      "orig_off": 15188,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 42,
+      "field": 1,
+      "orig_off": 15198,
+      "en": "I Was Surprised",
+      "pl": "Byłem zaskoczony"
+    },
+    {
+      "rec": 42,
+      "field": 2,
+      "orig_off": 15214,
+      "en": "I took a bath earlier on, and I was surprised to see my breasts had grown a size. Again.",
+      "pl": "Wzięłam kąpiel wcześniej i byłam zaskoczona, że moje piersi znowu urosły. Kolejny raz."
+    },
+    {
+      "rec": 42,
+      "field": 3,
+      "orig_off": 15303,
+      "en": "If they get any bigger, they'll spill out of my kimono!",
+      "pl": "Jeśli jeszcze trochę urosną, to wypadną z kimona!"
+    },
+    {
+      "rec": 42,
+      "field": 4,
+      "orig_off": 15359,
+      "en": "Oh well, I think Kiryu-han likes big breasts, so I guess it's fine.",
+      "pl": "No cóż, myślę, że Kiryu-han lubi duże piersi, więc chyba wszystko w porządku."
+    },
+    {
+      "rec": 43,
+      "field": 0,
+      "orig_off": 15439,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 43,
+      "field": 1,
+      "orig_off": 15446,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 43,
+      "field": 2,
+      "orig_off": 15460,
+      "en": "I've been practicing smiling in front of the mirror lately.",
+      "pl": "Ostatnio ćwiczę uśmiechanie się przed lustrem."
+    },
+    {
+      "rec": 43,
+      "field": 3,
+      "orig_off": 15520,
+      "en": "However, I always find myself resenting my own face.",
+      "pl": "Jednak zawsze zaczynam nienawidzić własnego odbicia."
+    },
+    {
+      "rec": 43,
+      "field": 4,
+      "orig_off": 15573,
+      "en": "Do you know any places that sell anti-aging medicine?",
+      "pl": "Czy wiesz może, gdzie można kupić lekarstwo na starość?"
+    },
+    {
+      "rec": 44,
+      "field": 0,
+      "orig_off": 15633,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 44,
+      "field": 1,
+      "orig_off": 15642,
+      "en": "Strange Voice",
+      "pl": "Dziwny głos"
+    },
+    {
+      "rec": 44,
+      "field": 2,
+      "orig_off": 15656,
+      "en": "I just heard a strange voice coming from the room next door.",
+      "pl": "Właśnie usłyszałam dziwny głos zza ściany."
+    },
+    {
+      "rec": 44,
+      "field": 3,
+      "orig_off": 15717,
+      "en": "He was saying that a woman is going to die, and he sounded happy about it.",
+      "pl": "Mówił, że umrze jakaś kobieta, i brzmiał na tym zadowolony."
+    },
+    {
+      "rec": 44,
+      "field": 4,
+      "orig_off": 15792,
+      "en": "I was going to take a peek, but decided not to.",
+      "pl": "Chciałem zajrzeć, ale jednak zrezygnowałem."
+    },
+    {
+      "rec": 44,
+      "field": 5,
+      "orig_off": 15840,
+      "en": "What was he up to?",
+      "pl": "Co on knuł?"
+    },
+    {
+      "rec": 44,
+      "field": 6,
+      "orig_off": 15859,
+      "en": "Please tell me, Kiryu-han.",
+      "pl": "Proszę, powiedz mi, Kiryu-han."
+    },
+    {
+      "rec": 45,
+      "field": 0,
+      "orig_off": 15894,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 45,
+      "field": 1,
+      "orig_off": 15903,
+      "en": "Out For A Walk",
+      "pl": "Na spacerze"
+    },
+    {
+      "rec": 45,
+      "field": 2,
+      "orig_off": 15918,
+      "en": "I'm out for a walk right now.",
+      "pl": "Właśnie wyszedłem na spacer."
+    },
+    {
+      "rec": 45,
+      "field": 3,
+      "orig_off": 15948,
+      "en": "I'm not sure if it's my outfit, but people keep staring at me...",
+      "pl": "Nie wiem, czy to wina mojego stroju, ale ludzie ciągle na mnie gapią..."
+    },
+    {
+      "rec": 45,
+      "field": 4,
+      "orig_off": 16013,
+      "en": "Getting all this attention feels amazing, though!",
+      "pl": "Ależ to wspaniałe uczucie, kiedy się na ciebie gapią!"
+    },
+    {
+      "rec": 45,
+      "field": 5,
+      "orig_off": 16063,
+      "en": "Ah... It feels so good.",
+      "pl": "Ach... Jak dobrze się czuję."
+    },
+    {
+      "rec": 46,
+      "field": 0,
+      "orig_off": 16093,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 46,
+      "field": 1,
+      "orig_off": 16103,
+      "en": "The Autumn Leaves Are Falling",
+      "pl": "Opadają jesienne liście"
+    },
+    {
+      "rec": 46,
+      "field": 2,
+      "orig_off": 16133,
+      "en": "Lately, the nights have been getting a bit chilly.",
+      "pl": "Ostatnio noce są już całkiem chłodne."
+    },
+    {
+      "rec": 46,
+      "field": 3,
+      "orig_off": 16184,
+      "en": "Please take care not to catch a cold, Kiryu-han.",
+      "pl": "Proszę uważać, żeby się nie przeziębić, Kiryu-han."
+    },
+    {
+      "rec": 46,
+      "field": 4,
+      "orig_off": 16233,
+      "en": "The moon is especially beautiful tonight, isn't it?",
+      "pl": "Księżyc jest dziś wyjątkowo piękny, prawda?"
+    },
+    {
+      "rec": 46,
+      "field": 5,
+      "orig_off": 16285,
+      "en": "I love to sip sake while gazing at the moon.",
+      "pl": "Uwielbiam sączyć sake, wpatrując się w księżyc."
+    },
+    {
+      "rec": 47,
+      "field": 0,
+      "orig_off": 16338,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 47,
+      "field": 1,
+      "orig_off": 16346,
+      "en": "Yumejiya's Kamuro",
+      "pl": "Kamuro Yumejiya"
+    },
+    {
+      "rec": 47,
+      "field": 2,
+      "orig_off": 16364,
+      "en": "Kamuro are so innocent.",
+      "pl": "Mieszkańcy Kamuro są tak niewinni."
+    },
+    {
+      "rec": 47,
+      "field": 3,
+      "orig_off": 16388,
+      "en": "I envy how they can laugh when they're happy and cry when they're sad.",
+      "pl": "Zazdroszczę im, że potrafią śmiać się, kiedy są szczęśliwi, i płakać, kiedy są smutni."
+    },
+    {
+      "rec": 47,
+      "field": 4,
+      "orig_off": 16459,
+      "en": "I think I desire a similar relationship with you, Kiryu-han, one without pretense.",
+      "pl": "Chciałabym mieć z panem podobną relację, Kiryu-han, bez fałszu."
+    },
+    {
+      "rec": 48,
+      "field": 0,
+      "orig_off": 16550,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 48,
+      "field": 1,
+      "orig_off": 16559,
+      "en": "Taking Responsibility",
+      "pl": "Pociągnięcie do odpowiedzialności"
+    },
+    {
+      "rec": 48,
+      "field": 2,
+      "orig_off": 16581,
+      "en": "Lately, I've been seeing you so often, Kiryu-han.",
+      "pl": "Ostatnio tak często pana widuję, Kiryu-han."
+    },
+    {
+      "rec": 48,
+      "field": 3,
+      "orig_off": 16631,
+      "en": "I can't seem to enjoy the company of other guests anymore.",
+      "pl": "Nie potrafię już cieszyć się towarzystwem innych gości."
+    },
+    {
+      "rec": 48,
+      "field": 4,
+      "orig_off": 16690,
+      "en": "How are you planning to take responsibility for that, huh?",
+      "pl": "Jak pan zamierza to naprawić, co?"
+    },
+    {
+      "rec": 48,
+      "field": 5,
+      "orig_off": 16749,
+      "en": "If you don't come see me every single day, I'm gonna be in a real bind.",
+      "pl": "Jeśli nie będzie pan mnie odwiedzał codziennie, to naprawdę będę miała kłopoty."
+    },
+    {
+      "rec": 49,
+      "field": 0,
+      "orig_off": 16829,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 49,
+      "field": 1,
+      "orig_off": 16839,
+      "en": "Writing",
+      "pl": "Pisanie"
+    },
+    {
+      "rec": 49,
+      "field": 2,
+      "orig_off": 16847,
+      "en": "I find it difficult to express my feelings with a brush.",
+      "pl": "Trudno mi wyrażać uczucia za pomocą pędzla."
+    },
+    {
+      "rec": 49,
+      "field": 3,
+      "orig_off": 16904,
+      "en": "Whenever I use one, I find myself getting distracted by tickling myself with it.",
+      "pl": "Za każdym razem, gdy go używam, rozprasza mnie drapanie się nim."
+    },
+    {
+      "rec": 49,
+      "field": 4,
+      "orig_off": 16985,
+      "en": "I think there might be something wrong with me.",
+      "pl": "Wydaje mi się, że coś jest ze mną nie tak."
+    },
+    {
+      "rec": 50,
+      "field": 0,
+      "orig_off": 17041,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 50,
+      "field": 1,
+      "orig_off": 17048,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 50,
+      "field": 2,
+      "orig_off": 17062,
+      "en": "I was just scolded by the Okami.",
+      "pl": "Właśnie Okami mnie upomniała."
+    },
+    {
+      "rec": 50,
+      "field": 3,
+      "orig_off": 17095,
+      "en": "Apparently I'm not allowed to pickle foods in my room.",
+      "pl": "Podobno nie wolno mi kisić jedzenia w moim pokoju."
+    },
+    {
+      "rec": 50,
+      "field": 4,
+      "orig_off": 17150,
+      "en": "What a shame. I was hoping you could try some, Kiryu-sama.",
+      "pl": "Jaka szkoda. Miałam nadzieję, że spróbujesz, Kiryu-sama."
+    },
+    {
+      "rec": 50,
+      "field": 5,
+      "orig_off": 17209,
+      "en": "I especially wanted you to taste the pickled pit viper.",
+      "pl": "Szczególnie chciałam, żeby pan spróbował kiszonej żmii."
+    },
+    {
+      "rec": 51,
+      "field": 0,
+      "orig_off": 17275,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 51,
+      "field": 1,
+      "orig_off": 17284,
+      "en": "Too Good...",
+      "pl": "Zbyt Dobrze…"
+    },
+    {
+      "rec": 51,
+      "field": 2,
+      "orig_off": 17296,
+      "en": "How are you so good at playing parlor games?",
+      "pl": "Jak ty to robisz, że tak dobrze grasz w gry salonowe?"
+    },
+    {
+      "rec": 51,
+      "field": 3,
+      "orig_off": 17341,
+      "en": "Are you cheating, Kiryu-han?",
+      "pl": "Czy ty oszukujesz, Kiryu-han?"
+    },
+    {
+      "rec": 51,
+      "field": 4,
+      "orig_off": 17370,
+      "en": "I'm all frustrated, I can't sleep.",
+      "pl": "Jestem taka sfrustrowana, że nie mogę spać."
+    },
+    {
+      "rec": 51,
+      "field": 5,
+      "orig_off": 17405,
+      "en": "I wish you'd sleep with me, Kiryu-han.",
+      "pl": "Chciałabym, żebyś spał ze mną, Kiryu-han."
+    },
+    {
+      "rec": 52,
+      "field": 0,
+      "orig_off": 17452,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 52,
+      "field": 1,
+      "orig_off": 17461,
+      "en": "The Season of Good Appetite",
+      "pl": "Pora Dobrych Smaków"
+    },
+    {
+      "rec": 52,
+      "field": 2,
+      "orig_off": 17489,
+      "en": "Lately I've been stuffing my face nonstop. It really is the season of good appetite.",
+      "pl": "Ostatnio nie mogę przestać jeść. To naprawdę pora na dobry apetyt."
+    },
+    {
+      "rec": 52,
+      "field": 3,
+      "orig_off": 17574,
+      "en": "Thanks to that, my face has started to puff up a bit.",
+      "pl": "Dzięki temu moja twarz zaczęła trochę puchnąć."
+    },
+    {
+      "rec": 52,
+      "field": 4,
+      "orig_off": 17628,
+      "en": "Even if I end up looking like a meatball, you better not ditch me, okay?",
+      "pl": "Nawet jeśli wyglądam jak klops, proszę, nie porzucaj mnie, dobrze?"
+    },
+    {
+      "rec": 53,
+      "field": 0,
+      "orig_off": 17707,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 53,
+      "field": 1,
+      "orig_off": 17717,
+      "en": "The Cutest Kitten!",
+      "pl": "Najsłodszy Kotek!"
+    },
+    {
+      "rec": 53,
+      "field": 2,
+      "orig_off": 17736,
+      "en": "A kitten wandered into my room today.",
+      "pl": "Dzisiaj do mojego pokoju wlazł kotek."
+    },
+    {
+      "rec": 53,
+      "field": 3,
+      "orig_off": 17774,
+      "en": "The adorable thing keeps licking me.",
+      "pl": "To urocze stworzenie nie przestaje mnie lizać."
+    },
+    {
+      "rec": 53,
+      "field": 4,
+      "orig_off": 17811,
+      "en": "But it only licks weird places, so I'm not sure what to do.",
+      "pl": "Ale liże mnie w dziwne miejsca, więc nie wiem, co robić."
+    },
+    {
+      "rec": 53,
+      "field": 5,
+      "orig_off": 17871,
+      "en": "It's so ticklish, I just can't take it!",
+      "pl": "Jest tak łaskotliwie, że nie mogę tego wytrzymać!"
+    },
+    {
+      "rec": 54,
+      "field": 0,
+      "orig_off": 17919,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 54,
+      "field": 1,
+      "orig_off": 17927,
+      "en": "Kimono Tailoring",
+      "pl": "Krawiectwo Kimon"
+    },
+    {
+      "rec": 54,
+      "field": 2,
+      "orig_off": 17944,
+      "en": "The kimono maker is here right now, tailoring a new kimono for me.",
+      "pl": "Kimono maker jest tutaj i szyje mi nowe kimono."
+    },
+    {
+      "rec": 54,
+      "field": 3,
+      "orig_off": 18011,
+      "en": "I'm thinking of having it embroidered with a dragon design, just like yours, Kiryu-han.",
+      "pl": "Myślę o wyszyciu na nim smoka, takiego jak twój, Kiryu-han."
+    },
+    {
+      "rec": 54,
+      "field": 4,
+      "orig_off": 18099,
+      "en": "I'm really looking forward to how it turns out.",
+      "pl": "Ciekaw jestem, jak to wyjdzie."
+    },
+    {
+      "rec": 55,
+      "field": 0,
+      "orig_off": 18153,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 55,
+      "field": 1,
+      "orig_off": 18162,
+      "en": "Meeting Up",
+      "pl": "Spotkanie"
+    },
+    {
+      "rec": 55,
+      "field": 2,
+      "orig_off": 18173,
+      "en": "About what we discussed earlier, shall we meet in front of Gion Inari now?",
+      "pl": "W nawiązaniu do naszej wcześniejszej rozmowy, spotkajmy się teraz przed Gion Inari?"
+    },
+    {
+      "rec": 55,
+      "field": 3,
+      "orig_off": 18248,
+      "en": "I'm leaving the ageya soon.",
+      "pl": "Wkrótce wychodzę z ageya."
+    },
+    {
+      "rec": 55,
+      "field": 4,
+      "orig_off": 18276,
+      "en": "I can't wait to see you.",
+      "pl": "Nie mogę się doczekać spotkania."
+    },
+    {
+      "rec": 56,
+      "field": 0,
+      "orig_off": 18307,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 56,
+      "field": 1,
+      "orig_off": 18317,
+      "en": "Meeting Up",
+      "pl": "Spotkanie"
+    },
+    {
+      "rec": 56,
+      "field": 2,
+      "orig_off": 18328,
+      "en": "Wait for me in front of the main gate.",
+      "pl": "Poczekaj na mnie przed główną bramą."
+    },
+    {
+      "rec": 56,
+      "field": 3,
+      "orig_off": 18367,
+      "en": "I'm leaving the shop right now.",
+      "pl": "Wychodzę właśnie ze sklepu."
+    },
+    {
+      "rec": 56,
+      "field": 4,
+      "orig_off": 18399,
+      "en": "Don't be late.",
+      "pl": "Nie spóźnij się."
+    },
+    {
+      "rec": 57,
+      "field": 0,
+      "orig_off": 18416,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 57,
+      "field": 1,
+      "orig_off": 18423,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 57,
+      "field": 2,
+      "orig_off": 18437,
+      "en": "Regarding the meeting we discussed earlier,",
+      "pl": "W sprawie naszej wcześniejszej rozmowy,"
+    },
+    {
+      "rec": 57,
+      "field": 3,
+      "orig_off": 18481,
+      "en": "I will be waiting for you in front of the main gate.",
+      "pl": "Będę czekać na ciebie przed główną bramą."
+    },
+    {
+      "rec": 58,
+      "field": 0,
+      "orig_off": 18537,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 58,
+      "field": 1,
+      "orig_off": 18546,
+      "en": "Date",
+      "pl": "Randka"
+    },
+    {
+      "rec": 58,
+      "field": 2,
+      "orig_off": 18551,
+      "en": "Kiryu-han, I'll be waiting for you in front of Gion Inari.",
+      "pl": "Kiryu-han, będę czekać na ciebie przed Gion Inari."
+    },
+    {
+      "rec": 58,
+      "field": 3,
+      "orig_off": 18610,
+      "en": "I'm rushing there right now. Please come quickly.",
+      "pl": "Pospieszam tam właśnie. Proszę, przyjdź szybko."
+    },
+    {
+      "rec": 58,
+      "field": 4,
+      "orig_off": 18660,
+      "en": "If you're late, I'll have to punish you.",
+      "pl": "Jeśli się spóźnisz, sama cię ukarzę."
+    },
+    {
+      "rec": 59,
+      "field": 0,
+      "orig_off": 18707,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 59,
+      "field": 1,
+      "orig_off": 18716,
+      "en": "Meeting Up",
+      "pl": "Spotkanie"
+    },
+    {
+      "rec": 59,
+      "field": 2,
+      "orig_off": 18727,
+      "en": "Let's meet in front of the main gate. It'll be our secret.",
+      "pl": "Spotkajmy się przed główną bramą. To będzie nasza tajemnica."
+    },
+    {
+      "rec": 59,
+      "field": 3,
+      "orig_off": 18786,
+      "en": "I'm heading over there right now.",
+      "pl": "Właśnie tam zmierzam."
+    },
+    {
+      "rec": 59,
+      "field": 4,
+      "orig_off": 18820,
+      "en": "You'd better show up.",
+      "pl": "Lepiej przyjdź."
+    },
+    {
+      "rec": 59,
+      "field": 5,
+      "orig_off": 18842,
+      "en": "I'll be waiting for you.",
+      "pl": "Będę na ciebie czekać."
+    },
+    {
+      "rec": 60,
+      "field": 0,
+      "orig_off": 18869,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 60,
+      "field": 1,
+      "orig_off": 18879,
+      "en": "Our Meeting",
+      "pl": "Nasze Spotkanie"
+    },
+    {
+      "rec": 60,
+      "field": 2,
+      "orig_off": 18891,
+      "en": "How about we meet in front of Gion Inari Shrine today?",
+      "pl": "Może spotkamy się dziś przed świątynią Gion Inari?"
+    },
+    {
+      "rec": 60,
+      "field": 3,
+      "orig_off": 18946,
+      "en": "I'm already on my way there, so please come.",
+      "pl": "Już tam zmierzam, więc proszę, przyjdź."
+    },
+    {
+      "rec": 60,
+      "field": 4,
+      "orig_off": 18991,
+      "en": "I can't wait to see you, Kiryu-han.",
+      "pl": "Nie mogę się doczekać, Kiryu-han."
+    },
+    {
+      "rec": 61,
+      "field": 0,
+      "orig_off": 19035,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 61,
+      "field": 1,
+      "orig_off": 19043,
+      "en": "Our Meeting",
+      "pl": "Nasze Spotkanie"
+    },
+    {
+      "rec": 61,
+      "field": 2,
+      "orig_off": 19055,
+      "en": "Let's meet up like we promised. Come to the Gion Inari Shrine.",
+      "pl": "Spotkajmy się, jak obiecaliśmy. Przyjdź do świątyni Gion Inari."
+    },
+    {
+      "rec": 61,
+      "field": 3,
+      "orig_off": 19118,
+      "en": "I'm heading there now.",
+      "pl": "Właśnie tam się kieruję."
+    },
+    {
+      "rec": 62,
+      "field": 0,
+      "orig_off": 19145,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 62,
+      "field": 1,
+      "orig_off": 19154,
+      "en": "I'm Afraid It's Too Late",
+      "pl": "Obawiam się, że już za późno."
+    },
+    {
+      "rec": 62,
+      "field": 2,
+      "orig_off": 19179,
+      "en": "It seems something came up on your end, after all.",
+      "pl": "Wygląda na to, że jednak coś ci przeszkodziło."
+    },
+    {
+      "rec": 62,
+      "field": 3,
+      "orig_off": 19230,
+      "en": "I've worn herself out waiting for you, so I'll be heading home.",
+      "pl": "Już wystarczająco długo na pana czekałam, więc wracam do domu."
+    },
+    {
+      "rec": 62,
+      "field": 4,
+      "orig_off": 19294,
+      "en": "Well then, goodbye.",
+      "pl": "W takim razie, żegnaj."
+    },
+    {
+      "rec": 63,
+      "field": 0,
+      "orig_off": 19320,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 63,
+      "field": 1,
+      "orig_off": 19330,
+      "en": "You're the Worst",
+      "pl": "Jesteś okropny!"
+    },
+    {
+      "rec": 63,
+      "field": 2,
+      "orig_off": 19347,
+      "en": "Did you forget about our date?",
+      "pl": "Zapomniałeś o naszym spotkaniu?"
+    },
+    {
+      "rec": 63,
+      "field": 3,
+      "orig_off": 19378,
+      "en": "How long did you expect me to wait?",
+      "pl": "Ile miałeś na to czekać?"
+    },
+    {
+      "rec": 63,
+      "field": 4,
+      "orig_off": 19414,
+      "en": "Honestly, I'm really disappointed.",
+      "pl": "Szczerze mówiąc, jestem naprawdę rozczarowana."
+    },
+    {
+      "rec": 64,
+      "field": 0,
+      "orig_off": 19453,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 64,
+      "field": 1,
+      "orig_off": 19460,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 64,
+      "field": 2,
+      "orig_off": 19474,
+      "en": "What was so troubling that you couldn't meet me?",
+      "pl": "Co cię tak zadręczało, że nie mogłeś się ze mną spotkać?"
+    },
+    {
+      "rec": 64,
+      "field": 3,
+      "orig_off": 19523,
+      "en": "If something came up, I wish you had told me.",
+      "pl": "Gdyby coś się wydarzyło, to chociażbyś mi o tym powiedział."
+    },
+    {
+      "rec": 64,
+      "field": 4,
+      "orig_off": 19569,
+      "en": "It's more than I can take, being left to wait alone like that.",
+      "pl": "Nie mogę znieść tego, że zostawiłeś mnie tak długo samą."
+    },
+    {
+      "rec": 65,
+      "field": 0,
+      "orig_off": 19638,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 65,
+      "field": 1,
+      "orig_off": 19647,
+      "en": "You're Horrible",
+      "pl": "Jesteś potworem!"
+    },
+    {
+      "rec": 65,
+      "field": 2,
+      "orig_off": 19663,
+      "en": "Kiryu-han, what are you thinking?",
+      "pl": "Kiryu-han, co ty wyprawiasz?"
+    },
+    {
+      "rec": 65,
+      "field": 3,
+      "orig_off": 19697,
+      "en": "I've been waiting here for ages, why didn't you come?",
+      "pl": "Czekałam tu już wieki, dlaczego nie przyszedłeś?"
+    },
+    {
+      "rec": 65,
+      "field": 4,
+      "orig_off": 19751,
+      "en": "I don't want to see you anymore.",
+      "pl": "Nie chcę cię już więcej widzieć."
+    },
+    {
+      "rec": 65,
+      "field": 5,
+      "orig_off": 19784,
+      "en": "Goodbye.",
+      "pl": "Żegnaj."
+    },
+    {
+      "rec": 66,
+      "field": 0,
+      "orig_off": 19799,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 66,
+      "field": 1,
+      "orig_off": 19808,
+      "en": "You're the Worst",
+      "pl": "Jesteś beznadziejny!"
+    },
+    {
+      "rec": 66,
+      "field": 2,
+      "orig_off": 19825,
+      "en": "How long do you think I've been waiting for, huh!?",
+      "pl": "Ile mam jeszcze czekać, no?!"
+    },
+    {
+      "rec": 66,
+      "field": 3,
+      "orig_off": 19876,
+      "en": "My legs hurt from standing around all day.",
+      "pl": "Nogi mnie bolą od całodziennego stania."
+    },
+    {
+      "rec": 66,
+      "field": 4,
+      "orig_off": 19919,
+      "en": "I really thought you'd come... guess I was wrong about you.",
+      "pl": "Naprawdę myślałam, że przyjdziesz… chyba się w tobie pomyliłam."
+    },
+    {
+      "rec": 66,
+      "field": 5,
+      "orig_off": 19979,
+      "en": "Fine. Bye forever.",
+      "pl": "Dobrze. Pa."
+    },
+    {
+      "rec": 67,
+      "field": 0,
+      "orig_off": 20002,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 67,
+      "field": 1,
+      "orig_off": 20012,
+      "en": "I'm Sad",
+      "pl": "Jestem smutna."
+    },
+    {
+      "rec": 67,
+      "field": 2,
+      "orig_off": 20020,
+      "en": "Why didn't you come?",
+      "pl": "Dlaczego nie przyszedłeś?"
+    },
+    {
+      "rec": 67,
+      "field": 3,
+      "orig_off": 20041,
+      "en": "I was waiting for you the whole time.",
+      "pl": "Czekałam na ciebie przez cały czas."
+    },
+    {
+      "rec": 67,
+      "field": 4,
+      "orig_off": 20079,
+      "en": "Is that the kind of person you are, Kiryu-han?",
+      "pl": "Czy ty taki jesteś, Kiryu-han?"
+    },
+    {
+      "rec": 67,
+      "field": 5,
+      "orig_off": 20126,
+      "en": "I'm going home now.",
+      "pl": "Wracam teraz do domu."
+    },
+    {
+      "rec": 68,
+      "field": 0,
+      "orig_off": 20150,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 68,
+      "field": 1,
+      "orig_off": 20158,
+      "en": "Not Waiting Any Longer",
+      "pl": "Już nie czekam."
+    },
+    {
+      "rec": 68,
+      "field": 2,
+      "orig_off": 20181,
+      "en": "Kiryu-han, did you forget about our meeting?",
+      "pl": "Kiryu-han, czy zapomniałeś o naszym spotkaniu?"
+    },
+    {
+      "rec": 68,
+      "field": 3,
+      "orig_off": 20226,
+      "en": "I've been waiting for quite a while, you know.",
+      "pl": "Czekam już niemało czasu, wiesz."
+    },
+    {
+      "rec": 68,
+      "field": 4,
+      "orig_off": 20273,
+      "en": "Goodbye then.",
+      "pl": "W takim razie żegnam."
+    },
+    {
+      "rec": 69,
+      "field": 0,
+      "orig_off": 20291,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 69,
+      "field": 1,
+      "orig_off": 20300,
+      "en": "Bittersweet Feeling",
+      "pl": "Słodko-gorzkie uczucie"
+    },
+    {
+      "rec": 69,
+      "field": 2,
+      "orig_off": 20320,
+      "en": "Kiryu-han, what might you be doing right now?",
+      "pl": "Kiryu-han, co teraz robisz?"
+    },
+    {
+      "rec": 69,
+      "field": 3,
+      "orig_off": 20366,
+      "en": "We just saw each other not too long ago, and yet, I just can't stop thinking about you.",
+      "pl": "Niedawno się widzieliśmy, a jednak nie mogę przestać o tobie myśleć."
+    },
+    {
+      "rec": 69,
+      "field": 4,
+      "orig_off": 20454,
+      "en": "I feel like running out of the ageya this very moment just to see you.",
+      "pl": "Mam ochotę wybiec z ageya w tej chwili, tylko żeby cię zobaczyć."
+    },
+    {
+      "rec": 69,
+      "field": 5,
+      "orig_off": 20525,
+      "en": "Please do something about this aching in my heart.",
+      "pl": "Proszę, zrób coś z tym bólem serca."
+    },
+    {
+      "rec": 70,
+      "field": 0,
+      "orig_off": 20586,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "rec": 70,
+      "field": 1,
+      "orig_off": 20596,
+      "en": "My Favorite Dish",
+      "pl": "Moje Ulubione Danie"
+    },
+    {
+      "rec": 70,
+      "field": 2,
+      "orig_off": 20613,
+      "en": "I'm about to eat my favorite food right now, freshly grilled eel.",
+      "pl": "Właśnie zamierzam zjeść moje ulubione danie, świeżo grillowanego węgorza."
+    },
+    {
+      "rec": 70,
+      "field": 3,
+      "orig_off": 20679,
+      "en": "Sometimes I look at it and... I get kind of excited.",
+      "pl": "Czasami na niego patrzę i... jakoś mnie to rozgrzewa."
+    },
+    {
+      "rec": 70,
+      "field": 4,
+      "orig_off": 20732,
+      "en": "It's thick, shiny and full of juices...",
+      "pl": "Jest gruby, lśniący i pełen soku..."
+    },
+    {
+      "rec": 70,
+      "field": 5,
+      "orig_off": 20772,
+      "en": "Oh, I just can't wait to eat it!",
+      "pl": "Och, nie mogę się doczekać, aż go zjem!"
+    },
+    {
+      "rec": 71,
+      "field": 0,
+      "orig_off": 20813,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 71,
+      "field": 1,
+      "orig_off": 20820,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 71,
+      "field": 2,
+      "orig_off": 20834,
+      "en": "Thank you very much for today.",
+      "pl": "Dziękuję bardzo za dzisiaj."
+    },
+    {
+      "rec": 71,
+      "field": 3,
+      "orig_off": 20865,
+      "en": "I was a little nervous since it was our first date.",
+      "pl": "Byłam trochę zdenerwowana, bo to nasza pierwsza randka."
+    },
+    {
+      "rec": 71,
+      "field": 4,
+      "orig_off": 20917,
+      "en": "I hope I wasn't any trouble for you, Kiryu-sama.",
+      "pl": "Mam nadzieję, że nie sprawiłam ci kłopotów, Kiryu-sama."
+    },
+    {
+      "rec": 71,
+      "field": 5,
+      "orig_off": 20966,
+      "en": "Still, it's nice to get some fresh air once in a while.",
+      "pl": "Mimo wszystko miło czasem odetchnąć świeżym powietrzem."
+    },
+    {
+      "rec": 72,
+      "field": 0,
+      "orig_off": 21030,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 72,
+      "field": 1,
+      "orig_off": 21039,
+      "en": "Cooking",
+      "pl": "Gotowanie"
+    },
+    {
+      "rec": 72,
+      "field": 2,
+      "orig_off": 21047,
+      "en": "I cooked my specialty today.",
+      "pl": "Dzisiaj ugotowałam moją specjalność."
+    },
+    {
+      "rec": 72,
+      "field": 3,
+      "orig_off": 21076,
+      "en": "I tried to make sea bream sashimi, but I had trouble because it was alive the whole time.",
+      "pl": "Próbowałem zrobić sashimi z okonia morskiego, ale miałem kłopoty, bo cały czas się szarpał."
+    },
+    {
+      "rec": 72,
+      "field": 4,
+      "orig_off": 21166,
+      "en": "I'll handle the cooking.",
+      "pl": "Ja zajmę się gotowaniem."
+    },
+    {
+      "rec": 72,
+      "field": 5,
+      "orig_off": 21191,
+      "en": "You can handle me.",
+      "pl": "Ty możesz się mną zająć."
+    },
+    {
+      "rec": 73,
+      "field": 0,
+      "orig_off": 21220,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 73,
+      "field": 1,
+      "orig_off": 21229,
+      "en": "Guess What?",
+      "pl": "Zgadnij co?"
+    },
+    {
+      "rec": 73,
+      "field": 2,
+      "orig_off": 21241,
+      "en": "After you left today, I totally followed you around for a bit.",
+      "pl": "Po twoim dzisiejszym wyjściu trochę za tobą podążyłam."
+    },
+    {
+      "rec": 73,
+      "field": 3,
+      "orig_off": 21304,
+      "en": "You had no idea, right? Bet you're shocked!",
+      "pl": "Nie miałeś o tym pojęcia, prawda? Pewnie jesteś zaskoczony!"
+    },
+    {
+      "rec": 73,
+      "field": 4,
+      "orig_off": 21348,
+      "en": "But I ran right back to the ageya.",
+      "pl": "Ale czym prędzej wróciłam do ageyi."
+    },
+    {
+      "rec": 73,
+      "field": 5,
+      "orig_off": 21383,
+      "en": "I wanted to follow you around all night, but I'll behave.",
+      "pl": "Chciałam cię śledzić całą noc, ale się powstrzymam."
+    },
+    {
+      "rec": 74,
+      "field": 0,
+      "orig_off": 21453,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 74,
+      "field": 1,
+      "orig_off": 21463,
+      "en": "Shamisen Practice",
+      "pl": "Ćwiczenia na shamisenie"
+    },
+    {
+      "rec": 74,
+      "field": 2,
+      "orig_off": 21481,
+      "en": "I'm in the middle of my shamisen practice right now.",
+      "pl": "Właśnie ćwiczę na shamisenie."
+    },
+    {
+      "rec": 74,
+      "field": 3,
+      "orig_off": 21534,
+      "en": "Perhaps it's from practicing too much, but my palms have gotten pretty rough.",
+      "pl": "Może to przez zbyt długie granie, ale moje dłonie zrobiły się strasznie szorstkie."
+    },
+    {
+      "rec": 74,
+      "field": 4,
+      "orig_off": 21612,
+      "en": "It's embarrassing, so I always keep my hands closed.",
+      "pl": "Wstydzę się tego, więc zawsze trzymam ręce zaciśnięte."
+    },
+    {
+      "rec": 74,
+      "field": 5,
+      "orig_off": 21665,
+      "en": "I definitely don't want you to see them, Kiryu-han.",
+      "pl": "Zdecydowanie nie chcę, żebyś to widział, Kiryu-han."
+    },
+    {
+      "rec": 75,
+      "field": 0,
+      "orig_off": 21727,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 75,
+      "field": 1,
+      "orig_off": 21735,
+      "en": "Full of Anxiety",
+      "pl": "Pełna niepokoju"
+    },
+    {
+      "rec": 75,
+      "field": 2,
+      "orig_off": 21751,
+      "en": "Kiryu-han, do you only like me because I'm a tayu?",
+      "pl": "Kiryu-han, czy lubisz mnie tylko dlatego, że jestem tayu?"
+    },
+    {
+      "rec": 75,
+      "field": 3,
+      "orig_off": 21802,
+      "en": "Or is it true that you desire me as a woman?",
+      "pl": "Czy to prawda, że pożądasz mnie jako kobiety?"
+    },
+    {
+      "rec": 75,
+      "field": 4,
+      "orig_off": 21847,
+      "en": "These questions are all I've been thinking about recently.",
+      "pl": "O tych pytaniach ostatnio cały czas rozmyślam."
+    },
+    {
+      "rec": 75,
+      "field": 5,
+      "orig_off": 21906,
+      "en": "I wasn't able to focus on my dance practice, and the kamuro ended up laughing at me.",
+      "pl": "Nie mogłam się skupić na próbie tańca i kamuro się ze mnie śmiały."
+    },
+    {
+      "rec": 76,
+      "field": 0,
+      "orig_off": 22005,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 76,
+      "field": 1,
+      "orig_off": 22014,
+      "en": "It's Suzukaze",
+      "pl": "To od Suzukaze"
+    },
+    {
+      "rec": 76,
+      "field": 2,
+      "orig_off": 22028,
+      "en": "Kiryu-han, I'll never forget the warmth you gave me.",
+      "pl": "Kiryu-han, nigdy nie zapomnę ciepła, które mi ofiarowałeś."
+    },
+    {
+      "rec": 76,
+      "field": 3,
+      "orig_off": 22081,
+      "en": "Please don't ever leave my side, no matter what.",
+      "pl": "Proszę, nie opuszczaj mnie, bez względu na wszystko."
+    },
+    {
+      "rec": 76,
+      "field": 4,
+      "orig_off": 22130,
+      "en": "I'm truly glad I got to meet you, Kiryu-han.",
+      "pl": "Jestem naprawdę szczęśliwa, że cię poznałam, Kiryu-han."
+    },
+    {
+      "rec": 76,
+      "field": 5,
+      "orig_off": 22175,
+      "en": "From the bottom of my heart.",
+      "pl": "Z głębi serca."
+    },
+    {
+      "rec": 77,
+      "field": 0,
+      "orig_off": 22227,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "rec": 77,
+      "field": 1,
+      "orig_off": 22237,
+      "en": "From Momochika",
+      "pl": "Od Momociki"
+    },
+    {
+      "rec": 77,
+      "field": 2,
+      "orig_off": 22252,
+      "en": "Kiryu-han is the best man I've ever met.",
+      "pl": "Kiryu-han to najlepszy mężczyzna, jakiego kiedykolwiek spotkałam."
+    },
+    {
+      "rec": 77,
+      "field": 3,
+      "orig_off": 22293,
+      "en": "I've never felt so happy in my life.",
+      "pl": "Nigdy w życiu nie byłam tak szczęśliwa."
+    },
+    {
+      "rec": 77,
+      "field": 4,
+      "orig_off": 22330,
+      "en": "When I think back on what happened, I feel so embarrassed.",
+      "pl": "Kiedy o tym wszystkim myślę, wstyd mi."
+    },
+    {
+      "rec": 77,
+      "field": 5,
+      "orig_off": 22389,
+      "en": "I love you, Kiryu-han.",
+      "pl": "Kocham cię, Kiryu-han."
+    },
+    {
+      "rec": 78,
+      "field": 0,
+      "orig_off": 22438,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 78,
+      "field": 1,
+      "orig_off": 22445,
+      "en": "My Beloved Kiryu-sama",
+      "pl": "Mój Ukochany Kiryu-sama"
+    },
+    {
+      "rec": 78,
+      "field": 2,
+      "orig_off": 22467,
+      "en": "I can't stop blushing when I think about what happened earlier.",
+      "pl": "Rumienię się, gdy tylko pomyślę o tym, co się wcześniej wydarzyło."
+    },
+    {
+      "rec": 78,
+      "field": 3,
+      "orig_off": 22531,
+      "en": "But I'm truly glad I met you, Kiryu-sama.",
+      "pl": "Lecz jestem naprawdę szczęśliwa, że pana poznałam, Kiryu-sama."
+    },
+    {
+      "rec": 78,
+      "field": 4,
+      "orig_off": 22573,
+      "en": "I care for you with all my heart.",
+      "pl": "Kocham pana z całego serca."
+    },
+    {
+      "rec": 79,
+      "field": 0,
+      "orig_off": 22630,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 79,
+      "field": 1,
+      "orig_off": 22639,
+      "en": "Kiryu-han",
+      "pl": "Kiryu-han"
+    },
+    {
+      "rec": 79,
+      "field": 2,
+      "orig_off": 22649,
+      "en": "You're the strongest and most warmhearted man I know.",
+      "pl": "Pan jest najsilniejszym i najczulszym mężczyzną, jakiego znam."
+    },
+    {
+      "rec": 79,
+      "field": 3,
+      "orig_off": 22703,
+      "en": "Is this what it feels like to be an adult?",
+      "pl": "Czy tak się czuje dorosłość?"
+    },
+    {
+      "rec": 79,
+      "field": 4,
+      "orig_off": 22746,
+      "en": "I love you so much, Kiryu-han.",
+      "pl": "Tak bardzo pana kocham, Kiryu-han."
+    },
+    {
+      "rec": 80,
+      "field": 0,
+      "orig_off": 22804,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 80,
+      "field": 1,
+      "orig_off": 22813,
+      "en": "It's Hanamaru",
+      "pl": "To Hanamaru"
+    },
+    {
+      "rec": 80,
+      "field": 2,
+      "orig_off": 22827,
+      "en": "Thank you for today.",
+      "pl": "Dziękuję za dzisiaj."
+    },
+    {
+      "rec": 80,
+      "field": 3,
+      "orig_off": 22848,
+      "en": "I'm the luckiest person alive.",
+      "pl": "Jestem najszczęśliwszą osobą na świecie."
+    },
+    {
+      "rec": 80,
+      "field": 4,
+      "orig_off": 22879,
+      "en": "It still feels like a dream, my head's all fuzzy.",
+      "pl": "Wciąż wydaje mi się to snem, głowa mi wiruje."
+    },
+    {
+      "rec": 80,
+      "field": 5,
+      "orig_off": 22929,
+      "en": "I love you, Kiryu-han.",
+      "pl": "Kocham pana, Kiryu-han."
+    },
+    {
+      "rec": 81,
+      "field": 0,
+      "orig_off": 22973,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 81,
+      "field": 1,
+      "orig_off": 22983,
+      "en": "Memories for a Lifetime",
+      "pl": "Wspomnienia na Całe Życie"
+    },
+    {
+      "rec": 81,
+      "field": 2,
+      "orig_off": 23007,
+      "en": "Kiryu-han, thank you so much for loving me.",
+      "pl": "Kiryu-han, dziękuję, że mnie kocha pan."
+    },
+    {
+      "rec": 81,
+      "field": 3,
+      "orig_off": 23051,
+      "en": "I'll never forget your warmth as long as I live.",
+      "pl": "Nigdy nie zapomnę pana ciepła, dopóki żyję."
+    },
+    {
+      "rec": 81,
+      "field": 4,
+      "orig_off": 23100,
+      "en": "Please stay my regular, always.",
+      "pl": "Proszę, zostawcie mnie swoją stałą klientką, na zawsze."
+    },
+    {
+      "rec": 81,
+      "field": 5,
+      "orig_off": 23132,
+      "en": "I love you, Kiryu-han.",
+      "pl": "Kocham pana, Kiryu-han."
+    },
+    {
+      "rec": 82,
+      "field": 0,
+      "orig_off": 23181,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 82,
+      "field": 1,
+      "orig_off": 23189,
+      "en": "I Love You",
+      "pl": "Kocham Cię"
+    },
+    {
+      "rec": 82,
+      "field": 2,
+      "orig_off": 23200,
+      "en": "I'm truly glad I met you, Kiryu-han.",
+      "pl": "Jestem naprawdę szczęśliwa, że pana poznałam, Kiryu-han."
+    },
+    {
+      "rec": 82,
+      "field": 3,
+      "orig_off": 23237,
+      "en": "Your kindness brought tears to my eyes.",
+      "pl": "Pana dobroć wywołała u mnie łzy wzruszenia."
+    },
+    {
+      "rec": 82,
+      "field": 4,
+      "orig_off": 23277,
+      "en": "I'll love you forever.",
+      "pl": "Będę pana kochać na wieki."
+    },
+    {
+      "rec": 83,
+      "field": 0,
+      "orig_off": 23324,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "rec": 83,
+      "field": 1,
+      "orig_off": 23333,
+      "en": "What A Pitiful Man You Are",
+      "pl": "Jakiż ty nędzny człowiek."
+    },
+    {
+      "rec": 83,
+      "field": 2,
+      "orig_off": 23360,
+      "en": "You go and get all carried away drinking, then you end up completely wasted.",
+      "pl": "Pan się tak rozgorączkuje przy piciu sake, że wpada w kompletną rozpacz."
+    },
+    {
+      "rec": 83,
+      "field": 3,
+      "orig_off": 23437,
+      "en": "Your snoring was as loud as thunder, too.",
+      "pl": "Chrapał pan przy tym jak grom."
+    },
+    {
+      "rec": 83,
+      "field": 4,
+      "orig_off": 23479,
+      "en": "Honestly, you were a real nuisance.",
+      "pl": "Szczerze mówiąc, był pan strasznym utrapieniem."
+    },
+    {
+      "rec": 83,
+      "field": 5,
+      "orig_off": 23515,
+      "en": "Don't you think it's time you cut down your drinking?",
+      "pl": "Czy nie uważasz, że czas ograniczyć picia?"
+    },
+    {
+      "rec": 84,
+      "field": 0,
+      "orig_off": 23573,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "rec": 84,
+      "field": 1,
+      "orig_off": 23583,
+      "en": "Disappointed",
+      "pl": "Rozczarowany"
+    },
+    {
+      "rec": 84,
+      "field": 2,
+      "orig_off": 23596,
+      "en": "I never thought you'd get so drunk here.",
+      "pl": "Nigdy nie przypuszczałem, że upijesz się aż tak."
+    },
+    {
+      "rec": 84,
+      "field": 3,
+      "orig_off": 23637,
+      "en": "You're really pathetic.",
+      "pl": "Jesteś żałosny."
+    },
+    {
+      "rec": 84,
+      "field": 4,
+      "orig_off": 23661,
+      "en": "A man like you could never be my partner.",
+      "pl": "Człowiek pokroju twojego nigdy nie będzie moim wspólnikiem."
+    },
+    {
+      "rec": 85,
+      "field": 0,
+      "orig_off": 23707,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "rec": 85,
+      "field": 1,
+      "orig_off": 23714,
+      "en": "To Kiryu-sama",
+      "pl": "Do Kiryu-sama"
+    },
+    {
+      "rec": 85,
+      "field": 2,
+      "orig_off": 23728,
+      "en": "How are you feeling, Kiryu-sama?",
+      "pl": "Jak się pan czuje, Kiryu-sama?"
+    },
+    {
+      "rec": 85,
+      "field": 3,
+      "orig_off": 23761,
+      "en": "I never imagined that you would pass out like that.",
+      "pl": "Nigdy nie wyobrażałem sobie, że możesz tak się upić."
+    },
+    {
+      "rec": 85,
+      "field": 4,
+      "orig_off": 23813,
+      "en": "Perhaps you should be taking better care of yourself.",
+      "pl": "Może powinieneś bardziej o siebie dbać."
+    },
+    {
+      "rec": 85,
+      "field": 5,
+      "orig_off": 23867,
+      "en": "I'll be waiting to see you again.",
+      "pl": "Będę czekać na ponowne spotkanie."
+    },
+    {
+      "rec": 86,
+      "field": 0,
+      "orig_off": 23911,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "rec": 86,
+      "field": 1,
+      "orig_off": 23920,
+      "en": "Drink in Moderation",
+      "pl": "Pij z Umiarem"
+    },
+    {
+      "rec": 86,
+      "field": 2,
+      "orig_off": 23940,
+      "en": "Kiryu-han, you're pretty weak, aren't you?",
+      "pl": "Kiryu-han, jesteś naprawdę słaby, co?"
+    },
+    {
+      "rec": 86,
+      "field": 3,
+      "orig_off": 23983,
+      "en": "Did you overdo it just because you were with me?",
+      "pl": "Przesadziłeś tylko dlatego, że byłem z tobą?"
+    },
+    {
+      "rec": 86,
+      "field": 4,
+      "orig_off": 24032,
+      "en": "I was so worried when you collapsed!",
+      "pl": "Bardzo się martwiłem, kiedy upadłeś!"
+    },
+    {
+      "rec": 86,
+      "field": 5,
+      "orig_off": 24069,
+      "en": "It was horrible!",
+      "pl": "To było straszne!"
+    },
+    {
+      "rec": 87,
+      "field": 0,
+      "orig_off": 24092,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "rec": 87,
+      "field": 1,
+      "orig_off": 24101,
+      "en": "Didn't Know You Couldn't Drink",
+      "pl": "Nie wiedziałem, że nie potrafisz pić."
+    },
+    {
+      "rec": 87,
+      "field": 2,
+      "orig_off": 24132,
+      "en": "I didn't know you were such a lightweight, Kiryu-han.",
+      "pl": "Nie wiedziałem, że jesteś takim pijakiem, Kiryu-han."
+    },
+    {
+      "rec": 87,
+      "field": 3,
+      "orig_off": 24186,
+      "en": "I was taking care of you all night, you know.",
+      "pl": "Całą noc się tobą opiekowałam, wiesz?"
+    },
+    {
+      "rec": 87,
+      "field": 4,
+      "orig_off": 24232,
+      "en": "It was so exhausting.",
+      "pl": "To było wyczerpujące."
+    },
+    {
+      "rec": 87,
+      "field": 5,
+      "orig_off": 24254,
+      "en": "Guess you aren't that tough...",
+      "pl": "Wygląda na to, że nie jesteś taki silny…"
+    },
+    {
+      "rec": 88,
+      "field": 0,
+      "orig_off": 24289,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "rec": 88,
+      "field": 1,
+      "orig_off": 24299,
+      "en": "What's Your Problem?",
+      "pl": "Co ci się stało?"
+    },
+    {
+      "rec": 88,
+      "field": 2,
+      "orig_off": 24320,
+      "en": "I have no interest in a man who can't even drink properly.",
+      "pl": "Nie interesuje mnie mężczyzna, który nie potrafi pić."
+    },
+    {
+      "rec": 88,
+      "field": 3,
+      "orig_off": 24379,
+      "en": "My ageya isn't just some ordinary bar, you know.",
+      "pl": "Moja ageya to nie byle jaki lokal, wiesz?"
+    },
+    {
+      "rec": 88,
+      "field": 4,
+      "orig_off": 24428,
+      "en": "Maybe you're looking for something different?",
+      "pl": "Może szukasz czegoś innego?"
+    },
+    {
+      "rec": 89,
+      "field": 0,
+      "orig_off": 24480,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "rec": 89,
+      "field": 1,
+      "orig_off": 24488,
+      "en": "Not a Big Deal",
+      "pl": "Nic ważnego"
+    },
+    {
+      "rec": 89,
+      "field": 2,
+      "orig_off": 24503,
+      "en": "Kiryu-han, there's nothing wrong with getting that drunk off just a little alcohol.",
+      "pl": "Kiryu-han, nie ma w tym nic złego, że tak szybko upijasz się po niewielkiej ilości alkoholu."
+    },
+    {
+      "rec": 89,
+      "field": 3,
+      "orig_off": 24587,
+      "en": "You didn't have to push yourself just because you were in front of me.",
+      "pl": "Nie musiałeś się tak męczyć tylko dlatego, że byłem obok."
+    },
+    {
+      "rec": 89,
+      "field": 4,
+      "orig_off": 24658,
+      "en": "Ordinary men should stick to ordinary yujo, you know.",
+      "pl": "Przeciętny człowiek powinien trzymać się od yujo, wiesz?"
+    },
+    {
+      "rec": 90,
+      "field": 0,
+      "orig_off": 24720,
+      "en": "Banya Okappiki",
+      "pl": "Banya Okappiki"
+    },
+    {
+      "rec": 90,
+      "field": 1,
+      "orig_off": 24735,
+      "en": "To the Master of the Tatsuya",
+      "pl": "Do Właściciela Tatsuya"
+    },
+    {
+      "rec": 90,
+      "field": 2,
+      "orig_off": 24764,
+      "en": "Hey, how's it going?",
+      "pl": "Hej, jak leci?"
+    },
+    {
+      "rec": 90,
+      "field": 3,
+      "orig_off": 24785,
+      "en": "Do you remember what we talked about before?",
+      "pl": "Pamiętasz, o czym rozmawialiśmy?"
+    },
+    {
+      "rec": 90,
+      "field": 4,
+      "orig_off": 24830,
+      "en": "There's something I need your help with.",
+      "pl": "Potrzebuję twojej pomocy."
+    },
+    {
+      "rec": 90,
+      "field": 5,
+      "orig_off": 24871,
+      "en": "Come to Shijo Bridge at night, I'll fill you in there.",
+      "pl": "Przyjdź na Most Shijo w nocy, tam ci wszystko wyjaśnię."
+    },
+    {
+      "rec": 91,
+      "field": 0,
+      "orig_off": 24930,
+      "en": "Mametaro",
+      "pl": "Mametaro"
+    },
+    {
+      "rec": 91,
+      "field": 1,
+      "orig_off": 24939,
+      "en": "Notebook Jobs Complete",
+      "pl": "Zadania z Notatnika – Zakończono"
+    },
+    {
+      "rec": 91,
+      "field": 2,
+      "orig_off": 24962,
+      "en": "Congratulations, Mister!",
+      "pl": "Gratulacje, panie!"
+    },
+    {
+      "rec": 91,
+      "field": 3,
+      "orig_off": 24987,
+      "en": "Looks like you completed the Notebook.",
+      "pl": "Wygląda na to, że ukończyłeś Notatnik."
+    },
+    {
+      "rec": 91,
+      "field": 4,
+      "orig_off": 25026,
+      "en": "I can write kanji now too, 'cause you helped me study!",
+      "pl": "Teraz też potrafię pisać kanji, dzięki twojej pomocy w nauce!"
+    },
+    {
+      "rec": 91,
+      "field": 5,
+      "orig_off": 25081,
+      "en": "Please take this as thanks.",
+      "pl": "Proszę, przyjmij to jako podziękowanie."
+    },
+    {
+      "rec": 91,
+      "field": 6,
+      "orig_off": 25109,
+      "en": "I found this in our closet.",
+      "pl": "Znalazłem to w naszej szafie."
+    },
+    {
+      "rec": 91,
+      "field": 7,
+      "orig_off": 25137,
+      "en": "I don't need it, so here you go, Mister.",
+      "pl": "Nie potrzebuję tego, więc proszę, panie."
+    },
+    {
+      "rec": 92,
+      "field": 0,
+      "orig_off": 25209,
+      "en": "Kyoto Restaurant Union",
+      "pl": "Związek Restauracji w Kioto"
+    },
+    {
+      "rec": 92,
+      "field": 1,
+      "orig_off": 25232,
+      "en": "Food & Drink Complete",
+      "pl": "Zadania związane z jedzeniem i piciem – zakończone"
+    },
+    {
+      "rec": 92,
+      "field": 2,
+      "orig_off": 25254,
+      "en": "Thanks for your continued patronage.",
+      "pl": "Dziękujemy za dalsze zaufanie."
+    },
+    {
+      "rec": 92,
+      "field": 3,
+      "orig_off": 25291,
+      "en": "To celebrate your completion of all of Kyo's dishes, the",
+      "pl": "Z okazji ukończenia wszystkich dań w Kioto, Stowarzyszenie Restauratorów Kioto"
+    },
+    {
+      "rec": 92,
+      "field": 4,
+      "orig_off": 25348,
+      "en": "Kyoto Restaurant Union would like present you with a small gift.",
+      "pl": "chciałoby ci wręczyć skromny upominek."
+    },
+    {
+      "rec": 92,
+      "field": 5,
+      "orig_off": 25413,
+      "en": "Be careful not to upset your stomach.",
+      "pl": "Uważaj, żeby nie nabawił się problemów żołądkowych."
+    },
+    {
+      "rec": 93,
+      "field": 0,
+      "orig_off": 25475,
+      "en": "Storage Management Union",
+      "pl": "Związek Zarządzania Magazynami"
+    },
+    {
+      "rec": 93,
+      "field": 1,
+      "orig_off": 25500,
+      "en": "Storage Lockers Complete",
+      "pl": "Szafki magazynowe – zakończone"
+    },
+    {
+      "rec": 93,
+      "field": 2,
+      "orig_off": 25525,
+      "en": "Congratulations on opening all the lockers.",
+      "pl": "Gratulacje z powodu otwarcia wszystkich skrytek!"
+    },
+    {
+      "rec": 93,
+      "field": 3,
+      "orig_off": 25569,
+      "en": "We had many customers who lost their key or left town and never came back.",
+      "pl": "Mieliśmy wielu klientów, którzy zgubili klucz albo wyjechali i już nie wrócili."
+    },
+    {
+      "rec": 93,
+      "field": 4,
+      "orig_off": 25644,
+      "en": "Thanks to you, we can operate normally again.",
+      "pl": "Dzięki tobie możemy znów działać normalnie."
+    },
+    {
+      "rec": 93,
+      "field": 5,
+      "orig_off": 25690,
+      "en": "Take this as a small token of our appreciation.",
+      "pl": "Przyjmij to jako mały znak naszej wdzięczności."
+    },
+    {
+      "rec": 93,
+      "field": 6,
+      "orig_off": 25738,
+      "en": "We wish you the best of luck in the future.",
+      "pl": "Życzę ci wszystkiego najlepszego."
+    },
+    {
+      "rec": 94,
+      "field": 0,
+      "orig_off": 25806,
+      "en": "Animal Painter Shichigoro",
+      "pl": "Artysta malujący zwierzęta, Shichigoro"
+    },
+    {
+      "rec": 94,
+      "field": 1,
+      "orig_off": 25832,
+      "en": "Heat Actions Complete",
+      "pl": "Ciosy Specjalne – Zakończono"
+    },
+    {
+      "rec": 94,
+      "field": 2,
+      "orig_off": 25854,
+      "en": "Dear Sir, how's the calligraphy going?",
+      "pl": "Szanowny panie, jak idą prace kaligraficzne?"
+    },
+    {
+      "rec": 94,
+      "field": 3,
+      "orig_off": 25893,
+      "en": "I heard through the grapevine that you've become a master.",
+      "pl": "Doszło do mnie, że zostałeś mistrzem."
+    },
+    {
+      "rec": 94,
+      "field": 4,
+      "orig_off": 25952,
+      "en": "As the one who started you on the path of calligraphy, I'm happy for you.",
+      "pl": "Jako ten, który wprowadził cię na ścieżkę kaligrafii, bardzo się z tego cieszę."
+    },
+    {
+      "rec": 94,
+      "field": 5,
+      "orig_off": 26026,
+      "en": "I'd like you to take this gift.",
+      "pl": "Chciałbym, abyś przyjął ten skromny podarunek."
+    },
+    {
+      "rec": 95,
+      "field": 0,
+      "orig_off": 26091,
+      "en": "Shibusawa",
+      "pl": "Shibusawa"
+    },
+    {
+      "rec": 95,
+      "field": 1,
+      "orig_off": 26101,
+      "en": "Techniques Complete",
+      "pl": "Techniki – Zakończono"
+    },
+    {
+      "rec": 95,
+      "field": 2,
+      "orig_off": 26121,
+      "en": "Kiryu Kazumanosuke",
+      "pl": "Kiryu Kazumanosuke"
+    },
+    {
+      "rec": 95,
+      "field": 3,
+      "orig_off": 26140,
+      "en": "By the time you read this letter, I'll probably be dead.",
+      "pl": "W chwili, gdy przeczytasz ten list, prawdopodobnie już mnie nie będzie."
+    },
+    {
+      "rec": 95,
+      "field": 4,
+      "orig_off": 26197,
+      "en": "With your natural talent, you've mastered every skill under the sun.",
+      "pl": "Dzięki wrodzonemu talentowi opanowałeś wszelkie umiejętności."
+    },
+    {
+      "rec": 95,
+      "field": 5,
+      "orig_off": 26266,
+      "en": "You were the perfect student for me.",
+      "pl": "Byłeś dla mnie idealnym uczniem."
+    },
+    {
+      "rec": 95,
+      "field": 6,
+      "orig_off": 26303,
+      "en": "I hereby entrust you with the most precious sword I've ever had.",
+      "pl": "Przekazuję ci tym samym najcenniejszą broń, jaką kiedykolwiek posiadałem."
+    },
+    {
+      "rec": 96,
+      "field": 0,
+      "orig_off": 26397,
+      "en": "Head Blacksmith Komaru III",
+      "pl": "Główny Kowal Komaru III"
+    },
+    {
+      "rec": 96,
+      "field": 1,
+      "orig_off": 26424,
+      "en": "Weapons Complete",
+      "pl": "Broń – Zakończono"
+    },
+    {
+      "rec": 96,
+      "field": 2,
+      "orig_off": 26441,
+      "en": "How's it going? You doing all right?",
+      "pl": "Jak leci? Wszystko dobrze?"
+    },
+    {
+      "rec": 96,
+      "field": 3,
+      "orig_off": 26478,
+      "en": "Thanks to your assistance, I was able to forge a great number of legendary swords.",
+      "pl": "Dzięki twojej pomocy udało mi się wykuć wiele legendarnych mieczy."
+    },
+    {
+      "rec": 96,
+      "field": 4,
+      "orig_off": 26561,
+      "en": "As a blacksmith, this is the greatest honor I could ever ask for.",
+      "pl": "Jako kowal, to największy zaszczyt, o jakim mogę marzyć."
+    },
+    {
+      "rec": 96,
+      "field": 5,
+      "orig_off": 26627,
+      "en": "But even with the world's best swords in your hands, you're still missing something...",
+      "pl": "Lecz nawet z najlepszymi mieczami świata czegoś ci brakuje..."
+    },
+    {
+      "rec": 96,
+      "field": 6,
+      "orig_off": 26714,
+      "en": "The world's finest armor! I happen to be just as skilled at armorsmithing,",
+      "pl": "Najwspanialszej zbroi na świecie! Okazuje się, że jestem równie biegły w kowalskim rzemiośle zbrojnym,"
+    },
+    {
+      "rec": 96,
+      "field": 7,
+      "orig_off": 26789,
+      "en": "and to prove it, I'm sending you this. Please take care of it and put it to good use.",
+      "pl": "i na dowód przesyłam ci ją. Proszę, dbaj o nią i wykorzystaj ją w dobrym celu."
+    },
+    {
+      "rec": 97,
+      "field": 0,
+      "orig_off": 26902,
+      "en": "Yumejiya Okami",
+      "pl": "Yumejiya Okami"
+    },
+    {
+      "rec": 97,
+      "field": 1,
+      "orig_off": 26917,
+      "en": "Yujo Complete",
+      "pl": "Yujo – Zakończono"
+    },
+    {
+      "rec": 97,
+      "field": 2,
+      "orig_off": 26931,
+      "en": "Thank you for your constant patronage of both Yumejiya and Azamiya.",
+      "pl": "Dziękuję za stałe wsparcie, jakim obdarzasz zarówno Yumejiya, jak i Azamiya."
+    },
+    {
+      "rec": 97,
+      "field": 3,
+      "orig_off": 26999,
+      "en": "I can't believe that you even managed to capture Asagiri's heart.",
+      "pl": "Nie mogę uwierzyć, że zdołałeś zdobyć serce Asagiri."
+    },
+    {
+      "rec": 97,
+      "field": 4,
+      "orig_off": 27065,
+      "en": "Too bad I wasn't a bit younger... I might've had a chance to enjoy",
+      "pl": "Szkoda, że nie byłem trochę młodszy... może miałbym szansę spędzić"
+    },
+    {
+      "rec": 97,
+      "field": 5,
+      "orig_off": 27132,
+      "en": "a moment with you, Kiryu-han.",
+      "pl": "chwilę z tobą, Kiryu-han."
+    },
+    {
+      "rec": 97,
+      "field": 6,
+      "orig_off": 27162,
+      "en": "Here's a gift for you that Asagiri entrusted to me.",
+      "pl": "To dar od Asagiri, który mi go powierzyła dla ciebie."
+    },
+    {
+      "rec": 97,
+      "field": 7,
+      "orig_off": 27214,
+      "en": "Please continue to stop by every now and then so all the girls can see you.",
+      "pl": "Proszę, zaglądaj do nas od czasu do czasu, żeby dziewczęta mogły cię zobaczyć."
+    },
+    {
+      "rec": 98,
+      "field": 0,
+      "orig_off": 27319,
+      "en": "Gion Entertainment Guild",
+      "pl": "Gildia Rozrywki Gion"
+    },
+    {
+      "rec": 98,
+      "field": 1,
+      "orig_off": 27344,
+      "en": "Minigames Complete",
+      "pl": "Minigry – Zakończono"
+    },
+    {
+      "rec": 98,
+      "field": 2,
+      "orig_off": 27363,
+      "en": "Congratulations on conquering all the minigames.",
+      "pl": "Gratulacje za podbicie wszystkich minigier."
+    },
+    {
+      "rec": 98,
+      "field": 3,
+      "orig_off": 27412,
+      "en": "Even if it's all in good fun, clearing every single one is no easy feat.",
+      "pl": "Nawet jeśli to tylko zabawa, ukończenie każdej z nich to nie lada wyczyn."
+    },
+    {
+      "rec": 98,
+      "field": 4,
+      "orig_off": 27485,
+      "en": "That's Kiryu-han for you. The most well-rounded man in Gion... no, in Kyo... no, in all of Japan!",
+      "pl": "Taki już Kiryu-han. Najbardziej wszechstronny człowiek w Gion... nie, w Kioto... nie, w całej Japonii!"
+    },
+    {
+      "rec": 98,
+      "field": 5,
+      "orig_off": 27583,
+      "en": "Here's a little something from all of us to say thanks.",
+      "pl": "To mały upominek od nas wszystkich w podziękowaniu."
+    },
+    {
+      "rec": 99,
+      "field": 0,
+      "orig_off": 27666,
+      "en": "Shibusawa",
+      "pl": "Shibusawa"
+    },
+    {
+      "rec": 99,
+      "field": 1,
+      "orig_off": 27676,
+      "en": "To My Best Pupil!",
+      "pl": "Dla mojego najlepszego ucznia!"
+    },
+    {
+      "rec": 99,
+      "field": 2,
+      "orig_off": 27694,
+      "en": "Doing well?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 99,
+      "field": 3,
+      "orig_off": 27706,
+      "en": "It's about time we started making real plans to improve the dojo.",
+      "pl": "Czas zacząć poważnie planować ulepszenie dojo."
+    },
+    {
+      "rec": 99,
+      "field": 4,
+      "orig_off": 27772,
+      "en": "I would greatly appreciate your assistance.",
+      "pl": "Byłbym bardzo wdzięczny za twoją pomoc."
+    },
+    {
+      "rec": 99,
+      "field": 5,
+      "orig_off": 27816,
+      "en": "Please come to the dojo.",
+      "pl": "Proszę, zajrzyj do dojo."
+    },
+    {
+      "rec": 100,
+      "field": 0,
+      "orig_off": 27849,
+      "en": "Shibusawa",
+      "pl": "Shibusawa"
+    },
+    {
+      "rec": 100,
+      "field": 1,
+      "orig_off": 27859,
+      "en": "To My Best Pupil!",
+      "pl": "Dla mojego najukochańszego ucznia!"
+    },
+    {
+      "rec": 100,
+      "field": 2,
+      "orig_off": 27877,
+      "en": "Doing well?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 100,
+      "field": 3,
+      "orig_off": 27889,
+      "en": "We still need your help to improve the dojo!",
+      "pl": "Wciąż potrzebujemy twojej pomocy w ulepszaniu dojo!"
+    },
+    {
+      "rec": 100,
+      "field": 4,
+      "orig_off": 27934,
+      "en": "Together we'll make the name of the Zanki Dojo known throughout all of Kyo!",
+      "pl": "Razem sprawimy, że nazwa Dojo Zanki rozbrzmi po całym Kioto!"
+    },
+    {
+      "rec": 100,
+      "field": 5,
+      "orig_off": 28010,
+      "en": "Anyway, please stop by once in a while.",
+      "pl": "W każdym razie, zajrzyj do nas od czasu do czasu."
+    },
+    {
+      "rec": 101,
+      "field": 0,
+      "orig_off": 28058,
+      "en": "Komaki",
+      "pl": "Komaki"
+    },
+    {
+      "rec": 101,
+      "field": 1,
+      "orig_off": 28065,
+      "en": "To My Favorite Pupil",
+      "pl": "Do Mego Najukochańszego Ucznia"
+    },
+    {
+      "rec": 101,
+      "field": 2,
+      "orig_off": 28086,
+      "en": "How are you doing?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 101,
+      "field": 3,
+      "orig_off": 28105,
+      "en": "Are you having trouble breaking an opponent's grip when they grab you?",
+      "pl": "Masz problemy z uwolnieniem się, gdy przeciwnik cię chwyci?"
+    },
+    {
+      "rec": 101,
+      "field": 4,
+      "orig_off": 28176,
+      "en": "Come visit the dojo once in a while.",
+      "pl": "Odwiedź dojo od czasu do czasu."
+    },
+    {
+      "rec": 102,
+      "field": 0,
+      "orig_off": 28217,
+      "en": "Komaki",
+      "pl": "Komaki"
+    },
+    {
+      "rec": 102,
+      "field": 1,
+      "orig_off": 28224,
+      "en": "To My Favorite Pupil",
+      "pl": "Do Mego Najukochańszego Ucznia"
+    },
+    {
+      "rec": 102,
+      "field": 2,
+      "orig_off": 28245,
+      "en": "How are you doing?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 102,
+      "field": 3,
+      "orig_off": 28264,
+      "en": "Are you having trouble throwing larger opponents?",
+      "pl": "Masz problemy z rzucaniem większymi przeciwnikami?"
+    },
+    {
+      "rec": 102,
+      "field": 4,
+      "orig_off": 28314,
+      "en": "Come visit the dojo once in a while.",
+      "pl": "Odwiedź dojo od czasu do czasu."
+    },
+    {
+      "rec": 103,
+      "field": 0,
+      "orig_off": 28355,
+      "en": "Komaki",
+      "pl": "Komaki"
+    },
+    {
+      "rec": 103,
+      "field": 1,
+      "orig_off": 28362,
+      "en": "To My Favorite Pupil",
+      "pl": "Do Mego Najukochańszego Ucznia"
+    },
+    {
+      "rec": 103,
+      "field": 2,
+      "orig_off": 28383,
+      "en": "How are you doing?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 103,
+      "field": 3,
+      "orig_off": 28402,
+      "en": "Isn't it frustrating when you're thrown to the ground and you have to get back up?",
+      "pl": "Czy nie denerwuje cię, gdy zostaniesz powalony i musisz się podnieść?"
+    },
+    {
+      "rec": 103,
+      "field": 4,
+      "orig_off": 28485,
+      "en": "Come visit the dojo once in a while.",
+      "pl": "Od czasu do czasu zajrzyj do dojo."
+    },
+    {
+      "rec": 104,
+      "field": 0,
+      "orig_off": 28526,
+      "en": "Komaki",
+      "pl": "Komaki"
+    },
+    {
+      "rec": 104,
+      "field": 1,
+      "orig_off": 28533,
+      "en": "To My Favorite Pupil",
+      "pl": "Do Mego Najukochańszego Ucznia"
+    },
+    {
+      "rec": 104,
+      "field": 2,
+      "orig_off": 28554,
+      "en": "How are you doing?",
+      "pl": "Jak się masz?"
+    },
+    {
+      "rec": 104,
+      "field": 3,
+      "orig_off": 28573,
+      "en": "I have a technique I'd like to teach you.",
+      "pl": "Mam technikę, której chciałbym cię nauczyć."
+    },
+    {
+      "rec": 104,
+      "field": 4,
+      "orig_off": 28615,
+      "en": "Come to the dojo.",
+      "pl": "Przyjdź do dojo."
+    },
+    {
+      "rec": 105,
+      "field": 0,
+      "orig_off": 28635,
+      "en": "Unknown Sender",
+      "pl": "Nieznany Nadawca"
+    },
+    {
+      "rec": 105,
+      "field": 1,
+      "orig_off": 28650,
+      "en": "The Small Tengu Mask",
+      "pl": "Mała Maska Tengu"
+    },
+    {
+      "rec": 105,
+      "field": 2,
+      "orig_off": 28671,
+      "en": "That mask you're carrying is the cursed \"Small Tengu Mask.\"",
+      "pl": "Ta maska, którą nosisz, to przeklęta \"Mała Maska Tengu\"."
+    },
+    {
+      "rec": 105,
+      "field": 3,
+      "orig_off": 28731,
+      "en": "It's completely worthless to you...",
+      "pl": "Jest dla ciebie całkowicie bezużyteczna..."
+    },
+    {
+      "rec": 105,
+      "field": 4,
+      "orig_off": 28767,
+      "en": "Bring that mask with you to Rendaino during the evening.",
+      "pl": "Przynieś tę maskę do Rendaino wieczorem."
+    },
+    {
+      "rec": 105,
+      "field": 5,
+      "orig_off": 28824,
+      "en": "I'll teach you an ability in exchange for the spirit that dwells within that mask.",
+      "pl": "W zamian za ducha zamkniętego w tej masce nauczę cię umiejętności."
+    },
+    {
+      "rec": 106,
+      "field": 0,
+      "orig_off": 28921,
+      "en": "Unknown Sender",
+      "pl": "Nieznany Nadawca"
+    },
+    {
+      "rec": 106,
+      "field": 1,
+      "orig_off": 28936,
+      "en": "The Raven Tengu Mask",
+      "pl": "Maska Kruka Tengu"
+    },
+    {
+      "rec": 106,
+      "field": 2,
+      "orig_off": 28957,
+      "en": "That mask you're carrying is the cursed \"Raven Tengu Mask.\"",
+      "pl": "Ta maska, którą nosisz, to przeklęta \"Maska Kruka Tengu\"."
+    },
+    {
+      "rec": 106,
+      "field": 3,
+      "orig_off": 29017,
+      "en": "It's completely worthless to you...",
+      "pl": "Jest dla ciebie całkowicie bezużyteczna..."
+    },
+    {
+      "rec": 106,
+      "field": 4,
+      "orig_off": 29053,
+      "en": "Bring that mask with you to Rendaino during the evening.",
+      "pl": "Przynieś tę maskę do Rendaino wieczorem."
+    },
+    {
+      "rec": 106,
+      "field": 5,
+      "orig_off": 29110,
+      "en": "I'll teach you an ability in exchange for the spirit that dwells within that mask.",
+      "pl": "W zamian za ducha zamkniętego w tej masce nauczę cię umiejętności."
+    },
+    {
+      "rec": 107,
+      "field": 0,
+      "orig_off": 29207,
+      "en": "Unknown Sender",
+      "pl": "Nieznany Nadawca"
+    },
+    {
+      "rec": 107,
+      "field": 1,
+      "orig_off": 29222,
+      "en": "The Tengu Mask",
+      "pl": "Maska Tengu"
+    },
+    {
+      "rec": 107,
+      "field": 2,
+      "orig_off": 29237,
+      "en": "That mask you're carrying is the cursed \"Tengu Mask.\"",
+      "pl": "Ta maska, którą nosisz, to przeklęta \"Maska Tengu\"."
+    },
+    {
+      "rec": 107,
+      "field": 3,
+      "orig_off": 29291,
+      "en": "It's completely worthless to you...",
+      "pl": "Jest dla ciebie zupełnie nieprzydatna..."
+    },
+    {
+      "rec": 107,
+      "field": 4,
+      "orig_off": 29327,
+      "en": "Bring that mask with you to Rendaino during the evening.",
+      "pl": "Przynieś tę maskę do Rendaino wieczorem."
+    },
+    {
+      "rec": 107,
+      "field": 5,
+      "orig_off": 29384,
+      "en": "I'll teach you an ability in exchange for the spirit that dwells within that mask.",
+      "pl": "W zamian za ducha uwięzionego w tej masce nauczę cię nowej umiejętności."
+    },
+    {
+      "rec": 108,
+      "field": 0,
+      "orig_off": 29481,
+      "en": "Unknown Sender",
+      "pl": "Nieznany Nadawca"
+    },
+    {
+      "rec": 108,
+      "field": 1,
+      "orig_off": 29496,
+      "en": "The Great Tengu Mask",
+      "pl": "Wielka Maska Tengu"
+    },
+    {
+      "rec": 108,
+      "field": 2,
+      "orig_off": 29517,
+      "en": "That mask you're carrying is the cursed \"Great Tengu Mask.\"",
+      "pl": "Ta maska, którą nosisz, to przeklęta \"Wielka Maska Tengu\"."
+    },
+    {
+      "rec": 108,
+      "field": 3,
+      "orig_off": 29577,
+      "en": "It's completely worthless to you...",
+      "pl": "Jest dla ciebie zupełnie nieprzydatna..."
+    },
+    {
+      "rec": 108,
+      "field": 4,
+      "orig_off": 29613,
+      "en": "Bring that mask with you to Rendaino during the evening.",
+      "pl": "Przynieś tę maskę do Rendaino wieczorem."
+    },
+    {
+      "rec": 108,
+      "field": 5,
+      "orig_off": 29670,
+      "en": "I'll teach you an ability in exchange for the spirit that dwells within that mask.",
+      "pl": "W zamian za ducha uwięzionego w tej masce nauczę cię nowej umiejętności."
+    },
+    {
+      "rec": 109,
+      "field": 0,
+      "orig_off": 29767,
+      "en": "Koetsu Mansion Head Ninja",
+      "pl": "Główny Ninja Rezydencji Koetsu"
+    },
+    {
+      "rec": 109,
+      "field": 1,
+      "orig_off": 29793,
+      "en": "Scarecrow Dungeon Update",
+      "pl": "Aktualizacja Więzienia Strachów"
+    },
+    {
+      "rec": 109,
+      "field": 2,
+      "orig_off": 29818,
+      "en": "Kiryu-sama, we're delighted to inform you that we've improved the Scarecrow Dungeon",
+      "pl": "Panie Kiryu, z radością informujemy, że ulepszyliśmy Loch Marionetek"
+    },
+    {
+      "rec": 109,
+      "field": 3,
+      "orig_off": 29902,
+      "en": "under Koetsu-sama's orders.",
+      "pl": "zgodnie z rozkazami Koetsu-sama."
+    },
+    {
+      "rec": 109,
+      "field": 4,
+      "orig_off": 29930,
+      "en": "In addition to Single Sword training, we've now made it possible for you to train",
+      "pl": "Oprócz treningu w posługiwaniu się pojedynczym mieczem, teraz możesz również szkolić się"
+    },
+    {
+      "rec": 109,
+      "field": 5,
+      "orig_off": 30012,
+      "en": "your Dual Sword skills too. We highly recommend that you come try it out.",
+      "pl": "w walce dwoma mieczami. Gorąco zachęcamy do spróbowania."
+    },
+    {
+      "rec": 110,
+      "field": 0,
+      "orig_off": 30096,
+      "en": "Koetsu Mansion Head Ninja",
+      "pl": "Główny Ninja Rezydencji Koetsu"
+    },
+    {
+      "rec": 110,
+      "field": 1,
+      "orig_off": 30122,
+      "en": "Scarecrow Dungeon Update",
+      "pl": "Aktualizacja: Loch Marionetek"
+    },
+    {
+      "rec": 110,
+      "field": 2,
+      "orig_off": 30147,
+      "en": "Kiryu-sama, as you may already know, we're now providing an ultimate training course",
+      "pl": "Panie Kiryu, jak zapewne wiesz, oferujemy teraz zaawansowany kurs treningowy"
+    },
+    {
+      "rec": 110,
+      "field": 3,
+      "orig_off": 30232,
+      "en": "in the Single Sword, Dual Sword, Odachi and Kodachi styles respectively.",
+      "pl": "w stylach pojedynczego miecza, walki dwoma mieczami, odachi i kodachi."
+    },
+    {
+      "rec": 110,
+      "field": 4,
+      "orig_off": 30305,
+      "en": "We strongly recommend you try them out.",
+      "pl": "Zdecydowanie polecamy wypróbowanie ich."
+    },
+    {
+      "rec": 110,
+      "field": 5,
+      "orig_off": 30345,
+      "en": "Please note that the ultimate training course is only available to those who have",
+      "pl": "Należy pamiętać, że zaawansowany kurs treningowy jest dostępny tylko dla tych, którzy"
+    },
+    {
+      "rec": 110,
+      "field": 6,
+      "orig_off": 30427,
+      "en": "completed all the previous courses in that particular style.",
+      "pl": "zakończyli wszystkie poprzednie kursy w danym stylu."
+    },
+    {
+      "rec": 110,
+      "field": 7,
+      "orig_off": 30488,
+      "en": "We apologize for any inconvenience caused.",
+      "pl": "Przepraszamy za wszelkie niedogodności."
+    },
+    {
+      "rec": 111,
+      "field": 0,
+      "orig_off": 30543,
+      "en": "War God",
+      "pl": "Bóg Wojny"
+    },
+    {
+      "rec": 111,
+      "field": 1,
+      "orig_off": 30551,
+      "en": "Ultimate Match Conquered",
+      "pl": "Najwyższa Konfrontacja Pokonana"
+    },
+    {
+      "rec": 111,
+      "field": 2,
+      "orig_off": 30576,
+      "en": "In recognition of your godlike strength and tenacity,",
+      "pl": "W uznaniu twojej boskiej siły i wytrwałości,"
+    },
+    {
+      "rec": 111,
+      "field": 3,
+      "orig_off": 30630,
+      "en": "I bestow upon you the True War God Amulet.",
+      "pl": "wręczam ci Amulet Prawdziwego Boga Wojny."
+    },
+    {
+      "rec": 111,
+      "field": 4,
+      "orig_off": 30673,
+      "en": "Go forth and unleash your fury to your heart's content.",
+      "pl": "Idź i uwolnij swoją furię do woli."
+    },
+    {
+      "rec": 112,
+      "field": 0,
+      "orig_off": 30752,
+      "en": "Yamashiro Express",
+      "pl": "Yamashiro Express"
+    },
+    {
+      "rec": 112,
+      "field": 1,
+      "orig_off": 30770,
+      "en": "Letterbox Instructions",
+      "pl": "Instrukcje Skrzynki Listowej"
+    },
+    {
+      "rec": 112,
+      "field": 2,
+      "orig_off": 30793,
+      "en": "Letters addressed to you will be delivered to this letterbox.",
+      "pl": "Listy adresowane do ciebie będą dostarczane do tej skrzynki."
+    },
+    {
+      "rec": 112,
+      "field": 3,
+      "orig_off": 30855,
+      "en": "When a new letter arrives, the area around the box will glow.",
+      "pl": "Gdy nadejdzie nowy list, obszar wokół skrzynki się rozświetli."
+    },
+    {
+      "rec": 112,
+      "field": 4,
+      "orig_off": 30917,
+      "en": "Check the letterbox from time to time to read your letters.",
+      "pl": "Od czasu do czasu sprawdzaj skrzynkę, aby przeczytać listy."
+    },
+    {
+      "rec": 112,
+      "field": 5,
+      "orig_off": 30977,
+      "en": "You won't be able to read a letter until you've received it.",
+      "pl": "Nie będziesz mógł przeczytać listu, dopóki go nie otrzymasz."
+    },
+    {
+      "rec": 112,
+      "field": 6,
+      "orig_off": 31038,
+      "en": "Express mail is delivered by carrier pigeon.",
+      "pl": "Listy ekspresowe dostarcza gołąb pocztowy."
+    },
+    {
+      "rec": 112,
+      "field": 7,
+      "orig_off": 31083,
+      "en": "Larger packages are delivered by hikyaku.",
+      "pl": "Większe przesyłki dostarcza hikyaku."
+    },
+    {
+      "rec": 112,
+      "field": 8,
+      "orig_off": 31125,
+      "en": "We look forward to working with you.",
+      "pl": "Liczymy na owocną współpracę."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "file": "uid007c0177.msg",
+  "speakers_hint": [
+    "Tsuruya Employee",
+    "Kiryu",
+    "Old Man",
+    "Shishido"
+  ],
+  "line_count": 30,
+  "word_count": 219,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome, Master Kiryu!\nAre ya bringin' company this evening?",
+      "pl": "Witaj, panie Kiryu!\nCzy przyprowadziłeś dziś towarzystwo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yes.\nPlease prepare a room for the old man.",
+      "pl": "Tak.\nProszę przygotować pokój dla tego starszego pana."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Is the older gentleman alone?\nYou're not joining him, sir?",
+      "pl": "Czy starszy pan podróżuje sam?\nNie dołączasz do niego, panie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I won't be going in, but the man with the eyepatch will.",
+      "pl": "Ja nie wejdę, ale ten z opaską na oku – tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "What's this nonsense!?\nOf course you're coming with us.\nDrinks always taste better in good company!",
+      "pl": "Co to za głupoty!?\nOczywiście, że przyjdziesz z nami.\nNapoje zawsze lepiej smakują w towarzystwie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Thaaat's right, Kiryu-chaaan~!!",
+      "pl": "Taaak, Kiryu-chaaan~!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "From here on out, everything's on me.\nCome on, don't be shy!",
+      "pl": "Od teraz wszystko na mój koszt.\nNo śmiało, nie bądź nieśmiały!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(I'm curious about the old man's relationship to Haruka.\n I suppose I should play along...)",
+      "pl": "(Zastanawiam się, jaki jest związek tego starszego pana\nz Haruką.\n Chyba powinienem się do tego dostosować...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "All right.\nI'll take you up on that.",
+      "pl": "Dobrze.\nChętnie skorzystam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Okay! Three of you, then!\nLet me show ya to your room!",
+      "pl": "Świetnie! Więc trzech was!\nPokażę wam pokój!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Oh, that's right! Hey, Kiryu-dono.",
+      "pl": "Och, racja! Ej, Kiryu-dono."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "This is to thank you for showing me around Kyo today.\nI'd better give it to you now before I get drunk and forget.",
+      "pl": "To podziękowanie za to, że dziś pokazałeś mi Kioto.\nLepiej dam ci to teraz, zanim się napiję i zapomnę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got <Color:255,255,200,255>3両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>3両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "You got <Color:255,255,200,255>4両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>4両<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "You got <Color:255,255,200,255>5両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "You got <Color:255,255,200,255>6両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>6両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "You got <Color:255,255,200,255>7両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>7両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "You got <Color:255,255,200,255>8両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>8両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "You got <Color:255,255,200,255>9両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>9 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "You got <Color:255,255,200,255>10両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>10 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "You got <Color:255,255,200,255>11両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>11 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "You got <Color:255,255,200,255>12両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>12 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "You got <Color:255,255,200,255>15両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>15 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah, if it isn't the Master of Tatsuya.\nBeautiful day, isn't it?",
+      "pl": "A, pan z Tatsuya... \nPiękny dzień, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'd like to speak to the Okami.\nCould you please call her for me?",
+      "pl": "Chciałbym porozmawiać z Okami.\nCzy mógłby pan ją zawołać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Huh? Oh, okay.\nNo problem.",
+      "pl": "Hm? Dobrze, rozumiem.\nNie ma problemu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Tell her I'll be waiting at the back entrance.",
+      "pl": "Powiedz jej, że będę czekał przy tylnym wejściu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Sure. Consider it done, sir.",
+      "pl": "Oczywiście. Zrobione, panie."
+    }
+  ]
+}

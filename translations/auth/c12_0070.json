@@ -1,0 +1,33 @@
+{
+  "cutscene": "c12_0070",
+  "par_file": "USRDIR/bin/auth/c12_0070/c12_0070.par",
+  "cmn_par": "C12_0070_cmn.par",
+  "line_count": 3,
+  "word_count": 4,
+  "entries": [
+    {
+      "track_offset": 1328,
+      "index": 0,
+      "start_frame": 1226,
+      "end_frame": 1333,
+      "en": "Kazumanosuke-han...",
+      "pl": "Kazumanosuke-han..."
+    },
+    {
+      "track_offset": 1328,
+      "index": 1,
+      "start_frame": 1795,
+      "end_frame": 1861,
+      "en": "Ageha...",
+      "pl": "Ageha..."
+    },
+    {
+      "track_offset": 1328,
+      "index": 2,
+      "start_frame": 2786,
+      "end_frame": 2843,
+      "en": "I'm off.",
+      "pl": "Ruszam w drogę."
+    }
+  ]
+}

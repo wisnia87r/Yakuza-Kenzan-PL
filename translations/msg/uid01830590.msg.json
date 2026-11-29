@@ -1,0 +1,47 @@
+{
+  "file": "uid01830590.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...He was pretty fast, but I managed to capture him.\n Time to call the warden.)",
+      "pl": "(...Był szybki, ale udało mi się go złapać.\nCzas wezwać dozorcę.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Aha!\nThat's definitely \"Yata the Fake Ninja\"!",
+      "pl": "Aha!\nTo na pewno \"Yata, fałszywy ninja\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

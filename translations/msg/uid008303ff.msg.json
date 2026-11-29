@@ -1,0 +1,75 @@
+{
+  "file": "uid008303ff.msg",
+  "speakers_hint": [
+    "Sanshiro",
+    "Decchi",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Geez~ Quiet down, Sanshiro!\nMy ears are starting to ring.",
+      "pl": "No już, Sanshiro, daj spokój!\nZaczyna mi dzwonić w uszach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Is he trying to get me to follow him?",
+      "pl": "...Czy on próbuje mnie gdzieś zwabić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...I'll follow him and see where this leads.)",
+      "pl": "(...Pójdę za nim i zobaczę, dokąd to prowadzi.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(...I'll leave it.)",
+      "pl": "(...Odpuszczę to.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Leave It",
+      "pl": "Zostaw to"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Follow Him",
+      "pl": "Idź za nim"
+    }
+  ]
+}

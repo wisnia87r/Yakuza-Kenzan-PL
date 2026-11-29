@@ -1,0 +1,132 @@
+{
+  "file": "uid00b000a8.msg",
+  "speakers_hint": [
+    "0",
+    "Foreigner",
+    "Kiryu",
+    "01b0007e"
+  ],
+  "line_count": 17,
+  "word_count": 140,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeh!",
+      "pl": "No!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Taorht ym ni kcuts si hsif a!\nYdobemos! Pleh!",
+      "pl": "Ryba w mojej sieci jest świeża!\nŚwietnie! Pomóżmy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...What the hell is this foreigner trying to say!?",
+      "pl": "...Co ten cudzoziemiec próbuje powiedzieć!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Eid annog m'I! Dab os struh ti!\nEhtaerb t'nac I!",
+      "pl": "Jestem na ciebie zły! Daj mi trochę soli!\nPotrafię pływać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "He seems to be in really big trouble...\nShould I use the <Color:255,255,200,255>Telepathy Box<Color:Default> to attempt heart-to-heart\ncommunication with him?",
+      "pl": "Wygląda na to, że ma naprawdę poważne problemy...\nCzy powinienem użyć <Color:255,255,200,255>Pudełka Telepatycznego<Color:Default>, by spróbować\nporozumieć się z nim szczerze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Rotcod a dnif ot evah I!\nWon thgir pleh deen I!",
+      "pl": "Mam kod! Potrzebuję pomocy!\nJuż prawie udało mi się!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "(...Should I have tried using the <Color:255,255,200,255>Telepathy Box<Color:Default> back there...?\n I kind of feel bad for that foreigner.)",
+      "pl": "(...Czy powinienem był spróbować użyć <Color:255,255,200,255>Pudełka\nTelepatycznego<Color:Default> wcześniej...?\nTrochę mi go szkoda.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You used the <Color:255,255,200,255>Telepathy Box<Color:Default>.",
+      "pl": "Użyłeś <Color:255,255,200,255>Pudełka Telepatycznego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You turn the crank protruding from the box...",
+      "pl": "Kręcisz korbą wystającą z pudełka..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "BANG!!",
+      "pl": "PUF!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "(...The box exploded! Was it faulty!? Is the foreigner all right!?)",
+      "pl": "(...Pudełko wybuchło! Czy było wadliwe!? Czy cudzoziemiec\nma się dobrze!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Ahahahah! Enob eht tuo taps tsuj I!\nEfil ym devas uoy. Tbed ruoy ni m'I.\nSiht ekat esaelp.",
+      "pl": "Aha! Właśnie wyciągnąłem cię z opresji!\nUratowałeś moje życie. Jestem ci dłużny.\nWeź to, proszę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "A foreigner happily gifted you a <Color:255,255,200,255>Portuguese Hand Mirror<Color:Default>.",
+      "pl": "Cudzoziemiec z radością podarował ci <Color:255,255,200,255>Lustro Ręczne\nz Portugalii<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Ｇｏｏｄｂｙｅ！\nSlevart efas!",
+      "pl": "Do widzenia！\nBezpiecznej podróży!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Use",
+      "pl": "Użyj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Use",
+      "pl": "Nic nie używaj"
+    }
+  ]
+}

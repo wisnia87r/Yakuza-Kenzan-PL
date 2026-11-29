@@ -1,0 +1,105 @@
+{
+  "cutscene": "c10_0110",
+  "par_file": "USRDIR/bin/auth/c10_0110/c10_0110.par",
+  "cmn_par": "C10_0110_cmn.par",
+  "line_count": 12,
+  "word_count": 37,
+  "entries": [
+    {
+      "track_offset": 4240,
+      "index": 0,
+      "start_frame": 414,
+      "end_frame": 481,
+      "en": "That woman...",
+      "pl": "Ta kobieta..."
+    },
+    {
+      "track_offset": 4240,
+      "index": 1,
+      "start_frame": 502,
+      "end_frame": 581,
+      "en": "Where have I seen her before...?",
+      "pl": "Gdzieś ją już widziałem..."
+    },
+    {
+      "track_offset": 4240,
+      "index": 2,
+      "start_frame": 678,
+      "end_frame": 772,
+      "en": "It's no good ^ I can't remember...",
+      "pl": "Nic z tego ^ Nie mogę sobie przypomnieć..."
+    },
+    {
+      "track_offset": 4240,
+      "index": 3,
+      "start_frame": 896,
+      "end_frame": 929,
+      "en": "Whoa!",
+      "pl": "Oho!"
+    },
+    {
+      "track_offset": 4240,
+      "index": 4,
+      "start_frame": 953,
+      "end_frame": 1017,
+      "en": "Oh shit!",
+      "pl": "Cholera!"
+    },
+    {
+      "track_offset": 4240,
+      "index": 5,
+      "start_frame": 1897,
+      "end_frame": 1996,
+      "en": "...Yes. That's it.",
+      "pl": "...Tak. To to."
+    },
+    {
+      "track_offset": 4240,
+      "index": 6,
+      "start_frame": 2264,
+      "end_frame": 2399,
+      "en": "Everything...\nI remember everything now.",
+      "pl": "Wszystko... \nTeraz wszystko pamiętam."
+    },
+    {
+      "track_offset": 4240,
+      "index": 7,
+      "start_frame": 2408,
+      "end_frame": 2481,
+      "en": "Kiryu, no...",
+      "pl": "Kiryu, nie..."
+    },
+    {
+      "track_offset": 4240,
+      "index": 8,
+      "start_frame": 2481,
+      "end_frame": 2526,
+      "en": "Musashi-chan!",
+      "pl": "Musashi-chan!"
+    },
+    {
+      "track_offset": 4240,
+      "index": 9,
+      "start_frame": 2647,
+      "end_frame": 2711,
+      "en": "E-Excuse me...",
+      "pl": "P-Przepraszam..."
+    },
+    {
+      "track_offset": 4240,
+      "index": 10,
+      "start_frame": 2766,
+      "end_frame": 2873,
+      "en": "What's your name, young lady?",
+      "pl": "Jak masz na imię, młoda damo?"
+    },
+    {
+      "track_offset": 4240,
+      "index": 11,
+      "start_frame": 2881,
+      "end_frame": 2925,
+      "en": "Eh...?",
+      "pl": "E-Co?"
+    }
+  ]
+}

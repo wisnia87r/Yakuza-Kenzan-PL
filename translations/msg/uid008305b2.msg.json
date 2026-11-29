@@ -1,0 +1,166 @@
+{
+  "file": "uid008305b2.msg",
+  "speakers_hint": [
+    "Shady Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 22,
+  "word_count": 202,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Whoa! Y-You...\nL-Long time no see...",
+      "pl": "Och! Ty... \nDawno nie widziałem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I haven't heard a word from you...\nWhat happened?",
+      "pl": "Nie słyszałem o tobie od dawna...\nCo się stało?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Well, um... Truth is...",
+      "pl": "No więc... Powiem szczerze..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Everything went smoothly at first, we gathered up the soy sauce\nand prepared to set sail. But then...",
+      "pl": "Początkowo wszystko szło gładko, zgromadziliśmy sos sojowy\ni przygotowaliśmy się do wypłynięcia. Ale potem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I told them, \"We can't miss our moment, let's ship this now!\"\nWe pushed ahead despite the bad weather, and it totally backfired...",
+      "pl": "Powiedziałem im: „Nie możemy przegapić okazji, wyślijmy to\nteraz!” Ruszyliśmy naprzód mimo złej pogody i to był\nbłąd..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "We ran into some rough weather at sea...\nThe whole shipment went under.",
+      "pl": "Natrafiliśmy na sztorm na morzu...\nCała partia poszła na dno."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What...!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "W-Wait, hear me out!\nI managed to recover some of the funds...",
+      "pl": "P-Poczekaj, wysłuchaj mnie!\nUdało mi się odzyskać część funduszy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I hate to say this, but even though I couldn't get all your money\nback, I can still repay you half of your initial investment.",
+      "pl": "Niechętnie to mówię, ale choć nie udało mi się odzyskać\nwszystkich twoich pieniędzy, mogę zwrócić ci połowę twojej\npoczątkowej inwestycji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "But wait! Why don't you let me use your money one more time?\nThis time... This time I'll make it work! Please!",
+      "pl": "Ale poczekaj! Może pozwolę ci jeszcze raz zainwestować?\nTym razem... Tym razem mi się uda! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...I don't trust you. Hand over the money.",
+      "pl": "...Nie ci ufam. Oddaj pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Ugh... I see. What a shame.\nHere's your money. Take it.",
+      "pl": "Ugh... Rozumiem. Szkoda.\nOto twoje pieniądze. Weź."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>50文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>50文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got <Color:255,255,200,255>500文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>500文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got <Color:255,255,200,255>2500文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2500文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Well, I'll be off then. Take care now.",
+      "pl": "No cóż, ruszam w drogę. Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 EXP."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "...All right, I'll give you another chance.",
+      "pl": "...Dobrze, dam ci jeszcze jedną szansę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Really!? All right, I promise I'll make ya proud!\nYou won't be disappointed!",
+      "pl": "Naprawdę!? Świetnie, obiecuję, że cię nie zawiodę!\nNie zawiodę cię!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Trust Him",
+      "pl": "Zaufaj Mu"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Get Your Money Back",
+      "pl": "Zażądaj zwrotu pieniędzy"
+    }
+  ]
+}

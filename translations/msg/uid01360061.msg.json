@@ -1,0 +1,36 @@
+{
+  "file": "uid01360061.msg",
+  "speakers_hint": [],
+  "line_count": 4,
+  "word_count": 16,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You got a letter.",
+      "pl": "Otrzymałeś list."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You got a letter.",
+      "pl": "Otrzymałeś list."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got a letter.",
+      "pl": "Otrzymałeś list."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "You got a letter.",
+      "pl": "Otrzymałeś list."
+    }
+  ]
+}

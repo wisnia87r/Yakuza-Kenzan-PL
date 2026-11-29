@@ -1,0 +1,33 @@
+{
+  "file": "uid017c0086.msg",
+  "speakers_hint": [
+    "Tutorial Complete",
+    "Dual Sword 2: Combo Attacks",
+    "Dual Sword 1: Defense"
+  ],
+  "line_count": 3,
+  "word_count": 111,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "This concludes the dual sword tutorial.\nUse the dual sword style to defeat the remaining enemies.",
+      "pl": "To koniec samouczka dotyczącego walki dwoma mieczami.\nUżyj stylu walki dwoma mieczami, by pokonać pozostałych\nwrogów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The basics of using two swords are the same as a single sword.\nHowever, the dual sword style allows you to change the direction\nof your attacks more easily than the single sword style.\n\nThis style is effective when surrounded by multiple enemies,\nso be sure to switch styles depending on the battle situation.",
+      "pl": "Podstawy posługiwania się dwoma mieczami są takie same jak\njednym mieczem.\nJednak styl walki dwoma mieczami pozwala łatwiej zmieniać\nkierunek ataków niż w przypadku pojedynczego miecza.\n\nTen styl jest skuteczny, gdy jesteś otoczony przez wielu\nwrogów,\nwięc pamiętaj, by zmieniać styl w zależności od sytuacji\nna polu bitwy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "While using dual swords, you can guard against attacks coming\nfrom all directions.\nThis is useful for when you're surrounded by enemies.\n\nHowever, bullets and some powerful attacks can't be blocked,\nso you will need to evade them with <Sign:3> .",
+      "pl": "Podczas walki dwoma mieczami możesz blokować ataki\ndochodzące ze wszystkich stron.\nJest to przydatne, gdy jesteś otoczony przez wrogów.\n\nJednak kule i niektóre potężne ataki nie dają się\nzablokować,\nwięc będziesz musiał ich unikać za pomocą <Sign:3> ."
+    }
+  ]
+}

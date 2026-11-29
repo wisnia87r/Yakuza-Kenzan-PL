@@ -1,0 +1,38 @@
+{
+  "file": "uid017c04bb.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Shibusawa isn't here...\n I can't come here anymore...)",
+      "pl": "(Shibusawy tutaj nie ma...\nNie mogę tu już więcej przychodzić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(...The dojo's closed.\n Did something happen?\n I'll come back later and check again...)",
+      "pl": "(...Dojo zamknięte.\nCoś się stało?\nWracam później, sprawdzę jeszcze raz...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(I guess this dojo's only open during the day...)",
+      "pl": "(Wygląda na to, że to dojo jest otwarte tylko za\ndnia...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(This looks like a dojo, but it seems to be closed at the moment.)",
+      "pl": "(Wygląda to jak dojo, ale na razie jest zamknięte.)"
+    }
+  ]
+}

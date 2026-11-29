@@ -1,0 +1,46 @@
+{
+  "file": "uid017c0410.msg",
+  "speakers_hint": [
+    "Baiken's Underling",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 45,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Y-You...\nYou're the guy who came to the cave, aren't ya!?",
+      "pl": "T-Ty...\nTo ty byłeś w jaskini, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...You must be one of Shishido's men.\nWhere is he now?",
+      "pl": "...Musisz być jednym z ludzi Shishido.\nGdzie on teraz jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Inside the main temple!\nBut, we can't let ya near the boss.",
+      "pl": "...W głównej świątyni!\nAle nie możemy cię dopuścić do bossa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Boss' orders!\nWe're not letting ya through!\n...Prepare to die!!",
+      "pl": "Rozkaz bossa!\nNie puścimy cię dalej!\n...Przygotuj się na śmierć!!"
+    }
+  ]
+}

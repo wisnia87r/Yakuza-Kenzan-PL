@@ -1,0 +1,24 @@
+{
+  "file": "uid01b00128.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(This must be the place of the guy who won't pay his debts...)",
+      "pl": "(To chyba miejsce tego, co nie chce spłacić długów...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Well, I got this, but I have no idea what it's worth...\n Maybe Koetsu can appraise it for me.)",
+      "pl": "(Mam to, ale nie mam pojęcia, ile to może być warte...\nMoże Koetsu to wyceni dla mnie.)"
+    }
+  ]
+}

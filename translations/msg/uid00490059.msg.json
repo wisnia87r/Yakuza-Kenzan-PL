@@ -1,0 +1,216 @@
+{
+  "file": "uid00490059.msg",
+  "speakers_hint": [
+    "Candyman",
+    "Boy",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 29,
+  "word_count": 291,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ha, we made the sale.\nThat worked out nicely.",
+      "pl": "Ha, udało się, sprzedaliśmy.\nPoszło całkiem nieźle."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "We did it, Dad!\nOkay... here's your gold candy back.\nNow gimme some money.",
+      "pl": "Udało się, tato!\nDobrze... oto twoje złote cukierki.\nTeraz daj mi trochę pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Let's see... Would a piece of candy do?",
+      "pl": "Hmm... Może wystarczy cukier?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "No way, I don't want candy!\nThat stuff's for babies!",
+      "pl": "Nie ma mowy, nie chcę cukierków!\nTo dla dzieci!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Ha ha ha.\nLet's bring in a little more before we call it quits for today.",
+      "pl": "Ha ha ha.\nSpróbujmy jeszcze trochę zarobić, zanim skończymy na dziś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Okay then... Let's do our best, Dad.",
+      "pl": "Dobrze, tato... Postaramy się jak najlepiej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(He's calling him \"Dad\"?\n Didn't that boy say his father was dead?)",
+      "pl": "(Mówi do niego \"tato\"?\nCzy ten chłopiec nie twierdził, że jego ojciec nie\nżyje?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I give up, I give up!! *pant* *pant*\nYou can have today's profits.\nP-Please just forgive me...",
+      "pl": "Daję za wygraną, daję za wygraną!! *sap* *sap*\nMożesz mieć dzisiejsze zyski.\nB-Błagam, daruj mi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I-I spent too much time in the yukaku, and now I'm deep in debt.",
+      "pl": "Z-Za dużo czasu spędziłem w yukaku i jestem po uszy\nw długach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "My wife left us, and I have to make a living to support my son.",
+      "pl": "Moja żona nas opuściła i muszę zarabiać na utrzymanie\nsyna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I-I'm sorry...\nPlease forgive my dad and me.",
+      "pl": "P-Przepraszam...\nBłagam, daruj mnie i mojemu ojcu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Try to do business a little more honestly from now on.",
+      "pl": "Spróbuj od teraz prowadzić interesy trochę uczciwiej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "U-Understood... My apologies...",
+      "pl": "R-Rozumiem... Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hello... Oh!",
+      "pl": "Dzień dobry... O!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Ah!",
+      "pl": "Ach!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Hey, is this boy your son?",
+      "pl": "Hej, czy to twój syn?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "W-Why would ya think that...?\nI don't know him at all.\nW-We're complete strangers.",
+      "pl": "C-Co cię to obchodzi...?\nJa go w ogóle nie znam.\nJ-Jesteśmy zupełnie obcymi ludźmi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "We only just met... I've never seen him before in my life.\nR-Right? Isn't that right, boy?",
+      "pl": "Poznaliśmy się dopiero co... Nigdy wcześniej go nie\nwidziałem.\nP-Prawda? Zgadzasz się, chłopcze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Mhm. Right, Dad.",
+      "pl": "Mhm. Racja, tato."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "\"Dad\"?",
+      "pl": "\"Tato\"?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Guh! U-Um, he's talkin' nonsense...!!",
+      "pl": "Ugh! O-On bredzi...!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Crap! I'm outta here, Dad!",
+      "pl": "Cholera! Spadaj, tato!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "...\nLooks like you used your kid to trick me.",
+      "pl": "...\nWygląda na to, że wykorzystałeś dziecko, żeby mnie\noszukać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Huh!? Yeah, I tricked ya!! I sure did!\nBut ain't it partly your fault for fallin' for it?",
+      "pl": "Co!? Tak, oszukałem cię!! I to porządnie!\nAle czy to nie twoja wina, że dałeś się nabrać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Besides, weren't ya satisfied for havin' done a \"good deed\"?\nYou'd be happier if you'd just kept your nose outta where it\ndoesn't belong!",
+      "pl": "Poza tym, czy nie byłeś zadowolony, że zrobiłeś \"dobry\nuczynek\"? Lepiej zajmij się swoimi sprawami i nie wtykaj nosa\nw niepotrzebne!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Eh? What's that?\nYa want your money back?\nBig mistake, takin' me for just some ordinary candyman!",
+      "pl": "E? Co mówisz?\nChcesz zwrotu pieniędzy?\nDuży błąd, że wziąłeś mnie za zwykłego cukiernika!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Candymaking has honed my body and refined my technique!\nI'm gonna pound ya into syrup!\nPrepare yourself!",
+      "pl": "Wytwarzanie słodyczy zahartowało moje ciało i udoskonaliło\ntechnikę! Zrobię z ciebie syrop! Przygotuj się!"
+    }
+  ]
+}

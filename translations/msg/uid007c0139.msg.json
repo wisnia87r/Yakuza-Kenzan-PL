@@ -1,0 +1,25 @@
+{
+  "file": "uid007c0139.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Commoner"
+  ],
+  "line_count": 2,
+  "word_count": 17,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Do you know a man named Koetsu?",
+      "pl": "Czy znasz człowieka o imieniu Koetsu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yes, I know Koetsu-sensei. I believe he lives in Kawaramachi.",
+      "pl": "Tak, znam Koetsu-sensei. O ile pamiętam, mieszka\nw Kawaramachi."
+    }
+  ]
+}

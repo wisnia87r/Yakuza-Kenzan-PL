@@ -1,0 +1,26 @@
+{
+  "file": "uid007c0694.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c06a0"
+  ],
+  "line_count": 2,
+  "word_count": 12,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "It's not safe here.\nGet out, now!",
+      "pl": "Tu niebezpiecznie.\nWynoś się stąd natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Understood! Thank ya very much!",
+      "pl": "Rozumiem! Dziękuję bardzo!"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid0002005e.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Vigorous Man"
+  ],
+  "line_count": 3,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I came across someone who suddenly fell ill.\nDo you know any doctors?",
+      "pl": "Natknąłem się na kogoś, kogo nagle dopadła choroba.\nCzy znasz jakiegoś lekarza?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "My good health's about the only thing I've got goin' for me...\nSo I wouldn't really know...",
+      "pl": "Moje dobre zdrowie to właściwie wszystko, co mam...\nW związku z tym, nie wiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    }
+  ]
+}

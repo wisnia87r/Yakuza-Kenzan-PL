@@ -1,0 +1,319 @@
+{
+  "file": "uid000200f6.msg",
+  "speakers_hint": [
+    "Shopkeeper",
+    "Kiryu"
+  ],
+  "line_count": 44,
+  "word_count": 318,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome.\nWhat can I get ya?",
+      "pl": "Witaj.\nCzym mogę ci pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, co masz do sprzedania."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Items, huh?\nLooking for somethin' in particular?",
+      "pl": "Przedmioty, mówisz?\nSzukasz czegoś konkretnego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Many thanks.\nCome see us again, all right?",
+      "pl": "Dziękuję bardzo.\nZajrzyj do nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, jakie wyposażenie masz do sprzedania."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Here's what we've got in stock.\nPlease keep in mind we only sell equipment one at a time.",
+      "pl": "Oto, co mamy w magazynie.\nPamiętaj, sprzedajemy wyposażenie pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Show me that rare item you've got for sale.",
+      "pl": "Pokaż ten rzadki przedmiot, który masz do sprzedania."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Oh!\nYou've got a good eye, sir!",
+      "pl": "Och!\nMasz dobry gust, panie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Many thanks.\nCome see us again, all right?",
+      "pl": "Dziękuję bardzo.\nZajrzyj do nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Today's your lucky day, sir.\nThat was the last one we had.\nMany thanks!",
+      "pl": "Dzisiaj masz szczęście, panie.\nTo był nasz ostatni egzemplarz.\nDziękuję bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I'm fine for now.",
+      "pl": "Na razie mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, you're the one who bought that <Color:255,255,200,255>Red Hairpiece<Color:Default>.\nWhat can I get ya today?",
+      "pl": "Ach, to ty kupiłeś tę <Color:255,255,200,255>Czerwoną Perukę<Color:Default>.\nCzym mogę ci dzisiaj pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, co masz do sprzedania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Items, huh?\nLooking for somethin' in particular?",
+      "pl": "Przedmioty, co?\nSzukasz czegoś konkretnego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Many thanks.\nCome see us again, all right?",
+      "pl": "Dziękuję bardzo.\nZajrzyj do nas ponownie, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo następnego razu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, jakie wyposażenie masz do sprzedania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Here's what we've got in stock.\nPlease keep in mind we only sell equipment one at a time.",
+      "pl": "Oto, co mamy w ofercie.\nPamiętaj, sprzedajemy sprzęt pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "I'm fine for now.",
+      "pl": "Na razie mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome.\nWhat can I get ya?",
+      "pl": "Witaj.\nCzym mogę pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, jakie masz przedmioty na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Items, huh?\nLooking for somethin' in particular?",
+      "pl": "Przedmioty, co?\nSzukasz czegoś konkretnego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Many thanks.\nCome see us again, all right?",
+      "pl": "Serdecznie dziękuję.\nZajrzyj do nas ponownie, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, jaki sprzęt masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Here's what we've got in stock.\nPlease keep in mind we only sell equipment one at a time.",
+      "pl": "Oto, co mamy w ofercie.\nPamiętaj, sprzedajemy sprzęt pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "I'm fine for now.",
+      "pl": "Na razie wszystko w porządku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę coś kupić."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Chcę kupić wyposażenie."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "I'm here to buy a rare item.",
+      "pl": "Szukam rzadkiego przedmiotu."
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zapomnij."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę coś kupić."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Chcę kupić wyposażenie."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zapomnij."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę coś kupić."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Chcę kupić wyposażenie."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zapomnij."
+    }
+  ]
+}

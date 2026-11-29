@@ -1,0 +1,65 @@
+{
+  "cutscene": "c06_0010",
+  "par_file": "USRDIR/bin/auth/c06_0010/c06_0010.par",
+  "cmn_par": "C06_0010_cmn.par",
+  "line_count": 7,
+  "word_count": 59,
+  "entries": [
+    {
+      "track_offset": 13840,
+      "index": 0,
+      "start_frame": 52,
+      "end_frame": 211,
+      "en": "I see...\nSo Musashi's going to the Yoshioka Dojo...",
+      "pl": "Rozumiem...\nWygląda na to, że Musashi zmierza do dojo Yoshioka..."
+    },
+    {
+      "track_offset": 13840,
+      "index": 1,
+      "start_frame": 218,
+      "end_frame": 342,
+      "en": "Yeah, it looks like he's sent them a challenge.",
+      "pl": "Tak, wygląda, jakby rzucił im wyzwanie."
+    },
+    {
+      "track_offset": 13840,
+      "index": 2,
+      "start_frame": 345,
+      "end_frame": 453,
+      "en": "Hm... Yoshioka...",
+      "pl": "Hm... Yoshioka..."
+    },
+    {
+      "track_offset": 13840,
+      "index": 3,
+      "start_frame": 465,
+      "end_frame": 542,
+      "en": "Well, what are you going to do?",
+      "pl": "No dobrze, co zamierzasz zrobić?"
+    },
+    {
+      "track_offset": 13840,
+      "index": 4,
+      "start_frame": 686,
+      "end_frame": 751,
+      "en": "I'm going to find a way inside the dojo.",
+      "pl": "Znajdę sposób, by dostać się do dojo."
+    },
+    {
+      "track_offset": 13840,
+      "index": 5,
+      "start_frame": 754,
+      "end_frame": 845,
+      "en": "What!? How do you plan on doing that?",
+      "pl": "Co!? Jak to planujesz zrobić?"
+    },
+    {
+      "track_offset": 13840,
+      "index": 6,
+      "start_frame": 912,
+      "end_frame": 1137,
+      "en": "I've no choice but to enroll as a student\nto gather information about the duel.",
+      "pl": "Nie mam innego wyboru, jak zapisać się jako uczeń,\nby zebrać informacje o pojedynku."
+    }
+  ]
+}

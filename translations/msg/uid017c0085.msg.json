@@ -1,0 +1,96 @@
+{
+  "file": "uid017c0085.msg",
+  "speakers_hint": [
+    "Tutorial Complete",
+    "Brawling 9: Evasion",
+    "Brawling 8: Fighting Stance",
+    "Brawling 7: Defense",
+    "Brawling 6: Enemy Items",
+    "Brawling 5: Heat Actions",
+    "Brawling 4: The Heat Gauge",
+    "Brawling 3: Grabbing Objects",
+    "Brawling 2: Grapple Attacks",
+    "Brawling 1: Unarmed Attacks"
+  ],
+  "line_count": 11,
+  "word_count": 388,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "This concludes the brawling tutorial.\nDefeat the remaining enemies.",
+      "pl": "To kończy samouczek walki wręcz.\nPokonaj pozostałych wrogów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Press <Sign:3> once to perform a quickstep.\nPressing <Sign:3> again during a quickstep will perform a roll.\nTilt <Sign:37> and press <Sign:3> to quickstep in that direction.\nThis is effective against attacks that can't be blocked, such as\nweapon attacks.",
+      "pl": "Naciśnij <Sign:3>, aby wykonać szybki krok.\nPonowne naciśnięcie <Sign:3> podczas szybkiego kroku spowoduje\nwykonanie przewrotu.\nPrzechyl <Sign:37> i naciśnij <Sign:3>, aby wykonać szybki krok\nw tamtym kierunku.\nJest to skuteczne przeciwko atakom, których nie da się\nzablokować, takim jak atakom bronią."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hold <Sign:4> to assume a fighting stance.\nTilt <Sign:37> while in this stance to strafe around the\nenemy you've locked onto.\nThis is particularly effective in one-on-one fights.",
+      "pl": "Przytrzymaj <Sign:4>, aby przyjąć pozycję bojową.\nPrzechyl <Sign:37> w tej pozycji, aby okrążać wroga, na którym\nsię skupiłeś.\nJest to szczególnie skuteczne w walkach jeden na\njednego."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hold <Sign:6> to guard yourself against frontal attacks.\nBlocking can reliably defend against unarmed attacks.\nHowever, you can't block against attacks from swords.",
+      "pl": "Przytrzymaj <Sign:6>, aby bronić się przed atakami frontalnymi.\nBlokowanie może skutecznie obronić przed atakami bez broni.\nNie możesz jednak blokować ataków mieczem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Some enemies have money purses or gourds attached to their\nwaists, which can contain various items.\nYou can acquire these items by defeating them during battle.\nBe wary of the fact that you can't pick up anything from the\nfinal enemy defeated in battle.\nIf you want an enemy's belongings, you will need to prioritize\nthem and defeat them before the others.",
+      "pl": "Niektórzy wrogowie mają przy pasie sakiewki z pieniędzmi\nlub dynie, które mogą zawierać różne przedmioty.\nMożesz zdobyć te przedmioty, pokonując ich w walce.\nPamiętaj, że nie możesz niczego podnieść od ostatniego\npokonanego wroga w bitwie.\nJeśli chcesz zdobyć czyjeś rzeczy, musisz ich priorytetowo\npotraktować i pokonać przed innymi."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "This concludes the brawling tutorial.\nDefeat the remaining enemies.",
+      "pl": "To kończy samouczek walki wręcz.\nPokonaj pozostałych wrogów."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "During <Color:109,193,240,255>Heat Mode<Color:Default>, you can use special techniques called\n\"Heat Actions.\" Various conditions, such as holding specific\nweapons, will enable you to use these moves.\nThe <Color:85,195,195,255>極<Color:Default> symbol will appear in the top-right of the screen when\na Heat Action is available.\nWhen it appears, press <Sign:1> to perform a Heat Action.",
+      "pl": "Podczas <Color:109,193,240,255>Trybu Gorączki<Color:Default> możesz używać specjalnych technik\nzwanych\n\"Ciosami Gorączki\". Różne warunki, takie jak trzymanie\nkonkretnej broni, pozwolą ci użyć tych ruchów.\nSymbol <Color:85,195,195,255>極<Color:Default> pojawi się w prawym górnym rogu ekranu, gdy Cios\nGorączki będzie dostępny.\nKiedy się pojawi, naciśnij <Sign:1>, aby wykonać Cios Gorączki."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "The blue gauge at the upper left of the screen is called the <Color:109,193,240,255>Heat Gauge<Color:Default>.\nAttacking enemies will build up <Color:109,193,240,255>Fighting Spirit<Color:Default>.\nOnce it's full, you will enter <Color:109,193,240,255>Heat Mode<Color:Default> and be surrounded by\na blue aura. This mode comes with many advantages.\nAdditionally, you can increase your <Color:109,193,240,255>Fighting Spirit<Color:Default> by taunting\nenemies with <Sign:5> .",
+      "pl": "Niebieski pasek w lewym górnym rogu ekranu to <Color:109,193,240,255>Wskaźnik\nGorączki<Color:Default>.\nAtakowanie wrogów napełni <Color:109,193,240,255>Ducha Bojowego<Color:Default>.\nPo napełnieniu wejdziesz w <Color:109,193,240,255>Tryb Gorączki<Color:Default> i zostaniesz\notoczony niebieską aurą. Ten tryb daje wiele korzyści.\nDodatkowo, możesz zwiększyć swój <Color:109,193,240,255>Ducha Bojowego<Color:Default>,\nprowokując wrogów za pomocą <Sign:5> ."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Objects that have a <Sign:23> symbol over them can be grabbed with <Sign:0>\njust like enemies.\nWhile holding an object, press <Sign:2> or <Sign:1> to use it as a weapon.\nYou can also press <Sign:0> to throw it.\nThe attack method will vary depending on the type of object,\nso be sure to experiment to gain an advantage in fights.",
+      "pl": "Przedmioty oznaczone symbolem <Sign:23> można chwycić za pomocą\n<Sign:0> podobnie jak wrogów.\nPrzytrzymując przedmiot, naciśnij <Sign:2> lub <Sign:1>, aby użyć go\njako broni.\nMożesz również nacisnąć <Sign:0>, aby go rzucić.\nSposób ataku będzie się różnić w zależności od rodzaju\nprzedmiotu, więc eksperymentuj, aby uzyskać przewagę\nw walce."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Press <Sign:0> near an enemy to grab them.\nWhile holding the enemy, press <Sign:2> or <Sign:1> to attack.\nYou can also press <Sign:0> to throw them.",
+      "pl": "Naciśnij <Sign:0> w pobliżu wroga, aby go chwycić.\nPrzytrzymując wroga, naciśnij <Sign:2> lub <Sign:1>, aby zaatakować.\nMożesz również nacisnąć <Sign:0>, aby go rzucić."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Press <Sign:2> to execute basic combo attacks, and press <Sign:1> to\nexecute kick attacks.\nAttacking with <Sign:2> and <Sign:1> is fundamental to brawling.",
+      "pl": "Naciśnij <Sign:2>, aby wykonywać podstawowe serie ciosów,\na <Sign:1>, aby wykonywać ataki kopnięciami.\nAtakowanie za pomocą <Sign:2> i <Sign:1> jest podstawą walki wręcz."
+    }
+  ]
+}

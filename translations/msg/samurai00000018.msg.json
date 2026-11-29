@@ -1,0 +1,38 @@
+{
+  "file": "samurai00000018.msg",
+  "speakers_hint": [
+    "Petty Samurai"
+  ],
+  "line_count": 4,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Uuugh...\nIt was foolish to pick a fight with you...",
+      "pl": "Ugh... \nByło głupotą wdawać się z tobą w bój..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "But you haven't seen the last of me!!",
+      "pl": "Ale jeszcze się odezwę!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "You haven't seen the last of me!!",
+      "pl": "To jeszcze nie koniec!!"
+    }
+  ]
+}

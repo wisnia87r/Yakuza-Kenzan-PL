@@ -1,0 +1,70 @@
+{
+  "file": "uid004900c1.msg",
+  "speakers_hint": [
+    "Arrogant Man",
+    "Employee",
+    "Kiryu",
+    "Kiryu Kazumanosuke?",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 82,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What, are you outta sake or something!?",
+      "pl": "Co, skończyło się sake, czy co?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Umm...... sir?\nWould ya mind paying your bill now, please?",
+      "pl": "Eee... panie?\nCzy mógłby pan teraz zapłacić, proszę?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Hmph. Just put it on my tab.",
+      "pl": "Hmph. Dolicz to do mojego rachunku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I'm very sorry, sir, but our policy is to extend credit only to our\nmost regular customers.",
+      "pl": "Bardzo przepraszam, panie, ale udzielamy kredytu tylko\nstałym bywalcom."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I'm Kiryu Kazumanosuke of Tatsuya.\nDon't tell me you haven't heard of me.",
+      "pl": "Jestem Kiryu Kazumanosuke z Tatsuya.\nNie powiedz mi, że o mnie nie słyszałeś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "(What did I just hear him say......?)",
+      "pl": "(Co on przed chwilą powiedział...?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "You're the famous Dragon of Gion!?\nI-I'm so sorry. I'll put it on your tab right away.",
+      "pl": "To pan jest słynnym Smokiem z Gion!?\nO-przepraszam bardzo. Natychmiast doliczę to do pana\nrachunku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Good! Until next time!",
+      "pl": "Dobrze! Do zobaczenia następnym razem!"
+    }
+  ]
+}

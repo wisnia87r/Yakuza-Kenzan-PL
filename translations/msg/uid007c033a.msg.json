@@ -1,0 +1,2006 @@
+{
+  "file": "uid007c033a.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 285,
+  "word_count": 2048,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, Kiryu. What brings you here?",
+      "pl": "O, Kiryu. Co cię tu sprowadza?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I got this thing as a debt payment, but I can't tell what it's worth.",
+      "pl": "Dostałem to jako spłatę długu, ale nie wiem, ile to warte."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "A scroll, huh? Let's see...",
+      "pl": "Zwój, powiadasz? Popatrzmy…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "It's some kind of weird painting.\nLooks like a kid drew it.",
+      "pl": "To jakiś dziwny obrazek.\nWygląda, jakby narysowało go dziecko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "But... it's got character.\nIt even might be worth something someday.",
+      "pl": "Ale… ma w sobie coś interesującego.\nMoże kiedyś będzie wart coś więcej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Huh?",
+      "pl": "Hę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I'll take it off your hands.",
+      "pl": "Wezmę to od ciebie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Daję ci <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "What about this vase?",
+      "pl": "A co z tą wazą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Let's see...",
+      "pl": "Popatrzmy…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "This vase? Hm...",
+      "pl": "Ta waza? Hm…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "What is it?",
+      "pl": "Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "This is from China!\nGanjin the monk must've brought it over when he came to Japan!",
+      "pl": "To pochodzi z Chin!\nMnich Ganjin musiał ją przywieźć, kiedy przybył do\nJaponii!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "What did you say!?",
+      "pl": "Co pan powiedział?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Monks would sell their souls to get their hands on this treasure.\nHow the hell did you get this!?",
+      "pl": "Mnisi oddaliby duszę, żeby zdobyć ten skarb.\nJak ty to w ogóle masz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "But, it's chipped all over...",
+      "pl": "Ale jest potłuczony…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Yeah, but that doesn't matter.\nConsidering its historical value, it is a priceless treasure.",
+      "pl": "Tak, ale to nie ma znaczenia.\nBiorąc pod uwagę jego wartość historyczną, to bezcenny\nskarb."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "I'm definitely taking this!",
+      "pl": "Zdecydowanie to biorę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "You got <Color:255,255,200,255>10両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>10両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "This plate...? It's...!",
+      "pl": "Ten talerz...? To...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "What's wrong? Is it that amazing?",
+      "pl": "Co się stało? Czy jest aż tak wspaniały?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "No, this is the ugliest plate I've ever seen.\nI'd smash it if it were mine.",
+      "pl": "Nie, to najbrzydszy talerz, jaki kiedykolwiek widziałem.\nRozbiłbym go, gdyby był mój."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Seriously...?",
+      "pl": "Naprawdę...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Well, people grow attached to the weirdest things after using\nthem for a while. Wouldn't be strange if someone actually\nliked this piece of junk...",
+      "pl": "Cóż, ludzie przywiązują się do najdziwniejszych rzeczy po\njakimś czasie.\nNie byłoby nic dziwnego, gdyby ktoś polubił ten szrot..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "But I'll do you a favor and dispose of it properly.",
+      "pl": "Ale zrobię ci przysługę i się go pozbędę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Koetsu disposed of the <Color:255,255,200,255>Baking Dish<Color:Default>.",
+      "pl": "Koetsu pozbył się <Color:255,255,200,255>Naczynia do pieczenia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "This tachi? Hm...",
+      "pl": "Ten tachi? Hmm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "It's a damn replica.\nThe blade isn't even sharp.",
+      "pl": "To przeklęta kopia.\nOstrze nawet nie jest ostre."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "Oh come on, Kiryu.\nHow did you not know that?\nThis sword's not worthy of being used by anyone.",
+      "pl": "No proszę, Kiryu.\nJak mogłeś tego nie wiedzieć?\nTen miecz nie nadaje się do niczego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "But fine, I'll buy it.",
+      "pl": "Ale dobrze, kupię go."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "You got <Color:255,255,200,255>500文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>500文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You got the <Color:255,255,200,255>Juzumaru<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Juzumaru<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You got the <Color:255,255,200,255>Mikazuki Munechika<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Mikazuki Munechika<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "You got the <Color:255,255,200,255>Onimaru Kunitsuna<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Onimaru Kunitsuna<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "You got the <Color:255,255,200,255>Dojigiri Yasutsuna<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Dojigiri Yasutsuna<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You got the <Color:255,255,200,255>Odenta<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Odenta<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "You got the <Color:255,255,200,255>Muramasa<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Muramasę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "You got the <Color:255,255,200,255>Masamune<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Masamune<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Luksusową Pigułę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "You got a <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Specjalną Pigułę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "You got <Color:255,255,200,255>Lapis Lazuli<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Lapis Lazuli<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "You got <Color:255,255,200,255>Steel<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Stal<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "You got <Color:255,255,200,255>Fine Steel<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Wysokogatunkową Stal<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "You got <Color:255,255,200,255>Quartz<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Kwarcy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "You got <Color:255,255,200,255>Copper Ore<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Rudę Miedzi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "That's too bad.\nFeel free to try again.",
+      "pl": "Szkoda.\nSpróbuj ponownie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Not bad, Kiryu.\nHere's your prize. Take it.",
+      "pl": "Nieźle, Kiryu.\nOto twoja nagroda. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "You got <Color:255,255,200,255>Single Sword Tome - Slash Combo Extension<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Jednoręcznego Miecza – Rozszerzenie\nKombinacji Cięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "You learned <Color:220,255,255,255>Single Sword - Slash Combo Extension<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Jednoręczny Miecz – Rozszerzenie\nKombinacji Cięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "The number of consecutive <Sign:2> attacks you can perform has increased.",
+      "pl": "Zwiększono liczbę kolejnych ataków <Sign:2>, które możesz\nwykonać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "You got <Color:255,255,200,255>Dual Sword Tome - Slash Combo Extension<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Dwuręcznego Miecza – Rozszerzenie\nKombinacji Cięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 50,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "You learned <Color:220,255,255,255>Dual Sword - Slash Combo Extension<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Dwuręczny Miecz – Rozszerzenie Kombinacji\nCięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 53,
+      "en": "The number of consecutive <Sign:2> attacks you can perform\nwith two swords has increased.",
+      "pl": "Zwiększono liczbę kolejnych ataków <Sign:2>, które możesz\nwykonać dwoma mieczami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 54,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 56,
+      "en": "You got <Color:255,255,200,255>Odachi Tome - Haymaker<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Odachi – Potężny Cios<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 58,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 59,
+      "en": "You learned <Color:220,255,255,255>Odachi - Haymaker<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Odachi – Potężny Cios<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 60,
+      "en": "A spinning slash performed by holding <Sign:1> while wielding a\ngreatsword.",
+      "pl": "Obrót wykonywany podczas przytrzymywania <Sign:1> z użyciem\nwielkiego miecza."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 61,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 63,
+      "en": "You got <Color:255,255,200,255>Kodachi Tome - Running Stab<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Technik: Kodachi - Pchnięcie w biegu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 65,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 66,
+      "en": "You learned <Color:220,255,255,255>Kodachi - Running Stab<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Kodachi - Pchnięcie w biegu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 67,
+      "en": "Press <Sign:1> while running with a shortsword to unleash an\nagile stab attack.",
+      "pl": "Podczas biegu z krótkim mieczem naciśnij <Sign:1>, aby\nwyprowadzić zwinny atak pchnięciem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 68,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 70,
+      "en": "You got <Color:255,255,200,255>Single Sword Tome - Dodge Strike<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Technik: Pojedynczy Miecz - Atak po\nUniku<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 72,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 73,
+      "en": "You learned <Color:220,255,255,255>Single Sword - Dodge Strike<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Pojedynczy Miecz - Atak po Uniku<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 74,
+      "en": "In single sword style, press <Sign:1> after evading\nwith <Sign:3> to perform a quick attack.",
+      "pl": "W stylu pojedynczego miecza, naciśnij <Sign:1> po uniknięciu\nprzyciskiem <Sign:3>, aby wykonać szybki atak."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 75,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 77,
+      "en": "You got <Color:255,255,200,255>Dual Sword Tome - Slash Combo Extension 2<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Technik: Dwa Miecze - Rozszerzenie\nKombinacji Cięć 2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 79,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 80,
+      "en": "You learned <Color:220,255,255,255>Dual Sword - Slash Combo Extension 2<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Dwa Miecze - Rozszerzenie Kombinacji Cięć\n2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 81,
+      "en": "The number of consecutive <Sign:2> attacks you can perform\nwith two swords has increased further.",
+      "pl": "Liczba kolejnych ataków <Sign:2> wykonywanych dwoma mieczami\nzostała zwiększona."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 82,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 84,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 1<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Najwyższego Ducha Walki - Rozdział 1<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 86,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 87,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższego Ducha Walki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 88,
+      "en": "The maximum limit of your Heat Gauge has increased.",
+      "pl": "Maksymalny limit twojego paska Heat został zwiększony."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 89,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 91,
+      "en": "You got <Color:255,255,200,255>Spirit Tome - Iron Body Discipline<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Ducha - Dyscyplinę Żelaznego Ciała<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 93,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 94,
+      "en": "You learned <Color:220,255,255,255>Iron Body Discipline<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Dyscypliny Żelaznego Ciała<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 95,
+      "en": "This secret technique makes you harder to knock down in\nHeat Mode.",
+      "pl": "Ta tajna technika sprawia, że trudniej cię powalić\nw trybie Rozgrzewki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 96,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że może ci się to przydać.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 98,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 2<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Najwyższą Księgę Ducha - Rozdział 2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 100,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 101,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 2<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższego Ducha Walki 2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 102,
+      "en": "The maximum limit of your Heat Gauge has increased.",
+      "pl": "Maksymalny limit twojego paska Heat został zwiększony."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 103,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że może ci się to przydać.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 105,
+      "en": "You got <Color:255,255,200,255>Spirit Tome - True Iron Body Discipline<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Ducha - Prawdziwą Dyscyplinę Żelaznego\nCiała<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 107,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 108,
+      "en": "You learned <Color:220,255,255,255>True Iron Body Discipline<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Prawdziwej Dyscypliny Żelaznego Ciała<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 109,
+      "en": "This secret technique makes you even harder to knock down in\nHeat Mode.",
+      "pl": "Ta tajna technika sprawia, że jeszcze trudniej cię powalić\nw trybie\nRozgrzewki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 110,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że może ci się to przydać.\nPrzejrzyj to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 112,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 3<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Najwyższą Księgę Ducha - Rozdział 3<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 114,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest......!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 115,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 3<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższego Ducha Walki 3<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 116,
+      "en": "The maximum limit of your Heat Gauge has increased.",
+      "pl": "Maksymalny limit twojego wskaźnika Rozgrzewki został\nzwiększony."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 117,
+      "en": "Not bad, Kiryu.\nThis might be of use to you. Take it.",
+      "pl": "Nieźle, Kiryu.\nMoże ci się to przydać. Weź to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 118,
+      "en": "You got the <Color:255,255,200,255>Masamune Tanto<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tanto Masamune<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 120,
+      "en": "This shortsword was made by the legendary swordsmith\n\"Goro Nyudo Masamune.\" It strongly resembles a kitchen knife,\nhence the name.",
+      "pl": "Ten krótki miecz został wykuty przez legendarnego rzemieślnika\n\"Goro Nyudo Masamune\". Bardzo przypomina nóż kuchenny, stąd\njego nazwa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 121,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 123,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opatrunek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 125,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 127,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 129,
+      "en": "You got a <Color:255,255,200,255>Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 131,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 133,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opatrunek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 135,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 137,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 139,
+      "en": "You got a <Color:255,255,200,255>Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 141,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 143,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opatrunek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 145,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 147,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 149,
+      "en": "You got a <Color:255,255,200,255>Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 151,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 153,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opatrunek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 155,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Namiętności<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 157,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 159,
+      "en": "You got a <Color:255,255,200,255>Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 161,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 163,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 165,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Owijkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 167,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 169,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Luksusową Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 171,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 173,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 175,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Owijkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 177,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 179,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Luksusową Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 181,
+      "en": "You got <Color:255,255,200,255>Chain Shinguards<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Łańcuchowe Nagolenniki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 183,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 185,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Owijkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 187,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Luksusową Pigułkę Namiętności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 189,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Luksusową Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 191,
+      "en": "You got <Color:255,255,200,255>Chain Shinguards<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Łańcuchowe Nagolenniki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 193,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 195,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś/aś <Color:255,255,200,255>Owijkę<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 197,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Pożądania<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 199,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 201,
+      "en": "You got <Color:255,255,200,255>Chain Shinguards<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Łańcuchowe Nagolenniki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 203,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 205,
+      "en": "You got a <Color:255,255,200,255>Binding<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Owiję<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 207,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Pożądania<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 209,
+      "en": "You got a <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Specjalną Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 211,
+      "en": "You got a <Color:255,255,200,255>Brittle Katana<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kruchą Katanę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 213,
+      "en": "You got an <Color:255,255,200,255>Inari Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Inari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 215,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 217,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Pożądania<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 219,
+      "en": "You got a <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Specjalną Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 221,
+      "en": "You got a <Color:255,255,200,255>Nameless Katana<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bezimienną Katanę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 223,
+      "en": "You got <Color:255,255,200,255>Chain Shinguards<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Łańcuchowe Nagolenniki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 225,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 227,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Pożądania<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 229,
+      "en": "You got a <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Specjalną Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 231,
+      "en": "You got a <Color:255,255,200,255>Resurrection Magatama<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Magatamę Zmartwychwstania<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 233,
+      "en": "You got <Color:255,255,200,255>Chain Shinguards<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Łańcuchowe Nagolenniki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 235,
+      "en": "You got a <Color:255,255,200,255>Yasaka Shrine Talisman<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Świątyni Yasaka<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 237,
+      "en": "You got a <Color:255,255,200,255>Deluxe Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusową Pigułkę Pasji<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 239,
+      "en": "You got a <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Specjalną Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 241,
+      "en": "That's too bad.\nFeel free to try again.",
+      "pl": "Szkoda.\nŚmiało, spróbuj jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hey, Kiryu.\nRemember that scarecrow formation you cleared the last time?\nWell, I've created a new one.",
+      "pl": "Hej, Kiryu. Pamiętasz formację strachów, którą ostatnim razem\npokonałeś? No więc, stworzyłem nową."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "But be warned, this isn't going to be a walk in the park.\nYou should check it out.",
+      "pl": "Ale ostrzegam, to nie będzie łatwe.\nPowinieneś to sprawdzić."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hey, Kiryu.\nRemember that scarecrow formation you cleared the last time?\nWell, I've created a new one.",
+      "pl": "Hej, Kiryu. Pamiętasz formację strachów, którą ostatnim razem\npokonałeś? No więc, stworzyłem nową."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "But be warned, this isn't going to be a walk in the park.\nYou should check it out.",
+      "pl": "Ale ostrzegam, to nie będzie łatwe.\nPowinieneś to sprawdzić."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "What kind of training would you want to do?",
+      "pl": "Jaki trening chcesz odbyć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Jiraiya training, huh?\nAll right, which level do you want to try?",
+      "pl": "Trening Jiraiyi, co?\nDobrze, który poziom chcesz wypróbować?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "All right, follow me.",
+      "pl": "Dobrze, chodź za mną."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "I see. Well, do come by again.",
+      "pl": "Rozumiem. Cóż, wpadaj ponownie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "Scarecrow training, huh?",
+      "pl": "Trening formacji strachów, hmm?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "Which level do you want to try?",
+      "pl": "Który poziom chcesz wypróbować?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Which level do you want to try?",
+      "pl": "Który poziom chcesz wypróbować?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "Which level do you want to try?",
+      "pl": "Który poziom chcesz wypróbować?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 21,
+      "en": "This formation is designed for single swords.\nAn ideal starting point for beginners.",
+      "pl": "Ta formacja została zaprojektowana dla pojedynczego\nmiecza.\nIdealny punkt startowy dla początkujących."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 22,
+      "en": "This formation is designed for dual swords.\nPerfect for honing your dual sword skills.",
+      "pl": "Ta formacja została zaprojektowana dla dwóch mieczy.\nDoskonała do szlifowania umiejętności władania dwoma\nmieczami."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 23,
+      "en": "This formation is designed for great swords.\nPerfect for honing the skills necessary to wield great swords\neffectively.",
+      "pl": "Ta formacja została zaprojektowana dla mieczy wielkich.\nDoskonała do szlifowania umiejętności niezbędnych do\nefektywnego władania mieczami wielkimi."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 24,
+      "en": "This formation is designed for short swords.\nPerfect for practicing your quick attacks with short swords.",
+      "pl": "Ta formacja została zaprojektowana dla mieczy krótkich.\nDoskonała do ćwiczenia szybkich ataków mieczami krótkimi."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 25,
+      "en": "This formation is designed for single swords.\nIt's sure to take your sword skills to a higher level than before.",
+      "pl": "Ta formacja została zaprojektowana dla pojedynczego miecza.\nZ pewnością podniesie twoje umiejętności szermierskie na\nwyższy poziom."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 26,
+      "en": "This formation is designed for dual swords.\nTo conquer this formation, you'll need to show even finer\nswordsmanship than before.",
+      "pl": "Ta formacja została zaprojektowana do walki dwoma mieczami.\nBy pokonać tę formację, będziesz potrzebował jeszcze\ndoskonalszej techniki szermierskiej niż dotąd."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 27,
+      "en": "This formation is designed for great swords.\nIn this chamber, good defense is crucial, recklessly attacking\nwon't get you far.",
+      "pl": "Ta formacja została zaprojektowana dla mieczy dwuręcznych.\nW tej komnacie kluczowa jest dobra obrona, bezmyślny atak\nnie zaprowadzi cię daleko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 28,
+      "en": "This formation is designed for short swords.\nThose who haven't understood the true nature of the short sword\nwill struggle to complete this chamber.",
+      "pl": "Ta formacja została zaprojektowana dla krótkich mieczy.\nCi, którzy nie pojmą prawdziwej istoty krótkiego miecza,\nbędą mieli trudności z ukończeniem tej komnaty."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 29,
+      "en": "This formation is designed for single swords.\nNot many people can conquer this challenge.\nIt may prove difficult even for someone like you.",
+      "pl": "Ta formacja została zaprojektowana do walki jednym mieczem.\nNiewielu ludzi jest w stanie pokonać to wyzwanie. Nawet dla\nkogoś takiego jak ty może się okazać trudne."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 30,
+      "en": "This formation is designed for dual swords.\nThis is the finest training around for dual sword practitioners.\nIt'll require the most exquisite sword skills yet.",
+      "pl": "Ta formacja została zaprojektowana do walki dwoma mieczami. To\nnajlepszy trening dla praktykujących szermierkę dwoma mieczami.\nWymagać będzie najwspanialszych umiejętności władania ostrzem."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 31,
+      "en": "This formation is designed for great swords.\nIf you want to master the great sword, look no further than this.",
+      "pl": "Ta formacja została zaprojektowana dla mieczy dwuręcznych.\nJeśli chcesz opanować miecz dwuręczny, nie szukaj dalej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 32,
+      "en": "This formation is designed for short swords.\nThis is the finest course I've ever produced.\nDo you think you can handle it?",
+      "pl": "Ta formacja została zaprojektowana dla krótkich mieczy.\nTo najlepszy kurs, jaki kiedykolwiek stworzyłem.\nMyślisz, że sobie z nim poradzisz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 33,
+      "en": "Hm? Do you want to leave?",
+      "pl": "Hm? Chcesz wyjść?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 34,
+      "en": "Do you want to see the first set of levels?",
+      "pl": "Czy chcesz zobaczyć pierwszy zestaw poziomów?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 35,
+      "en": "Do you want to see the second set of levels?",
+      "pl": "Czy chcesz zobaczyć drugi zestaw poziomów?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 36,
+      "en": "Do you want to see the final set of levels?",
+      "pl": "Czy chcesz zobaczyć ostatni zestaw poziomów?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 49,
+      "en": "All right, follow me.",
+      "pl": "Dobrze, chodź za mną."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 51,
+      "en": "I see. Well, do come by again.",
+      "pl": "Rozumiem. Cóż, śmiało wracaj."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 52,
+      "en": "Leaving already?",
+      "pl": "Już wychodzisz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 53,
+      "en": "I see. Well, do come by again.",
+      "pl": "Rozumiem. Cóż, śmiało wracaj."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 55,
+      "en": "I see. If you ever want to try it, let me know.",
+      "pl": "Rozumiem. Jeśli kiedykolwiek będziesz chciał spróbować,\ndaj znać."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Hmm. You've still got a ways to go yet.",
+      "pl": "Hmm. Jeszcze ci do mistrzostwa daleko."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Do you want to give it another shot?",
+      "pl": "Czy chcesz spróbować jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "I see. If you ever want to try it, let me know.",
+      "pl": "Rozumiem. Jeśli kiedykolwiek będziesz chciał spróbować,\ndaj znać."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "All right, follow me.",
+      "pl": "Dobrze, chodź za mną."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Leaving already?",
+      "pl": "Już odchodzisz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "I see. Well, do come by again.",
+      "pl": "Rozumiem. Cóż, śmiało wracaj, gdy tylko zechcesz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "Not bad, Kiryu.\nI think you might find this useful.\nGive it a read.",
+      "pl": "Nieźle, Kiryu.\nMyślę, że to ci się przyda.\nPrzejrzyj to uważnie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>Single Sword Tome - Slash Combo Extension<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Jednoręcznego Miecza – Rozszerzenie\nKombinacji Cięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "Hmm......\nThis is......!",
+      "pl": "Hmm......\nTo jest...!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "You learned <Color:220,255,255,255>Single Sword - Slash Combo Extension<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Jednoręczny Miecz – Rozszerzenie\nKombinacji Cięć<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "The number of consecutive <Sign:2> attacks you can perform has increased.",
+      "pl": "Zwiększyła się liczba kolejnych ataków <Sign:2>, które możesz\nwykonywać."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 17,
+      "en": "Come back again whenever you want to do more training.",
+      "pl": "Wpadaj, kiedy tylko zechcesz popracować nad swoimi\numiejętnościami."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "The Yoshioka Dojo is a school of swordsmanship. If you're going\nthere, you'll need to brush up on your sword skills, don't you think?\nWell then...",
+      "pl": "Dojo Yoshioka to szkoła szermierki. Jeśli tam się wybierasz,\nmusisz podszkolić umiejętności władania mieczem, prawda? No\ndobrze..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Scarecrow training would be beneficial.\nWhy not give it a try?",
+      "pl": "Trening na strachach byłby pożyteczny.\nMoże spróbujesz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Do you want to do scarecrow training?",
+      "pl": "Czy chcesz poddać się treningowi na strachach?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "I see. If you ever want to try it, let me know.",
+      "pl": "Rozumiem. Jeśli kiedykolwiek będziesz chciał spróbować,\ndaj znać."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "All right, follow me.",
+      "pl": "Dobrze, chodź za mną."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Leaving already?",
+      "pl": "Już odchodzisz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "I see. Well, do come by again.",
+      "pl": "Rozumiem. Cóż, śmiało wracaj, gdy tylko zechcesz."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "All my training devices are available to you here.\nFeel free to come down and use them anytime you wish.",
+      "pl": "Wszystkie moje urządzenia treningowe są do twojej\ndyspozycji.\nŚmiało korzystaj z nich, kiedy tylko zechcesz."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "I appreciate it.\nSo, what kind of training can I do here?",
+      "pl": "Dziękuję.\nCzego mogę się tutaj nauczyć?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "There's two types of training available here:\nScarecrow formations, and Jiraiya-inspired training chambers.\nIf you do well, I'll give you one of my prized possessions.",
+      "pl": "Dostępne są dwa rodzaje treningu: formacje strachów oraz\nkomnaty inspirowane Jiraiyą. Jeśli dasz radę, podaruję ci\njeden ze swoich najcenniejszych skarbów."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "If you want to do some training, just ask.\nAlso, let me know when you want to go back to ground level.",
+      "pl": "Jeśli chcesz potrenować, po prostu powiedz.\nDaj mi też znać, kiedy będziesz chciał wrócić na parter."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Scarecrow Training",
+      "pl": "Trening z Przerażaczem"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Jiraiya Training",
+      "pl": "Trening z Jiraiyą"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Return To Ground Level",
+      "pl": "Powrót na Poziom Gruntu"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "First Chamber",
+      "pl": "Pierwsza Komnata"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Earth Chamber",
+      "pl": "Komnata Ziemi"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Water Chamber",
+      "pl": "Komnata Wody"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Fire Chamber",
+      "pl": "Komnata Ognia"
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Wind Chamber",
+      "pl": "Komnata Wiatru"
+    },
+    {
+      "g": 2,
+      "s": 5,
+      "m": 0,
+      "en": "Heavenly Chamber",
+      "pl": "Komnata Niebios"
+    },
+    {
+      "g": 2,
+      "s": 6,
+      "m": 0,
+      "en": "Ultimate Chamber",
+      "pl": "Ostateczna Komnata"
+    },
+    {
+      "g": 2,
+      "s": 7,
+      "m": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Single Formation",
+      "pl": "Pojedyncza Formacja"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Twin Formation",
+      "pl": "Podwójna Formacja"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Oni Formation",
+      "pl": "Formacja Oni"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Shinobi Formation",
+      "pl": "Formacja Shinobi"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "Show me the second set.",
+      "pl": "Pokaż mi drugi zestaw."
+    },
+    {
+      "g": 3,
+      "s": 5,
+      "m": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Single Strength Formation",
+      "pl": "Formacja Pojedynczej Siły"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Twin Strength Formation",
+      "pl": "Formacja Podwójnej Siły"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Great Strength Formation",
+      "pl": "Wielka Formacja Siły"
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Enduring Strength Formation",
+      "pl": "Formacja Nieustępliwej Siły"
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "Show me the first set.",
+      "pl": "Pokaż mi pierwszy zestaw."
+    },
+    {
+      "g": 4,
+      "s": 5,
+      "m": 0,
+      "en": "Show me the final set.",
+      "pl": "Pokaż mi ostatni zestaw."
+    },
+    {
+      "g": 4,
+      "s": 6,
+      "m": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Enlightenment Formation",
+      "pl": "Formacja Oświecenia"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Two Heavens Formation",
+      "pl": "Formacja Dwu Niebios"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "Ultimate Formation",
+      "pl": "Ostateczna Formacja"
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "Purgatory Formation",
+      "pl": "Formacja Czyścica"
+    },
+    {
+      "g": 5,
+      "s": 4,
+      "m": 0,
+      "en": "Show me the first set.",
+      "pl": "Pokaż mi pierwszy zestaw."
+    },
+    {
+      "g": 5,
+      "s": 5,
+      "m": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Stay",
+      "pl": "Zostań"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Odejdź"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Do Scarecrow Training",
+      "pl": "Rozpocznij Trening na Przerażaczu"
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "Return To Ground Level",
+      "pl": "Wróć na Poziom Gruntu"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Stay",
+      "pl": "Zostań"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Odejdź"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Do Scarecrow Training",
+      "pl": "Rozpocznij Trening na Przerażaczu"
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "Return To Ground Level",
+      "pl": "Wróć na Poziom Gruntu"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Do Scarecrow Training",
+      "pl": "Trenuj ze Strachliwymi"
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "Return To Ground Level",
+      "pl": "Wróć na poziom gruntu"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Stay",
+      "pl": "Zostań"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Wyjdź"
+    }
+  ]
+}

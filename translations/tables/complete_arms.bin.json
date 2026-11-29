@@ -1,0 +1,3638 @@
+{
+  "file": "complete_arms.bin",
+  "count": 454,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Swords (Normal)",
+      "pl": "Katany (Zwykłe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Swords (Famous)",
+      "pl": "Katany (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Swords (Enchanted)",
+      "pl": "Katany (Oczarowane)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Swords (Treasured)",
+      "pl": "Katany (Skarby)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Swords (Beautiful)",
+      "pl": "Katany (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 56,
+      "flg": 0,
+      "en": "Swords (Unique)",
+      "pl": "Katany (Unikalne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 57,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 58,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 59,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 60,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 61,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 62,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 63,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 64,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 65,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 66,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 67,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 68,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 69,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 70,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 71,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 72,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 73,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 74,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 75,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 76,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 77,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 78,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 79,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duch)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 80,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 81,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 82,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 83,
+      "flg": 0,
+      "en": "Swords (Spirit)",
+      "pl": "Katany (Duchowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 84,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 85,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 86,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 87,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 88,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 89,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 90,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 91,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 92,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 93,
+      "flg": 0,
+      "en": "Kodachi (Normal)",
+      "pl": "Kodachi (Pospolite)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 94,
+      "flg": 0,
+      "en": "Kodachi (Famous)",
+      "pl": "Kodachi (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 95,
+      "flg": 0,
+      "en": "Kodachi (Famous)",
+      "pl": "Kodachi (Sławetne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 96,
+      "flg": 0,
+      "en": "Kodachi (Famous)",
+      "pl": "Kodachi (Słynne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 97,
+      "flg": 0,
+      "en": "Kodachi (Famous)",
+      "pl": "Kodachi (Słynne)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 98,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 99,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 100,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 101,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 102,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 103,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 104,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 105,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 106,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 107,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 108,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 109,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 110,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 111,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Wyjątkowe)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 112,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 113,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 114,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 115,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 116,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 117,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 118,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 119,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 120,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 121,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 122,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 123,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 124,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 125,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 126,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 127,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 128,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 129,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 130,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 131,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 132,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 133,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 134,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 135,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 136,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 137,
+      "flg": 0,
+      "en": "Kodachi (Unique)",
+      "pl": "Kodachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 138,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 139,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 140,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 141,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 142,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 143,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 144,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 145,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 146,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 147,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 148,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 149,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 150,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 151,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 152,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 153,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 154,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 155,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 156,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 157,
+      "flg": 0,
+      "en": "Three Ancient Swords",
+      "pl": "Trzy Starożytne Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 158,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 159,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 160,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 161,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 162,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 163,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 164,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 165,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 166,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 167,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 168,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 169,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 170,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 171,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 172,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 173,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 174,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 175,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 176,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 177,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 178,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 179,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 180,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 181,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 182,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 183,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 184,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 185,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 186,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 187,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 188,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 189,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 190,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 191,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 192,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 193,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 194,
+      "flg": 0,
+      "en": "Shichishito",
+      "pl": "Shichishito"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 195,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 196,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 197,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 198,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 199,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 200,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 201,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 202,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 203,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 204,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 205,
+      "flg": 0,
+      "en": "Odachi (Unique)",
+      "pl": "Odachi (Unikatowy)"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 206,
+      "flg": 0,
+      "en": "Cursed Weapons",
+      "pl": "Przeklęta Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 207,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijanki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 208,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 209,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 210,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 211,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 212,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 213,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 214,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 215,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 216,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 217,
+      "flg": 0,
+      "en": "Cursed Weapons",
+      "pl": "Przeklęta Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 218,
+      "flg": 0,
+      "en": "Clubs",
+      "pl": "Kijasy"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 219,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 220,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 221,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 222,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 223,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 224,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 225,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 226,
+      "flg": 0,
+      "en": "Special Weapons",
+      "pl": "Specjalna Broń"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Sakushu Katana",
+      "pl": "Katana Sakushu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Sakushu Katana +1",
+      "pl": "Katana Sakushu +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Sakushu Katana +2",
+      "pl": "Katana Sakushu +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Sakushu Katana EX",
+      "pl": "Sakushu Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Nameless Katana",
+      "pl": "Bezimienna Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Nameless Katana +1",
+      "pl": "Bezimienna Katana +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Nameless Katana EX",
+      "pl": "Bezimienna Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Brittle Katana",
+      "pl": "Krucha Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Brittle Katana EX",
+      "pl": "Krucha Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Red Oak Bokuto",
+      "pl": "Bokuto z Czerwonego Dębu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Dark Purple Bokuto",
+      "pl": "Bokuto w Ciemnofioletowym Odcieniu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Juzumaru",
+      "pl": "Juzumaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Mikazuki Munechika",
+      "pl": "Mikazuki Munechika"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Onimaru Kunitsuna",
+      "pl": "Onimaru Kunitsuna"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Dojigiri Yasutsuna",
+      "pl": "Dojigiri Yasutsuna"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Odenta",
+      "pl": "Odenta"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Masamune",
+      "pl": "Masamune"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Muramasa",
+      "pl": "Muramasa"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Kuji Kanesada",
+      "pl": "Kuji Kanesada"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Bullet-Cutter Kanemitsu",
+      "pl": "Kanemitsu Przecinający Kule"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Peerless Tachi",
+      "pl": "Niezrównany Tachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Beckoning Sword",
+      "pl": "Wzywający Miecz"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Drunken Blade",
+      "pl": "Pijackie Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Greedy Katana",
+      "pl": "Chciwe Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Bassarimaru",
+      "pl": "Bassarimaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Mortal Blade",
+      "pl": "Śmiertelne Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Blood Storm",
+      "pl": "Burza Krwi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Nue Slayer",
+      "pl": "Pogromca Nue"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Treasured Katana",
+      "pl": "Skarbna Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Treasured Katana +1",
+      "pl": "Skarbna Katana +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Treasured Katana EX",
+      "pl": "Skarbna Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Fine Treasured Katana",
+      "pl": "Wyśmienita Skarbna Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Fine Treasured Katana +1",
+      "pl": "Wyśmienita Cenna Katana +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Fine Treasured Katana +2",
+      "pl": "Wyśmienita Cenna Katana +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Fine Treasured Katana EX",
+      "pl": "Wyśmienita Cenna Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Excellent Treasured Katana",
+      "pl": "Doskonała Cenna Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Excellent Treasured Katana +1",
+      "pl": "Doskonała Cenna Katana +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Excellent Treasured Katana +2",
+      "pl": "Doskonała Cenna Katana +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Excellent Treasured Katana +3",
+      "pl": "Doskonała Cenna Katana +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Excellent Treasured Katana EX",
+      "pl": "Doskonała Cenna Katana EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Nature Blade",
+      "pl": "Ostrze Natury"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Ornate Blade",
+      "pl": "Bogato Zdobione Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Ornate Blade +1",
+      "pl": "Bogato Zdobione Ostrze +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Ornate Blade EX",
+      "pl": "Bogato Zdobione Ostrze EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Shadow Blade",
+      "pl": "Cieniste Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Shadow Blade +1",
+      "pl": "Cieniste Ostrze +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Shadow Blade EX",
+      "pl": "Cień Ostrza EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Sakura Storm",
+      "pl": "Sakura Burza"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Sakura Storm +1",
+      "pl": "Sakura Burza +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Sakura Storm EX",
+      "pl": "Sakura Burza EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Bat",
+      "pl": "Kij"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Red Bat",
+      "pl": "Czerwony Kij"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Sturdy Bat",
+      "pl": "Wytrzymały Kij"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Tessaimaru",
+      "pl": "Tessaimaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Kosaimaru",
+      "pl": "Kosaimaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Hakuginmaru",
+      "pl": "Hakuginmaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 56,
+      "flg": 0,
+      "en": "Kongomaru",
+      "pl": "Kongomaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 57,
+      "flg": 0,
+      "en": "Vitreous Tachi",
+      "pl": "Szklany Tachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 58,
+      "flg": 0,
+      "en": "Vitreous Tachi +1",
+      "pl": "Szklany Tachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 59,
+      "flg": 0,
+      "en": "Vitreous Tachi +2",
+      "pl": "Szklany Tachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 60,
+      "flg": 0,
+      "en": "Vitreous Tachi +3",
+      "pl": "Szklany Tachi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 61,
+      "flg": 0,
+      "en": "Vitreous Tachi EX",
+      "pl": "Szklany Tachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 62,
+      "flg": 0,
+      "en": "Suijin Tachi",
+      "pl": "Suijin Tachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 63,
+      "flg": 0,
+      "en": "Suijin Tachi EX",
+      "pl": "Suijin Tachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 64,
+      "flg": 0,
+      "en": "White Lion Tachi",
+      "pl": "Biały Lew Tachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 65,
+      "flg": 0,
+      "en": "White Lion Tachi +1",
+      "pl": "Tachi Biały Lew +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 66,
+      "flg": 0,
+      "en": "White Lion Tachi EX",
+      "pl": "Tachi Biały Lew EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 67,
+      "flg": 0,
+      "en": "Silver Tachi",
+      "pl": "Tachi Srebrny"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 68,
+      "flg": 0,
+      "en": "Golden Tachi",
+      "pl": "Tachi Złoty"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 69,
+      "flg": 0,
+      "en": "Brilliant Tachi",
+      "pl": "Tachi Błyszczący"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 70,
+      "flg": 0,
+      "en": "Brilliant Tachi +1",
+      "pl": "Tachi Błyszczący +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 71,
+      "flg": 0,
+      "en": "Brilliant Tachi EX",
+      "pl": "Tachi Błyszczący EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 72,
+      "flg": 0,
+      "en": "Holy Spirit Tachi",
+      "pl": "Tachi Duch Święty"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 73,
+      "flg": 0,
+      "en": "Holy Spirit Tachi +1",
+      "pl": "Tachi Duch Święty +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 74,
+      "flg": 0,
+      "en": "Holy Spirit Tachi +2",
+      "pl": "Tachi Duch Święty +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 75,
+      "flg": 0,
+      "en": "Holy Spirit Tachi +3",
+      "pl": "Tachi Duch Święty +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 76,
+      "flg": 0,
+      "en": "Holy Spirit Tachi EX",
+      "pl": "Tachi Duch Święty EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 77,
+      "flg": 0,
+      "en": "Oni Fang",
+      "pl": "Kieł Ognia"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 78,
+      "flg": 0,
+      "en": "Oni Fang +1",
+      "pl": "Kieł Ognia +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 79,
+      "flg": 0,
+      "en": "Oni Fang +2",
+      "pl": "Kieł Ognia +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 80,
+      "flg": 0,
+      "en": "Oni Fang +3",
+      "pl": "Kieł Ognia +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 81,
+      "flg": 0,
+      "en": "Oni Fang EX",
+      "pl": "Kieł Oni EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 82,
+      "flg": 0,
+      "en": "Twin Dragon Tachi",
+      "pl": "Podwójny Tachi Smoka"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 83,
+      "flg": 0,
+      "en": "Twin Dragon Tachi EX",
+      "pl": "Podwójny Tachi Smoka EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 84,
+      "flg": 0,
+      "en": "Sakushu Kodachi",
+      "pl": "Kodachi Sakushu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 85,
+      "flg": 0,
+      "en": "Sakushu Kodachi +1",
+      "pl": "Kodachi Sakushu +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 86,
+      "flg": 0,
+      "en": "Sakushu Kodachi EX",
+      "pl": "Kodachi Sakushu EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 87,
+      "flg": 0,
+      "en": "Nameless Kodachi",
+      "pl": "Bezimienne Kodachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 88,
+      "flg": 0,
+      "en": "Nameless Kodachi +1",
+      "pl": "Bezimienne Kodachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 89,
+      "flg": 0,
+      "en": "Nameless Kodachi +2",
+      "pl": "Kodachi bezimienne +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 90,
+      "flg": 0,
+      "en": "Nameless Kodachi EX",
+      "pl": "Kodachi bezimienne EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 91,
+      "flg": 0,
+      "en": "Brittle Wakizashi",
+      "pl": "Kruche wakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 92,
+      "flg": 0,
+      "en": "Brittle Wakizashi EX",
+      "pl": "Kruche wakizashi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 93,
+      "flg": 0,
+      "en": "Red Oak Kodachi",
+      "pl": "Kodachi z czerwonego dębu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 94,
+      "flg": 0,
+      "en": "Legendary Shintogo",
+      "pl": "Legendarne Shintogo"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 95,
+      "flg": 0,
+      "en": "Kogarasumaru",
+      "pl": "Kogarasumaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 96,
+      "flg": 0,
+      "en": "Masamune Tanto",
+      "pl": "Tanto Masamune"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 97,
+      "flg": 0,
+      "en": "Peerless Wakizashi",
+      "pl": "Niezrównany Wakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 98,
+      "flg": 0,
+      "en": "Wakizashi",
+      "pl": "Wakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 99,
+      "flg": 0,
+      "en": "Wakizashi +1",
+      "pl": "Wakizashi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 100,
+      "flg": 0,
+      "en": "Wakizashi EX",
+      "pl": "Wakizashi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 101,
+      "flg": 0,
+      "en": "Fine Wakizashi",
+      "pl": "Dobre wakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 102,
+      "flg": 0,
+      "en": "Fine Wakizashi +1",
+      "pl": "Dobre wakizashi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 103,
+      "flg": 0,
+      "en": "Fine Wakizashi EX",
+      "pl": "Wyśmienita Wakizashi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 104,
+      "flg": 0,
+      "en": "Excellent Wakizashi",
+      "pl": "Doskonała Wakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 105,
+      "flg": 0,
+      "en": "Excellent Wakizashi +1",
+      "pl": "Doskonała Wakizashi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 106,
+      "flg": 0,
+      "en": "Excellent Wakizashi +2",
+      "pl": "Doskonała Wakizashi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 107,
+      "flg": 0,
+      "en": "Excellent Wakizashi EX",
+      "pl": "Doskonała Wakizashi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 108,
+      "flg": 0,
+      "en": "Botanic Kodachi",
+      "pl": "Botaniczny Kodachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 109,
+      "flg": 0,
+      "en": "Ume Storm",
+      "pl": "Ume Storm"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 110,
+      "flg": 0,
+      "en": "Ume Storm +1",
+      "pl": "Ume Storm +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 111,
+      "flg": 0,
+      "en": "Ume Storm +2",
+      "pl": "Ume Storm +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 112,
+      "flg": 0,
+      "en": "Ume Storm +3",
+      "pl": "Ume Storm +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 113,
+      "flg": 0,
+      "en": "Ume Storm EX",
+      "pl": "Ume Storm EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 114,
+      "flg": 0,
+      "en": "Suijin Kodachi",
+      "pl": "Suijin Kodachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 115,
+      "flg": 0,
+      "en": "Suijin Kodachi EX",
+      "pl": "Suijin Kodachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 116,
+      "flg": 0,
+      "en": "Red Lion Kodachi",
+      "pl": "Szkarłatny Lew Kodachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 117,
+      "flg": 0,
+      "en": "Red Lion Kodachi +1",
+      "pl": "Szkarłatny Lew Kodachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 118,
+      "flg": 0,
+      "en": "Red Lion Kodachi EX",
+      "pl": "Szkarłatny Lew Kodachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 119,
+      "flg": 0,
+      "en": "Thick Owakizashi",
+      "pl": "Gruby Owakizashi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 120,
+      "flg": 0,
+      "en": "Thick Owakizashi +1",
+      "pl": "Gruby Owakizashi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 121,
+      "flg": 0,
+      "en": "Thick Owakizashi +2",
+      "pl": "Gruby Owakizashi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 122,
+      "flg": 0,
+      "en": "Thick Owakizashi +3",
+      "pl": "Gruby Owakizashi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 123,
+      "flg": 0,
+      "en": "Thick Owakizashi EX",
+      "pl": "Gruby Owakizashi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 124,
+      "flg": 0,
+      "en": "Dark Void Kodachi",
+      "pl": "Kodachi Mrocznej Pustki"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 125,
+      "flg": 0,
+      "en": "Dark Void Kodachi +1",
+      "pl": "Kodachi Mrocznej Pustki +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 126,
+      "flg": 0,
+      "en": "Dark Void Kodachi EX",
+      "pl": "Kodachi Mrocznej Pustki EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 127,
+      "flg": 0,
+      "en": "Oni Claw",
+      "pl": "Pazur Oni"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 128,
+      "flg": 0,
+      "en": "Oni Claw +1",
+      "pl": "Pazur Oni +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 129,
+      "flg": 0,
+      "en": "Oni Claw +2",
+      "pl": "Pazur Oni +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 130,
+      "flg": 0,
+      "en": "Oni Claw +3",
+      "pl": "Pazur Oni +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 131,
+      "flg": 0,
+      "en": "Oni Claw EX",
+      "pl": "Pazur Oni EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 132,
+      "flg": 0,
+      "en": "Twin Dragon Kodachi",
+      "pl": "Podwójny Kodachi Smoka"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 133,
+      "flg": 0,
+      "en": "Twin Dragon Kodachi +1",
+      "pl": "Podwójny Kodachi Smoka +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 134,
+      "flg": 0,
+      "en": "Twin Dragon Kodachi +2",
+      "pl": "Podwójny Kodachi Smoka +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 135,
+      "flg": 0,
+      "en": "Twin Dragon Kodachi +3",
+      "pl": "Podwójny Kodachi Smoka +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 136,
+      "flg": 0,
+      "en": "Twin Dragon Kodachi EX",
+      "pl": "Podwójny Kodachi Smoka EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 137,
+      "flg": 0,
+      "en": "Mizuchi Slayer",
+      "pl": "Pogromca Mizuchi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 138,
+      "flg": 0,
+      "en": "Iron Odachi",
+      "pl": "Żelazny Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 139,
+      "flg": 0,
+      "en": "Iron Odachi +1",
+      "pl": "Żelazny Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 140,
+      "flg": 0,
+      "en": "Iron Odachi +2",
+      "pl": "Żelazny Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 141,
+      "flg": 0,
+      "en": "Iron Odachi +3",
+      "pl": "Żelazny Odachi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 142,
+      "flg": 0,
+      "en": "Iron Odachi EX",
+      "pl": "Żelazny Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 143,
+      "flg": 0,
+      "en": "Old Taiken",
+      "pl": "Stary Taiken"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 144,
+      "flg": 0,
+      "en": "Futsumitama no Tsurugi",
+      "pl": "Miecz Futsumitama"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 145,
+      "flg": 0,
+      "en": "Futsumitama no Tsurugi +1",
+      "pl": "Miecz Futsumitama +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 146,
+      "flg": 0,
+      "en": "Futsumitama no Tsurugi EX",
+      "pl": "Miecz Futsumitama EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 147,
+      "flg": 0,
+      "en": "Antique Taiken",
+      "pl": "Antyczny Taiken"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 148,
+      "flg": 0,
+      "en": "Ame no Habakiri",
+      "pl": "Ame no Habakiri"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 149,
+      "flg": 0,
+      "en": "Ame no Habakiri +1",
+      "pl": "Ame no Habakiri +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 150,
+      "flg": 0,
+      "en": "Ame no Habakiri +2",
+      "pl": "Ame no Habakiri +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 151,
+      "flg": 0,
+      "en": "Ame no Habakiri EX",
+      "pl": "Ame no Habakiri EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 152,
+      "flg": 0,
+      "en": "Rusted Old Taiken",
+      "pl": "Zardzewiały Stary Taiken"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 153,
+      "flg": 0,
+      "en": "Kusanagi no Tsurugi",
+      "pl": "Kusanagi no Tsurugi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 154,
+      "flg": 0,
+      "en": "Kusanagi no Tsurugi +1",
+      "pl": "Kusanagi no Tsurugi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 155,
+      "flg": 0,
+      "en": "Kusanagi no Tsurugi +2",
+      "pl": "Kusanagi no Tsurugi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 156,
+      "flg": 0,
+      "en": "Kusanagi no Tsurugi +3",
+      "pl": "Kusanagi no Tsurugi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 157,
+      "flg": 0,
+      "en": "Kusanagi no Tsurugi EX",
+      "pl": "Kusanagi no Tsurugi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 158,
+      "flg": 0,
+      "en": "Brittle Odachi",
+      "pl": "Kruchy Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 159,
+      "flg": 0,
+      "en": "Brittle Odachi +1",
+      "pl": "Kruchy Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 160,
+      "flg": 0,
+      "en": "Brittle Odachi +2",
+      "pl": "Kruchy Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 161,
+      "flg": 0,
+      "en": "Brittle Odachi EX",
+      "pl": "Kruchy Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 162,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 163,
+      "flg": 0,
+      "en": "Odachi +1",
+      "pl": "Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 164,
+      "flg": 0,
+      "en": "Odachi +2",
+      "pl": "Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 165,
+      "flg": 0,
+      "en": "Odachi EX",
+      "pl": "Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 166,
+      "flg": 0,
+      "en": "Fine Odachi",
+      "pl": "Wyśmienite Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 167,
+      "flg": 0,
+      "en": "Fine Odachi +1",
+      "pl": "Wyśmienite Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 168,
+      "flg": 0,
+      "en": "Fine Odachi +2",
+      "pl": "Wyśmienite Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 169,
+      "flg": 0,
+      "en": "Fine Odachi +3",
+      "pl": "Wyśmienite Odachi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 170,
+      "flg": 0,
+      "en": "Fine Odachi EX",
+      "pl": "Wyśmienite Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 171,
+      "flg": 0,
+      "en": "Excellent Odachi",
+      "pl": "Doskonałe Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 172,
+      "flg": 0,
+      "en": "Excellent Odachi +1",
+      "pl": "Doskonałe Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 173,
+      "flg": 0,
+      "en": "Excellent Odachi +2",
+      "pl": "Doskonałe Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 174,
+      "flg": 0,
+      "en": "Excellent Odachi +3",
+      "pl": "Doskonałe Odachi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 175,
+      "flg": 0,
+      "en": "Excellent Odachi EX",
+      "pl": "Doskonałe Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 176,
+      "flg": 0,
+      "en": "Akki Rasetsu",
+      "pl": "Akki Rasetsu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 177,
+      "flg": 0,
+      "en": "Akki Rasetsu EX",
+      "pl": "Akki Rasetsu EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 178,
+      "flg": 0,
+      "en": "Adamantine Odachi",
+      "pl": "Adamantowe odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 179,
+      "flg": 0,
+      "en": "Adamantine Odachi +1",
+      "pl": "Adamantowe odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 180,
+      "flg": 0,
+      "en": "Adamantine Odachi EX",
+      "pl": "Odachi z Adamantu EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 181,
+      "flg": 0,
+      "en": "Celestial Odachi",
+      "pl": "Niebiański Odachi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 182,
+      "flg": 0,
+      "en": "Celestial Odachi +1",
+      "pl": "Niebiański Odachi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 183,
+      "flg": 0,
+      "en": "Celestial Odachi +2",
+      "pl": "Niebiański Odachi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 184,
+      "flg": 0,
+      "en": "Celestial Odachi EX",
+      "pl": "Niebiański Odachi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 185,
+      "flg": 0,
+      "en": "Ancient Shichishito",
+      "pl": "Starożytny Shichishito"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 186,
+      "flg": 0,
+      "en": "Divine Shichishito",
+      "pl": "Boski Shichishito"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 187,
+      "flg": 0,
+      "en": "Divine Shichishito +1",
+      "pl": "Boski Shichishito +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 188,
+      "flg": 0,
+      "en": "Divine Shichishito +2",
+      "pl": "Boski Shichishito +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 189,
+      "flg": 0,
+      "en": "Divine Shichishito EX",
+      "pl": "Boski Shichishito EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 190,
+      "flg": 0,
+      "en": "Yatsuka no Tsurugi",
+      "pl": "Yatsuka no Tsurugi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 191,
+      "flg": 0,
+      "en": "Yatsuka no Tsurugi +1",
+      "pl": "Yatsuka no Tsurugi +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 192,
+      "flg": 0,
+      "en": "Yatsuka no Tsurugi +2",
+      "pl": "Yatsuka no Tsurugi +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 193,
+      "flg": 0,
+      "en": "Yatsuka no Tsurugi +3",
+      "pl": "Yatsuka no Tsurugi +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 194,
+      "flg": 0,
+      "en": "Yatsuka no Tsurugi EX",
+      "pl": "Yatsuka no Tsurugi EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 195,
+      "flg": 0,
+      "en": "Crude Taiken",
+      "pl": "Prosty Taiken"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 196,
+      "flg": 0,
+      "en": "Crude Taiken +1",
+      "pl": "Prosty Taiken +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 197,
+      "flg": 0,
+      "en": "Crude Taiken +2",
+      "pl": "Prosty Taiken +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 198,
+      "flg": 0,
+      "en": "Crude Taiken +3",
+      "pl": "Prosty Taiken +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 199,
+      "flg": 0,
+      "en": "Crude Taiken EX",
+      "pl": "Prosty Taiken EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 200,
+      "flg": 0,
+      "en": "Dragonslayer Taiken",
+      "pl": "Taiken Pogromcy Smoków"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 201,
+      "flg": 0,
+      "en": "Dragonslayer Taiken +1",
+      "pl": "Taiken Pogromcy Smoków +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 202,
+      "flg": 0,
+      "en": "Dragonslayer Taiken EX",
+      "pl": "Taiken Pogromcy Smoków EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 203,
+      "flg": 0,
+      "en": "Non-Lethal Taiken",
+      "pl": "Taiken Nieśmiertelny"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 204,
+      "flg": 0,
+      "en": "Hame Yumimaru",
+      "pl": "Hame Yumimaru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 205,
+      "flg": 0,
+      "en": "Raijin Hame Yumimaru",
+      "pl": "Hame Yumimaru Raijin"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 206,
+      "flg": 0,
+      "en": "Firedrinker Tenjiro",
+      "pl": "Tenjiro Pijak Ognia"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 207,
+      "flg": 0,
+      "en": "Cast-Iron Kanabo",
+      "pl": "Żelazny Kanabo"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 208,
+      "flg": 0,
+      "en": "Cast-Iron Kanabo +1",
+      "pl": "Żelazny Kanabo +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 209,
+      "flg": 0,
+      "en": "Cast-Iron Kanabo +2",
+      "pl": "Żelazny Kanabo +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 210,
+      "flg": 0,
+      "en": "Cast-Iron Kanabo +3",
+      "pl": "Żelazny Kanabo +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 211,
+      "flg": 0,
+      "en": "Cast-Iron Kanabo EX",
+      "pl": "Żelazny Kanabo EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 212,
+      "flg": 0,
+      "en": "Spiked Kanabo",
+      "pl": "Maczuga z Kolcami"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 213,
+      "flg": 0,
+      "en": "Spiked Kanabo +1",
+      "pl": "Maczuga z Kolcami +1"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 214,
+      "flg": 0,
+      "en": "Spiked Kanabo +2",
+      "pl": "Maczuga z Kolcami +2"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 215,
+      "flg": 0,
+      "en": "Spiked Kanabo +3",
+      "pl": "Maczuga z Kolcami +3"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 216,
+      "flg": 0,
+      "en": "Spiked Kanabo EX",
+      "pl": "Maczuga z Kolcami EX"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 217,
+      "flg": 0,
+      "en": "Yomigaeshi",
+      "pl": "Yomigaeshi"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 218,
+      "flg": 0,
+      "en": "Onigami Kanabo",
+      "pl": "Maczuga Onigami"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 219,
+      "flg": 0,
+      "en": "Ganryu Bokuto",
+      "pl": "Bokuto Ganryu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 220,
+      "flg": 0,
+      "en": "Tengu Staff",
+      "pl": "Buława Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 221,
+      "flg": 0,
+      "en": "Jutte",
+      "pl": "Jutte"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 222,
+      "flg": 0,
+      "en": "Golden Kiseru",
+      "pl": "Złota Fajka Kiseru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 223,
+      "flg": 0,
+      "en": "Iron Kiseru",
+      "pl": "Żelazna Fajka Kiseru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 224,
+      "flg": 0,
+      "en": "Stylish Kiseru",
+      "pl": "Stylowa Fajka Kiseru"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 225,
+      "flg": 0,
+      "en": "Stylish Parasol",
+      "pl": "Stylowy Parasol"
+    },
+    {
+      "col": 1,
+      "col_name": "武器名",
+      "idx": 226,
+      "flg": 0,
+      "en": "Star Parasol",
+      "pl": "Parasol Gwiazdy"
+    }
+  ]
+}

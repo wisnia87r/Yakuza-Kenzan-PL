@@ -1,0 +1,375 @@
+{
+  "file": "uid007c03f4.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 52,
+  "word_count": 492,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, Kiryu.",
+      "pl": "Hej, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hello.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I should focus on finding cats for now...)",
+      "pl": "(Powinienem na razie skupić się na szukaniu kotów...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Well, was there something you needed?",
+      "pl": "Więc, czego chciałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Thanks for letting me stay.",
+      "pl": "Dziękuję, że mnie tu przyjąłeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It's nothing, don't worry about it.\nCome back anytime if you feel like resting.",
+      "pl": "Nic takiego, nie martw się o to.\nWpadaj, kiedy tylko będziesz potrzebował odpocząć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Sure thing.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey, Kiryu. Do you want to rest a bit until morning?",
+      "pl": "Hej, Kiryu. Chcesz odpocząć trochę do rana?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Thanks, I think I will get some rest.",
+      "pl": "Dziękuję, chyba się zdrzemnę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "No problem.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, chyba na razie zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "All right then. Feel free to stop by later if you change your mind.\nYou're free to use this place as you like, including the underground\ntraining chambers, of course.",
+      "pl": "Dobrze. Wpadaj, jeśli zmienisz zdanie. Możesz korzystać z tego\nmiejsca, jak tylko chcesz, włącznie z komnatami treningowymi\npod ziemią, rzecz jasna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Much obliged.",
+      "pl": "Jestem wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hey, Kiryu. Do you want to rest a bit until night?",
+      "pl": "Hej, Kiryu. Chcesz odpocząć trochę do nocy?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Thanks, I think I will get some rest.",
+      "pl": "Dziękuję, chyba się zdrzemnę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "No problem.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, chyba sobie daruję na razie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "All right then. Feel free to stop by later if you change your mind.\nYou're free to use this place as you like, including the underground\ntraining chambers, of course.",
+      "pl": "Dobrze. Wpadaj, jeśli zmienisz zdanie. Możesz korzystać z tego\nmiejsca, jak tylko chcesz, włącznie z komnatami treningowymi\npod ziemią, rzecz jasna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Much obliged.",
+      "pl": "Jestem wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hey, Kiryu. Do you want to rest a bit until evening?",
+      "pl": "Hej, Kiryu. Chcesz odpocząć trochę do wieczora?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Thanks, I think I will get some rest.",
+      "pl": "Dziękuję, chyba odpocznę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "No problem.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, na razie zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "All right then. Feel free to stop by later if you change your mind.\nYou're free to use this place as you like, including the underground\ntraining chambers, of course.",
+      "pl": "Dobrze zatem. Możesz wpaść później, jeśli zmienisz zdanie.\nMożesz swobodnie korzystać z tego miejsca, włącznie z\npodziemnymi salami treningowymi, oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Much obliged.",
+      "pl": "Serdecznie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Wait a minute, Kiryu!",
+      "pl": "Poczekaj chwilę, Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "You look a little unwell.",
+      "pl": "Wyglądasz na nieco osłabionego."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "It's quite a long journey to Ganryujima. If you don't take care\nof yourself, your body might not last.",
+      "pl": "Podróż na Ganryujimę jest długa. Jeśli o siebie nie\nzadbasz,\ntwój organizm może tego nie wytrzymać."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "You probably still have some unfinished business in Kyo and\npreparations to make for your journey. If you're feeling tired,\nfeel free to use my place whenever you need to rest.",
+      "pl": "Prawdopodobnie masz jeszcze niedokończone sprawy w Kioto i\nprzygotowania do podróży. Jeśli jesteś zmęczony, możesz\nskorzystać z mojego miejsca, kiedy tylko będziesz\npotrzebował\nodpoczynku."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "Understood. Thank you.",
+      "pl": "Rozumiem. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "How about now? Would you like to rest until evening?",
+      "pl": "A co teraz? Chcesz odpocząć do wieczora?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Thanks, I think I will get some rest.",
+      "pl": "Dziękuję, chyba odpocznę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "No problem.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "No, I think I'll pass this time.",
+      "pl": "Nie, tym razem podziękuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "All right then. Feel free to stop by later if you change your mind.\nYou're free to use this place as you like, including the underground\ntraining chambers, of course.",
+      "pl": "Dobrze zatem. Możesz wpaść później, jeśli zmienisz zdanie.\nMożesz swobodnie korzystać z tego miejsca, włącznie z\npodziemnymi salami treningowymi, oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "Much obliged.",
+      "pl": "Serdecznie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "I thought you might be stopping by.\nYou're going to Ganryujima, aren't you?",
+      "pl": "Myślałem, że się zatrzymasz.\nWybierasz się na Ganryujimę, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Yes.\n...You really don't miss a thing, do you?",
+      "pl": "Tak.\n...Naprawdę nic ci nie umyka?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Heh. Well, that's how I make my living.\nNothing goes on in Kyo that I don't know about.",
+      "pl": "Heh. Tak zarabiam na życie.\nNic w Kioto nie dzieje się bez mojej wiedzy."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Anyhow, you'll need to take a boat to get to Ganryujima.\nYou should be able to hire one <Color:255,200,200,255>along the Kamo River<Color:Default>.\nTake it and ride downstream.",
+      "pl": "Tak czy inaczej, będziesz potrzebował łodzi, żeby dostać się\ndo Ganryujimy. Powinieneś móc ją wynająć <Color:255,200,200,255>wzdłuż rzeki Kamo<Color:Default>.\nWsiądź i popłyń w dół rzeki."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Travel down the Katsura River and the Yodo River until you reach\nthe port of Osaka. From there you can transfer to a larger boat\nbound for Nagato Province.",
+      "pl": "Zejdź rzeką Katsura i Yodo aż do portu w Osace. Stamtąd\nprzesiądź się na większy statek płynący do prowincji\nNagato."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "I see, got it.\n...You've done so much for me.\nThanks for everything, Koetsu.",
+      "pl": "Rozumiem, wszystko jasne.\n...Zrobiłeś dla mnie tak wiele.\nDziękuję za wszystko, Koetsu."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Don't talk like this is the end.\nI'll be waiting right here for you to come back.",
+      "pl": "Nie mów tak, jakby to był koniec.\nBędę czekał tutaj na twój powrót."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "......All right, I'll be off then.",
+      "pl": "......Dobrze, ruszam w drogę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Morning",
+      "pl": "Odpoczywaj do rana"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Night",
+      "pl": "Odpoczywaj do nocy"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Evening",
+      "pl": "Odpoczywaj do wieczora"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Evening",
+      "pl": "Odpoczywaj do wieczora"
+    }
+  ]
+}

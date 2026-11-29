@@ -1,0 +1,89 @@
+{
+  "cutscene": "c11_0070",
+  "par_file": "USRDIR/bin/auth/c11_0070/c11_0070.par",
+  "cmn_par": "C11_0070_cmn.par",
+  "line_count": 10,
+  "word_count": 38,
+  "entries": [
+    {
+      "track_offset": 31824,
+      "index": 1,
+      "start_frame": 322,
+      "end_frame": 438,
+      "en": "Oh, are you leaving already?",
+      "pl": "Och, już odchodzisz?"
+    },
+    {
+      "track_offset": 31824,
+      "index": 2,
+      "start_frame": 442,
+      "end_frame": 581,
+      "en": "Yeah, I want to get to Nara by tonight.",
+      "pl": "Tak, chcę dotrzeć do Nary jeszcze dziś."
+    },
+    {
+      "track_offset": 31824,
+      "index": 3,
+      "start_frame": 823,
+      "end_frame": 895,
+      "en": "I should be back by tomorrow.",
+      "pl": "Powinienem wrócić jutro."
+    },
+    {
+      "track_offset": 31824,
+      "index": 4,
+      "start_frame": 956,
+      "end_frame": 1020,
+      "en": "Take care.",
+      "pl": "Uważaj na siebie."
+    },
+    {
+      "track_offset": 31824,
+      "index": 5,
+      "start_frame": 1028,
+      "end_frame": 1117,
+      "en": "Yoshino, you...",
+      "pl": "Yoshino..."
+    },
+    {
+      "track_offset": 31824,
+      "index": 6,
+      "start_frame": 1121,
+      "end_frame": 1210,
+      "en": "Don't call me that name anymore.",
+      "pl": "Nie wołaj mnie już po imieniu."
+    },
+    {
+      "track_offset": 31824,
+      "index": 7,
+      "start_frame": 1374,
+      "end_frame": 1431,
+      "en": "Right...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 31824,
+      "index": 8,
+      "start_frame": 1456,
+      "end_frame": 1501,
+      "en": "Ageha.",
+      "pl": "Ageha."
+    },
+    {
+      "track_offset": 31824,
+      "index": 9,
+      "start_frame": 1720,
+      "end_frame": 1804,
+      "en": "Well, I'm heading off.",
+      "pl": "No dobrze, ruszam w drogę."
+    },
+    {
+      "track_offset": 31824,
+      "index": 10,
+      "start_frame": 1866,
+      "end_frame": 1925,
+      "en": "Save travels.",
+      "pl": "Szczęśliwej drogi."
+    }
+  ]
+}

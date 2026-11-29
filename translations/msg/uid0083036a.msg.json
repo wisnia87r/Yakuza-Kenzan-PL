@@ -1,0 +1,46 @@
+{
+  "file": "uid0083036a.msg",
+  "speakers_hint": [
+    "Hinagiku",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Mister ⑮\nThanks for comin' ⑮",
+      "pl": "Panie ⑮\nDziękuję, że pan przyszedł ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Of course...",
+      "pl": "Oczywiście..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Let's go for a little walk.\nThen you can try the bento I made for ya.",
+      "pl": "Pójdźmy na mały spacer.\nPotem może pan spróbować bento, które dla pana\nprzygotowałam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Heh... Sounds like a plan...",
+      "pl": "Heh... Brzmi nieźle..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Okay then, let's go!",
+      "pl": "Dobrze, to ruszajmy!"
+    }
+  ]
+}

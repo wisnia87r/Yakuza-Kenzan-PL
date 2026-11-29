@@ -1,0 +1,307 @@
+{
+  "kind": "coinlocker",
+  "file": "USRDIR/bin/scenario/coinlocker.bin",
+  "count": 50,
+  "entries": [
+    {
+      "idx": 0,
+      "po": 16,
+      "en": "Collection Money (Ebisuya Pawn)",
+      "pl": "Pieniądze do zebrania (Ebisuya)"
+    },
+    {
+      "idx": 1,
+      "po": 20,
+      "en": "Book of Offerings to Suijin",
+      "pl": "Księga Ofiar dla Suijin"
+    },
+    {
+      "idx": 2,
+      "po": 24,
+      "en": "Sacred Waterfall Water",
+      "pl": "Woda ze Świętego Wodospadu"
+    },
+    {
+      "idx": 3,
+      "po": 28,
+      "en": "Suijin Stone",
+      "pl": "Kamień Suijin"
+    },
+    {
+      "idx": 4,
+      "po": 32,
+      "en": "Buddha Statue Fragment",
+      "pl": "Fragment Posągu Buddy"
+    },
+    {
+      "idx": 5,
+      "po": 36,
+      "en": "Dragon Whisker",
+      "pl": "Wąs Smoka"
+    },
+    {
+      "idx": 6,
+      "po": 40,
+      "en": "Futsumitama Spirit Pearl",
+      "pl": "Perła Ducha Futsumitama"
+    },
+    {
+      "idx": 7,
+      "po": 44,
+      "en": "Celestial Hairpin",
+      "pl": "Niezwykła Spinka do Włosów"
+    },
+    {
+      "idx": 8,
+      "po": 48,
+      "en": "Fine Steel",
+      "pl": "Wysokogatunkowa Stal"
+    },
+    {
+      "idx": 9,
+      "po": 52,
+      "en": "Dragon Scale",
+      "pl": "Łuska Smoka"
+    },
+    {
+      "idx": 10,
+      "po": 56,
+      "en": "Lapis Lazuli",
+      "pl": "Lapis Lazuli"
+    },
+    {
+      "idx": 11,
+      "po": 60,
+      "en": "Strange Tale of the Tengu",
+      "pl": "Dziwna Opowieść o Tengu"
+    },
+    {
+      "idx": 12,
+      "po": 64,
+      "en": "Tengu Stone",
+      "pl": "Kamień Tengu"
+    },
+    {
+      "idx": 13,
+      "po": 68,
+      "en": "Archive of Yamimaro - Volume 3",
+      "pl": "Archiwum Yamimaro - Tom 3"
+    },
+    {
+      "idx": 14,
+      "po": 72,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "idx": 15,
+      "po": 76,
+      "en": "Book of Lion Swordfighting",
+      "pl": "Księga Walki Mieczem Lwa"
+    },
+    {
+      "idx": 16,
+      "po": 80,
+      "en": "Fine Steel",
+      "pl": "Wysokogatunkowa Stal"
+    },
+    {
+      "idx": 17,
+      "po": 84,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "idx": 18,
+      "po": 88,
+      "en": "Chunk of Wood (Sacred)",
+      "pl": "Kawałek Świętego Drewna"
+    },
+    {
+      "idx": 19,
+      "po": 92,
+      "en": "Fighter's Kimono",
+      "pl": "Kimono Wojownika"
+    },
+    {
+      "idx": 20,
+      "po": 96,
+      "en": "Buddha Statue Fragment",
+      "pl": "Fragment posągu Buddy"
+    },
+    {
+      "idx": 21,
+      "po": 100,
+      "en": "Yasaka Shrine Talisman",
+      "pl": "Amulet Świątyni Yasaka"
+    },
+    {
+      "idx": 22,
+      "po": 104,
+      "en": "Resurrection Magatama",
+      "pl": "Magatama Zmartwychwstania"
+    },
+    {
+      "idx": 23,
+      "po": 108,
+      "en": "Onryo Hair",
+      "pl": "Włosy Onryo"
+    },
+    {
+      "idx": 24,
+      "po": 112,
+      "en": "Beautiful Sword Appraisal Guide",
+      "pl": "Przewodnik po Ocenianiu Katany"
+    },
+    {
+      "idx": 25,
+      "po": 116,
+      "en": "Gold Tortoiseshell",
+      "pl": "Złoty Pancerzyk Żółwia"
+    },
+    {
+      "idx": 26,
+      "po": 120,
+      "en": "Suijin Stone",
+      "pl": "Kamień Suijin"
+    },
+    {
+      "idx": 27,
+      "po": 124,
+      "en": "Nigi-Mitama Jewel",
+      "pl": "Klejnot Nigi-Mitama"
+    },
+    {
+      "idx": 28,
+      "po": 128,
+      "en": "White Lion Hair",
+      "pl": "Włosy Białego Lwa"
+    },
+    {
+      "idx": 29,
+      "po": 132,
+      "en": "Adamantine Crystal",
+      "pl": "Kryształ Adamantowy"
+    },
+    {
+      "idx": 30,
+      "po": 136,
+      "en": "Temari Stone",
+      "pl": "Kamień Temari"
+    },
+    {
+      "idx": 31,
+      "po": 140,
+      "en": "Dragon Whisker",
+      "pl": "Wąs Smoka"
+    },
+    {
+      "idx": 32,
+      "po": 144,
+      "en": "Oni Hair",
+      "pl": "Włosy Oni"
+    },
+    {
+      "idx": 33,
+      "po": 148,
+      "en": "Steel",
+      "pl": "Stal"
+    },
+    {
+      "idx": 34,
+      "po": 152,
+      "en": "Book of Resurrection",
+      "pl": "Księga Zmartwychwstania"
+    },
+    {
+      "idx": 35,
+      "po": 156,
+      "en": "Resurrection Magatama",
+      "pl": "Magatama Zmartwychwstania"
+    },
+    {
+      "idx": 36,
+      "po": 160,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "idx": 37,
+      "po": 164,
+      "en": "Book of 100 Nights and 1,000 Darknesses",
+      "pl": "Księga Stu Nocy i Tysiąca Ciemności"
+    },
+    {
+      "idx": 38,
+      "po": 168,
+      "en": "Mummy Pedestal Fragment",
+      "pl": "Fragment Postumentu Mumii"
+    },
+    {
+      "idx": 39,
+      "po": 172,
+      "en": "Millennium Ice Stone",
+      "pl": "Kamień Tysiącletniego Lodu"
+    },
+    {
+      "idx": 40,
+      "po": 176,
+      "en": "Rough Steel",
+      "pl": "Surowa Stal"
+    },
+    {
+      "idx": 41,
+      "po": 180,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "idx": 42,
+      "po": 184,
+      "en": "Celestial Steel",
+      "pl": "Niebiańska Stal"
+    },
+    {
+      "idx": 43,
+      "po": 188,
+      "en": "Chunk of Wood (Ash)",
+      "pl": "Kawałek Spalonego Drewna"
+    },
+    {
+      "idx": 44,
+      "po": 192,
+      "en": "Coveted Shunga",
+      "pl": "Pożądane Shunga"
+    },
+    {
+      "idx": 45,
+      "po": 196,
+      "en": "Thunder Stone",
+      "pl": "Kamień Grzmotu"
+    },
+    {
+      "idx": 46,
+      "po": 200,
+      "en": "Nigi-Mitama Jewel",
+      "pl": "Klejnot Nigi-Mitama"
+    },
+    {
+      "idx": 47,
+      "po": 204,
+      "en": "Gold Tortoiseshell",
+      "pl": "Złota Skorupa Żółwia"
+    },
+    {
+      "idx": 48,
+      "po": 208,
+      "en": "Brittle Wakizashi",
+      "pl": "Kruchy wakizashi"
+    },
+    {
+      "idx": 49,
+      "po": 212,
+      "en": "Archive of Yamimaro - Volume 2",
+      "pl": "Archiwa Yamimaro - Tom 2"
+    }
+  ]
+}

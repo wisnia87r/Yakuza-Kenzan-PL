@@ -1,0 +1,32 @@
+{
+  "file": "uid0102043e.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ninja Chief"
+  ],
+  "line_count": 3,
+  "word_count": 19,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...Looks like nobody's here.\n Did Momiji leave already?)",
+      "pl": "(...Wygląda na to, że nikogo tu nie ma.\nMomiji już wyszła?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Heheheh...\nWhat a fool, waltzing right into our trap.",
+      "pl": "Heheheh...\nAleż głupiec, wpadł prosto w naszą pułapkę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Get him!",
+      "pl": "Łapcie go!"
+    }
+  ]
+}

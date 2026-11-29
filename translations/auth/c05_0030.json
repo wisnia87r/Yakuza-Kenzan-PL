@@ -1,0 +1,89 @@
+{
+  "cutscene": "c05_0030",
+  "par_file": "USRDIR/bin/auth/c05_0030/c05_0030.par",
+  "cmn_par": "C05_0030_cmn.par",
+  "line_count": 10,
+  "word_count": 76,
+  "entries": [
+    {
+      "track_offset": 13596,
+      "index": 0,
+      "start_frame": 71,
+      "end_frame": 201,
+      "en": "Yoshino-san! Where are ya?",
+      "pl": "Yoshino-san! Gdzie pani jest?"
+    },
+    {
+      "track_offset": 13596,
+      "index": 1,
+      "start_frame": 217,
+      "end_frame": 264,
+      "en": "For heaven's sake!",
+      "pl": "O rany!"
+    },
+    {
+      "track_offset": 13596,
+      "index": 2,
+      "start_frame": 270,
+      "end_frame": 392,
+      "en": "Another one!? Can't I ever get a decent break?",
+      "pl": "Kolejna już!? Czy nie mogę wreszcie złapać oddechu?"
+    },
+    {
+      "track_offset": 13596,
+      "index": 3,
+      "start_frame": 424,
+      "end_frame": 577,
+      "en": "Don't worry about the girl.\nI'll look after her.",
+      "pl": "Nie martw się o dziewczynę.\nJa się nią zajmę."
+    },
+    {
+      "track_offset": 13596,
+      "index": 4,
+      "start_frame": 585,
+      "end_frame": 637,
+      "en": "I appreciate it.",
+      "pl": "Jestem wdzięczny."
+    },
+    {
+      "track_offset": 13596,
+      "index": 5,
+      "start_frame": 713,
+      "end_frame": 792,
+      "en": "All right, I hear ya!\nI'm right here!",
+      "pl": "Dobrze, rozumiem! Jestem tutaj!"
+    },
+    {
+      "track_offset": 13596,
+      "index": 6,
+      "start_frame": 839,
+      "end_frame": 930,
+      "en": "Yoshino-san!\nCome help us with the preparations already!",
+      "pl": "Yoshino-san!\nPomóż nam w przygotowaniach, proszę!"
+    },
+    {
+      "track_offset": 13596,
+      "index": 7,
+      "start_frame": 1084,
+      "end_frame": 1233,
+      "en": "Man... looks like you're about to\nbe roped into a real tough job.",
+      "pl": "Człowieku... wygląda na to, że wplątasz się w niezłą kabałę."
+    },
+    {
+      "track_offset": 13596,
+      "index": 8,
+      "start_frame": 1268,
+      "end_frame": 1370,
+      "en": "Well, if there's anything I can do,\nI'll do my best to help you out.",
+      "pl": "No cóż, jeśli będę mógł jakoś pomóc,\npostaram się zrobić wszystko, co w mojej mocy."
+    },
+    {
+      "track_offset": 13596,
+      "index": 9,
+      "start_frame": 1373,
+      "end_frame": 1428,
+      "en": "Sure, thanks a lot...",
+      "pl": "Jasne, bardzo dziękuję..."
+    }
+  ]
+}

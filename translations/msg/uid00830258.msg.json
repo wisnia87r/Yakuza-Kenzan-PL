@@ -1,0 +1,33 @@
+{
+  "file": "uid00830258.msg",
+  "speakers_hint": [
+    "Kamotaro",
+    "Kiryu",
+    "Tsujigiri"
+  ],
+  "line_count": 3,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "...Agh!\nThis tsujigiri just attacked me out of nowhere!\nPlease help me, I beg of ya!",
+      "pl": "...Agh!\nTen tsujigiri napadł na mnie znikąd!\nProszę, pomóż mi, błagam cię!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Do you have some sort of grudge against this man?\nIt's not like I can just stand by and watch this happen...",
+      "pl": "...Masz wobec tego człowieka jakąś urazę?\nNie mogę stać z boku i patrzeć na to..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Hmph... Mind your own business, asshole!\nI'm gonna cut down both of you bastards!",
+      "pl": "Hmph... Nie wtrącaj się, łajzo!\nWykończę was obydwu!"
+    }
+  ]
+}

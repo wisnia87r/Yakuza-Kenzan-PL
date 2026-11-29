@@ -1,0 +1,33 @@
+{
+  "file": "uid01020513.msg",
+  "speakers_hint": [
+    "Contract",
+    "Contract Terms",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 51,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Client: Mochizukiya Head Clerk\nHeading: Please Protect Our Yujo!",
+      "pl": "Klient: Starszy urzędnik w Mochizukiya\nTytuł: Proszę, chroń nasze yujo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "\"We need Tatsuya's help!\nSomeone is planning to kidnap our top girl, Sakuya!\nJust hurry over to our shop, quick!\"",
+      "pl": "\"Potrzebujemy pomocy Tatsuya!\nKtoś planuje porwać naszą najlepszą yujo, Sakuya!\nPo prostu pospiesz się do naszego domu, szybko!\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(...I don't know what's going on, but I'll head over to \"Mochizukiya\"\n right away... It's the place behind the Arigataya in Nakanomachi.)",
+      "pl": "(...Nie wiem, co się dzieje, ale ruszam od razu do\n\"Mochizukiya\". To miejsce za Arigataya w Nakanomachi.)"
+    }
+  ]
+}

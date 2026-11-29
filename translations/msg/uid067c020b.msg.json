@@ -1,0 +1,29 @@
+{
+  "file": "uid067c020b.msg",
+  "speakers_hint": [],
+  "line_count": 3,
+  "word_count": 5,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Save the game?",
+      "pl": "Zapisać grę?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

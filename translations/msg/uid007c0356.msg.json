@@ -1,0 +1,517 @@
+{
+  "file": "uid007c0356.msg",
+  "speakers_hint": [
+    "En no Ozuma",
+    "Kiryu",
+    "Iaigiri Spirit Tempering",
+    "Shugenja"
+  ],
+  "line_count": 72,
+  "word_count": 1002,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You fool!\nA man who can't even cut through a watermelon has no chance\nof beating Inshun!",
+      "pl": "Głupcze!\nCzłowiek, który nie potrafi przekroić arbuza, nie ma szans\nw walce z Inshunem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Well, I guess failure can't be helped sometimes.\nWhat matters most is how you use that failure to succeed the\nnext time. So, what'll it be? Do you have the will to try again?",
+      "pl": "...No cóż, czasem nie da się uniknąć porażki. Najważniejsze jest\nto, jak wykorzystasz ją, by odnieść sukces następnym razem.\nWięc, jak będzie? Czy masz w sobie siłę, by spróbować ponownie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Dry Leaf Smash<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza -\nRozbijającego Liścia<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "A secret technique, that can only be unleashed during the battle\nagainst Hozoin Inshun, possessing enough power to secure victory.",
+      "pl": "Tajemna technika, którą można uwolnić tylko podczas walki\nz Hozoin Inshunem, wystarczająco potężna, by zapewnić\nzwycięstwo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Magnificent. I could tell you were a man of true determination.\nNow you should have no trouble knocking Inshun off his perch.",
+      "pl": "...Wspaniale. Widziałem, że jesteś człowiekiem prawdziwej\ndeterminacji. Teraz nie powinieneś mieć problemów ze\nstrąceniem Inshuna z piedestału."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "So that was your secret sword technique...\nIt'll definitely come in handy. Thank you.",
+      "pl": "Więc to była twoja sekretna technika miecza...\nNa pewno się przyda. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Hehehe. No need to thank me.\nRemember... what I just taught you is a technique devised\nspecifically for use against Inshun, nothing more.",
+      "pl": "Hehehe. Nie ma za co.\nPamiętaj... czego cię właśnie nauczyłem, to technika\nprzeznaczona wyłącznie do walki z Inshunem, nic więcej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "The form of my secret sword techniques changes depending\non the opponent faced, and the weapon used.\nTo master the other forms, you must train further.",
+      "pl": "Forma moich sekretnych technik miecza zmienia się\nw zależności od przeciwnika i używanej broni.\nBy opanować inne formy, musisz dalej trenować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I'm usually found on the Riverside Path.\nIf you wish to further master my secret techniques, feel free\nto come visit me.",
+      "pl": "Zazwyczaj można mnie znaleźć na Ścieżce Nadbrzeżnej.\nJeśli chcesz dalej doskonalić moje sekretne techniki,\nśmiało odwiedź mnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "I'll provide you with more of my passionate instruction.",
+      "pl": "Udzielę ci więcej gorących wskazówek."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Riverside Path. Got it.",
+      "pl": "Ścieżka Nadbrzeżna. Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Hehehe, I can't wait to work up a good sweat together again!!\nFarewell!",
+      "pl": "Hehehe, nie mogę się doczekać, aż znów razem porządnie się\nspocimy!! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Hehehe, I knew you'd say that. Let's get started!\nI'm going to push you hard! Brace yourself!",
+      "pl": "Hehehe, wiedziałem, że tak powiesz. Zaczynamy!\nPostaram cię nieźle zmęczyć! Przygotuj się!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "...You spineless coward!\nA real man doesn't give up when he's defeated!\nGo ahead and lose to Inshun then! ...Loser!!",
+      "pl": "...Ty tchórzliwa zmoro!\nPrawdziwy mężczyzna nie poddaje się po porażce!\nIdź i przegraj z Inshunem! ...Przegrany!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "...Well, I guess it can't be helped. Feel free to try again.\nBy the way, I'm usually found on the Riverside Path.\nIf you ever want to train, come visit me.",
+      "pl": "...No cóż, przypuszczam, że nie da się nic poradzić.\nŚmiało spróbuj ponownie.\nPrzy okazji, zazwyczaj można mnie znaleźć na Ścieżce\nNadbrzeżnej. Jeśli kiedyś będziesz chciał trenować,\nodwiedź mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah, you've returned...\nWell? Have you found the will to try one more time?\nIt must've been frustrating for you to walk away defeated, right?",
+      "pl": "Ach, wróciłeś...\nNo? Czy znalazłeś w sobie siłę, by spróbować jeszcze raz?\nMusi cię frustrować porażka, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Do you want to try again?",
+      "pl": "Chcesz spróbować ponownie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Iaigiri Spirit Tempering is a specialized training exercise where\nyou cut through watermelons thrown at you by a shugenja.\n\nUsing <Sign:37> to control your view, time your swings\ncarefully to slice the watermelons flying at you from the\nfront, left, right, and above.",
+      "pl": "Hartowanie Ducha Iaigiri to specjalne ćwiczenie\ntreningowe, w którym przecinasz arbuzy rzucane przez\nshugenję.\n\nUżywając <Sign:37> do kontrolowania widoku, precyzyjnie dozuj\nzamachy, by przeciąć arbuzy przelatujące z przodu, lewej,\nprawej i z góry."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Each successful slice earns you points and fills the gauge on\nthe left side of the screen. Missed swings cause it to decrease.\n\nIf you have filled the gauge above a certain mark before the\nend of a stage, you will pass.\n\nThe extent to which the gauge is filled and points awarded\nvaries depending on how well-timed your swings are.",
+      "pl": "Każde udane przecięcie zdobywa punkty i wypełnia wskaźnik\npo lewej stronie ekranu. Nieudane zamachy powodują jego\nspadek.\n\nJeśli wypełnisz wskaźnik powyżej określonego poziomu przed\nkońcem etapu, zaliczysz ćwiczenie.\n\nWielkość wypełnienia wskaźnika i zdobytych punktów zależy\nod precyzji twoich zamachów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Beware, the shugenja will sometimes throw other objects\nsuch as iron balls, tokkuri, and confetti balls at you.\n\nIron balls can only be cut with a perfectly timed slice.\nFailure to cut a confetti ball causes the gauge to decrease\nsignificantly.\nFailure to cut a tokkuri causes it to hit you and leave you\ntemporarily stunned.",
+      "pl": "Uważaj, shugenja czasami rzuca innymi przedmiotami, takimi\njak żelazne kule, tokkuri i konfetti.\n\nŻelazne kule można przeciąć tylko idealnie wymierzonym\nzamachem. Nieprzecięcie konfetti powoduje znaczny spadek\nwskaźnika. Nieprzecięcie tokkuri powoduje, że uderza cię\ni tymczasowo ogłusza."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "In tougher stages, iron balls and tokkuri will be thrown at you.\n\nGetting hit by one will stun you for an extended period of time.\nIf you get hit, you can shake your controller to shorten the\nstun duration.\n\nMaintain absolute focus and deal with the objects thrown\nat you to complete your training.",
+      "pl": "Na trudniejszych etapach będziesz atakowany żelaznymi\nkulami i tokkuri.\n\nTrafienie jednym z nich oszołomi cię na dłuższy czas.\nJeśli zostaniesz trafiony, możesz poruszać kontrolerem,\naby skrócić czas ogłuszenia.\n\nZachowaj absolutną koncentrację i radź sobie z rzucanymi\nprzedmiotami, aby ukończyć trening."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Sorry, but I'll pass.",
+      "pl": "Przepraszam, ale zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Yeah, let me try again.",
+      "pl": "Tak, spróbuję jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Hehehe... I knew you'd say that.",
+      "pl": "Hehehe... Wiedziałem, że tak powiesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "All right! Let's get started!\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Doskonale! Zaczynamy!\nBędę cię mocno cisnął! Przygotuj się!\nPopracujmy razem nad rozgrzewką, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wait! Young man!",
+      "pl": "Poczekaj! Młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hm? ...Did you need something?",
+      "pl": "Hm? ...Czy coś potrzebujesz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You're here to defeat Hozoin Inshun... aren't you?",
+      "pl": "Przybyłeś, by pokonać Hozoin Inshuna... prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "How did you know that?",
+      "pl": "Skąd o tym wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Heh heh. Let's just say I'm no stranger to the battlefield.\nI could tell why you were here just by looking at your face.",
+      "pl": "Heh heh. Powiedzmy, że nie jestem tu nowicjuszem na polu\nbitwy. Wywnioskowałem po twojej twarzy, po co tu\nprzyszedłeś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "...So, what have you done to prepare yourself to face Inshun?",
+      "pl": "...A więc, co zrobiłeś, aby się przygotować do walki\nz Inshunem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Nothing special.\nI'm just going to give it everything I've got.",
+      "pl": "Nic specjalnego.\nPo prostu dam z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "So soft! You're too soft!! Soft, soft, soft!\nSofter than a mochi dumpling! ...Soft!",
+      "pl": "Tak miękki! Jesteś zbyt miękki!! Miękki, miękki, miękki!\nMiększy niż kluseczka mochi! ...Miękki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "What are you talking about?\nWho the hell are you, anyway?",
+      "pl": "O czym ty mówisz?\nKim ty w ogóle jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Ah, pardon me. My name is En no Ozuma.\nI'm a shugenja, on the surface, at least.",
+      "pl": "Ach, wybacz mi. Nazywam się En no Ozuma.\nJestem shugenją, przynajmniej z pozoru."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "...On the surface?",
+      "pl": "...Z pozoru?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Mm, that's right.\nOn the surface, I'm a hot-blooded, chivalrous shugenja.\nBut in reality...",
+      "pl": "Mm, dokładnie.\nNa pozór jestem gorącym, szlachetnym shugenją.\nAle w rzeczywistości..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "...I'm a master of secret sword techniques!",
+      "pl": "...Jestem mistrzem tajnych technik szermierczych!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "...Secret sword techniques?",
+      "pl": "...Tajnych technik szermierczych?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Indeed. The techniques I specialize in demonstrate their\npower in decisive battles against powerful foes.",
+      "pl": "Rzeczywiście. Techniki, w których się specjalizuję,\nukazują swą\nsiłę w decydujących bitwach przeciw potężnym wrogom."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Whether they're unleashed the moment a powerful foe staggers,\nor the instant you perfectly evade their deadly strikes...",
+      "pl": "Czy zostaną uwolnione w momencie, gdy potężny przeciwnik\nzachwieje się, czy też w chwili, gdy perfekcyjnie unikniesz\njego śmiertelnych ataków..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "...These techniques are the ultimate move to decide the outcome\nof a fierce battle!",
+      "pl": "...Te techniki to ostateczny ruch, który przesądzi\no wyniku\nzażartej walki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "With one of my techniques at your disposal, you'd have an\noverwhelming advantage in your upcoming battle with Inshun.",
+      "pl": "Posiadając jedną z moich technik, zyskasz przytłaczającą\nprzewagę w nadchodzącej bitwie z Inshunem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "...Really?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Of course!\nI'm a mochi-kneader, not a lie-feeder!\nGet it!? Gahahahahaha!",
+      "pl": "Oczywiście!\nJestem wyrabiaczem *mochi*, a nie kłamcą!\nRozumiesz? Gahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "...So, how do I learn these \"secret\" sword techniques?",
+      "pl": "...Więc, jak mogę nauczyć się tych „sekretnych” technik\nmiecza?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Hehe... by cutting watermelons.",
+      "pl": "Hehe... poprzez krojenie arbuzów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Watermelons?",
+      "pl": "Arbuzy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "That's right. I'll throw watermelons at you.\nAll you have to do is cut them to pieces. That's it.",
+      "pl": "Dokładnie. Będę rzucał arbuzami.\nTwoim zadaniem jest je pokroić. To wszystko."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "...Can you really learn a secret sword technique like that?",
+      "pl": "...Czy można nauczyć się sekretnej techniki miecza w ten\nsposób?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Hehe... Don't worry.",
+      "pl": "Hehe... Nie martw się."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Situational awareness and concentration are the most important\nqualities required to master my techniques. The watermelon\ntraining I've devised is the perfect way to train both.",
+      "pl": "Świadomość sytuacyjna i koncentracja to najważniejsze cechy\npotrzebne do opanowania moich technik. Ćwiczenia z arbuzami,\nktóre opracowałem, są idealne do wytrenowania obu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "How about it? What's the harm in giving it a try?\nIf you learn this from me, beating Inshun will be a cinch.\nWell? Let's train together. C'mon, please...",
+      "pl": "Co powiesz? Jaka szkoda spróbować? Jeśli nauczysz się tego ode\nmnie, pokonanie Inshuna będzie dziecinnie proste. No?\nPotrenujmy razem. No, proszę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Sorry, but I'll pass.",
+      "pl": "Przepraszam, ale zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Hahaha! What are you talking about!?\nYou're actually dying to train with me, aren't you?\nIt's written all over your face!",
+      "pl": "Hahaha! Co ty wygadujesz!?\nW głębi duszy chcesz trenować ze mną, prawda?\nWidać to po twojej twarzy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "No, I really...",
+      "pl": "Nie, naprawdę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "Stop it, stop it! You know you want this!\nAll right, let's get started!\nI'm going to push you hard! Brace yourself!",
+      "pl": "Przestań, przestań! Wiesz, że tego chcesz!\nDobrze, zaczynamy!\nDam ci naprawdę w kość! Przygotuj się!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "Those secret sword techniques do sound interesting...\nAll right, I'll train with you.",
+      "pl": "Te sekretne techniki miecza brzmią interesująco...\nDobrze, potrenuję z tobą."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "Hehehe... I knew you'd say that.\nIt was written all over your face.",
+      "pl": "Hehehe... Wiedziałem, że tak powiesz.\nCzytałem to na twojej twarzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "All right! Let's get started!\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Świetnie! Zaczynamy!\nDam ci naprawdę w kość! Przygotuj się!\nPopracujmy razem, młody człowieku, aż spłynie z nas pot!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Give Up",
+      "pl": "Poddaj się"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Try Again",
+      "pl": "Spróbuj ponownie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Yeah, let me try again.",
+      "pl": "Tak, spróbuję ponownie."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcje"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Yeah, let me try again.",
+      "pl": "Tak, spróbuję ponownie."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcje"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Train",
+      "pl": "Trenuj"
+    }
+  ]
+}

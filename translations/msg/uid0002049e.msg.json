@@ -1,0 +1,38 @@
+{
+  "file": "uid0002049e.msg",
+  "speakers_hint": [
+    "Ninja #10"
+  ],
+  "line_count": 4,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Apparently there's a mysterious inventor living in Gion.\nYou can find him if you look out for a suspicious house.",
+      "pl": "Wygląda na to, że w Gion mieszka tajemniczy wynalazca.\nMożna go znaleźć, wypatrując podejrzanego domu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "He seems to have a talent for creating strange inventions, so be\nsure to visit him, he might just be able to make something useful\nfor you.",
+      "pl": "Podobno ma talent do tworzenia dziwacznych wynalazków,\nwięc\nwarto go odwiedzić. Może uda mu się coś dla pana zrobić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

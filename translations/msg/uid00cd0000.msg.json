@@ -1,0 +1,60 @@
+{
+  "file": "uid00cd0000.msg",
+  "speakers_hint": [
+    "Excited Man",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 70,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I was watchin' ya! You're seriously strong!\nWhat school do you belong to?",
+      "pl": "Obserwowałem cię! Jesteś naprawdę silny!\nZ jakiej szkoły pochodzisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm self-taught.",
+      "pl": "Uczę się sam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Self-taught? Really?\nCan ya really get that strong without a school?",
+      "pl": "Sam? Naprawdę?\nCzy można osiągnąć taką siłę bez szkoły?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Now that you mention it, I did spend some time at the Yoshioka.",
+      "pl": "Teraz, kiedy o tym wspominasz, spędziłem trochę czasu\nw Yoshioka."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Yoshioka? You mean the Yoshioka Dojo in Kyo?",
+      "pl": "Yoshioka? Masz na myśli Yoshioka Dojo w Kioto?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I knew it! I had a feelin' that was the case.\nThere's no way someone without a school could be that strong.",
+      "pl": "Wiedziałem to! Miałem przeczucie, że tak jest.\nNie ma mowy, żeby ktoś bez szkoły mógł być tak potężny."
+    }
+  ]
+}

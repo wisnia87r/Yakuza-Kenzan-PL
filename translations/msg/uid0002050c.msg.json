@@ -1,0 +1,82 @@
+{
+  "file": "uid0002050c.msg",
+  "speakers_hint": [
+    "Yukizasaya Head Clerk",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 10,
+  "word_count": 103,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah... I see.\nSo you were their target from the beginning.",
+      "pl": "Ach... rozumiem.\nZatem od samego początku byli państwa celem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You handed over <Color:255,255,200,255>Yukizasaya's Payment<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Zapłatę od Yukizasayi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yeah... Sorry about that.\nYou shouldn't have been dragged into this mess.",
+      "pl": "Tak... Przepraszam za to.\nNie powinienem być wciągany w ten bałagan."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Not at all. Don't worry about it.\nWe got our money back, that's all that matters.\nWell, here's your payment. Take it.",
+      "pl": "Wcale nie. Nie martw się o to.\nOdzyskaliśmy pieniądze, a to najważniejsze.\nNo, proszę, oto pańska zapłata. Weź ją."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Man... ya sure do attract some strange people, Tatsuya-han.",
+      "pl": "Człowieku... naprawdę przyciągasz dziwne osoby,\nTatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Yeah...\nIt doesn't show any signs of stopping, either.",
+      "pl": "Tak...\nWygląda na to, że to się nie skończy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Hahaha! Now, now.\nIt just proves how much everyone values your skills, Tatsuya-han.",
+      "pl": "Hahaha! No, no.\nTo tylko dowodzi, jak bardzo wszyscy cenią twoje\numiejętności, Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "If anything comes up in the future, I'll be countin' on ya.\nSee ya 'round!",
+      "pl": "Jeśli w przyszłości coś się wydarzy, będę na ciebie\nliczył.\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

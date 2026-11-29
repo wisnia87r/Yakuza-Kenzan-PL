@@ -1,0 +1,24 @@
+{
+  "file": "uid0102045b.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 20,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm? Is that...)",
+      "pl": "(Hm? Czy to...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Yes, I recognize him from the wanted poster...\n \"Palanquin-Killer Seitakichi,\" right?\n So this is where he's hiding...)",
+      "pl": "(Tak, rozpoznaję go z poszukiwanego listu...\n \"Zabójca Noszy Seitakichi,\" prawda?\n Więc tutaj się ukrywa...)"
+    }
+  ]
+}

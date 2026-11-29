@@ -1,0 +1,185 @@
+{
+  "cutscene": "c11_0060",
+  "par_file": "USRDIR/bin/auth/c11_0060/c11_0060.par",
+  "cmn_par": "C11_0060_cmn.par",
+  "line_count": 22,
+  "word_count": 116,
+  "entries": [
+    {
+      "track_offset": 26880,
+      "index": 0,
+      "start_frame": 117,
+      "end_frame": 162,
+      "en": "No...",
+      "pl": "Nie..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 1,
+      "start_frame": 174,
+      "end_frame": 238,
+      "en": "I don't want to go.",
+      "pl": "Nie chcę stąd wyjeżdżać."
+    },
+    {
+      "track_offset": 26880,
+      "index": 2,
+      "start_frame": 282,
+      "end_frame": 338,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 3,
+      "start_frame": 344,
+      "end_frame": 421,
+      "en": "You want to stay in Gion!?",
+      "pl": "Chcesz zostać w Gion?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 4,
+      "start_frame": 428,
+      "end_frame": 476,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 26880,
+      "index": 5,
+      "start_frame": 488,
+      "end_frame": 607,
+      "en": "...I don't want to go to Edo.",
+      "pl": "...Nie chcę jechać do Edo."
+    },
+    {
+      "track_offset": 26880,
+      "index": 6,
+      "start_frame": 609,
+      "end_frame": 664,
+      "en": "But why?",
+      "pl": "Ale dlaczego?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 7,
+      "start_frame": 665,
+      "end_frame": 776,
+      "en": "Are you fully aware of how dangerous that could be?",
+      "pl": "Czy wiesz, jak to może być niebezpieczne?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 8,
+      "start_frame": 777,
+      "end_frame": 823,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 26880,
+      "index": 9,
+      "start_frame": 831,
+      "end_frame": 894,
+      "en": "No matter how dangerous it is...",
+      "pl": "Niezależnie od tego, jak bardzo niebezpieczne to będzie..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 10,
+      "start_frame": 895,
+      "end_frame": 1133,
+      "en": "No matter how difficult it is...",
+      "pl": "Niezależnie od tego, jak bardzo będzie trudno..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 11,
+      "start_frame": 967,
+      "end_frame": 1133,
+      "en": "I like Gion and the Tsuruya.",
+      "pl": "Lubię Gion i Tsuruyę."
+    },
+    {
+      "track_offset": 26880,
+      "index": 12,
+      "start_frame": 1180,
+      "end_frame": 1244,
+      "en": "And...",
+      "pl": "I..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 13,
+      "start_frame": 1345,
+      "end_frame": 1504,
+      "en": "I see... You want to stay with him, don't you?",
+      "pl": "Rozumiem... Chcesz zostać z nim, tak?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 14,
+      "start_frame": 1631,
+      "end_frame": 1677,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 26880,
+      "index": 15,
+      "start_frame": 1680,
+      "end_frame": 1817,
+      "en": "Mister... no, Kiryu-san...",
+      "pl": "Panie... nie, Kiryu-san..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 16,
+      "start_frame": 1824,
+      "end_frame": 1942,
+      "en": "I want to grow up with him by my side.",
+      "pl": "Chcę dorastać, mając go u swego boku."
+    },
+    {
+      "track_offset": 26880,
+      "index": 17,
+      "start_frame": 1948,
+      "end_frame": 2045,
+      "en": "Haruka... You...",
+      "pl": "Haruka... Ty..."
+    },
+    {
+      "track_offset": 26880,
+      "index": 18,
+      "start_frame": 2068,
+      "end_frame": 2215,
+      "en": "...You're a stubborn one, just like your father.",
+      "pl": "...Jesteś uparta, dokładnie jak twój ojciec."
+    },
+    {
+      "track_offset": 26880,
+      "index": 19,
+      "start_frame": 2267,
+      "end_frame": 2360,
+      "en": "...All right, so be it.",
+      "pl": "...Dobrze, niech tak będzie."
+    },
+    {
+      "track_offset": 26880,
+      "index": 20,
+      "start_frame": 2416,
+      "end_frame": 2567,
+      "en": "When I have the time again, do you\nmind if I come see you at Tsuruya?",
+      "pl": "Kiedy znajdę czas, czy mogę\nponownie zajrzeć do Tsuruya?"
+    },
+    {
+      "track_offset": 26880,
+      "index": 21,
+      "start_frame": 2575,
+      "end_frame": 2695,
+      "en": "Mm! You can visit whenever you like, Grandpa!",
+      "pl": "Mm! Możesz mnie odwiedzać kiedy chcesz, dziadku!"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "file": "uid01830591.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Firing that thing in the middle of Gion... What a scumbag.\n I'll get the authorities here right away.)",
+      "pl": "(Strzelanie w środku Gion... Jakie plugastwo.\nNatychmiast wezwę straż!)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Aha!\nThat's definitely \"Palanquin-Killer Seitakichi\"!",
+      "pl": "Aha!\nTo na pewno \"Pogromca Noszy Seitakichi\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

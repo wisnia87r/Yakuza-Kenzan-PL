@@ -1,0 +1,52 @@
+{
+  "file": "uid06b000dc.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's something on this jar...)",
+      "pl": "(Na słoiku coś jest...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take the locker key?",
+      "pl": "Wziąć klucz do szafki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>Locker Key C-3<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Klucz do Szafki C-3<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Na razie go tu zostawię...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Weź to"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie bierz tego"
+    }
+  ]
+}

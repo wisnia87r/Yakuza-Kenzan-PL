@@ -1,0 +1,94 @@
+{
+  "file": "uid01e9005e.msg",
+  "speakers_hint": [
+    "Shady Gambler 1"
+  ],
+  "line_count": 12,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "First, let's pick the banker.",
+      "pl": "Najpierw wybierzmy bankiera."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm the banker.",
+      "pl": "Ja będę bankierem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "How much you wanna wager?",
+      "pl": "Ile chcesz postawić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's do this.",
+      "pl": "Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "My turn.",
+      "pl": "Moja kolej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I'll roll again.",
+      "pl": "Rzucam jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Time to settle our bets.",
+      "pl": "Czas rozliczyć zakłady."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You're the banker.",
+      "pl": "Ty jesteś bankierem."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Time to change the banker.",
+      "pl": "Czas zmienić bankiera."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Wanna keep playing?",
+      "pl": "Chcesz grać dalej?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "I'm tapped out.\nIt's time I went home.",
+      "pl": "Wydałem już wszystko.\nCzas wracać do domu."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Well, that's it for you.\nNext time, huh?",
+      "pl": "No cóż, to wszystko na dziś.\nDo zobaczenia następnym razem."
+    }
+  ]
+}

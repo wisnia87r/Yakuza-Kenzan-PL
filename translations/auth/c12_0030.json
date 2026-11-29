@@ -1,0 +1,33 @@
+{
+  "cutscene": "c12_0030",
+  "par_file": "USRDIR/bin/auth/c12_0030/c12_0030.par",
+  "cmn_par": "C12_0030_cmn.par",
+  "line_count": 3,
+  "word_count": 15,
+  "entries": [
+    {
+      "track_offset": 49756,
+      "index": 0,
+      "start_frame": 325,
+      "end_frame": 393,
+      "en": "That's right.",
+      "pl": "Zgadza się."
+    },
+    {
+      "track_offset": 49756,
+      "index": 1,
+      "start_frame": 398,
+      "end_frame": 562,
+      "en": "Oharu's a woman too, after all...",
+      "pl": "W końcu Oharu to też kobieta..."
+    },
+    {
+      "track_offset": 49756,
+      "index": 2,
+      "start_frame": 911,
+      "end_frame": 1074,
+      "en": "Yoshino, have a drink!\nYou were great!",
+      "pl": "Yoshino, napij się!\nŚwietna robota!"
+    }
+  ]
+}

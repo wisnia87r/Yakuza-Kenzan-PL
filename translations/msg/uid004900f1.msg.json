@@ -1,0 +1,46 @@
+{
+  "file": "uid004900f1.msg",
+  "speakers_hint": [
+    "Lively Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 59,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What's wrong?\nYou look rather down.",
+      "pl": "Co się stało?\nWyglądasz jakoś przygnębiony."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, it's just... I'm a bit short on cash at the moment.",
+      "pl": "Nie, to tylko... brakuje mi trochę gotówki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Eh? You're short on cash?\nThen, why not take up some kakemawari work?",
+      "pl": "Ech? Brakuje ci pieniędzy?\nMoże spróbuj swoich sił w kakemawari?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Why don't you try asking around the nearby shops?\nI'm sure they'll have plenty of work for someone like you.",
+      "pl": "Może zapytaj w pobliskich sklepach?\nNa pewno znajdą ci jakąś pracę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "That's a good idea...\nThanks for the help.",
+      "pl": "To dobry pomysł...\nDziękuję za pomoc."
+    }
+  ]
+}

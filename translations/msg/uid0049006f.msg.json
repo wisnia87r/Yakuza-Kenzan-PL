@@ -1,0 +1,38 @@
+{
+  "file": "uid0049006f.msg",
+  "speakers_hint": [
+    "Shopkeeper"
+  ],
+  "line_count": 4,
+  "word_count": 57,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Excuse me.\nAren't you the gentleman who gave my boy that shirohebi?",
+      "pl": "Przepraszam pana.\nCzy nie jest pan tym, który dał mojemu synowi to\nshirohebi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Thanks to you, our business has completely turned around...\nIt's a miracle! We're finally going to be able to pay off our debts.\nI really can't thank you enough.",
+      "pl": "Dzięki panu nasz interes odżył...\nTo cud! Wreszcie uda nam się spłacić długi.\nNaprawdę nie wiem, jak panu podziękować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This dango's our shop's pride and joy!\nPlease, take one!",
+      "pl": "Te dango to nasza duma i chluba!\nProszę, częstuj się!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Three Color Dango<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Trójkolorowe Dango<Color:Default>."
+    }
+  ]
+}

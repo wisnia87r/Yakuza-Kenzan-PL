@@ -1,0 +1,55 @@
+{
+  "file": "uid01830592.msg",
+  "speakers_hint": [
+    "Hikozaemon",
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 6,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... I've been... defeated...",
+      "pl": "Ugh... Zostałem... pokonany..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...All right, time to call the warden.)",
+      "pl": "(Dobrze, czas wezwać dozorcę.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Aha!\nThat's definitely \"Kodachi Hikozaemon\"!",
+      "pl": "Aha!\nTo na pewno \"Kodachi Hikozaemon\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 EXP."
+    }
+  ]
+}

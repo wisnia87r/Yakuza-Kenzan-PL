@@ -1,0 +1,326 @@
+{
+  "file": "uid01c00061.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Poor Man",
+    "Poor Woman",
+    "dummy",
+    "Shokichi",
+    "Angry Loan Shark",
+    "Loan Shark's Henchman",
+    "Middle-Aged Debt Collector",
+    "Inexperienced Kakemawari"
+  ],
+  "line_count": 44,
+  "word_count": 581,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I won!\nShokichi's debt will be going to the Azamiya.\nNow, I'll just head inside...",
+      "pl": "Zwyciężyłem!\nDług Shokichiego trafi do Azamiyi.\nTeraz tylko wejdę do środka..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(...It's empty. There's no one here...)",
+      "pl": "(...Pusto. Tu nikogo nie ma...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Shokichi slipped away quietly while you guys were busy fighting.",
+      "pl": "Shokichi wymknął się, kiedy byliście zajęci walką."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "He's piled up a mountain of debt.\nI doubt he'll ever show his face around these parts again...",
+      "pl": "Narobił ogromnych długów.\nWątpię, by kiedykolwiek jeszcze pokazał się w tych\nokolicach..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(I've been played for a fool!\n So much for collecting Shokichi's debt...)",
+      "pl": "(Dałem się nabrać!\nNo cóż, zbieranie długu Shokichiego to klapa...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I've come to collect 1両 on behalf of the Azamiya!\nOpen up! Now!",
+      "pl": "Przybyłem po 1 ryo w imieniu Azamiyi!\nOtwórz drzwi! Natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I-I'm truly sorry everyone...\nP-Please, calm down.\nI really want to pay my debts, but...",
+      "pl": "P-Przepraszam was wszystkich...\nPr-Proszę, uspokójcie się.\nNaprawdę chcę spłacić długi, ale..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I'm a bit strapped for cash at the moment, so I couldn't possibly\npay off all of you...\nHowever, I should have enough to pay just one of you...",
+      "pl": "Mam trochę ciasno z gotówką, więc nie jestem w stanie spłacić\nwas wszystkich... Powinienem jednak mieć wystarczająco, by\nzapłacić tylko jednemu z was..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hm... I've got it!\nHow about you guys have some sort of contest and I'll pay\nthe winner?",
+      "pl": "Hm... mam pomysł!\nCo powiecie na jakiś konkurs i zapłacę zwycięzcy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Hmm... well, if he can only pay one of us back...\nThen we have no other choice!\nIf anyone has an idea on what we should do, speak up now~!",
+      "pl": "Hmm... skoro może spłacić tylko jednego z nas...\nTo nie mamy innego wyjścia!\nJeśli ktoś ma jakiś pomysł, niech się teraz odezwie~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "How about a game of rock, paper, scissors?",
+      "pl": "A co powiecie na kamień, papier, nożyce?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "What kinda childish crap is that!?\nIf I lost like that, I'd just complain, beat up the winner, and take\nthe money regardless!",
+      "pl": "Co to za dziecinada!? Gdybym przegrał w ten sposób, tylko bym\nsię skarżył, sprać zwycięzcę i i tak zabrał pieniądze!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "...Let's just settle this with a fight! If I lose like that, I'll have\nnothing to complain about! Though, it's not like any of you\nare capable of beating me... Bwahahaha!",
+      "pl": "...Rozwiążmy to walką! Jeśli przegram w ten sposób, nie będę\nmiał się o co obrażać! Chociaż, nie sądzę, by któryś z was był\nw stanie mnie pokonać... Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "How about a fight?",
+      "pl": "A co z walką?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Oh, that's what I was thinkin' too! If I lose like that, I'll have\nnothing to complain about! Though, it's not like any of you\nare capable of beating me... Bwahahaha!",
+      "pl": "O, ja też o tym myślałem! Jeśli przegram w ten sposób, nie\nbędę miał się o co obrażać! Chociaż, nie sądzę, by któryś\nz was był w stanie mnie pokonać... Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "I don't have a suggestion... Decide amongst yourselves.",
+      "pl": "Nie mam żadnej propozycji... Zdecydujcie sami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "In that case, let's settle this with a fight! If I lose like that, I'll have\nnothing to complain about! Though, it's not like any of you are\ncapable of beating me... Bwahahaha!",
+      "pl": "W takim razie rozstrzygnijmy to walką! Jeśli przegram, nie\nbędę miał czego się czepiać! Chociaż wątpię, by któryś z was\nbył w stanie mnie pokonać... Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Needless to say, anyone who isn't confident in their strength\nis free to give up now!\nBut, I'd hate to see you end up with nothing after coming so far!",
+      "pl": "Oczywiście, każdy, kto nie jest pewny swoich sił, może się\nwycofać! Ale nie chciałbym, żebyście po takim wysiłku wyszli\nz niczym!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "If I don't collect the debt, the oyabun's gonna be pissed and\nI'll be sent straight to hell... I'm going to fight!\nBut don't go usin' any weapons, all right!?",
+      "pl": "Jeśli nie odzyskam długu, oyabun będzie wściekły i\nwyślą mnie prosto do piekła... Zamierzam walczyć!\nAle nie używajcie broni, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Fine by me! It may not look like it, but I'm well versed in all\nforms of martial arts... I won't be beaten so easily!\nMay the best man win!",
+      "pl": "Świetnie! Możesz nie wierzyć, ale znam się na wszystkich\nformach sztuk walki... Nie dam się tak łatwo pokonać!\nNiech wygra najlepszy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Well, I guess there's no way around it...\nIf I can't collect the money today, who knows if I'll ever get it.\nI take it you'll be joining in too, won't you?",
+      "pl": "No cóż, chyba nie ma innego wyjścia... Jeśli nie uda mi się\ndziś zebrać pieniędzy, to kto wie, czy kiedykolwiek mi je\noddadzą. Zakładam, że i ty się dołączysz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "No, I'm not fighting...",
+      "pl": "Nie, nie zamierzam walczyć..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "We won't let you jump into the fight halfway through!\nOr have you changed your mind? Will you fight us for the right\nto claim Shokichi's debt?",
+      "pl": "Nie pozwolimy ci dołączyć do walki w połowie! Czy może jednak\nzmieniłeś zdanie? Czy zawalczysz o prawo do ściągnięcia długu\nShokichiego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "I'll let you guys fight it out amongst yourselves...",
+      "pl": "Pozwólcie wam walczyć między sobą..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "If you're not going to fight, then step aside!\nI'm going to win and get my money back from Shokichi!",
+      "pl": "Jeśli nie chcesz walczyć, to zejdź z drogi!\nJa wygram i odzyskam pieniądze od Shokichiego!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "W-Well then, let the fight for the right to collect my debt begin!\nF-Fight!",
+      "pl": "W-W takim razie niech rozpocznie się walka o prawo do\nściągnięcia\nmojego długu! Walcz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "I'll fight.",
+      "pl": "Zawalczę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "W-Well then, let the fight for the right to collect my debt begin!\nF-Fight!",
+      "pl": "W-W takim razie niech rozpocznie się walka o prawo do\nściągnięcia\nmojego długu! Walcz!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Shokichi-han!\nWould you please pay back your debt!?",
+      "pl": "Shokichi-han!\nCzy mógłbyś wreszcie spłacić dług?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "P-Please, cut me some slack~!",
+      "pl": "P-Proszę, okaż mi litość~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Open this door right now and pay up!",
+      "pl": "Otwórz drzwi natychmiast i zapłać!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "I-I can't~!",
+      "pl": "N-Nie dam rady~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Pay up now or I'll send you straight to hell~!",
+      "pl": "Zapłać od razu, albo pożałujesz~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "I-I'm so sorry~!",
+      "pl": "P-Przepraszam cię bardzo~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Get out here right now~!\nShokichi~!!",
+      "pl": "Wyjdź stąd natychmiast~!\nShokichi~!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "P-Please, forgive me~!",
+      "pl": "P-Proszę, daruj mi~!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Rock, Paper, Scissors",
+      "pl": "Papier, kamień, nożyce"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Fight",
+      "pl": "Walcz"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Suggest Nothing",
+      "pl": "Nie proponuj nic"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Fight",
+      "pl": "Walcz"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Fight",
+      "pl": "Nie walcz"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Fight After All",
+      "pl": "Walcz jednak"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Fight After All",
+      "pl": "Nie walcz jednak"
+    }
+  ]
+}

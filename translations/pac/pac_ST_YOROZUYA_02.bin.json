@@ -1,0 +1,30 @@
+{
+  "file": "pac_ST_YOROZUYA_02.bin",
+  "count": 3,
+  "entries": [
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Maybe I should buy a souvenir...",
+      "pl": "Może powinienem kupić jakąś pamiątkę..."
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I don't know what to buy...",
+      "pl": "Nie wiem, co kupić..."
+    },
+    {
+      "entry_idx": 16,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ooh, such an unusual piece...",
+      "pl": "Och, jaki niezwykły przedmiot..."
+    }
+  ]
+}

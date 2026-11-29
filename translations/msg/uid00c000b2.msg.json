@@ -1,0 +1,61 @@
+{
+  "file": "uid00c000b2.msg",
+  "speakers_hint": [
+    "Osaki",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 7,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Huh!?\nYou want me to go to Higashiyama Shopping District right now?",
+      "pl": "Co?! \nChcesz, żebym teraz poszła do dzielnicy handlowej\nHigashiyama?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "But why?",
+      "pl": "Ale po co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Just go.\nIf everything goes well... your troubles might just come to an\nend.",
+      "pl": "Po prostu idź.\nJeśli wszystko pójdzie dobrze... twoje problemy mogą się\nskończyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "A-Ah... I'm not sure I understand, but...\nAll right, I'll go...",
+      "pl": "A-Ach... Nie jestem pewna, co masz na myśli, ale...\nDobrze, pójdę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Yeah, make sure to show up...",
+      "pl": "Tak, upewnij się, że się pojawisz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I know what I'm doing is wrong, I really do.\nBut... I won't stop borrowing money until Kisuke-han finally\nnotices me...",
+      "pl": "Wiem, że postępuję źle, naprawdę.\nAle... nie przestanę pożyczać pieniędzy, dopóki Kisuke-han\nfinally mnie nie zauważy..."
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "file": "uid00490047.msg",
+  "speakers_hint": [
+    "Candyman",
+    "Kiryu"
+  ],
+  "line_count": 24,
+  "word_count": 236,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, hello!",
+      "pl": "Och, dzień dobry!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I want to buy some candy.",
+      "pl": "Chciałbym kupić trochę słodyczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Sure, please pick out whatever ya want.",
+      "pl": "Jasne, wybierz sobie, co chcesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I hope you buy some candy next time ya visit.",
+      "pl": "Mam nadzieję, że jeszcze kiedyś tu zajdziesz po\nsłodkości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You're carrying too much.\nYou can buy from me after you lighten your load.",
+      "pl": "Niesiesz za dużo.\nKup ode mnie, jak się odciążysz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thanks for choosin' me for all your candy needs.",
+      "pl": "Dziękuję, że wybrałeś mnie, by zaspokoić twoje potrzeby\nodnośnie słodyczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Thanks for choosin' me for all your candy needs.",
+      "pl": "Dziękuję, że wybrałeś mnie, by zaspokoić twoje potrzeby\nodnośnie słodyczy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Oh, hello, sir!\nDo ya still want some syrup? Apparently, it's an ingredient in the\nforeign dessert called \"castella.\"",
+      "pl": "Och, dzień dobry, panie!\nCzy nadal interesuje pana syrop? Podobno jest składnikiem\nzagranicznego deseru zwanego „castella”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Yes, that would be great.",
+      "pl": "Tak, byłoby wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hello, sir!",
+      "pl": "Dzień dobry, panie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella\".\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego „castella”.\nCzy wiesz coś o składnikach takich jak „cukier”, „syrop”,\n„jaja” lub „aromat”?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" and \"flawa\"...\nAre ya sure? I've never heard any of those words before.\nBut, given that they're ingredients for a dessert, then maybe...",
+      "pl": "„Cukier”, „syrop”, „jaja” i „aromat”...\nCzy pan jest pewien? Nigdy nie słyszałem tych słów.\nAle skoro to składniki na deser, to może…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "...Okay. I think \"seeryup\" is supposed to be \"syrup.\"\nIf that's the case, I'd be happy to let ya have some.",
+      "pl": "...Rozumiem. Chyba „syrop” to ma być „syrop”.\nJeśli tak, to z przyjemnością ci go sprzedam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Yes, that would be great.",
+      "pl": "Tak, byłoby wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Unfortunately, I can't just give it away for free.\nBut I'll sell ya some for 50文. How does that sound?",
+      "pl": "Niestety, nie mogę oddać go za darmo.\nAle mogę ci go sprzedać za 50文. Jak brzmi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "...Sorry, but I can't buy it right now.",
+      "pl": "...Przepraszam, ale teraz nie mogę go kupić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Understood.\nFeel free to come back later if ya change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "...I'll take it.",
+      "pl": "...Wezmę to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "You got some <Color:255,255,200,255>Syrup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Syrop<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Enjoy your syrup! Thanks for your business!",
+      "pl": "Smacznego syropu! Dziękuję za interesy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "...I want to buy it, but I don't have enough money.",
+      "pl": "...Chciałbym to kupić, ale nie mam wystarczająco\npieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Come back when ya have enough money to afford the syrup.",
+      "pl": "Wracaj, kiedy będziesz miał dość pieniędzy, żeby kupić\nsyrop."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

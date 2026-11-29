@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000003.msg",
+  "speakers_hint": [
+    "Thieving Bushi"
+  ],
+  "line_count": 6,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey. Hand over all your money.\nIt's wasted on the likes of you anyway.\nI'll put it to better use myself.",
+      "pl": "Ej. Oddaj wszystkie pieniądze.\nI tak byś je zmarnował, na takiego jak ty.\nJa już lepiej je wykorzystam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What's taking so long? Hurry up and hand it over!\nGuess I'll have to get through to you the hard way...",
+      "pl": "Co tak długo? Szybko wyciągaj sakiewkę!\nWygląda na to, że będę musiał cię do tego przekonać...\nna siłę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "P-Please let me go...\nI was just messing around.",
+      "pl": "P-Proszę, puść mnie...\nTo była tylko głupia zabawa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Here, how about you take this and forgive me...",
+      "pl": "Proszę, weź to i daruj mi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "P-Please let me go...",
+      "pl": "P-Proszę, puść mnie..."
+    }
+  ]
+}

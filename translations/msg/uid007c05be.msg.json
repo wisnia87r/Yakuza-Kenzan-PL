@@ -1,0 +1,74 @@
+{
+  "file": "uid007c05be.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 9,
+  "word_count": 42,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm?)",
+      "pl": "(Hm?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(A turtle...)",
+      "pl": "(Żółw...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "The turtle is lying on its back and can't turn over.\nHelp it?",
+      "pl": "Żółw leży na grzbiecie i nie może się przewrócić.\nPomóc mu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...I'll leave it alone.)",
+      "pl": "(...Zostawię go w spokoju.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You helped the turtle.",
+      "pl": "Pomogłeś żółwiowi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "It seems to be happy now.",
+      "pl": "Wygląda na zadowolonego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "(There's an unusual pattern on its shell...)",
+      "pl": "(Na jego skorupie jest niezwykły wzór...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Help It",
+      "pl": "Nie pomagaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Help It",
+      "pl": "Pomóż"
+    }
+  ]
+}

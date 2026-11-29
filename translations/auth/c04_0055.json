@@ -1,0 +1,17 @@
+{
+  "cutscene": "c04_0055",
+  "par_file": "USRDIR/bin/auth/c04_0055/c04_0055.par",
+  "cmn_par": "C04_0055_cmn.par",
+  "line_count": 1,
+  "word_count": 4,
+  "entries": [
+    {
+      "track_offset": 25556,
+      "index": 0,
+      "start_frame": 134,
+      "end_frame": 192,
+      "en": "Hold it right there.",
+      "pl": "Stój! Nie ruszaj się."
+    }
+  ]
+}

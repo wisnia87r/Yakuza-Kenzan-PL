@@ -1,0 +1,39 @@
+{
+  "file": "uid008302be.msg",
+  "speakers_hint": [
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Aha!\nThat's definitely \"Kawatare Nonbei\"!",
+      "pl": "Aha!\nTo na pewno \"Kawatare Nonbei\"!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It's a shame we couldn't make him commit seppuku...\nbut there's no use dwelling on it now.\nHere's your reward! Please accept it!",
+      "pl": "Szkoda, że nie udało nam się zmusić go do popełnienia\nseppuku... alę nie ma sensu o tym myśleć. Oto twoja nagroda!\nProszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

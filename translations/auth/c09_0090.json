@@ -1,0 +1,33 @@
+{
+  "cutscene": "c09_0090",
+  "par_file": "USRDIR/bin/auth/c09_0090/c09_0090.par",
+  "cmn_par": "C09_0090_cmn.par",
+  "line_count": 3,
+  "word_count": 17,
+  "entries": [
+    {
+      "track_offset": 70496,
+      "index": 0,
+      "start_frame": 47,
+      "end_frame": 176,
+      "en": "Shit! Stand your ground, men!",
+      "pl": "Do cholery! Trzymajcie pozycje, żołnierze!"
+    },
+    {
+      "track_offset": 70496,
+      "index": 1,
+      "start_frame": 285,
+      "end_frame": 383,
+      "en": "If that's how it is, we'll just kill you both!",
+      "pl": "Skoro tak chcesz, zabijemy was obydwu!"
+    },
+    {
+      "track_offset": 70496,
+      "index": 2,
+      "start_frame": 399,
+      "end_frame": 475,
+      "en": "Men, attack!",
+      "pl": "Atakujcie!"
+    }
+  ]
+}

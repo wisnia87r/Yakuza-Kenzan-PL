@@ -1,0 +1,25 @@
+{
+  "file": "uid017c0084.msg",
+  "speakers_hint": [
+    "Odachi 2: Attack",
+    "Odachi 1: Defense"
+  ],
+  "line_count": 2,
+  "word_count": 71,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Attacks with two-handed weapons have a wider swing range and\ngenerally have more force than other weapons.\n\nUse the power of these weapons to mow your enemies down and\ndestroy them.",
+      "pl": "Ataki z bronią oburęczną mają szerszy zasięg i\nzazwyczaj większą siłę niż ataki inną bronią.\n\nWykorzystaj moc tych broni, by zmieść wrogów z\nziemi i doszczętnie ich zniszczyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Odachi and other heavy weapons can only be used two-handed.\nDefending with these weapons can even block bullet attacks.\n\nThe single and dual sword styles have other advantages, so be\nsure to switch styles according to the current battle situation.",
+      "pl": "Odachi i inna ciężka broń można używać wyłącznie\noburącz. Blokowanie z tą bronią pozwala nawet zatrzymać\nognie broni palnej.\n\nStyle walki jedno- i dwuręczne mają inne zalety, więc\nnie zapomnij zmieniać stylu w zależności od sytuacji na\nbatalii."
+    }
+  ]
+}

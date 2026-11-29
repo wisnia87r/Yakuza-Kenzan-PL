@@ -1,0 +1,62 @@
+{
+  "file": "pac_ST_KIYOMIZU_JNT.bin",
+  "count": 7,
+  "entries": [
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What a magnificent view...",
+      "pl": "Jakiż to wspaniały widok..."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Phew...",
+      "pl": "Uff..."
+    },
+    {
+      "entry_idx": 25,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Kimoimimizuzura izzo bagniftysend...",
+      "pl": "Kimoimimizuzura izzo bagniftysend..."
+    },
+    {
+      "entry_idx": 26,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Man, I wish I could go to Gion...",
+      "pl": "Ach, chciałbym się dostać do Gion..."
+    },
+    {
+      "entry_idx": 27,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "He could be anywhere by now......",
+      "pl": "Pewnie już jest gdzieś daleko..."
+    },
+    {
+      "entry_idx": 29,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hey there, young man!",
+      "pl": "Hej, młody człowieku!"
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Haha... This is it...",
+      "pl": "Haha... To jest to..."
+    }
+  ]
+}

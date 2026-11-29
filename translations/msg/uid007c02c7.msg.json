@@ -1,0 +1,90 @@
+{
+  "file": "uid007c02c7.msg",
+  "speakers_hint": [
+    "Friendly Dog",
+    "Kiryu",
+    "Weak Dog",
+    "Dog"
+  ],
+  "line_count": 11,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Woof...",
+      "pl": "...Hau..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Maybe I should feed him some more...)",
+      "pl": "(Może powinienem go jeszcze trochę nakarmić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(No, I'd better not...)",
+      "pl": "(Nie, lepiej tego nie robić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...Woof!!\n...*ptui*",
+      "pl": "...Hau!!\n...*pluj*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(...Guess that was a bit too much for him.)",
+      "pl": "(...Wygląda na to, że trochę za dużo mu dałem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Woof!!\nWoof! Woof!",
+      "pl": "Hau!!\nHau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(Looks like he's back to his old self now.)",
+      "pl": "(Wygląda na to, że wrócił do siebie.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "...Woof! Woof!\nWoof! Woof!!",
+      "pl": "...Hau! Hau!\nHau! Hau!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "(Hm? Is he... trying to tell me something?)",
+      "pl": "(Hm? Czy on... próbuje mi coś przekazać?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Woof! Woof!",
+      "pl": "Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "(Might as well follow him...)",
+      "pl": "(Może jak za nim podążę...)"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "uid017c0470.msg",
+  "speakers_hint": [
+    "Scarecrow Formations"
+  ],
+  "line_count": 3,
+  "word_count": 102,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Scarecrow formations are training exercises in which you must cut\ndown all the scarecrows that pop up from under the floor in the\nshortest time possible.\n\nDestroy all the scarecrows within the time limit to learn sword\ntechniques and earn prizes from Koetsu's personal collection.",
+      "pl": "Formacje Strachów to trening, w którym musisz jak\nnajszybciej rozsiec wszystkie strachy, które wyłaniają się\nspod podłogi.\n\nZniszcz wszystkie strachy w wyznaczonym czasie, aby poznać\nnowe techniki szermierskie i zdobyć nagrody z prywatnej\nkolekcji Koetsu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Be warned however, <Color:255,255,0,255>spears will shoot up from the floor<Color:Default>.\nIf you come into contact with a spear as it shoots up, you'll be\nknocked down, wasting valuable time.",
+      "pl": "Uważaj jednak, <Color:255,255,0,255>z podłogi będą wystrzeliwać włócznie<Color:Default>.\nDotknięcie wystrzelającej włóczni powali cię, co zmarnuje\ncenny czas."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "In the more challenging scarecrow formations, you'll also encounter\n<Color:255,255,0,255>armored scarecrows<Color:Default>, which require multiple attacks to destroy, and\n<Color:255,255,0,255>archer scarecrows<Color:Default>, which will test your defensive and evasive skills.",
+      "pl": "W trudniejszych formacjach strachów napotkasz również\n<Color:255,255,0,255>pancerne strachy<Color:Default>, które wymagają kilku ataków, by je\nzniszczyć, oraz\n<Color:255,255,0,255>strachy-łuczników<Color:Default>, które wystawią na próbę twoje\numiejętności obronne i unikania ciosów."
+    }
+  ]
+}

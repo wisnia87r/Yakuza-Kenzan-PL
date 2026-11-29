@@ -1,0 +1,40 @@
+{
+  "file": "uid017c049d.msg",
+  "speakers_hint": [
+    "Palanquin Carrier Tetsutaro",
+    "Palanquin Carrier Yoshinosuke",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 14,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Here we are...",
+      "pl": "Dotarliśmy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Yasaka Shrine!!",
+      "pl": "...Świątyni Yasaka!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Thanks for ridin' with us!",
+      "pl": "Dzięki za wspólną podróż!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

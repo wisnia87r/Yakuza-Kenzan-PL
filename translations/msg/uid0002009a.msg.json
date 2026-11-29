@@ -1,0 +1,53 @@
+{
+  "file": "uid0002009a.msg",
+  "speakers_hint": [
+    "Angry Yujo",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 79,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Master Kiryu.\nThat girl in front of the main gate earlier......\nWhose child is she?",
+      "pl": "Panie Kiryu.\nTa dziewczyna przed główną bramą przed chwilą......\nCzyje to dziecko?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, you've got it wrong.\nShe's not my child.",
+      "pl": "Nie, pomyliłaś się.\nTo nie moje dziecko."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Then who is she?",
+      "pl": "W takim razie, kto ona jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "She's...... one of my customers, basically.\nShe only came to Gion because she had business with me.",
+      "pl": "Jest...... w zasadzie jedną z moich klientek.\nPrzyjechała do Gion tylko dlatego, że miała ze mną\ninteresy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "So she went out of her way to pay ya a visit...?\nAnd you still laid your hands on such a young girl?\nI thought better of ya!",
+      "pl": "Czyli specjalnie do ciebie zawitała...?\nI mimo to położyłeś ręce na tak młodej dziewczynie?\nZawiodłem się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "It's not like that at all......",
+      "pl": "Wcale nie jest tak, jak myślisz......"
+    }
+  ]
+}

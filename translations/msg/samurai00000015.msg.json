@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000015.msg",
+  "speakers_hint": [
+    "Path-Blocking Ronin"
+  ],
+  "line_count": 5,
+  "word_count": 49,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey asshole! Who the hell do you think you are!?\nThis road belongs to me now!!\nPrepare to be punished!",
+      "pl": "Ej, łajzo! Kim ty jesteś, do diabła!?\nTo teraz moja droga!\nPrzygotuj się na karę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "N-No way...\nI was, uh, joking! Just having some fun!!",
+      "pl": "N-Nie... żartowałem! Tylko się trochę\nbawiłem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "R-Right this way, sir! Please feel free to pass through!",
+      "pl": "P-Proszę bardzo, panie! Możecie śmiało przejść!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "P-Please feel free to pass through!",
+      "pl": "P-Proszę śmiało przejść!"
+    }
+  ]
+}

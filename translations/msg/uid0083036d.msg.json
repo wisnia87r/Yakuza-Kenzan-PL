@@ -1,0 +1,74 @@
+{
+  "file": "uid0083036d.msg",
+  "speakers_hint": [
+    "Angry Choji",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...So, 'bout that riddle on that scrap of paper we gave you back\nin Rakugai...\nDid ya figure somethin' out yet?",
+      "pl": "...Więc, co do tej zagadki na kartce, którą ci oddaliśmy\nw Rakugai...\nCoś już wymyśliłeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "So what do you think? Does it really seem like a legendary\ntreasure's buried in that cave?",
+      "pl": "No i jak? Czy naprawdę wydaje ci się, że legendarny\nskarb jest ukryty w tej jaskini?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...If so, I could let you inside. Whaddya say?",
+      "pl": "...Jeśli tak, mogę cię wpuścić. Co ty na to?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Yeah, let me in.",
+      "pl": "Tak, wpuść mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I see... knock yerself out then.",
+      "pl": "Rozumiem... śmiało, wchodź."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "No, never mind.",
+      "pl": "Nie, zapomnij."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Then get the hell outta here! And stay the hell away!",
+      "pl": "W takim razie zmykaj stąd! I trzymaj się z daleka!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Wyjdź"
+    }
+  ]
+}

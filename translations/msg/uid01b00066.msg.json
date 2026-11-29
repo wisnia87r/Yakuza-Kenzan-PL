@@ -1,0 +1,24 @@
+{
+  "file": "uid01b00066.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 19,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Is it just me, or are there more customers than usual...?)",
+      "pl": "(Czy to tylko mnie się wydaje, czy klientów jest dzisiaj\njakoś więcej...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Damn... I can't even get a good look...)",
+      "pl": "(Cholera... Nawet nie mogę się dobrze przyjrzeć...)"
+    }
+  ]
+}

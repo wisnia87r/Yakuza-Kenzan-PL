@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d5.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Certain Death - Dancing Cat<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Pewną Śmierć – Tańczący Kot<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A deadly technique modeled after the way a cat gracefully leaps\nas if dancing. It can be performed while running at an enemy\nfrom a distance.",
+      "pl": "Śmiertelna technika wzorowana na sposobie, w jaki kot\nz gracją skacze, niczym tańczy. Można ją wykonać podczas\nbiegu w kierunku przeciwnika z dystansu."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "uid01b00114.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Huh...? Looks like there's a note on the shoji...)",
+      "pl": "(Hm...? Wygląda na to, że na shoji jest list...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You brought a hairpin, right, Kiryu-san?\nCould you please deliver it to the woman standing\nin front of the ageya across from the dojo?",
+      "pl": "Zabierasz spinkę do włosów, prawda, Kiryu-san?\nMógłbyś ją dostarczyć kobiecie stojącej\nprzed ageya naprzeciwko dojo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I told her to expect you.\nPlease tell her, \"The weather's lovely today.\"\nI'm sure she'll understand. Thank you!",
+      "pl": "Powiedziałem jej, żeby się pana spodziewała.\nPowiedz jej: \"Dzisiaj przepiękna pogoda.\"\nJestem pewien, że zrozumie. Dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(The man who hired me asked me to bring him a hairpin...)",
+      "pl": "(Człowiek, który mnie wynajął, poprosił o spinkę do\nwłosów...)"
+    }
+  ]
+}

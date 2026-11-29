@@ -1,0 +1,31 @@
+{
+  "file": "uid00020495.msg",
+  "speakers_hint": [
+    "Ninja #1"
+  ],
+  "line_count": 3,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Did you know that by gaining experience and reaching a certain\nthreshold, your <Color:255,255,0,255>basic abilities will improve<Color:Default>?\nOur research indicates there are up to <Color:255,255,0,255>fifty levels<Color:Default>.",
+      "pl": "Czy wiedział pan, że zdobywając doświadczenie i osiągając pewien\npróg, pańskie <Color:255,255,0,255>podstawowe umiejętności się poprawią<Color:Default>? Nasze\nbadania wskazują, że można osiągnąć aż <Color:255,255,0,255>pięćdziesiąt poziomów<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "If defeating enemies on the street no longer grants you experience\npoints, return to your <Color:255,255,0,255>original objective<Color:Default> and advance the story.\nDo that, and you'll be able to gain experience again.",
+      "pl": "Jeśli pokonywanie wrogów na ulicy przestanie przynosić punkty\ndoświadczenia, wróć do <Color:255,255,0,255>pierwotnego zadania<Color:Default> i posuwaj fabułę do\nprzodu. Zrób to, a znowu będziesz mógł zdobywać doświadczenie."
+    }
+  ]
+}

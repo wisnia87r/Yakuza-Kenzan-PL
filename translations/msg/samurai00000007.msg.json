@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000007.msg",
+  "speakers_hint": [
+    "Tsujigiri"
+  ],
+  "line_count": 5,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Heh heh heh. You've come along at just the right time.\nYou're going to help me test out my new sword!",
+      "pl": "He he he. Trafiłeś idealnie! \nPomóż mi przetestować moją nową katanę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh... That's what I get for going cheap...\nI should've shelled out for a better sword...",
+      "pl": "Ugh... Tak to jest, jak się na tanio kupuje...\nPowinienem był wydać więcej na porządny miecz..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Here, this is my apology gift. Please take it.",
+      "pl": "Przyjmij to jako przeprosiny. Niech pan to weźmie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Maybe I should've been less stingy...",
+      "pl": "Może powinienem był być mniej skąpy..."
+    }
+  ]
+}

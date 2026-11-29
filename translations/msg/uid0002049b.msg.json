@@ -1,0 +1,59 @@
+{
+  "file": "uid0002049b.msg",
+  "speakers_hint": [
+    "Ninja #7"
+  ],
+  "line_count": 7,
+  "word_count": 149,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That <Color:255,255,0,255>scroll<Color:Default> I gave you <Color:255,255,0,255>describes the forging process<Color:Default> of a certain sword.\nIf you take the materials listed within and the base sword to the\nblacksmith, he'll be able to forge a new sword for you.",
+      "pl": "Ten <Color:255,255,0,255>zwój<Color:Default>, który ci dałem, <Color:255,255,0,255>opisuje proces kucia<Color:Default> pewnego miecza.\nJeśli zabierzesz wymienione w nim materiały oraz miecz bazowy\ndo kowala, będzie on mógł dla ciebie wykonać nowy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "There must be many other books out there that contain instructions\nfor forging swords.",
+      "pl": "Na pewno istnieje wiele innych ksiąg zawierających\ninstrukcje\ndotyczące kucia mieczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan o tym wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I was ordered by Koetsu-sama to do some research on swords.\nJust the other day, I traveled to a foreign land to gather information.",
+      "pl": "Pan Koetsu zlecił mi przeprowadzenie badań nad mieczami.\nKilka dni temu podróżowałem do odległego kraju, aby zebrać\ninformacje."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "This is one of the items I found while I was there, but Koetsu-sama\ntold me to give it to you as a gift, Kiryu-dono.\nPlease, take it.",
+      "pl": "To jeden z przedmiotów, które tam znalazłem, ale pan Koetsu\npowiedział mi, abym podarował go panu, panie Kiryu. Proszę,\nprzyjmij go."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>Scroll of the Holy Spirit<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zwój Ducha Świętego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "This scroll <Color:255,255,0,255>describes the forging process<Color:Default> of a certain sword.\nIf you take the materials listed within and the base sword to the\nblacksmith, he'll be able to forge a new sword for you.",
+      "pl": "Ten zwój <Color:255,255,0,255>opisuje proces kucia<Color:Default> pewnego miecza. Jeśli zabierzesz\nwymienione w nim materiały oraz miecz bazowy do kowala, będzie\non mógł dla ciebie wykonać nowy."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "samurai00000019.msg",
+  "speakers_hint": [
+    "Bushi In Disbelief"
+  ],
+  "line_count": 3,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "...E-Eeeek!!!\nH-How the hell are you so strong!?\nAre you really a ronin!?",
+      "pl": "...A-Aaa!!!\nJ-Jak ty, do diabła, jesteś taki silny!?\nCzy jesteś naprawdę roninem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "...E-Eeeek!!!\nH-How the hell are you so strong!?",
+      "pl": "...A-Aaa!!!\nJ-Jak ty, do diabła, jesteś taki silny?!"
+    }
+  ]
+}

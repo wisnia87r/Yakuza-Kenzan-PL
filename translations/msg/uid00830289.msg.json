@@ -1,0 +1,39 @@
+{
+  "file": "uid00830289.msg",
+  "speakers_hint": [
+    "Traveling Washi Salesman",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh no, I made a mistake.\nLooks like I ordered too much paper.",
+      "pl": "O nie, popełniłem błąd.\nWygląda na to, że zamówiłem za dużo papieru."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Excuse me, could you please take this off my hands?",
+      "pl": "Przepraszam, czy mógłby pan to ode mnie przyjąć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got a bundle of <Color:255,255,200,255>Washi<Color:Default>.",
+      "pl": "Masz tu pakę <Color:255,255,200,255>Papier Washi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(Hmm...\n This could be useful for creating that flying machine.)",
+      "pl": "(Hmm...\nTo może się przydać przy budowie tej latającej maszyny.)"
+    }
+  ]
+}

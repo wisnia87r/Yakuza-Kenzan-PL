@@ -1,0 +1,46 @@
+{
+  "file": "uid017c0182.msg",
+  "speakers_hint": [
+    "Yoshino",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Sorry to keep you waiting.",
+      "pl": "Przepraszam za czekanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yoshino? What are you doing here?",
+      "pl": "Yoshino? Co robisz tutaj?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "If you're lookin' for Oharu, she's not comin' out.",
+      "pl": "Jeśli szukasz Oharu, to cię informuję, że dziś nie przyjmuje\ngości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "She said she doesn't wanna see you.",
+      "pl": "Powiedziała, że nie chce cię widzieć."
+    }
+  ]
+}

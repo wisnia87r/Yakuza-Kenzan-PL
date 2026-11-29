@@ -1,0 +1,68 @@
+{
+  "file": "uid00c000dd.msg",
+  "speakers_hint": [
+    "Kstayer Man's Daughter",
+    "Kstayer Man",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 117,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, it's the kind samurai who helped me make the \"kstayer\"!\nLook at this, sir! My father's completely recovered!",
+      "pl": "Och, to ten dobry samuraj, który pomógł mi zrobić te\n„kstayer”!\nPopatrz na to, panie! Mój ojciec całkowicie wyzdrowiał!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Please accept my thanks for doin' so much for me, Samurai-san.\nI kept eating kstayer, and before I knew it, my illness went away.",
+      "pl": "Proszę przyjąć moje podziękowania za wszystko, co dla mnie\nzrobiłeś, Samurai-san.\nStale jadłem kstayer i nagle choroba ustąpiła."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "It seems like my favorite food turned out to be a miracle cure.\nIf I keep improvin' like this, I might even be able to return to work.",
+      "pl": "Wygląda na to, że moje ulubione jedzenie okazało się cudownym\nlekarstwem. Jeśli będę dalej tak szybko zdrowiał, może nawet\nwrócę do pracy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "It may not be much, but please accept some of my homemade\n\"kstayer,\" or rather, castella, as thanks.",
+      "pl": "To niewiele, ale proszę przyjąć część mojego domowego\n„kstayer”, a właściwie, castella, jako podziękowanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You got <Color:255,255,200,255>Castella<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ciasto Castella<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "It's about time we headed home.\nShall we get goin', Dad?",
+      "pl": "Czas wracać do domu.\nPójdźmy, tato?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Goodbye for now.\nI wish ya all the best, Samurai-san.",
+      "pl": "Żegnam na razie.\nŻyczę wam wszystkiego najlepszego, Samurai-san."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    }
+  ]
+}

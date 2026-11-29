@@ -1,0 +1,31 @@
+{
+  "file": "uid0002049a.msg",
+  "speakers_hint": [
+    "Ninja #6"
+  ],
+  "line_count": 3,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Apparently there's a storehouse within the Tsuruya. It's full of\nfurniture of the highest quality, the kind of stuff made for royalty.\nSome of the pieces would make even Koetsu-sama jealous.",
+      "pl": "Wygląda na to, że w Tsuruya znajduje się magazyn. Jest pełen mebli\nnajwyższej jakości, takich, jakie robiono dla królewskich osób.\nNiektóre z nich mogłyby wzbudzić zazdrość nawet Koetsu-sama."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "To be honest, even I feel the urge to use my shinobi skills to\nsteal them...\nNot that I would ever truly consider that, of course...",
+      "pl": "Szczerze mówiąc, sam czuję pokusę, by użyć swych umiejętności\nsinobi, by je ukraść... Oczywiście, nigdy bym na to naprawdę\nnie poszedł..."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "file": "uid00020055.msg",
+  "speakers_hint": [
+    "Information Dealer",
+    "Kiryu"
+  ],
+  "line_count": 13,
+  "word_count": 120,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, you!\nI've got some juicy information, wanna buy it for just 1両?\nIt's the hottest breaking news, lemme tell ya...",
+      "pl": "Hej, ty!\nMam soczystą informację, chcesz kupić za jedyne 1 ryo?\nTo najświeższa wiadomość, zapewniam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, I'm not interested right now.",
+      "pl": "Nie, teraz nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey, hey!\nYou're missin' out on a fantastic scoop here...!",
+      "pl": "Hej, hej!\nPrzegapisz fantastyczną informację...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "All right. Here's your 1両.",
+      "pl": "Dobrze. Oto 1 ryo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Heck yeah.\nPleasure doing business with ya!!",
+      "pl": "Jasne, że tak!\nMiło mi było z tobą zrobić interes!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You paid <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Heh heh heh... Listen close now!\nThere's this flashy pretty-boy named Sasemon who hangs out at\na sakaya in Rakugai called <Color:255,200,200,255>Sake Ikkonya<Color:Default>.",
+      "pl": "Heh heh heh... Posłuchaj uważnie! Jest taki wystrojony\nprzystojniak, Sasemon, który kręci się przy sakaya w Rakugai,\nnazywa się <Color:255,200,200,255>Sake Ikkonya<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Well, word has it that he's a Nitoryu practitioner.",
+      "pl": "Mówią, że jest mistrzem Nitoryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...!! Nitoryu!?",
+      "pl": "...!! Nitoryu?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Ya look like a brawny guy, but be careful around him.",
+      "pl": "Wyglądasz na silnego, ale uważaj na niego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "What the heck, bro!? Ya don't have enough money!\nThis is hot info, so bring some more cash next time!",
+      "pl": "Co jest, stary!? Nie masz wystarczająco pieniędzy!\nTo gorąca informacja, przynieś więcej gotówki następnym\nrazem!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    }
+  ]
+}

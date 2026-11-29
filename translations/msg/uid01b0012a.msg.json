@@ -1,0 +1,82 @@
+{
+  "file": "uid01b0012a.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 10,
+  "word_count": 63,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You've got a keen eye for choosing that scroll...",
+      "pl": "Masz oko do dobierania zwojów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This ink wash painting was done by the legendary Sesshu Toyo.\nIt took me ten years to get my hands on it!",
+      "pl": "Ten obraz tuszem stworzył legendarny Sesshu Toyo.\nMinęło dziesięć lat, zanim udało mi się go zdobyć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "No! Please! Take anything but that!",
+      "pl": "Nie! Proszę! Weź cokolwiek, byle nie to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Should I take it...?)",
+      "pl": "(Czy powinienem to wziąć...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(Maybe I should take something else...)",
+      "pl": "(Może powinienem wziąć coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten zwój."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Ugh... No...",
+      "pl": "Ugh... Nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got a <Color:255,255,200,255>Hanging Scroll<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zwój wiszący<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten zwój."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Reconsider",
+      "pl": "Przemyśl to."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "file": "uid00b00213.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 47,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(It's a turtle... But I can't carry any more items...)",
+      "pl": "(To żółw... Ale nie mogę już niczego więcej\nprzenosić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(It's a turtle... But I already have five of them.\n I can't keep any more...)",
+      "pl": "(To żółw... Mam już pięć.\nNie mogę wziąć więcej...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(It's a turtle... Should I take it?)",
+      "pl": "(To żółw... Może go wezmę?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got a turtle.",
+      "pl": "Zdobyłeś żółwia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Zostawię go tutaj na razie...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Weź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie bierz"
+    }
+  ]
+}

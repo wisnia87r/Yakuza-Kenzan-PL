@@ -1,0 +1,31 @@
+{
+  "file": "uid00c0013c.msg",
+  "speakers_hint": [
+    "Man"
+  ],
+  "line_count": 3,
+  "word_count": 57,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "If you're looking for the Tsuruya, it's that big building at the north\nend of Main Street.",
+      "pl": "Jeśli szukasz Tsuruyi, to ten duży budynek na północnym\nkońcu głównej ulicy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "However, if ya want to go through the back, you'll have to go\nwest onto Kamemachi.",
+      "pl": "Jeśli jednak chcesz przejść od tyłu, musisz skręcić na\nzachód\nv Kamemachi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "If ya need to talk to someone in the Tsuruya, it might be better\nto enter through the back door rather than the front.",
+      "pl": "Jeśli chcesz porozmawiać z kimś w Tsuruyi, lepiej wejść\nprzez tylne drzwi niż przez główne."
+    }
+  ]
+}

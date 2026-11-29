@@ -1,0 +1,129 @@
+{
+  "cutscene": "c01_0150",
+  "par_file": "USRDIR/bin/auth/c01_0150/c01_0150.par",
+  "cmn_par": "C01_0150_cmn.par",
+  "line_count": 15,
+  "word_count": 71,
+  "entries": [
+    {
+      "track_offset": 73028,
+      "index": 0,
+      "start_frame": 338,
+      "end_frame": 414,
+      "en": "So you're finally here...",
+      "pl": "Więc w końcu jesteś..."
+    },
+    {
+      "track_offset": 73028,
+      "index": 1,
+      "start_frame": 572,
+      "end_frame": 650,
+      "en": "Did Tenkai send you?",
+      "pl": "Czy Tenkai cię wysłał?"
+    },
+    {
+      "track_offset": 73028,
+      "index": 2,
+      "start_frame": 650,
+      "end_frame": 734,
+      "en": "I've come for your life.",
+      "pl": "Przyszedłem po twoje życie."
+    },
+    {
+      "track_offset": 73028,
+      "index": 3,
+      "start_frame": 1953,
+      "end_frame": 1995,
+      "en": "Is it done?",
+      "pl": "Czy to już gotowe?"
+    },
+    {
+      "track_offset": 73028,
+      "index": 4,
+      "start_frame": 1995,
+      "end_frame": 2038,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 73028,
+      "index": 5,
+      "start_frame": 2056,
+      "end_frame": 2116,
+      "en": "I-I'm sorry...",
+      "pl": "P-Przepraszam..."
+    },
+    {
+      "track_offset": 73028,
+      "index": 6,
+      "start_frame": 2187,
+      "end_frame": 2247,
+      "en": "Little brother...",
+      "pl": "Młodszy bracie..."
+    },
+    {
+      "track_offset": 73028,
+      "index": 7,
+      "start_frame": 2281,
+      "end_frame": 2448,
+      "en": "I couldn't save you from... Tenkai...",
+      "pl": "Nie mogłem cię uratować przed Tenkaim..."
+    },
+    {
+      "track_offset": 73028,
+      "index": 8,
+      "start_frame": 2564,
+      "end_frame": 2694,
+      "en": "He wanted to save his brother from Tenkai?",
+      "pl": "Chciał ocalić brata przed Tenkaim?"
+    },
+    {
+      "track_offset": 73028,
+      "index": 9,
+      "start_frame": 2875,
+      "end_frame": 2920,
+      "en": "What is it?",
+      "pl": "O co chodzi?"
+    },
+    {
+      "track_offset": 73028,
+      "index": 10,
+      "start_frame": 2920,
+      "end_frame": 3019,
+      "en": "W-What does this mean?",
+      "pl": "C-Co to ma znaczyć?"
+    },
+    {
+      "track_offset": 73028,
+      "index": 11,
+      "start_frame": 3045,
+      "end_frame": 3148,
+      "en": "This crest belongs to... Tokugawa!",
+      "pl": "Ten herb należy do... Tokugawy!"
+    },
+    {
+      "track_offset": 73028,
+      "index": 12,
+      "start_frame": 3169,
+      "end_frame": 3287,
+      "en": "The traitor was a member of the Tokugawa Clan!?",
+      "pl": "Zdrajca był członkiem klanu Tokugawa?!"
+    },
+    {
+      "track_offset": 73028,
+      "index": 13,
+      "start_frame": 3424,
+      "end_frame": 3521,
+      "en": "You bastards!\nThat was the heir of Tokugawa Ieyasu!",
+      "pl": "Wy łajdacy!\nTo był dziedzic Tokugawy Ieyasu!"
+    },
+    {
+      "track_offset": 73028,
+      "index": 14,
+      "start_frame": 3521,
+      "end_frame": 3627,
+      "en": "Did you not recognize Yuki Hideyasu-sama!?",
+      "pl": "Czy nie poznaliście Yukiego Hideyasu-sama?!"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "uid017c0414.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Swordsman"
+  ],
+  "line_count": 4,
+  "word_count": 19,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Was that all of them...?)",
+      "pl": "(Czy to już wszyscy...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "He's wounded!\nNow's our chance, get him!",
+      "pl": "Jest ranny!\nTeraz mamy okazję, dopadnij go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(Damn it...!!)",
+      "pl": "(Do cholery...!!)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Maybe I can hide somewhere...)",
+      "pl": "(Może uda mi się gdzieś schować...)"
+    }
+  ]
+}

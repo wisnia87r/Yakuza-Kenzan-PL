@@ -1,0 +1,49 @@
+{
+  "cutscene": "c10_0080",
+  "par_file": "USRDIR/bin/auth/c10_0080/c10_0080.par",
+  "cmn_par": "C10_0080_cmn.par",
+  "line_count": 5,
+  "word_count": 28,
+  "entries": [
+    {
+      "track_offset": 13456,
+      "index": 0,
+      "start_frame": 176,
+      "end_frame": 218,
+      "en": "Is that...",
+      "pl": "Czy to...?"
+    },
+    {
+      "track_offset": 13456,
+      "index": 1,
+      "start_frame": 219,
+      "end_frame": 276,
+      "en": "Shishido...?",
+      "pl": "Shishido...?"
+    },
+    {
+      "track_offset": 13456,
+      "index": 2,
+      "start_frame": 312,
+      "end_frame": 434,
+      "en": "I see, I see.\nSo this is your first time here too?",
+      "pl": "Rozumiem, rozumiem.\nCzyli to twój pierwszy raz tutaj także?"
+    },
+    {
+      "track_offset": 13456,
+      "index": 3,
+      "start_frame": 436,
+      "end_frame": 504,
+      "en": "That's right, Gramps.",
+      "pl": "Tak jest, dziadku."
+    },
+    {
+      "track_offset": 13456,
+      "index": 4,
+      "start_frame": 505,
+      "end_frame": 635,
+      "en": "I couldn't show ya 'round even if I wanted to!",
+      "pl": "Nawet gdybym chciał, nie mógłbym cię tu oprowadzić!"
+    }
+  ]
+}

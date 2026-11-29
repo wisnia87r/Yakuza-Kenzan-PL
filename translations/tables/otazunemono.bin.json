@@ -1,0 +1,606 @@
+{
+  "file": "otazunemono.bin",
+  "count": 75,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 0,
+      "flg": 1,
+      "en": "Kuroshima Raiden",
+      "pl": "Kuroshima Raiden"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 2,
+      "flg": 1,
+      "en": "Golden Gun Rikken",
+      "pl": "Złoty Pistolet Rikken"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 3,
+      "flg": 1,
+      "en": "Kamaitachi Nobutaka",
+      "pl": "Kamaitachi Nobutaka"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 4,
+      "flg": 1,
+      "en": "Toyokichi of the Kuromon Family",
+      "pl": "Toyokichi z rodu Kuromon"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 5,
+      "flg": 1,
+      "en": "Arashiyama Matasaburo",
+      "pl": "Arashiyama Matasaburo"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 6,
+      "flg": 1,
+      "en": "Heinosuke of Karasuya",
+      "pl": "Heinosuke z Karasuyi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 7,
+      "flg": 1,
+      "en": "Two-Faced Tatsu",
+      "pl": "Tatsu Dwułicowy"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 8,
+      "flg": 1,
+      "en": "Kawatare Nonbei",
+      "pl": "Kawatare Nonbei"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 9,
+      "flg": 1,
+      "en": "Kaien the Sinful Monk",
+      "pl": "Kaien, grzeszny mnich"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 10,
+      "flg": 1,
+      "en": "Matsu the Connoisseur",
+      "pl": "Matsu, znawca"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 11,
+      "flg": 1,
+      "en": "Monnosuke of Rakugai",
+      "pl": "Monnosuke z Rakugai"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 12,
+      "flg": 1,
+      "en": "Oni-Killer Tetsuto",
+      "pl": "Oni-Killer Tetsuto"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 13,
+      "flg": 1,
+      "en": "Palanquin-Killer Seitakichi",
+      "pl": "Palanquin-Killer Seitakichi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 14,
+      "flg": 1,
+      "en": "Kodachi Hikozaemon",
+      "pl": "Kodachi Hikozaemon"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 15,
+      "flg": 1,
+      "en": "Kinta the Brawler",
+      "pl": "Kinta Waleczny"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 16,
+      "flg": 1,
+      "en": "Teppodama Ukimaru",
+      "pl": "Teppodama Ukimaru"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 17,
+      "flg": 1,
+      "en": "Gonza the Fraudster",
+      "pl": "Gonza, oszust"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 18,
+      "flg": 1,
+      "en": "Baian the Coward",
+      "pl": "Baian, tchórz"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 19,
+      "flg": 1,
+      "en": "Yata the Fake Ninja",
+      "pl": "Yata, fałszywy ninja"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 20,
+      "flg": 1,
+      "en": "Muso Gonzaemon",
+      "pl": "Muso Gonzaemon"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "This heinous criminal has murdered many government officials. His base\nof operations is along the Forest Path, but he's not there during the day\nor at night... Wait, what? When should I go there, then?",
+      "pl": "Ten okrutny przestępca zamordował wielu urzędników państwowych. Jego baza operacji znajduje się wzdłuż Leśnej Ścieżki, ale go tam nie ma za dnia ani w nocy… Coś mi tu nie gra. Kiedy więc powinienem tam iść?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "Kuroshima Raiden was handed over to the officials.\nThis \"Amon\" he mentioned in his final moments...\nThat name is still stuck in my mind.",
+      "pl": "Kuroshima Raiden został przekazany urzędnikom. To „Amon”, o którym wspomniał przed śmiercią… Ta nazwa wciąż mi nie daje spokoju."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "He's known to use a matchlock gun, hence the nickname.\nEyewitnesses have reported seeing him in Rendaino at night.",
+      "pl": "Znany jest z używania arkebuza, stąd jego przydomek. Świadkowie donoszą, że widzieli go nocą w Rendaino."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "Golden Gun Rikken was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Złoty Pistolet Rikken został przekazany urzędnikom. Odbierałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "He's a serial killer who's caused great distress over in Edo. Has he\nmoved here now...? Apparently he's been spotted along the Cliffside Path.\nHe seems like a very strong guy, so I should be careful while searching for him.",
+      "pl": "To seryjny morderca, który sprowadził wielki niepokój w Edo. Czy przeniósł się teraz tutaj…? Podobno widziano go wzdłuż Ścieżki Kliffowej. Wygląda na bardzo silnego, więc muszę zachować ostrożność podczas jego poszukiwań."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "Kamaitachi Nobutaka was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Kamaitachi Nobutaka został przekazany urzędnikom. Odbierałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 9,
+      "flg": 0,
+      "en": "The Kuromon Family is a gang of ruthless criminals who've become\nnotorious lately. Apparently it's quite a large gang of miscreants,\nwith over 100 members. Their base is in the vicinity of Sanjusangendo. I should head there at night.",
+      "pl": "Rodzina Kuromon to banda bezwzględnych przestępców, która ostatnio zyskała złą sławę. Podobno to całkiem duża banda zbirów, licząca ponad sto członków. Ich baza znajduje się w pobliżu Sanjusangendo. Powinienem tam udać się nocą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 10,
+      "flg": 0,
+      "en": "Toyokichi of the Kuromon Family was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Toyokichi z Rodziny Kuromon został przekazany urzędnikom. Odbierałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 12,
+      "flg": 0,
+      "en": "This guy is a well-known yakuza oyabun in this area. Apparently he got\ndrunk at a bar in Rakugai and went on a violent rampage, killing someone.\nIt seems like he's hiding out in Gion. I'll look for him at night.",
+      "pl": "To znany w tej okolicy ojciec yakuzy. Podobno upił się w karczmie w Rakugai i urządził krwawą bójkę, zabijając kogoś. Wygląda na to, że ukrywa się w Gion. Poszukam go nocą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 13,
+      "flg": 0,
+      "en": "Arashiyama Matasaburo was handed over to the officials.\nI claimed the bounty and received an extra reward in addition to the\nnormal payment.",
+      "pl": "Arashiyama Matasaburo został przekazany urzędnikom. Odbierałem nagrodę i otrzymałem dodatkową premię oprócz zwykłej zapłaty."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 15,
+      "flg": 0,
+      "en": "He's a former kakemawari who's been committing tsujigiri. Apparently\nthey figured out his name using eyewitness accounts. He seems to have\nescaped towards the Cliffside Path... I should head there at night.",
+      "pl": "To były kakemawari, który dopuszczał się tsujigiri. Podobno wykryli jego imię na podstawie zeznań świadków. Wygląda na to, że uciekł w kierunku Ścieżki Kliffowej… Powinienem tam udać się nocą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 16,
+      "flg": 0,
+      "en": "Heinosuke of Karasuya was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Heinosuke z Karasuyi został przekazany urzędnikom. Odbierałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 18,
+      "flg": 0,
+      "en": "A robber pretending to be a masseur... What a scoundrel. I'll receive\ndouble the reward for recovering all the money he stole. Witness reports\nsuggest he's been hanging around Nagayamachi in Rakugai at night.",
+      "pl": "Złodziej udający masażystę… Jakież to podłe. Otrzymam dwukrotnie większą nagrodę za odzyskanie wszystkich skradzionych pieniędzy. Świadkowie donoszą, że kręci się on w Nagayamachi w Rakugai nocą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 19,
+      "flg": 0,
+      "en": "Two-Faced Tatsu was handed over to the officials.\nAlthough I didn't retrieve all the money he stole, I still claimed\nthe bounty and received my payment.",
+      "pl": "Tatsu Dwułicowy został przekazany urzędnikom. Choć nie odzyskałem całej skradzionej kwoty, i tak odebrałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 20,
+      "flg": 0,
+      "en": "Two-Faced Tatsu was handed over to the officials.\nSince I retrieved all the money he stole, I received double the payment\nwhen I claimed the bounty.",
+      "pl": "Tatsu Dwułicowy został przekazany urzędnikom. Skoro odzyskałem wszystkie skradzione pieniądze, otrzymałem podwójną zapłatę, odbierając nagrodę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 22,
+      "flg": 0,
+      "en": "Hmm... So this guy was a retainer who killed his own lord...\nI'll receive double the reward for capturing him alive.\nHe was recently seen on the Mountain Path during the daytime.",
+      "pl": "Hmm… Więc ten człowiek był wasalem, który zabił swojego pana… Otrzymam dwukrotnie większą nagrodę za schwytanie go żywego. Ostatnio widziano go na Ścieżce Górskiej w ciągu dnia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 23,
+      "flg": 0,
+      "en": "Kawatare Nonbei was handed over to the officials.\nSince I captured him alive, I received double the payment when I claimed\nthe bounty.",
+      "pl": "Kawatare Nonbei został przekazany urzędnikom. Ponieważ złapałem go żywego, otrzymałem podwójną nagrodę po zgłoszeniu łowienia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 24,
+      "flg": 0,
+      "en": "Kawatare Nonbei was handed over to the officials.\nAlthough I didn't capture him alive, I still claimed the bounty\nand received my payment.",
+      "pl": "Kawatare Nonbei został przekazany urzędnikom. Choć nie złapałem go żywego, i tak odebrałem nagrodę i wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 26,
+      "flg": 0,
+      "en": "Preaching, stealing, and... killing? That's a new one... Apparently he\nlikes to recite sutras on the Countryside Path at night... Creepy.\nAnyway, he's definitely a fake monk, so I'll have no qualms about punishing him.",
+      "pl": "Kaznodzieje, złodzieje, a teraz i zabójca? Co za nowość… W nocy ponoć recytuje sutry na Wiejskiej Ścieżce... Straszne. W każdym razie to na pewno fałszywy mnich, więc nie będę miał żadnych skrupułów, by go ukarać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 27,
+      "flg": 0,
+      "en": "Kaien the Sinful Monk was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Kaien, Grzeszny Mnich, został przekazany urzędnikom. Odebrałem nagrodę i wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 29,
+      "flg": 0,
+      "en": "Apparently he killed a high-ranking samurai and stole his sword...\nDoes he have an eye for fine blades? There was a recent sighting of him\nin Kawaramachi at night. I'll also receive an extra payment for capturing him alive.",
+      "pl": "Ponoć zabił wysokiego rangą samuraja i ukradł mu miecz… Czy ma oko do dobrej stali? Ostatnio widziano go nocą w Kawaramachi. Otrzymam dodatkową nagrodę za schwytanie go żywego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 30,
+      "flg": 0,
+      "en": "Matsu the Connoisseur was handed over to the officials.\nSince I captured him alive, I received double the payment when I claimed\nthe bounty.",
+      "pl": "Matsu, Koneser, został przekazany urzędnikom. Ponieważ złapałem go żywego, otrzymałem podwójną nagrodę po zgłoszeniu łowienia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 31,
+      "flg": 0,
+      "en": "Matsu the Connoisseur was handed over to the officials.\nAlthough I didn't capture him alive, I still claimed the bounty\nand received my payment.",
+      "pl": "Matsu, Koneser, został przekazany urzędnikom. Choć nie złapałem go żywego, i tak odebrałem nagrodę i wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 33,
+      "flg": 0,
+      "en": "After he got caught rigging his gambling den, this guy killed all the\ngamblers present... What a bastard. It seems he's hiding from the law\nin Gion. It'd be best to search for him during the daytime.",
+      "pl": "Po tym, jak go przyłapano na oszustwach w domu hazardowym, ten zabijał wszystkich obecnych graczy… Co za łajdak. Ponoć ukrywa się przed prawem w Gion. Najlepiej szukać go za dnia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 34,
+      "flg": 0,
+      "en": "Monnosuke of Rakugai was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Monnosuke z Rakugai został przekazany urzędnikom. Odebrałem nagrodę i wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 36,
+      "flg": 0,
+      "en": "This woman... is really a man cross-dressing.\nIt wouldn't be that bad if he was only stealing, but he's killing his\nvictims too. Apparently he lies in wait for men at night, somewhere along the Riverside Path...",
+      "pl": "Ta kobieta… to w rzeczywistości mężczyzna przebrany za damę. Nie byłoby w tym nic złego, gdyby tylko kradł, ale zabija też swoje ofiary. Ponoć czai się na mężczyzn nocą, gdzieś wzdłuż Nadbrzeżnej Ścieżki…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 37,
+      "flg": 0,
+      "en": "Oni-Killer Tetsuto was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Oni-Killer Tetsuto został przekazany urzędnikom. Odebrałem nagrodę i wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 39,
+      "flg": 0,
+      "en": "He apparently attacked some palanquin carriers... He was definitely out to\nsteal their earnings. It seems he's hiding out somewhere in Gion.\nI should search there during the day in a less crowded area...",
+      "pl": "Ponoć zaatakował noszących palankin… Zdecydowanie chciał ukraść ich zarobki. Ponoć ukrywa się gdzieś w Gion. Powinienem go poszukać za dnia w mniej zatłoczonym miejscu…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 40,
+      "flg": 0,
+      "en": "Palanquin-Killer Seitakichi was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Palanquin-Killer Seitakichi został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem wypłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 42,
+      "flg": 0,
+      "en": "A thief wielding a remarkable kodachi... Perhaps he's from a notable\nsamurai family. Rumor has it that he was recently spotted on the\nForest Path. I should head there during the day...",
+      "pl": "Złodziej posługujący się niezwykłym kodachi... Być może pochodzi\nz zamożnej rodziny samurajskiej. Krążą plotki, że ostatnio widziano go\nna Leśnej Ścieżce. Powinienem tam udać się za dnia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 43,
+      "flg": 0,
+      "en": "Kodachi Hikozaemon was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Kodachi Hikozaemon został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 45,
+      "flg": 0,
+      "en": "This guy beat a government official to death with his bare hands...\nHe seems to be the oyabun of a criminal gang, and he's probably quite\nstrong too. Apparently he's hiding out somewhere in Rakugai.",
+      "pl": "Ten facet zamordował urzędnika państwowego gołymi rękami...\nWygląda na to, że jest bossem przestępczej bandy i prawdopodobnie\njest całkiem silny. Ponoć ukrywa się gdzieś w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 46,
+      "flg": 0,
+      "en": "Kinta the Brawler was handed over to the officials.\nSince I captured him alive, I received double the payment when I claimed\nthe bounty.",
+      "pl": "Kinta Bijak został przekazany urzędnikom.\nPonieważ złapałem go żywego, otrzymałem podwójną nagrodę\nprzy odbiorze zapłaty."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 47,
+      "flg": 0,
+      "en": "Kinta the Brawler was handed over to the officials.\nAlthough I didn't capture him alive, I still claimed the bounty\nand received my payment.",
+      "pl": "Kinta Bijak został przekazany urzędnikom.\nChoć nie złapałem go żywego, i tak odebrałem nagrodę\ni otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 49,
+      "flg": 0,
+      "en": "So this guy stabbed a shopkeeper to death... Apparently he's been\nspotted along the Riverside Path at night. I'll receive double the\nreward for capturing him alive, so I should finish him off with my fists.",
+      "pl": "Ten człowiek zabił sklepikarza... Podobno widziano go w nocy\nna Ścieżce Nadbrzeżnej. Otrzymam podwójną nagrodę za złapanie\n go żywego, więc powinienem go pokonać pięściami."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 50,
+      "flg": 0,
+      "en": "Teppodama Ukimaru was handed over to the officials.\nSince I captured him alive, I received double the payment when I claimed\nthe bounty.",
+      "pl": "Teppodama Ukimaru został przekazany urzędnikom.\nPonieważ złapałem go żywego, otrzymałem podwójną nagrodę\nprzy odbiorze zapłaty."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 51,
+      "flg": 0,
+      "en": "Teppodama Ukimaru was handed over to the officials.\nAlthough I didn't capture him alive, I still claimed the bounty\nand received my payment.",
+      "pl": "Teppodama Ukimaru został przekazany urzędnikom.\nChoć nie złapałem go żywego, i tak odebrałem nagrodę\ni otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 53,
+      "flg": 0,
+      "en": "This guy is the ringleader of a crime syndicate that deals in forged\ndocuments. It'll be difficult to find, let alone catch him. Apparently\nhe bases his operation somewhere around the Mountain Path.",
+      "pl": "Ten człowiek jest przywódcą syndykatu przestępczego zajmującego się\nfałszywymi dokumentami. Będzie go trudno znaleźć, a co dopiero\nzłapać. Podobno ma swoją siedzibę gdzieś w okolicach Ścieżki Górskiej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 54,
+      "flg": 0,
+      "en": "Gonza the Fraudster was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Gonza Oszust został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 56,
+      "flg": 0,
+      "en": "For a criminal labeled a \"coward,\" what he did was actually pretty\nbold. He should be somewhere along the Riverside Path in broad\ndaylight... Why hasn't he been caught sooner?",
+      "pl": "Dla przestępcy nazwanego „tchórzem” to, co zrobił, było całkiem\nodważne. Powinien być gdzieś na Ścieżce Nadbrzeżnej w biały\ndzień... Dlaczego nie został złapany wcześniej?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 57,
+      "flg": 0,
+      "en": "Baian the Coward was handed over to the officials.\nI claimed the bounty and received an unexpected extra payment from the\nwarden to keep quiet.",
+      "pl": "Baian Tchórz został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem dodatkową zapłatę od\nwardena w zamian za milczenie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 59,
+      "flg": 0,
+      "en": "This thief is pretending to be a ninja. He might as well try\nto convince people he's invisible too. He was spotted fleeing down\nthe Forest Path. I should head there at night...",
+      "pl": "Ten złodziej udaje ninja. Mógłby równie dobrze przekonywać ludzi,\nże jest niewidzialny. Widziano go uciekającego Ścieżką Leśną.\nPowinienem tam udać się w nocy..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 60,
+      "flg": 0,
+      "en": "Yata the Fake Ninja was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Yata Fałszywy Ninja został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 62,
+      "flg": 0,
+      "en": "He's got quite the name... He accepted a revenge duel, but killed the\nwrong guy...? What an idiot... I heard he's in Rakugai.",
+      "pl": "Ma całkiem interesujące imię... Przyjął pojedynek na śmierć i życie,\nal zabił niewłaściwego człowieka...? Jaki idiota... Słyszałem, że jest w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 63,
+      "flg": 0,
+      "en": "Muso Gonzaemon was handed over to the officials.\nI claimed the bounty and received my payment.",
+      "pl": "Muso Gonzaemon został przekazany urzędnikom.\nOdebrałem nagrodę i otrzymałem zapłatę."
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 0,
+      "flg": 1,
+      "en": "Ancient Scroll of the Onigami",
+      "pl": "Dawny Zwój Onigami"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 2,
+      "flg": 1,
+      "en": "Twin Dragon Conquest Book",
+      "pl": "Księga Podboju Dwu Smoków"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 3,
+      "flg": 1,
+      "en": "Emperor Magatama",
+      "pl": "Magatama Cesarza"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 4,
+      "flg": 1,
+      "en": "Oni Bone",
+      "pl": "Kość Oniego"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 5,
+      "flg": 1,
+      "en": "Anger Charm",
+      "pl": "Amulet Gniewu"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 6,
+      "flg": 1,
+      "en": "Red Lion Hair",
+      "pl": "Sierść czerwonego lwa"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 7,
+      "flg": 1,
+      "en": "Story of the Celestial Steel",
+      "pl": "Opowieść o Niebiańskim Stali"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 8,
+      "flg": 1,
+      "en": "White Lion Hair",
+      "pl": "Sierść białego lwa"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 9,
+      "flg": 1,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "col": 7,
+      "col_name": "賞品",
+      "idx": 10,
+      "flg": 1,
+      "en": "Fine Steel",
+      "pl": "Wyróżniająca się Stal"
+    }
+  ]
+}

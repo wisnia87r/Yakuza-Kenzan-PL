@@ -1,0 +1,55 @@
+{
+  "file": "uid00c001f4.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Kintaro",
+    "01c001ef",
+    "dummy"
+  ],
+  "line_count": 6,
+  "word_count": 115,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, the sticker's gone now.\nSo what's wrong? What happened?",
+      "pl": "Dobrze, naklejka już odpadła.\nCo się stało? Co cię trapi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "*sniff* I... I came down from the mountains 'cause I thought I\ncould be useful to folks in town... I just wanted them to think\nnicely of me...",
+      "pl": "*szlocha* Ja... Zszedłem z gór, myśląc, że będę komuś\nw mieście przydatny... Chciałem, żeby ludzie dobrze mnie\npostrzegali..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "S-So whenever I saw someone in trouble, I tried to help, but...",
+      "pl": "Więc kiedy tylko widziałem kogoś w potrzebie, starałem się\npomóc, ale..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "When I helped folks move, I broke their vases, and when somebody \nwanted me to look after their horses, I let em' escape... Then I ate all\nthe fish I was given to sell... Everything I tried was a disaster...",
+      "pl": "Kiedy pomagałem ludziom się przeprowadzać, rozbijałem im\nwazony, a kiedy ktoś mnie poprosił, żeby doglądał jego\nkonie, puściłem je na wolność... Potem zjadłem wszystkie\nryby, które miałem sprzedać... Wszystko, czego się dotknę,\nskończyło się katastrofą..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "It's just like how it was before...\nEverybody still makes fun of me...\nThey call me stupid and slow, over... and over again...",
+      "pl": "Wszystko wróciło do stanu początkowego...\nLudzie nadal się ze mnie śmieją...\nNazywają mnie głupim i powolnym, w kółko... w kółko..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "W-Waaaaahhh!",
+      "pl": "H-Hiii!"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "uid007c0411.msg",
+  "speakers_hint": [
+    "Swordsman"
+  ],
+  "line_count": 3,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "There you are, Miyamoto Musashi.\nWe finally tracked ya down.",
+      "pl": "A więc jesteś, Miyamoto Musashi.\nWreszcie cię namierzyliśmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This is the end of the line. You can't run away anymore.\nPrepare to die!",
+      "pl": "To już koniec. Nie uciekniesz.\nPrzygotuj się do walki!"
+    }
+  ]
+}

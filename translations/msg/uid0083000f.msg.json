@@ -1,0 +1,69 @@
+{
+  "file": "uid0083000f.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "Sumo Wrestler",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 71,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Our most sincere thanks for your visit today.\nPlease come again!",
+      "pl": "Serdecznie dziękujemy za dzisiejszą wizytę.\nProszę, wracajcie do nas!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "No way... I'm never coming back!",
+      "pl": "Niemożliwe... Tu już nigdy nie postawię stopy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hahaha! Now, now, don't say that!\nWe look forward to seein' ya again! Until next time!",
+      "pl": "Hahaha! No już, nie mów tak!\nCzekamy na ponowne spotkanie! Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Yo! Goodbye!",
+      "pl": "Siemka! Pa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Sorry for the wait. Here we are.",
+      "pl": "Przepraszam za czekanie. Już jesteśmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Is... this place really an ageya?",
+      "pl": "Czy... czy to naprawdę jest ageya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Sure is! I spent my money on the inside, not the outside.\nThere's no time to lose! C'mon in!",
+      "pl": "Jasne, że tak! Swoje pieniądze wydaję w środku, nie na\nwygląd.\nCzasu jest mało! Chodź do środka!"
+    }
+  ]
+}

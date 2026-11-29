@@ -1,0 +1,457 @@
+{
+  "cutscene": "c00_0010",
+  "par_file": "USRDIR/bin/auth/c00_0010/c00_0010.par",
+  "cmn_par": "C00_0010_cmn.par",
+  "line_count": 56,
+  "word_count": 358,
+  "entries": [
+    {
+      "track_offset": 11856,
+      "index": 0,
+      "start_frame": 203,
+      "end_frame": 286,
+      "en": "Attack!",
+      "pl": "Atak!"
+    },
+    {
+      "track_offset": 11856,
+      "index": 1,
+      "start_frame": 320,
+      "end_frame": 406,
+      "en": "Attack!",
+      "pl": "Naprzód!"
+    },
+    {
+      "track_offset": 11856,
+      "index": 2,
+      "start_frame": 850,
+      "end_frame": 1057,
+      "en": "1600 AD ^ Sekigahara",
+      "pl": "Rok 1600 ^ Sekigahara"
+    },
+    {
+      "track_offset": 11856,
+      "index": 3,
+      "start_frame": 1093,
+      "end_frame": 1208,
+      "en": "An age known as the Sengoku Period.",
+      "pl": "Epoka znana jako okres Sengoku."
+    },
+    {
+      "track_offset": 11856,
+      "index": 4,
+      "start_frame": 1208,
+      "end_frame": 1462,
+      "en": "Across the land, men sought to\nperfect themselves in battle.",
+      "pl": "W całym kraju wojownicy dążyli do\ndoskonałości w walce."
+    },
+    {
+      "track_offset": 11856,
+      "index": 5,
+      "start_frame": 1462,
+      "end_frame": 1547,
+      "en": "The world was ruled by the sword.",
+      "pl": "Światem rządził miecz."
+    },
+    {
+      "track_offset": 11856,
+      "index": 6,
+      "start_frame": 1564,
+      "end_frame": 1819,
+      "en": "Men fought with absolute faith in their swords,\nbelieving it was the true path to honor.",
+      "pl": "Walczono z bezgraniczną wiarą w swoje ostrza,\nwierząc, że to prawdziwa droga do honoru."
+    },
+    {
+      "track_offset": 11856,
+      "index": 7,
+      "start_frame": 2024,
+      "end_frame": 2111,
+      "en": "A few years later...",
+      "pl": "Kilka lat później..."
+    },
+    {
+      "track_offset": 11856,
+      "index": 8,
+      "start_frame": 2173,
+      "end_frame": 2352,
+      "en": "Following that fateful battle, a new age of peace dawned.",
+      "pl": "Po tamtej pamiętnej bitwie nadeszła nowa era pokoju."
+    },
+    {
+      "track_offset": 11856,
+      "index": 9,
+      "start_frame": 2372,
+      "end_frame": 2478,
+      "en": "And the specter of war vanished from the land.",
+      "pl": "A widmo wojny zniknęło z kraju."
+    },
+    {
+      "track_offset": 11856,
+      "index": 10,
+      "start_frame": 2590,
+      "end_frame": 2750,
+      "en": "Gion ^ A place where anything can be\nbought for the right price.",
+      "pl": "Gion ^ miejsce, gdzie za odpowiednią\ncenę można kupić wszystko."
+    },
+    {
+      "track_offset": 11856,
+      "index": 11,
+      "start_frame": 2832,
+      "end_frame": 3200,
+      "en": "Proof that the rule of the sword had come to an end,\nand the rule of the coin had begun.",
+      "pl": "Dowód na to, że era miecza dobiegła końca,\na nadeszły rządy pieniądza."
+    },
+    {
+      "track_offset": 11856,
+      "index": 12,
+      "start_frame": 3209,
+      "end_frame": 3394,
+      "en": "The town shone brilliantly in the city of Kyo...",
+      "pl": "Dzielnica lśniła blaskiem w mieście Kioto..."
+    },
+    {
+      "track_offset": 11856,
+      "index": 13,
+      "start_frame": 3622,
+      "end_frame": 3676,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 14,
+      "start_frame": 3676,
+      "end_frame": 3736,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 15,
+      "start_frame": 3746,
+      "end_frame": 3829,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 16,
+      "start_frame": 3934,
+      "end_frame": 3994,
+      "en": "Come on!",
+      "pl": "Ruszać się!"
+    },
+    {
+      "track_offset": 11856,
+      "index": 17,
+      "start_frame": 3994,
+      "end_frame": 4125,
+      "en": "C'mon! Hurry up!\nWhat are you all whining about?",
+      "pl": "No już, pospieszcie się!\nCzego tak narzekacie?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 18,
+      "start_frame": 4131,
+      "end_frame": 4266,
+      "en": "You're all going to be sold, so cut it out already!",
+      "pl": "Wszystkie pójdziecie na sprzedaż, więc zamknijcie się!"
+    },
+    {
+      "track_offset": 11856,
+      "index": 19,
+      "start_frame": 4275,
+      "end_frame": 4341,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 20,
+      "start_frame": 4351,
+      "end_frame": 4394,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 21,
+      "start_frame": 4394,
+      "end_frame": 4454,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 22,
+      "start_frame": 4672,
+      "end_frame": 4716,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 23,
+      "start_frame": 4717,
+      "end_frame": 4753,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 24,
+      "start_frame": 4753,
+      "end_frame": 4776,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 25,
+      "start_frame": 4776,
+      "end_frame": 4831,
+      "en": " ",
+      "pl": " "
+    },
+    {
+      "track_offset": 11856,
+      "index": 26,
+      "start_frame": 4856,
+      "end_frame": 4944,
+      "en": "This one seems to be good quality.",
+      "pl": "Ta wygląda na porządny towar."
+    },
+    {
+      "track_offset": 11856,
+      "index": 27,
+      "start_frame": 4980,
+      "end_frame": 5063,
+      "en": "Mmm...Let's see...",
+      "pl": "Hmm... Popatrzmy..."
+    },
+    {
+      "track_offset": 11856,
+      "index": 28,
+      "start_frame": 5071,
+      "end_frame": 5147,
+      "en": "Look at this one!",
+      "pl": "Spójrz na to!"
+    },
+    {
+      "track_offset": 11856,
+      "index": 29,
+      "start_frame": 5608,
+      "end_frame": 5763,
+      "en": "Damn, I'll never get to sleep with all that noise.",
+      "pl": "Cholera, przez ten hałas nie zmrużę oka."
+    },
+    {
+      "track_offset": 11856,
+      "index": 30,
+      "start_frame": 6773,
+      "end_frame": 6853,
+      "en": "W-Who is that?",
+      "pl": "K-Kim ona jest?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 31,
+      "start_frame": 6871,
+      "end_frame": 6963,
+      "en": "They all work at my place.",
+      "pl": "Wszystkie u mnie pracują."
+    },
+    {
+      "track_offset": 11856,
+      "index": 32,
+      "start_frame": 6969,
+      "end_frame": 7073,
+      "en": "The woman walking in front is Tayu Yoshino.",
+      "pl": "Kobieta idąca na czele to Tayu Yoshino."
+    },
+    {
+      "track_offset": 11856,
+      "index": 33,
+      "start_frame": 7084,
+      "end_frame": 7127,
+      "en": "Yoshino?",
+      "pl": "Yoshino?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 34,
+      "start_frame": 7127,
+      "end_frame": 7187,
+      "en": "Yes, Tayu Yoshino.",
+      "pl": "Tak, Tayu Yoshino."
+    },
+    {
+      "track_offset": 11856,
+      "index": 35,
+      "start_frame": 7199,
+      "end_frame": 7339,
+      "en": "She's the most beautiful and\nmost successful woman in this town.",
+      "pl": "To najpiękniejsza i najbardziej\nrozchwytywana kobieta w tym mieście."
+    },
+    {
+      "track_offset": 11856,
+      "index": 36,
+      "start_frame": 7452,
+      "end_frame": 7562,
+      "en": "What's Yoshino doing out walking at this hour?",
+      "pl": "Co Yoshino robi na spacerze o tej porze?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 37,
+      "start_frame": 7568,
+      "end_frame": 7666,
+      "en": "Huh?\nYou mean you haven't figured it out?",
+      "pl": "Co?\nCzyli jeszcze nie wpadłeś na to?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 38,
+      "start_frame": 7711,
+      "end_frame": 7792,
+      "en": "It's part of the Okami's strategy.",
+      "pl": "To część strategii Okami."
+    },
+    {
+      "track_offset": 11856,
+      "index": 39,
+      "start_frame": 7792,
+      "end_frame": 7871,
+      "en": "Strategy?",
+      "pl": "Strategii?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 40,
+      "start_frame": 7876,
+      "end_frame": 8000,
+      "en": "But what kind of strategy is that?",
+      "pl": "Ale o jaką strategię chodzi?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 41,
+      "start_frame": 8008,
+      "end_frame": 8100,
+      "en": "She's trying to impress the girls who\ncame to be sold.",
+      "pl": "Chce zrobić wrażenie na dziewczynach\nsprowadzonych na sprzedaż."
+    },
+    {
+      "track_offset": 11856,
+      "index": 42,
+      "start_frame": 8104,
+      "end_frame": 8260,
+      "en": "If Yoshino walks by, she'll catch\nthe girls' attention.",
+      "pl": "Gdy Yoshino przejdzie obok, od razu\nprzyciągnie ich uwagę."
+    },
+    {
+      "track_offset": 11856,
+      "index": 43,
+      "start_frame": 8260,
+      "end_frame": 8427,
+      "en": "They'll all look at her and ask,\n\"Who's that beautiful woman!?\"",
+      "pl": "Wszystkie na nią spoglądają i pytają:\n\"Kim jest ta piękna kobieta!?\""
+    },
+    {
+      "track_offset": 11856,
+      "index": 44,
+      "start_frame": 8433,
+      "end_frame": 8524,
+      "en": "Then the Okami will say...",
+      "pl": "A wtedy Okami mówi..."
+    },
+    {
+      "track_offset": 11856,
+      "index": 45,
+      "start_frame": 8530,
+      "end_frame": 8618,
+      "en": "\"Oh, she works for me.\"",
+      "pl": "\"Och, ona u mnie pracuje.\""
+    },
+    {
+      "track_offset": 11856,
+      "index": 46,
+      "start_frame": 8634,
+      "end_frame": 8804,
+      "en": "I see! So that's how they always\nend up with the best girls, huh?",
+      "pl": "Rozumiem! To dlatego zawsze\nzgarniają najlepsze dziewczyny, co?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 47,
+      "start_frame": 8804,
+      "end_frame": 8924,
+      "en": "That's right.\nThey pick 'em up dirt cheap too.",
+      "pl": "Dokładnie.\nI to jeszcze za grosze."
+    },
+    {
+      "track_offset": 11856,
+      "index": 48,
+      "start_frame": 8927,
+      "end_frame": 9098,
+      "en": "Just what you'd expect from Tsuruya's Okami.\nUsing dirty tactics...",
+      "pl": "Taka już Okami z Tsuruyi.\nGra nieczysto..."
+    },
+    {
+      "track_offset": 11856,
+      "index": 49,
+      "start_frame": 9107,
+      "end_frame": 9315,
+      "en": "Maybe so, but you can't survive in this\ntown without doing stuff like that.",
+      "pl": "Może i tak, ale w tym mieście inaczej\nnie da się przetrwać."
+    },
+    {
+      "track_offset": 11856,
+      "index": 50,
+      "start_frame": 9350,
+      "end_frame": 9482,
+      "en": "D-Do you think I could be like her?",
+      "pl": "C-Czy ja też mogłabym taka być?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 51,
+      "start_frame": 9483,
+      "end_frame": 9584,
+      "en": "Yes, if you work hard enough.",
+      "pl": "Tak, jeśli się postarasz."
+    },
+    {
+      "track_offset": 11856,
+      "index": 52,
+      "start_frame": 9584,
+      "end_frame": 9638,
+      "en": "R-Really?",
+      "pl": "N-Naprawdę?"
+    },
+    {
+      "track_offset": 11856,
+      "index": 53,
+      "start_frame": 9644,
+      "end_frame": 9771,
+      "en": "Of course! But only as long as you work for me.",
+      "pl": "Oczywiście! Ale tylko jeśli będziesz\npracować dla mnie."
+    },
+    {
+      "track_offset": 11856,
+      "index": 54,
+      "start_frame": 9793,
+      "end_frame": 9875,
+      "en": "Now then, it's time to get back to work.",
+      "pl": "No dobrze, czas wracać do roboty."
+    },
+    {
+      "track_offset": 11856,
+      "index": 55,
+      "start_frame": 9887,
+      "end_frame": 10081,
+      "en": "Would any of you girls like to work at Tsuruya,\nwhere the famous Tayu Yoshino herself works?",
+      "pl": "Czy któraś z was chciałaby pracować w Tsuruyi,\ngdzie służy sama sławna Tayu Yoshino?"
+    }
+  ]
+}

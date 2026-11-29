@@ -1,0 +1,822 @@
+{
+  "file": "uid00830220.msg",
+  "speakers_hint": [
+    "Elderly Bugeisha",
+    "Kiryu",
+    "Yabusame: Introduction",
+    "Yabusame: Drawing and Firing Arrows",
+    "Yabusame: Aiming at Targets",
+    "Yabusame: Targets",
+    "Yabusame: Scoring",
+    "Yabusame: Obstacles"
+  ],
+  "line_count": 115,
+  "word_count": 1321,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Mm, well done!\nHere, this may be of some use to you now that you've\ncompleted the expert course. Please, take it.",
+      "pl": "Mm, dobrze ci idzie!\nOto, może ci się to przydać, skoro ukończyłeś\nzaawansowany kurs. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 7<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tom Najwyższej Duchowości Walki - Rozdział 7<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...Ah, this is...!)",
+      "pl": "(...Ach, to jest...!)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 7<Color:Default>.\nThe maximum limit of your Heat Gauge has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższa Duchowość Walki 7<Color:Default>.\nMaksymalny limit twojego wskaźnika Heat wzrósł."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Mm, well done!\nHere, this may be of some use to you now that you've\ncompleted the advanced course. Please, take it.",
+      "pl": "Mm, dobrze ci idzie!\nOto, może ci się to przydać, skoro ukończyłeś\nkurs zaawansowany. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 6<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tom Najwyższej Duchowości Walki - Rozdział 6<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "(...Ah, this is...!)",
+      "pl": "(...Ach, to jest...!)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 6<Color:Default>.\nThe maximum limit of your Heat Gauge has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższa Duchowość Walki 6<Color:Default>.\nMaksymalny limit twojego wskaźnika Heat wzrósł."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Mm, well done!\nHere, this may be of some use to you now that you've\ncompleted the intermediate course. Please, take it.",
+      "pl": "Mm, dobrze ci idzie!\nOto, może ci się to przydać, skoro ukończyłeś\nkurs średniozaawansowany. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 5<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tom Najwyższej Duchowości Walki - Rozdział 5<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "(...Ah, this is...!)",
+      "pl": "(...Ach, to jest...!)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 5<Color:Default>.\nThe maximum limit of your Heat Gauge has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższa Duchowość Walki 5<Color:Default>.\nMaksymalny limit twojego wskaźnika Heat wzrósł."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Mm, well done!\nHere, this may be of some use to you now that you've\ncompleted the beginner course. Please, take it.",
+      "pl": "Mm, dobrze ci idzie!\nOto, może ci się to przydać, skoro ukończyłeś\nkurs podstawowy. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Greatest Fighting Spirit Tome - Chapter 4<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tom Najwyższej Duchowości Walki - Rozdział 4<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "(...Ah, this is...!)",
+      "pl": "(...Ach, to jest...!)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "You learned <Color:220,255,255,255>Greatest Fighting Spirit 4<Color:Default>.\nThe maximum limit of your Heat Gauge has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Najwyższa Duchowość Walki 4<Color:Default>.\nMaksymalny limit twojego wskaźnika Heat wzrósł."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Hmm...\nThey say knowing when to give up is an important part of life...\nStill, patience is the key to improvement.",
+      "pl": "Hmm... Mówią, że umiejętność rezygnacji jest ważną częścią\nżycia... Niemniej jednak cierpliwość jest kluczem do\ndoskonalenia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Hmm...\nIt seems you're still learning the ropes of yabusame.\nYou're far from becoming a master.",
+      "pl": "Hmm...\nWygląda na to, że wciąż uczysz się podstaw yabusame.\nJesteś jeszcze daleko od mistrzostwa."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "Hmm...\nYou're quite skilled.\nBut you'll need more practice if you want to become a master.",
+      "pl": "Hmm... Jesteś całkiem zręczny. Ale będziesz potrzebował więcej\npraktyki, jeśli chcesz stać się mistrzem."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "So close! You're almost at the level of a master.\nI'll be awaiting your next attempt.",
+      "pl": "Tak blisko! Jesteś już prawie na poziomie mistrza.\nBędę czekał na twoją kolejną próbę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Mm... Your skills are as impressive as ever.\nI have no more advice left to give.\nKeep on practicing and striving towards your goal.",
+      "pl": "Hm... Twoje umiejętności są imponujące, jak zawsze.\nJuż nie mam żadnych rad, które mógłbym ci dać.\nKontynuuj treningi i dąż do swojego celu."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "Mm... I can sense an air of authority about you now.\nI'm looking forward to seeing how far you can go!",
+      "pl": "Hm... Wyczuwam w tobie teraz powiew autorytetu.\nCiekaw jestem, jak daleko zajdziesz!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Mmm... So you've finally mastered this one.\nPerhaps I should be the one asking you for advice now.\nWell done!",
+      "pl": "Mmm... Więc wreszcie opanowałeś tę technikę.\nMoże to ja powinienem prosić cię o radę.\nBrawo!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "Well then, do you want to try again?",
+      "pl": "W takim razie, chcesz spróbować jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "I appreciate the offer, but I don't have the time right now.",
+      "pl": "Doceniam ofertę, ale teraz nie mam na to czasu."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "I see.\nFeel free to come back later.",
+      "pl": "Rozumiem.\nMożesz wrócić później."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Also, I'm only here during the day and evening.\nIf you come here at night, you'll be attacked by bandits.",
+      "pl": "Ponadto jestem tu tylko za dnia i wieczorem.\nJeśli przyjdziesz tu w nocy, napadną cię bandyci."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 21,
+      "en": "Which course do you want to attempt?",
+      "pl": "Które ćwiczenie chcesz podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 22,
+      "en": "Which course do you want to attempt?",
+      "pl": "Które ćwiczenie chcesz podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 23,
+      "en": "Which course do you want to attempt?",
+      "pl": "Które ćwiczenie chcesz podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 24,
+      "en": "Which course do you want to attempt?",
+      "pl": "Które ćwiczenie chcesz podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 25,
+      "en": "The beginner course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs dla początkujących? Dobrze.\nWskocz na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 27,
+      "en": "The intermediate course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs średniozaawansowany? Dobrze.\nWskocz na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 29,
+      "en": "The advanced course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs zaawansowany? Dobrze.\nWskocz na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 31,
+      "en": "The expert course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs ekspercki? Dobrze.\nWskocz na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 33,
+      "en": "Sorry, but I think I'll pass.",
+      "pl": "Przepraszam, ale chyba podziękuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 34,
+      "en": "I see.\nFeel free to come back later.",
+      "pl": "Rozumiem.\nMożesz wrócić później."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 35,
+      "en": "Also, I'm only here during the day and evening.\nIf you come here at night, you'll be attacked by bandits.",
+      "pl": "Ponadto, jestem tu tylko za dnia i wieczorem.\nJeśli przyjdziesz tu w nocy, napadną cię bandyci."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 36,
+      "en": "In Yabusame, the objective is to score points by hitting targets\nwith arrows while riding a horse at full speed.\nThis practice trains both mind and body.",
+      "pl": "W Yabusame celem jest zdobywanie punktów poprzez trafianie\nstrzałami w ruchome tarcze podczas galopu na koniu.\nTo ćwiczenie hartuje zarówno ciało, jak i umysł."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 37,
+      "en": "Hold <Sign:4> to draw an arrow and enter a shooting stance.\n<Color:100,255,255,255>Releasing<Color:Default> <Sign:4> <Color:100,255,255,255>too early will cause you to drop the arrow<Color:Default>.\n\nOnce an arrow is drawn tightly, release <Sign:4> to fire it.",
+      "pl": "Przytrzymaj <Sign:4>, aby naciągnąć łuk i przejść w pozycję\nstrzelecką.\n<Color:100,255,255,255>Puść<Color:Default> <Sign:4> <Color:100,255,255,255>zbyt wcześnie, a strzała wypadnie<Color:Default>.\n\nPo naciągnięciu łuku, puść <Sign:4>, aby wystrzelić strzałę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 38,
+      "en": "Furthermore, by holding down <Sign:4> longer than normal,\na powerful <Color:100,255,255,255>charged shot<Color:Default> can be executed.",
+      "pl": "Ponadto, przytrzymując <Sign:4> dłużej niż zwykle,\nmożna oddać potężny <Color:100,255,255,255>naładowany strzał<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 39,
+      "en": "Use <Sign:37> to aim.",
+      "pl": "Użyj <Sign:37>, aby wycelować."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 40,
+      "en": "There are two types of targets: <Color:255,75,75,255>red targets<Color:Default> and <Color:178,255,178,255>green targets<Color:Default>.\nThe amount of points scored when a target is hit depends on\nthe type of target.",
+      "pl": "Istnieją dwa rodzaje celów: <Color:255,75,75,255>czerwone cele<Color:Default> oraz <Color:178,255,178,255>zielone cele<Color:Default>.\nLiczba punktów przyznawanych za trafienie celu zależy od jego\nrodzaju."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 41,
+      "en": "The amount of points earned also depends on where a target is hit:\n\n　Edge of a <Color:255,75,75,255>red target<Color:Default>:　　　　　　　　  10 points\n　Center of a <Color:255,75,75,255>red target<Color:Default>:　                     　 20 points\n　Edge of a <Color:178,255,178,255>green target<Color:Default>: 　　　　              15 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, standard shot:      25 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, <Color:100,255,255,255>charged shot<Color:Default>:　  40 points",
+      "pl": "Liczba zdobytych punktów zależy również od miejsca\ntrafienia:\n\n　Brzeg <Color:255,75,75,255>czerwonego celu<Color:Default>:　　　　　　　　  10 punktów\n　Środek <Color:255,75,75,255>czerwonego celu<Color:Default>:　                     　 20 punktów\n　Brzeg <Color:178,255,178,255>zielonego celu<Color:Default>: 　　　　              15 punktów\n　Środek <Color:178,255,178,255>zielonego celu<Color:Default>, strzał standardowy: 25 punktów\n　Środek <Color:178,255,178,255>zielonego celu<Color:Default>, <Color:100,255,255,255>naładowany strzał<Color:Default>:　  40 punktów"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 42,
+      "en": "Note: Even if you hit the same target more than once, you will\nonly receive points for the first hit.",
+      "pl": "Pamiętaj: Nawet jeśli trafisz ten sam cel więcej niż raz,\notrzymasz punkty tylko za pierwsze trafienie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 43,
+      "en": "You may encounter 3 <Color:255,75,75,255>red targets<Color:Default> lined up in a row.\nIt is possible to hit all 3 using a <Color:100,255,255,255>charged shot<Color:Default>.\nBe patient and wait for the targets to line up before firing.",
+      "pl": "Możesz natrafić na 3 <Color:255,75,75,255>czerwone cele<Color:Default> ustawione w rzędzie. Można je\nwszystkie trafić jednym <Color:100,255,255,255>naładowanym strzałem<Color:Default>. Bądź cierpliwy\ni poczekaj, aż cele ustawią się w linii, zanim strzelisz."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 44,
+      "en": "Fallen trees may obstruct your path.\nA button prompt (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>) will\nappear as you approach one.\nPress the displayed button before it vanishes to dodge it.\n\nIf you press the wrong button or don't react in time, you will\ncollide with the fallen tree, leaving you temporarily stunned.",
+      "pl": "Powalone drzewa mogą zablokować ci drogę.\nNa ekranie pojawi się podpowiedź (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>), gdy\npodejdziesz do takiego drzewa.\nNaciśnij wyświetlony przycisk, zanim zniknie, aby go\nuniknąć.\n\nJeśli naciśniesz niewłaściwy przycisk lub nie zareagujesz\nna czas,\nzderzysz się z powalonym drzewem, co na chwilę cię\nogłuszy."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Hm. You look like a capable swordsman.\nBut have you any experience in horsemanship?",
+      "pl": "Hm. Wyglądasz na sprawnego szermierza.\nLecz czy masz doświadczenie w jeździe konnej?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "No, I'm not very good at it.",
+      "pl": "Nie, nie jestem w tym zbyt dobry."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "I see. Back in the days of war, only high-ranking bushi were\ntrained in horsemanship. But now we live in an age where anyone\ncan ride a horse.",
+      "pl": "Rozumiem. Za czasów wojen tylko wysoko postawieni bushi byli\ntrenowani w jeździe konnej. Ale teraz nastały czasy, w których\nkażdy może dosiąść konia."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Here I offer an activity called \"yabusame,\" where participants\nscore points by performing feats of archery on horseback.",
+      "pl": "Oferuję tu zajęcia o nazwie \"yabusame\", gdzie uczestnicy\nzyskują punkty, wykonując strzały z łuku na koniu."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "Do you want to try your hand at yabusame?",
+      "pl": "Czy chcesz spróbować swoich sił w yabusame?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "I appreciate the offer, but I don't have the time right now.",
+      "pl": "Doceniam ofertę, ale teraz nie mam na to czasu."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "I see.\nFeel free to come back later.",
+      "pl": "Rozumiem.\nMożesz wrócić później."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Also, I'm only here during the day and evening.\nIf you come here at night, you'll just be attacked by bandits.",
+      "pl": "Ponadto, jestem tu tylko za dnia i wieczorem.\nJeśli przyjdziesz tu w nocy, zaatakują cię bandyci."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "Which course do you want to attempt?",
+      "pl": "Który tor chcesz wybrać?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "Which course do you want to attempt?",
+      "pl": "Który tor chcesz wybrać?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 14,
+      "en": "Which course do you want to attempt?",
+      "pl": "Który tor chcesz wybrać?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "Which course do you want to attempt?",
+      "pl": "Który tor chcesz wybrać?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "The beginner course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs dla początkujących? Dobrze.\nWsiadaj na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 18,
+      "en": "The intermediate course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs średni? Dobrze.\nWsiadaj na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 20,
+      "en": "The advanced course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs zaawansowany? Dobrze.\nWsiadaj na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 22,
+      "en": "The expert course? All right.\nMount up, focus, and give it your all.",
+      "pl": "Kurs ekspercki? Dobrze.\nWsiadaj na konia, skup się i daj z siebie wszystko."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 24,
+      "en": "Sorry, but I think I'll pass.",
+      "pl": "Przepraszam, ale chyba zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 25,
+      "en": "I see.\nFeel free to come back later.",
+      "pl": "Rozumiem.\nMożesz wrócić później."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 26,
+      "en": "Also, I'm only here during the day and evening.\nIf you come here at night, you'll be attacked by bandits.",
+      "pl": "Swoją drogą, jestem tu tylko za dnia i wieczorem.\nJeśli przybędziesz tu nocą, napadną cię bandyci."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 27,
+      "en": "In Yabusame, the objective is to score points by hitting targets\nwith arrows while riding a horse at full speed.\nThis practice trains both mind and body.",
+      "pl": "W Yabusame celem jest zdobywanie punktów poprzez trafianie\nstrzałami w tarcze podczas jazdy konnej w pełnym galopie.\nTa praktyka szkoli zarówno ciało, jak i umysł."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 28,
+      "en": "Hold <Sign:4> to draw an arrow and enter a shooting stance.\n<Color:100,255,255,255>Releasing<Color:Default> <Sign:4> <Color:100,255,255,255>too early will cause you to drop the arrow<Color:Default>.\n\nOnce an arrow is drawn tightly, release <Sign:4> to fire it.",
+      "pl": "Przytrzymaj <Sign:4>, aby naciągnąć łuk i przejść w pozycję\nstrzelecką.\n<Color:100,255,255,255>Puść<Color:Default> <Sign:4> <Color:100,255,255,255>zbyt wcześnie spowoduje upuszczenie strzały<Color:Default>.\n\nPo mocnym naciągnięciu łuku, puść <Sign:4>, aby wystrzelić."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 29,
+      "en": "Furthermore, by holding down <Sign:4> longer than normal,\na powerful <Color:100,255,255,255>charged shot<Color:Default> can be executed.",
+      "pl": "Ponadto, przytrzymując <Sign:4> dłużej niż zwykle,\nmożna oddać potężny <Color:100,255,255,255>strzał naładowany<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 30,
+      "en": "Use <Sign:37> to aim.",
+      "pl": "Użyj <Sign:37>, aby wycelować."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 31,
+      "en": "There are two types of targets: <Color:255,75,75,255>red targets<Color:Default> and <Color:178,255,178,255>green targets<Color:Default>.\nThe amount of points scored when a target is hit depends on\nthe type of target.",
+      "pl": "Istnieją dwa rodzaje tarcz: <Color:255,75,75,255>czerwone tarcze<Color:Default> i <Color:178,255,178,255>zielone tarcze<Color:Default>.\nLiczba punktów przyznawana za trafienie tarczy zależy od jej\nrodzaju."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 32,
+      "en": "The amount of points earned also depends on where a target is hit:\n\n　Edge of a <Color:255,75,75,255>red target<Color:Default>:　　　　　　　　  10 points\n　Center of a <Color:255,75,75,255>red target<Color:Default>:　                     　 20 points\n　Edge of a <Color:178,255,178,255>green target<Color:Default>: 　　　　              15 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, standard shot:      25 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, <Color:100,255,255,255>charged shot<Color:Default>:　  40 points",
+      "pl": "Liczba zdobytych punktów zależy również od miejsca\ntrafienia:\n\n　Brzeg <Color:255,75,75,255>czerwonej tarczy<Color:Default>:　　　　　　　　  10 punktów\n　Środek <Color:255,75,75,255>czerwonej tarczy<Color:Default>:　 　 20 punktów\n　Brzeg <Color:178,255,178,255>zielonej tarczy<Color:Default>: 　　　　              15 punktów\n　Środek <Color:178,255,178,255>zielonej tarczy<Color:Default>, strzał standardowy: 25 punktów\n　Środek <Color:178,255,178,255>zielonej tarczy<Color:Default>, <Color:100,255,255,255>strzał naładowany<Color:Default>:　  40 punktów"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 33,
+      "en": "Note: Even if you hit the same target more than once, you will\nonly receive points for the first hit.",
+      "pl": "Pamiętaj: Nawet jeśli trafisz tę samą tarczę więcej niż\nraz, otrzymasz punkty tylko za pierwsze trafienie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 34,
+      "en": "You may encounter 3 <Color:255,75,75,255>red targets<Color:Default> lined up in a row.\nIt is possible to hit all 3 using a <Color:100,255,255,255>charged shot<Color:Default>.\nBe patient and wait for the targets to line up before firing.",
+      "pl": "Możesz natrafić na 3 <Color:255,75,75,255>czerwone tarcze<Color:Default> ustawione w rzędzie. Można\ntrafić wszystkie 3 za pomocą <Color:100,255,255,255>strzału naładowanego<Color:Default>. Bądź cierpliwy\ni poczekaj, aż tarcze ustawią się w linii przed wystrzałem."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 35,
+      "en": "Fallen trees may obstruct your path.\nA button prompt (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>) will\nappear as you approach one.\nPress the displayed button before it vanishes to dodge it.\n\nIf you press the wrong button or don't react in time, you will\ncollide with the fallen tree, leaving you temporarily stunned.",
+      "pl": "Powalone drzewa mogą zablokować ci drogę.\nNa ekranie pojawi się podpowiedź (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>), gdy się\ndo niego zbliżysz.\nNaciśnij wyświetlony przycisk, zanim zniknie, aby go\nuniknąć.\n\nJeśli naciśniesz zły przycisk lub nie zareagujesz na czas,\nzderzysz się z powalonym drzewem, co na chwilę cię\nogłuszy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try again.",
+      "pl": "Spróbuję jeszcze raz."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm done for now.",
+      "pl": "Na razie kończę."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "Expert",
+      "pl": "Ekspert"
+    },
+    {
+      "g": 5,
+      "s": 4,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 5,
+      "s": 5,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "I'll give it a try.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "I think I'll pass.",
+      "pl": "Wydaje mi się, że podziękuję."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 8,
+      "s": 2,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 8,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    },
+    {
+      "g": 9,
+      "s": 3,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 9,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    },
+    {
+      "g": 10,
+      "s": 3,
+      "m": 0,
+      "en": "Expert",
+      "pl": "Ekspert"
+    },
+    {
+      "g": 10,
+      "s": 4,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcję."
+    },
+    {
+      "g": 10,
+      "s": 5,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    }
+  ]
+}

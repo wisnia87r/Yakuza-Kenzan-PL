@@ -1,0 +1,165 @@
+{
+  "file": "uid01b001fa.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ticket Taker"
+  ],
+  "line_count": 22,
+  "word_count": 138,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I could hardly see anything...)",
+      "pl": "(Ledwo coś widziałem...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Even so, you feel reinvigorated.",
+      "pl": "Mimo wszystko, czujesz przypływ energii."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Now I feel sick...)",
+      "pl": "(Teraz mi niedobrze...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You lost some stamina.",
+      "pl": "Straciłeś trochę wytrzymałości."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Did it taste good...?)",
+      "pl": "(Czy to było dobre...?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got 15 EXP.",
+      "pl": "Zyskałeś 15 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(Now that was a real street performance...)",
+      "pl": "(To był niezły występ uliczny...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "You got 10 EXP.",
+      "pl": "Zyskałeś 10 PD."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "(Those guys again...)",
+      "pl": "(Znowu ci ludzie...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "You got angrier.",
+      "pl": "Wpadłeś w gniew."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "(I suppose the sales pitch was technically correct...)",
+      "pl": "(W sumie, przedstawiciel handlowy miał rację...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "You got 10 EXP.",
+      "pl": "Zyskałeś 10 PD."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(That wasn't useful at all...)",
+      "pl": "(To było zupełnie bezużyteczne...)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "(This should come in handy...)",
+      "pl": "(To może się przydać...)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "(How unfortunate...\n I feel like I'm so close to being inspired...)",
+      "pl": "(Jakże pechowo... \nCzuję, że jestem bliski natchnienia...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "(This should come in handy...)",
+      "pl": "(To może się przydać...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "(It seems like this could serve as <Color:109,193,240,255>inspiration for my\n swordsmanship<Color:Default>...)",
+      "pl": "(Wygląda na to, że to może posłużyć jako <Color:109,193,240,255>inspiracja dla\nmojego\n mistrzostwa szermierczego<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "(...But it's no use. I feel like I'm missing something...)",
+      "pl": "(...Ale to nic nie daje. Czuję, że czegoś mi brakuje...)"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "You couldn't see the show very well, could ya, sir?\nWe're very sorry...",
+      "pl": "Nie widział pan zbyt dobrze przedstawienia, co?\nBardzo przepraszamy..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "It's not much of an apology, but please accept this.",
+      "pl": "To nie jest zbyt wiele, ale proszę, przyjmij to."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>Portrait of a Beauty<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>Portret Uroczej Damy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "Please come visit us again soon.",
+      "pl": "Proszę, odwiedź nas ponownie wkrótce."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "file": "uid00c00200.msg",
+  "speakers_hint": [
+    "Disappointed Playboy",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 101,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I came all the way to Gion to catch a glimpse of Yoshino,\nthe famous tayu, and now someone's bought her out......",
+      "pl": "Przybyłem aż do Gion, by zobaczyć Yoshino,\nsłynną tayu, a teraz ktoś ją wykupił......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, you.\nDo you know what kind of guy ended up buying her contract?",
+      "pl": "Hej, ty.\nWiesz może, kto kupił jej kontrakt?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Well... sort of.",
+      "pl": "No... mniej więcej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Shit! He must be loaded.\nI've gotta stop messing around if I ever want to be like him.\nI need to get back to work and earn lots of money!",
+      "pl": "Cholera! Musi być bogaty. Muszę przestać się bawić, jeśli\nkiedykolwiek mam do niego dorównać. Muszę wracać do pracy\ni zarabiać mnóstwo pieniędzy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...But I'm already all the way out here.\nIt'd be a waste to turn back before having a little fun.\nSay, what kind of lovely yujo does this town have on offer......",
+      "pl": "...Ale już jestem tak daleko.\nByłoby szkoda wracać, nie bawiąc się trochę.\nPowiedz, jakie śliczne yujo oferuje to miasto......"
+    }
+  ]
+}

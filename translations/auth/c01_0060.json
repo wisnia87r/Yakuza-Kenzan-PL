@@ -1,0 +1,25 @@
+{
+  "cutscene": "c01_0060",
+  "par_file": "USRDIR/bin/auth/c01_0060/c01_0060.par",
+  "cmn_par": "C01_0060_cmn.par",
+  "line_count": 2,
+  "word_count": 7,
+  "entries": [
+    {
+      "track_offset": 1248,
+      "index": 0,
+      "start_frame": 839,
+      "end_frame": 899,
+      "en": "Why?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "track_offset": 1248,
+      "index": 1,
+      "start_frame": 931,
+      "end_frame": 1005,
+      "en": "Why did I pass the test?",
+      "pl": "Dlaczego zdałem ten test?"
+    }
+  ]
+}

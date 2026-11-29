@@ -1,0 +1,46 @@
+{
+  "file": "uid00490188.msg",
+  "speakers_hint": [
+    "Suspicious Man",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 83,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "They say Bakufu officials are holding a banquet at Tsuruya.\nBut I can't shake the feeling there's something fishy going on......",
+      "pl": "Mówią, że urzędnicy Bakufu urządzają ucztę w Tsuruya.\nAle nie mogę się pozbyć wrażenia, że coś tu jest nie\ntak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What makes you say that?",
+      "pl": "Co na to, że tak mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I mean, aren't these the same officials who've been treating the\npeople of Gion like criminals ever since this town was founded?\nIt doesn't make sense why they'd want to hold a banquet here.",
+      "pl": "Przecież to ci sami urzędnicy, którzy traktują mieszkańców\nGion jak zbrodniarzy odkąd tylko to miasto powstało. Nie\nrozumiem, dlaczego mieliby chcieć urządzać tu ucztę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You've got that right.",
+      "pl": "Masz rację."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "There's definitely something else going on here.\nMy intuition's always right when it comes to these kinds of things.",
+      "pl": "Na pewno coś się tu dzieje.\nMoja intuicja w takich sprawach nigdy mnie nie zawodzi."
+    }
+  ]
+}

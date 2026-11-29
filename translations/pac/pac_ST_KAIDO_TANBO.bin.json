@@ -1,0 +1,246 @@
+{
+  "file": "pac_ST_KAIDO_TANBO.bin",
+  "count": 30,
+  "entries": [
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "This is terrible!\nNot Okiku!",
+      "pl": "O nie... \nNie Okiku!"
+    },
+    {
+      "entry_idx": 6,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "S-Somebody!",
+      "pl": "K-Ktoś!"
+    },
+    {
+      "entry_idx": 39,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Thank you! Thank you!",
+      "pl": "Dziękuję! Dziękuję bardzo!"
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 44,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 44,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Hanako...",
+      "pl": "Hanako..."
+    },
+    {
+      "entry_idx": 48,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hanako...",
+      "pl": "Hanako..."
+    },
+    {
+      "entry_idx": 48,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "All better now...",
+      "pl": "Już wszystko dobrze..."
+    },
+    {
+      "entry_idx": 50,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Thank you! Thank you!",
+      "pl": "Dziękuję! Dziękuję bardzo!"
+    },
+    {
+      "entry_idx": 52,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": ".........",
+      "pl": "........."
+    },
+    {
+      "entry_idx": 52,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 1,
+      "en": "*sigh*...",
+      "pl": "*westchnienie*..."
+    },
+    {
+      "entry_idx": 52,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 2,
+      "en": "I can't do this anymore...",
+      "pl": "Nie dam już rady..."
+    },
+    {
+      "entry_idx": 52,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 3,
+      "en": "...What the hell...",
+      "pl": "...Co się dzieje..."
+    },
+    {
+      "entry_idx": 58,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Wait!",
+      "pl": "Zaczekaj!"
+    },
+    {
+      "entry_idx": 75,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "It can't be helped...",
+      "pl": "Nie ma już wyjścia..."
+    },
+    {
+      "entry_idx": 76,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "No! Absolutely not!",
+      "pl": "Nie! Absolutnie nie!"
+    },
+    {
+      "entry_idx": 77,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "We've got no other choice...",
+      "pl": "Nie mamy innego wyboru..."
+    },
+    {
+      "entry_idx": 82,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "*sob*...",
+      "pl": "*szloch*..."
+    },
+    {
+      "entry_idx": 83,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Mom's got work to do!",
+      "pl": "Mama musi pracować!"
+    },
+    {
+      "entry_idx": 84,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "C'mon! Please!\nTake me to Rakugai!",
+      "pl": "No dalej! Proszę!\nZawieź mnie do Rakugai!"
+    },
+    {
+      "entry_idx": 85,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "It's almost harvest time...",
+      "pl": "Już niedługo czas zbiorów..."
+    },
+    {
+      "entry_idx": 86,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Harvest time is so happy...",
+      "pl": "Czas zbiorów to radosna pora..."
+    },
+    {
+      "entry_idx": 94,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm so glad we have a good harvest this year.",
+      "pl": "Cieszę się, że w tym roku mamy obfite zbiory."
+    },
+    {
+      "entry_idx": 95,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm looking forward to the fresh rice!",
+      "pl": "Nie mogę się doczekać świeżego ryżu!"
+    },
+    {
+      "entry_idx": 97,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "My back hurts...",
+      "pl": "Och, plecy mnie bolą..."
+    },
+    {
+      "entry_idx": 180,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I've got one more job for you.",
+      "pl": "Mam dla ciebie jeszcze jedną robotę."
+    },
+    {
+      "entry_idx": 185,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm puttin' in my all today!",
+      "pl": "Daję dziś z siebie wszystko!"
+    },
+    {
+      "entry_idx": 220,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Thank the heavens!",
+      "pl": "Dziękować niebiosom!"
+    },
+    {
+      "entry_idx": 224,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "They'll lay good eggs.",
+      "pl": "Znoszą same dobre jaja."
+    },
+    {
+      "entry_idx": 235,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Honestly...\nThat good-for-nothing...",
+      "pl": "Szczerze mówiąc...\nTen leniuch..."
+    }
+  ]
+}

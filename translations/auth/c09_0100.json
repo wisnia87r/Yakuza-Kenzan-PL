@@ -1,0 +1,49 @@
+{
+  "cutscene": "c09_0100",
+  "par_file": "USRDIR/bin/auth/c09_0100/c09_0100.par",
+  "cmn_par": "C09_0100_cmn.par",
+  "line_count": 5,
+  "word_count": 19,
+  "entries": [
+    {
+      "track_offset": 19088,
+      "index": 0,
+      "start_frame": 269,
+      "end_frame": 339,
+      "en": "T-Toji!",
+      "pl": "T-Toji!"
+    },
+    {
+      "track_offset": 19088,
+      "index": 1,
+      "start_frame": 355,
+      "end_frame": 430,
+      "en": "Why are you doing this...?",
+      "pl": "Dlaczego to robisz...?"
+    },
+    {
+      "track_offset": 19088,
+      "index": 2,
+      "start_frame": 536,
+      "end_frame": 578,
+      "en": "Hold it!",
+      "pl": "Stój!"
+    },
+    {
+      "track_offset": 19088,
+      "index": 3,
+      "start_frame": 731,
+      "end_frame": 811,
+      "en": "Your fight is with me, Toji!",
+      "pl": "To ze mną chcesz się bić, Toji!"
+    },
+    {
+      "track_offset": 19088,
+      "index": 4,
+      "start_frame": 912,
+      "end_frame": 983,
+      "en": "...So you made it then.",
+      "pl": "...Więc jednak dotarłeś."
+    }
+  ]
+}

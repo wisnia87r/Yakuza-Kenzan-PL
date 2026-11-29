@@ -1,0 +1,2349 @@
+{
+  "file": "uid007c0164.msg",
+  "speakers_hint": [
+    "Komaki",
+    "Kiryu"
+  ],
+  "line_count": 334,
+  "word_count": 3532,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you're not ready for this secret technique yet.",
+      "pl": "...Co, dałeś się pokonać? Jak żałosne... Wygląda na to, że\njeszcze nie jesteś gotów na tę sekretną technikę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "No więc, co teraz?\nSpróbujemy ponownie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze, zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Mm... więc idź i doskonal swoje umiejętności!\nWyrusz i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Mm, impressive.\nYou passed the exam.\n...Now I'll teach you a secret technique.",
+      "pl": "Mm, imponujące.\nZdałeś egzamin.\n...Teraz nauczę cię sekretnej techniki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Secret techniques are passed down orally. They aren't written\ndown in a \"book of secrets\" and do not have names. I will\ndemonstrate one for you now, so watch and name it yourself!",
+      "pl": "Sekretne techniki przekazywane są ustnie. Nie zapisuje się ich\nw „księdze sekretów” i nie mają nazw. Zademonstruję ci jedną\nteraz, więc obserwuj i nazwij ją sam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Let your heart guide the brush, and a revelation from the\nheavens will strike. The name of the technique will then naturally\nreveal itself. Understood? Let us begin.",
+      "pl": "Pozwól, by twoje serce prowadziło pędzel, a objawienie\nz niebios cię dosięgnie. Nazwa techniki wtedy naturalnie się\nobjawi. Zrozumiano? Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Ho ho... So that's what you chose to name it.",
+      "pl": "Ho ho... Tak więc to tak nazwałeś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "This is a technique I devised to counter the matchlock firearms\nthat have been used heavily in recent conflicts. It's not the most\nversatile technique, but I still think you'll find it useful.",
+      "pl": "To technika, którą opracowałem, by kontrować broń palną, która\njest szeroko stosowana w ostatnich konfliktach. Nie jest to\nwszechstronna technika, ale wciąż myślę, że okaże się przydatna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...From now on, this technique belongs to you, the one who\nnamed it. Whether you pass it on or let it die with you is now\nentirely in your hands...",
+      "pl": "...Od teraz ta technika należy do ciebie, tego, który ją\nnazwał. Czy przekażesz ją dalej, czy pozwolić jej umrzeć wraz\nz tobą, to teraz wyłącznie w twoich rękach..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "I only hope that it never falls into the clutches of evil men.",
+      "pl": "Mam tylko nadzieję, że nigdy nie wpadnie w łapska\nnikczemników."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>Gion Martial Arts Certificate - Shot Stopper<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Certyfikat Sztuk Walki Gion - Blokada\nStrzałów<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Shot Stopper<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Blokada Strzałów<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyrusz i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you're not ready for this secret technique yet.",
+      "pl": "...Co, dałeś się pokonać? Jak żałosne... Wygląda na to, że\njeszcze nie jesteś gotów na tę sekretną technikę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "No więc, co teraz?\nSpróbujemy jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze, zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Mm... więc idź i doskonal swoje umiejętności!\nWyrusz i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Mm, impressive.\nYou passed the exam.\n...Now I'll teach you a secret technique.",
+      "pl": "Hm, imponujące.\nZdałeś egzamin.\n...Teraz nauczę cię sekretnej techniki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Secret techniques are passed down orally. They aren't written\ndown in a \"book of secrets\" and do not have names. I will\ndemonstrate one for you now, so watch and name it yourself!",
+      "pl": "Sekretne techniki przekazywane są ustnie. Nie zapisuje się ich\nw „księdze sekretów” i nie mają nazw. Zademonstruję ci ją\nteraz, więc obserwuj i sam ją nazwij!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Let your heart guide the brush, and a revelation from the\nheavens will strike. The name of the technique will then naturally\nreveal itself. Understood? Let us begin.",
+      "pl": "Pozwól, by serce prowadziło pędzel, a objawienie z niebios cię\ndotknie. Nazwa techniki wtedy naturalnie się objawi.\nZrozumiano? Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Ho ho... So that's what you chose to name it.",
+      "pl": "Ho ho... Tak więc to tak nazwałeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You could say this technique represents the pinnacle of unarmed\nmartial arts. It's arguably my dojo's ultimate secret technique.\nHowever, note that it's ineffective against opponents of merit.",
+      "pl": "Można powiedzieć, że ta technika stanowi szczyt sztuk\nwalki\nbez użycia broni. Jest prawdopodobnie ostatecznym sekretem\nmojego\ndojo. Pamiętaj jednak, że jest nieskuteczna przeciwko\ngodnym\nprzeciwnikom."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...From now on, this technique belongs to you, the one who\nnamed it. Whether you pass it on or let it die with you is now\nentirely in your hands...",
+      "pl": "...Od teraz ta technika należy do ciebie, tego, który ją\nnazwał. Czy przekażesz ją dalej, czy pozwolić jej umrzeć wraz\nz tobą, to teraz wyłącznie w twoich rękach..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "I only hope that it never falls into the clutches of evil men.",
+      "pl": "Mam tylko nadzieję, że nigdy nie wpadnie w łapska\nnikczemników."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>Gion Martial Arts Certificate - Fist Reversal<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Certyfikat Sztuk Walki Gion - Odwrócenie\nCiosu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Fist Reversal<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Odwrócenie Ciosu<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź i szlifuj swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you've still got a long way to go.",
+      "pl": "...Co, dałeś się powalić?\nJak żałosne...\nWygląda na to, że masz jeszcze wiele do nauki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "Więc co teraz?\nSpróbujemy jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze, zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Hm... więc idź i szlifuj swoje umiejętności!\nWyrusz i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Mm... those were some excellent throws...",
+      "pl": "Hm... to były znakomite rzuty..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "*huff*... *huff*...\nI actually threw all those guys!",
+      "pl": "*sapnięcie*... *sapnięcie*...\nNaprawdę wyrzuciłem wszystkich tych facetów!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Mhm.\nI wasn't sure you'd be able to pass this time, but you managed\nto defy my expectations. Well done.",
+      "pl": "Mhm. Nie byłem pewien, czy tym razem dasz radę, ale udało ci\nsię przekroczyć moje oczekiwania. Brawo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "...Thanks.",
+      "pl": "...Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Herculean Throw 2<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Potężny Rzut 2<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you're not ready for this secret technique yet.",
+      "pl": "...Co, dałeś się pokonać? Jak żałosne... Wygląda na to, że nie\njesteś jeszcze gotów na tę sekretną technikę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "Więc co teraz?\nSpróbujemy ponownie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze, zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Mm... więc idź i doskonal swoje umiejętności!\nWyrusz i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Mm, impressive.\nYou passed the exam.\n...Now I'll teach you a secret technique.",
+      "pl": "Mm, imponujące.\nZdałeś egzamin.\n...Teraz nauczę cię sekretnej techniki."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Secret techniques are passed down orally. They aren't written\ndown in a \"book of secrets\" and do not have names. I will\ndemonstrate one for you now, so watch and name it yourself!",
+      "pl": "Sekretne techniki przekazywane są ustnie. Nie zapisuje się\nich w „księdze sekretów” i nie mają nazw. Zademonstruję ci\njedną, więc obserwuj i nadaj jej imię sam!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Let your heart guide the brush, and a revelation from the\nheavens will strike. The name of the technique will then naturally\nreveal itself. Understood? Let us begin.",
+      "pl": "Pozwól, by serce prowadziło pędzel, a objawienie z niebios\ncię dosięgnie. Nazwa techniki wtedy naturalnie się objawi.\nZrozumiano? Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Ho ho... So that's what you chose to name it.",
+      "pl": "Ho ho... Tak więc to tak nazwałeś."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "This technique is extremely effective against heavier opponents.\nIt's powerful enough to kill, so overusing it is forbidden. It's only\nto be used against opponents you truly can't handle otherwise.",
+      "pl": "Ta technika jest niezwykle skuteczna przeciwko cięższym\nprzeciwnikom.\nJest na tyle potężna, by zabić, dlatego nadużywanie jej\njest zabronione. Używaj jej tylko przeciwko wrogom,\nktórych naprawdę nie możesz pokonać inaczej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...From now on, this technique belongs to you, the one who\nnamed it. Whether you pass it on or let it die with you is now\nentirely in your hands...",
+      "pl": "...Od teraz ta technika należy do ciebie, tego, który ją\nnazwał. Czy przekażesz ją dalej, czy pozwolić jej umrzeć\nwraz z tobą, zależy teraz wyłącznie od ciebie..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "I only hope that it never falls into the clutches of evil men.",
+      "pl": "Mam tylko nadzieję, że nigdy nie wpadnie w ręce złych\nludzi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>Gion Martial Arts Certificate - Bowl Crusher<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Certyfikat Sztuk Walki Gion - Kruszyciel\nMiseczek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Bowl Crusher<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Kruszyciel Miseczek<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you're not ready for this secret technique yet.",
+      "pl": "...Co, dałeś się pokonać? Jak żałosne... Wygląda na to, że nie\njesteś jeszcze gotów na tę sekretną technikę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "Więc co teraz?\nSpróbujemy ponownie?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze, zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Hm... więc idź i doskonal swoje umiejętności!\nWyjdź tam i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Mm, impressive.\nYou passed the exam.\n...Now I'll teach you a secret technique.",
+      "pl": "Hm, imponujące.\nZdałeś egzamin.\n...Teraz nauczę cię sekretnej techniki."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Secret techniques are passed down orally. They aren't written\ndown in a \"book of secrets\" and do not have names. I will\ndemonstrate one for you now, so watch and name it yourself!",
+      "pl": "Sekretne techniki przekazywane są ustnie. Nie zapisuje się ich\nw \"księdze sekretów\" i nie mają nazw. Zademonstruję ci jedną,\nwięc obserwuj i sam ją nazwij!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Let your heart guide the brush, and a revelation from the\nheavens will strike. The name of the technique will then naturally\nreveal itself. Understood? Let us begin.",
+      "pl": "Pozwól, by serce prowadziło pędzel, a objawienie z niebios cię\ndotknie. Nazwa techniki wtedy naturalnie się objawi.\nZrozumiano? Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Ho ho... So that's what you chose to name it.",
+      "pl": "Ho ho... Więc tak to nazwałeś."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "It seems techniques like this are also passed down by the Yagyu,\nbut this is something I developed independently. Use it on any\nrowdy fool swinging their danbira around in Gion.",
+      "pl": "Wygląda na to, że podobne techniki przekazywane są również\nprzez klan Yagyu, ale tę opracowałem samodzielnie. Użyj\njej na każdego rozbójnika wymachującego danbirą w Gion."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "...From now on, this technique belongs to you, the one who\nnamed it. Whether you pass it on or let it die with you is now\nentirely in your hands...",
+      "pl": "...Od teraz ta technika należy do ciebie, tego, który ją\nnazwał. Czy przekażesz ją dalej, czy pozwolić jej umrzeć\nz tobą, zależy wyłącznie od ciebie..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "I only hope that it never falls into the clutches of evil men.",
+      "pl": "Mam tylko nadzieję, że nigdy nie wpadnie w ręce złych\nludzi."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>Gion Martial Arts Certificate - Swordless Catch<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Certyfikat Sztuk Walki Gion - Chwyt bez\nMiecza<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Swordless Catch<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Chwyt bez Miecza<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź tam i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Mm, your strikes were excellent.",
+      "pl": "Hm, twoje ciosy były doskonałe."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "While this move is also useful for those who aren't kakemawari\nin Gion, going unarmed in a fight out there takes true courage.\nUse it when the right moment presents itself.",
+      "pl": "Ta technika jest również przydatna dla tych, którzy nie są\nkakemawari w Gion, ale walka bez broni wymaga prawdziwej\nodwagi. Użyj jej, gdy nadarzy się odpowiednia okazja."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Purgatory Palm<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Oczyszczająca Dłoń<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź tam i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Mm, you performed those recoveries brilliantly.",
+      "pl": "Hm, wykonałeś te uniki wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "This isn't a technique you should go out of your way to use, but\nstill keep it in mind. If you ever face an enemy powerful enough\nto send you flying, you'll be able to use it to turn the tables.",
+      "pl": "To nie jest technika, której powinieneś specjalnie używać,\nale pamiętaj o niej. Jeśli kiedykolwiek zmierzysz się\nz przeciwnikiem dostatecznie potężnym, by cię powalić,\nbędziesz mógł jej użyć, aby odwrócić losy walki."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Surviving Fist<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Sztuk Walki Gion - Pięść Przetrwania<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź tam i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "...What, you got taken down?\nHow pathetic...\nLooks like you've still got a long way to go.",
+      "pl": "...Co, dałeś się powalić?\nJak żałosne...\nWygląda na to, że masz jeszcze wiele do nauki."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "So, what now?\nShall we try again?",
+      "pl": "Więc co teraz?\nSpróbujemy jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "All right then, let us begin!",
+      "pl": "Dobrze zatem, zacznijmy!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "Mm... then go and hone your skills!\nHead out there and give it your all!",
+      "pl": "Mm... idź i doskonal swoje umiejętności!\nWyrusz tam i daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Mm... those were some excellent throws...",
+      "pl": "Mm... to były całkiem niezłe rzuty..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "*huff*... *huff*...\nWhat kind of training was that?",
+      "pl": "*sapnięcie*... *sapnięcie*...\nCo to był za trening?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "Repeatedly throwing someone heavier than yourself until you are\nabout to give out sheds unnecessary bodily tension, which causes\nyour throws to become stronger. That's the special trick.",
+      "pl": "Powtarzane rzucanie kimś cięższym od siebie, aż do\nwyczerpania, pozbywa się zbędnego napięcia, co sprawia, że\ntwoje rzuty stają się silniejsze. To jest sekret."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "...Truthfully, I think you really are stronger than before.\nDon't you?",
+      "pl": "...Szczerze mówiąc, myślę, że jesteś teraz naprawdę\nsilniejszy.\nCzyż nie?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "...I suppose so.",
+      "pl": "...Tak chyba."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Herculean Throw<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion Sztuki Walki - Potężny Rzut<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nWyrusz tam i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Those were some excellent \"breaking throws.\"\nI invented this technique back in Kawachi.\nNone of my students at the time could do it as well as you.",
+      "pl": "To były całkiem niezłe \"rzuty łamiące\". Wynalazłem tę technikę\njeszcze w Kawachi. Żaden z moich uczniów w tamtych czasach nie\npotrafił jej wykonać tak dobrze jak ty."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "Kawachi...?",
+      "pl": "Kawachi...?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Correct. Back then I called my style \"Kawachi Style,\" but I gave up\nthe name to my pupils and came here.",
+      "pl": "Zgadza się. Wtedy nazywałem swój styl \"Kawachi-ryu\", ale\nzrezygnowałem z tej nazwy na rzecz moich uczniów\ni przybyłem tutaj."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "You're from Kawachi Province, old man?\n...Why did you come all the way to Gion, then?",
+      "pl": "Jesteś z Prowincji Kawachi, staruszku?\n...Dlaczego przybyłeś aż do Gion?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "I heard of the rules the kakemawari here operate under.\nI thought they'd appreciate my teachings more, since Gion\nforbids them from carrying blades of any kind, not even kodachi.",
+      "pl": "Usłyszałem o zasadach, jakimi kierują się tutaj kakemawari.\nPomyślałem, że bardziej docenią moje nauki, ponieważ w Gion\nzabrania się im noszenia jakiejkolwiek broni, nawet kodachi."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "Also, unarmed techniques are difficult for amateurs.\nThat made it difficult to recruit students among the locals.\nOf course... there was another big reason.",
+      "pl": "Ponadto, techniki walki bez broni są trudne dla amatorów.\nTo utrudniało rekrutację uczniów wśród miejscowych.\nOczywiście... była jeszcze jedna ważna przyczyna."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "Now you've got me curious.\nWhat was this \"big reason\"?",
+      "pl": "Rozbudziłeś moją ciekawość.\nJaka to była \"ważna przyczyna\"?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "Hm? ...W-Well, that's...\n...Um, well, let's talk about it another time.\nWe should stay focused on your training for now.",
+      "pl": "Hm? ...E-Ech, to...\n...Um, porozmawiamy o tym innym razem.\nNa razie skupmy się na twoim treningu."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "Why do you suddenly want to change the subject...?\nWhatever, we'll talk about it when you decide.",
+      "pl": "Dlaczego nagle chcesz zmienić temat...? \nPorozmawiamy o tym, kiedy uznasz to za stosowne."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 9,
+      "en": "Yes, all right.\n...Anyway, that concludes the lesson on the \"Breaking Throw\"!",
+      "pl": "Tak, dobrze.\n...W każdym razie, to kończy lekcję „Rzucającego Odzysku”!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 10,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Breaking Throw<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion Sztuki Walki - Rzucający Odzysk<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 11,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Mm, those were some great flips!\nUse them well and you'll be much less likely to die in battle!\nThat concludes the lesson on the \"Cat Flip\"!",
+      "pl": "Mm, to były świetne salta! Używaj ich rozsądnie, a będziesz\nmiał większe szanse na przeżycie w walce! To kończy lekcję\n„Kociego Przewrotu”!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "You learned <Color:220,255,255,255>Gion Martial Arts - Cat Flip<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion Sztuki Walki - Kociego Przewrotu<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "Good...\nNow head out there and hone your skills!",
+      "pl": "Dobrze...\nTeraz wyjdź i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Head out there and hone your skills!",
+      "pl": "Wyjdź i doskonal swoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Ah, my favorite pupil! How's the kakemawari business?\nHave you been beating lots of thugs to a pulp?",
+      "pl": "Ach, mój ulubiony uczniu! Jak idzie interes\nz kakemawari?\nPokonujesz wielu opryszków na papkę?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "Yeah, I guess so.",
+      "pl": "Tak, chyba tak."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "So, what can I do for you today?",
+      "pl": "W takim razie, co mogę dla ciebie zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 3,
+      "en": "You want to avoid being knocked down...\nDo you want to undergo training for this?",
+      "pl": "Chcesz unikać powalenia na ziemię...\nCzy chcesz poddać się treningowi w tym celu?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "You want to fight back when placed in a hold...\nDo you want to undergo training for this?",
+      "pl": "Chcesz walczyć, gdy zostaniesz złapany w uścisk...\nCzy chcesz poddać się treningowi w tym celu?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 7,
+      "en": "You want to throw your opponents with more force...\nDo you want to undergo training for this?",
+      "pl": "Chcesz rzucać przeciwnikami z większą siłą?\nCzy chcesz się do tego nauczyć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 8,
+      "en": "Let's see... To throw harder...\nWhat should I go with...",
+      "pl": "Hmm... Zastanówmy się... Żeby rzucać mocniej...\nCo wybrać..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 9,
+      "en": "What? You don't have any techniques for throwing?",
+      "pl": "Co? Nie znasz żadnych technik rzucania?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 10,
+      "en": "No, of course I do.",
+      "pl": "Nie, oczywiście, że znam."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 11,
+      "en": "Teach me some, then.",
+      "pl": "W takim razie mnie czegoś naucz."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 12,
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 13,
+      "en": "Why are you being so coy?",
+      "pl": "Czemu tak zwlekasz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 14,
+      "en": "I'm short on pupils for this training.",
+      "pl": "Mam niewielu uczniów, którym mógłbym to przekazać."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 15,
+      "en": "It won't be just us two?",
+      "pl": "Będziemy tylko we dwójkę?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 16,
+      "en": "Hold on a moment...",
+      "pl": "Chwileczkę..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 20,
+      "en": "Phew...\nAfter some difficulty, I've managed to produce this large,\ncarefully selected student of mine...",
+      "pl": "Uff...\nPo wielu trudach udało mi się sprowadzić tego dużego,\nstarannie wyselekcjonowanego ucznia..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 21,
+      "en": "Wait, where are you going with this...?",
+      "pl": "Poczekaj, co masz na myśli...?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 22,
+      "en": "Defeat this man using only throws.\nThat is your training.",
+      "pl": "Pokonaj tego człowieka, używając wyłącznie rzutów.\nTo będzie twoje szkolenie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 23,
+      "en": "Really? ...Okay.",
+      "pl": "Naprawdę? ...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 24,
+      "en": "Good!\n...Now let us begin!",
+      "pl": "Świetnie!\n...Zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 26,
+      "en": "You want to counterattack when you're about to fall over...\nDo you want to undergo training for this?",
+      "pl": "Chcesz kontratakować, gdy tracisz równowagę?\nCzy chcesz się tego nauczyć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 28,
+      "en": "So you want to learn a hard-hitting technique.\nDo you want to undergo training for it?",
+      "pl": "Chcesz nauczyć się potężnego ciosu?\nCzy chcesz poddać się treningowi?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 30,
+      "en": "This is the first \"Secret Technique Initiation Exam.\"\nDo you wish to take it?",
+      "pl": "To pierwszy \"Egzamin Inicjacji Tajnej Techniki\".\nCzy chcesz go podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 32,
+      "en": "This is the second \"Secret Technique Initiation Exam.\"\nDo you wish to take it?",
+      "pl": "To drugi \"Egzamin Inicjacji Tajnej Techniki\".\nCzy chcesz go podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 34,
+      "en": "You want to throw your opponents with even more force...\nDo you want to undergo training for this?",
+      "pl": "Chcesz rzucać przeciwnikami z jeszcze większą siłą...\nCzy chcesz poddać się treningowi?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 35,
+      "en": "So, you're here for this kind of training again...",
+      "pl": "Więc wróciłeś po tego rodzaju szkolenie..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 36,
+      "en": "Then... do you mean we're doing \"that\" again?",
+      "pl": "Czyli... znowu mamy to robić?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 37,
+      "en": "Yes, that's right.\nIt's not easy having to go find sufficiently large students of mine.\n...Hold on a moment.",
+      "pl": "Tak, właśnie tak.\nNie jest łatwo znaleźć wystarczająco dużych uczniów...\n...Zaczekaj chwilę."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 41,
+      "en": "Phew...\nI finally rounded up all the big ones...",
+      "pl": "Uff...\nWreszcie zebrałem wszystkich olbrzymów..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 42,
+      "en": "...Isn't this more than last time?",
+      "pl": "...Czy nie jest ich więcej niż ostatnim razem?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 43,
+      "en": "You won't see results unless you keep challenging yourself.\nNow defeat these men using only throws!",
+      "pl": "Nie osiągniesz rezultatów, jeśli nie będziesz się stale\ndoskonalił.\nTeraz pokonaj tych mężczyzn, używając wyłącznie rzutów!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 44,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 45,
+      "en": "Good!\nLet us begin!",
+      "pl": "Świetnie!\nZaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 47,
+      "en": "This is the third \"Secret Technique Initiation Exam.\"\nDo you wish to take it?",
+      "pl": "To już trzeci „Egzamin Inicjacji Tajnych Technik”.\nCzy chcesz go podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 49,
+      "en": "This is the fourth \"Secret Technique Initiation Exam.\"\nDo you wish to take it?",
+      "pl": "To już czwarty „Egzamin Inicjacji Tajnych Technik”.\nCzy chcesz go podjąć?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 55,
+      "en": "I didn't come here to train.\nI thought I'd just stop by for a bit.",
+      "pl": "Nie przyszedłem tu trenować.\nPomyślałem, że tylko zajrzę na chwilę."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 56,
+      "en": "What, have you got nothing better to do?\nBeing a kakemawari must be an easy job.",
+      "pl": "Co, nie masz nic lepszego do roboty?\nPraca jako kakemawari musi być łatwizną."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 57,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 58,
+      "en": "Well then, this is a good opportunity to explain how I judge\nwhen I should pass down my techniques.",
+      "pl": "W takim razie to dobra okazja, by wyjaśnić, jak oceniam,\nkomu powinienem przekazać swoje techniki."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 59,
+      "en": "Excluding my secret techniques, I decide whether to teach you\nbased on how much combat you've endured.",
+      "pl": "Poza moimi tajnymi technikami, decyduję, czy cię czegoś\nnauczyć, na podstawie tego, ile walk już przetrwałeś."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 60,
+      "en": "You could also say it's a matter of how many times you've found\nyourself in the midst of a fight.",
+      "pl": "Można też powiedzieć, że liczy się to, ile razy znalazłeś\nsię w samym środku walki."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 61,
+      "en": "As for my secret techniques, I judge whether to offer you the\ninitiation exam based on your experience.",
+      "pl": "Jeśli chodzi o moje tajne techniki, to oceniam, czy\nzaproponować ci Egzamin Inicjacji, na podstawie twojego\ndoświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 62,
+      "en": "You can easily tell how much experience one has just by looking.\nIt's all in how a person carries themselves.",
+      "pl": "Łatwo poznać, ile ktoś ma doświadczenia, po prostu\npatrząc. Chodzi o to, jak człowiek się trzyma."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 63,
+      "en": "Keep those two points in mind and stay diligent in your training!",
+      "pl": "Pamiętaj o tych dwóch rzeczach i bądź pilny w treningach!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 65,
+      "en": "Just forget it.",
+      "pl": "Zostaw to."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 66,
+      "en": "Do you know a man named \"Shibusawa\"?",
+      "pl": "Czy znasz człowieka o imieniu „Shibusawa”?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 67,
+      "en": "...I don't.",
+      "pl": "...Nie znam."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 68,
+      "en": "I see... Well, it's nothing.\nForget about it.",
+      "pl": "Rozumiem... Cóż, nieważne. Zapomnij o tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 70,
+      "en": "Yeah... I do.",
+      "pl": "Tak... Znam."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 71,
+      "en": "What? You really know him!?\nWhere is he now?",
+      "pl": "Co? Naprawdę go znasz!? Gdzie on teraz jest?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 72,
+      "en": "Well, actually, I don't know him.",
+      "pl": "Cóż, w zasadzie, to go nie znam."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 73,
+      "en": "What!?\nAre you trying to mess with me!?",
+      "pl": "Co!? Czy chcesz sobie ze mnie żartować!?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 74,
+      "en": "Hey, I was only joking.\nI was just curious why you were so interested in him.",
+      "pl": "Hej, tylko żartowałem. Ciekawiło mnie tylko, dlaczego\ntak bardzo się nim interesujesz."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 75,
+      "en": "It's nothing!\nGo, get out of here and keep honing your skills!",
+      "pl": "To nic!\nZnikaj stąd i dalej szlifuj umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 77,
+      "en": "I think... he's from my hometown.",
+      "pl": "Wydaje mi się... że pochodzi z mojego rodzinnego miasta."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 78,
+      "en": "...I see.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 79,
+      "en": "Do you know him somehow?",
+      "pl": "Znasz go w jakiś sposób?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 80,
+      "en": "...No, he's not the man I'm looking for.\nForget it.",
+      "pl": "...Nie, to nie ten człowiek, którego szukam.\nZapomnij o tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 82,
+      "en": "He runs a dojo on the outskirts of Rakugai.",
+      "pl": "Prowadzi dojo na obrzeżach Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 83,
+      "en": "I see, he's in Rakugai...",
+      "pl": "Rozumiem, jest w Rakugai…"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 84,
+      "en": "Do you have some business with him, old man?",
+      "pl": "Masz z nim jakąś sprawę, staruszku?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 85,
+      "en": "No, it's nothing.\nSorry for the trouble...\nPlease just forget it.",
+      "pl": "Nie, to nic.\nPrzepraszam za kłopoty…\nProszę, zapomnij o tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 86,
+      "en": "What's the matter? Why are you being so evasive?",
+      "pl": "Co się dzieje? Czemu tak wymijasz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 87,
+      "en": "I know I'm the one who asked first, but... please just forget it.",
+      "pl": "Ja wiem, że to ja zacząłem pytać, ale… proszę, zapomnij\no tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 90,
+      "en": "Just forget it.",
+      "pl": "Po prostu zapomnij o tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 91,
+      "en": "At last, you've mastered all the techniques I had to teach...",
+      "pl": "Wreszcie opanowałeś wszystkie techniki, których mogłem cię\nnauczyć…"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 92,
+      "en": "Right.\nBut you've still got plenty more techniques, right?\nDon't hold out on me, teach me those too.",
+      "pl": "Tak.\nAle masz jeszcze wiele innych technik, prawda?\nNie szczędź mi ich, naucz mnie również tych!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 93,
+      "en": "What are you talking about? I could fill an entire mountain with\nall the things about the world you still have yet to learn!\nUntil then, you've got no right to talk to me like that.",
+      "pl": "O czym ty mówisz? Mogę wypełnić całą górę wszystkim tym, czego\njeszcze nie wiesz o świecie! Dopóki się tego nie nauczysz, nie\nmasz prawa tak do mnie mówić."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 94,
+      "en": "...Understood.",
+      "pl": "...Zrozumiałem."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 96,
+      "en": "At last, you've mastered all the techniques I had to teach...",
+      "pl": "Wreszcie opanowałeś wszystkie techniki, których mogłem cię\nnauczyć…"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 97,
+      "en": "Right.\nBut you've still got plenty more techniques, right?\nDon't hold out on me, teach me those too.",
+      "pl": "Tak.\nAle masz jeszcze wiele innych technik, prawda?\nNie szczędź mi ich, pokaż mi je."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 98,
+      "en": "Hmm...\nBefore we discuss that matter, there's a different subject we\nmust broach.",
+      "pl": "Hmm…\nZanim przejdziemy do tego, musimy poruszyć jeszcze jedną\nsprawę."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 99,
+      "en": "Huh?\nThe way you phrased that so formally is putting me on edge.\n...But fine. What is it?",
+      "pl": "Co?\nTwój tak oficjalny ton mnie niepokoi.\n…Ale dobrze. O co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 100,
+      "en": "I'll get right to the point.\nYou're really a swordsman, are you not?",
+      "pl": "Przejdźmy od razu do rzeczy.\nCzy jesteś naprawdę mistrzem miecza?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 101,
+      "en": "Yes, that's right.",
+      "pl": "Tak, to prawda."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 102,
+      "en": "My real name is Miya-...",
+      "pl": "Nazywam się Miya..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 103,
+      "en": "Stop! There's no need to tell me everything.\nI understand your situation well enough.\nI just want to ask you something, as a swordsman.",
+      "pl": "Dosyć! Nie musisz mi wszystkiego wyznawać.\nDoskonale rozumiem twoją sytuację.\nChcę cię tylko o coś zapytać, jako swordsmana."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 104,
+      "en": "No, I'm just a kakemawari.\nI'm Kiryu Kazumanosuke of the Tatsuya.",
+      "pl": "Nie, jestem tylko kakemawari.\nNazywam się Kiryu Kazumanosuke z Tatsuya."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 105,
+      "en": "You don't have to lie to me. But... I'm not in the mood to argue.\nEven though you're just a kakemawari, please listen to what I'm\nasking.",
+      "pl": "Nie musisz kłamać. Ale… nie mam ochoty się spierać.\nNawet jeśli jesteś tylko kakemawari, posłuchaj proszę,\nczego chcę cię zapytać."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 106,
+      "en": "...I can't say.",
+      "pl": "...Nie mogę tego powiedzieć."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 107,
+      "en": "I see... I think I understand your situation well enough.\nIn that case... let's keep talking.",
+      "pl": "Rozumiem… Myślę, że doskonale rozumiem twoją sytuację.\nW takim razie… kontynuujmy rozmowę."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 108,
+      "en": "As I told you before, I used to run a dojo in Kawachi.\nDo you remember?",
+      "pl": "Jak już ci mówiłem, prowadziłem kiedyś dojo w Kawachi.\nPamiętasz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 109,
+      "en": "...Yes.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 110,
+      "en": "I told you I had three reasons for moving my dojo here.\nDo you also remember those?",
+      "pl": "Powiedziałem ci, że miałem trzy powody, by przenieść\nmoje dojo tutaj.\nPamiętasz to również?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 111,
+      "en": "You said the locals in Kawachi weren't proficient in unarmed\nmartial arts, and... your techniques were best suited for the\nwork of the kakemawari here. And as for the last reason...",
+      "pl": "Mówiłeś, że mieszkańcy Kawachi nie byli biegli w sztukach\nwalki ręcznej, i… że twoje techniki najlepiej nadają się do\npracy kakemawari tutaj. A co do ostatniego powodu..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 112,
+      "en": "...Indeed, I never told you my final reason.",
+      "pl": "...Rzeczywiście, nie powiedziałem ci jeszcze o moim\nostatnim powodzie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 113,
+      "en": "That's what you wanted to talk about?",
+      "pl": "O to właśnie chciałeś porozmawiać?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 114,
+      "en": "...Exactly.",
+      "pl": "...Dokładnie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 115,
+      "en": "In Kawachi Province there was a man of exceptional skill.\nHe developed his own unique single-sword style, and people said\nhe was a \"master swordsman powerful enough to slay oni.\"",
+      "pl": "W prowincji Kawachi żył człowiek o niezwykłych\numiejętnościach. Opracował unikalny styl walki mieczem\ni mówiono, że jest \"mistrzem miecza potężnym, by pokonać oni.\""
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 116,
+      "en": "An \"oni-killing\" style...?",
+      "pl": "Styl \"pokonujący oni\"...?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 117,
+      "en": "<Color:205,247,205,255>斬<Color:Default> (kill) can be read as \"zan.\" <Color:205,247,205,255>鬼<Color:Default> (oni) as \"ki.\" <Color:205,247,205,255>剣<Color:Default> (blade) as \"ken.\"\nHe combined them to make <Color:205,247,205,255>斬鬼剣<Color:Default> (oni-killing blade).\nOr Zanki Blade. That's what he named it.",
+      "pl": "<Color:205,247,205,255>斬<Color:Default> (kill) można odczytać jako \"zan\". <Color:205,247,205,255>鬼<Color:Default> (oni) jako \"ki\". <Color:205,247,205,255>剣<Color:Default>\n(blade) jako \"ken\". Połączył je, tworząc <Color:205,247,205,255>斬鬼剣<Color:Default> (oni-killing\nblade). Albo Zanki Blade. Tak to nazwał."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 118,
+      "en": "...Shibusawa?",
+      "pl": "...Shibusawa?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 119,
+      "en": "...So you really do know him.\nI suppose that's only natural for a swordsman around here...\nI followed him here to Kyo.",
+      "pl": "...Więc naprawdę go znasz.\nTo chyba naturalne dla swordsmana w tych okolicach...\nPodążyłem za nim tutaj, do Kioto."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 120,
+      "en": "Why?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 121,
+      "en": "Revenge!\nI pursued him all this way so I could take his life.",
+      "pl": "Zemsta!\nŚcigałem go aż tutaj, by odebrać mu życie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 122,
+      "en": "But Shibusawa doesn't seem like the kind of man who could\nearn that much hatred...",
+      "pl": "Ale Shibusawa nie wydaje się człowiekiem, który mógłby\nzyskać aż taką nienawiść..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 123,
+      "en": "He did for me! I don't care what you think! That son of a bitch\nmercilessly slaughtered nearly all of my pupils, and stole my\nbook of secrets on top of that! He's a heinous criminal!",
+      "pl": "On to zrobił mi! Nie obchodzi mnie, co myślisz! Ten łajdak\nbezlitośnie wymordował prawie wszystkich moich uczniów\ni na dodatek\nskradł mój zbiór sekretnych technik! To potworny\nprzestępca!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 124,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 125,
+      "en": "However, Shibusawa was my student once...",
+      "pl": "Shibusawa był kiedyś moim uczniem..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 126,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 127,
+      "en": "That bastard abandoned my unarmed style to take up the sword...\nFor what reason... I couldn't tell you.",
+      "pl": "Ten zdrajca porzucił mój styl walki bez broni, by sięgnąć po\nmiecz... Z jakiego powodu... nie wiem."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 128,
+      "en": "......So, do you know where Shibusawa is now?",
+      "pl": "......Więc wiesz, gdzie teraz jest Shibusawa?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 129,
+      "en": "...Mhm. I learned quite recently.\nI'll be paying him a visit very soon.",
+      "pl": "...Tak. Dowiedziałem się o tym niedawno.\nZamierzam go odwiedzić już wkrótce."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 130,
+      "en": "Why...\nWhy are you telling me this?",
+      "pl": "Dlaczego...\nDlaczego mi to mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 131,
+      "en": "All swordsmen in this day and age strive to become \"unrivaled\nunder the heavens.\" Shibusawa certainly shares that ambition.\nI wondered if... maybe you were like him.",
+      "pl": "Wszyscy szermierze w tych czasach dążą do zostania\n\"niezrównanym pod niebem\". Shibusawa z pewnością podziela tę\nambicję. Zastanawiałem się, czy... może ty jesteś podobny."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 132,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 133,
+      "en": "But to stoop to indiscriminate murder...\nOnce someone goes down the same road he did...\nthey've forsaken their humanity.",
+      "pl": "Ale dopuszczenie się bezsensownego morderstwa...\nKiedy ktoś pójdzie tą samą drogą, którą on obrał...\nstraci człowieczeństwo."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 134,
+      "en": "The path to becoming \"unrivaled under the heavens\" is forever\nsealed off, and only the road to \"heretical hell\" awaits them.",
+      "pl": "Droga do zostania \"niezrównanym pod niebem\" na zawsze\nzostanie zamknięta, a czeka ich jedynie \"piekło\nheretyków\"."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 135,
+      "en": "No matter which path you choose to go down in life, if you\ndon't have respect for others you'll achieve nothing!\n...That's the lesson I wished to impart on you.",
+      "pl": "Niezależnie od tego, jaką ścieżką życia podążasz, jeśli\nnie będziesz szanował innych, niczego nie osiągniesz!\n...To lekcja, jaką chciałem ci przekazać."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 136,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 137,
+      "en": "...Well, I'll be closing this dojo for a while.\nKeep up your hard work.\nI'm sure there are still many people in need of a kakemawari.",
+      "pl": "...No cóż, zamknę tę dojo na jakiś czas. Kontynuuj swoją\nciężką pracę. Jestem pewien, że wciąż wielu ludzi potrzebuje\npomocy kakemawari."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 138,
+      "en": "...Of course.",
+      "pl": "...Oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 140,
+      "en": "Nothing for now.",
+      "pl": "Nic na razie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 141,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "Phew...\nThat was a good match.",
+      "pl": "Uff...\nTo była niezła walka."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "How about now? Do you want to join?",
+      "pl": "Co powiesz teraz? Chcesz dołączyć?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "...Yes.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "Good, good.\n...Well then, let's start your training right away.",
+      "pl": "Dobrze, dobrze.\n...No dobrze, zacznijmy twoje treningi od razu."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "Ow ow ow...\nYou really went all-out against an old man...",
+      "pl": "Au, au, au...\nNaprawdę dałeś z siebie wszystko staruszkowi..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 7,
+      "en": "I was trying to make your journey to the afterlife a pleasant one,\nold man, but... you're pretty damn strong.",
+      "pl": "Chciałem, żeby twoja podróż do krainy zmarłych była\nprzyjemna, starcze, ale... jesteś całkiem silny."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 8,
+      "en": "And you were as strong as the rumors make you out to be.\nWith strength like that, you don't need my teachings.\nGo out there and get back to work!",
+      "pl": "I jesteś tak potężny, jak mówią plotki.\nZ taką siłą nie potrzebujesz moich nauk.\nWracaj do roboty!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 9,
+      "en": "I don't need you to tell me.\nSay, old man... you've got some pretty interesting techniques,\ndon't you?",
+      "pl": "Nie potrzebuję twoich rad.\nPowiedz mi, starcze... masz całkiem interesujące techniki,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 10,
+      "en": "Hm? ...I suppose so.\nAfter all, I've created countless techniques based on my\nexperiences surviving the Sengoku Period.",
+      "pl": "Hm? ...Tak, chyba tak.\nPrzecież stworzyłem niezliczone techniki, bazując na\ndoświadczeniach z okresu Sengoku."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 11,
+      "en": "I see...\nWere there any techniques you didn't use during our fight?",
+      "pl": "Rozumiem...\nCzy były jakieś techniki, których nie użyłeś podczas\nnaszej walki?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 12,
+      "en": "Too many to count.\nYou could call a lot of them \"secret techniques\" of mine.",
+      "pl": "Zbyt wiele, żeby je policzyć.\nMożna by je nazwać moimi \"sekretnymi technikami\"."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 13,
+      "en": "...Well, since I won, how about you teach me all about these\n\"secret techniques\" of yours?",
+      "pl": "...No dobrze, skoro wygrałem, to może nauczysz mnie\nwszystkich tych swoich \"sekretnych technik\"?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 14,
+      "en": "What was that...?\n...I'm not teaching you anything unless you become my pupil.",
+      "pl": "Co to było...?\n...Nie nauczę cię niczego, dopóki nie zostaniesz moim\nuczniem."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 15,
+      "en": "...All right then.\nWell, I'd like to join.",
+      "pl": "...Dobrze więc.\nChciałbym zostać twoim uczniem."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 16,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 17,
+      "en": "A student who can defeat his master before even joining is\nwell beyond \"promising,\" don't you think?",
+      "pl": "Uczeń, który pokonuje swojego mistrza jeszcze przed\nrozpoczęciem nauki, jest czymś więcej niż tylko\nobiecującym, nie sądzisz?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 18,
+      "en": "Indeed...\n...I have no right to refuse you.",
+      "pl": "Rzeczywiście...\n...Nie mam prawa ci odmówić."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 19,
+      "en": "Agreed.",
+      "pl": "Zgoda."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 20,
+      "en": "...Very well. You may join my dojo.",
+      "pl": "Dobrze. Możesz dołączyć do mojego dojo."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 21,
+      "en": "Looking forward to it, old man.",
+      "pl": "Czekam na to, staruszku."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 2,
+      "en": "Hm? You're... a kakemawari, aren't you?",
+      "pl": "Hm? Jesteś... kakemawari, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 3,
+      "en": "Yes.\nI'm Kiryu of the Tatsuya.",
+      "pl": "Tak.\nJestem Kiryu z Tatsuya."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 4,
+      "en": "Oh ho... the Tatsuya...\nNow that's a shop I've heard of before.\nThey say you're quite capable, don't they?",
+      "pl": "Oho... Tatsuya...\nSłyszałem o tym sklepie.\nMówią, że jesteś całkiem zdolny, nieprawdaż?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 5,
+      "en": "Well, I'm sure of myself, no matter what they say.",
+      "pl": "Jestem pewien siebie, niezależnie od tego, co mówią."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 6,
+      "en": "Ho ho ho...",
+      "pl": "Ho ho ho..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 7,
+      "en": "Is something funny?",
+      "pl": "Coś cię rozśmieszyło?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 8,
+      "en": "Well, it's just that you said you were \"sure of yourself.\"\n...And here I thought you were interested in training under me.\nSo tell me, what is it you're really after?",
+      "pl": "To tylko to, że powiedziałeś, iż jesteś \"pewien siebie\".\nMyślałem, że interesuje cię trening pod moim okiem.\nPowiedz mi więc, czego naprawdę szukasz?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 9,
+      "en": "I don't want to join.",
+      "pl": "Nie chcę dołączać."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 10,
+      "en": "Ho ho ho.",
+      "pl": "Ho ho ho."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 11,
+      "en": "I see, I see... Well, that's quite all right by me.\nIf you ever feel like your strength has hit a plateau, feel free to\ncome back and see me.",
+      "pl": "Rozumiem, rozumiem... Cóż, nie mam nic przeciwko. Jeśli\nkiedykolwiek poczujesz, że twoja siła osiągnęła punkt\nkrytyczny, śmiało wróć do mnie."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 12,
+      "en": "Sure, I suppose I might.\nGoodbye, then...",
+      "pl": "Może kiedyś. Na razie żegnam..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 13,
+      "en": "I'd like to try out this dojo.",
+      "pl": "Chciałbym wypróbować to dojo."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 14,
+      "en": "Ho ho ho.\nYou're quite a humble man.\nVery different from the rumors I've heard.",
+      "pl": "Ho ho ho.\nJesteś skromnym człowiekiem.\nBardzo różni się to od plotek, które słyszałem."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 15,
+      "en": "What was that?\nAre you trying to pick a fight with me?",
+      "pl": "Co powiedziałeś?\nCzy chcesz się ze mną spierać?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 16,
+      "en": "No, no, not at all.\n...It's just that you impressed me.\nYou have my permission to join.",
+      "pl": "Nie, wcale nie.\n...Po prostu zrobiłeś na mnie wrażenie.\nZgadzam się na twój udział."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 17,
+      "en": "Okay, okay... Thank you for the kind words.",
+      "pl": "Dobrze, dobrze... Dziękuję za miłe słowa."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 19,
+      "en": "I'll consider joining after seeing your skills.",
+      "pl": "Rozważę dołączenie po zobaczeniu twoich umiejętności."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 20,
+      "en": "Ho ho ho... So you want to witness my abilities?\nYou know I won't hold back, right? Are you sure?",
+      "pl": "Ho ho ho... Więc chcesz zobaczyć moje możliwości?\nWiesz, że nie będę się powstrzymywał, prawda? Jesteś\npewien?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 21,
+      "en": "A personal demonstration's the only thing that'll satisfy me.\nBut you won't complain if you're the one who ends up dead,\nright, old man?",
+      "pl": "Tylko osobista demonstracja mnie usatysfakcjonuje.\nAle nie będziesz narzekał, jeśli sam wylądujesz na tamtym\nświecie, prawda, staruszku?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 22,
+      "en": "Ho ho, I couldn't ask for anything better.\nI much prefer doing things this way to a meek plea to join.",
+      "pl": "Ho ho, nie mógłbym sobie życzyć nic lepszego.\nO wiele bardziej odpowiada mi takie podejście niż\nżalna prośba o przyjęcie."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 23,
+      "en": "...You're a strange old man.",
+      "pl": "...Jesteś dziwnym starcem."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 24,
+      "en": "We're both strange, actually.\nIt's not often you hear of someone picking a fight with their\npotential master before even joining a dojo.",
+      "pl": "Właściwie, obaj jesteśmy dziwni. Rzadko się zdarza, by ktoś\nwdawał się w bójkę ze swym potencjalnym mistrzem, zanim\njeszcze dołączy do dojo."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 25,
+      "en": "So then... let's begin before you get second thoughts!\nReady?",
+      "pl": "W takim razie... zacznijmy, póki nie zmienisz zdania!\nGotów?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 27,
+      "en": "Back so soon, I see.\nSo, have your physical abilities plateaued?\nWhat are you thinking now? Do you want to join?",
+      "pl": "Wróciłeś tak szybko, widzę.\nCzyli twoje możliwości fizyczne osiągnęły już\nplateau? Co teraz myślisz? Chcesz dołączyć?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "I want to avoid being knocked down.",
+      "pl": "Chcę uniknąć przewrócenia."
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 3,
+      "m": 0,
+      "en": "I want to fight back when placed in a hold.",
+      "pl": "Chcę się bronić, gdy mnie złapią."
+    },
+    {
+      "g": 7,
+      "s": 4,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 5,
+      "m": 0,
+      "en": "Increase Throwing Strength 1",
+      "pl": "Zwiększ siłę rzutu 1"
+    },
+    {
+      "g": 7,
+      "s": 6,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 7,
+      "m": 0,
+      "en": "I want to counterattack when I'm about to fall over.",
+      "pl": "Chcę kontratakować, gdy tracę równowagę."
+    },
+    {
+      "g": 7,
+      "s": 8,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 9,
+      "m": 0,
+      "en": "Are there no powerful techniques?",
+      "pl": "Czy nie ma silniejszych technik?"
+    },
+    {
+      "g": 7,
+      "s": 10,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 11,
+      "m": 0,
+      "en": "Gion Martial Arts Dojo Secret Technique Initiation Exam 1",
+      "pl": "Egzamin inicjacyjny sekretnych technik dojo sztuk walki\nGion 1"
+    },
+    {
+      "g": 7,
+      "s": 12,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 13,
+      "m": 0,
+      "en": "Gion Martial Arts Dojo Secret Technique Initiation Exam 2",
+      "pl": "Egzamin inicjacyjny sekretnych technik dojo sztuk walki\nGion 2"
+    },
+    {
+      "g": 7,
+      "s": 14,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 15,
+      "m": 0,
+      "en": "Increase Throwing Strength 2",
+      "pl": "Zwiększ siłę rzutu 2"
+    },
+    {
+      "g": 7,
+      "s": 16,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 17,
+      "m": 0,
+      "en": "Gion Martial Arts Dojo Secret Technique Initiation Exam 3",
+      "pl": "Egzamin inicjacyjny sekretnych technik dojo sztuk walki\nGion 3"
+    },
+    {
+      "g": 7,
+      "s": 18,
+      "m": 0,
+      "en": "?????",
+      "pl": "?????"
+    },
+    {
+      "g": 7,
+      "s": 19,
+      "m": 0,
+      "en": "Gion Martial Arts Dojo Secret Technique Initiation Exam 4",
+      "pl": "Egzamin inicjacyjny sekretnych technik dojo sztuk walki\nGion 4"
+    },
+    {
+      "g": 7,
+      "s": 20,
+      "m": 0,
+      "en": "Make Small Talk",
+      "pl": "Porozmawiaj"
+    },
+    {
+      "g": 7,
+      "s": 21,
+      "m": 0,
+      "en": "Nothing for now.",
+      "pl": "Nic na razie."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 18,
+      "s": 0,
+      "m": 0,
+      "en": "I know him.",
+      "pl": "Znam go."
+    },
+    {
+      "g": 18,
+      "s": 1,
+      "m": 0,
+      "en": "I don't.",
+      "pl": "Nie znam."
+    },
+    {
+      "g": 19,
+      "s": 0,
+      "m": 0,
+      "en": "Actually, I don't know him.",
+      "pl": "Właściwie, nie znam go."
+    },
+    {
+      "g": 19,
+      "s": 1,
+      "m": 0,
+      "en": "I think... he's from my hometown.",
+      "pl": "Wydaje mi się, że pochodzi z mojego rodzinnego miasta."
+    },
+    {
+      "g": 19,
+      "s": 2,
+      "m": 0,
+      "en": "He runs a dojo on the outskirts of Rakugai.",
+      "pl": "Prowadzi dojo na obrzeżach Rakugai."
+    },
+    {
+      "g": 20,
+      "s": 0,
+      "m": 0,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "g": 20,
+      "s": 1,
+      "m": 0,
+      "en": "I'm just a kakemawari.",
+      "pl": "Jestem tylko kakemawari."
+    },
+    {
+      "g": 20,
+      "s": 2,
+      "m": 0,
+      "en": "I can't say.",
+      "pl": "Nie mogę tego powiedzieć."
+    },
+    {
+      "g": 21,
+      "s": 0,
+      "m": 0,
+      "en": "You're right, I don't want to join.",
+      "pl": "Masz rację, nie chcę dołączać."
+    },
+    {
+      "g": 21,
+      "s": 1,
+      "m": 0,
+      "en": "I'd like to try out this dojo.",
+      "pl": "Chciałbym przetestować to dojo."
+    },
+    {
+      "g": 21,
+      "s": 2,
+      "m": 0,
+      "en": "I'll consider joining after seeing your skills.",
+      "pl": "Rozważę dołączenie po zobaczeniu waszych umiejętności."
+    },
+    {
+      "g": 22,
+      "s": 0,
+      "m": 0,
+      "en": "Actually, I still don't want to join.",
+      "pl": "Właściwie, wciąż nie chcę dołączać."
+    },
+    {
+      "g": 22,
+      "s": 1,
+      "m": 0,
+      "en": "I'd like to try out this dojo.",
+      "pl": "Chciałbym przetestować to dojo."
+    },
+    {
+      "g": 22,
+      "s": 2,
+      "m": 0,
+      "en": "I'll consider joining after seeing your skills.",
+      "pl": "Rozważę dołączenie po zobaczeniu waszych umiejętności."
+    }
+  ]
+}

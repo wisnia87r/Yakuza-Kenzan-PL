@@ -1,0 +1,110 @@
+{
+  "file": "uid017c0142.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yakuza",
+    "dummy"
+  ],
+  "line_count": 14,
+  "word_count": 137,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ready to tell me where the master forger is?",
+      "pl": "Gotów powiedzieć mi, gdzie ukrywa się mistrz fałszerzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "S-Sure...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "He's usually playin' at the shogi parlor at this time of day...",
+      "pl": "Zazwyczaj w tym czasie przesiaduje w salonie shogi…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "He'll accept the job if ya give him this.\nPlease take it.",
+      "pl": "Przyjmie zlecenia, jeśli mu to dasz.\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Work Request Form<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>Formularz Zlecenia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey!",
+      "pl": "Hej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey you! We haven't seen you before, have we?\nWho gave ya permission to barge in on our turf!?",
+      "pl": "Hej ty! Nie widzieliśmy cię wcześniej, prawda?\nKto ci dał pozwolenie wdzierać się na nasz teren!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I'm looking for a master forger.\nYou guys know where he is?",
+      "pl": "Szukam mistrza fałszerzy.\nCzy wiecie, gdzie go znaleźć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Eh?\nHe's an important part of our business.",
+      "pl": "Co?\nJest ważną osobą w naszym interesie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I dunno what you're sniffin' around for, but we don't want\nanything to do with some poor street trash samurai.",
+      "pl": "Nie wiem, czego tu szukasz, ale nie chcemy mieć nic\nwspólnego\nz jakimś nędznym, ulicznym samurajem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Now get the hell outta here before things go south for ya!",
+      "pl": "Teraz zmykaj stąd, zanim cię potraktujemy gorzej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You're going to let me see him whether you want to or not.",
+      "pl": "Zobaczymy się z nim, niezależnie od waszej woli."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "What's that!?\nTry us, asshole.",
+      "pl": "Co to!?\nSpróbuj, a pożałujesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Hey! Boys!\nLet's fuck this guy up!",
+      "pl": "Hej! Chłopaki!\nZałatwmy tego typa!"
+    }
+  ]
+}

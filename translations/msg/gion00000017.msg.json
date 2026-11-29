@@ -1,0 +1,38 @@
+{
+  "file": "gion00000017.msg",
+  "speakers_hint": [
+    "Overconfident Drunk"
+  ],
+  "line_count": 4,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The more I drink, the stronger I become...\nLet's fight!",
+      "pl": "Im więcej piję, tym staję się silniejszy...\nZacznijmy walkę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Shit, I can't even walk straight...",
+      "pl": "Cholera, nie mogę nawet stanąć na nogach..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Shit, I can't even walk straight...",
+      "pl": "Cholera, nie mogę nawet stanąć na nogach..."
+    }
+  ]
+}

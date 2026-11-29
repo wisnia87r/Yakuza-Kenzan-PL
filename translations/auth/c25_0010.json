@@ -1,0 +1,65 @@
+{
+  "cutscene": "c25_0010",
+  "par_file": "USRDIR/bin/auth/c25_0010/c25_0010.par",
+  "cmn_par": "C25_0010_cmn.par",
+  "line_count": 7,
+  "word_count": 18,
+  "entries": [
+    {
+      "track_offset": 37352,
+      "index": 0,
+      "start_frame": 589,
+      "end_frame": 680,
+      "en": "Hah... This thing is incredible!",
+      "pl": "Ha! To coś jest niesamowite!"
+    },
+    {
+      "track_offset": 37352,
+      "index": 1,
+      "start_frame": 687,
+      "end_frame": 783,
+      "en": "Yes! It works!",
+      "pl": "Tak! Działa!"
+    },
+    {
+      "track_offset": 37352,
+      "index": 2,
+      "start_frame": 784,
+      "end_frame": 880,
+      "en": "We did it!",
+      "pl": "Udało się!"
+    },
+    {
+      "track_offset": 37352,
+      "index": 3,
+      "start_frame": 1419,
+      "end_frame": 1490,
+      "en": "Ahhhhhhhh!",
+      "pl": "Aaaaaa!"
+    },
+    {
+      "track_offset": 37352,
+      "index": 4,
+      "start_frame": 1705,
+      "end_frame": 1761,
+      "en": "Are you all right?",
+      "pl": "Wszystko w porządku?"
+    },
+    {
+      "track_offset": 37352,
+      "index": 5,
+      "start_frame": 1801,
+      "end_frame": 1880,
+      "en": "Whoa...!",
+      "pl": "Ohohoho!"
+    },
+    {
+      "track_offset": 37352,
+      "index": 6,
+      "start_frame": 2202,
+      "end_frame": 2282,
+      "en": "Heyyyyy!",
+      "pl": "Hej!"
+    }
+  ]
+}

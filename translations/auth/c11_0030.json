@@ -1,0 +1,57 @@
+{
+  "cutscene": "c11_0030",
+  "par_file": "USRDIR/bin/auth/c11_0030/c11_0030.par",
+  "cmn_par": "C11_0030_cmn.par",
+  "line_count": 6,
+  "word_count": 32,
+  "entries": [
+    {
+      "track_offset": 2624,
+      "index": 0,
+      "start_frame": 397,
+      "end_frame": 553,
+      "en": "Are Kiryu Kazumanosuke and the girl named Oharu present?",
+      "pl": "Czy Kiryu Kazumanosuke i dziewczyna o imieniu Oharu są obecni?"
+    },
+    {
+      "track_offset": 2624,
+      "index": 1,
+      "start_frame": 560,
+      "end_frame": 604,
+      "en": "I'm here.",
+      "pl": "Jestem."
+    },
+    {
+      "track_offset": 2624,
+      "index": 2,
+      "start_frame": 613,
+      "end_frame": 659,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 2624,
+      "index": 3,
+      "start_frame": 1052,
+      "end_frame": 1239,
+      "en": "By order of the former Shogun,\nTokugawa Ieyasu, we have come to escort you.",
+      "pl": "Za rozkazem byłego Shoguna,\nTokugawa Ieyasu, przybywamy, by was eskortować."
+    },
+    {
+      "track_offset": 2624,
+      "index": 4,
+      "start_frame": 1400,
+      "end_frame": 1496,
+      "en": "Ieyasu!? What's going on?",
+      "pl": "Ieyasu!? Co tu się dzieje?"
+    },
+    {
+      "track_offset": 2624,
+      "index": 5,
+      "start_frame": 1506,
+      "end_frame": 1568,
+      "en": "Beats me...",
+      "pl": "Nie mam pojęcia..."
+    }
+  ]
+}

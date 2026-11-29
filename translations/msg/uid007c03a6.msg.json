@@ -1,0 +1,60 @@
+{
+  "file": "uid007c03a6.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Going this way would be the long way around.\nStick to the Riverside Path instead, Kiryu.",
+      "pl": "Ta droga to okrężna ścieżka.\nLepiej trzymaj się Ścieżki Nadbrzeżnej, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Going this way would be the long way around.\nStick to the Riverside Path instead, Kiryu.",
+      "pl": "Ta droga to okrężna ścieżka.\nLepiej trzymaj się Ścieżki Nadbrzeżnej, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What are you doing here!?\nAnd how did you know I was heading to Sanjusangendo...?",
+      "pl": "Co ty tu robisz!?\nI skąd wiedziałeś, że zmierzam do Sanjusangendo...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Heh. That's why I make a living as an information broker.",
+      "pl": "Heh. Dlatego na tym zarabiam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...I guess that was a stupid question.",
+      "pl": "...W takim razie to było głupie pytanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Never mind that, you need to hurry, Kiryu!",
+      "pl": "Nieważne, musisz się pospieszyć, Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    }
+  ]
+}

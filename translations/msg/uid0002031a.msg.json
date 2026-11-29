@@ -1,0 +1,32 @@
+{
+  "file": "uid0002031a.msg",
+  "speakers_hint": [
+    "Kikyoya Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 48,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You must be wrecked after all your hard work.\nAnd it's been a while since ya last visited.\nWhat do ya say? Fancy comin' in for a bit of fun?",
+      "pl": "Musisz być wyczerpany po tej ciężkiej pracy.\nDawno cię u nas nie było.\nCo powiesz? Masz ochotę zajrzeć na chwilę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm a little busy right now...",
+      "pl": "Jestem trochę zajęty w tej chwili..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What a shame...\nThe girls here will be so lonely without ya.",
+      "pl": "Jaka szkoda...\nDziwki będą za tobą tęsknić."
+    }
+  ]
+}

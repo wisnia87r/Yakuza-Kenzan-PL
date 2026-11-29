@@ -1,0 +1,123 @@
+{
+  "file": "uid00830425.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 16,
+  "word_count": 125,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hello, gentlemen! Do ya wanna play some mahjong?",
+      "pl": "Witaj, panowie! Macie ochotę na partyjkę mahjonga?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(This is no time to play around...\n I have to take these two to Tsuruya.)",
+      "pl": "(Teraz nie czas na żarty...\nMuszę zawieźć tych dwóch do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hello sir! Do ya wanna play some mahjong?\nYou'll need at least 2萬5000 points to play.\nCome back after you've bought some sticks!",
+      "pl": "Witaj, panie! Masz ochotę na partyjkę mahjonga?\nPotrzebujesz przynajmniej 2萬5000 monet, żeby zagrać.\nWróć, jak już kupisz żetony!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Hello there!\nDo ya wanna play some mahjong?",
+      "pl": "Witaj!\nMasz ochotę na partyjkę mahjonga?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Sure, I'm feeling lucky today.",
+      "pl": "Jasne, dziś mam szczęście."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "All right!\nBy the way, sir, how good are ya at mahjong?",
+      "pl": "Świetnie!\nA jak dobrze grasz w mahjonga?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Got it.\nI'll get ya a table that matches your skill level!",
+      "pl": "Rozumiem.\nZorganizuję panu stół odpowiedni do pańskiego poziomu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Got it.\nI'll get ya a table that matches your skill level!",
+      "pl": "Rozumiem.\nZorganizuję panu stół odpowiedni do pańskiego poziomu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Got it.\nI'll get ya a table that matches your skill level!",
+      "pl": "Rozumiem.\nZorganizuję panu stół odpowiedni do pańskiego poziomu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Oh, all right...\nPerhaps some other time, then.",
+      "pl": "Och, dobrze...\nMoże innym razem."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Później"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    }
+  ]
+}

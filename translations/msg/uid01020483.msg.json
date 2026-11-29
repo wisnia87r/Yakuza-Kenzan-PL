@@ -1,0 +1,24 @@
+{
+  "file": "uid01020483.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 15,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Hm? That guy...)",
+      "pl": "(...Hm? Ten facet...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(There's one of the wanted men...\n Isn't that \"Yata the Fake Ninja\"?)",
+      "pl": "(To jeden z poszukiwanych...\nCzy to nie \"Yata, fałszywy ninja\"?)"
+    }
+  ]
+}

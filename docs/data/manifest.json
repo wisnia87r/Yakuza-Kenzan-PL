@@ -1,0 +1,81 @@
+{
+  "repo": "wisnia87r/Yakuza-Kenzan-PL",
+  "updated_utc": "2026-11-29 13:10 UTC",
+  "stats": {
+    "total_lines": 42465,
+    "total_files": 1891,
+    "categories": {
+      "auth": {
+        "label": "Przerywniki filmowe (Cutscenki)",
+        "lines": 2695,
+        "files": 159
+      },
+      "tables": {
+        "label": "Przedmioty, umiejętności, słownik i tabele",
+        "lines": 4765,
+        "files": 16
+      },
+      "misc": {
+        "label": "Menu, listy, sklepy, chmurki NPC i minigry",
+        "lines": 3976,
+        "files": 44
+      },
+      "msg": {
+        "label": "Dialogi fabularne i zadania",
+        "lines": 31029,
+        "files": 1672
+      }
+    }
+  },
+  "bundles": [
+    {
+      "id": "auth",
+      "file": "auth.json",
+      "category": "auth",
+      "label": "Przerywniki filmowe (Cutscenki)",
+      "count": 2695
+    },
+    {
+      "id": "tables",
+      "file": "tables.json",
+      "category": "tables",
+      "label": "Przedmioty, umiejętności, słownik i tabele",
+      "count": 4765
+    },
+    {
+      "id": "misc",
+      "file": "misc.json",
+      "category": "misc",
+      "label": "Menu, listy, sklepy, chmurki NPC i minigry",
+      "count": 3976
+    },
+    {
+      "id": "msg_0",
+      "file": "msg_0.json",
+      "category": "msg",
+      "label": "Dialogi fabularne i zadania (cz. 1/4)",
+      "count": 7758
+    },
+    {
+      "id": "msg_1",
+      "file": "msg_1.json",
+      "category": "msg",
+      "label": "Dialogi fabularne i zadania (cz. 2/4)",
+      "count": 7758
+    },
+    {
+      "id": "msg_2",
+      "file": "msg_2.json",
+      "category": "msg",
+      "label": "Dialogi fabularne i zadania (cz. 3/4)",
+      "count": 7758
+    },
+    {
+      "id": "msg_3",
+      "file": "msg_3.json",
+      "category": "msg",
+      "label": "Dialogi fabularne i zadania (cz. 4/4)",
+      "count": 7755
+    }
+  ]
+}

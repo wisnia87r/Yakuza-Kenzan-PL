@@ -1,0 +1,153 @@
+{
+  "cutscene": "c09_0085",
+  "par_file": "USRDIR/bin/auth/c09_0085/c09_0085.par",
+  "cmn_par": "C09_0085_cmn.par",
+  "line_count": 18,
+  "word_count": 142,
+  "entries": [
+    {
+      "track_offset": 6736,
+      "index": 0,
+      "start_frame": 382,
+      "end_frame": 558,
+      "en": "Excellent work, Kiryu ^ no, Miyamoto-san.",
+      "pl": "Świetna robota, Kiryu ^ nie, Miyamoto-san."
+    },
+    {
+      "track_offset": 6736,
+      "index": 1,
+      "start_frame": 1500,
+      "end_frame": 1603,
+      "en": "Seijuro-sensei was always a naive man...",
+      "pl": "Seijuro-sensei zawsze był naiwnym człowiekiem..."
+    },
+    {
+      "track_offset": 6736,
+      "index": 2,
+      "start_frame": 1603,
+      "end_frame": 1799,
+      "en": "Even in his final moments, he entrusted the future\nof the Yoshioka to the very man who defeated him.",
+      "pl": "Nawet w ostatnich chwilach życia powierzył przyszłość\nklanu Yoshioka temu, który go pokonał."
+    },
+    {
+      "track_offset": 6736,
+      "index": 3,
+      "start_frame": 1814,
+      "end_frame": 1911,
+      "en": "You... Ueda...",
+      "pl": "Ty... Ueda..."
+    },
+    {
+      "track_offset": 6736,
+      "index": 4,
+      "start_frame": 1925,
+      "end_frame": 2087,
+      "en": "I'm afraid we can't let you reach Sanjusangendo.",
+      "pl": "Obawiam się, że nie możemy ci pozwolić dotrzeć do Sanjusangendo."
+    },
+    {
+      "track_offset": 6736,
+      "index": 5,
+      "start_frame": 2149,
+      "end_frame": 2296,
+      "en": "The future of the Yoshioka is ours to create.",
+      "pl": "Przyszłość Yoshioka stworzymy my."
+    },
+    {
+      "track_offset": 6736,
+      "index": 6,
+      "start_frame": 2317,
+      "end_frame": 2474,
+      "en": "I can't believe you conspired\nwith Toji from the start...",
+      "pl": "Nie mogę uwierzyć, że od samego początku spiskowałeś\nz Tojim..."
+    },
+    {
+      "track_offset": 6736,
+      "index": 7,
+      "start_frame": 2477,
+      "end_frame": 2610,
+      "en": "For us, it matters not who the head of the dojo is.",
+      "pl": "Dla nas nie ma znaczenia, kto stoi na czele dojo."
+    },
+    {
+      "track_offset": 6736,
+      "index": 8,
+      "start_frame": 2614,
+      "end_frame": 2752,
+      "en": "What matters to us is ensuring the\nYoshioka name doesn't fall into disgrace.",
+      "pl": "Liczy się dla nas jedynie to, by nazwisko Yoshioka\nnie popadło w hańbę."
+    },
+    {
+      "track_offset": 6736,
+      "index": 9,
+      "start_frame": 2779,
+      "end_frame": 2993,
+      "en": "From this day on, Toji will take the\nlead in reforming the Yoshioka Dojo.",
+      "pl": "Od dziś Toji poprowadzi reformę dojo Yoshioka."
+    },
+    {
+      "track_offset": 6736,
+      "index": 10,
+      "start_frame": 3017,
+      "end_frame": 3168,
+      "en": "To that end, your name will be very useful to us.",
+      "pl": "W tym celu twoje imię będzie nam bardzo przydatne."
+    },
+    {
+      "track_offset": 6736,
+      "index": 11,
+      "start_frame": 3194,
+      "end_frame": 3386,
+      "en": "You're going to kill me here and tell\neveryone you avenged Seijuro. Is that it?",
+      "pl": "Zamierzacie mnie tu zabić i powiedzieć wszystkim,\nże pomściliście Seijuro. Tak to ma wyglądać?"
+    },
+    {
+      "track_offset": 6736,
+      "index": 12,
+      "start_frame": 3411,
+      "end_frame": 3466,
+      "en": "How perceptive...",
+      "pl": "Jakże spostrzegawczy..."
+    },
+    {
+      "track_offset": 6736,
+      "index": 13,
+      "start_frame": 3468,
+      "end_frame": 3583,
+      "en": "We've come too far to turn back now.",
+      "pl": "Zaszliśmy już za daleko, by się wycofać."
+    },
+    {
+      "track_offset": 6736,
+      "index": 14,
+      "start_frame": 3948,
+      "end_frame": 4000,
+      "en": "What the^!?",
+      "pl": "Co do diabła^?!"
+    },
+    {
+      "track_offset": 6736,
+      "index": 15,
+      "start_frame": 4261,
+      "end_frame": 4296,
+      "en": "Kiryu!",
+      "pl": "Kiryu!"
+    },
+    {
+      "track_offset": 6736,
+      "index": 16,
+      "start_frame": 4307,
+      "end_frame": 4341,
+      "en": "Ito-san!?",
+      "pl": "Ito-san?!"
+    },
+    {
+      "track_offset": 6736,
+      "index": 17,
+      "start_frame": 4513,
+      "end_frame": 4579,
+      "en": "W-Who are you...!?",
+      "pl": "K-Kim jesteś...?!"
+    }
+  ]
+}

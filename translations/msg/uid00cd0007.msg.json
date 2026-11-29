@@ -1,0 +1,68 @@
+{
+  "file": "uid00cd0007.msg",
+  "speakers_hint": [
+    "Veteran Yoshioka Swordsman",
+    "Kiryu",
+    "Swordsman's Companion"
+  ],
+  "line_count": 8,
+  "word_count": 133,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, did you hear?\nIt seems Seijuro-sensei won't be going to the duel after all.",
+      "pl": "Hej, słyszałeś?\nWygląda na to, że Seijuro-sensei jednak nie weźmie udziału\nw pojedynku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "So it seems.",
+      "pl": "Wygląda na to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Well, I suppose that was to be expected.\nBut does that mean Denshichiro-sensei's going instead?",
+      "pl": "No cóż, można się było tego spodziewać.\nAle czy to oznacza, że zamiast niego wystąpi\nDenshichiro-sensei?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "No way. Even he knows his own skill.\nHe wouldn't do something that would tarnish the Yoshioka name.\nSurely he'll appoint someone else to fight in his place, right?",
+      "pl": "Wątpię. Nawet on zdaje sobie sprawę ze swoich umiejętności.\nNie zrobiłby czegoś, co splamiłoby imię Yoshioka. Na pewno\nwyznaczy kogoś innego, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "If so, he'd put forward someone like Toji or Ueda...\n...By the way, Kiryu-dono, which of the two brothers do you\nplan to side with, Seijuro-sensei or Denshichiro-sensei?",
+      "pl": "Jeśli tak, to wystawi kogoś takiego jak Toji albo Ueda...\n...Słuchaj, Kiryu-dono, po której stronie staniesz, po\nstronie Seijuro-sensei czy Denshichiro-sensei?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Huh? I don't have any thoughts on that.\nAs long as I can hone my skills at the Yoshioka, that's enough for me.",
+      "pl": "Hm? Nie mam na ten temat żadnych przemyśleń.\nDopóki będę mógł szlifować umiejętności w szkole Yoshioka,\nto mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I see...\nHeh, if only someone like you were going to the duel, then we\ncould all rest easy.",
+      "pl": "Rozumiem...\nHeh, gdyby taki jak ty miał wziąć udział w pojedynku, to\nwszyscy moglibyśmy spać spokojnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "uid007c0669.msg",
+  "speakers_hint": [
+    "Old Lady"
+  ],
+  "line_count": 2,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hm? Koetsu-han's residence?",
+      "pl": "Hm? Rezydencja Koetsu-han?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "If you want to pay a visit, just go down that narrow alley and\nyou'll be there in no time.",
+      "pl": "Jeśli chcesz tam zajrzeć, zejdź tą wąską alejką, a\ndoszlusujesz w mgnieniu oka."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+name: Automatyczne scalanie zaakceptowanych poprawek
+
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  apply-corrections:
+    runs-on: ubuntu-latest
+    if: |
+      (github.event_name == 'issues' && github.event.label.name == 'zaakceptowane') ||
+      (github.event_name == 'issue_comment' && startsWith(github.event.comment.body, '/akceptuj') && (github.event.comment.author_association == 'OWNER' || github.event.comment.author_association == 'MEMBER' || github.event.comment.author_association == 'COLLABORATOR'))
+
+    steps:
+      - name: Sprawdź uprawnienia osoby zatwierdzającej
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const actor = context.actor;
+            const owner = context.repo.owner;
+            if (actor !== owner) {
+              const { data } = await github.rest.repos.getCollaboratorPermissionLevel({
+                owner,
+                repo: context.repo.repo,
+                username: actor,
+              });
+              if (!['admin', 'write'].includes(data.permission)) {
+                core.setFailed(`Użytkownik ${actor} nie ma uprawnień do akceptowania poprawek.`);
+              }
+            }
+
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Ustaw Pythona 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Zapisz treść zgłoszenia do pliku i zastosuj poprawki
+        id: apply
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python - << 'EOF'
+          import os, pathlib
+          pathlib.Path('/tmp/issue_body.md').write_text(os.environ.get('ISSUE_BODY', ''), encoding='utf-8')
+          EOF
+          set +e
+          OUTPUT=$(python tools/apply_issue_patch.py --body-file /tmp/issue_body.md 2>&1)
+          STATUS=$?
+          echo "$OUTPUT"
+          {
+            echo "status=$STATUS"
+            echo "output<<EOF_OUT"
+            echo "$OUTPUT"
+            echo "EOF_OUT"
+          } >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Zgłoś błąd walidacji w komentarzu (jeśli wystąpił)
+        if: steps.apply.outputs.status != '0'
+        uses: actions/github-script@v7
+        env:
+          ERR_OUT: ${{ steps.apply.outputs.output }}
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `❌ **Automatyczna walidacja poprawek nie powiodła się:**\n\n\`\`\`\n${process.env.ERR_OUT}\n\`\`\`\n\nPopraw proszę treść zgłoszenia i ponownie nadaj etykietę \`zaakceptowane\`.`
+            });
+            try {
+              await github.rest.issues.removeLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                name: 'zaakceptowane',
+              });
+            } catch {}
+            core.setFailed('Walidacja poprawek nie powiodła się.');
+
+      - name: Zacommituj zmiany i zaktualizuj indeks strony WWW
+        id: commit
+        if: steps.apply.outputs.status == '0'
+        env:
+          ISSUE_NUM: ${{ github.event.issue.number }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "Kenzan-PL Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add translations/ docs/data/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Poprawki tłumaczenia ze zgłoszenia #${ISSUE_NUM} (autor: @${ISSUE_USER})"
+            git push origin HEAD:main
+            SHA=$(git rev-parse --short HEAD)
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Podziękuj autorowi i zamknij zgłoszenie
+        if: steps.apply.outputs.status == '0'
+        uses: actions/github-script@v7
+        env:
+          CHANGED: ${{ steps.commit.outputs.changed }}
+          SHA: ${{ steps.commit.outputs.sha }}
+          LOG_OUT: ${{ steps.apply.outputs.output }}
+        with:
+          script: |
+            const changed = process.env.CHANGED === 'true';
+            const sha = process.env.SHA || '';
+            const msg = changed
+              ? `✅ **Poprawki zostały zaakceptowane i automatycznie scalone do głównego repozytorium!** (commit \`${sha}\`)\n\nDziękujemy za pomoc w ulepszaniu spolszczenia! Strona edytora zaktualizuje się automatycznie w ciągu ok. 30 sekund, a gracze mogą pobrać zmiany przyciskiem **„Pobierz najnowsze tłumaczenia z GitHuba”** w instalatorze.\n\n<details><summary>Podsumowanie zmian</summary>\n\n\`\`\`\n${process.env.LOG_OUT}\n\`\`\`\n</details>`
+              : `ℹ️ Wszystkie zgłoszone linijki były już identyczne w repozytorium — brak nowych zmian do zapisania.`;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: msg,
+            });
+            try {
+              await github.rest.issues.addLabels({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                labels: ['scalone'],
+              });
+            } catch {}
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+            });

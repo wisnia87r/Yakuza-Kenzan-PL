@@ -1,0 +1,46 @@
+{
+  "file": "uid008303de.msg",
+  "speakers_hint": [
+    "Man at Leisure",
+    "Woman"
+  ],
+  "line_count": 5,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ya know the street that runs past the big temple?\nApparently a miraculous master swordsman lives around there.",
+      "pl": "Znasz tę ulicę, co biegnie obok wielkiej świątyni?\nPodobno mieszka tam w okolicy cudowny mistrz miecza."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Didn't ya tell me something similar a while ago?\nBut it turned out he was a phony, right?",
+      "pl": "Czyż nie opowiadałeś mi już kiedyś czegoś podobnego?\nAle okazał się oszustem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Not this time! He's really a master swordsman!\nAnd get this... he's blind!",
+      "pl": "Tym razem to prawda! Naprawdę jest mistrzem miecza!\nI co najdziwniejsze... jest niewidomy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...I've heard that one before.\nYou've got too much free time on your hands...",
+      "pl": "...Już to gdzieś słyszałam.\nMasz za dużo wolnego czasu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'm tellin' ya the truth!",
+      "pl": "Mówię ci prawdę!"
+    }
+  ]
+}

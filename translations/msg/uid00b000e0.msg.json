@@ -1,0 +1,165 @@
+{
+  "file": "uid00b000e0.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yukaku Tourist"
+  ],
+  "line_count": 22,
+  "word_count": 333,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I found your key.\nIs this it?",
+      "pl": "Znalazłem twój klucz.\nCzy to ten?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You handed over <Color:255,255,200,255>Locker Key J-2<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Klucz do Szafki J-2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Ah! You found it!\nYou're a lifesaver!",
+      "pl": "Ach! Znalazłeś go!\nJesteś wybawcą!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Or at least, that's what I was going to say.\nThat thing's of no use to me... not anymore.",
+      "pl": "...A przynajmniej tak miałem powiedzieć.\nTen klucz mi już niepotrzebny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...Sorry about this, please keep the locker key as a reward.\nHelp yourself to whatever's inside.",
+      "pl": "...Przepraszam za kłopoty, zatrzymaj klucz do szafki jako\nnagrodę.\nPotraktuj zawartość jak własną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You got <Color:255,255,200,255>Locker Key J-2<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Klucz do Szafki J-2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I was planning to give it to a yujo I fell in love with, but...\nHer contract was just bought out a moment ago. Ha ha ha...",
+      "pl": "Miałem go podarować yujo, którą kochałem, ale...\nJej kontrakt właśnie się skończył. Ha ha ha..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "There's bound to be lots of clumsy guys like me around here,\nlosing their locker keys in all kinds of places.\nWhy don't you do a little searching?",
+      "pl": "Na pewno znajdzie się tu wielu niezdar jak ja,\ngubiących klucze do szafek w różnych miejscach.\nMoże samemu poszukasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Just remember, if you can't see it, you can't grab it.\nDon't forget it.\nAnyway, see you later!",
+      "pl": "Pamiętaj, jeśli czegoś nie widzisz, nie możesz tego złapać.\nNie zapominaj o tym. No nic, do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "(Locker keys, huh? I'll keep an eye out for them.)",
+      "pl": "(Klucze do szafek, hmm? Będę na nie uważał.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Is something wrong?",
+      "pl": "Czy coś cię niepokoi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I left my luggage in one of these lockers, but a cat ran off with\nthe key. I've no idea where it went.",
+      "pl": "Zostawiłem bagaż w jednej z tych szafek, ale kot zwiał z\nkluczem. Nie mam pojęcia, gdzie go zgubiłem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Ah, I see.\nThere's definitely plenty of cats around.",
+      "pl": "Ach, rozumiem.\nNa pewno jest tu sporo kotów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hey, would you mind taking a look around for it?\nThere'd be a reward in it for you.",
+      "pl": "Hej, czy mógłbyś się rozejrzeć za nim?\nCzeka cię nagroda."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "(A locker key, huh... Maybe someone else saw something.)",
+      "pl": "(Klucz do szafki, hmm... Może ktoś coś widział.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "I doubt the cat swallowed the key. It should get bored of it\nand drop it somewhere. I reckon it'll be on a roof somewhere.",
+      "pl": "Wątpię, żeby kot połknął klucz. Pewnie się nim znudzi\ni gdzieś go upuści. Stawiam, że będzie na jakimś dachu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Even if you find the key, you won't be able to grab it unless it's\nin your line of sight. Move close to it and adjust your perspective\nuntil it's in view.",
+      "pl": "Nawet jeśli znajdziesz klucz, nie będziesz mógł go podnieść,\njeśli nie będzie w twoim polu widzenia. Podejdź bliżej\ni dostosuj perspektywę, dopóki nie będzie widoczny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Anyway, I'm counting on you.",
+      "pl": "W każdym razie, liczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I doubt the cat swallowed the key. It should get bored of it\nand drop it somewhere. I reckon it'll be on a roof somewhere.",
+      "pl": "Wątpię, żeby kot połknął klucz. Pewnie się nim znudzi\ni gdzieś go upuści. Stawiam, że będzie na jakimś dachu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Even if you find the key, you won't be able to grab it unless it's\nin your line of sight. Move close to it and adjust your perspective\nuntil it's in view.",
+      "pl": "Nawet jeśli znajdziesz klucz, nie będziesz mógł go podnieść,\npóki nie będzie w twoim polu widzenia. Podejdź bliżej i zmień\nkąt patrzenia, aż się pojawi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Anyway, I'm counting on you.",
+      "pl": "Tak czy inaczej, liczę na ciebie."
+    }
+  ]
+}

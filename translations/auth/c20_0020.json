@@ -1,0 +1,49 @@
+{
+  "cutscene": "c20_0020",
+  "par_file": "USRDIR/bin/auth/c20_0020/c20_0020.par",
+  "cmn_par": "C20_0020_cmn.par",
+  "line_count": 5,
+  "word_count": 21,
+  "entries": [
+    {
+      "track_offset": 14556,
+      "index": 0,
+      "start_frame": 389,
+      "end_frame": 435,
+      "en": "Sorry.",
+      "pl": "Przepraszam."
+    },
+    {
+      "track_offset": 14556,
+      "index": 1,
+      "start_frame": 445,
+      "end_frame": 514,
+      "en": "I didn't mean to cause you any trouble.",
+      "pl": "Nie chciałem sprawić żadnych kłopotów."
+    },
+    {
+      "track_offset": 14556,
+      "index": 2,
+      "start_frame": 515,
+      "end_frame": 595,
+      "en": "Trouble? Don't be ridiculous!",
+      "pl": "Kłopoty? Nie bądź śmieszny!"
+    },
+    {
+      "track_offset": 14556,
+      "index": 3,
+      "start_frame": 596,
+      "end_frame": 654,
+      "en": "Look!",
+      "pl": "Popatrzcie!"
+    },
+    {
+      "track_offset": 14556,
+      "index": 4,
+      "start_frame": 1111,
+      "end_frame": 1242,
+      "en": "Thanks to you, the crowd's going wild!",
+      "pl": "Dzięki tobie tłum oszalał!"
+    }
+  ]
+}

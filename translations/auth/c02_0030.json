@@ -1,0 +1,81 @@
+{
+  "cutscene": "c02_0030",
+  "par_file": "USRDIR/bin/auth/c02_0030/c02_0030.par",
+  "cmn_par": "C02_0030_cmn.par",
+  "line_count": 9,
+  "word_count": 42,
+  "entries": [
+    {
+      "track_offset": 49148,
+      "index": 0,
+      "start_frame": 175,
+      "end_frame": 306,
+      "en": "Oh, here comes our welcomin' party!",
+      "pl": "O, widzę, że nadjeżdża nasza powitalna grupa!"
+    },
+    {
+      "track_offset": 49148,
+      "index": 1,
+      "start_frame": 361,
+      "end_frame": 476,
+      "en": "So, you two ended up surviving after all...",
+      "pl": "Więc obaj jednak przeżyliście..."
+    },
+    {
+      "track_offset": 49148,
+      "index": 2,
+      "start_frame": 479,
+      "end_frame": 550,
+      "en": "Ended up surviving...",
+      "pl": "Przeżyliśmy..."
+    },
+    {
+      "track_offset": 49148,
+      "index": 3,
+      "start_frame": 550,
+      "end_frame": 606,
+      "en": "The hell ya mean by that!?",
+      "pl": "Co tym chcesz powiedzieć?!"
+    },
+    {
+      "track_offset": 49148,
+      "index": 4,
+      "start_frame": 787,
+      "end_frame": 847,
+      "en": "Marume-san...?",
+      "pl": "Marume-san...?"
+    },
+    {
+      "track_offset": 49148,
+      "index": 5,
+      "start_frame": 900,
+      "end_frame": 974,
+      "en": "W-What are ya doin'!?",
+      "pl": "C-Co ty wyprawiasz?!"
+    },
+    {
+      "track_offset": 49148,
+      "index": 6,
+      "start_frame": 1062,
+      "end_frame": 1164,
+      "en": "Marume-san, what's the meaning of this!?",
+      "pl": "Marume-san, co to ma znaczyć?!"
+    },
+    {
+      "track_offset": 49148,
+      "index": 7,
+      "start_frame": 1171,
+      "end_frame": 1279,
+      "en": "Both of you must die here.",
+      "pl": "Obaj musicie tutaj zginąć."
+    },
+    {
+      "track_offset": 49148,
+      "index": 8,
+      "start_frame": 1444,
+      "end_frame": 1504,
+      "en": "Kill them!",
+      "pl": "Zabijcie ich!"
+    }
+  ]
+}

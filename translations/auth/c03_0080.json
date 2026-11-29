@@ -1,0 +1,33 @@
+{
+  "cutscene": "c03_0080",
+  "par_file": "USRDIR/bin/auth/c03_0080/c03_0080.par",
+  "cmn_par": "C03_0080_cmn.par",
+  "line_count": 3,
+  "word_count": 9,
+  "entries": [
+    {
+      "track_offset": 21024,
+      "index": 1,
+      "start_frame": 610,
+      "end_frame": 713,
+      "en": "Hey! Darling!",
+      "pl": "Hej! Kochanie!"
+    },
+    {
+      "track_offset": 21024,
+      "index": 2,
+      "start_frame": 721,
+      "end_frame": 805,
+      "en": "Lunch is ready! Let's eat!",
+      "pl": "Obiad gotowy! Chodźmy zjeść!"
+    },
+    {
+      "track_offset": 21024,
+      "index": 3,
+      "start_frame": 806,
+      "end_frame": 872,
+      "en": "I'm coming.",
+      "pl": "Już idę."
+    }
+  ]
+}

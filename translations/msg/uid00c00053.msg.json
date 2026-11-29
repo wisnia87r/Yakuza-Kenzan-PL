@@ -1,0 +1,47 @@
+{
+  "file": "uid00c00053.msg",
+  "speakers_hint": [
+    "Potter",
+    "Mysterious Man",
+    "Tsubaki"
+  ],
+  "line_count": 5,
+  "word_count": 20,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "There, that's Tsubaki-san.",
+      "pl": "Tam jest Tsubaki-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, you've got one of those Yamanoi teacups.",
+      "pl": "Hej, masz jeden z tych kubków Yamanoi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "U-Uh, well...",
+      "pl": "Y-Yyy... no cóż..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Get over here!",
+      "pl": "Chodź tu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Ahh! Someone help me!",
+      "pl": "Aaa! Niech ktoś mi pomoże!"
+    }
+  ]
+}

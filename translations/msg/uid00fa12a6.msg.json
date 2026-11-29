@@ -1,0 +1,67 @@
+{
+  "file": "uid00fa12a6.msg",
+  "speakers_hint": [
+    "Master Craftsman",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 84,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, do ya need another bomb?\nHere, take it.",
+      "pl": "O, potrzebujesz kolejnej bomby?\nTym razem masz, proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, do ya need another bomb?\n...But you're already carrying one.",
+      "pl": "O, potrzebujesz kolejnej bomby?\n...Ale już jedną masz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You can only carry one bomb at a time.\nIf ya need one, come back here.",
+      "pl": "Możesz nosić tylko jedną bombę na raz.\nJeśli będziesz potrzebował, wróć tutaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "W-What the hell's happened to ya!? Your clothes!\nDid an oihagi rob you or somethin'!?",
+      "pl": "C-Co się do licha stało z tobą!? Twoje szaty!\nCzy oihagi cię obrobił, czy co?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Well... it's a long story.",
+      "pl": "No cóż... to długa historia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I... uh, I see...\nSeems you've had a rough day.",
+      "pl": "Ja... hmm, rozumiem...\nWygląda na to, że miałeś ciężki dzień."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I need to get back there again...",
+      "pl": "Muszę tam wrócić..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Oh, so ya need a bomb? No problem.\nHere, take one.",
+      "pl": "O, więc potrzebujesz bomby? Żaden problem.\nTym razem masz."
+    }
+  ]
+}

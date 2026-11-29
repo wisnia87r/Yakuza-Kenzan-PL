@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000014.msg",
+  "speakers_hint": [
+    "Tsujigiri"
+  ],
+  "line_count": 5,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Bwahahahaha!\nLike a moth to a flame!",
+      "pl": "Hahahaha!\nJak ćma do płomienia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I was just itching to test my sword out, you see.\nA ronin of your station shall not be missed. Now die!!",
+      "pl": "Po prostu chciałem przetestować miecz.\nRonin twojego pokroju nie przeżyje. Zgiń!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "H-How!? Who the hell are you!?\nY-You're inhuman!!",
+      "pl": "C-Co!? Kim jesteś do cholery!?\nN-Jesteś nieludzki!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ugh... Just stay away!",
+      "pl": "Ugh... Trzymaj się ode mnie!"
+    }
+  ]
+}

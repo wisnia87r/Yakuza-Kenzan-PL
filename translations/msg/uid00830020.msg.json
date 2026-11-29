@@ -1,0 +1,64 @@
+{
+  "file": "uid00830020.msg",
+  "speakers_hint": [
+    "Yosaburo",
+    "Manta",
+    "0183026d",
+    "Kiryu",
+    "0183026e",
+    "dummy"
+  ],
+  "line_count": 7,
+  "word_count": 96,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "T-There's no mistaking it... The truth is...\nWe have the same kisho... B-Beniume wrote us the same thing...",
+      "pl": "N-Nie ma żadnych wątpliwości... Prawda jest taka...\nOboje mamy ten sam *kisho*... P-Beniume napisała nam to\nsamo..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "N-No way...",
+      "pl": "N-Niemożliwe..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "H-Her words, \"this for you only,\" that day...\nHer moist eyes... her red cheeks...\nI can't believe... was it all a lie...!?",
+      "pl": "J-Jej słowa, „tylko dla ciebie”, tego dnia...\nJej wilgotne oczy... jej zarumienione policzki...\nNie mogę uwierzyć... czy to wszystko było kłamstwem!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Y-Yeah, that's what she said to me too...\nHer eyes were moist... and her cheeks were red for me too...!",
+      "pl": "T-Tak, ona powiedziała to samo i mnie...\nJej oczy były wilgotne... i jej policzki zarumienione\nrównież dla mnie...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hrnngh...\nH-How dare that little brat toy with my pure, innocent heart!\nI'm gonna kill her!",
+      "pl": "Hrnngh... O-Jak śmie ta mała zaraza igrać z moim czystym,\nniewinnym sercem! Zabiję ją!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "RAAH! I'm coming along to break some bones!",
+      "pl": "RAAH! Idę z wami, żeby jej połamali kości!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "(...This is bad. Those two are planning to attack Beniume!)",
+      "pl": "(...To niedobrze. Obaj planują zaatakować Beniume!)"
+    }
+  ]
+}

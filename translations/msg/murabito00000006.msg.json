@@ -1,0 +1,45 @@
+{
+  "file": "murabito00000006.msg",
+  "speakers_hint": [
+    "Fake Tough Guy"
+  ],
+  "line_count": 5,
+  "word_count": 45,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Why're ya walkin' 'round here like ya own the place!?\nQuit actin' so cocky!",
+      "pl": "Co tu robisz, jakby to była twoja własność!?\nPrzestań się tak przechwalać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "P-Please forgive me!!\nI'm actually a pretty timid guy.",
+      "pl": "P-Proszę, wybaczyć mi!\nTak naprawdę jestem dość nieśmiały."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I just wish I could carry myself with the same confidence you do.\nI'm really sorry.",
+      "pl": "Tylko chciałbym mieć tyle pewności siebie co ty.\nBardzo przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm really sorry.",
+      "pl": "Naprawdę przepraszam."
+    }
+  ]
+}

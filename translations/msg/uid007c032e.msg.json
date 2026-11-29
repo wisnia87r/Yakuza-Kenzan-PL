@@ -1,0 +1,32 @@
+{
+  "file": "uid007c032e.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "In'ei"
+  ],
+  "line_count": 3,
+  "word_count": 18,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll be going now.",
+      "pl": "Dobrze, ruszam w drogę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Very well.\nRemember, don't let your guard down in there.",
+      "pl": "Rozumiem.\nPamiętaj, nie opuszczaj tam czujności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Got it.",
+      "pl": "Jasne."
+    }
+  ]
+}

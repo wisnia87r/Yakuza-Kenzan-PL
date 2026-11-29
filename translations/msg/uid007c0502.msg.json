@@ -1,0 +1,25 @@
+{
+  "file": "uid007c0502.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I've already told the folks at the blacksmith that you'll be\npicking up my sword. They'll give it to you once you arrive.",
+      "pl": "Już powiedziałem kowalom, że przyjdziesz po mój miecz.\nOddadzą go panu, gdy tam dotrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Understood.\nThank you, Ito-san.",
+      "pl": "Rozumiem.\nDziękuję, Ito-san."
+    }
+  ]
+}

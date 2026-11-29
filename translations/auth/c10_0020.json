@@ -1,0 +1,17 @@
+{
+  "cutscene": "c10_0020",
+  "par_file": "USRDIR/bin/auth/c10_0020/c10_0020.par",
+  "cmn_par": "C10_0020_cmn.par",
+  "line_count": 1,
+  "word_count": 14,
+  "entries": [
+    {
+      "track_offset": 13652,
+      "index": 0,
+      "start_frame": 848,
+      "end_frame": 985,
+      "en": "I heard he collapsed in the street.\nIs he going to be all right?",
+      "pl": "Słyszałem, że zemdlał na ulicy.\nCzy wszystko z nim będzie dobrze?"
+    }
+  ]
+}

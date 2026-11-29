@@ -1,0 +1,524 @@
+{
+  "file": "uid017c03f0.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu",
+    "017c03f0",
+    "0"
+  ],
+  "line_count": 73,
+  "word_count": 618,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Wait just a moment, Kiryu.",
+      "pl": "Zaczekaj chwilę, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hm? What is it, Ito-san?",
+      "pl": "Hm? O co chodzi, Ito-san?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I want to give you a farewell gift.",
+      "pl": "Chcę ci podarować prezent na pożegnanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "A farewell gift?",
+      "pl": "Prezent na pożegnanie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yeah. I want you to have my sword.",
+      "pl": "Tak. Chcę, żebyś wziął mój miecz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Your sword?",
+      "pl": "Twój miecz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "It's quite a fine blade.\nI'm sure it'll come in handy.",
+      "pl": "To naprawdę dobry kawał stali.\nJestem pewien, że ci się przyda."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "No... A swordsman's sword is his soul.\nI can't accept a gift like that.",
+      "pl": "Nie... Miecz to dusza każdego miecznika.\nNie mogę przyjąć takiego daru."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "C'mon, I already said I want you to have it.\nStop arguing with me and take it.",
+      "pl": "No już, powiedziałem, że chcę ci go dać.\nPrzestań się spierać i weź go."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I want to help you somehow.\nBut if you insist, then how's this?\nI'm lending you my sword.",
+      "pl": "Chcę ci jakoś pomóc.\nAle jeśli nalegasz, to posłuchaj:\nPożyczam ci mój miecz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "So, you'll come back safely and return it to me.\nIs that all right? Yeah, Kiryu?",
+      "pl": "Wróć bezpiecznie i oddaj mi go.\nCzy to jasne? Tak, Kiryu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Heh. I get you, Ito-san.\nI'd be proud to use your sword.",
+      "pl": "Heh. Rozumiem, Ito-san.\nBędę dumnie walczył twoim mieczem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Good. My sword's currently at the blacksmith.\nIt should be sharpened to perfection by now.",
+      "pl": "Dobrze. Mój miecz jest teraz u kowala.\nPowinien być już naostrzony do perfekcji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I've already told the folks over there that you'll be picking it up.\nThey'll give it to you once you arrive.",
+      "pl": "Już ich poinformowałem, że przyjdziesz go odebrać.\nOddadzą ci go, gdy tam dotrzesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Understood.\nThank you, Ito-san.",
+      "pl": "Rozumiem.\nDziękuję, Ito-san."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Are you going, Kiryu?",
+      "pl": "Więc idziesz, Kiryu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You were listening?",
+      "pl": "Słuchałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yeah.\n...I have a talent for eavesdropping.",
+      "pl": "Tak...\nMam dryg do podsłuchiwania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "So, what are you going to do?",
+      "pl": "Więc, co zamierzasz robić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Forget it.\n...It's obviously a trap.",
+      "pl": "Zapomnij o tym.\n...To oczywista pułapka."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Even if you defeat Kojiro, there's no reason Tenkai would just\nhand over Oharu.",
+      "pl": "Nawet jeśli pokonasz Kojiro, nie ma gwarancji, że Tenkai\npo prostu odda Oharu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I suppose so.",
+      "pl": "Tak przypuszczam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "But Kojiro really does want to fight me.\nI'm certain of it.",
+      "pl": "Ale Kojiro naprawdę chce ze mną walczyć.\nJestem tego pewien."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "But if you go, you'll hurt those who care about you.",
+      "pl": "Lecz jeśli tam pójdziesz, zranisz tych, którzy cię\nkochają."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Knowing that, do you still want to go fight Kojiro?",
+      "pl": "Zdając sobie z tego sprawę, wciąż chcesz walczyć\nz Kojiro?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...Yes. I'm going to Ganryujima.\nI swore that I'd protect Haruka.",
+      "pl": "...Tak. Wybiorę się na Ganryujimę.\nPrzysięgałem, że ochronię Harukę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Besides, I can't go on living without settling things with Kojiro.",
+      "pl": "Poza tym, nie mogę żyć, dopóki nie rozliczę się z Kojiro."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Heh heh! Yep, just as expected.",
+      "pl": "Heh heh! Tak jak się spodziewałem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...!? What is it, Ito-san?",
+      "pl": "...!? Co się stało, Ito-san?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Nothing, it's just that I knew you'd say that, Kiryu.",
+      "pl": "Nic, wiedziałem, że tak powiesz, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Eh?",
+      "pl": "Eh?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "I know what kind of man you are.",
+      "pl": "Znam cię i wiem, jaki jesteś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Even with a happy life within your grasp, you stay true to your\nbeliefs.",
+      "pl": "Nawet jeśli szczęście jest na wyciągnięcie ręki,\npozostajesz wierny swoim przekonaniom."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "That's the Kiryu Kazumanosuke I know.",
+      "pl": "Taki Kiryu Kazumanosuke mi znany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Ito-san......",
+      "pl": "Ito-san......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Leave Yoshino to Koetsu and me.",
+      "pl": "Zostaw Yoshino Koetsu i mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "No matter what happens to you, we'll make sure she's taken care of.",
+      "pl": "Cokolwiek by ci się nie stało, zadbamy o nią."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Thank you. I appreciate it.",
+      "pl": "Dziękuję. Doceniam to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Yoshino's still entertaining in the banquet hall.",
+      "pl": "Yoshino wciąż przyjmuje gości w sali bankietowej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "I'll bring her back to Tatsuya, so make sure you're ready for\nbattle by the time we get there.",
+      "pl": "Zabiorę ją z powrotem do Tatsuya, więc przygotuj się do\nwalki na nasz przyjazd."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "...Honestly, I'm still not sure.\nI want to make Yoshino happy.",
+      "pl": "...Szczerze mówiąc, wciąż nie jestem pewien.\nChcę, żeby Yoshino była szczęśliwa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "I see. That's a good aim.\n...But you've already made her happy.",
+      "pl": "Rozumiem. To dobry cel.\n...Ale już ją uszczęśliwiłeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Huh? What do you mean?",
+      "pl": "Co? O co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Didn't you tell me before? About that woman, Ukiyo.",
+      "pl": "Czy nie mówiłeś mi o niej wcześniej? O tej kobiecie,\nUkiyo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Yes. She was Yoshino's sister, who I failed to protect.",
+      "pl": "Tak. Była siostrą Yoshino, której nie udało mi się\nochronić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Back then, you cast away your sword to make her happy.",
+      "pl": "Wtedy odłożyłeś miecz, żeby ją uszczęśliwić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "But was that the right thing to do?",
+      "pl": "Ale czy to była właściwa decyzja?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Huh!?",
+      "pl": "Hu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Spending your days as Yoshino's husband... that's a fine life.",
+      "pl": "Spędzanie dni jako mąż Yoshino… całkiem niezłe życie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "But won't you be in danger of losing something precious, just\nlike what happened back then?",
+      "pl": "Ale czy nie ryzykujesz utratą czegoś cennego, tak jak to\nbyło kiedyś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Well, I don't think you should go to Ganryujima.",
+      "pl": "W każdym razie nie sądzę, żebyś powinien iść na\nGanryujimę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "But if you're staying away just for Yoshino's sake, I can't help\nbut think you'll end up regretting it later.",
+      "pl": "Ale jeśli powstrzymujesz się tylko dla Yoshino, nie mogę\nnie myśleć, że później tego pożałujesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Ito-san......",
+      "pl": "Ito-san……"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Sorry for putting it so bluntly.",
+      "pl": "Przepraszam za tak bezpośrednie słowa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "But I just wanted to make sure, at least once more, that this is\nhow you want to live your life.",
+      "pl": "Lecz chciałem się upewnić, choćby raz jeszcze, czy to jest\nżycie, którego naprawdę pragniesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Thanks.\n...Because of you, I didn't lose sight of what's important.",
+      "pl": "Dziękuję.\n…Dzięki tobie nie zatraciłem tego, co najważniejsze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "I see that I need to be true to myself.",
+      "pl": "Rozumiem, że muszę pozostać wierny sobie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Yeah. Live true to who you are.\nThat's the Kiryu Kazumanosuke I know.",
+      "pl": "Tak. Żyj zgodnie z tym, kim jesteś.\nTakiego Kiryu Kazumanosuke ja znam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "All right.\n...I'm going to Ganryujima.",
+      "pl": "Dobrze.\n...Wyruszam na Ganryujimę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Leave Yoshino to Koetsu and me.",
+      "pl": "Zostaw Yoshino Koetsu i mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "No matter what happens to you, we'll make sure she's taken care of.",
+      "pl": "Niezależnie od tego, co cię spotka, my zadbamy o nią."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Thank you. I appreciate it.",
+      "pl": "Dziękuję. Jestem wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Yoshino's still entertaining in the banquet hall.",
+      "pl": "Yoshino wciąż zabawia gości w sali bankietowej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "I'll bring her back to Tatsuya, so make sure you're ready for\nbattle by the time we get there.",
+      "pl": "Przyprowadzę ją do Tatsuya, więc przygotuj się do walki na\nmój powrót."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm going to Ganryujima.",
+      "pl": "Wyruszam na Ganryujimę."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Honestly, I'm still not sure.",
+      "pl": "Szczerze mówiąc, wciąż nie jestem pewien."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "cutscene": "c08_0110",
+  "par_file": "USRDIR/bin/auth/c08_0110/c08_0110.par",
+  "cmn_par": "C08_0110_cmn.par",
+  "line_count": 19,
+  "word_count": 133,
+  "entries": [
+    {
+      "track_offset": 30428,
+      "index": 0,
+      "start_frame": 63,
+      "end_frame": 134,
+      "en": "I'm counting on you, Miyamoto...",
+      "pl": "Liczę na ciebie, Miyamoto..."
+    },
+    {
+      "track_offset": 30428,
+      "index": 1,
+      "start_frame": 135,
+      "end_frame": 218,
+      "en": "No. Kiryu-dono.",
+      "pl": "Nie. Kiryu-dono."
+    },
+    {
+      "track_offset": 30428,
+      "index": 2,
+      "start_frame": 267,
+      "end_frame": 321,
+      "en": "Hold on a second!",
+      "pl": "Zaczekaj chwilę!"
+    },
+    {
+      "track_offset": 30428,
+      "index": 3,
+      "start_frame": 376,
+      "end_frame": 585,
+      "en": "Were you the one who sent the challenge to\nthe Yoshioka Dojo under the name Musashi?",
+      "pl": "Czy to ty wysłałeś wyzwanie do\nDojo Yoshioka pod imieniem Musashiego?"
+    },
+    {
+      "track_offset": 30428,
+      "index": 4,
+      "start_frame": 589,
+      "end_frame": 636,
+      "en": "No, that wasn't me.",
+      "pl": "Nie, to nie ja."
+    },
+    {
+      "track_offset": 30428,
+      "index": 5,
+      "start_frame": 653,
+      "end_frame": 825,
+      "en": "I have never impersonated you in\nany other matter besides this one.",
+      "pl": "Nigdy nie podszywałem się pod ciebie\nw żadnej innej sprawie poza tą."
+    },
+    {
+      "track_offset": 30428,
+      "index": 6,
+      "start_frame": 874,
+      "end_frame": 925,
+      "en": "Are you sure?",
+      "pl": "Jesteś pewien?"
+    },
+    {
+      "track_offset": 30428,
+      "index": 7,
+      "start_frame": 945,
+      "end_frame": 1023,
+      "en": "Yes, I swear it.",
+      "pl": "Tak, przysięgam."
+    },
+    {
+      "track_offset": 30428,
+      "index": 8,
+      "start_frame": 1076,
+      "end_frame": 1123,
+      "en": "Kiryu-dono.",
+      "pl": "Kiryu-dono."
+    },
+    {
+      "track_offset": 30428,
+      "index": 9,
+      "start_frame": 1135,
+      "end_frame": 1180,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 30428,
+      "index": 10,
+      "start_frame": 1228,
+      "end_frame": 1428,
+      "en": "There are many people close to you\nwho know your true identity.",
+      "pl": "Jest wielu ludzi blisko ciebie,\nktórzy znają twoją prawdziwą tożsamość."
+    },
+    {
+      "track_offset": 30428,
+      "index": 11,
+      "start_frame": 1442,
+      "end_frame": 1638,
+      "en": "Among them may be those seeking\nto use your strength to do evil.",
+      "pl": "Niektórzy z nich mogą chcieć wykorzystać\ntwą siłę do złych celów."
+    },
+    {
+      "track_offset": 30428,
+      "index": 12,
+      "start_frame": 1653,
+      "end_frame": 1742,
+      "en": "Don't underestimate your enemies.",
+      "pl": "Nie lekceważ swoich wrogów."
+    },
+    {
+      "track_offset": 30428,
+      "index": 13,
+      "start_frame": 1779,
+      "end_frame": 1829,
+      "en": "Enemies...",
+      "pl": "Wrogowie..."
+    },
+    {
+      "track_offset": 30428,
+      "index": 14,
+      "start_frame": 1862,
+      "end_frame": 2038,
+      "en": "But how can I be sure if you're an enemy or an ally?",
+      "pl": "Ale jak mogę być pewien, czy jesteś\nwrogiem, czy sprzymierzeńcem?"
+    },
+    {
+      "track_offset": 30428,
+      "index": 15,
+      "start_frame": 2079,
+      "end_frame": 2205,
+      "en": "I have been both those things to you.",
+      "pl": "Byłem dla ciebie i wrogiem, i przyjacielem."
+    },
+    {
+      "track_offset": 30428,
+      "index": 16,
+      "start_frame": 2231,
+      "end_frame": 2369,
+      "en": "But for now at least, I am your ally.",
+      "pl": "Ale przynajmniej na razie jestem twoim sprzymierzeńcem."
+    },
+    {
+      "track_offset": 30428,
+      "index": 17,
+      "start_frame": 2539,
+      "end_frame": 2789,
+      "en": "When the time comes to finish what began five years ago...\nWe may face each other as enemies once again.",
+      "pl": "Kiedy nadejdzie czas, by dokończyć to, co zaczęło się pięć lat\ntemu...\nMożemy stanąć naprzeciw siebie jako wrogowie."
+    },
+    {
+      "track_offset": 30428,
+      "index": 18,
+      "start_frame": 2918,
+      "end_frame": 2972,
+      "en": "Goodbye...",
+      "pl": "Żegnam..."
+    }
+  ]
+}

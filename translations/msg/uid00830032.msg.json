@@ -1,0 +1,74 @@
+{
+  "file": "uid00830032.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 126,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Master Kiryu! We need your help!",
+      "pl": "Panie Kiryu! Potrzebujemy pańskiej pomocy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "What's going on?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "W-Well, we just had a customer who rented out all the rooms at\nour ageya and was partying it up...",
+      "pl": "C-Cóż, mieliśmy właśnie klienta, który wynajął wszystkie\npokoje w naszym ageya i urządził tam wystawną ucztę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Oh, I think I heard about him. Sounds good for you.\nHe might even be a heavy tipper, right?",
+      "pl": "A tak, coś mi się o nim krążyło. Wygląda na to, że to\ndla was korzystne. Może okazać się hojnym darczyńcą,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Quite the opposite! When it was time for him to leave, he\nsuddenly said he wasn't going to pay his bill!",
+      "pl": "Właśnie odwrotnie! Kiedy nadszedł czas zapłaty, nagle\nstwierdził, że nie zamierza uregulować rachunku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "We'll take a huge loss if we let him walk out on a bill that large!\nPlease help us out, I'm beggin' ya!",
+      "pl": "Ponieśmy ogromne straty, jeśli pozwolimy mu tak po prostu\nodejść! Proszę, pomóżcie nam, błagam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "...If you want to hire me, I'll take the job.\nBut I don't come cheap, you know.",
+      "pl": "...Jeśli chcecie mnie zatrudnić, podejmę się tego. Ale\nnie pracuję za grosze, wiecie o tym."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Oh, okay. Our head clerk will get that sorted for ya.\nNow come on! This way!",
+      "pl": "O, dobrze. Nasz główny urzędnik zajmie się tym\nwszystkim. Chodźcie, proszę! Tędy!"
+    }
+  ]
+}

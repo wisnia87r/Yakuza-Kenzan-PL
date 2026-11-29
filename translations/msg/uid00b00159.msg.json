@@ -1,0 +1,523 @@
+{
+  "file": "uid00b00159.msg",
+  "speakers_hint": [
+    "Suzukaze",
+    "Kiryu",
+    "Kinuyo"
+  ],
+  "line_count": 73,
+  "word_count": 442,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, shall we go inside?",
+      "pl": "No dobrze, to może wejdziemy do środka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nNow that I think of it, I'm a bit short on money...",
+      "pl": "Zaczekaj chwilę...\nTeraz, jak się zastanowić, to trochę brakuje mi\npieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh?\nYou didn't bring any money with you?",
+      "pl": "Co?!\nNie masz przy sobie żadnych monet?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Then I'll be going home now.\nSee ya.",
+      "pl": "W takim razie wracam do domu.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "(I need to have more money on me next time...)",
+      "pl": "(Następnym razem muszę mieć więcej pieniędzy przy\nsobie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Ahhh~\nThat was delicious ⑮",
+      "pl": "Achhh~\nTo było przepyszne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "This place is nicer than I thought it'd be.",
+      "pl": "To miejsce jest całkiem przyjemne, bardziej niż się\nspodziewałam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Glad to hear it.",
+      "pl": "Cieszę się, że tak uważasz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well then, shall we head to Yumejiya soon?",
+      "pl": "No dobrze, to może niedługo udamy się do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thank you, Kiryu-han.",
+      "pl": "Dziękuję, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "This place was all right.",
+      "pl": "To miejsce było w porządku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Well then, shall we head to Yumejiya soon?",
+      "pl": "No dobrze, to może niedługo udamy się do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "*sigh*...\nThis wasn't really good.",
+      "pl": "*westchnienie*...\nTo nie było zbyt udane."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "I think there are better places.",
+      "pl": "Myślę, że są lepsze miejsca."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I-I see...\nSorry about that.",
+      "pl": "O-rozumiem... Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Well then, I'll be heading home now.\nSee you.",
+      "pl": "No dobrze, ruszam już do domu.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "(I messed up making her eat something she hates...)",
+      "pl": "(Zafundowałem jej coś, czego nie lubi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "H-Huh?\nIs that you, Kiryu-han?",
+      "pl": "H-Co? \nCzy to ty, Kiryu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "I thought I was just imagining things, but it really is you...",
+      "pl": "Myślałam, że mi się zdaje, ale to naprawdę ty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Kinuyo-san, what's the matter?",
+      "pl": "Kinuyo-san, co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "N-No...",
+      "pl": "N-Nic..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "We've just finished eatin' together and were about to head\nback to Yumejiya ⑮",
+      "pl": "Właśnie skończyliśmy jeść i mieliśmy wracać\ndo Yumejiya ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Kiryu-han's my regular ⑮",
+      "pl": "Kiryu jest moim stałym gościem ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Is that so...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "The kindness you showed me...\nwas just you playin' around, was it...",
+      "pl": "Ta życzliwość, którą mi okazał...\nto była tylko kpina, prawda..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "What's the meaning of this?\nKiryu-han, you'd better explain yourself!",
+      "pl": "Co to ma znaczyć?\nKiryu, lepiej to wyjaśnij!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "(This is bad...)",
+      "pl": "(Źle się dzieje...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "We're just having fun together.",
+      "pl": "Po prostu dobrze się bawimy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Nothing serious...\nHow cruel...",
+      "pl": "Nic poważnego...\nJak okrutnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "See here now.\nYou just kept me company when I was lonely, didn't you?",
+      "pl": "Posłuchaj no.\nPo prostu mi towarzyszyłeś, kiedy byłam samotna, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "W-Well, yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Kiryu-han...\nI thought you were different from the others...",
+      "pl": "Kiryu-han...\nMyślałam, że jesteś inny niż inni..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Kinuyo-san, crying won't get you anywhere.",
+      "pl": "Kinuyo-san, płacz niczego nie zdziała."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "I won't tolerate you tryin' to steal another's customer.",
+      "pl": "Nie pozwolę ci kraść klientów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Please, go on home.",
+      "pl": "Proszę, wracaj do domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "I-I'm sorry...",
+      "pl": "P-przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Hah...\nActin' all modest, but you're really pushin' it, aren't you?",
+      "pl": "Ha... \nUdajesz skromność, ale naprawdę przesadzasz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Well then, shall we head to Yumejiya soon?",
+      "pl": "W takim razie, może wybierzemy się do Yumejiya wkrótce?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Kinuyo is just as important to me.",
+      "pl": "Kinuyo jest dla mnie równie ważna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "Hey!\nWhy are you treating me the same as her?",
+      "pl": "Hej!\nDlaczego traktujesz mnie tak samo jak ją?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "Don't tell me... you were two-timing us?",
+      "pl": "Nie mów mi... czy ty nas zdradzałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Kiryu-han... tell us.",
+      "pl": "Kiryu-han... powiedz nam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "Let me be honest.\nTo me, you're both precious women.",
+      "pl": "Pozwól, że będę szczery.\nObie jesteście dla mnie drogocennymi kobietami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "Are you stupid!?\nWhat kind of backpedalin' is this!?",
+      "pl": "Czy ty oszalałeś!?\nCo to za wymówki!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "I'm disappointed in you, Kiryu-han.\nWell then, goodbye.",
+      "pl": "Jestem rozczarowana tobą, Kiryu-han.\nW takim razie, żegnam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "...This was all my fault, wasn't it...",
+      "pl": "...To wszystko była moja wina, prawda..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "I'm sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "What lovely weather we're having today.",
+      "pl": "Ależ piękna dziś pogoda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "...You're making jokes in a situation like this?",
+      "pl": "...Żartujesz w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "...Sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Hey, Kinuyo-san.\nKiryu-han's enjoying himself with me.",
+      "pl": "Hej, Kinuyo-san.\nKiryu-han dobrze się bawi ze mną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "If you're gonna make a fuss, please do so after you've secured\na date, all right?",
+      "pl": "Jeśli chcesz robić problemy, zrób to po umówieniu się na\nrandkę, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "Yes...\nI'm sorry... I just...",
+      "pl": "Tak...\nPrzepraszam... Ja po prostu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "Then, I'll excuse myself...",
+      "pl": "W takim razie, wybaczę sobie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "For crying out loud...",
+      "pl": "No dajże spokój..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "Kiryu-han!\nYou understand, don't you?",
+      "pl": "Kiryu-han!\nRozumiesz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "The moment I take my eyes off you, this is what happens.",
+      "pl": "Gdzie mi się odwrócisz, od razu narobisz problemów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 85,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 86,
+      "en": "Well, you'll be paying for this soon enough.",
+      "pl": "No to za to zapłacisz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 87,
+      "en": "Well then, shall we head to Yumejiya soon?",
+      "pl": "W takim razie, może ruszamy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "We're just having fun together.",
+      "pl": "Po prostu się dobrze bawimy."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Kinuyo is just as important to me.",
+      "pl": "Kinuyo jest dla mnie równie ważna."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "What lovely weather we're having today.",
+      "pl": "Ależ mamy dzisiaj piękną pogodę."
+    }
+  ]
+}

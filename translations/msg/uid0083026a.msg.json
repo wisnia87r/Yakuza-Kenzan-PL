@@ -1,0 +1,82 @@
+{
+  "file": "uid0083026a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Kamotaro",
+    "dummy"
+  ],
+  "line_count": 10,
+  "word_count": 168,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Looks like everything's settled now.\nI'll be taking my leave, then.",
+      "pl": "Wygląda na to, że wszystko zostało załatwione.\nZatem, wybaczę się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Wait, Samurai-han!\nAfter seeing your painting, I couldn't help but wonder... have ya\never considered becomin' a real yamato-e artist?",
+      "pl": "Zaczekaj, Samurai-han! Po obejrzeniu twojego obrazu nie mogłem\nsię powstrzymać, by zapytać... czy kiedykolwiek rozważałeś\nzostanie prawdziwym artystą yamato-e?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "To be blunt about it, I want ya to marry my daughter and take\nover my business when I'm gone. She seems enamored with ya\nas well, so what do ya think?",
+      "pl": "Mówiąc szczerze, chcę, żebyś ożenił się z moją córką i przejął\nmoją firmę, kiedy odejdę. Wygląda na to, że i ona tobą\nzauroczenia, więc co o tym sądzisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Unfortunately, that's not something I can do.\n...I'm sorry.",
+      "pl": "...Niestety, nie mogę tego zrobić.\n...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...That's a shame, though I suppose it can't be helped.",
+      "pl": "...Szkoda, choć rozumiem, że nic na to nie poradzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Still, if ya ever change your mind and want to become an artist,\nI'd be happy to take ya on as an apprentice.",
+      "pl": "Niemniej jednak, jeśli kiedykolwiek zmienisz zdanie\ni zechcesz\nzostać artystą, z przyjemnością przyjmę cię jako ucznia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Oh, and please take this as a token of my appreciation. This is the\nwashi I was out buying when the tsujigiri attacked me, but it seems\nI purchased a little too much. Here, please take the surplus.",
+      "pl": "A teraz proszę, przyjmij to jako wyraz wdzięczności. To washi,\nktóre kupowałem, gdy zaatakował mnie tsujigiri, ale chyba\nkupiłem trochę za dużo. Proszę, weź resztę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got <Color:255,255,200,255>2 bundles<Color:Default> of <Color:255,255,200,255>Washi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2 bale<Color:Default> <Color:255,255,200,255>Papier Washi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I'm disappointed ya won't become my successor, Samurai-han...\nBut anyway, I suppose this is goodbye.",
+      "pl": "Rozczarowany jestem, że nie zostaniesz moim następcą,\nSamurai-han...\nAle cóż, chyba to na tym kończymy. Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

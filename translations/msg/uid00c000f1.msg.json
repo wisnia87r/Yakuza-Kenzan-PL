@@ -1,0 +1,39 @@
+{
+  "file": "uid00c000f1.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 72,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Two drunken samurai fought over a yujo the other day...\nI wish they'd have some consideration for the workers who have\nto clean up the shop after.",
+      "pl": "Kilku pijanych samurajów wczoraj pokłóciło się o yujo...\nŻałuję, że nie mają szacunku dla tych, którzy muszą po\nnich posprzątać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "How did the fight end?",
+      "pl": "Jak skończyła się ta bójka?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Our kakemawari stopped it.\nThanks to them, it didn't turn into anything serious...",
+      "pl": "Nasz kakemawari ją powstrzymał.\nDzięki niemu nie przerodziła się w coś poważniejszego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "After all, us ordinary folk wouldn't be able to deal with samurai\nin a fight. Having some hired muscle to handle the situation is\na big help.",
+      "pl": "W końcu my, zwykli ludzie, nie dalibyśmy rady samurajom\nw walce. Dobrze, że mają ludzi, którzy potrafią załatwić takie\nsytuacje."
+    }
+  ]
+}

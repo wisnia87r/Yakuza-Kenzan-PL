@@ -1,0 +1,38 @@
+{
+  "file": "gion00000016.msg",
+  "speakers_hint": [
+    "Delusional Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "This is a town of dreams...\nIf I make a wish within these walls, I can have whatever I want...",
+      "pl": "To miasto spełnionych marzeń...\nJeśli wypowiem życzenie w tych murach, mogę mieć wszystko,\nczego zapragnę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Reality is tough!\nThat was an eye-opener...",
+      "pl": "Rzeczywistość bywa okrutna!\nTo był prawdziwy kubeł zimnej wody..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "That was an eye-opener...",
+      "pl": "To był prawdziwy szok..."
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "count": 151,
+  "entries": [
+    {
+      "id": 0,
+      "term": "Ageya",
+      "pl": "Ogólne określenie lokali zatrudniających kurtyzany yujo\nw dzielnicach rozrywki takich jak Gion."
+    },
+    {
+      "id": 1,
+      "term": "Ashigaru",
+      "pl": "Szeregowi żołnierze piechoty.\nChłopi i wieśniacy powoływani do wojska zwykle\nzostają właśnie ashigaru.\n\nTo najniższa ranga w armii, stanowiąca jednak\nnajliczniejszą część sił zbrojnych."
+    },
+    {
+      "id": 2,
+      "term": "Akki Rasetsu",
+      "pl": "Czteroznakowy idiom określający niezwykle przerażającą\ni bezlitosną istotę, taką jak demon lub potwór.\n\nSkłada się z dwóch słów: \"Akki\" (złe demony lub duchy\nsiejące spustoszenie) oraz \"Rasetsu\" (dzikie demony,\nktóre według podań pożerają ludzi).\n\nCzęsto używa się go w przenośni wobec kogoś o nadludzkiej\nsile lub umiejętnościach, jakby opętanego przez demona."
+    },
+    {
+      "id": 3,
+      "term": "Ijofu",
+      "pl": "Postawny, godny zaufania mężczyzna."
+    },
+    {
+      "id": 4,
+      "term": "Izumo",
+      "pl": "Nazwa prowincji.\nTaką samą prowincją jest Mimasaka, gdzie urodził się Kiryu.\n\nPodobnie jak Mimasakę nazywa się czasem „Sakushu”,\ntak Izumo bywa nazywane „Unshu”."
+    },
+    {
+      "id": 5,
+      "term": "Enkiridera",
+      "pl": "Dosłownie „świątynia zrywania więzi”. Buddyjskie świątynie\nsłużące jako schronienie dla kobiet szukających rozwodu.\n\nPonieważ kobiety nie mają prawa same wnieść o rozwód,\nświątynia daje im prawną furtkę pozwalającą uciec\nod nieszczęśliwego lub pełnego przemocy małżeństwa."
+    },
+    {
+      "id": 6,
+      "term": "Oihagi",
+      "pl": "Przestępcy napadający na podróżnych z zasadzki\ni ograbiający ich z ubrań oraz całego dobytku."
+    },
+    {
+      "id": 7,
+      "term": "Omi",
+      "pl": "Nazwa prowincji.\nTaką samą prowincją jest Mimasaka, gdzie urodził się Kiryu.\n\nPodobnie jak Mimasakę nazywa się czasem „Sakushu”,\ntak Omi bywa nazywane „Goshu”."
+    },
+    {
+      "id": 8,
+      "term": "Omon",
+      "pl": "Wielka brama przy wejściu do Gion. Stanowi jedyną drogę\ndo dzielnicy i z powrotem.\n\nStojący przy niej strażnicy nie wpuszczają osób bez\npieniędzy ani tych, którzy mogliby sprawiać kłopoty,\ntakich jak roninowie.\n\nDodatkowo pilnują, by żadna yujo nie uciekła z dzielnicy."
+    },
+    {
+      "id": 9,
+      "term": "Okappiki",
+      "pl": "Niskiej rangi pomocnicy urzędu magistrackiego,\nniezwiązani bezpośrednio z siogunatem Tokugawów.\n\nOdpowiadają za utrzymywanie porządku publicznego w miastach.\n\nSłużą jako asystenci doshinów, pomagając w prowadzeniu\nśledztw oraz chwytaniu przestępców."
+    },
+    {
+      "id": 10,
+      "term": "Okami",
+      "pl": "Zarządczyni domu rozrywki ageya.\n\nPodczas gdy właścicielem ageya jest roshu, to okami\nodpowiada za codzienne prowadzenie lokalu,\nw tym za opiekę nad zatrudnionymi tam yujo."
+    },
+    {
+      "id": 11,
+      "term": "Oni",
+      "pl": "Przerażające yokai przedstawiane zwykle jako humanoidalne\nistoty z rogami i kłami. Słyną z ogromnej siły,\na ich ulubioną bronią są maczugi *kanabo*.\n\nW folklorze *oni* często występują jako okrutni złoczyńcy\nlub strażnicy zaświatów, choć czasem ukazuje się je też\njako opiekunów lub siły odpędzające nieszczęście."
+    },
+    {
+      "id": 12,
+      "term": "Onigami",
+      "pl": "Dziki duch, nadprzyrodzona istota lub bóstwo.\n\nCzasem określenie to stosuje się w przenośni wobec osoby\no nadludzkiej sile lub niezwykłych umiejętnościach."
+    },
+    {
+      "id": 13,
+      "term": "Ofure",
+      "pl": "Rozporządzenie lub obwieszczenie wydane przez urząd\npaństwowy."
+    },
+    {
+      "id": 14,
+      "term": "Oyabun",
+      "pl": "Przywódca lub szef, zwłaszcza głowa grupy yakuza\nlub innej zorganizowanej szajki przestępczej.\nSłowo to oznacza dosłownie „osobę w roli rodzica”,\nco oddaje rodzinną hierarchię i wzajemną lojalność\nmiędzy szefem a podwładnymi.\n\nPodwładnych oyabuna nazywa się „kobun” (dziećmi).\nStarsi rangą to „anikibun” (starsi bracia), a młodsi\nto „ototobun” (młodsi bracia) lub „kyodaibun” (rodzeństwo)."
+    },
+    {
+      "id": 15,
+      "term": "Onmyoji",
+      "pl": "Mistrz nauk yin i yang, wykorzystujący wiedzę z zakresu\nastronomii i kalendarza do jego układania, wróżbiarstwa\noraz geomancji."
+    },
+    {
+      "id": 16,
+      "term": "Onryo",
+      "pl": "Rodzaj ducha. Dosłownie oznacza „mściwą zjawę”.\nTo duchy ludzi, którzy zmarli w tak silnych emocjach\n(zazdrości, wściekłości, rozpaczy, nienawiści), że ich\ndusza nie zdołała odejść na tamten świat.\n\nZwykle są to ofiary zdrady, morderstwa lub samobójstwa,\nnoszące ślady ran zdradzających sposób ich śmierci.\n\nW przeciwieństwie do spokojnych duchów, onryo potrafią\nszkodzić żywym, zabijać wrogów, a nawet zsyłać klęski\nżywiołowe."
+    },
+    {
+      "id": 17,
+      "term": "Kakemawari",
+      "pl": "Kakemawari to mężczyzna zatrudniany przez lokal głównie\nw roli ochroniarza (yojimbo). Zajmują się przede wszystkim\nuspokajaniem awanturujących się klientów oraz ściąganiem\nniezapłaconych rachunków. Bywają też wzywani do innych\nspraw.\n\nW przypadku Kiryu to wolny strzelec, którego lokale często\nwynajmują do zleceń zbyt trudnych dla własnych kakemawari."
+    },
+    {
+      "id": 18,
+      "term": "Kakoi",
+      "pl": "Kakoi to jedna z rang kurtyzan yujo. Stoją o szczebel wyżej\nniż Shinzo i o szczebel niżej niż Tenjin.\n\nW większości ageya dziewczęta uznaje się za pełnoprawne yujo\ndopiero po osiągnięciu tej rangi, a niektóre kakoi mają\nwielu stałych klientów."
+    },
+    {
+      "id": 19,
+      "term": "Kaji",
+      "pl": "Wyrób broni oraz innych narzędzi poprzez kucie metalu."
+    },
+    {
+      "id": 20,
+      "term": "Kanabo",
+      "pl": "Wielka drewniana lub metalowa maczuga bojowa nabijana\nżelaznymi kolcami. Jest niezwykle skuteczna przeciwko\nopancerzonym przeciwnikom. Ze względu na wielki ciężar\nwymaga od wojownika ogromnej siły i wprawy.\n\nW japońskiej mitologii i folklorze kanabo jest ulubioną\nbronią oni – przypominających ogry yokai o nadludzkiej sile."
+    },
+    {
+      "id": 21,
+      "term": "Kabuki",
+      "pl": "Przyciąganie uwagi innych poprzez krzykliwy, ekstrawagancki\nubiór lub niezwykłe zachowanie."
+    },
+    {
+      "id": 22,
+      "term": "Kabukimono",
+      "pl": "Dosłownie „dziwacy” lub „ekscentrycy”.\nOkreślenie zwolenników buntowniczego nurtu społecznego,\nktóry narodził się pod koniec okresu Sengoku.\n\nW proteście przeciwko sztywnemu porządkowi nowego siogunatu\nTokugawów noszą jaskrawe stroje, obnoszą się z długimi\nmieczami i dopuszczają się burd w miejscach publicznych.\n\nDo kabukimono należą głównie niscy rangą bushi, roninowie\noraz zwykli ludzie na służbie rodów wojowników."
+    },
+    {
+      "id": 23,
+      "term": "Kamaitachi",
+      "pl": "Złośliwy rodzaj yokai kojarzony z wirami powietrznymi,\nczęsto przedstawiany jako łasica o pazurach niczym sierpy\npędząca w trąbie powietrznej. Nazwa oznacza dosłownie\n„sierpową łasicę”, zadającą nagłe, ostre rany bez bólu\ni krwi.\n\nZależnie od regionu podania się różnią, ale kamaitachi są\npodobno zbyt szybkie, by je dostrzec, więc często zrzuca się\nna nie winę za nagłe upadki lub niewyjaśnione skaleczenia."
+    },
+    {
+      "id": 24,
+      "term": "Kamuro",
+      "pl": "Młoda yujo praktykująca u starszej, wyższej rangą kurtyzany,\naby nauczyć się zawodu.\n\nTo najniższa ranga yujo – są to młode dziewczęta, które\ndopiero co zostały sprzedane do ageya.\nSłużą głównie pod okiem tayu lub tenjin, pomagając im\nw codziennej toalecie i załatwiając drobne sprawunki."
+    },
+    {
+      "id": 25,
+      "term": "Karakuri",
+      "pl": "Mechaniczne urządzenia i konstrukcje budowane za pomocą\ntradycyjnych technik inżynieryjnych."
+    },
+    {
+      "id": 26,
+      "term": "Kawaraban",
+      "pl": "Gazety drukowane z glinianych tablic, zawierające\nilustrowane relacje z wydarzeń w mieście.\nSprzedawane są przez ulicznych handlarzy."
+    },
+    {
+      "id": 27,
+      "term": "Kisho",
+      "pl": "Przysięga składana bogom i Buddzie jako zapewnienie,\nże dana obietnica nigdy nie zostanie złamana.\n\nNajczęściej służy jako swoisty „miłosny kontrakt” między\nkobietą a mężczyzną."
+    },
+    {
+      "id": 28,
+      "term": "Kiseru",
+      "pl": "Tradycyjna fajka używana do palenia tytoniu."
+    },
+    {
+      "id": 29,
+      "term": "Kyoto Shoshidai",
+      "pl": "Wysoki rangą namiestnik siogunatu (Bakufu) w Kioto.\n\nDrugi po samym Siogunie, odpowiada za bezpieczeństwo\nmiasta, relacje z dworem cesarskim i arystokracją,\nkontrolę urzędów, rozstrzyganie sporów sądowych oraz\nnadzór nad zachodnimi daimyo."
+    },
+    {
+      "id": 30,
+      "term": "Gizoku",
+      "pl": "Osoba, która kierując się poczuciem sprawiedliwości\ni współczuciem, dopuszcza się kradzieży i przemocy,\naby pomóc potrzebującym i uciśnionym.\n\nDo tej kategorii zaliczają się złodzieje okradający\nbogatych, by rozdawać biednym."
+    },
+    {
+      "id": 31,
+      "term": "Gyozui",
+      "pl": "Kąpiel w balii wypełnionej gorącą lub zimną wodą."
+    },
+    {
+      "id": 32,
+      "term": "Kusarigama",
+      "pl": "Tradycyjna japońska broń. Dosłownie oznacza „sierp na\nłańcuchu”.\n\nSkłada się z trzech części:\nkamy (zakrzywionego ostrza na drewnianym lub metalowym\ntrzonku),\nkusari (metalowego łańcucha przymocowanego u podstawy\nrękojeści)\noraz fundo (ciężkiej żelaznej kuli na drugim końcu łańcucha,\nsłużącej do uderzania i oplątywania przeciwnika).\n\nOpanowanie tej niezwykłej broni wymaga ogromnego kunsztu."
+    },
+    {
+      "id": 33,
+      "term": "Kunoichi",
+      "pl": "Kobieta shinobi, biegła w sztuce ninjutsu.\nCzęsto przebiera się za służące lub pokojówki,\naby dostać się do miejsc niedostępnych dla mężczyzn shinobi.\n\nIch głównym zadaniem jest zbieranie informacji oraz\npodsłuchiwanie tajnych rozmów."
+    },
+    {
+      "id": 34,
+      "term": "Keikoba",
+      "pl": "Sala prób, w której ćwiczy się zwykle tradycyjne sztuki\nsceniczne, takie jak teatr czy taniec."
+    },
+    {
+      "id": 35,
+      "term": "Genpuku",
+      "pl": "Uroczysta ceremonia wejścia w dorosłość dla młodych\nmężczyzn.\nUdział w tym obrzędzie oznacza przejście chłopca w wiek\nmęski.\n\nChłopcy przechodzą genpuku zazwyczaj między 12. a 16. rokiem\nżycia."
+    },
+    {
+      "id": 36,
+      "term": "Kozuke",
+      "pl": "Prowincja położona na północ od Edo.\nZnajduje się tam miasto Kiryu, słynny ośrodek produkcji\ntkaniny zwanej „Kiryu-ori”, niezwykle modnej w Kioto."
+    },
+    {
+      "id": 37,
+      "term": "Koro",
+      "pl": "Naczynie służące do spalania kadzideł.\nWyrabia się je z metalu, gliny, jadeitu, laki lub innych\nmateriałów."
+    },
+    {
+      "id": 38,
+      "term": "Komuso",
+      "pl": "Mnich sekty Fuke, odłamu buddyzmu zen.\nW przeciwieństwie do zwykłych mnichów nie golą głów,\nlecz noszą wielkie plecione kapelusze zasłaniające twarz.\n\nW ramach duchowego treningu wędrują po kraju, grając na\ntradycyjnym bambusowym flecie zwanym shakuhachi."
+    },
+    {
+      "id": 39,
+      "term": "Gotobi",
+      "pl": "5., 10., 15., 20., 25. oraz 30. dzień każdego miesiąca.\n\nTo dni rozliczeń rozmaitych transakcji handlowych,\nprzyciągające do miasta tłumy kupców i interesantów."
+    },
+    {
+      "id": 40,
+      "term": "Gonbei",
+      "pl": "Klasyczne męskie imię.\nPonieważ było powszechne na wsi, często używa się go\nwobec kogoś jako określenia „wieśniak” lub „prostak”.\n\nUwaga:\nWchodzi też w skład zwrotu 名無しの権兵衛 (Nanashi no gonbei),\noznaczającego bezimienną osobę o nieznanym nazwisku."
+    },
+    {
+      "id": 41,
+      "term": "Sakushu",
+      "pl": "Alternatywna nazwa prowincji Mimasaka."
+    },
+    {
+      "id": 42,
+      "term": "Samurai",
+      "pl": "Elitarna, dziedziczna grupa stanu wojowników służąca pod\nrozkazami daimyo lub samego Sioguna.\nUżywane też nieformalnie jako pełen szacunku zwrot do bushi."
+    },
+    {
+      "id": 43,
+      "term": "Shinan",
+      "pl": "Nauczanie techniki i etykiety w sztukach walki,\ntakich jak szermierka."
+    },
+    {
+      "id": 44,
+      "term": "Shinigami",
+      "pl": "Bóstwo lub duch śmierci.\nWyobrażenia są bardzo różne, ale shinigami zwykle kojarzą\nsię\nz nieszczęściem i prowadzą lub kuszą ludzi ku śmierci.\nUjrzenie shinigami to jej zwiastun – oznacza, że człowiek\njuż umarł lub pisany jest mu rychły koniec.\n\nUważa się też, że pośredniczą między światem duchów\na światem żywych."
+    },
+    {
+      "id": 45,
+      "term": "Shinobi",
+      "pl": "Szpieg lub wywiadowca wynajmowany przez panów feudalnych\ndo tajnych operacji.\nShinobi są mistrzami ninjutsu – tradycyjnej japońskiej\nsztuki\nskradania się, szpiegostwa i walki niekonwencjonalnej.\n\nNajważniejszym celem shinobi jest wykonanie misji tak,\nby nikt go nie zauważył."
+    },
+    {
+      "id": 46,
+      "term": "Shihan",
+      "pl": "Główny mistrz i nauczyciel w dziedzinach takich jak\nsztuki walki czy nauki tradycyjne."
+    },
+    {
+      "id": 47,
+      "term": "Shihandai",
+      "pl": "Starszy instruktor stojący w hierarchii szkoły tuż pod\ngłównym mistrzem."
+    },
+    {
+      "id": 48,
+      "term": "Shaku",
+      "pl": "Podstawowa jednostka długości w tradycyjnym japońskim\nsystemie miar.\n1 shaku odpowiada 30,3 cm."
+    },
+    {
+      "id": 49,
+      "term": "Shamisen",
+      "pl": "Trzystrunowa lutnia o długiej, cienkiej szyjce\ni prostokątnym\npudle rezonansowym obciągniętym zwierzęcą skórą.\nDo szarpania strun używa się specjalnego piórka zwanego\nbachi."
+    },
+    {
+      "id": 50,
+      "term": "Shugenja",
+      "pl": "Wyznawca dawnych wierzeń Shugendo - synkretycznej religii\nludowej łączącej shintoizm, buddyzm i taoizm.\n\nShugenja wierzą, że przez ascezę i przetrwanie w surowej\ngórskiej dziczy mogą zdobyć boskie moce natury.\n\nChoć ćwiczą w górach, nie spędzają tam całego roku - zwykle\nmieszkają w miasteczkach i wsiach, odprawiając egzorcyzmy,\nwróżąc, pełniąc rolę mediów i uzdrawiając chorych."
+    },
+    {
+      "id": 51,
+      "term": "Shusho",
+      "pl": "Określenie godnego pochwały, szlachetnego lub cnotliwego\nzachowania albo czynu."
+    },
+    {
+      "id": 52,
+      "term": "Shunga",
+      "pl": "Odmiana drzeworytów ukiyo-e przedstawiających sceny\nerotyczne.\nTen rodzaj sztuki cieszy się ogromną popularnością."
+    },
+    {
+      "id": 53,
+      "term": "Shoji",
+      "pl": "Lekkie przesuwne drzwi z półprzezroczystego papieru\nrozciągniętego na drewnianej kratownicy.\nStosuje się je zarówno jako drzwi zewnętrzne, jak i ścianki\ndziałowe."
+    },
+    {
+      "id": 54,
+      "term": "Shomon",
+      "pl": "Dokument służący jako dowód określonego faktu.\nW szczególności odnosi się do pisemnego skryptu dłużnego\nlub umowy pożyczki."
+    },
+    {
+      "id": 55,
+      "term": "Shirohebi",
+      "pl": "Dosłownie \"biały wąż\".\nW japońskiej kulturze białe węże czczone są jako posłańcy\nBenzaiten, jednej z Siedmiorga Bogów Szczęścia.\nUznaje się je za pomyślny symbol fortuny i dobrobytu.\n\nZwłaszcza właściciele lokali wierzą, że trzymanie lub\nwystawienie shirohebi w sklepie przyniesie im powodzenie."
+    },
+    {
+      "id": 56,
+      "term": "Shinju",
+      "pl": "Dosłownie \"jedność serc\".\nRytualne podwójne samobójstwo popełniane przez kochanków.\nDochodzi do niego, gdy dwoje ludzi wierzy, że nie mogą być\nrazem z powodu nakazów społecznych lub nacisków rodziny.\n\nSzczególnie w dzielnicach rozrywki shinju uchodzi za\nnajwyższy \"dowód miłości\" między yujo a jej ukochanym\nklientem."
+    },
+    {
+      "id": 57,
+      "term": "Shinzo",
+      "pl": "Jedna z rang kurtyzan yujo.\nStoją o szczebel wyżej niż Kamuro i o szczebel niżej niż\nKakoi.\n\nShinzo nie są jeszcze uznawane za pełnoprawne yujo -\npomagają\nwyższym rangą kurtyzanom, wykonując rozmaite zadania."
+    },
+    {
+      "id": 58,
+      "term": "Jujutsu",
+      "pl": "Dosłownie \"łagodna sztuka\".\nDawna japońska sztuka walki używana głównie przez\nwojowników.\nJej techniki opracowano z myślą o sytuacjach, gdy wojownik\ntraci broń i musi walczyć wręcz.\n\nMimo nazwy \"łagodna sztuka\", wiele z jej chwytów i technik\njest śmiertelnie groźnych."
+    },
+    {
+      "id": 59,
+      "term": "Suijin",
+      "pl": "Ogólne określenie bóstw wody w japońskiej mitologii.\nWierzy się, że te boskie duchy zamieszkują rzeki, jeziora,\nstudnie oraz morze.\n\nKapliczki Suijin często stoją nad wodą - składa się tam\nofiary i modli o czystą wodę, ochronę przed powodzią\noraz bezpieczną przeprawę."
+    },
+    {
+      "id": 60,
+      "term": "Seppuku",
+      "pl": "Rytualne samobójstwo przez rozcięcie brzucha, praktykowane\ngłównie przez samurajów.\nUznawane jest za honorową śmierć, zwłaszcza w obliczu\nklęski,\nhańby lub utraty pana.\n\nStanowi najwyższy wyraz lojalności samuraja wobec swego\nwładcy."
+    },
+    {
+      "id": 61,
+      "term": "Sengoku",
+      "pl": "Epoka nieustannych wojen i zdrad między regionalnymi daimyo.\n\nPod koniec tego okresu Japonię stopniowo zjednoczyli Oda\nNobunaga i jego następca Toyotomi Hideyoshi. Tuż przed\nśmiercią\nw 1598 r. Hideyoshi powołał Radę Pięciu Starszych, by\nrządziła\nw imieniu jego młodego syna Hideyoriego.\n\nPo śmierci Hideyoshiego najpotężniejszy ze starszych,\nTokugawa\nIeyasu, pokonał klan Toyotomi pod Sekigaharą, jednocząc\nkraj."
+    },
+    {
+      "id": 62,
+      "term": "Senryu",
+      "pl": "Japońska forma poetycka podobna do haiku.\nPodczas gdy haiku skupia się na naturze i porach roku,\nsenryu\nopisuje ludzką naturę, obyczaje i sceny z codziennego życia."
+    },
+    {
+      "id": 63,
+      "term": "Zegen",
+      "pl": "Potoczne określenie handlarza zajmującego się sprzedażą\nkobiet do domów rozrywki ageya.\n\nZarabiają na życie, kupując młode dziewczęta od ubogich\nwiejskich rodzin i odsprzedając je drogo do ageya w takich\ndzielnicach yukaku jak Gion."
+    },
+    {
+      "id": 64,
+      "term": "Sojutsu",
+      "pl": "Dosłownie \"sztuka włóczni\".\nTradycyjna sztuka walki japońską włócznią zwaną yari.\n\nOd mistrzów sojutsu wymaga się płynnych, nieprzerwanych\npchnięć, uderzeń i podcięć włócznią."
+    },
+    {
+      "id": 65,
+      "term": "Sokomoto",
+      "pl": "Formalny zwrot używany w rozmowie do drugiej osoby.\nStosują go wyłącznie bushi i samurajowie."
+    },
+    {
+      "id": 66,
+      "term": "Taijutsu",
+      "pl": "Dosłownie \"sztuka ciała\".\nZbiorcze określenie wszystkich technik i stylów walki wręcz.\nOprócz ciosów, rzutów i dźwigni obejmuje też trening ruchu:\numiejętność padania, przewrotów i utrzymywania równowagi.\n\nMistrzowie taijutsu to elitarni wojownicy, którzy potrafią\nstawić czoła nawet uzbrojonym przeciwnikom."
+    },
+    {
+      "id": 67,
+      "term": "Takemitsu",
+      "pl": "Atrapa miecza z bambusowym rdzeniem.\nSłuży do ćwiczenia szermierki."
+    },
+    {
+      "id": 68,
+      "term": "Tachimawari",
+      "pl": "Rozbudowana scena walki odgrywana w przedstawieniach\nteatralnych, takich jak kabuki.\n\nZwykle polega na tym, że główny aktor odpiera ataki\nwielu przeciwników naraz."
+    },
+    {
+      "id": 69,
+      "term": "Tanuki",
+      "pl": "Tanuki – gatunek dzikiego jenota występujący w Japonii.\n\nTanuki często pojawia się w japońskich baśniach ludowych\njako 化物 (bakemono) – rodzaj yokai słynący ze zdolności\nzmieniania postaci i płatania figli."
+    },
+    {
+      "id": 70,
+      "term": "Tayu",
+      "pl": "Najwyższa ranga kurtyzany yujo.\n\nTen tytuł mogą zdobyć wyłącznie kobiety uznawane za\nwyjątkowo piękne, wykształcone i szlachetne."
+    },
+    {
+      "id": 71,
+      "term": "Daikan",
+      "pl": "Urzędnik wyznaczony do administrowania danym terenem\nw imieniu siogunatu Bakufu.\n\nDo jego obowiązków należy pobór podatków, zarządzanie\nfunduszami oraz sprawy sądowe."
+    },
+    {
+      "id": 72,
+      "term": "Daikoku",
+      "pl": "Daikoku – skrót od „Daikokuten” – jednego z Siedmiorga Bogów\nSzczęścia.\n\nZwykle przedstawia się go w czarnym nakryciu głowy i\nz magicznym młotkiem zwanym „Uchide no Kozuchi”."
+    },
+    {
+      "id": 73,
+      "term": "Daimyo",
+      "pl": "Potężny pan feudalny władający terytorium nadanym mu\nprzez Sioguna, zwanym \"domeną\".\n\nKażdy daimyo jest suwerenem na swoich ziemiach i sprawuje\ntam niemal absolutną władzę – odpowiada za podatki, monetę,\nsprawy religijne, sądownictwo i własną prywatną armię.\n\nMimo tej potęgi pozostają wasalami Sioguna i muszą okazywać\nlojalność Bakufu poprzez roboty publiczne oraz wsparcie\nwojskowe i finansowe."
+    },
+    {
+      "id": 74,
+      "term": "Daimyojin",
+      "pl": "Daimyojin – bardziej podniosła forma określenia 明神 (myojin),\nbędącego honorowym tytułem bóstw."
+    },
+    {
+      "id": 75,
+      "term": "Danbira",
+      "pl": "Prosty miecz o szerokim ostrzu."
+    },
+    {
+      "id": 76,
+      "term": "Chonin",
+      "pl": "Dosłownie \"ludzie miasta\".\nWarstwa miejskich kupców i rzemieślników, która wykształciła\nsię pod koniec okresu Sengoku.\n\nChoć stoją w hierarchii społecznej niżej niż bushi,\nchonin zazwyczaj wiodą znacznie dostatniejsze życie."
+    },
+    {
+      "id": 77,
+      "term": "Chinpi",
+      "pl": "Suszona skórka dojrzałej mandarynki.\nStosowana jako lek na kaszel, katar, gorączkę i bóle\nżołądka."
+    },
+    {
+      "id": 78,
+      "term": "Tsuke",
+      "pl": "Zwyczaj brania usług na rachunek (\"na kreskę\") w lokalach\ntakich jak ageya, z odroczoną płatnością.\nOkreślenie to oznacza również sam rachunek."
+    },
+    {
+      "id": 79,
+      "term": "Tsujigiri",
+      "pl": "Czyn polegający na tym, że wojownik ścina przypadkowego\nprzechodnia na ulicy, by wypróbować ostrość swojego miecza.\nOkreśla się tak również samego sprawcę takiego mordu."
+    },
+    {
+      "id": 80,
+      "term": "Teppodama",
+      "pl": "Dosłownie „kula muszkietowa”.\nNiski rangą członek szajki wysyłany na samobójczą lub\nbezmyślną misję zamachu.\n\nTeppodama to zazwyczaj młodzi członkowie gangu, pragnący\nza wszelką cenę dowieść swojej lojalności przemocą."
+    },
+    {
+      "id": 81,
+      "term": "Terakoya",
+      "pl": "Szkoła, w której dzieci uczą się czytania, pisania\noraz rachunków.\n\nNauczycielami są w nich zazwyczaj wojownicy i lekarze."
+    },
+    {
+      "id": 82,
+      "term": "Terentekuda",
+      "pl": "Czteroznakowy idiom oznaczający „wyjątkową biegłość”.\nW szczególności odnosi się do sztuki manipulacji\ni zwodzenia.\n\nCzęsto opisuje się tak sztuczki stosowane przez yujo,\nby owinąć sobie klientów wokół palca."
+    },
+    {
+      "id": 83,
+      "term": "Tengu",
+      "pl": "Górskie yokai przedstawiane często jako hybryda człowieka\ni ptaka. Uchodzą za panów i strażników świętych gór oraz\nlasów, dlatego są ściśle związane z *Shugendo* – dawną\ntradycją górskiej ascezy.\n\nTengu to symbol dyscypliny i potęgi, a wiele szkół sztuk\nwalki utrzymuje, że swoje techniki przejęło właśnie od nich."
+    },
+    {
+      "id": 84,
+      "term": "Tenjin",
+      "pl": "Jedna z rang kurtyzan yujo.\nStoją o szczebel wyżej niż Kakoi i tuż poniżej Tayu.\nJeśli w ageya nie ma żadnej Tayu, Tenjin jest najwyższą\nrangą.\n\nKażdej Tenjin na co dzień towarzyszą dwie uczennice Kamuro,\nktóre uczą się od niej sztuki bycia kurtyzaną."
+    },
+    {
+      "id": 85,
+      "term": "Tenchishinmei",
+      "pl": "Czteroznakowy idiom oznaczający „bogów nieba i ziemi”.\nUżywa się go w przysięgach i zwrotach wyrażających\ngłęboką cześć oraz niezłomne zobowiązanie."
+    },
+    {
+      "id": 86,
+      "term": "Decchi",
+      "pl": "Chłopiec pracujący jako pomocnik u rzemieślnika, kupca\nlub innego majstra.\n\nZajmuje się głównie pracami pomocniczymi i posyłkami."
+    },
+    {
+      "id": 87,
+      "term": "Toshu",
+      "pl": "Obecny głowa lub mistrz rodu, domostwa, dojo bądź linii\nszkoły.\n\nW japońskiej kulturze to oficjalny tytuł wiążący się\nz wielką\nodpowiedzialnością za reputację, majątek i tradycje rodu."
+    },
+    {
+      "id": 88,
+      "term": "Tozamadaimyo",
+      "pl": "Zachodni daimyo, którzy zostali dziedzicznymi wasalami\nklanu Tokugawa dopiero po bitwie pod Sekigaharą w 1600 roku."
+    },
+    {
+      "id": 89,
+      "term": "Tokkuri",
+      "pl": "Tradycyjna ceramiczna lub porcelanowa karafka służąca\ndo podawania sake."
+    },
+    {
+      "id": 90,
+      "term": "Doshin",
+      "pl": "Jeden z niższych rangą urzędników siogunatu Bakufu.\n\nZatrudniani przez magistrat i namiestnika Kioto, odpowiadają\nza patrolowanie przydzielonego im miasta."
+    },
+    {
+      "id": 91,
+      "term": "Dosojin",
+      "pl": "Bóstwa opiekuńcze shinto strzegące podróżnych i pielgrzymów\nprzed nieszczęściem. Nazwa oznacza dosłownie „bóstwo\nprzodków\ndrogi”.\n\nNajczęściej przedstawiane jako kamienne posążki ustawiane\nprzy traktach, na rozstajach dróg oraz górskich przełęczach."
+    },
+    {
+      "id": 92,
+      "term": "Nagato",
+      "pl": "Nazwa prowincji. Taką samą prowincją jest Mimasaka, gdzie\nurodził się Kiryu.\n\nPodobnie jak Mimasakę, Nagato bywa nazywane „Choshu”."
+    },
+    {
+      "id": 93,
+      "term": "Nanbanjin",
+      "pl": "Potoczne określenie cudzoziemców (głównie Portugalczyków),\nktórzy zaczęli przybywać do Japonii około 60 lat temu."
+    },
+    {
+      "id": 94,
+      "term": "Nioibukuro",
+      "pl": "Mała sakiewka wypełniona wonnościami.\nNosi się ją przy sobie lub wiesza w pokoju, zwłaszcza latem."
+    },
+    {
+      "id": 95,
+      "term": "Nitoryu",
+      "pl": "Potoczna nazwa wyjątkowego, dwumieczowego stylu szermierki\nKiryu (Musashiego)."
+    },
+    {
+      "id": 96,
+      "term": "Nue",
+      "pl": "Legendarny yokai budzący strach jako zwiastun chorób\ni nieszczęść.\n\nW przekazach przedstawiany jest jako chimera z głową małpy,\ntułowiem jenota *tanuki*, łapami tygrysa i ogonem węża."
+    },
+    {
+      "id": 97,
+      "term": "Nukenin",
+      "pl": "Shinobi, który porzucił swój klan."
+    },
+    {
+      "id": 98,
+      "term": "Netsuke",
+      "pl": "Rzeźbiona figurka lub drobny przedmiot na końcu sznurka.\nDrugi koniec mocuje się do przedmiotów takich jak inro czy\nkapciuchy na tytoń, a netsuke zapobiega ich wysunięciu się\nz pasa kimona zwanego obi."
+    },
+    {
+      "id": 99,
+      "term": "Noh",
+      "pl": "Powstała pod koniec XIV wieku tradycyjna sztuka teatralna\nłącząca maski, śpiew, muzykę instrumentalną i dostojny\ntaniec\nw opowieściach dramatycznych i często nadprzyrodzonych."
+    },
+    {
+      "id": 100,
+      "term": "Nobushi",
+      "pl": "Dosłownie \"polny wojownik\".\nOkreślenie dezerterów, dobrze uzbrojonych chłopów i bandytów\nżyjących z miecza poza formalną strukturą wojskową.\nNobushi nie należą do stanu bushi i uchodzą za zwykłych\nprzestępców.\n\nPodczas gdy ronin to wojownik bez pana funkcjonujący wciąż\nw porządku społecznym, nobushi to wyjęci spod prawa rabusie\nukrywający się w dziczy i napadający na podróżnych."
+    },
+    {
+      "id": 101,
+      "term": "Noragi",
+      "pl": "Specjalne robocze kimono noszone podczas prac w polu,\ntakich jak uprawa roli."
+    },
+    {
+      "id": 102,
+      "term": "Nonbei",
+      "pl": "Określenie człowieka, który często zagląda do kieliszka.\n飲 (non) oznacza \"pić\", a 兵衛 (bee) to popularna końcówka\nw tradycyjnych japońskich imionach męskich."
+    },
+    {
+      "id": 103,
+      "term": "Hakama",
+      "pl": "Ozdobna podstawka pod karafkę tokkuri."
+    },
+    {
+      "id": 104,
+      "term": "Hatamoto",
+      "pl": "Ogólne określenie samurajów służących bezpośrednio klanowi\nTokugawa, którzy mają prawo do osobistej audiencji\nu Sioguna.\n\nIch żołd wypłacany w ryżu wynosi poniżej 10 000 koku,\ndlatego często nie żyją w wielkim dostatku."
+    },
+    {
+      "id": 105,
+      "term": "Hanashika",
+      "pl": "Artyści wykonujący komediową sztukę opowiadania zwaną\nrakugo.\n\nW rakugo jeden hanashika siedzi na scenie i snuje długą\nhistorię, wcielając się we wszystkie postacie wyłącznie za\npomocą głosu, mimiki, gestów i minimalnych rekwizytów."
+    },
+    {
+      "id": 106,
+      "term": "Hanadai",
+      "pl": "Dosłownie \"opłata za kwiat\".\nKwota płacona przez klienta w ageya za czas spędzony z yujo.\n\nTak samo yujo nazywają zarobek, który zostaje im na rękę po\npotrąceniu przez ageya kosztów wyżywienia, zakwaterowania,\nopłacenia służących, utrzymania lokalu i spłaty długu.\n\nZwykle tylko najwyższe rangą yujo mają własne pieniądze."
+    },
+    {
+      "id": 107,
+      "term": "Hannari",
+      "pl": "Określenie używane w okolicach Kioto na coś o eleganckim,\nolśniewającym i pełnym wdzięku wyglądzie."
+    },
+    {
+      "id": 108,
+      "term": "Bakuto",
+      "pl": "Określenie osoby utrzymującej się z hazardu."
+    },
+    {
+      "id": 109,
+      "term": "Bakufu",
+      "pl": "Japoński rząd wojskowy (siogunat) kierowany przez Sioguna.\n\nChoć Cesarz pozostał oficjalną głową państwa, to Siogun\nsprawował faktyczną władzę polityczną i militarną w kraju."
+    },
+    {
+      "id": 110,
+      "term": "Bareku",
+      "pl": "Podgatunek poezji *senryu* wyróżniający się frywolną\ni erotyczną treścią."
+    },
+    {
+      "id": 111,
+      "term": "Bansho",
+      "pl": "Kwatera wartownicza, w której strażnicy miejscy śpią\nmiędzy zmianami."
+    },
+    {
+      "id": 112,
+      "term": "Banto",
+      "pl": "Ogólna nazwa zarządcy lub właściciela przedsiębiorstwa.\n\nW przypadku *ageya*, *okami* zajmuje się opieką nad *yujo*,\nnatomiast *banto* odpowiada za księgowość i sprawy biurowe."
+    },
+    {
+      "id": 113,
+      "term": "Banya",
+      "pl": "Strażnica miejska dla *okappiki* i strażników porządku.\nSłuży też jako punkt zborny strażaków w razie pożaru."
+    },
+    {
+      "id": 114,
+      "term": "Hikyaku",
+      "pl": "Zawodowy kurier pokonujący pieszo wielkie odległości, by\ndostarczać listy, dokumenty, weksle i drobne paczki."
+    },
+    {
+      "id": 115,
+      "term": "Hikeshi",
+      "pl": "Potoczne określenie miejskiej straży pożarnej."
+    },
+    {
+      "id": 116,
+      "term": "Hidariuchiwa",
+      "pl": "Określenie osoby zamożnej, żyjącej w wygodzie i spokoju.\n\nDosłownie oznacza „wachlarz w lewej dłoni” – nawiązuje do\nkogoś tak bogatego, że może swobodnie wachlować się wolną\nręką."
+    },
+    {
+      "id": 117,
+      "term": "Fucho",
+      "pl": "Zapisane oznaczenie ceny i klasy towaru sprzedawanego\nw sklepie."
+    },
+    {
+      "id": 118,
+      "term": "Fundoshi",
+      "pl": "Tradycyjna japońska przepaska biodrowa noszona przez\nmężczyzn jako bielizna."
+    },
+    {
+      "id": 119,
+      "term": "Bugeisha",
+      "pl": "Człowiek całkowicie oddany zgłębianiu i ćwiczeniu sztuk\nwalki.\n\n*Bugeisha* mogą pochodzić z dowolnego stanu i ćwiczyć różne\ndyscypliny: szermierkę, walkę włócznią, łucznictwo czy walkę\nwręcz.\n\nCzęsto wyruszają na *musha shugyo* (pielgrzymki wojowników),\nby doskonalić mistrzostwo w wybranej sztuce."
+    },
+    {
+      "id": 120,
+      "term": "Bushi",
+      "pl": "Dosłownie „mąż wojenny”.\nOgólne określenie stanu wojowników w Japonii.\n\nObejmuje zarówno ludzi w oficjalnej hierarchii wojskowej\n(Sioguna, samurajów, *ashigaru* itd.), jak i osoby poza\nczynną służbą: roninów, weteranów oraz rody rycerskie\n*buke*."
+    },
+    {
+      "id": 121,
+      "term": "Heikinoheiza",
+      "pl": "Powiedzenie oznaczające całkowity spokój i niewzruszoność."
+    },
+    {
+      "id": 122,
+      "term": "Bokuto",
+      "pl": "Tępy drewniany miecz dowolnej wielkości, służący zwykle do\ntreningu. Choć najczęściej wyrabia się go z dębu, mianem\n*bokuto* określa się też miecze ćwiczebne z innych\nmateriałów."
+    },
+    {
+      "id": 123,
+      "term": "Botefuri",
+      "pl": "Uliczny sprzedawca handlujący towarami (zwykle rybami lub\nwarzywami) z cebrzyków zawieszonych na długim nosidle\nnoszonym na ramionach."
+    },
+    {
+      "id": 124,
+      "term": "Matsuri",
+      "pl": "Tradycyjne japońskie święta i festiwale głęboko zakorzenione\nw wierzeniach shinto.\n\nSłużą różnym celom: oddawaniu czci i zabawianiu bóstw,\nmodłom o dobrą pogodę albo dziękczynieniu za udane zbiory."
+    },
+    {
+      "id": 125,
+      "term": "Maneki-neko",
+      "pl": "Figurki kotów mające przynosić szczęście właścicielowi.\nCzęsto wystawia się je przy wejściach do sklepów."
+    },
+    {
+      "id": 126,
+      "term": "Mabu",
+      "pl": "Popularne określenie mężczyzny wdającego się w romans\nz *yujo*.\nTak samo nazywa się kochanka cudzej żony."
+    },
+    {
+      "id": 127,
+      "term": "Miagari",
+      "pl": "Sytuacja, gdy *yujo* opłaca rachunek klienta z własnej\nkieszeni.\nOznacza też wykupienie przez *yujo* dnia wolnego poprzez\nzapłacenie *ageya* sumy, którą zarobiłaby tego dnia."
+    },
+    {
+      "id": 128,
+      "term": "Miuke",
+      "pl": "Wykupienie yujo z domu rozrywki ageya w zamian za zapłatę.\n\nCena wolności zależy od wielu czynników: rangi yujo,\npierwotnej kwoty zapłaconej za nią przez ageya, jej\nmożliwości zarobkowych oraz wieku."
+    },
+    {
+      "id": 129,
+      "term": "Mikoshi",
+      "pl": "Święta, przenośna kapliczka shinto służąca jako lektyka do\nprzenoszenia bóstwa podczas świąt i procesji."
+    },
+    {
+      "id": 130,
+      "term": "Mizuchi",
+      "pl": "Dosłownie \"duch wody\".\nLegendarny wodny smok z japońskiego folkloru, służący jako\nduch opiekuńczy ludziom o wielkich ambicjach.\n\nChoć zwykle żyją w głębinach rzek, wierzy się, że po śmierci\nwznoszą się do nieba i zmieniają w niebiańskie smoki.\nW okresie Sengoku wiara ta była tak powszechna, że wielu\nambitnych wojowników gorliwie czciło Mizuchi."
+    },
+    {
+      "id": 131,
+      "term": "Misemono",
+      "pl": "Forma publicznej rozrywki spotykana w japońskich miastach.\nPokazy te odbywają się zwykle w prowizorycznych namiotach\ni trwają tylko przez krótki czas.\n\nPrzez swój jarmarczny charakter często sięgają po dziwaczne\natrakcje i cieszą się powodzeniem wśród wszystkich warstw."
+    },
+    {
+      "id": 132,
+      "term": "Mimasaka",
+      "pl": "Nazwa prowincji. Bywa nazywana „Sakushu”. Mimasaka to\nrodzinne strony Kiryu."
+    },
+    {
+      "id": 133,
+      "term": "Yagyu Shinkage-ryu",
+      "pl": "Powszechna nazwa słynnej szkoły szermierki założonej przez\nYagyu Sekishusaia. Styl wywodzi się ze szkoły Shinkage-ryu\nstworzonej przez Kamiizumiego Nobutsunę, którego jednym\nz najsłynniejszych uczniów był Sekishusai.\n\nOficjalnie szkoła wciąż zwie się Shinkage-ryu, ale\nSekishusai wprowadził w niej przełomowe techniki, w tym\nchwytanie ostrza gołymi rękami w walce z szermierzem."
+    },
+    {
+      "id": 134,
+      "term": "Yakuza",
+      "pl": "Określenie ludzi uznawanych za bezwartościowych dla\nspołeczeństwa. Wywodzi się od najgorszego układu w grze\nkarcianej Oicho-kabu (8-9-3, czyli ya-ku-za).\n\nSzczególnie odnosi się do zorganizowanych przestępców\ni zbirów."
+    },
+    {
+      "id": 135,
+      "term": "Yadoroku",
+      "pl": "Skrót od wyrażenia 宿のろくでなし (Yado no rokudenashi).\n\nUżywane głównie przez żony wobec mężów, którzy całymi dniami\nwylegują się w domu i nie przynoszą żadnych pieniędzy."
+    },
+    {
+      "id": 136,
+      "term": "Yabusame",
+      "pl": "Sztuka łucznictwa konnego polegająca na strzelaniu do celów\nw pełnym galopie.\nPoczątki yabusame sięgają VI wieku – pierwotnie był to\nrytuał ku czci bogów i modlitwa o pomyślność.\nZ czasem stało się szlachetną sztuką na równi z szermierką,\npielęgnowaną przez kilka odrębnych szkół."
+    },
+    {
+      "id": 137,
+      "term": "Yamato-e",
+      "pl": "Klasyczny japoński styl malarski ukazujący naturalne\nkrajobrazy oraz sceny z życia codziennego."
+    },
+    {
+      "id": 138,
+      "term": "Yukaku",
+      "pl": "Oficjalnie zatwierdzona przez władze dzielnica rozrywki."
+    },
+    {
+      "id": 139,
+      "term": "Yujo",
+      "pl": "Ogólne określenie kobiet pracujących w domach rozrywki\nageya.\n\nRangi w kolejności rosnącej to:\nKamuro, Shinzo, Kakoi, Tenjin oraz najwyższa – Tayu."
+    },
+    {
+      "id": 140,
+      "term": "Yokai",
+      "pl": "Dosłownie \"urzekająca tajemnica\".\nFormalne określenie każdej istoty lub zjawiska wymykającego\nsię rzeczywistości. Wiele legend o yokai wyrasta z animizmu\nshinto – wiary, że wszystko (drzewa, rzeki, skały) ma ducha.\n\nPrzykłady yokai to zmiennokształtne zwierzęta, humanoidalne\nistoty o nadprzyrodzonych cechach, ożywione przedmioty lub\nniewyjaśnione zjawiska."
+    },
+    {
+      "id": 141,
+      "term": "Yojimbo",
+      "pl": "Najemnik wynajmowany jako osobisty ochroniarz, do pilnowania\nlokalu lub strzeżenia posiadłości.\nRolę tę pełnią zwykle roninowie pracujący za stałą pensję\nlub jednorazową opłatę."
+    },
+    {
+      "id": 142,
+      "term": "Yomi",
+      "pl": "Kraina zaświatów, do której według wierzeń trafiają dusze\nzmarłych."
+    },
+    {
+      "id": 143,
+      "term": "Yorozuya",
+      "pl": "Sklep wielobranżowy sprzedający rozmaite artykuły\ncodziennego użytku."
+    },
+    {
+      "id": 144,
+      "term": "Rakugai",
+      "pl": "Najbardziej ruchliwa dzielnica handlowa w Kioto.\nOferuje szeroki wybór sklepów, miejsc rozrywki, jadłodajni\noraz gospód."
+    },
+    {
+      "id": 145,
+      "term": "Ryotei",
+      "pl": "Ekskluzywna restauracja serwująca klasyczną kuchnię\njapońską.\nZazwyczaj obsługuje zamknięte grono gości, przyjmując nowych\nklientów wyłącznie z polecenia."
+    },
+    {
+      "id": 146,
+      "term": "Roshu",
+      "pl": "Właściciel domu rozrywki ageya.\nChoć lokal należy do niego, codziennym prowadzeniem interesu\ni opieką nad yujo zajmuje się okami."
+    },
+    {
+      "id": 147,
+      "term": "Ronin",
+      "pl": "Samuraj, który nie służy już żadnemu daimyo ani Siogunowi.\nMożna nim zostać na różne sposoby: przez śmierć lub upadek\npana albo utratę jego łaski i wygnanie.\n\nPo bitwie pod Sekigaharą w 1600 roku sto tysięcy samurajów\nzostało roninami. Ponieważ znali tylko rzemiosło wojenne,\nw czasach pokoju uchodzą za niespokojną grupę skłonną do\nrozboju, najemnictwa lub wzniecania buntów."
+    },
+    {
+      "id": 148,
+      "term": "Wakashu",
+      "pl": "Ogólne określenie mężczyzn zatrudnianych do rozmaitych prac\nw domach rozrywki ageya.\n\nNależą do nich m.in.:\n„toko-mawashi” (ścielący posłania), „churo” (zajmujący się\nsprzątaniem i pracami porządkowymi wewnątrz i na zewnątrz)\noraz „monosho” (wykonujący prace biurowe)."
+    },
+    {
+      "id": 149,
+      "term": "Wakizashi",
+      "pl": "Rodzaj krótkiego miecza noszonego zazwyczaj w parze ze\nzwykłym tachi lub kataną."
+    },
+    {
+      "id": 150,
+      "term": "Washi",
+      "pl": "Papier wytwarzany tradycyjnymi metodami i z naturalnych\nsurowców. Służy do wszystkiego: od pisma i kaligrafii\npo drzeworyty ukiyo-e."
+    }
+  ]
+}

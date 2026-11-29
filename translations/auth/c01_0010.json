@@ -1,0 +1,185 @@
+{
+  "cutscene": "c01_0010",
+  "par_file": "USRDIR/bin/auth/c01_0010/c01_0010.par",
+  "cmn_par": "C01_0010_cmn.par",
+  "line_count": 22,
+  "word_count": 135,
+  "entries": [
+    {
+      "track_offset": 51704,
+      "index": 1,
+      "start_frame": 1935,
+      "end_frame": 1989,
+      "en": "Sensei! Musashi-sensei!",
+      "pl": "Sensei! Musashi-sensei!"
+    },
+    {
+      "track_offset": 51704,
+      "index": 2,
+      "start_frame": 2011,
+      "end_frame": 2083,
+      "en": "What style is that?",
+      "pl": "Jaki to styl?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 3,
+      "start_frame": 2117,
+      "end_frame": 2177,
+      "en": "It's just a sword dance.",
+      "pl": "To tylko taniec z mieczami."
+    },
+    {
+      "track_offset": 51704,
+      "index": 4,
+      "start_frame": 2187,
+      "end_frame": 2264,
+      "en": "I call it the \"Dual Sword Dance.\"",
+      "pl": "Nazywam to \"Tańcem Dwóch Mieczy\"."
+    },
+    {
+      "track_offset": 51704,
+      "index": 5,
+      "start_frame": 2278,
+      "end_frame": 2471,
+      "en": "But Sensei, can someone really fight with two swords?",
+      "pl": "Ale Sensei, czy ktoś naprawdę potrafi walczyć dwoma mieczami?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 6,
+      "start_frame": 2481,
+      "end_frame": 2583,
+      "en": "No. That was only a performance.",
+      "pl": "Nie. To był tylko pokaz."
+    },
+    {
+      "track_offset": 51704,
+      "index": 7,
+      "start_frame": 2603,
+      "end_frame": 2723,
+      "en": "There's no such thing as wielding two swords at once.",
+      "pl": "Nie da się walczyć dwoma mieczami naraz."
+    },
+    {
+      "track_offset": 51704,
+      "index": 8,
+      "start_frame": 2740,
+      "end_frame": 2831,
+      "en": "No ^ that isn't necessarily true.",
+      "pl": "Nie… to niekoniecznie prawda."
+    },
+    {
+      "track_offset": 51704,
+      "index": 9,
+      "start_frame": 2881,
+      "end_frame": 2932,
+      "en": "Who's that?",
+      "pl": "Kim jest ten człowiek?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 10,
+      "start_frame": 2933,
+      "end_frame": 2993,
+      "en": "I don't know...",
+      "pl": "Nie wiem…"
+    },
+    {
+      "track_offset": 51704,
+      "index": 11,
+      "start_frame": 3026,
+      "end_frame": 3132,
+      "en": "Most people have a \"dominant hand.\"",
+      "pl": "Większość ludzi ma rękę przewodnią."
+    },
+    {
+      "track_offset": 51704,
+      "index": 12,
+      "start_frame": 3148,
+      "end_frame": 3314,
+      "en": "But a rare few can use both hands with equal skill.",
+      "pl": "Ale niewielu potrafi posługiwać się obiema rękami z równą wprawą."
+    },
+    {
+      "track_offset": 51704,
+      "index": 13,
+      "start_frame": 3325,
+      "end_frame": 3484,
+      "en": "S-So, those people can fight using both swords at once?",
+      "pl": "Cz-czyli ci ludzie potrafią walczyć obiema rękami naraz?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 14,
+      "start_frame": 3486,
+      "end_frame": 3546,
+      "en": "That's right.",
+      "pl": "Dokładnie."
+    },
+    {
+      "track_offset": 51704,
+      "index": 15,
+      "start_frame": 3558,
+      "end_frame": 3632,
+      "en": "Don't you think so, Sensei?",
+      "pl": "Czyż nieprawda, Sensei?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 16,
+      "start_frame": 3654,
+      "end_frame": 3714,
+      "en": "...Who are you?",
+      "pl": "...Kim jesteś?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 17,
+      "start_frame": 3751,
+      "end_frame": 3893,
+      "en": "Ah, forgive me for barging in during class.",
+      "pl": "Ach, wybacz mi wtargnięcie na lekcję."
+    },
+    {
+      "track_offset": 51704,
+      "index": 18,
+      "start_frame": 3914,
+      "end_frame": 4094,
+      "en": "My name is Marume Nagayoshi,\nElder Swordmaster of the Tokugawa Clan.",
+      "pl": "Nazywam się Marume Nagayoshi,\nStarszy Mistrz Miecza Klanu Tokugawa."
+    },
+    {
+      "track_offset": 51704,
+      "index": 19,
+      "start_frame": 4129,
+      "end_frame": 4225,
+      "en": "Tokugawa... Swordmaster...?",
+      "pl": "Tokugawa… Mistrz Miecza…?"
+    },
+    {
+      "track_offset": 51704,
+      "index": 20,
+      "start_frame": 4256,
+      "end_frame": 4311,
+      "en": "Miyamoto Musashi-dono.",
+      "pl": "Miyamoto Musashi-dono."
+    },
+    {
+      "track_offset": 51704,
+      "index": 21,
+      "start_frame": 4326,
+      "end_frame": 4449,
+      "en": "There is an important matter I have come to discuss.",
+      "pl": "Przybyłem, by omówić sprawę o wielkim znaczeniu."
+    },
+    {
+      "track_offset": 51704,
+      "index": 22,
+      "start_frame": 4457,
+      "end_frame": 4593,
+      "en": "If possible, I would like to speak with you in private.",
+      "pl": "Jeśli to możliwe, chciałbym porozmawiać z panem na osobności."
+    }
+  ]
+}

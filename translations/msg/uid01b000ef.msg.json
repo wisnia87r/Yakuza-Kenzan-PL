@@ -1,0 +1,446 @@
+{
+  "file": "uid01b000ef.msg",
+  "speakers_hint": [
+    "Thug #1",
+    "Thug #2",
+    "Thug #3",
+    "Blacksmith",
+    "Thugs",
+    "Kiryu",
+    "Man",
+    "Kikyoya",
+    "Nobushi",
+    "0"
+  ],
+  "line_count": 61,
+  "word_count": 584,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, I got messed up real bad because of this damn sword I got\nfrom here. What the hell are ya gonna do about it, huh? Huh!?",
+      "pl": "Ej, niezły numer mi zrobiliście przez ten przeklęty miecz,\nktóry tu kupiłem!\nCo z tym zamierzacie zrobić, co?! No?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "My Aniki here was trainin', cutting through some bamboo\nwith this sword he bought here. Then, outta nowhere,\nthe damn thing just snapped clean in half!",
+      "pl": "Mój Aniki ćwiczył, rąbał bambus tą kataną,\nktórą tu nabył. I nagle, bez ostrzeżenia,\nmiecz po prostu pękł na pół!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yeah! It was brand new, just bought from this joint.\nWhat kinda piece-of-junk sword breaks after cuttin' two or\nthree bamboos!?",
+      "pl": "Tak! Miecz był nowy, dopiero co kupiony w tym sklepie.\nJakim to szmelc, że miecz pęka po\nprzecięciu dwóch, trzech bambusów?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Y-Yeah, damn right!\nAnd because of that, he got his hand all messed up!\nWhat're ya gonna do about it!?",
+      "pl": "T-Tak, do cholery!\nI przez to Aniki uszkodził sobie rękę!\nCo z tym zrobicie?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "For starters, I want some money.\n100両 oughta make things right.\nOh, and shut this damn shop down while' you're at it!",
+      "pl": "Na początek chcę pieniędzy.\n100 ryo powinno załatwić sprawę.\nA przy okazji, zamknijcie tę przeklętą knajpę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...!?\nYou bastards, don't tell me you're working for that merchant!?",
+      "pl": "...!?\nWy, łajdacy, nie mówcie mi, że pracujecie dla tego kupca?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Tch! Who cares!? Let's wreck the place fellas!",
+      "pl": "Tch! Kogo to obchodzi!? Rozróbcie tu zamieszanie,\nchłopaki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Yeah!",
+      "pl": "Jasne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "(Maybe I should help him out...?)",
+      "pl": "(Może powinienem mu pomóc...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "What a pathetic bunch.\nBlaming the sword for your own lack of skill.",
+      "pl": "Jaka żałosna banda.\nZwalają winę na miecz, a sami nie mają wprawy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Huh!?\nWhat did you just say? You...",
+      "pl": "Huh!?\nCo przed chwilą powiedziałeś? Ty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Guys like you shouldn't be allowed near swords.\nThis is your chance.\nThrow away your swords for good.",
+      "pl": "Ludzie pokroju was nie powinni mieć styczności z mieczami.\nTo wasza szansa. Pozbądźcie się ich raz na zawsze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Oh! Real funny!\nWanna put our lack of skill to the test then!?",
+      "pl": "Oho! Bardzo śmieszne!\nChcesz sprawdzić, jak kiepskie są nasze umiejętności?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Fine.\nYou can try, but I'll be taking your lives in exchange.",
+      "pl": "Dobrze.\nMożesz spróbować, ale oddam ci życie w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Oh, Aniki! I ain't takin' this crap!\nLet's waste him!",
+      "pl": "O, Aniki! Nie pozwolę na takie traktowanie!\nZlikwidujmy go!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Right! C'mon, let's do this!!",
+      "pl": "Jasne! No dalej, do roboty!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "(Maybe I should wait a bit longer...)",
+      "pl": "(Może powinienem jeszcze trochę poczekać...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Guess I'll help him after all...)",
+      "pl": "(Wygląda na to, że jednak mu pomogę...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "What a pathetic bunch.\nBlaming the sword for your own lack of skill.",
+      "pl": "Jaka żałosna banda.\nZwalacie winę na miecz, a sami nie potraficie się nim\nposługiwać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Huh!?\nWhat did you just say? You...",
+      "pl": "Huh!?\nCo przed chwilą powiedziałeś? Ty..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Guys like you shouldn't be allowed near swords.\nThis is your chance.\nThrow away your swords for good.",
+      "pl": "Osoby takie jak wy nie powinny mieć dostępu do mieczy.\nTo wasza szansa.\nPozbądźcie się ich raz na zawsze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Oh! Real funny!\nWanna put our lack of skill to the test then!?",
+      "pl": "Oho! Bardzo śmieszne!\nChcecie sprawdzić nasze umiejętności?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Fine.\nYou can try, but I'll be taking your lives in exchange.",
+      "pl": "Dobrze.\nMożecie spróbować, ale oddam wam życie w zamian."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Oh, Aniki! I ain't takin' this crap!\nLet's waste him!",
+      "pl": "O, Aniki! Nie będę tego tolerował!\nZlikwidujmy go!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Right!\nC'mon, let's do this!!",
+      "pl": "Jasne!\nNo to do dzieła!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "(Maybe I should wait a bit longer...)",
+      "pl": "(Może powinienem jeszcze trochę poczekać...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "D-Damn it... This isn't worth the trouble...",
+      "pl": "D-Cholera... To nie jest tego warte..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "That's not what the boss said...\nHe just wanted us to scare him for a bit...!",
+      "pl": "Ale szef tak powiedział...\nChciał tylko, żebyśmy go trochę postraszyli...!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "...! So he put you up to this after all.\nProbably hired you to drive me out, huh?",
+      "pl": "...! Więc to on was na to namówił.\nPrawdopodobnie wynajął was, żeby mnie wygnali, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Yeah, that's right.",
+      "pl": "Tak, zgadza się."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "...! You...",
+      "pl": "...! Ty..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Well, seems the cat's outta the bag now.\nI can't afford to hold back anymore.",
+      "pl": "Wygląda na to, że kotek wypuścił z worka.\nNie mogę już się powstrzymywać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "I didn't trust you lot to handle it properly, so I called in some\nproper experts.",
+      "pl": "Nie ufałem wam, że sobie z tym poradzicie, więc poprosiłem\no pomoc\nprawdziwych ekspertów."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "All right, just like we discussed earlier, if you would!",
+      "pl": "Dobrze, tak jak wcześniej ustaliliśmy, jeśli pozwolicie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Yeah, leave it to us.",
+      "pl": "Tak, zostawcie to nam."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "W-What a dirty trick...!",
+      "pl": "W-Jaki podły chwyt...!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Let me handle this.\nWe're in too deep now.",
+      "pl": "Pozwólcie, że się tym zajmę.\nJuż w to wpadliśmy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "No hard feelings... but let's do this!",
+      "pl": "Bez urazy... ale do dzieła!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Ugh, I regret nothing...",
+      "pl": "Ugh, niczego nie żałuję..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "A-Aaaah...",
+      "pl": "A-Aaaah..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Are we done now?",
+      "pl": "Czy to już wszystko?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Y-Yes!\nT-That's all!",
+      "pl": "T-Tak!\nTo już wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "I see... Then get out.\nAnd don't ever come back.",
+      "pl": "Rozumiem... W takim razie zmykaj.\nI nigdy tu nie wracaj."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Y-Yes!! Of course not!!",
+      "pl": "T-Tak!! Oczywiście, że nie!!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Wait.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Y-Yes?",
+      "pl": "T-Tak?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "It's your fault this place looks like a mess.\nThe least you can do is cover the repairs.",
+      "pl": "To przez ciebie to miejsce wygląda jak po bitwie.\nNajmniej, co możesz zrobić, to zapłacić za naprawę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Y-Yes! Of course!\nH-Here, this is all I've got on me!",
+      "pl": "T-Tak! Oczywiście!\nO-Oto wszystko, co mam przy sobie!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Kikyoya paid the cost of the repairs.",
+      "pl": "Kikyoya zapłacił za naprawę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "W-Well then, goodbye~!!",
+      "pl": "W-W takim razie, do widzenia~!!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Ah, Master, I'm forever in yer debt.\nNo words can express my gratitude.",
+      "pl": "Ach, panie, jestem panu dozgonnie wdzięczny.\nNie potrafię wyrazić słowami mojej wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Don't mention it.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "I can't let that stand. At least take this for the trouble.",
+      "pl": "Nie mogę na to pozwolić. Przynajmniej przyjmij to za\nkłopoty."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>Archive of Yamimaro - Volume 1<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Archiwum Yamimaro - Tom 1<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "Truly, thank you.\nI'll keep passin' down my craft, dedicated to smithin' as always.",
+      "pl": "Naprawdę, dziękuję.\nBędę dalej przekazywał moje umiejętności, poświęcając się\nkowalstwu jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "I'll make sure to forge more fine weapons worthy of ya.",
+      "pl": "Postaram się wykuć więcej doskonałej broni godnej pana."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Yeah, I'll make sure to stop by sometime.",
+      "pl": "Tak, na pewno tu zajrzę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Make sure ya do.\nYer always welcome here!",
+      "pl": "Upewnij się, że to zrobisz.\nZawsze będziesz mile widziany!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Save Him",
+      "pl": "Uratuj go"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Save Him",
+      "pl": "Nie ratuj go."
+    }
+  ]
+}

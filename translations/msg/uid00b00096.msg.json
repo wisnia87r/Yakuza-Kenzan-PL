@@ -1,0 +1,67 @@
+{
+  "file": "uid00b00096.msg",
+  "speakers_hint": [
+    "Seizo",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hold it, Miyamoto Musashi.",
+      "pl": "Stój, Miyamoto Musashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You......\nWeren't you one of those bandits I came across earlier?\nWhat do you want?",
+      "pl": "Ty... Czyż nie byłeś jednym z bandytów, na których\nnatrafiłem wcześniej? Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I wanna duel ya.",
+      "pl": "Chcę z tobą pojedynkować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Are you after the bounty on my head?",
+      "pl": "Czy interesuje cię nagroda za moją głowę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Nope. I'm after something else...\nSomething I'll only earn by cuttin' ya down!",
+      "pl": "Nie. Chcę czegoś innego...\nCzegoś, na co zasłużę, ścinając cię!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "What's that?",
+      "pl": "Czego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "By defeatin' you...\nI'll earn my pride not just as a warrior, but as a man!",
+      "pl": "Pokonując cię...\nzyskam dumę nie tylko jako wojownik, ale i jako\nczłowiek!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Now let's fight!",
+      "pl": "No to walczmy!"
+    }
+  ]
+}

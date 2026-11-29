@@ -1,0 +1,137 @@
+{
+  "cutscene": "c10_0120",
+  "par_file": "USRDIR/bin/auth/c10_0120/c10_0120.par",
+  "cmn_par": "C10_0120_cmn.par",
+  "line_count": 16,
+  "word_count": 77,
+  "entries": [
+    {
+      "track_offset": 28956,
+      "index": 0,
+      "start_frame": 114,
+      "end_frame": 207,
+      "en": "Master! Master Tatsuya!",
+      "pl": "Panie! Panie Tatsuya!"
+    },
+    {
+      "track_offset": 28956,
+      "index": 1,
+      "start_frame": 213,
+      "end_frame": 324,
+      "en": "Are you there!?\nPlease open the door!",
+      "pl": "Czy pan tam jest!?\nProszę otworzyć drzwi!"
+    },
+    {
+      "track_offset": 28956,
+      "index": 2,
+      "start_frame": 366,
+      "end_frame": 390,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 28956,
+      "index": 3,
+      "start_frame": 391,
+      "end_frame": 467,
+      "en": "Oharu's been kidnapped...!",
+      "pl": "Oharu została porwana...!"
+    },
+    {
+      "track_offset": 28956,
+      "index": 4,
+      "start_frame": 468,
+      "end_frame": 521,
+      "en": "I'm going after her right now.",
+      "pl": "Wybieram się po nią natychmiast."
+    },
+    {
+      "track_offset": 28956,
+      "index": 5,
+      "start_frame": 522,
+      "end_frame": 558,
+      "en": "I'll come with you!",
+      "pl": "Pozwolę się panu towarzyszyć!"
+    },
+    {
+      "track_offset": 28956,
+      "index": 6,
+      "start_frame": 559,
+      "end_frame": 582,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "track_offset": 28956,
+      "index": 7,
+      "start_frame": 583,
+      "end_frame": 625,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 28956,
+      "index": 8,
+      "start_frame": 639,
+      "end_frame": 756,
+      "en": "Don't worry. I promise I'll bring her back safely.",
+      "pl": "Nie martw się. Obiecuję, że sprowadzę ją z powrotem całą i zdrową."
+    },
+    {
+      "track_offset": 28956,
+      "index": 9,
+      "start_frame": 759,
+      "end_frame": 906,
+      "en": "Besides, if you leave Gion you'll be branded a runaway.",
+      "pl": "Poza tym, jeśli opuścisz Gion, zostaniesz napiętnowana jako\nzbiegła."
+    },
+    {
+      "track_offset": 28956,
+      "index": 10,
+      "start_frame": 908,
+      "end_frame": 1041,
+      "en": "As a woman bound to this town, you can't do anything to help.",
+      "pl": "Jako kobieta związana z tym miastem, nie możesz nic poradzić."
+    },
+    {
+      "track_offset": 28956,
+      "index": 11,
+      "start_frame": 1042,
+      "end_frame": 1130,
+      "en": "B-But, I...",
+      "pl": "A-Ale ja..."
+    },
+    {
+      "track_offset": 28956,
+      "index": 12,
+      "start_frame": 1177,
+      "end_frame": 1244,
+      "en": "You and Oharu are...",
+      "pl": "Ty i Oharu jesteście…"
+    },
+    {
+      "track_offset": 28956,
+      "index": 13,
+      "start_frame": 1245,
+      "end_frame": 1306,
+      "en": "There's no time right now.",
+      "pl": "Nie mam teraz na to czasu."
+    },
+    {
+      "track_offset": 28956,
+      "index": 14,
+      "start_frame": 1310,
+      "end_frame": 1419,
+      "en": "Just trust me, and wait here.",
+      "pl": "Po prostu mi zaufaj i czekaj tutaj."
+    },
+    {
+      "track_offset": 28956,
+      "index": 15,
+      "start_frame": 1489,
+      "end_frame": 1536,
+      "en": "Goodbye.",
+      "pl": "Do widzenia."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "uid06b000b1.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's something on the ground...)",
+      "pl": "(Leży tu coś na ziemi...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take the locker key?",
+      "pl": "Wziąć klucz do szafki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>Locker Key J-4<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Klucz do Szafki J-4<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Na razie go tu zostawię...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Weź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie bierz"
+    }
+  ]
+}

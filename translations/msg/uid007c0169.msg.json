@@ -1,0 +1,60 @@
+{
+  "file": "uid007c0169.msg",
+  "speakers_hint": [
+    "Toji",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 48,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You're finally here.",
+      "pl": "Wreszcie jesteś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sorry for keeping you waiting.",
+      "pl": "Przepraszam za zwłokę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I was starting to think you'd chickened out.",
+      "pl": "Zaczynałem myśleć, że się wycofasz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Of course, someone like you would never do such a thing.\nHeh.",
+      "pl": "Oczywiście, ktoś taki jak ty nigdy by tego nie zrobił.\nHeh."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "What do you mean by that?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Hmph. Nothing.\nThe entrance exams have already begun.\nCome on, follow me.",
+      "pl": "Hm. Nic.\nEgzaminy wstępne już się rozpoczęły.\nChodź, podążaj za mną."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    }
+  ]
+}

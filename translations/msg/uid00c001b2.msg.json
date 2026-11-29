@@ -1,0 +1,39 @@
+{
+  "file": "uid00c001b2.msg",
+  "speakers_hint": [
+    "Traveling Older Brother",
+    "Traveling Younger Brother"
+  ],
+  "line_count": 4,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, stop slacking and get a move on!\nGion's still a long way off.",
+      "pl": "Hej, przestań się obijać i ruszaj dalej!\nDo Gion jeszcze długa droga."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Please, brother, let me rest a bit.\nWe've been walking nonstop. I'm exhausted.",
+      "pl": "Proszę, bracie, pozwól mi trochę odpocząć.\nIdziemy bez przerwy. Jestem wyczerpany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I heard there's a dangerous assassin lurking around here.\nYou're putting us in danger sitting around like this!",
+      "pl": "Słyszałem, że w okolicy czai się niebezpieczny zabójca.\nSiedzimy tak bezczynnie i narażamy się na\nniebezpieczeństwo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "H-Huh!? That's scary!\nAll right, fine. Let's get going again.\nUgh... I wish we were partying in Gion right now...",
+      "pl": "H-Co!? Straszne to!\nDobrze, niech będzie. Ruszajmy dalej.\nUgh... Chciałbym teraz imprezować w Gion..."
+    }
+  ]
+}

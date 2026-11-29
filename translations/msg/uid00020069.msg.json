@@ -1,0 +1,60 @@
+{
+  "file": "uid00020069.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ken-san"
+  ],
+  "line_count": 7,
+  "word_count": 82,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ken-san!",
+      "pl": "Ken-san!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hmm... Oh, it's you...!",
+      "pl": "Hmm... Ach, to ty...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I'm sorry about this, but a woman's taken ill!\nCould you please take a look at her?",
+      "pl": "Przepraszam, ale jedna z kobiet jest chora!\nCzy mógłbyś ją zbadać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "But... no one trusts me as a doctor anymore. I can't imagine there's\na single person left in this town who'd accept treatment from me...",
+      "pl": "Lecz... nikt już nie ufa mi jako lekarzowi. Nie wyobrażam\nsobie, by w tym mieście znalazła się choć jedna osoba, która\nzgodziłaby się na leczenie ode mnie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You might be the only one who can cure her, Ken-san!\nI trust your skills... so, please! We're counting on you!",
+      "pl": "Może tylko ty jesteś w stanie ją wyleczyć, Ken-san!\nUfam twoim umiejętnościom... więc proszę! Liczymy na\nciebie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "What are you...!\n...All right then. Lead the way!",
+      "pl": "Co ty...!\n...Dobrze, prowadź."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Of course! She's this way!",
+      "pl": "Oczywiście! Chodź tą drogą!"
+    }
+  ]
+}

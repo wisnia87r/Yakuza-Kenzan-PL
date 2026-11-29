@@ -1,0 +1,137 @@
+{
+  "cutscene": "c06_0030",
+  "par_file": "USRDIR/bin/auth/c06_0030/c06_0030.par",
+  "cmn_par": "C06_0030_cmn.par",
+  "line_count": 16,
+  "word_count": 81,
+  "entries": [
+    {
+      "track_offset": 43628,
+      "index": 0,
+      "start_frame": 647,
+      "end_frame": 689,
+      "en": "Who's that guy?",
+      "pl": "Kim to jest ten człowiek?"
+    },
+    {
+      "track_offset": 43628,
+      "index": 1,
+      "start_frame": 690,
+      "end_frame": 805,
+      "en": "One of the dojo's top students, Ueda.",
+      "pl": "Jeden z najlepszych uczniów dojo, Ueda."
+    },
+    {
+      "track_offset": 43628,
+      "index": 2,
+      "start_frame": 822,
+      "end_frame": 937,
+      "en": "He's one of the best swordsmen in the Yoshioka right now.",
+      "pl": "Obecnie jeden z najzdolniejszych szermierzy w Yoshioka."
+    },
+    {
+      "track_offset": 43628,
+      "index": 3,
+      "start_frame": 1123,
+      "end_frame": 1200,
+      "en": "He'll be your opponent in the exam.",
+      "pl": "On będzie twoim przeciwnikiem na egzaminie."
+    },
+    {
+      "track_offset": 43628,
+      "index": 4,
+      "start_frame": 1232,
+      "end_frame": 1342,
+      "en": "What's wrong? Have you had a change of heart?",
+      "pl": "Co się dzieje? Zmieniłeś zdanie?"
+    },
+    {
+      "track_offset": 43628,
+      "index": 5,
+      "start_frame": 1385,
+      "end_frame": 1472,
+      "en": "No. I'm ready.",
+      "pl": "Nie. Jestem gotów."
+    },
+    {
+      "track_offset": 43628,
+      "index": 6,
+      "start_frame": 1518,
+      "end_frame": 1676,
+      "en": "Well, I suppose even Ueda won't be a real match for you.",
+      "pl": "Cóż, przypuszczam, że nawet Ueda nie będzie dla ciebie\nwartym przeciwnikiem."
+    },
+    {
+      "track_offset": 43628,
+      "index": 7,
+      "start_frame": 1677,
+      "end_frame": 1722,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 43628,
+      "index": 8,
+      "start_frame": 1740,
+      "end_frame": 1809,
+      "en": "Don't waste this opportunity.",
+      "pl": "Nie zmarnuj tej okazji."
+    },
+    {
+      "track_offset": 43628,
+      "index": 9,
+      "start_frame": 1816,
+      "end_frame": 1992,
+      "en": "Show us the skills that kept you alive at Sekigahara.",
+      "pl": "Pokaż nam umiejętności, dzięki którym przeżyłeś Sekigaharę."
+    },
+    {
+      "track_offset": 43628,
+      "index": 10,
+      "start_frame": 2118,
+      "end_frame": 2213,
+      "en": "You... But how...?",
+      "pl": "Ty... Ale jak...?"
+    },
+    {
+      "track_offset": 43628,
+      "index": 11,
+      "start_frame": 2264,
+      "end_frame": 2359,
+      "en": "Again! Who's next!?",
+      "pl": "Jeszcze raz! Kto następny?!"
+    },
+    {
+      "track_offset": 43628,
+      "index": 12,
+      "start_frame": 2442,
+      "end_frame": 2499,
+      "en": "I am!",
+      "pl": "Ja!"
+    },
+    {
+      "track_offset": 43628,
+      "index": 13,
+      "start_frame": 3144,
+      "end_frame": 3215,
+      "en": "...Are you ready?",
+      "pl": "...Czy jesteś gotów?"
+    },
+    {
+      "track_offset": 43628,
+      "index": 14,
+      "start_frame": 3281,
+      "end_frame": 3325,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 43628,
+      "index": 15,
+      "start_frame": 3331,
+      "end_frame": 3391,
+      "en": "Let's fight!",
+      "pl": "Zacznijmy walkę!"
+    }
+  ]
+}

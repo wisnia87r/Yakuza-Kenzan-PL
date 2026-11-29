@@ -1,0 +1,142 @@
+{
+  "file": "correlation_group.bin",
+  "count": 16,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 0,
+      "row_id": 0,
+      "flg": 2,
+      "en": "Kiryu and associates",
+      "pl": "Kiryu i towarzysze"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 1,
+      "row_id": 1,
+      "flg": 2,
+      "en": "Musashi and associates",
+      "pl": "Musashi i towarzysze"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 2,
+      "row_id": 2,
+      "flg": 2,
+      "en": "Tokugawa Clan",
+      "pl": "Klan Tokugawa"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 3,
+      "row_id": 3,
+      "flg": 2,
+      "en": "Kiryu and associates",
+      "pl": "Kiryu i towarzysze"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 4,
+      "row_id": 4,
+      "flg": 2,
+      "en": "Tokugawa Bakufu",
+      "pl": "Siogunat Tokugawa"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 5,
+      "row_id": 5,
+      "flg": 2,
+      "en": "Yoshioka Dojo",
+      "pl": "Dojo Yoshioka"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 6,
+      "row_id": 6,
+      "flg": 2,
+      "en": "Hozoin",
+      "pl": "Hozoin"
+    },
+    {
+      "col": 0,
+      "col_name": "所属",
+      "idx": 7,
+      "row_id": 7,
+      "flg": 2,
+      "en": "Yagyu Village",
+      "pl": "Wioska Yagyu"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "Kiryu Kazumanosuke, a self-employed kakemawari in Gion, and those around him.",
+      "pl": "Kiryu Kazumanosuke, niezależny kakemawari działający w Gion, oraz osoby z jego otoczenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "Miyamoto Musashi and those around him.",
+      "pl": "Miyamoto Musashi i osoby z jego otoczenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 2,
+      "flg": 0,
+      "en": "The daimyo clan in control of Japan's eastern Kanto region.\nCurrently led by Tokugawa Ieyasu, a member of the Council of Five Elders.",
+      "pl": "Klan daimyo sprawujący władzę nad wschodnim regionem Kanto w Japonii.\nObecnie dowodzony przez Tokugawę Ieyasu, członka Rady Pięciu Starszych."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "Kiryu Kazumanosuke, a self-employed kakemawari in Gion, and those around him.",
+      "pl": "Kiryu Kazumanosuke, niezależny kakemawari działający w Gion, oraz osoby z jego otoczenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "The nation's current government, headquartered in Edo.\nAfter Ieyasu retired as the first shogun, his third son, Tokugawa Hidetada, succeeded him as the second, and current, shogun.",
+      "pl": "Obecny rząd kraju, z siedzibą w Edo.\nPo przejściu Ieyasu na emeryturę jako pierwszego sioguna, jego trzeci syn, Tokugawa Hidetada, został jego następcą i obecnym siogunem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 5,
+      "flg": 0,
+      "en": "The most formidable swordsmanship dojo in all of Kyo, led by Yoshioka Seijuro.\nYoshioka Denshichiro, Seijuro's younger brother, serves as an instructor there.",
+      "pl": "Najsłynniejsza szkoła szermierska w całym Kioto, prowadzona przez Yoshiokę Seijuro.\nJego młodszy brat, Yoshioka Denshichiro, pełni tam funkcję instruktora."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "A famous temple in Nara.\nLed by the second-generation Inshun, it's a gathering place for many great masters of spearfighting.",
+      "pl": "Słynna świątynia w Narze.\nProwadzona przez drugiego Inshuna, jest miejscem spotkań wielu wybitnych mistrzów walki włócznią."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "The headquarters of the Yagyu Shinkage-ryu school of swordsmanship.\nAlso the residence of the school's founder, Yagyu Sekishusai.",
+      "pl": "Siedziba szkoły szermierskiej Yagyu Shinkage-ryu.\nRównież miejsce zamieszkania założyciela szkoły, Yagyu Sekishusai."
+    }
+  ]
+}

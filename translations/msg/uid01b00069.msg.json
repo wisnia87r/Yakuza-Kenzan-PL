@@ -1,0 +1,22 @@
+{
+  "file": "uid01b00069.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Heavy Sword - Monkey Drop<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ciężki Miecz - Skok Małpy<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A flashy, dynamic technique inspired by a monkey pole vaulting.\nIt can be performed when a sword-wielding enemy attacks from\nthe front.",
+      "pl": "Efektowna, dynamiczna technika inspirowana skokiem małpy przez\ntyczkę. Można ją wykonać, gdy napastnik z mieczem atakuje\nz przodu."
+    }
+  ]
+}

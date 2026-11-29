@@ -1,0 +1,54 @@
+{
+  "file": "uid007c0497.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Palanquin Carrier Yoshinosuke",
+    "Udon Shop Customer"
+  ],
+  "line_count": 6,
+  "word_count": 49,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, you.",
+      "pl": "Hej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "*slurp* Mmph!",
+      "pl": "*cmoka* Mmf!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Huh? I didn't catch that, but you've got a customer waiting.\nTetsutaro's keeping him busy. Hurry up and get back to work!",
+      "pl": "Co? Nie dosłyszałem, ale masz klienta, który czeka.\nTetsutaro go zajmuje. Pośpiesz się i wróć do pracy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Aww, are ya headin' out already, bro!?",
+      "pl": "Och, już wychodzisz, brachu?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Yeah. I'll catch ya later, mate.",
+      "pl": "...Tak. Jeszcze się zobaczymy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "And you, thanks for comin' to get me.\nSee ya!",
+      "pl": "A tobie dziękuję, że po mnie przyszedłeś.\nDo zobaczenia!"
+    }
+  ]
+}

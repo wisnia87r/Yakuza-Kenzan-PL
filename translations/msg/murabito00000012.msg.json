@@ -1,0 +1,45 @@
+{
+  "file": "murabito00000012.msg",
+  "speakers_hint": [
+    "Thief"
+  ],
+  "line_count": 5,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ohhh...\nLooks like I've found myself an easy mark.",
+      "pl": "Ohoho...\nWygląda na to, że trafiłem na łatwy łup."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Now then, I'll be takin' everything you've got.",
+      "pl": "No dobrze, zabieram ci wszystko, co masz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh...\nW-What the hell are you...",
+      "pl": "Ugh...\nC-Co ty właściwie jesteś..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ugh...\nW-What the hell are you...",
+      "pl": "Ugh...\nC-Co ty właściwie jesteś..."
+    }
+  ]
+}

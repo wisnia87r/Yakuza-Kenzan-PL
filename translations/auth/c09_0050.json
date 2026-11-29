@@ -1,0 +1,121 @@
+{
+  "cutscene": "c09_0050",
+  "par_file": "USRDIR/bin/auth/c09_0050/c09_0050.par",
+  "cmn_par": "C09_0050_cmn.par",
+  "line_count": 14,
+  "word_count": 62,
+  "entries": [
+    {
+      "track_offset": 20760,
+      "index": 0,
+      "start_frame": 134,
+      "end_frame": 203,
+      "en": "Why!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 1,
+      "start_frame": 210,
+      "end_frame": 387,
+      "en": "Brother, if you do this, the Yoshioka Clan\nwill be branded as cowards forever!",
+      "pl": "Bracie, jeśli to zrobisz, klan Yoshioka zostanie na zawsze\nnapiętnowany jako tchórze!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 2,
+      "start_frame": 417,
+      "end_frame": 508,
+      "en": "Brother! Are you listening to me!?",
+      "pl": "Bracie! Czy mnie słuchasz?!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 3,
+      "start_frame": 580,
+      "end_frame": 630,
+      "en": "I'm listening.",
+      "pl": "Słucham."
+    },
+    {
+      "track_offset": 20760,
+      "index": 4,
+      "start_frame": 653,
+      "end_frame": 722,
+      "en": "...But I will not go to the duel.",
+      "pl": "...Lecz nie podejmę się tego pojedynku."
+    },
+    {
+      "track_offset": 20760,
+      "index": 5,
+      "start_frame": 744,
+      "end_frame": 899,
+      "en": "What reason is there to fight this Miyamoto Musashi?",
+      "pl": "Jaki jest sens walki z tym Miyamoto Musashim?"
+    },
+    {
+      "track_offset": 20760,
+      "index": 6,
+      "start_frame": 900,
+      "end_frame": 953,
+      "en": "But...!",
+      "pl": "Lecz...!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 7,
+      "start_frame": 954,
+      "end_frame": 999,
+      "en": "Enough!",
+      "pl": "Dosyć!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 8,
+      "start_frame": 1028,
+      "end_frame": 1087,
+      "en": "I'm not going, and that's final.",
+      "pl": "Nie pójdę i koniec."
+    },
+    {
+      "track_offset": 20760,
+      "index": 9,
+      "start_frame": 1098,
+      "end_frame": 1194,
+      "en": "And neither are you, Denshichiro.",
+      "pl": "I ty również, Denshichiro."
+    },
+    {
+      "track_offset": 20760,
+      "index": 10,
+      "start_frame": 1195,
+      "end_frame": 1250,
+      "en": "Brother!",
+      "pl": "Bracie!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 11,
+      "start_frame": 1364,
+      "end_frame": 1444,
+      "en": "Excuse me...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "track_offset": 20760,
+      "index": 12,
+      "start_frame": 1455,
+      "end_frame": 1492,
+      "en": "Brother!",
+      "pl": "Bracie!"
+    },
+    {
+      "track_offset": 20760,
+      "index": 13,
+      "start_frame": 1493,
+      "end_frame": 1589,
+      "en": "Wait! We're not done here!",
+      "pl": "Zaczekaj! Jeszcze nie skończyliśmy!"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "file": "uid017c0064.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ito",
+    "007c016f"
+  ],
+  "line_count": 17,
+  "word_count": 160,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>teahouse<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>herbaciarni<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I have to go <Color:255,200,200,255>gambling<Color:Default> with the old man now...)",
+      "pl": "(Muszę zabrać starca na <Color:255,200,200,255>zakłady<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(I have to take the old man to see a <Color:255,200,200,255>misemono<Color:Default> show now...)",
+      "pl": "(Muszę zabrać starca na przedstawienie <Color:255,200,200,255>misemono<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(I have to take the old man to an <Color:255,200,200,255>udon shop<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>sklepu z udonem<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>shogi parlor<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>salonu shogi<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(The sun's about to set...\n I have to take the old man to Gion's <Color:255,200,200,255>main gate<Color:Default>...)",
+      "pl": "(Słońce zaraz zajdzie...\n Muszę zaprowadzić staruszka pod <Color:255,200,200,255>główną bramę<Color:Default> Gion...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Now's not the time for detours.\n I have to hurry to Sanjusangendo...)",
+      "pl": "(Teraz nie czas na objazdy.\nMuszę się pospieszyć do Sanjusangendo...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's part ways here, Kiryu.\nYou can't go through the gates dressed like that, right?",
+      "pl": "Rozstaniemy się tutaj, Kiryu.\nNie przejdziesz przez bramę w takim stroju, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Right...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "You should go visit Oharu now.\nShe seems rather lonely.",
+      "pl": "Powinieneś teraz odwiedzić Oharu.\nWygląda na samotną."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Don't worry, I'll go see her.",
+      "pl": "Nie martw się, zajrzę do niej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "All right.\nAlso, stop by Koetsu's mansion when you have time tomorrow.",
+      "pl": "Dobrze.\nA jutro, gdy będziesz miał czas, zajrzyj do rezydencji\nKoetsu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "There are some things we have to discuss before tomorrow night.",
+      "pl": "Musimy przed jutrzejszym wieczorem kilka spraw omówić."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "You mean about the banquet Kojiro's attending, right?\nGot it.",
+      "pl": "Chodzi o bankiet, na którym będzie Kojiro, prawda?\nRozumiem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Do you want to return to Gion?",
+      "pl": "Czy chcesz wrócić do Gion?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

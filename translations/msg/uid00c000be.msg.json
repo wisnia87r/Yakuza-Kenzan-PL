@@ -1,0 +1,31 @@
+{
+  "file": "uid00c000be.msg",
+  "speakers_hint": [
+    "Shopkeeper"
+  ],
+  "line_count": 3,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Ya saw that just now, right!?\nThat guy's outta control!",
+      "pl": "Widziałeś to przed chwilą, prawda!?\nTen gość to kompletny wariat!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "But when anything happens, he just says he's blind.\nAdd in those rumors saying he's a master swordsman...\nThere's no standing up to him.",
+      "pl": "Ale kiedy coś się stanie, on po prostu twierdzi, że jest\nniewidomy. Do tego dochodzą plotki, że jest mistrzem\nmiecza... Nie ma z nim co do walki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "That guy's outta control.\nWith all the rumors about him being a master swordsman,\nthere's not much any of us can do to stand up to him...",
+      "pl": "Ten gość to kompletny wariat.\nPrzy wszystkich plotkach o jego mistrzostwie w walce,\nniewiele możemy zrobić, żeby mu się przeciwstawić..."
+    }
+  ]
+}

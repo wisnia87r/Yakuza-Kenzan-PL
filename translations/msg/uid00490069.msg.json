@@ -1,0 +1,132 @@
+{
+  "file": "uid00490069.msg",
+  "speakers_hint": [
+    "Fumizo",
+    "Kiryu",
+    "StandM",
+    "dummy"
+  ],
+  "line_count": 17,
+  "word_count": 154,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I gather all my news by myself, so there's only so much I can do...\nHow does he get such interesting stories?",
+      "pl": "Sam zbieram wszystkie nowiny, więc mogę tylko tyle...\nJak on zdobywa takie ciekawe historie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Would you like a kawaraban?\nIt's 15文 a sheet.",
+      "pl": "Czy życzy sobie pan kawaraban?\nKosztuje 15 mon za arkusz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "All right...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'll take one.",
+      "pl": "Wezmę jeden."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Looks like you're short on cash.",
+      "pl": "...Wygląda na to, że brakuje panu pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thank you!",
+      "pl": "Dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(Let's have a read...)",
+      "pl": "(Zacznę czytać...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "\"Yohei of Nagayamachi Gives Birth to Baby Girl\"\n\"Monk Injured in Kiyomizudera Fall\"\n\"Ranking the Most Popular Dango Shops in Town\"",
+      "pl": "\"Yohei z Nagayamachi urodził córkę\"\n\"Mnich ranny w upadku z Kiyomizudera\"\n\"Ranking najpopularniejszych sklepów z dango w mieście\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "(These articles aren't very interesting...)",
+      "pl": "(Te artykuły nie są zbyt interesujące...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...Just as I thought, not interesting enough for you, is it?",
+      "pl": "...Tak jak myślałem, nie są dla pana wystarczająco\ninteresujące, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "What do you mean by that?",
+      "pl": "Co pan przez to rozumie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You see, there's another kawaraban seller over on Shijo Avenue\ncalled Shinkichi, and...",
+      "pl": "Widzi pan, na Shijo Avenue jest inny sprzedawca kawaraban,\nShinkichi, i..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "His kawaraban has more interesting articles than mine, and he's\nalways the first to report on anything, too.\nThat's why he's so popular.",
+      "pl": "Jego kawaraban ma ciekawsze artykuły niż moje, i zawsze\nprzed wszystkimi donosi o nowościach.\nTo dlatego jest tak popularny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "There's only so much news I can gather on my own......\nHow am I supposed to get my hands on the good stuff?",
+      "pl": "Sam mogę zebrać tylko tyle wiadomości...\nJak mam zdobyć te naprawdę dobre?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nic nie kupuj"
+    }
+  ]
+}

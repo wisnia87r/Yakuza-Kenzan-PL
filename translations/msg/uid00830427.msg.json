@@ -1,0 +1,160 @@
+{
+  "file": "uid00830427.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu",
+    "Wakashu",
+    "Wakashu"
+  ],
+  "line_count": 21,
+  "word_count": 154,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hello sir, are ya here to exchange for prizes?\nOr do ya wanna buy mahjong sticks?",
+      "pl": "Witaj panie, przybyłeś po nagrody?\nCzy może chcesz kupić kości do mahjonga?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You need these to play mahjong!\nSo how many do ya want?\nIt's 1文 for 10 points worth.",
+      "pl": "Potrzebujesz ich do gry w mahjonga!\nIle chcesz?\nKosztuje 1文 za 10 punktów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I'll take 10萬0000 points worth.",
+      "pl": "Wezmę za 100000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Here ya are!\nHave fun now.",
+      "pl": "Proszę bardzo!\nMiłej zabawy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I'll take 2萬5000 points worth.",
+      "pl": "Wezmę za 25000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Here ya are!\nHave fun now.",
+      "pl": "Proszę bardzo!\nMiłej zabawy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "No, I'm fine for now.",
+      "pl": "Nie, na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Of course.\nCome by anytime.",
+      "pl": "Oczywiście.\nZajrzyj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "You don't have enough money, sir!\nCome back later after you've saved up some.",
+      "pl": "Panie, nie ma pan wystarczająco pieniędzy!\nWróć, kiedy uzbierasz trochę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "You can redeem your points for prizes here, sir.\nOf course, you can also exchange them for money.",
+      "pl": "Możesz wymienić swoje punkty na nagrody, panie.\nOczywiście, możesz też wymienić je na pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "No worries.\nCome by anytime.",
+      "pl": "Nie martw się.\nZajrzyj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Of course, sir.\nI'll exchange your 1000 points for 1両.",
+      "pl": "Oczywiście, panie.\nWymienię panu 1000 punktów za 1両."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że jeszcze do mnie zajrzysz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Of course, sir.\nI'll exchange your 1萬0000 points for 10両.",
+      "pl": "Oczywiście, panie.\nWymienię panu 10000 punktów za 10両."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że jeszcze do mnie zajrzysz."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Prize Exchange",
+      "pl": "Wymiana Nagród"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy Mahjong Sticks",
+      "pl": "Kup Patyki do Mahjonga"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "10萬0000 Points",
+      "pl": "100 000 punktów"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "2萬5000 Points",
+      "pl": "25 000 punktów"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Później"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "uid017c033e.msg",
+  "speakers_hint": [
+    "Waterfall Meditation"
+  ],
+  "line_count": 3,
+  "word_count": 166,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "This rhythm game requires you to perform actions in time with\nmusic without getting distracted by sensual temptations.\n\nPress the correct button at the exact moment the pink circle\noverlaps with the button icon to register a successful input.",
+      "pl": "Ta gra rytmiczna wymaga wykonywania akcji w rytm\nmuzyki, nie dając się rozproszyć zmysłowymi pokusami.\n\nNaciśnij odpowiedni przycisk dokładnie w momencie, gdy\nróżowy okrąg nakłada się na ikonę przycisku, aby\nzarejestrować\nprawidłowe wejście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Each successful input fills the \"Enlightenment Gauge\" on the\nright side of the screen. Missed inputs causes it to decrease.\n\nIf you have filled the gauge above a certain mark before the\nend of a stage, you will pass.\nIf you do not clear this mark by the end of the stage, or\nthe gauge empties completely, you will fail.",
+      "pl": "Każde udane naciśnięcie wypełnia \"Wskaźnik Oświecenia\"\npo prawej stronie ekranu. Pomylone naciśnięcia powodują\njego\nspadek.\n\nJeśli wypełnisz wskaźnik powyżej określonego poziomu przed\nkońcem etapu, zaliczysz go.\nJeśli nie osiągniesz tego poziomu do końca etapu lub\nwskaźnik opróżni się całkowicie, nie uda ci się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Additionally, the tempo of the music and the speed of the\ngame will change depending on the state of the gauge.\n\nThe more the gauge is filled, the faster the game becomes.\n\nWhile inputs are more difficult to land when the gauge is full,\nthe points reward for those inputs are significantly increased.\n\nKeep up your speed by landing successful inputs, and aim for\na high score!",
+      "pl": "Ponadto, tempo muzyki i szybkość gry będą się zmieniać\nzależnie od stanu wskaźnika.\n\nIm bardziej wskaźnik jest wypełniony, tym gra staje się\nszybsza.\n\nChoć udane naciśnięcia są trudniejsze, gdy wskaźnik jest\npełny,\nwynagrodzenie za nie jest znacznie wyższe.\n\nUtrzymuj tempo, wykonując udane naciśnięcia i dąż do\nwysokiego wyniku!"
+    }
+  ]
+}

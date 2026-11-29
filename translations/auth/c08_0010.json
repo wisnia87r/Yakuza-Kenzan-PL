@@ -1,0 +1,41 @@
+{
+  "cutscene": "c08_0010",
+  "par_file": "USRDIR/bin/auth/c08_0010/c08_0010.par",
+  "cmn_par": "C08_0010_cmn.par",
+  "line_count": 4,
+  "word_count": 28,
+  "entries": [
+    {
+      "track_offset": 24620,
+      "index": 0,
+      "start_frame": 688,
+      "end_frame": 810,
+      "en": "This place is in a right mess, huh?",
+      "pl": "No, no, ależ tu bajzel, co?"
+    },
+    {
+      "track_offset": 24620,
+      "index": 1,
+      "start_frame": 889,
+      "end_frame": 935,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 24620,
+      "index": 2,
+      "start_frame": 961,
+      "end_frame": 1118,
+      "en": "Apparently Itakura and his entourage are all dead.",
+      "pl": "Podobno Itakura i cała jego świta zginęli."
+    },
+    {
+      "track_offset": 24620,
+      "index": 3,
+      "start_frame": 1268,
+      "end_frame": 1433,
+      "en": "Hm? Your face tells me things didn't\ngo according to plan.",
+      "pl": "Hm? Twoja twarz mówi mi, że coś poszło nie po Twojej myśli."
+    }
+  ]
+}

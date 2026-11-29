@@ -1,0 +1,53 @@
+{
+  "file": "uid00c000ab.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Monk?"
+  ],
+  "line_count": 6,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, aren't you the monk who got robbed in Rakugai a while ago?",
+      "pl": "Hej, czyż to nie ty, mnichu, którego okradziono jakiś czas\ntemu w Rakugai?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hm? What are you saying?\nAre you sure you're talking to the right person?",
+      "pl": "Hm? O czym mówisz?\nCzy jesteś pewien, że rozmawiasz z właściwą osobą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "First of all, there's no way a monk would be fooling around here\nof all places!",
+      "pl": "Po pierwsze, mnich nie kręciłby się po takim miejscu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Um, well, I think I'll be on my way now.",
+      "pl": "Ech, chyba już pójdę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(...So it was a wig after all.)",
+      "pl": "(...Więc to jednak peruka...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(...Hm? I remember that man...\n Isn't he the monk who got robbed in Rakugai...?)",
+      "pl": "(...Hm? Pamiętam tego człowieka...\nCzyż to nie ten mnich, którego obrabowano w Rakugai...?)"
+    }
+  ]
+}

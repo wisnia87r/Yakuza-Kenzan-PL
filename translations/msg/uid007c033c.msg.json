@@ -1,0 +1,396 @@
+{
+  "file": "uid007c033c.msg",
+  "speakers_hint": [
+    "Mametaro",
+    "Kiryu"
+  ],
+  "line_count": 55,
+  "word_count": 408,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hi, mister!",
+      "pl": "Cześć, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Did you go to the terakoya again today?",
+      "pl": "Znowu byłeś dziś w terakoyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Mhm. But... even though you spent a lotta time teaching me,\nI got a bunch of questions wrong. I'm gonna review those again.",
+      "pl": "Mhm. Ale... mimo że pan poświęcił mi dużo czasu na nauczanie,\npoprzestawiałem kilka odpowiedzi. Muszę to jeszcze raz\nprzejrzeć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Mhm! I can answer a lot of questions now, so goin' there's\nstartin' to get kinda fun!",
+      "pl": "Mhm! Już potrafię odpowiedzieć na wiele pytań, więc\nchodzenie tam\nzaczyna sprawiać mi trochę radości!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I see...\n...By the way, is that today's homework?",
+      "pl": "Rozumiem...\n...A to dzisiejsze zadanie domowe?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Mhm.",
+      "pl": "Mhm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I've been working really hard on it by myself, but there are still\nthree problems I can't figure out.\nDo you think you could help me...?",
+      "pl": "Starałem się bardzo, żeby zrobić je sam, ale wciąż są trzy\nzadania, których nie mogę rozgryźć. Czy mógłby mi pan\npomóc...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Oh, hello again, mister.\nCould you please help me with my homework?",
+      "pl": "Och, znowu dzień dobry, panie.\nCzy mógłby mi pan pomóc z zadaniem domowym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You're meant to do your homework by yourself.",
+      "pl": "Zadanie domowe masz robić samemu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...I guess so...",
+      "pl": "...Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "All right, let's work on it together.",
+      "pl": "Dobrze, rozwiążmy to razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Thank you, mister!",
+      "pl": "Dziękuję, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...Lemme see, here's today's homework.",
+      "pl": "...Pozwól pan zobaczyć, to dzisiejsze zadanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...These are addition problems for an abacus.\nWhich ones are you having trouble with?",
+      "pl": "...To zadania z dodawania na abakusie.\nZ którymi masz problem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Umm, first of all... This one!\nWhat's the sum of these numbers?",
+      "pl": "Umm, przede wszystkim... z tym!\nJaka jest suma tych liczb?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Ｑ：　　　　　３\n　　　　　　　１\n　　　　　　　２　...What's the sum?",
+      "pl": "Ｐ：　　　　　３\n　　　　　　　１\n　　　　　　　２　...Jaka jest suma?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "The answer is... 4.",
+      "pl": "Odpowiedź to... 4."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Hmm, I see...\nSo 3 plus 1 plus 2 makes 4!\nGuess I thought wrong...",
+      "pl": "Hmm, rozumiem...\nCzyli 3 plus 1 plus 2 równa się 4!\nWydaje się, że się pomyliłem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "The answer is... 5.",
+      "pl": "Odpowiedź to... 5."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Hmm, I see...\nSo 3 plus 1 plus 2 makes 5!\nGuess I thought wrong...",
+      "pl": "Hmm, rozumiem...\nCzyli 3 plus 1 plus 2 równa się 5!\nWydaje się, że się pomyliłem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "The answer is... 6.",
+      "pl": "Odpowiedź brzmi... 6."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Hmm, I see!\nSo 3 plus 1 plus 2 makes 6!",
+      "pl": "Hmm, rozumiem!\nZatem 3 plus 1 plus 2 daje 6!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "What about this one?",
+      "pl": "A co z tym zadaniem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Ｑ：　　　　　１０\n　　　　　　　５０\n　　　　　　　８０　...What's the sum?",
+      "pl": "Ｐ：　　　　　１０\n　　　　　　　５０\n　　　　　　　８０　...Jaka jest suma?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "The answer is... 120.",
+      "pl": "Odpowiedź brzmi... 120."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Wow, that was a tough one...\nSo 10 plus 50 plus 80 makes 120...\nDid I mess up my calculations somewhere...?",
+      "pl": "Och, to było trudne...\nZatem 10 plus 50 plus 80 daje 120...\nCzy gdzieś się pomyliłem w obliczeniach...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "The answer is... 140.",
+      "pl": "Odpowiedź brzmi... 140."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Wow, that was a tough one...\nSo 10 plus 50 plus 80 makes 140...",
+      "pl": "Och, to było trudne...\nZatem 10 plus 50 plus 80 daje 140..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "The answer is... 160.",
+      "pl": "Odpowiedź brzmi... 160."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Wow, that was a tough one...\nSo 10 plus 50 plus 80 makes 160...\nDid I mess up my calculations somewhere...?",
+      "pl": "Och, to było trudne...\nZatem 10 plus 50 plus 80 daje 160...\nCzy gdzieś się pomyliłem w obliczeniach...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "What about this one?",
+      "pl": "A co z tym zadaniem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Ｑ：　　　　　９２７\n　　　　　　　４８５\n　　　　　　９６９９　...What's the sum?",
+      "pl": "Ｐ：　　　　　９２７\n　　　　　　　４８５\n　　　　　　９６９９　...Jaka jest suma?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "The answer is... 11111.",
+      "pl": "Odpowiedź brzmi... 11111."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "...Oh, I see!!\nSo 927 plus 485 plus 9699 makes 11111!",
+      "pl": "...Och, rozumiem!!\nZatem 927 plus 485 plus 9699 daje 11111!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "The answer is... 12321.",
+      "pl": "Odpowiedź brzmi... 12321."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "So 927 plus 485 plus 9699 makes 12321...\n...That's different from what I got...",
+      "pl": "Zatem 927 plus 485 plus 9699 daje 12321...\n...To nie zgadza się z moim wynikiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "The answer is... 12345.",
+      "pl": "Odpowiedź brzmi... 12345."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "So 927 plus 485 plus 9699 makes 12345...\n...That's different from what I got...",
+      "pl": "Zatem 927 plus 485 plus 9699 daje 12345...\n...To nie zgadza się z moim wynikiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "You're really amazing, mister.\nYou know so much! Just like a scholar!!",
+      "pl": "Pan jest naprawdę niesamowity.\nWiele pan wie! Prawdziwy uczony!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "...I suppose.",
+      "pl": "...Takie mam wrażenie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "I'm all set for class now that you taught me reading, writing, and\narithmetic! Thanks, mister!",
+      "pl": "Teraz, kiedy pan mnie nauczył czytać, pisać i\nliczyć, jestem gotów na lekcje! Dziękuję, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "You got 1,000 EXP.",
+      "pl": "Zyskałeś 1000 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Sprawdzę to."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Sprawdzę to."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "4",
+      "pl": "4"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "5",
+      "pl": "5"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "6",
+      "pl": "6"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "120",
+      "pl": "120"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "140",
+      "pl": "140"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "160",
+      "pl": "160"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "11111",
+      "pl": "11111"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "12321",
+      "pl": "12321"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "12345",
+      "pl": "12345"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "file": "uid007c0260.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Student",
+    "Students"
+  ],
+  "line_count": 21,
+  "word_count": 182,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, what's going on?",
+      "pl": "Hej, co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ah, Kiryu-san.\nShibusawa-sensei... He's gone.",
+      "pl": "Ach, panie Kiryu... \nShibusawa-sensei... Odszedł."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(I guess Komaki finally caught up with him...)",
+      "pl": "(Wydaje się, że Komaki w końcu go dopadł...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Do you have any idea where he is?",
+      "pl": "...Masz jakieś pojęcie, gdzie jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...He left a farewell letter behind.",
+      "pl": "...Zostawił list pożegnalny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What did it say?",
+      "pl": "Co w nim napisał?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "\"As of today, the Zanki Dojo will close.\nCertificates will be issued to all students. I've already prepared\nthem all, so look for the one with your name on it.\"",
+      "pl": "\"Od dziś dojo Zanki zostanie zamknięte. Dyplomy zostaną wydane\nwszystkim uczniom. Wszystkie już przygotowałem, więc\nposzukajcie tego z waszym imieniem i nazwiskiem.\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "That's it?",
+      "pl": "To wszystko?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Well, here's where it gets a little strange...",
+      "pl": "No cóż, tutaj zaczyna się robić dziwnie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...What do you mean?",
+      "pl": "...Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "He signed himself off as Shibusawa Zankisai, as usual.",
+      "pl": "Podpisał się jako Shibusawa Zankisai, jak zwykle."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "But... \"Zanki\" is written as <Color:205,247,205,255>斬鬼<Color:Default> (oni-killing).",
+      "pl": "Ale... \"Zanki\" zapisane jest jako <Color:205,247,205,255>斬鬼<Color:Default> (oni-killing)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Was it simply a mistake?\nHe was always particular about writing it as <Color:205,247,205,255>慙愧<Color:Default> (shame)...",
+      "pl": "Czy to pomyłka?\nZawsze dbał o to, by pisać to jako <Color:205,247,205,255>慙愧<Color:Default> (shame)..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I have no idea... Anyway, I can ask him about that directly.\nYou guys split up and search Rakugai for him.\n...Check places with not many people around.",
+      "pl": "Nie mam pojęcia... W każdym razie, mogę go o to zapytać\nbezpośrednio. Rozdzielcie się i przeszukajcie Rakugai.\n...Sprawdźcie miejsca, gdzie nie ma zbyt wielu ludzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Huh?\n...Y-Yes, we will.",
+      "pl": "Hu?\n...T-Tak, zrobimy to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "I'll look around outside of town.\nIt's getting late. Watch out for bandits.",
+      "pl": "Ja poszukam poza miastem.\nJuż późno. Uważajcie na bandytów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Hey, we're students of the renowned Zanki Dojo!\nWe won't lose to common thugs!",
+      "pl": "Hej, jesteśmy uczniami słynnego dojo Zanki!\nNie damy się pokonać zwykłym łotrom!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "...If you say so.\nStill, be careful out there.",
+      "pl": "...Jeśli tak mówisz.\nNiemniej jednak, bądźcie ostrożni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Yes, sir!",
+      "pl": "Tak, panie!"
+    }
+  ]
+}

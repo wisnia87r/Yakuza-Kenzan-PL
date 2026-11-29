@@ -1,0 +1,32 @@
+{
+  "file": "uid00830240.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Daikan"
+  ],
+  "line_count": 3,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I know there was no way those sweets tasted good...\nNow I know the trick behind it all...",
+      "pl": "Wiedziałem, że te słodycze nie mogły dobrze smakować...\nTeraz rozumiem, w czym tkwił cały sekret..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You're that man from before......!",
+      "pl": "To ty jesteś tym mężczyzną sprzed chwili......!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You impudent bastard!\nMen! Get in here!",
+      "pl": "Ty bezczelny łajdaku!\nMężczyźni! Wchodźcie!"
+    }
+  ]
+}

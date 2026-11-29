@@ -1,0 +1,105 @@
+{
+  "file": "uid01b000e8.msg",
+  "speakers_hint": [
+    "Man",
+    "Blacksmith",
+    "Kikyoya",
+    "01b000e9",
+    "Kiryu"
+  ],
+  "line_count": 13,
+  "word_count": 174,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Let me ask you again.\nIs there any chance you'd part with this land?",
+      "pl": "Pozwól, że zapytam jeszcze raz.\nCzy jest choćby szansa, że zgodzisz się sprzedać tę\nziemię?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I've told ya before, this land's been in my family for generations.",
+      "pl": "Już ci mówiłem, ta ziemia jest w mojej rodzinie od\npokoleń."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I understand that. But surely we can work something out.",
+      "pl": "Rozumiem to. Ale jestem przekonany, że możemy się\ndogadać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "It doesn't matter how many times ye ask or what ye offer,\nmy answer ain't changin'!",
+      "pl": "Nieważne, ile razy zapytasz i co zaoferujesz,\nmoja odpowiedź się nie zmieni!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...I see. I was hoping we could settle this amicably.",
+      "pl": "...Rozumiem. Miałem nadzieję, że uda nam się załatwić to\npolubownie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...Very well. We'll come back again another time.\nMaybe you'll reconsider then.",
+      "pl": "...Dobrze. Wróćmy tu innym razem.\nMoże wtedy zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What the hell was that?",
+      "pl": "Co to, do diabła, było?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Ah, it's you.\nWell, this is embarrassin' showin' ya this mess.",
+      "pl": "Ach, to ty.\nNo cóż, wstyd mi pokazywać ci ten bałagan."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Looks like there was some kind of argument...",
+      "pl": "Wygląda na to, że była jakaś kłótnia..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Yeah, that's right.\nApparently, that guy's some merchant from Osaka, and he's\nsayin' he wants me to sell this land to him.",
+      "pl": "Tak, masz rację.\nPodobno to kupiec z Osaki i nalega, żebym sprzedał mu tę\nziemię."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Said somethin' like, \"This area's got great foot traffic, perfect for\nsettin' up a big shop, y'know?\"",
+      "pl": "Mówił coś o tym, że to świetne miejsce o dużym natężeniu\nruchu,\nidealne do otwarcia dużego sklepu, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "But this land's been passed down in my family for generations.\nThere's no way I can just hand it over.",
+      "pl": "Ale ta ziemia jest przekazywana w mojej rodzinie od\npokoleń.\nNie mogę po prostu jej oddać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I've been tellin' him that over and over, but he just won't take no\nfor an answer...",
+      "pl": "Mówiłem mu to już wiele razy, ale on po prostu nie chce\nprzyjąć odmowy..."
+    }
+  ]
+}

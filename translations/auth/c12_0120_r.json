@@ -1,0 +1,601 @@
+{
+  "cutscene": "c12_0120_r",
+  "par_file": "USRDIR/bin/auth/c12_0120_r/c12_0120_r.par",
+  "cmn_par": "C12_0120_R_cmn.par",
+  "line_count": 74,
+  "word_count": 427,
+  "entries": [
+    {
+      "track_offset": 498620,
+      "index": 0,
+      "start_frame": 305,
+      "end_frame": 399,
+      "en": "T-This can't be happening...",
+      "pl": "N-Nie może być..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 1,
+      "start_frame": 488,
+      "end_frame": 535,
+      "en": "Stop!",
+      "pl": "Stój!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 2,
+      "start_frame": 692,
+      "end_frame": 801,
+      "en": "H-Hidetada-sama...!",
+      "pl": "P-Panie Hidetada...!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 3,
+      "start_frame": 951,
+      "end_frame": 1038,
+      "en": "There's no need for you to dirty your hands.",
+      "pl": "Nie ma potrzeby, by brudził pan swoje ręce."
+    },
+    {
+      "track_offset": 498620,
+      "index": 4,
+      "start_frame": 1066,
+      "end_frame": 1180,
+      "en": "This man is my responsibility as Shogun.",
+      "pl": "Ten człowiek jest moją odpowiedzialnością jako Sioguna."
+    },
+    {
+      "track_offset": 498620,
+      "index": 5,
+      "start_frame": 1185,
+      "end_frame": 1298,
+      "en": "Hidetada-sama...",
+      "pl": "Panie Hidetada..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 6,
+      "start_frame": 1334,
+      "end_frame": 1409,
+      "en": "I finally see it now.",
+      "pl": "Teraz wszystko rozumiem."
+    },
+    {
+      "track_offset": 498620,
+      "index": 7,
+      "start_frame": 1428,
+      "end_frame": 1543,
+      "en": "My brother's death, the purpose of this island...",
+      "pl": "Śmierć mojego brata, cel tej wyspy..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 8,
+      "start_frame": 1555,
+      "end_frame": 1645,
+      "en": "All of it was your doing.",
+      "pl": "Wszystko to było twoje sprawki."
+    },
+    {
+      "track_offset": 498620,
+      "index": 9,
+      "start_frame": 1746,
+      "end_frame": 1858,
+      "en": "I trusted you too much...",
+      "pl": "Zbyt ci ufałem..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 10,
+      "start_frame": 1868,
+      "end_frame": 2008,
+      "en": "I let your sweet words deceive me and blind me to the truth.",
+      "pl": "Pozwoliłem, by twoje słowa mnie zmyliły i zaślepiły na prawdę."
+    },
+    {
+      "track_offset": 498620,
+      "index": 11,
+      "start_frame": 2061,
+      "end_frame": 2154,
+      "en": "Why didn't I doubt you more...?",
+      "pl": "Czemu nie zacząłem cię podejrzewać...?"
+    },
+    {
+      "track_offset": 498620,
+      "index": 12,
+      "start_frame": 2177,
+      "end_frame": 2423,
+      "en": "Why didn't I listen to my brother five years ago \nwhen he told me to be wary of you...?",
+      "pl": "Czemu nie posłuchałem brata pięć lat temu,\ngdy ostrzegał mnie przed tobą...?"
+    },
+    {
+      "track_offset": 498620,
+      "index": 13,
+      "start_frame": 2474,
+      "end_frame": 2635,
+      "en": "Tenkai... I cannot blame you alone.",
+      "pl": "Tenkai... Nie mogę winić tylko ciebie."
+    },
+    {
+      "track_offset": 498620,
+      "index": 14,
+      "start_frame": 2658,
+      "end_frame": 2724,
+      "en": "The fault also lies with me.",
+      "pl": "Wina spoczywa również na mnie."
+    },
+    {
+      "track_offset": 498620,
+      "index": 15,
+      "start_frame": 2810,
+      "end_frame": 2929,
+      "en": "Y-You're telling me this now...!?",
+      "pl": "T-Ty mi to mówisz teraz...!?"
+    },
+    {
+      "track_offset": 498620,
+      "index": 16,
+      "start_frame": 2932,
+      "end_frame": 3148,
+      "en": "Y-You fool, I'm the reason the Bakufu is what it is today!",
+      "pl": "T-Ty głupcze, to ja jestem odpowiedzialny za to, jakim jest\nBakufu!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 17,
+      "start_frame": 3177,
+      "end_frame": 3220,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "track_offset": 498620,
+      "index": 18,
+      "start_frame": 3243,
+      "end_frame": 3375,
+      "en": "That's why I must take responsibility.",
+      "pl": "Dlatego muszę wziąć na siebie odpowiedzialność."
+    },
+    {
+      "track_offset": 498620,
+      "index": 19,
+      "start_frame": 3388,
+      "end_frame": 3497,
+      "en": "I will kill you and reform our world.",
+      "pl": "Zabiję cię i odnowię ten świat."
+    },
+    {
+      "track_offset": 498620,
+      "index": 20,
+      "start_frame": 3636,
+      "end_frame": 3742,
+      "en": "You shouldn't be the one to kill him.",
+      "pl": "To nie ty powinieneś go zabić."
+    },
+    {
+      "track_offset": 498620,
+      "index": 21,
+      "start_frame": 3744,
+      "end_frame": 3835,
+      "en": "M-Miyamoto-dono...",
+      "pl": "M-Miyamoto-dono..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 22,
+      "start_frame": 3872,
+      "end_frame": 4041,
+      "en": "Going forward, your hands must remain clean.",
+      "pl": "Od teraz twoje ręce muszą pozostać czyste."
+    },
+    {
+      "track_offset": 498620,
+      "index": 23,
+      "start_frame": 4074,
+      "end_frame": 4191,
+      "en": "No matter how much you hate this man....",
+      "pl": "Niezależnie od tego, jak bardzo nienawidzisz tego człowieka…"
+    },
+    {
+      "track_offset": 498620,
+      "index": 24,
+      "start_frame": 4210,
+      "end_frame": 4549,
+      "en": "Your brother, Yuki Hideyasu...\nHe was thinking of you, even in his final moments.",
+      "pl": "Twój brat, Yuki Hideyasu…\nMyślał o tobie nawet w ostatnich chwilach."
+    },
+    {
+      "track_offset": 498620,
+      "index": 25,
+      "start_frame": 4732,
+      "end_frame": 4802,
+      "en": "You have a duty as Shogun...",
+      "pl": "Masz obowiązek jako Siogun…"
+    },
+    {
+      "track_offset": 498620,
+      "index": 26,
+      "start_frame": 4825,
+      "end_frame": 4957,
+      "en": "To make this country one where people\nno longer have to kill one another.",
+      "pl": "Stworzyć kraj, w którym ludzie\nnie będą musieli się nawzajem zabijać."
+    },
+    {
+      "track_offset": 498620,
+      "index": 27,
+      "start_frame": 4985,
+      "end_frame": 5149,
+      "en": "That is why you mustn't kill this man.",
+      "pl": "Dlatego nie możesz zabić tego człowieka."
+    },
+    {
+      "track_offset": 498620,
+      "index": 28,
+      "start_frame": 5807,
+      "end_frame": 5851,
+      "en": "Haruka...",
+      "pl": "Haruka…"
+    },
+    {
+      "track_offset": 498620,
+      "index": 29,
+      "start_frame": 5877,
+      "end_frame": 5931,
+      "en": "Sorry I took so long.",
+      "pl": "Przepraszam, że tak długo mnie nie było."
+    },
+    {
+      "track_offset": 498620,
+      "index": 30,
+      "start_frame": 5955,
+      "end_frame": 6003,
+      "en": "Uncle Kaz!",
+      "pl": "Wujku Kaz!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 31,
+      "start_frame": 6299,
+      "end_frame": 6353,
+      "en": "...I'll never leave you again.",
+      "pl": "...Nigdy cię więcej nie zostawię."
+    },
+    {
+      "track_offset": 498620,
+      "index": 32,
+      "start_frame": 6746,
+      "end_frame": 6822,
+      "en": "Naive fools!",
+      "pl": "Naiwni głupcy!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 33,
+      "start_frame": 6824,
+      "end_frame": 6929,
+      "en": "Did you really think this was over!?",
+      "pl": "Naprawdę myślałeś, że to już koniec?!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 34,
+      "start_frame": 6934,
+      "end_frame": 6980,
+      "en": "Tenkai...!",
+      "pl": "Tenkai…!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 35,
+      "start_frame": 6992,
+      "end_frame": 7161,
+      "en": "Nankobo Tenkai will never die!",
+      "pl": "Nankobo Tenkai nigdy nie zginie!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 36,
+      "start_frame": 7164,
+      "end_frame": 7259,
+      "en": "I am immortal!",
+      "pl": "Jestem nieśmiertelny!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 37,
+      "start_frame": 7270,
+      "end_frame": 7338,
+      "en": "Behold!",
+      "pl": "Oto!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 38,
+      "start_frame": 7682,
+      "end_frame": 7744,
+      "en": "My compatriots!",
+      "pl": "Moi ludzie!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 39,
+      "start_frame": 7747,
+      "end_frame": 7865,
+      "en": "These are the men who will carry on my will!",
+      "pl": "To oni poprowadzą dalej moją wolę!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 40,
+      "start_frame": 7873,
+      "end_frame": 8057,
+      "en": "I'll kill you all on this island, and create a new Bakufu!",
+      "pl": "Wykończę was wszystkich na tej wyspie i stworzę nowy szogunat!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 41,
+      "start_frame": 8061,
+      "end_frame": 8188,
+      "en": "The entire realm will be mine!",
+      "pl": "Całe królestwo będzie moje!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 42,
+      "start_frame": 8201,
+      "end_frame": 8251,
+      "en": "Tenkai...!",
+      "pl": "Tenkai...!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 43,
+      "start_frame": 8490,
+      "end_frame": 8548,
+      "en": "K-Kojiro...",
+      "pl": "K-Kojiro..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 44,
+      "start_frame": 8566,
+      "end_frame": 8643,
+      "en": "Why would anyone carry on your will?",
+      "pl": "Komu miałoby zależeć na twojej woli?"
+    },
+    {
+      "track_offset": 498620,
+      "index": 45,
+      "start_frame": 8667,
+      "end_frame": 8802,
+      "en": "You're the one who's going to die here!",
+      "pl": "To ty tu zginiesz!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 46,
+      "start_frame": 9280,
+      "end_frame": 9326,
+      "en": "Kojiro!",
+      "pl": "Kojiro!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 47,
+      "start_frame": 9453,
+      "end_frame": 9571,
+      "en": "I'm all right... but...",
+      "pl": "Dam radę... ale..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 48,
+      "start_frame": 9815,
+      "end_frame": 9959,
+      "en": "Tenkai's dead...\nThey should have no reason to fight now...!",
+      "pl": "Tenkai nie żyje...\nNie powinni mieć teraz powodu do walki...!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 49,
+      "start_frame": 9961,
+      "end_frame": 10113,
+      "en": "No, they're the inheritors of his will.",
+      "pl": "Nie, oni są spadkobiercami jego woli."
+    },
+    {
+      "track_offset": 498620,
+      "index": 50,
+      "start_frame": 10116,
+      "end_frame": 10384,
+      "en": "Even with Tenkai dead, they intend to kill \nHidetada-sama and overthrow the Bakufu.",
+      "pl": "Nawet po śmierci Tenkaia, zamierzają zabić\nHidetadę i obalić siogunat."
+    },
+    {
+      "track_offset": 498620,
+      "index": 51,
+      "start_frame": 10445,
+      "end_frame": 10564,
+      "en": "This is the end...",
+      "pl": "To już koniec..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 52,
+      "start_frame": 11131,
+      "end_frame": 11175,
+      "en": "I'm off.",
+      "pl": "Znikam."
+    },
+    {
+      "track_offset": 498620,
+      "index": 53,
+      "start_frame": 11178,
+      "end_frame": 11222,
+      "en": "Huh!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 54,
+      "start_frame": 11251,
+      "end_frame": 11390,
+      "en": "You'll leave this island with the others.",
+      "pl": "Opuścisz tę wyspę razem z innymi."
+    },
+    {
+      "track_offset": 498620,
+      "index": 55,
+      "start_frame": 11399,
+      "end_frame": 11444,
+      "en": "Huh? But...",
+      "pl": "Co? Ale..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 56,
+      "start_frame": 11445,
+      "end_frame": 11571,
+      "en": "Please, do as I say.",
+      "pl": "Proszę, zrób, jak mówię."
+    },
+    {
+      "track_offset": 498620,
+      "index": 57,
+      "start_frame": 11727,
+      "end_frame": 11860,
+      "en": "Don't tell me you're going to take them on by yourself...!?",
+      "pl": "Nie mów mi, że chcesz zmierzyć się z nimi sam?!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 58,
+      "start_frame": 11933,
+      "end_frame": 12065,
+      "en": "...No! Don't do it! Uncle Kaz!",
+      "pl": "...Nie! Nie rób tego! Wujku Kaz!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 59,
+      "start_frame": 12098,
+      "end_frame": 12193,
+      "en": "Please! Leave with us!",
+      "pl": "Proszę! Wyjdź z nami!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 60,
+      "start_frame": 12197,
+      "end_frame": 12265,
+      "en": "Didn't you say you'd never leave me again!?",
+      "pl": "Czyżbyś nie obiecał, że nigdy mnie nie zostawisz?!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 61,
+      "start_frame": 12268,
+      "end_frame": 12326,
+      "en": "Please, Uncle Kaz!",
+      "pl": "Proszę, wujku Kaz!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 62,
+      "start_frame": 12616,
+      "end_frame": 12665,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "track_offset": 498620,
+      "index": 63,
+      "start_frame": 12698,
+      "end_frame": 12741,
+      "en": "Haruka.",
+      "pl": "Haruka."
+    },
+    {
+      "track_offset": 498620,
+      "index": 64,
+      "start_frame": 12810,
+      "end_frame": 12950,
+      "en": "That day you gave me your one ryo...",
+      "pl": "Tamtego dnia dałeś mi jednego ryo..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 65,
+      "start_frame": 13006,
+      "end_frame": 13149,
+      "en": "That one ryo changed my life.",
+      "pl": "Ten jeden ryo zmienił moje życie."
+    },
+    {
+      "track_offset": 498620,
+      "index": 66,
+      "start_frame": 13198,
+      "end_frame": 13385,
+      "en": "If I hadn't met you, I would've never\nrealized what truly matters in life.",
+      "pl": "Gdybym cię nie poznał, nigdy nie\nzrozumiałbym, co w życiu najważniejsze."
+    },
+    {
+      "track_offset": 498620,
+      "index": 67,
+      "start_frame": 13438,
+      "end_frame": 13495,
+      "en": "Haruka...",
+      "pl": "Haruka..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 68,
+      "start_frame": 13556,
+      "end_frame": 13620,
+      "en": "I love you.",
+      "pl": "Kocham cię."
+    },
+    {
+      "track_offset": 498620,
+      "index": 69,
+      "start_frame": 13782,
+      "end_frame": 13934,
+      "en": "You gave me... a new life.",
+      "pl": "Dałeś mi... nowe życie."
+    },
+    {
+      "track_offset": 498620,
+      "index": 70,
+      "start_frame": 13947,
+      "end_frame": 14199,
+      "en": "Now, it's my turn...\nLet me give you a new life.",
+      "pl": "Teraz ja się odwdzięczę...\nPozwól mi dać ci nowe życie."
+    },
+    {
+      "track_offset": 498620,
+      "index": 71,
+      "start_frame": 14217,
+      "end_frame": 14284,
+      "en": "Uncle Kaz...",
+      "pl": "Wujku Kaz..."
+    },
+    {
+      "track_offset": 498620,
+      "index": 72,
+      "start_frame": 15060,
+      "end_frame": 15131,
+      "en": "I'm your opponent!",
+      "pl": "Jestem twoim przeciwnikiem!"
+    },
+    {
+      "track_offset": 498620,
+      "index": 73,
+      "start_frame": 15145,
+      "end_frame": 15294,
+      "en": "Miyamoto Musashi ^ come and get me!",
+      "pl": "Miyamoto Musashi ^ chodź po mnie!"
+    }
+  ]
+}

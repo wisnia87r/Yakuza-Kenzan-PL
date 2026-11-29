@@ -1,0 +1,153 @@
+{
+  "cutscene": "c12_0130",
+  "par_file": "USRDIR/bin/auth/c12_0130/c12_0130.par",
+  "cmn_par": "C12_0130_cmn.par",
+  "line_count": 18,
+  "word_count": 120,
+  "entries": [
+    {
+      "track_offset": 100872,
+      "index": 1,
+      "start_frame": 360,
+      "end_frame": 510,
+      "en": "Tomorrow... the battle with Osaka will finally begin.",
+      "pl": "Jutro... wreszcie rozpocznie się bitwa o Osakę."
+    },
+    {
+      "track_offset": 100872,
+      "index": 2,
+      "start_frame": 532,
+      "end_frame": 693,
+      "en": "Those of you here tonight have a vital task to complete.",
+      "pl": "Ci, którzy zebraliście się dziś wieczorem, macie do\nwykonania niezwykle ważną misję."
+    },
+    {
+      "track_offset": 100872,
+      "index": 3,
+      "start_frame": 715,
+      "end_frame": 908,
+      "en": "It concerns Hidetada-sama's daughter,\nwho is being held at Osaka Castle.",
+      "pl": "Dotyczy ona córki Hidetady-sama,\nuwięzionej w zamku w Osace."
+    },
+    {
+      "track_offset": 100872,
+      "index": 4,
+      "start_frame": 926,
+      "end_frame": 1028,
+      "en": "Our mission is to rescue Senhime-sama!",
+      "pl": "Naszym zadaniem jest uratowanie Senhime-sama!"
+    },
+    {
+      "track_offset": 100872,
+      "index": 5,
+      "start_frame": 1096,
+      "end_frame": 1211,
+      "en": "We'll launch a surprise attack on the enemy camp and sneak in.",
+      "pl": "Uderzymy znienacka na obóz wroga i się wkradniemy."
+    },
+    {
+      "track_offset": 100872,
+      "index": 6,
+      "start_frame": 1235,
+      "end_frame": 1336,
+      "en": "It will be an extremely dangerous operation.",
+      "pl": "Będzie to niezwykle niebezpieczna operacja."
+    },
+    {
+      "track_offset": 100872,
+      "index": 7,
+      "start_frame": 1386,
+      "end_frame": 1540,
+      "en": "...How about it? Do we have any volunteers?",
+      "pl": "...Jak to widzicie? Zgłasza się ktoś na ochotnika?"
+    },
+    {
+      "track_offset": 100872,
+      "index": 8,
+      "start_frame": 1661,
+      "end_frame": 1723,
+      "en": "I...",
+      "pl": "Ja..."
+    },
+    {
+      "track_offset": 100872,
+      "index": 9,
+      "start_frame": 1733,
+      "end_frame": 1838,
+      "en": "I'll volunteer.",
+      "pl": "Zgłaszam się."
+    },
+    {
+      "track_offset": 100872,
+      "index": 10,
+      "start_frame": 1868,
+      "end_frame": 1976,
+      "en": "Are you sure about this?",
+      "pl": "Czy jesteś tego pewien?"
+    },
+    {
+      "track_offset": 100872,
+      "index": 11,
+      "start_frame": 1983,
+      "end_frame": 2026,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 100872,
+      "index": 12,
+      "start_frame": 2061,
+      "end_frame": 2187,
+      "en": "I didn't come all this way in search of empty fame.",
+      "pl": "Nie przemierzyłem tej długiej drogi w pogoni za próżną sławą."
+    },
+    {
+      "track_offset": 100872,
+      "index": 13,
+      "start_frame": 2205,
+      "end_frame": 2291,
+      "en": "There's no way I'm backing out now.",
+      "pl": "Nie wycofam się."
+    },
+    {
+      "track_offset": 100872,
+      "index": 14,
+      "start_frame": 2311,
+      "end_frame": 2356,
+      "en": "Besides...",
+      "pl": "Poza tym..."
+    },
+    {
+      "track_offset": 100872,
+      "index": 15,
+      "start_frame": 2360,
+      "end_frame": 2410,
+      "en": "...Yes?",
+      "pl": "...Tak?"
+    },
+    {
+      "track_offset": 100872,
+      "index": 16,
+      "start_frame": 2446,
+      "end_frame": 2747,
+      "en": "...I want to live my life like he did.\nLike the man who once saved this country, Miyamoto Musashi!",
+      "pl": "...Chcę żyć tak, jak on.\nTak jak człowiek, który niegdyś ocalił ten kraj, Miyamoto Musashi!"
+    },
+    {
+      "track_offset": 100872,
+      "index": 17,
+      "start_frame": 3573,
+      "end_frame": 3755,
+      "en": "Your spirit... will never die...",
+      "pl": "Twój duch... nigdy nie zginie..."
+    },
+    {
+      "track_offset": 100872,
+      "index": 18,
+      "start_frame": 3875,
+      "end_frame": 4001,
+      "en": "Are ya watchin', Musashi-chan?",
+      "pl": "Oglądasz to, Musashi-chan?"
+    }
+  ]
+}

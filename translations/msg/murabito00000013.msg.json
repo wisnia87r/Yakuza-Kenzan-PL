@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000013.msg",
+  "speakers_hint": [
+    "Shakedown Artist"
+  ],
+  "line_count": 6,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, I ain't seen ya 'round before.",
+      "pl": "Hej, nie widziałem cię wcześniej po tych stronach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "How about ya pay the toll before passin' through here?",
+      "pl": "Może zapłacisz myto, zanim przejdziesz dalej?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Guh...\nY-You're way too strong...",
+      "pl": "Ugh...\nJesteś zbyt silny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I'll remember this...",
+      "pl": "Zapamiętam to..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'll remember this...",
+      "pl": "Zapamiętam to..."
+    }
+  ]
+}

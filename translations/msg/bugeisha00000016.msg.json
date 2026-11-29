@@ -1,0 +1,45 @@
+{
+  "file": "bugeisha00000016.msg",
+  "speakers_hint": [
+    "Cocky Bugeisha"
+  ],
+  "line_count": 5,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "There's not a man alive who can defeat me.\nI'll take you down in one strike!",
+      "pl": "Nie ma człowieka, który mógłby mnie pokonać.\nZlikwiduję cię jednym cięciem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "...Damn...",
+      "pl": "...Cholera..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "If only my arm wasn't giving me so much trouble!\nConsider yourself lucky...",
+      "pl": "Gdyby nie ten ból w ramieniu!\nUważaj się za szczęściarza..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hmph... You got lucky today.",
+      "pl": "Hmph... Dziś miałeś szczęście."
+    }
+  ]
+}

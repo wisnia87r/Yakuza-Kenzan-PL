@@ -1,0 +1,113 @@
+{
+  "cutscene": "c21_0020",
+  "par_file": "USRDIR/bin/auth/c21_0020/c21_0020.par",
+  "cmn_par": "C21_0020_cmn.par",
+  "line_count": 13,
+  "word_count": 39,
+  "entries": [
+    {
+      "track_offset": 17168,
+      "index": 0,
+      "start_frame": 84,
+      "end_frame": 129,
+      "en": "I...",
+      "pl": "Ja..."
+    },
+    {
+      "track_offset": 17168,
+      "index": 1,
+      "start_frame": 165,
+      "end_frame": 290,
+      "en": "I can't trust you anymore!",
+      "pl": "Nie mogę ci już ufać!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 2,
+      "start_frame": 295,
+      "end_frame": 351,
+      "en": "Akimoto-san!",
+      "pl": "Akimoto-san!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 3,
+      "start_frame": 369,
+      "end_frame": 492,
+      "en": "If you truly care about me...",
+      "pl": "Jeśli naprawdę mnie kochasz..."
+    },
+    {
+      "track_offset": 17168,
+      "index": 4,
+      "start_frame": 540,
+      "end_frame": 625,
+      "en": "Then die with me!",
+      "pl": "To umrzyj ze mną!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 5,
+      "start_frame": 626,
+      "end_frame": 654,
+      "en": "Hey!",
+      "pl": "Hej!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 6,
+      "start_frame": 655,
+      "end_frame": 714,
+      "en": "Stop it, Dad!",
+      "pl": "Przestań, tato!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 7,
+      "start_frame": 754,
+      "end_frame": 837,
+      "en": "Huh? Dad?",
+      "pl": "Co? Tato?"
+    },
+    {
+      "track_offset": 17168,
+      "index": 8,
+      "start_frame": 968,
+      "end_frame": 1048,
+      "en": "Don't fight with Mom!",
+      "pl": "Nie walcz z mamą!"
+    },
+    {
+      "track_offset": 17168,
+      "index": 9,
+      "start_frame": 1074,
+      "end_frame": 1161,
+      "en": "Mizuki's your mother...?",
+      "pl": "Mizuki to twoja matka...?"
+    },
+    {
+      "track_offset": 17168,
+      "index": 10,
+      "start_frame": 1162,
+      "end_frame": 1249,
+      "en": "That's right, Akimoto-san.",
+      "pl": "Tak jest, Akimoto-san."
+    },
+    {
+      "track_offset": 17168,
+      "index": 11,
+      "start_frame": 1265,
+      "end_frame": 1390,
+      "en": "This girl is our daughter.",
+      "pl": "Ta dziewczyna jest naszą córką."
+    },
+    {
+      "track_offset": 17168,
+      "index": 12,
+      "start_frame": 1421,
+      "end_frame": 1493,
+      "en": "W-What!?",
+      "pl": "C-Co?!"
+    }
+  ]
+}

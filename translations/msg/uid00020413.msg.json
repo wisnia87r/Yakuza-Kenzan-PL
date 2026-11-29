@@ -1,0 +1,192 @@
+{
+  "file": "uid00020413.msg",
+  "speakers_hint": [
+    "Hanaokaya Shopkeeper",
+    "Keisuke",
+    "Kiryu",
+    "Bystanders",
+    "Kyorokyoro",
+    "Female Bystander",
+    "Male Bystander",
+    "Keisuke and Hanaoka"
+  ],
+  "line_count": 25,
+  "word_count": 261,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ahh...!\nAll of my stuff is ruined now because of that chaos!\nSeriously, what was wrong with those guys!?",
+      "pl": "Ach...!\nCały mój dobytek zrujnowany przez ten chaos!\nSerio, co im się ubzdurało?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "This guy gave me this sword, he said it would bring in business.",
+      "pl": "Ten człowiek dał mi ten miecz, mówił, że przyciągnie\nklientów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "But instead of actual customers, it attracted a bunch of\ntroublemakers...",
+      "pl": "Ale zamiast klientów, zwabił tylko\nbandę awanturników..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Sorry about that.",
+      "pl": "...Przepraszam za to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "So that's what happened... Well, guess that's what happens when\nyou try to get rich by relyin' on a sword instead of hard work.\nNothin' beats earnin' your keep with sweat and effort.",
+      "pl": "Tak to jest... Cóż, tak bywa, kiedy próbuje się zrobić\nmajątek, polegając na mieczu, a nie na ciężkiej pracy. Nic nie\nzastąpi uczciwie zarobionych pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well, before that I've gotta figure out how to fix up my\nshop first...",
+      "pl": "No cóż, zanim cokolwiek, muszę najpierw naprawić swój\nsklep..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "That's true... Still, a beckoning sword?\nIf only there was something that really could bring in customers...",
+      "pl": "Masz rację... Wciąż ten wabiący miecz?\nSzkoda, że nie ma czegoś, co naprawdę przyciągałoby\nklientów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "*voices*...",
+      "pl": "*głosy*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Hm...?",
+      "pl": "Hm...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "We're being surrounded by a whole crowd of customers!\nWe gotta act fast!",
+      "pl": "Jesteśmy otoczeni tłumem klientów!\nMusimy działać szybko!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Huh? What's going on?",
+      "pl": "Co? Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Have we ever had this many people around our shops before?\nWe gotta draw 'em in! Let 'em know we're here!",
+      "pl": "Czy kiedykolwiek mieliśmy tyle ludzi wokół naszych\nsklepów?\nMusimy ich zwabić! Dajcie znać, że jesteśmy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "O-Oh, I see...\nBut didn't your shop get wrecked, Hanaoka-han?",
+      "pl": "O-Och, rozumiem...\nAle czy twój sklep nie został zniszczony, Hanaoka-han?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "That doesn't matter!\nI'll help out at your place, Keisuke-han!\nYour products are great, they'll sell for sure!",
+      "pl": "To nic nie zmienia!\nPomogę ci w twoim sklepie, Keisuke-han!\nTwoje produkty są świetne, na pewno się sprzedadzą!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Really!?\nI'd be saved with a smooth-talker like you!",
+      "pl": "Naprawdę!?\nByłbym uratowany z takim gadułą jak ty!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "We don't need this sword anymore now that we've got a crowd.\nHere, you can have it back.",
+      "pl": "Nie potrzebujemy już tego miecza, skoro mamy tłum.\nProszę, weź go z powrotem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got the <Color:255,255,200,255>Beckoning Sword<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wabiący Miecz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Well, we've got shops to run, so we'll get goin'.",
+      "pl": "No dobrze, mamy sklepy do prowadzenia, więc ruszamy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Please stop by again sometime.",
+      "pl": "Proszę, odwiedź nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Yeah.\nGood luck, you two.",
+      "pl": "Tak.\nPowodzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "All right, all right!\nIf you wanna know what just happened here, step right in!!",
+      "pl": "Dobra, dobra!\nJeśli chcesz wiedzieć, co się tu przed chwilą wydarzyło,\nwejdź śmiało!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "What's this?",
+      "pl": "Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Might as well do some shoppin' while I'm here.",
+      "pl": "Może przy okazji coś kupię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Welcome!!",
+      "pl": "Witajcie!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

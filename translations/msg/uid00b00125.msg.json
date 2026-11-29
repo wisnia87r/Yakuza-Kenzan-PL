@@ -1,0 +1,53 @@
+{
+  "file": "uid00b00125.msg",
+  "speakers_hint": [
+    "Yosuke",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Did ya get my letter?\nI've been waiting for ya!",
+      "pl": "Otrzymałeś mój list?\nCzekam na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "That dog won't get off my cologne sachet...",
+      "pl": "Ten kundel nie chce zejść z mojego woreczka\nzapachowego..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I'm not very good with dogs, you see...\nAll I can do is watch from a distance.",
+      "pl": "Nie przepadam za psami, rozumiesz...\nPotrafię tylko patrzeć z daleka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Please, I'm begging you.\nCan ya get rid of that dog somehow?\nMaybe he'll go away if ya give him a treat.",
+      "pl": "Błagam cię, proszę.\nCzy możesz jakoś pozbyć się tego psa?\nMoże odejdzie, jeśli go czymś nakarmisz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Please.\nCan ya get rid of that dog somehow?",
+      "pl": "Proszę.\nCzy możesz jakoś pozbyć się tego psa?"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "uid008305f5.msg",
+  "speakers_hint": [
+    "Shirayuki"
+  ],
+  "line_count": 2,
+  "word_count": 19,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-han!\nPlease help that man!",
+      "pl": "Kiryu-han!\nProszę, pomóż temu człowiekowi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "He was tellin' the truth back there!\nSo please help him, I'm beggin' ya!",
+      "pl": "Mówił prawdę przed chwilą!\nBłagam, pomóż mu!"
+    }
+  ]
+}

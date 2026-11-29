@@ -1,0 +1,53 @@
+{
+  "file": "uid00c001f9.msg",
+  "speakers_hint": [
+    "Swordsman",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 97,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The guy with the eyepatch I just saw... wasn't that Shishido Baiken,\nthe infamous bandit? I remember seeing him on a wanted poster.",
+      "pl": "Ten facet z opaską na oku, którego przed chwilą widziałem...\nczy to nie Shishido Baiken, ten niesławny zbójca? Pamiętam, że\nwidziałem jego portret na plakacie poszukiwanym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Baiken should've had a yujo with him.\nI'm pursuing him right now, but......",
+      "pl": "Baiken powinien mieć przy sobie yujo.\nŚcigam go teraz, ale..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "They left through the main gate and headed east.\nYou'd better hurry if you're going after him.",
+      "pl": "Uciekli przez główną bramę na wschód.\nLepiej się pospiesz, jeśli chcesz go dogonić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "To think he wasn't satisfied with stealing treasure and resorted\nto kidnapping instead... what a vile individual!",
+      "pl": "Gdyby pomyśleć, że kradzież skarbów mu nie wystarczyła\ni sięgnął po porwanie... jaki podły człowiek!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I know they say this is a town where money talks, but I still can't\nfathom that they'd let criminal scum like him into Gion......",
+      "pl": "Wiem, że mówią, iż w tym mieście pieniądze rządzą, ale\nwciąż nie mogę pojąć, że pozwalają takiemu śmieciowi jak\non wchodzić do Gion..."
+    }
+  ]
+}

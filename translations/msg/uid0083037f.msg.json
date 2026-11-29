@@ -1,0 +1,672 @@
+{
+  "file": "uid0083037f.msg",
+  "speakers_hint": [
+    "Hanamaru",
+    "Kiryu",
+    "Hanamaru's Father",
+    "0183038a",
+    "dummy"
+  ],
+  "line_count": 94,
+  "word_count": 459,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Medicine... If only we had something to stop a heart attack...",
+      "pl": "Leki... Szkoda, że nie mamy czegoś na zawał..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "At this rate, my dad...\nHe might die...",
+      "pl": "W tym tempie mój ojciec...\nMoże zginąć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Kiryu-han! I'm beggin' ya!\nPlease save my dad!",
+      "pl": "Kiryu-han! Błagam cię!\nRatuj mojego ojca!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I got something!",
+      "pl": "Mam coś!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Kiryu-han!",
+      "pl": "Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Here, try this.",
+      "pl": "Proszę, spróbuj tego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "You gave him a <Color:255,255,200,255>Blazing Fire Pill<Color:Default>.",
+      "pl": "Dałeś mu <Color:255,255,200,255>Pigułkę Płonącego Ognia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...Dad, how do ya feel?",
+      "pl": "...Ojcze, jak się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "...Well?",
+      "pl": "...No?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...Hm?\nSomehow, my tongue feels all tingly...",
+      "pl": "...Hm?\nJakoś dziwnie czuję mrowienie w języku..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "...Dad, what's wrong?",
+      "pl": "...Ojcze, co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...*cough*... *cough*!",
+      "pl": "...*kaszel*... *kaszel*!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I-It's hooooot!!!",
+      "pl": "O-Ogień!!! Jest tu gorąco!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "M-My mouth is on fire!!!!",
+      "pl": "M-Moje usta płoną!!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "A-Are you tryin' to kill me!?\nThis is just a lump of togarashi!!!!",
+      "pl": "C-Czy próbujesz mnie zabić!?\nTo tylko grudka togarashi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "You gave him a <Color:255,255,200,255>Jet-Black Pill<Color:Default>.",
+      "pl": "Dałeś mu <Color:255,255,200,255>Czarną Pigułkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "...Dad, how do ya feel?",
+      "pl": "...Ojcze, jak się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "...Well?",
+      "pl": "...No?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "...It's kind of sweet and tasty.",
+      "pl": "...Jest całkiem słodkie i smaczne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "...Dad, are you better now?",
+      "pl": "...Ojcze, już lepiej?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Well, I do feel a bit better...",
+      "pl": "No, czuję się trochę lepiej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "...*cough*... *cough*!",
+      "pl": "...*kaszel*... *kaszel*!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "T-This is just a regular piece of candy!!!",
+      "pl": "T-To tylko zwykły cukierek!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "You gave him a <Color:255,255,200,255>Gold Pill<Color:Default>.",
+      "pl": "Dałeś mu <Color:255,255,200,255>Złotą Pigułkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "...Dad, how do ya feel?",
+      "pl": "...Ojcze, jak się pan czuje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "...Well?",
+      "pl": "...No?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "...That was easy to swallow.",
+      "pl": "...Łatwo się to przełknęło."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "It melted right in my mouth...",
+      "pl": "Rozpuściło się w ustach..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "...I'm startin' to feel really good.",
+      "pl": "...Zaczynam się czuć naprawdę dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "...I see lots of butterflies flyin' in front of me.",
+      "pl": "...Widzę mnóstwo motyli latających przede mną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Aha.",
+      "pl": "Aha."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Ahahahahahaha.",
+      "pl": "Ahahahahahaha."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "I feel so happy~",
+      "pl": "Czuję się tak szczęśliwy~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Dad...?",
+      "pl": "Ojcze...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "...*cough*... *cough*!",
+      "pl": "...*kaszel*... *kaszel*!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "T-This is a mushroom! It's drugs!",
+      "pl": "T-To grzyb! To narkotyk!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "I-I can't breathe!!!",
+      "pl": "N-nie mogę oddychać!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Dad!\nAre you okay!?",
+      "pl": "Ojcze!\nCzy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Kiryu-han!\nThis isn't working!",
+      "pl": "Kiryu-han!\nTo nie działa!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Bring something proper!",
+      "pl": "Przynieś coś porządnego!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Hang on!",
+      "pl": "Wytrzymaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "You gave him a <Color:255,255,200,255>Exotic Pill<Color:Default>.",
+      "pl": "Dałeś mu <Color:255,255,200,255>Egzotyczną Pigułkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "...Dad, how do ya feel?",
+      "pl": "...Ojcze, jak się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "...Well?",
+      "pl": "...No?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "...B-Bitter!!!",
+      "pl": "...G-Gorzkie!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "...I've never had something this bitter before.",
+      "pl": "...Nigdy nie piłem czegoś tak gorzkiego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "...I can't stand it!",
+      "pl": "...Nie mogę tego znieść!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Dad!\nAre you okay!?",
+      "pl": "Ojcze!\nCzy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "Ughhhhh...\nI-It hurts...",
+      "pl": "Ughhhhh...\nB-boli..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "Dad!\nDad!!!",
+      "pl": "Ojcze!\nOjcze!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "...Guess I was too late.",
+      "pl": "...Wygląda na to, że za późno."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "Daaaaaaaaaaaad!",
+      "pl": "Oooojcze!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "Huh?\nThe pain... it stopped.",
+      "pl": "Hm?\nBól... ustał."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "...And my body feels lighter than before.",
+      "pl": "...I czuję się lżejszy niż wcześniej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "...Dad?",
+      "pl": "...Ojcze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "Hahahaha.\nSeems I've made a full recovery.",
+      "pl": "Hahahaha.\nWygląda na to, że w pełni odzyskałem siły."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "T-Thank goodness~",
+      "pl": "Uff, na szczęście~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "You must be Kiryu-han, right?\nHanamaru's told me all about ya.",
+      "pl": "Musisz być Kiryu-han, prawda?\nHanamaru opowiadała mi o tobie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "I may have failed her as a father, but please take good care\nof Hanamaru.",
+      "pl": "Może zawiodłem ją jako ojciec, ale proszę, dobrze się nią\nopiekuj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "Dad...",
+      "pl": "Ojcze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "...Well, since I'm feelin' better now,\nI think I'll walk home.",
+      "pl": "...No dobrze, skoro już się lepiej czuję,\npomyślę o drodze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "All right then, Hanamaru.\nDo your best, now.\nSee ya.",
+      "pl": "Dobrze, Hanamaru.\nPostaraj się.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Kiryu-han... Really, thank ya so much...",
+      "pl": "Kiryu-han... Naprawdę, bardzo dziękuję..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "No, it's nothing.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 85,
+      "en": "If you hadn't been here... my dad might've died.",
+      "pl": "Gdyby nie ty... mój ojciec mógłby zginąć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 86,
+      "en": "...Please, let me thank ya properly.",
+      "pl": "...Proszę, pozwól mi ci to jakoś wynagrodzić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 87,
+      "en": "Don't worry about it.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "If it's with you, Kiryu-han...\nI...",
+      "pl": "Jeśli to z tobą, Kiryu-han...\nJa..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 89,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 90,
+      "en": "Just for today... please stay with me...",
+      "pl": "Przynajmniej na dziś... zostań ze mną..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Kiryu-han!\nThis is terrible!",
+      "pl": "Kiryu-han!\nTo straszne!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "My dad isn't feeling well!",
+      "pl": "Mój ojciec źle się czuje!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Ugh...\nI-I can't breathe...",
+      "pl": "Ugh...\nN-nie mogę oddychać..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "I was hopin' to introduce ya to my dad, Kiryu-han.\nI brought him here, since we had the chance, but...",
+      "pl": "Miałam nadzieję przedstawić panu mojego ojca, Kiryu-han.\nPrzyprowadziłam go tutaj, skoro nadarzyła się okazja,\nale..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "He said his heart was hurtin' and then suddenly collapsed...",
+      "pl": "Powiedział, że boli go serce i nagle upadł..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "This is my fault...\nI shouldn't have forced him to come...",
+      "pl": "To moja wina...\nNie powinienem był go namawiać do przyjścia..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "*cough*... *cough*!\n*cough*... *cough*... *cough*... *cough*!",
+      "pl": "*kaszel*... *kaszel*!\n*kaszel*... *kaszel*... *kaszel*... *kaszel*!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...Isn't there anything we can do?",
+      "pl": "...Czy nie ma nic, co możemy zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Medicine... If we had medicine to stop a heart attack, that'd help...",
+      "pl": "Leki... Gdybyśmy mieli lekarstwa na zawał, to by\npomogło..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "His usual doctor is out and can't be reached...",
+      "pl": "Jego zwykły lekarz jest nieobecny i nie możemy się z nim\nskontaktować..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "At this rate, Dad...\nHe might die...",
+      "pl": "W tym tempie ojciec...\nMoże umrzeć..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Kiryu-han!\nI'm beggin' ya!",
+      "pl": "Kiryu-han!\nBłagam pana!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Please, save my dad!",
+      "pl": "Proszę, uratuj mojego ojca!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "Hang on, I'll be right back!",
+      "pl": "Zaraz wracam!"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cutscene": "c11_0080",
+  "par_file": "USRDIR/bin/auth/c11_0080/c11_0080.par",
+  "cmn_par": "C11_0080_cmn.par",
+  "line_count": 11,
+  "word_count": 64,
+  "entries": [
+    {
+      "track_offset": 42880,
+      "index": 1,
+      "start_frame": 824,
+      "end_frame": 875,
+      "en": "Who are you?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "track_offset": 42880,
+      "index": 2,
+      "start_frame": 896,
+      "end_frame": 982,
+      "en": "My name is Kiryu Kazumanosuke.",
+      "pl": "Nazywam się Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 42880,
+      "index": 3,
+      "start_frame": 988,
+      "end_frame": 1111,
+      "en": "I've come to meet with Yagyu Sekishusai.",
+      "pl": "Przybyłem, by spotkać się z Yagyu Sekishusaiem."
+    },
+    {
+      "track_offset": 42880,
+      "index": 4,
+      "start_frame": 1118,
+      "end_frame": 1191,
+      "en": "At this time of day...?",
+      "pl": "O tej porze...?"
+    },
+    {
+      "track_offset": 42880,
+      "index": 5,
+      "start_frame": 1193,
+      "end_frame": 1254,
+      "en": "I realize this is rude.",
+      "pl": "Zdaję sobie sprawę, że to niegrzeczność."
+    },
+    {
+      "track_offset": 42880,
+      "index": 6,
+      "start_frame": 1270,
+      "end_frame": 1327,
+      "en": "Could you please let him know I'm here?",
+      "pl": "Czy mógłbyś go poinformować o mojej obecności?"
+    },
+    {
+      "track_offset": 42880,
+      "index": 7,
+      "start_frame": 1328,
+      "end_frame": 1452,
+      "en": "All outsiders who come seeking Sekishusai must die.",
+      "pl": "Każdy, kto przybywa do tej wioski w poszukiwaniu Sekishusai, musi\nzginąć."
+    },
+    {
+      "track_offset": 42880,
+      "index": 8,
+      "start_frame": 1453,
+      "end_frame": 1555,
+      "en": "That is the law of this village.",
+      "pl": "Takie jest prawo tej wioski."
+    },
+    {
+      "track_offset": 42880,
+      "index": 9,
+      "start_frame": 1556,
+      "end_frame": 1591,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 42880,
+      "index": 10,
+      "start_frame": 1592,
+      "end_frame": 1790,
+      "en": "Invoking the name of Master Sekishusai\nin this village carries a heavy price.",
+      "pl": "Wzgardzenie imieniem Mistrza Sekishusai w tej wiosce\nwiąże się z dotkliwą karą."
+    },
+    {
+      "track_offset": 42880,
+      "index": 11,
+      "start_frame": 2070,
+      "end_frame": 2134,
+      "en": "Men, attack!",
+      "pl": "Atakujcie!"
+    }
+  ]
+}

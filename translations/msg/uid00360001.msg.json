@@ -1,0 +1,64 @@
+{
+  "file": "uid00360001.msg",
+  "speakers_hint": [],
+  "line_count": 8,
+  "word_count": 8,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid00360001.msgどの天啓を再生しますか？",
+      "pl": "Jakie przedstawienie chcesz obejrzeć?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "uid00360001.msg剣士",
+      "pl": "Pojedynek szermierzy"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "uid00360001.msg蛇食い",
+      "pl": "Połykanie wężów"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "uid00360001.msg火吹き",
+      "pl": "Ognisty oddech"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "uid00360001.msg相撲",
+      "pl": "Zapasy sumo"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "uid00360001.msgストリップ",
+      "pl": "Striptiz"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "uid00360001.msg腹踊り",
+      "pl": "Taniec brzucha"
+    },
+    {
+      "g": 1,
+      "s": 6,
+      "m": 0,
+      "en": "uid00360001.msg猿回し",
+      "pl": "Występ z małpami"
+    }
+  ]
+}

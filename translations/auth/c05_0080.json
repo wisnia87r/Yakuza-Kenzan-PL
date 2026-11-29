@@ -1,0 +1,137 @@
+{
+  "cutscene": "c05_0080",
+  "par_file": "USRDIR/bin/auth/c05_0080/c05_0080.par",
+  "cmn_par": "C05_0080_cmn.par",
+  "line_count": 16,
+  "word_count": 92,
+  "entries": [
+    {
+      "track_offset": 38036,
+      "index": 0,
+      "start_frame": 142,
+      "end_frame": 186,
+      "en": "Excuse me.",
+      "pl": "Przepraszam."
+    },
+    {
+      "track_offset": 38036,
+      "index": 1,
+      "start_frame": 210,
+      "end_frame": 336,
+      "en": "Ito-san of Tsuruya suggested I come see you.",
+      "pl": "Ito-san z Tsuruya zasugerował, żebym się do pana zgłosił."
+    },
+    {
+      "track_offset": 38036,
+      "index": 2,
+      "start_frame": 343,
+      "end_frame": 428,
+      "en": "I see. Come in.",
+      "pl": "Rozumiem. Wejdź."
+    },
+    {
+      "track_offset": 38036,
+      "index": 3,
+      "start_frame": 1151,
+      "end_frame": 1277,
+      "en": "Sorry... I don't know much about tea etiquette.",
+      "pl": "Przepraszam... Nie znam się na etykiecie picia herbaty."
+    },
+    {
+      "track_offset": 38036,
+      "index": 4,
+      "start_frame": 1288,
+      "end_frame": 1344,
+      "en": "Don't worry about it.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "track_offset": 38036,
+      "index": 5,
+      "start_frame": 1345,
+      "end_frame": 1429,
+      "en": "Just relax and drink it.",
+      "pl": "Rozluźnij się i wypij."
+    },
+    {
+      "track_offset": 38036,
+      "index": 6,
+      "start_frame": 1871,
+      "end_frame": 1950,
+      "en": "How does it taste?",
+      "pl": "Jak ci smakuje?"
+    },
+    {
+      "track_offset": 38036,
+      "index": 7,
+      "start_frame": 1969,
+      "end_frame": 2020,
+      "en": "Bitter...",
+      "pl": "Gorzkie..."
+    },
+    {
+      "track_offset": 38036,
+      "index": 8,
+      "start_frame": 2066,
+      "end_frame": 2121,
+      "en": "You're an honest man.",
+      "pl": "Widać, że jesteś szczery."
+    },
+    {
+      "track_offset": 38036,
+      "index": 9,
+      "start_frame": 2122,
+      "end_frame": 2223,
+      "en": "So, what do you want with me?",
+      "pl": "Więc czego chcesz?"
+    },
+    {
+      "track_offset": 38036,
+      "index": 10,
+      "start_frame": 2266,
+      "end_frame": 2409,
+      "en": "I'm looking for someone.",
+      "pl": "Szukam kogoś."
+    },
+    {
+      "track_offset": 38036,
+      "index": 11,
+      "start_frame": 2410,
+      "end_frame": 2481,
+      "en": "Oh? Looking for someone?",
+      "pl": "Och? Kogo szukasz?"
+    },
+    {
+      "track_offset": 38036,
+      "index": 12,
+      "start_frame": 2482,
+      "end_frame": 2640,
+      "en": "When I asked Ito-san about it, he referred me to you.",
+      "pl": "Kiedy pytałem Ito-san, odesłał mnie do pana."
+    },
+    {
+      "track_offset": 38036,
+      "index": 13,
+      "start_frame": 2670,
+      "end_frame": 2719,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 38036,
+      "index": 14,
+      "start_frame": 2736,
+      "end_frame": 2957,
+      "en": "But I have no idea why he sent me\nto see a famous artist like you...",
+      "pl": "Ale nie wiem, dlaczego miałby mnie\nposyłać do tak sławnego artysty..."
+    },
+    {
+      "track_offset": 38036,
+      "index": 15,
+      "start_frame": 3011,
+      "end_frame": 3095,
+      "en": "Well, perhaps you'll understand once you see this.",
+      "pl": "Może zrozumiesz, kiedy to zobaczysz."
+    }
+  ]
+}

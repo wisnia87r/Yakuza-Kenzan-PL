@@ -1,0 +1,74 @@
+{
+  "file": "uid007c0296.msg",
+  "speakers_hint": [
+    "Broken Man",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 90,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, have you come to train at the waterfall too?",
+      "pl": "O, więc i ty przyszedłeś potrenować przy wodospadzie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Train at the waterfall?",
+      "pl": "Trenować przy wodospadzie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Huh? That's not it?",
+      "pl": "Hmm? Nie o to chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "The waterfall up ahead is a popular spot for training one's spirit.\nWarriors come here every single day.",
+      "pl": "Wodospad nieco dalej to popularne miejsce do hartowania\nducha.\nWojownicy przybywają tu każdego dnia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I assumed you were one of them...",
+      "pl": "Wziąłem cię za jednego z nich..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "A waterfall where you can train your spirit...?",
+      "pl": "Wodospad, przy którym można hartować ducha...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Yes.\nThough, well... it's not a simple matter...",
+      "pl": "Tak.\nChoć, prawdę mówiąc... to nie jest takie proste..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "If you want to know more, you'd best ask the nun over at the\nwaterfall. Her name's Sazanami.",
+      "pl": "Jeśli chcesz wiedzieć więcej, najlepiej zapytaj o to\nmniszkę przy\nwodospadzie. Nazywa się Sazanami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "(A waterfall for training the spirit...?\n Maybe I should go check it out.)",
+      "pl": "(Wodospad do hartowania ducha...?\nMoże powinienem tam zajrzeć.)"
+    }
+  ]
+}

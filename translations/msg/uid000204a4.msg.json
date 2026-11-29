@@ -1,0 +1,66 @@
+{
+  "file": "uid000204a4.msg",
+  "speakers_hint": [
+    "Ninja #16"
+  ],
+  "line_count": 8,
+  "word_count": 132,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'm waiting for you to decipher the <Color:255,255,200,255>Book of the Yatsuka<Color:Default>...\n...Please don't tell Koetsu-sama about this...",
+      "pl": "Czekam, aż rozszyfrujesz <Color:255,255,200,255>Księgę Yatsuka<Color:Default>...\n...Proszę, nie wspominaj o tym Koetsu-sama..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Kiryu-dono, czy o tym wiedziałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The Hon'ami estate contains many books that have been lost to\ntime. Some of them are ancient texts describing lost techniques,\nand Koetsu-sama kindly gave me one of them to study.",
+      "pl": "W posiadłości Hon'ami znajduje się wiele ksiąg, które\nzaginęły w czasie. Niektóre z nich to starożytne teksty\nopisujące zapomniane techniki, a Koetsu-sama uprzejmie\npozwolił mi jedną z nich przestudiować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...But, I can't make heads or tails of it.\nIt seems to be a <Color:255,255,0,255>manual for forging swords<Color:Default>.\nI can't make out a single sentence of it.",
+      "pl": "...Ale nie mogę tego rozgryźć.\nWygląda na to, że to <Color:255,255,0,255>podręcznik dla kowali<Color:Default>.\nNie potrafię odczytać ani jednego zdania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I'd like to ask you to try to decipher this document.\nI'm not asking for immediate results, try doing it whenever you\nhave the time.",
+      "pl": "Chciałbym poprosić cię o spróbowanie rozszyfrowania tego\ndokumentu. Nie oczekuję natychmiastowych rezultatów, rób to,\nkiedy tylko znajdziesz czas."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You got the <Color:255,255,200,255>Book of the Yatsuka<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Yatsuka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "If you manage to figure out what it says, please let me know discreetly.\n...Please don't tell Koetsu-sama about this...",
+      "pl": "Jeśli uda ci się dowiedzieć, co w niej pisze, proszę daj\nmi znać dyskretnie.\n...Proszę, nie wspominaj o tym Koetsu-sama..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

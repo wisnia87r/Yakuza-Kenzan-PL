@@ -1,0 +1,182 @@
+{
+  "file": "pac_ST_KAIDO_RINDO.bin",
+  "count": 22,
+  "entries": [
+    {
+      "entry_idx": 31,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Don't do it!",
+      "pl": "Nie rób tego!"
+    },
+    {
+      "entry_idx": 31,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Oooh...",
+      "pl": "Och..."
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Eeeeeeeek!",
+      "pl": "Aaaaaa!"
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Help!",
+      "pl": "Pomocy!"
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 2,
+      "en": "Argh!",
+      "pl": "Argh!"
+    },
+    {
+      "entry_idx": 33,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Oh, look!",
+      "pl": "Patrzcie no!"
+    },
+    {
+      "entry_idx": 53,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Please don't leave!",
+      "pl": "Proszę, nie odchodź!"
+    },
+    {
+      "entry_idx": 53,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Help me!",
+      "pl": "Ratujcie mnie!"
+    },
+    {
+      "entry_idx": 59,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ayha ntta...\nyash shoes...",
+      "pl": "Ayha ntta...\nbuciki..."
+    },
+    {
+      "entry_idx": 60,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "I have no idea what he's saying...",
+      "pl": "Nie mam pojęcia, co on mówi..."
+    },
+    {
+      "entry_idx": 61,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm a troweler!",
+      "pl": "Jestem robotnikiem!"
+    },
+    {
+      "entry_idx": 62,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Man, that was great~!",
+      "pl": "Ależ to było wspaniałe~!"
+    },
+    {
+      "entry_idx": 64,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "We better get a move on...",
+      "pl": "Lepiej się pospieszyć..."
+    },
+    {
+      "entry_idx": 66,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Was he a kidnapper...?",
+      "pl": "Czy to był porywacz...?"
+    },
+    {
+      "entry_idx": 67,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Times have changed...",
+      "pl": "Czasy się zmieniają..."
+    },
+    {
+      "entry_idx": 117,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Heee...",
+      "pl": "Heee..."
+    },
+    {
+      "entry_idx": 118,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "What the hell is this guy?",
+      "pl": "Co to za typ?"
+    },
+    {
+      "entry_idx": 119,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What do you want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "entry_idx": 160,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What do you want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "entry_idx": 171,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "S-Someone help me!",
+      "pl": "Pomocy!"
+    },
+    {
+      "entry_idx": 179,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "There's treasure somewhere in the cave...",
+      "pl": "Gdzieś w jaskini jest skarb..."
+    },
+    {
+      "entry_idx": 184,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "、69.91,0.00,44.30",
+      "pl": "、69.91,0.00,44.30"
+    }
+  ]
+}

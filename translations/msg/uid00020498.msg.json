@@ -1,0 +1,45 @@
+{
+  "file": "uid00020498.msg",
+  "speakers_hint": [
+    "Ninja #4"
+  ],
+  "line_count": 5,
+  "word_count": 92,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I see you've already paid a visit to the blacksmith.\nI have the report right here.",
+      "pl": "Widzę, że już odwiedził pan kowala.\nMam raport tutaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You know, that blacksmith...\nHe's actually quite well known for having the power to create\nrare and powerful swords.",
+      "pl": "Wie pan, ten kowal...\nJest całkiem znany z tego, że potrafi tworzyć rzadkie\ni potężne miecze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "He seems capable of creating anything, provided he has the\n<Color:255,255,0,255>document detailing the forging process<Color:Default> and <Color:255,255,0,255>the necessary\nmaterials<Color:Default>. The materials needed are written in the book.",
+      "pl": "Wygląda na to, że jest w stanie stworzyć wszystko, pod\nwarunkiem że posiada <Color:255,255,0,255>dokument opisujący proces kucia<Color:Default> oraz\n<Color:255,255,0,255>niezbędne materiały<Color:Default>. Potrzebne materiały są opisane w książce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Of course, finding the right books and the right materials is no\neasy task, but it may be worth it if you can create a masterpiece.",
+      "pl": "Oczywiście, znalezienie odpowiednich książek i materiałów\nnie jest łatwe,\nale może się opłacić, jeśli uda się stworzyć arcydzieło."
+    }
+  ]
+}

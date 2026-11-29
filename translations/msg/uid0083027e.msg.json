@@ -1,0 +1,25 @@
+{
+  "file": "uid0083027e.msg",
+  "speakers_hint": [
+    "Gyotensai",
+    "0183028b"
+  ],
+  "line_count": 2,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "How about this place?\nCould you take a look?",
+      "pl": "Co powiesz na to miejsce?\nCzy mógłbyś je obejrzeć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "In order to fly, wind power is essential.\nYou have to go find a suitable place to take off!",
+      "pl": "Aby wzbić się w powietrze, niezbędna jest siła wiatru.\nMusisz znaleźć odpowiednie miejsce do startu!"
+    }
+  ]
+}

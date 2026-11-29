@@ -1,0 +1,172 @@
+{
+  "file": "uid007d0027.msg",
+  "speakers_hint": [
+    "Monk",
+    "Kiryu"
+  ],
+  "line_count": 23,
+  "word_count": 251,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Are you... a bugeisha?",
+      "pl": "Czy jesteś... roninem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I was a bugeisha too, once. Odachi Gozo was a name that struck\nfear into the hearts of my foes... But now I repent for the lives I\ntook, and thus I've shaved my head.",
+      "pl": "Ja również kiedyś byłem roninem. Odachi Gozo budził trwogę\nw sercach moich wrogów... Lecz teraz żałuję życia, które\nodebrałem, dlatego ogoliłem sobie głowę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Though I've renounced all worldly desires and devote myself to\nspiritual practice every day, there remains one thing that weighs\nheavily upon my heart.",
+      "pl": "Choć wyrzekłem się wszelkich ziemskich pragnień\ni poświęcam się codziennie praktykom duchowym, jedna rzecz\nwciąż przygniata moje serce."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I'd like you to put this lingering regret to rest.\nWill you help me?",
+      "pl": "Chciałbym, żebyś położył kres temu uporczywemu żalowi.\nCzy mi pomożesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I'd like you to put this lingering regret to rest.\nWill you help me?",
+      "pl": "Chciałbym, żebyś położył kres temu uporczywemu żalowi.\nCzy mi pomożesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "No, I can't help you.",
+      "pl": "Nie, nie mogę ci pomóc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "That's a shame...",
+      "pl": "Szkoda..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Sure, I'll help you.",
+      "pl": "Oczywiście, pomogę ci."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Well then, allow me to give you this.",
+      "pl": "W takim razie, pozwól, że ci to przekażę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "You got the <Color:255,255,200,255>Legend of the Mighty Steel Odachi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Legendę o Potężnym Odachi ze Stali<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "What's this?",
+      "pl": "Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "This is a document describing how to forge a certain odachi.\nFollowing the instructions in the text, I was able to obtain the\n\"Fine Odachi.\"",
+      "pl": "To dokument opisujący sposób wykucia pewnego odachi.\nPostępując zgodnie z instrukcjami w tekście, udało mi się\nzdobyć \"Dobre Odachi\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "...However, I couldn't lay my hands upon the \"Excellent Odachi,\"\nor the \"Akki Rasetsu,\" which is said to be the strongest and most\nterrifying.",
+      "pl": "...Jednak nie mogłem położyć rąk na \"Doskonałym Odachi\",\nani na \"Akki Rasetsu\", o którym mówi się, że jest\nnajsilniejszym i najbardziej przerażającym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "The \"Akki Rasetsu\"... I wish I could see that sword...\nI can't cast aside this desire.\n...That's why I can't bring myself to destroy this document.",
+      "pl": "\"Akki Rasetsu\"... Chciałbym zobaczyć ten miecz... Nie mogę\npozbyć się tego pragnienia... Dlatego nie mogę zmusić się\ndo zniszczenia tego dokumentu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "I want you to burn it.\n...No, just take it.\nI want you to take this document away from me.",
+      "pl": "Chcę, żebyś go spalił.\n...Nie, po prostu go zabierz.\nChcę, żebyś zabrał ten dokument."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "The \"Legend of the Mighty Steel Odachi\" is in your hands now...",
+      "pl": "\"Legenda o Potężnym Odachi ze Stali\" jest teraz w twoich\nrękach..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No, I can't help you.",
+      "pl": "Nie, nie mogę ci pomóc."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Sure, I'll help you.",
+      "pl": "Oczywiście, pomogę ci."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "No, I can't help you.",
+      "pl": "Nie, nie mogę ci pomóc."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Sure, I'll help you.",
+      "pl": "Jasne, pomogę ci."
+    }
+  ]
+}

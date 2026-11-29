@@ -1,0 +1,39 @@
+{
+  "file": "uid0002052a.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Master! Master Kiryu!",
+      "pl": "Panie! Panie Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hm...? What is it?",
+      "pl": "Hm...? Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "The roshu has a favor to ask of you!\nWould you please come and speak to him?",
+      "pl": "Roshu ma dla pana przysługę!\nCzy mógłby pan z nim porozmawiać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "A job, huh...? All right.",
+      "pl": "Praca, hmm...? Dobrze."
+    }
+  ]
+}

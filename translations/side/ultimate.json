@@ -1,0 +1,403 @@
+{
+  "kind": "ultimate",
+  "file": "USRDIR/bin/scenario/ultimate.bin",
+  "count": 66,
+  "entries": [
+    {
+      "rec": 0,
+      "po": 52,
+      "en": "Match 1: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 1: Legendarne Smocze Uderzenie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 0,
+      "po": 56,
+      "en": "Defeat all the ruffians within the time limit!",
+      "pl": "Pokonaj wszystkich rzezimieszków w wyznaczonym czasie!"
+    },
+    {
+      "rec": 1,
+      "po": 100,
+      "en": "Match 2: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 2: Legendarne Smocze Uderzenie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 1,
+      "po": 104,
+      "en": "Defeat Rakugai's strongest doshin and his constables within the time limit!",
+      "pl": "Pokonaj najsilniejszego doszina z Rakugai i jego strażników w wyznaczonym czasie!"
+    },
+    {
+      "rec": 2,
+      "po": 148,
+      "en": "Match 3: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 3: Legendarne Smocze Uderzenie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 2,
+      "po": 152,
+      "en": "Defeat 100 swordsmen within the time limit!",
+      "pl": "Pokonaj 100 szermierzów w wyznaczonym czasie!"
+    },
+    {
+      "rec": 3,
+      "po": 196,
+      "en": "Match 4: Dragon of Gion. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 4: Smok Gion. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 3,
+      "po": 200,
+      "en": "Defeat the yakuza within the time limit using the \"Kongomaru\" bokuto!",
+      "pl": "Pokonaj członków yakuzy w wyznaczonym czasie, używając bokuto \"Kongomaru\"!"
+    },
+    {
+      "rec": 4,
+      "po": 244,
+      "en": "Match 5: Eastern Army Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 5: Smok Armii Wschodniej. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 4,
+      "po": 248,
+      "en": "Reach the Rendaino torii gate within the time limit!",
+      "pl": "Dotrzyj do bram Rendaino w wyznaczonym czasie!"
+    },
+    {
+      "rec": 5,
+      "po": 292,
+      "en": "Match 6: Young Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 6: Młody Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 5,
+      "po": 296,
+      "en": "Escape the burning Tsuruya using the \"Brilliant Tachi\" and \"Dark Void Kodachi\"!",
+      "pl": "Ucieknij z płonącego Tsuruya, używając \"Brilliant Tachi\" i \"Dark Void Kodachi\"!"
+    },
+    {
+      "rec": 6,
+      "po": 340,
+      "en": "Match 7: Dragon of Gion. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 7: Smok Gion. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 6,
+      "po": 344,
+      "en": "Raid the Yuki Mansion using the \"Kongomaru\" bokuto!",
+      "pl": "Wyrusz na szturm do rezydencji Yuki, używając bokuto \"Kongomaru\"!"
+    },
+    {
+      "rec": 7,
+      "po": 388,
+      "en": "Match 8: Kabuki Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 8: Kabuki Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 7,
+      "po": 392,
+      "en": "Use your parasol to defeat the regiment of gunmen invading the village!",
+      "pl": "Użyj parasola, by pokonać oddział strzelców najeżdżających wioskę!"
+    },
+    {
+      "rec": 8,
+      "po": 436,
+      "en": "Match 9: Dragon of Gion. Grading Criteria: <Color:255,255,0,255>Damage Taken<Color:Default>",
+      "pl": "Starcie 9: Smok z Gion. Kryteria oceny: <Color:255,255,0,255>Otrzymane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 8,
+      "po": 440,
+      "en": "Defeat the two armored warriors using the \"Kongomaru\" bokuto!",
+      "pl": "Pokonaj dwóch opancerzonych wojowników, używając bokuto \"Kongomaru\"!"
+    },
+    {
+      "rec": 9,
+      "po": 484,
+      "en": "Match 10: Manly Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Starcie 10: Męski Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 9,
+      "po": 488,
+      "en": "Defeat all enemies using only your bare hands!",
+      "pl": "Pokonaj wszystkich wrogów, walcząc gołymi rękami!"
+    },
+    {
+      "rec": 10,
+      "po": 532,
+      "en": "Match 1: Resting Dragon. Grading Criteria: <Color:255,255,0,255>Damage Taken<Color:Default>",
+      "pl": "Pojedynek 1: Uśpiony Smok. Kryteria oceny: <Color:255,255,0,255>Otrzymane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 10,
+      "po": 536,
+      "en": "Defeat Shishido Baiken! You have been granted \"Shennong's Hoe\"!",
+      "pl": "Pokonaj Shishido Baiken! Otrzymasz „Motykę Shennonga”!"
+    },
+    {
+      "rec": 11,
+      "po": 580,
+      "en": "Match 2: Young Dragon. Grading Criteria: <Color:255,255,0,255>Damage Taken<Color:Default>",
+      "pl": "Pojedynek 2: Młody Smok. Kryteria oceny: <Color:255,255,0,255>Otrzymane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 11,
+      "po": 584,
+      "en": "Defeat Hozoin Inshun using the \"Brilliant Tachi\" and \"Dark Void Kodachi\"!",
+      "pl": "Pokonaj Hozoin Inshuna, używając „Błyszczącego Tachi” i „Mrocznego Kodachi”!"
+    },
+    {
+      "rec": 12,
+      "po": 628,
+      "en": "Match 3: Dragon of Gion. Grading Criteria: <Color:255,255,0,255>Damage Taken<Color:Default>",
+      "pl": "Pojedynek 3: Smok z Gion. Kryteria oceny: <Color:255,255,0,255>Otrzymane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 12,
+      "po": 632,
+      "en": "Defeat Majima Gorohachi using the \"Kongomaru\" bokuto!",
+      "pl": "Pokonaj Majimę Gorohachiego, używając bokuto „Kongomaru”!"
+    },
+    {
+      "rec": 13,
+      "po": 676,
+      "en": "Match 4: Kabuki Dragon. Grading Criteria: <Color:255,255,0,255>Damage Taken<Color:Default>",
+      "pl": "Pojedynek 4: Smok Kabuki. Kryteria oceny: <Color:255,255,0,255>Otrzymane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 13,
+      "po": 680,
+      "en": "Use your parasol to defeat Yoshioka Seijuro!",
+      "pl": "Użyj parasola, by pokonać Yoshiokę Seijuro!"
+    },
+    {
+      "rec": 14,
+      "po": 724,
+      "en": "Match 5: Manly Dragon. Grading Criteria: <Color:255,255,0,255>Clear=S<Color:Default>",
+      "pl": "Pojedynek 5: Męski Smok. Kryteria oceny: <Color:255,255,0,255>Ukończenie=S<Color:Default>"
+    },
+    {
+      "rec": 14,
+      "po": 728,
+      "en": "Defeat Sasaki Kojiro using only your bare hands!",
+      "pl": "Pokonaj Sasaki Kojiro, walcząc gołymi rękami!"
+    },
+    {
+      "rec": 15,
+      "po": 772,
+      "en": "Match 1: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 1: Legendarny Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 15,
+      "po": 776,
+      "en": "Knock all your opponents off the edge!",
+      "pl": "Zepchnij wszystkich przeciwników z krawędzi!"
+    },
+    {
+      "rec": 16,
+      "po": 820,
+      "en": "Match 2: Manly Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 2: Męski Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 16,
+      "po": 824,
+      "en": "Starting with no weapons, reach the final staircase of Kiyomizudera!",
+      "pl": "Bez broni, dotrzyj na ostatnie schody Kiyomizudera!"
+    },
+    {
+      "rec": 17,
+      "po": 868,
+      "en": "Match 3: Kabuki Dragon. Grading Criteria: <Color:255,255,0,255>Money Earned<Color:Default>",
+      "pl": "Pojedynek 3: Smok Kabuki. Kryteria oceny: <Color:255,255,0,255>Zarobione pieniądze<Color:Default>"
+    },
+    {
+      "rec": 17,
+      "po": 872,
+      "en": "Earn 400両 in tips!",
+      "pl": "Zdobądź 400 両 napiwków!"
+    },
+    {
+      "rec": 18,
+      "po": 916,
+      "en": "Match 4: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 4: Legendarny Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 18,
+      "po": 920,
+      "en": "Rescue all the yujo in the burning Tsuruya within the time limit!",
+      "pl": "Uratuj wszystkie yujo w płonącym Tsuruya w wyznaczonym czasie!"
+    },
+    {
+      "rec": 19,
+      "po": 964,
+      "en": "Match 5: Resting Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 5: Uśpiony Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 19,
+      "po": 968,
+      "en": "Defeat all enemies using only sheathing and unsheathing attacks!\nYou have been granted \"Shennong's Hoe\"!",
+      "pl": "Pokonaj wszystkich wrogów, używając jedynie technik osłony i wyciągania miecza!\nOtrzymasz „Motykę Shennonga”!"
+    },
+    {
+      "rec": 20,
+      "po": 1012,
+      "en": "Match 6: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 6: Legendarne Smocze Wyzwanie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 20,
+      "po": 1016,
+      "en": "Master your randomly-changing weapons and defeat all enemies!",
+      "pl": "Opanuj losowo zmieniającą się broń i pokonaj wszystkich wrogów!"
+    },
+    {
+      "rec": 21,
+      "po": 1060,
+      "en": "Match 7: Manly Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 7: Męskie Smocze Wyzwanie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 21,
+      "po": 1064,
+      "en": "Ascend the spiral staircase completely unarmed!",
+      "pl": "Wespnij się po spiralnych schodach całkowicie bez broni!"
+    },
+    {
+      "rec": 22,
+      "po": 1108,
+      "en": "Match 8: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Damage Dealt<Color:Default>",
+      "pl": "Walka 8: Legendarne Smocze Wyzwanie. Kryteria oceny: <Color:255,255,0,255>Zadane obrażenia<Color:Default>"
+    },
+    {
+      "rec": 22,
+      "po": 1112,
+      "en": "Inflict as much damage as you can within the time limit!",
+      "pl": "Zadaj jak najwięcej obrażeń w wyznaczonym czasie!"
+    },
+    {
+      "rec": 23,
+      "po": 1156,
+      "en": "Match 9: Resting Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 9: Spoczywający Smok. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 23,
+      "po": 1160,
+      "en": "Use your matchlock to defeat all enemies within the time limit!",
+      "pl": "Użyj arkebuz, by pokonać wszystkich wrogów w wyznaczonym czasie!"
+    },
+    {
+      "rec": 24,
+      "po": 1204,
+      "en": "Match 10: Manly Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 10: Męskie Smocze Wyzwanie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 24,
+      "po": 1208,
+      "en": "Defeat the ninja and amass 1両 (10,000文) using only your bare hands!",
+      "pl": "Pokonaj ninja i zdobądź 1 ryo (10 000 mon) używając jedynie gołych rąk!"
+    },
+    {
+      "rec": 25,
+      "po": 1252,
+      "en": "Match 1: Shishido Baiken. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 1: Shishido Baiken. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 25,
+      "po": 1256,
+      "en": "Show your underlings your true power! Defeat all the bandits!",
+      "pl": "Pokaż swoim podwładnym, na co cię stać! Pokonaj wszystkich bandytów!"
+    },
+    {
+      "rec": 26,
+      "po": 1300,
+      "en": "Match 2: Ito Ittosai. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 2: Ito Ittosai. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 26,
+      "po": 1304,
+      "en": "Defeat Ueda and his fellow Yoshioka students at Rendaino!",
+      "pl": "Pokonaj Uedę i jego towarzyszy z Yoshioka Dojo na Rendaino!"
+    },
+    {
+      "rec": 27,
+      "po": 1348,
+      "en": "Match 3: Gion Toji. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 3: Gion Toji. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 27,
+      "po": 1352,
+      "en": "Defeat all challengers who have come to break the Yoshioka Dojo!",
+      "pl": "Pokonaj wszystkich śmiałków, którzy przybyli, by złamać Yoshioka Dojo!"
+    },
+    {
+      "rec": 28,
+      "po": 1396,
+      "en": "Match 4: Sasaki Kojiro. Grading Criteria: <Color:255,255,0,255>Clear=S<Color:Default>",
+      "pl": "Walka 4: Sasaki Kojiro. Kryteria oceny: <Color:255,255,0,255>Ukończenie=S<Color:Default>"
+    },
+    {
+      "rec": 28,
+      "po": 1400,
+      "en": "Defeat your greatest rival, Miyamoto Musashi!",
+      "pl": "Pokonaj swojego największego rywala, Miyamoto Musashiego!"
+    },
+    {
+      "rec": 29,
+      "po": 1444,
+      "en": "Match 1: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Walka 1: Legendarne Smocze Wyzwanie. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 29,
+      "po": 1448,
+      "en": "Defeat all strong opponents!",
+      "pl": "Pokonaj wszystkich potężnych przeciwników!"
+    },
+    {
+      "rec": 30,
+      "po": 1492,
+      "en": "Match 2: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 2: Legendarne Smoki. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 30,
+      "po": 1496,
+      "en": "Defeat all strong opponents!",
+      "pl": "Pokonaj wszystkich silnych przeciwników!"
+    },
+    {
+      "rec": 31,
+      "po": 1540,
+      "en": "Match 3: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear Time<Color:Default>",
+      "pl": "Pojedynek 3: Legendarne Smoki. Kryteria oceny: <Color:255,255,0,255>Czas ukończenia<Color:Default>"
+    },
+    {
+      "rec": 31,
+      "po": 1544,
+      "en": "Defeat all strong opponents!",
+      "pl": "Pokonaj wszystkich silnych przeciwników!"
+    },
+    {
+      "rec": 32,
+      "po": 1588,
+      "en": "Match 4: Legendary Dragon. Grading Criteria: <Color:255,255,0,255>Clear=S<Color:Default>",
+      "pl": "Pojedynek 4: Legendarne Smoki. Kryteria oceny: <Color:255,255,0,255>Ukończenie=S<Color:Default>"
+    },
+    {
+      "rec": 32,
+      "po": 1592,
+      "en": "Defeat all strong opponents!",
+      "pl": "Pokonaj wszystkich silnych przeciwników!"
+    }
+  ]
+}

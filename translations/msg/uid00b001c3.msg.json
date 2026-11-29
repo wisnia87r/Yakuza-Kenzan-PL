@@ -1,0 +1,460 @@
+{
+  "file": "uid00b001c3.msg",
+  "speakers_hint": [
+    "Shirayuki",
+    "Kiryu",
+    "Hanamaru"
+  ],
+  "line_count": 64,
+  "word_count": 454,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, let's go inside.",
+      "pl": "No dobrze, chodźmy do środka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nI think I'm running a bit low on money...",
+      "pl": "Zaczekaj chwilę...\nWygląda na to, że brakuje mi trochę pieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh!?\nYa don't have enough money?",
+      "pl": "Co!?\nNie masz wystarczająco pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "What!?\nThere's no way you'll be allowed in.",
+      "pl": "Co!?\nNie wpuszczą cię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "What a waste of time.\nNow then, I'll be headin' home.",
+      "pl": "Strata czasu.\nNo to wracam do domu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(I need to have more money on me next time...)",
+      "pl": "(Następnym razem muszę mieć więcej pieniędzy przy\nsobie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That was delicious ⑮",
+      "pl": "To było przepyszne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I love quiet and peaceful restaurants ⑮",
+      "pl": "Uwielbiam spokojne i ciche restauracje ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Heh... I see...",
+      "pl": "Heh... Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well, it's about time we get back to Azamiya.",
+      "pl": "No dobrze, czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thank you very much.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Of course...",
+      "pl": "Oczywiście..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well, it's about time we get back to Azamiya.",
+      "pl": "No dobrze, najwyraźniej czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "That dish was a bit... not to my taste...",
+      "pl": "Ta potrawa była... no cóż, nie przypadła mi do gustu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Next time, you can treat me to something I love.\nI'll be headin' back now.",
+      "pl": "Następnym razem poczęstuj mnie czymś, co lubię.\nJuż wracam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "(I messed up making her eat something she hates...)",
+      "pl": "(Dałem jej zjeść coś, czego nienawidzi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Huh?\nKiryu-han!?",
+      "pl": "Co tu się dzieje?\nKiryu-han!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "What are ya doin' in a place like this?\nAnd... you're here with Tenjin Shirayuki?",
+      "pl": "Co ty tu robisz w takim miejscu?\nI... jesteś z Tenjin Shirayuki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Oh, Hanamaru.\nI was just eatin' with Kiryu-han here.",
+      "pl": "Ach, Hanamaru.\nPo prostu jadłam z Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Say, Hanamaru...\nHow did ya get to know Kiryu-han?",
+      "pl": "Powiedz mi, Hanamaru...\nJak poznałaś Kiryu-hana?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Oh, you know...\nKiryu-han's one of my customers.",
+      "pl": "Och, wiesz jak to bywa...\nKiryu-han to jeden z moich klientów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Don't be silly.\nKiryu-han's one of my customers, and we were just heading back\nto Azamiya now.",
+      "pl": "Nie mów głupstw.\nKiryu-han jest moim klientem i właśnie wracamy\ndo Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Huh!?\nWait, what are ya sayin'?",
+      "pl": "Co!?\nPoczekaj, co chcesz przez to powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "(This is bad...)",
+      "pl": "(To nie wygląda dobrze...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "It's just as Shirayuki said.",
+      "pl": "Dokładnie tak, jak powiedziała Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "S-So that means...",
+      "pl": "Z-Czyli to znaczy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "I don't know what your misunderstanding is...\nbut ya really shouldn't be dawdlin' around here.\nYou should go back to the shop.",
+      "pl": "Nie wiem, co ci się ubzdurało...\nNaprawdę nie powinieneś się tu kręcić.\nPowinieneś wracać do sklepu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "So you were lyin' to me all this time...\nYou were one of Tenjin Shirayuki's...",
+      "pl": "Więc mnie cały czas okłamywałeś...\nByłeś jednym z ludzi Tenjin Shirayuki..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "You're awful, Kiryu-han!\nI never want to see you again!",
+      "pl": "Jesteś okropny, Kiryu-han!\nNigdy więcej cię nie chcę widzieć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "...She's a woman who jumps to conclusions too easily.",
+      "pl": "...To kobieta, która zbyt pochopnie wyciąga wnioski."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Well, let's head back to Azamiya.",
+      "pl": "No dobrze, wróćmy do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "I wanted to see what a tenjin is like.",
+      "pl": "Chciałem zobaczyć, jak wygląda tenjin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "\"What a tenjin is like\"...\nSo you were just tryin' me out?",
+      "pl": "\"Jak wygląda tenjin\"...\nCzyli sprawdzałeś mnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Ah, so that's what's goin' on here ⑮\nKiryu-han's one of my customers, after all.",
+      "pl": "Aaa, rozumiem, o co tu chodzi ⑮\nKiryu-han jest przecież moim klientem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "S-So that means...",
+      "pl": "Z-Czyli to znaczy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Don't be so glum, Shirayuki-han.\nYou've got plenty more customers to choose from.",
+      "pl": "Nie smuć się, Shirayuki-han.\nMasz jeszcze wielu klientów do wyboru."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Well, I'll be off now.",
+      "pl": "No to ja już spadam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Please come back to see me soon, Kiryu-han ⑮",
+      "pl": "Proszę, wróć do mnie wkrótce, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "...I was wondering what our relationship was up until now.\nI thought I was your only regular...",
+      "pl": "...Zastanawiałam się, jaki był nasz dotychczasowy związek.\nMyślałam, że jestem twoją jedyną stałą klientką..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "I won't go back with you anymore!\nThat's what you get for makin' a fool out of a tenjin!",
+      "pl": "Nie wrócę z tobą już nigdy!\nDobrze ci tak za to, że robiłeś sobie żarty z tenjin!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Goodbye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "(That was rather uncomfortable...)",
+      "pl": "(To było dość niezręczne...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "I can do what I want as a customer.",
+      "pl": "Jako klient mogę robić, co chcę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "T-That's true, but...",
+      "pl": "T-To prawda, ale..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "Well, it's no big deal.\nAre ya sure you aren't dreamin' this, Hanamaru?",
+      "pl": "No cóż, nic wielkiego.\nJesteś pewna, że nie śnisz, Hanamaru?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "...I'm wide awake.\nI'm gonna make Kiryu-han mine, no matter what.",
+      "pl": "...Jestem całkowicie przytomna.\nZrobię z Kiryu-hana swojego, za wszelką cenę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Goodbye.",
+      "pl": "Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "...She's quite a competitive woman.",
+      "pl": "...To naprawdę zawzięta kobieta."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "Well, let's head back to Azamiya.",
+      "pl": "No dobrze, wróćmy do Azamiyi."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "It's just as Shirayuki said.",
+      "pl": "Dokładnie tak, jak mówiła Shirayuki."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I wanted to see what a tenjin is like.",
+      "pl": "Chciałem zobaczyć, co to jest tenjin."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "I can do what I want as a customer.",
+      "pl": "Jako klient mogę zrobić, co zechcę."
+    }
+  ]
+}

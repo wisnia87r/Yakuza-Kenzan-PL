@@ -1,0 +1,45 @@
+{
+  "file": "uid01b000fd.msg",
+  "speakers_hint": [
+    "Instructions for Iroha Karuta"
+  ],
+  "line_count": 5,
+  "word_count": 260,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Iroha Karuta is a matching game where a reader recites a\nproverb and two players race to be the first to collect the\nmatching card. The player who collects the most cards wins.\n\nTo collect a card, use <Sign:37> to move your cursor and\npress <Sign:0> while hovering over the card you want.",
+      "pl": "Iroha Karuta to gra w dopasowywanie, w której recytator\nwymawia przysłowie, a dwaj gracze ścigają się, kto\npierwszy zdobędzie pasującą kartę. Gracz, który zbierze\nnajwięcej kart, wygrywa.\n\nBy zdobyć kartę, użyj <Sign:37>, aby przesunąć kursor i wciśnij\n<Sign:0>, gdy najedziesz na wybraną kartę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Rounds begin immediately and end once a player chooses a card.\nIf you choose wrong, your opponent will be awarded the correct\ncard for that round.\n\nPlay ends once a player wins a majority of the rounds. For example,\na 15-round game will end after either player wins 8 rounds.",
+      "pl": "Rundy rozpoczynają się natychmiast i kończą, gdy gracz\nwybierze kartę. Jeśli wybierzesz błędnie, twój przeciwnik\notrzyma poprawną kartę w tej rundzie.\n\nGry kończy się, gdy gracz wygra większość rund. Na\nprzykład, w grze składającej się z 15 rund, zwycięzcą\nzostanie ten, kto wygra 8 rund."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "The proverb-card association relies on the Japanese language.\nThe first syllable of every proverb can be written as a single\ncharacter called a hiragana. Each of the 48 cards has a unique\nhiragana written on it.\nThe 48 cards are always the same, but their positions are not.",
+      "pl": "Powiązanie przysłowia z kartą opiera się na języku\njapońskim. Pierwsza sylaba każdego przysłowia może być\nzapisana jako pojedynczy znak zwany hiraganą. Każda z 48\nkart ma unikalną hiraganę napisaną na niej.\n\n48 kart jest zawsze tych samych, ale ich położenie się\nzmienia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Thankfully, each proverb has subtitles as it's read. To figure out\nwhich hiragana to search for, look for the first (leftmost) character\nand identify the leftmost pronunciation hint above it.\n\nSome proverbs like かえるの面に水 already start with a hiragana,\nso if there are no hints, look for the first character (か in this case).",
+      "pl": "Na szczęście, każde przysłowie wyświetla napisy podczas\nrecytacji. Aby dowiedzieć się, której hiragany szukać,\nzwróć uwagę na pierwszy (lewostronny) znak i zidentyfikuj\nwskazówkę fonetyczną nad nim.\n\nNiektóre przysłowia, takie jak かえるの面に水, zaczynają się już\nod hiragany, więc jeśli nie ma wskazówek, poszukaj\npierwszego znaku (か w tym przypadku)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Some cards have non-starting or obsolete syllables.\n　鬼も十八 is assigned を (Hint shows をに).\n　鰯の頭も信心から is assigned ゐ (Hint shows いわし).\n　縁の下の力持ち is assigned ゑ (Hint shows えん).\n　京の夢大阪の夢 is assigned ん (Hint shows きょう).\nFinally, pressing <Sign:41> obscures your view but shows a hint\ngiving a translation of the current round's proverb. Good luck!",
+      "pl": "Niektóre karty mają sylaby niepoczątkowe lub przestarzałe.\n　鬼も十八 jest przypisane を (Wskazówka pokazuje をに).\n　鰯の頭も信心から jest przypisane ゐ (Wskazówka pokazuje いわし).\n　縁の下の力持ち jest przypisane ゑ (Wskazówka pokazuje えん).\n　京の夢大阪の夢 jest przypisane ん (Wskazówka pokazuje きょう).\n\nWreszcie, naciśnięcie <Sign:41> zaciemnia widok, ale wyświetla\nwskazówkę z tłumaczeniem przysłowia w bieżącej rundzie.\nPowodzenia!"
+    }
+  ]
+}

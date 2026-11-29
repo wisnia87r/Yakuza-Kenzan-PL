@@ -1,0 +1,2503 @@
+{
+  "kind": "jikkyou",
+  "file": "USRDIR/bin/kame/jikkyou.bin",
+  "count": 416,
+  "entries": [
+    {
+      "col": 1,
+      "idx": 0,
+      "en": "Oh no! %s. %s has stopped in his tracks!!",
+      "pl": "O nie! %s. %s stanął jak wryty!!"
+    },
+    {
+      "col": 1,
+      "idx": 1,
+      "en": "Oh no! %s. %s has suddenly stopped!!",
+      "pl": "O nie! %s. %s nagle się zatrzymał!!"
+    },
+    {
+      "col": 1,
+      "idx": 2,
+      "en": "Not like this! %s. %s has fallen asleep!!",
+      "pl": "Nie tak! %s. %s zasnął!!"
+    },
+    {
+      "col": 1,
+      "idx": 3,
+      "en": "Oh no! %s. %s has come to a complete stop!!",
+      "pl": "O nie! %s. %s stanął w miejscu!!"
+    },
+    {
+      "col": 1,
+      "idx": 4,
+      "en": "Oh no! Disaster right out of the gate!\nHe's fallen asleep!!",
+      "pl": "O nie! Katastrofa na samym początku!\nZasnął!!"
+    },
+    {
+      "col": 1,
+      "idx": 5,
+      "en": "This is a disaster!!\nHe's fallen asleep right at the start!!",
+      "pl": "To katastrofa!!\nZasnął już na starcie!!"
+    },
+    {
+      "col": 1,
+      "idx": 6,
+      "en": "Oh no! He's fallen asleep already!!",
+      "pl": "O nie! Zasnął już!!"
+    },
+    {
+      "col": 1,
+      "idx": 7,
+      "en": "Oh no! He's fallen asleep!!\nHuge drama at the start!!",
+      "pl": "O nie! Zasnął!!\nOgromny dramat na początku!!"
+    },
+    {
+      "col": 1,
+      "idx": 8,
+      "en": "Oh no! %s has come to a stop!!",
+      "pl": "O nie! %s stanął!!"
+    },
+    {
+      "col": 1,
+      "idx": 9,
+      "en": "Oh no! %s has fallen asleep!!",
+      "pl": "O nie! %s zasnął!!"
+    },
+    {
+      "col": 1,
+      "idx": 10,
+      "en": "Oh no! %s is completely exhausted!!",
+      "pl": "O nie! %s jest całkowicie wyczerpany!!"
+    },
+    {
+      "col": 1,
+      "idx": 11,
+      "en": "Oh no! %s has come to a complete stop!!",
+      "pl": "O nie! %s stanął w miejscu!!"
+    },
+    {
+      "col": 1,
+      "idx": 12,
+      "en": "Oh no! He's fallen asleep!!",
+      "pl": "O nie! Zasnął!!"
+    },
+    {
+      "col": 1,
+      "idx": 13,
+      "en": "How awful! To sleep at a time like this!",
+      "pl": "Jakże strasznie! Zasnąć w takim momencie!"
+    },
+    {
+      "col": 1,
+      "idx": 14,
+      "en": "Oh no! He's fallen asleep!!",
+      "pl": "O nie! Zasnął!!"
+    },
+    {
+      "col": 1,
+      "idx": 15,
+      "en": "Oh no! He's come to a complete stop!!",
+      "pl": "O nie! Stanął w miejscu!!"
+    },
+    {
+      "col": 1,
+      "idx": 16,
+      "en": "Is %s making a move!?",
+      "pl": "Czyżby %s ruszył do ataku?"
+    },
+    {
+      "col": 1,
+      "idx": 17,
+      "en": "Can %s break away from the pack!?",
+      "pl": "Czy %s zdoła się wyrwać z tłumu?"
+    },
+    {
+      "col": 1,
+      "idx": 18,
+      "en": "A rallying cry comes in for %s!",
+      "pl": "Dla %s rozlega się okrzyk wsparcia!"
+    },
+    {
+      "col": 1,
+      "idx": 19,
+      "en": "A rallying cry comes in for %s!",
+      "pl": "Dla %s rozlega się okrzyk wsparcia!"
+    },
+    {
+      "col": 1,
+      "idx": 20,
+      "en": "The battle of rallying cries has already begun!",
+      "pl": "Bitwa okrzyków bojowych już się rozpoczęła!"
+    },
+    {
+      "col": 1,
+      "idx": 21,
+      "en": "With the rallying cries coming in early, can their stamina last\nuntil the end!?",
+      "pl": "Okrzyki bojowe płyną już od samego początku, czy starczy im wytrzymałości do końca?"
+    },
+    {
+      "col": 1,
+      "idx": 22,
+      "en": "Fierce rallying cries right from the start!!",
+      "pl": "Zacięte okrzyki bojowe od samego startu!!"
+    },
+    {
+      "col": 1,
+      "idx": 23,
+      "en": "The rallying cries have begun, but there's still a long way to go!",
+      "pl": "Okrzyki bojowe się rozpoczęły, ale jeszcze długa droga!"
+    },
+    {
+      "col": 1,
+      "idx": 24,
+      "en": "The rallying cries are pouring in now!",
+      "pl": "Okrzyki bojowe napływają teraz w zastraszającym tempie!"
+    },
+    {
+      "col": 1,
+      "idx": 25,
+      "en": "What an incredible battle!!",
+      "pl": "Niesamowita bitwa!!"
+    },
+    {
+      "col": 1,
+      "idx": 26,
+      "en": "A fierce battle of rallying cries!!",
+      "pl": "Zacięta bitwa okrzyków bojowych!!"
+    },
+    {
+      "col": 1,
+      "idx": 27,
+      "en": "A barrage of rallying cries!!",
+      "pl": "Grad okrzyków bojowych!!"
+    },
+    {
+      "col": 1,
+      "idx": 28,
+      "en": "Who will be the winner!?",
+      "pl": "Kto zwycięży?"
+    },
+    {
+      "col": 1,
+      "idx": 29,
+      "en": "Who will dominate this fierce battle!?",
+      "pl": "Kto zdominuje tę zaciętą bitwę?"
+    },
+    {
+      "col": 1,
+      "idx": 30,
+      "en": "Who will come out on top!?",
+      "pl": "Kto wyjdzie z niej zwycięski?"
+    },
+    {
+      "col": 1,
+      "idx": 31,
+      "en": "Who will heed the rallying cries and triumph!?",
+      "pl": "Kto usłyszy okrzyki bojowe i zatriumfuje?"
+    },
+    {
+      "col": 1,
+      "idx": 32,
+      "en": "%s. %s is fired up!",
+      "pl": "%s. %s jest rozpalony do walki!"
+    },
+    {
+      "col": 1,
+      "idx": 33,
+      "en": "%s. %s is fired up!\nCan he make a comeback!?",
+      "pl": "%s. %s jest rozpalony do walki!\nCzy zdoła wrócić do gry?!"
+    },
+    {
+      "col": 1,
+      "idx": 34,
+      "en": "Can %s. %s make a comeback!?",
+      "pl": "Czy %s. %s zdoła powrócić do gry?"
+    },
+    {
+      "col": 1,
+      "idx": 35,
+      "en": "Can %s. %s mount a comeback!?",
+      "pl": "Czy %s. %s podniesie się z kolan?"
+    },
+    {
+      "col": 1,
+      "idx": 36,
+      "en": "%s. %s is falling apart!",
+      "pl": "%s. %s zaczyna się rozpadać!"
+    },
+    {
+      "col": 1,
+      "idx": 37,
+      "en": "%s. %s is in total disarray!",
+      "pl": "%s. %s jest w całkowitym chaosie!"
+    },
+    {
+      "col": 1,
+      "idx": 38,
+      "en": "%s. %s is stumbling!",
+      "pl": "%s. %s chwieje się!"
+    },
+    {
+      "col": 1,
+      "idx": 39,
+      "en": "%s. %s is in a right mess!",
+      "pl": "%s. %s jest w opłakanym stanie!"
+    },
+    {
+      "col": 1,
+      "idx": 40,
+      "en": "Now %s is falling apart!",
+      "pl": "Teraz %s się rozsypuje!"
+    },
+    {
+      "col": 1,
+      "idx": 41,
+      "en": "Now %s is in total disarray!",
+      "pl": "Teraz %s jest w całkowitym nieładzie!"
+    },
+    {
+      "col": 1,
+      "idx": 42,
+      "en": "Now %s is stumbling!",
+      "pl": "Teraz %s chwieje się!"
+    },
+    {
+      "col": 1,
+      "idx": 43,
+      "en": "Now %s is in a right mess!",
+      "pl": "Teraz %s jest w strasznym nieporządku!"
+    },
+    {
+      "col": 1,
+      "idx": 44,
+      "en": "%s is starting to fade!\nWill he give up his lead!?",
+      "pl": "%s zaczyna słabnąć!\nCzy straci przewagę?!"
+    },
+    {
+      "col": 1,
+      "idx": 45,
+      "en": "%s is slowing down!\nIs he going to fall behind!?",
+      "pl": "%s zwalnia!\nCzy go wyprzedzą?!"
+    },
+    {
+      "col": 1,
+      "idx": 46,
+      "en": "%s is losing his footing!\nCan he hang in there!?",
+      "pl": "%s traci grunt pod nogami!\nCzy zdoła się utrzymać?!"
+    },
+    {
+      "col": 1,
+      "idx": 47,
+      "en": "%s is in trouble!\nCan he dig deep!?",
+      "pl": "%s ma kłopoty!\nCzy znajdzie w sobie siłę?!"
+    },
+    {
+      "col": 1,
+      "idx": 48,
+      "en": "%s is tiring!\nWill he give up his position!?",
+      "pl": "%s jest zmęczony!\nCzy zrezygnuje z pozycji?"
+    },
+    {
+      "col": 1,
+      "idx": 49,
+      "en": "%s is losing speed!\nWill he give up his position!?",
+      "pl": "%s traci tempo!\nCzy zrezygnuje z pozycji?"
+    },
+    {
+      "col": 1,
+      "idx": 50,
+      "en": "%s is looking shaky!\nHe needs to push through!",
+      "pl": "%s wygląda niepewnie!\nMusisz się postarać!"
+    },
+    {
+      "col": 1,
+      "idx": 51,
+      "en": "%s is in trouble!\nIs he going to fall behind!?",
+      "pl": "%s ma kłopoty!\nCzy go wyprzedzą?"
+    },
+    {
+      "col": 1,
+      "idx": 52,
+      "en": "%s is falling behind!",
+      "pl": "%s zostaje w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 53,
+      "en": "%s is slowing down!",
+      "pl": "%s zwalnia!"
+    },
+    {
+      "col": 1,
+      "idx": 54,
+      "en": "%s is all over the place!",
+      "pl": "%s jest wszędzie, tylko nie tam, gdzie trzeba!"
+    },
+    {
+      "col": 1,
+      "idx": 55,
+      "en": "%s is in trouble!",
+      "pl": "%s ma kłopoty!"
+    },
+    {
+      "col": 1,
+      "idx": 56,
+      "en": "They're all advancing slowly, one step at a time.",
+      "pl": "Wszyscy posuwają się powoli, krok po kroku."
+    },
+    {
+      "col": 1,
+      "idx": 57,
+      "en": "They're not moving very fast, but can their stamina last\nuntil the end!?",
+      "pl": "Nie pędzą zbyt szybko, ale czy im wytrzymałości\nstarczy do końca?"
+    },
+    {
+      "col": 1,
+      "idx": 58,
+      "en": "They all seem to be running well!",
+      "pl": "Wszyscy wydają się biec dobrze!"
+    },
+    {
+      "col": 1,
+      "idx": 59,
+      "en": "They're all progressing slowly but surely!",
+      "pl": "Wszyscy postępują powoli, ale systematycznie!"
+    },
+    {
+      "col": 1,
+      "idx": 60,
+      "en": "Who will emerge victorious in the %s!?",
+      "pl": "Kto wyjdzie zwycięsko z %s?"
+    },
+    {
+      "col": 1,
+      "idx": 61,
+      "en": "The %s has only just begun!",
+      "pl": "Rywalizacja w %s dopiero się rozpoczęła!"
+    },
+    {
+      "col": 1,
+      "idx": 62,
+      "en": "The %s is just getting started!",
+      "pl": "Zawody w %s nabierają tempa!"
+    },
+    {
+      "col": 1,
+      "idx": 63,
+      "en": "Who will win the %s!?",
+      "pl": "Kto zwycięży w %s?"
+    },
+    {
+      "col": 1,
+      "idx": 64,
+      "en": "Is this how it's going to end!?",
+      "pl": "Czy tak to się skończy?!"
+    },
+    {
+      "col": 1,
+      "idx": 65,
+      "en": "Who will emerge victorious in the %s!?",
+      "pl": "Kto wyjdzie zwycięsko z %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 66,
+      "en": "Is this how it's going to end!?",
+      "pl": "Czy tak to się skończy?!"
+    },
+    {
+      "col": 1,
+      "idx": 67,
+      "en": "Who will claim the %s!?",
+      "pl": "Kto zdobędzie %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 68,
+      "en": "And they're off!",
+      "pl": "Ruszają!"
+    },
+    {
+      "col": 1,
+      "idx": 69,
+      "en": "Let the race begin!",
+      "pl": "Niech rozpocznie się wyścig!"
+    },
+    {
+      "col": 1,
+      "idx": 70,
+      "en": "Here we go!",
+      "pl": "Zaczynamy!"
+    },
+    {
+      "col": 1,
+      "idx": 71,
+      "en": "Look at them go!",
+      "pl": "Popatrzcie, jak pędzą!"
+    },
+    {
+      "col": 1,
+      "idx": 72,
+      "en": "%s. %s is in pole position.",
+      "pl": "%s. %s prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 73,
+      "en": "%s. %s is the first to pull away!",
+      "pl": "%s. %s jako pierwszy odrywa się od reszty!"
+    },
+    {
+      "col": 1,
+      "idx": 74,
+      "en": "Is %s. %s pulling away?",
+      "pl": "Czy %s. %s odrywa się od reszty?"
+    },
+    {
+      "col": 1,
+      "idx": 75,
+      "en": "%s. %s is looking good!",
+      "pl": "%s. %s prezentuje się znakomicie!"
+    },
+    {
+      "col": 1,
+      "idx": 76,
+      "en": "They're all bunched together.",
+      "pl": "Wszyscy jadą w zwartym szyku."
+    },
+    {
+      "col": 1,
+      "idx": 77,
+      "en": "Who will make the first move!?",
+      "pl": "Kto pierwszy ruszy do ataku?!"
+    },
+    {
+      "col": 1,
+      "idx": 78,
+      "en": "Is this the calm before the storm?\nNobody's making a move.",
+      "pl": "Czyżby to była cisza przed burzą?\nNikt nie podejmuje działania."
+    },
+    {
+      "col": 1,
+      "idx": 79,
+      "en": "A solid start from all our competitors.",
+      "pl": "Solidny start wszystkich zawodników."
+    },
+    {
+      "col": 1,
+      "idx": 80,
+      "en": "%s. %s takes the lead!",
+      "pl": "%s. %s prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 81,
+      "en": "%s. %s is the first to claim the lead!",
+      "pl": "%s. %s jako pierwszy obejmuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 82,
+      "en": "%s. %s leaps into the lead!",
+      "pl": "%s. %s wyskakuje na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 83,
+      "en": "%s. %s is the first to break away!",
+      "pl": "%s. %s zdecydowanie odrywa się od reszty!"
+    },
+    {
+      "col": 1,
+      "idx": 84,
+      "en": "Can %s. %s maintain his lead until the end!?",
+      "pl": "Czy %s. %s utrzyma przewagę do końca?!"
+    },
+    {
+      "col": 1,
+      "idx": 85,
+      "en": "Will %s. %s pull away?",
+      "pl": "Czy %s. %s powiększy dystans?"
+    },
+    {
+      "col": 1,
+      "idx": 86,
+      "en": "%s. %s holds a steady advantage!",
+      "pl": "%s. %s utrzymuje stabilną przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 87,
+      "en": "%s. %s is in spectacular form!",
+      "pl": "%s. %s prezentuje wspaniałą formę!"
+    },
+    {
+      "col": 1,
+      "idx": 88,
+      "en": "We've got a battle between %s. %s and %s. %s!",
+      "pl": "Mamy zaciętą walkę między %s. %s a %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 89,
+      "en": "%s. %s and %s. %s emerge from the pack!",
+      "pl": "%s. %s i %s. %s wyrastają z tłumu!"
+    },
+    {
+      "col": 1,
+      "idx": 90,
+      "en": "The spotlight is on %s. %s and %s. %s!",
+      "pl": "W centrum uwagi %s. %s i %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 91,
+      "en": "%s. %s and %s. %s are pulling away!",
+      "pl": "%s. %s i %s. %s odrywają się od reszty!"
+    },
+    {
+      "col": 1,
+      "idx": 92,
+      "en": "%s. %s has fallen behind!",
+      "pl": "%s. %s zostaje w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 93,
+      "en": "Is %s. %s starting to fall behind!?",
+      "pl": "Czy %s. %s zaczyna tracić tempo?!"
+    },
+    {
+      "col": 1,
+      "idx": 94,
+      "en": "%s. %s seems to be struggling!",
+      "pl": "%s. %s wydaje się mieć problemy!"
+    },
+    {
+      "col": 1,
+      "idx": 95,
+      "en": "Is %s. %s starting to fade!?",
+      "pl": "Czy %s. %s zaczyna słabnąć?!"
+    },
+    {
+      "col": 1,
+      "idx": 96,
+      "en": "The outcome of the race still hangs in the balance!",
+      "pl": "Wynik wyścigu wciąż jest niepewny!"
+    },
+    {
+      "col": 1,
+      "idx": 97,
+      "en": "How much longer will they stay bunched together!?",
+      "pl": "Jak długo jeszcze będą jechać tak blisko siebie?!"
+    },
+    {
+      "col": 1,
+      "idx": 98,
+      "en": "Who will break away from the pack!?",
+      "pl": "Kto oderwie się od reszty?!"
+    },
+    {
+      "col": 1,
+      "idx": 99,
+      "en": "It's still anyone's race!",
+      "pl": "Wszystko jeszcze może się zdarzyć!"
+    },
+    {
+      "col": 1,
+      "idx": 100,
+      "en": "%s. %s takes the lead at the halfway mark!",
+      "pl": "%s. %s prowadzi na półmetku!"
+    },
+    {
+      "col": 1,
+      "idx": 101,
+      "en": "%s. %s breaks away at the halfway mark!",
+      "pl": "%s. %s odrywa się od reszty na półmetku!"
+    },
+    {
+      "col": 1,
+      "idx": 102,
+      "en": "%s. %s leaps forward as we reach mid-race!",
+      "pl": "%s. %s wysuwa się na prowadzenie, zbliżając się do połowy wyścigu!"
+    },
+    {
+      "col": 1,
+      "idx": 103,
+      "en": "%s. %s gains a crucial advantage!",
+      "pl": "%s. %s zdobywa kluczową przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 104,
+      "en": "%s. %s is still in front!",
+      "pl": "%s. %s nadal prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 105,
+      "en": "%s. %s is holding it's dominance!",
+      "pl": "%s. %s utrzymuje swoją dominację!"
+    },
+    {
+      "col": 1,
+      "idx": 106,
+      "en": "Can %s. %s hold on for victory!?",
+      "pl": "Czy %s. %s utrzyma prowadzenie do końca?!"
+    },
+    {
+      "col": 1,
+      "idx": 107,
+      "en": "The leader remains unchanged!",
+      "pl": "Czołówka bez zmian!"
+    },
+    {
+      "col": 1,
+      "idx": 108,
+      "en": "%s. %s is still in front!\nIt's too strong!!",
+      "pl": "%s. %s nadal prowadzi!\nJest nie do pokonania!!"
+    },
+    {
+      "col": 1,
+      "idx": 109,
+      "en": "%s. %s is in the lead! The chasing pack is struggling to keep up!",
+      "pl": "%s. %s jest na czele! Reszta zawodników ma trudności z dotrzymaniem tempa!"
+    },
+    {
+      "col": 1,
+      "idx": 110,
+      "en": "%s. %s is making it look easy!",
+      "pl": "%s. %s robi to z łatwością!"
+    },
+    {
+      "col": 1,
+      "idx": 111,
+      "en": "%s. %s is running away with it!\nCan he keep this going!?",
+      "pl": "%s. %s ucieka z pola widzenia!\nCzy zdoła utrzymać to tempo?!"
+    },
+    {
+      "col": 1,
+      "idx": 112,
+      "en": "%s. %s is making a comeback!",
+      "pl": "%s. %s wraca do gry!"
+    },
+    {
+      "col": 1,
+      "idx": 113,
+      "en": "%s. %s is taking the lead!",
+      "pl": "%s. %s przejmuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 114,
+      "en": "%s. %s takes the lead!",
+      "pl": "%s. %s zostaje liderem!"
+    },
+    {
+      "col": 1,
+      "idx": 115,
+      "en": "%s. %s pulls ahead!",
+      "pl": "%s. %s wysuwa się na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 116,
+      "en": "Here comes %s. %s!",
+      "pl": "Nadjeżdża %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 117,
+      "en": "%s. %s charges forward at the halfway mark!",
+      "pl": "%s. %s szarżuje do przodu na półmetku!"
+    },
+    {
+      "col": 1,
+      "idx": 118,
+      "en": "Can %s. %s pull ahead!?",
+      "pl": "Czy %s. %s zdoła wyprzedzić rywali?!"
+    },
+    {
+      "col": 1,
+      "idx": 119,
+      "en": "%s. %s is making a comeback!",
+      "pl": "%s. %s wraca do gry!"
+    },
+    {
+      "col": 1,
+      "idx": 120,
+      "en": "%s. %s was left behind!",
+      "pl": "%s. %s został w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 121,
+      "en": "Something's wrong with %s. %s!",
+      "pl": "Z %s coś jest nie tak. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 122,
+      "en": "Is it over for %s. %s?",
+      "pl": "Czy to już koniec dla %s? %s?"
+    },
+    {
+      "col": 1,
+      "idx": 123,
+      "en": "%s. %s is no longer a threat!",
+      "pl": "%s. %s nie stanowi już zagrożenia!"
+    },
+    {
+      "col": 1,
+      "idx": 124,
+      "en": "The gap is widening as we reach the halfway mark!",
+      "pl": "Różnica się powiększa, zbliżamy się do połowy trasy!"
+    },
+    {
+      "col": 1,
+      "idx": 125,
+      "en": "Is someone finally going to break away!?",
+      "pl": "Czy ktoś wreszcie się odrywa?!"
+    },
+    {
+      "col": 1,
+      "idx": 126,
+      "en": "Halfway there! Are they finally spreading out!?",
+      "pl": "Połowa trasy! Czy wreszcie się rozchodzą?!"
+    },
+    {
+      "col": 1,
+      "idx": 127,
+      "en": "Halfway there. Is the gap beginning to widen!?",
+      "pl": "Połowa trasy. Czy różnica zaczyna się powiększać?!"
+    },
+    {
+      "col": 1,
+      "idx": 128,
+      "en": "Halfway there. It's still too close to call!",
+      "pl": "Połowa trasy. Nadal zbyt wyrównana walka!"
+    },
+    {
+      "col": 1,
+      "idx": 129,
+      "en": "Halfway there. It's still anyone's race!",
+      "pl": "Połowa trasy. Jeszcze wszystko może się zdarzyć!"
+    },
+    {
+      "col": 1,
+      "idx": 130,
+      "en": "Halfway there. Will someone make a move!?",
+      "pl": "Połowa trasy. Czy ktoś wreszcie ruszy z miejsca?!"
+    },
+    {
+      "col": 1,
+      "idx": 131,
+      "en": "We're at the halfway mark.\nWho will take the lead!?",
+      "pl": "Jesteśmy w połowie trasy.\nKto przejmie prowadzenie?!"
+    },
+    {
+      "col": 1,
+      "idx": 132,
+      "en": "%s. %s takes the lead!",
+      "pl": "%s. %s obejmuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 133,
+      "en": "%s. %s makes it's move to the front!",
+      "pl": "%s. %s rusza do przodu!"
+    },
+    {
+      "col": 1,
+      "idx": 134,
+      "en": "%s. %s has taken the lead!",
+      "pl": "%s. %s wysunęło się na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 135,
+      "en": "%s. %s has broken free at the perfect moment!",
+      "pl": "%s. %s wykorzystało idealny moment, by oderwać się od reszty!"
+    },
+    {
+      "col": 1,
+      "idx": 136,
+      "en": "It's too close to call at the front!\n%s. %s and %s. %s are neck-and-neck!",
+      "pl": "Na czele zbyt wyrównana walka!\n%s. %s i %s. %s idą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 137,
+      "en": "%s. %s and %s. %s are neck-and-neck!",
+      "pl": "%s. %s i %s. %s idą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 138,
+      "en": "%s. %s and %s. %s are neck-and-neck!",
+      "pl": "%s. %s i %s. %s idą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 139,
+      "en": "%s. %s and %s. %s are running beautifully!",
+      "pl": "%s. %s i %s. %s prezentują wspaniałą formę!"
+    },
+    {
+      "col": 1,
+      "idx": 140,
+      "en": "%s. %s and %s. %s remain neck-and-neck at the front!",
+      "pl": "%s. %s i %s. %s wciąż walczą o czołową pozycję!"
+    },
+    {
+      "col": 1,
+      "idx": 141,
+      "en": "%s. %s and %s. %s are still neck-and-neck!",
+      "pl": "%s. %s i %s. %s nadal idą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 142,
+      "en": "%s. %s and %s. %s still out in front!",
+      "pl": "%s. %s i %s. %s wciąż prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 143,
+      "en": "%s. %s and %s. %s are still in the lead!",
+      "pl": "%s. %s i %s. %s nadal utrzymuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 144,
+      "en": "%s. %s is in the lead!\nThe chasing pack is close behind!",
+      "pl": "%s. %s prowadzi!\nReszta depcze mu po piętach!"
+    },
+    {
+      "col": 1,
+      "idx": 145,
+      "en": "%s. %s takes the lead!\nThe others are neck-and-neck!",
+      "pl": "%s. %s wyszedł na prowadzenie!\nPozostali walczą o drugie miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 146,
+      "en": "%s. %s is in the lead!\nThey're packed tighter than sushi rolls!",
+      "pl": "%s. %s prowadzi!\nSą spięci jak sardynki w puszce!"
+    },
+    {
+      "col": 1,
+      "idx": 147,
+      "en": "%s. %s takes the lead!\nThe others are hanging on by a thread!",
+      "pl": "%s. %s wyszedł na prowadzenie!\nPozostali wiszą na włosku!"
+    },
+    {
+      "col": 1,
+      "idx": 148,
+      "en": "%s. %s is in the lead!\nWith %s. %s right behind!",
+      "pl": "%s. %s prowadzi!\nZ %s. %s tuż za nim!"
+    },
+    {
+      "col": 1,
+      "idx": 149,
+      "en": "%s. %s takes the lead!\n%s. %s is lurking behind!",
+      "pl": "%s. %s wyszedł na prowadzenie!\n%s. %s czai się w pobliżu!"
+    },
+    {
+      "col": 1,
+      "idx": 150,
+      "en": "%s. %s is in the lead!\nWith %s. %s right behind!",
+      "pl": "%s. %s prowadzi!\nZ %s. %s tuż za nim!"
+    },
+    {
+      "col": 1,
+      "idx": 151,
+      "en": "%s. %s takes the lead!\nWith %s. %s behind!",
+      "pl": "%s. %s wyszedł na prowadzenie!\nZ %s. %s za nim!"
+    },
+    {
+      "col": 1,
+      "idx": 152,
+      "en": "It's neck-and-neck at the front!",
+      "pl": "Na czele rozgrywka jest wyrównana!"
+    },
+    {
+      "col": 1,
+      "idx": 153,
+      "en": "It's a free-for-all at the front!",
+      "pl": "Na czele trwa prawdziwa bójka!"
+    },
+    {
+      "col": 1,
+      "idx": 154,
+      "en": "The frontrunners are neck-and-neck!",
+      "pl": "Liderzy walczą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 155,
+      "en": "A fierce battle rages up front!",
+      "pl": "Na czele szaleje zacięta walka!"
+    },
+    {
+      "col": 1,
+      "idx": 156,
+      "en": "They're all bunched up together!",
+      "pl": "Wszyscy jadą w jednym kółku!"
+    },
+    {
+      "col": 1,
+      "idx": 157,
+      "en": "The field remains inseparable!",
+      "pl": "Wynik wciąż jest nierozstrzygnięty!"
+    },
+    {
+      "col": 1,
+      "idx": 158,
+      "en": "No one's made a move yet!",
+      "pl": "Nikt jeszcze nie ruszył z miejsca!"
+    },
+    {
+      "col": 1,
+      "idx": 159,
+      "en": "Will this come down to the final stretch!?",
+      "pl": "Czy rozstrzygnięcie nastąpi na finiszu?!"
+    },
+    {
+      "col": 1,
+      "idx": 160,
+      "en": "%s. %s is surging forward at the front!",
+      "pl": "%s. %s pędzi do przodu, torując sobie drogę!"
+    },
+    {
+      "col": 1,
+      "idx": 161,
+      "en": "%s. %s is in the lead!",
+      "pl": "%s. %s prowadzi w wyścigu!"
+    },
+    {
+      "col": 1,
+      "idx": 162,
+      "en": "%s. %s is charging ahead!",
+      "pl": "%s. %s szarżuje naprzód!"
+    },
+    {
+      "col": 1,
+      "idx": 163,
+      "en": "Here comes %s. %s!!",
+      "pl": "Nadciąga %s. %s!!"
+    },
+    {
+      "col": 1,
+      "idx": 164,
+      "en": "Can %s. %s take this pressure!?",
+      "pl": "Czy %s. %s wytrzyma ten nacisk?!"
+    },
+    {
+      "col": 1,
+      "idx": 165,
+      "en": "Can %s. %s maintain its lead!?",
+      "pl": "Czy %s. %s utrzyma prowadzenie?!"
+    },
+    {
+      "col": 1,
+      "idx": 166,
+      "en": "Can %s. %s hold out until the end!?",
+      "pl": "Czy %s. %s dotrwa do końca?!"
+    },
+    {
+      "col": 1,
+      "idx": 167,
+      "en": "Is %s. %s tough enough to survive this!?",
+      "pl": "Czy %s. %s jest wystarczająco wytrzymały, by to przetrwać?!"
+    },
+    {
+      "col": 1,
+      "idx": 168,
+      "en": "First place remains untouched!\nFull dominance!",
+      "pl": "Pierwsze miejsce pozostaje niepodważalne!\nPełna dominacja!"
+    },
+    {
+      "col": 1,
+      "idx": 169,
+      "en": "%s. %s is running away with it as we enter the final stretch!",
+      "pl": "%s. %s ucieka z pola widzenia, wkraczając na finiszową prostą!"
+    },
+    {
+      "col": 1,
+      "idx": 170,
+      "en": "Untouchable!\n%s. %s defies all challengers!!",
+      "pl": "Nie do pokonania!\n%s. %s stawia czoła wszystkim wyzwaniom!!"
+    },
+    {
+      "col": 1,
+      "idx": 171,
+      "en": "%s. %s is treading in perfect form!",
+      "pl": "%s. %s prezentuje nienaganną formę!"
+    },
+    {
+      "col": 1,
+      "idx": 172,
+      "en": "%s. %s is taking control in the final stretch!",
+      "pl": "%s. %s przejmuje kontrolę na finiszowej prostej!"
+    },
+    {
+      "col": 1,
+      "idx": 173,
+      "en": "%s. %s leaps into the front!",
+      "pl": "%s. %s wysuwa się na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 174,
+      "en": "%s. %s makes its move!",
+      "pl": "%s. %s podejmuje manewr!"
+    },
+    {
+      "col": 1,
+      "idx": 175,
+      "en": "%s. %s seizes the lead!",
+      "pl": "%s. %s przejmuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 176,
+      "en": "%s. %s is making a fierce charge from behind!",
+      "pl": "%s. %s atakuje z tyłu!"
+    },
+    {
+      "col": 1,
+      "idx": 177,
+      "en": "A relentless push from %s. %s!",
+      "pl": "Nieustanny nacisk ze strony %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 178,
+      "en": "%s. %s is coming in hot!",
+      "pl": "%s. %s wkracza z rozmachem!"
+    },
+    {
+      "col": 1,
+      "idx": 179,
+      "en": "%s. %s closes in for the kill!",
+      "pl": "%s. %s zamierza zadać ostateczny cios!"
+    },
+    {
+      "col": 1,
+      "idx": 180,
+      "en": "%s. %s joins the chase!",
+      "pl": "%s. %s dołącza do pościgu!"
+    },
+    {
+      "col": 1,
+      "idx": 181,
+      "en": "%s. %s comes in with a leap!",
+      "pl": "%s. %s wkracza do akcji skokiem!"
+    },
+    {
+      "col": 1,
+      "idx": 182,
+      "en": "Here's %s. %s!!",
+      "pl": "Proszę bardzo, %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 183,
+      "en": "%s. %s is climbing through the ranks!",
+      "pl": "%s. %s piastuje coraz wyższą rangę!"
+    },
+    {
+      "col": 1,
+      "idx": 184,
+      "en": "%s. %s is making a fierce push!",
+      "pl": "%s. %s naciera z furią!"
+    },
+    {
+      "col": 1,
+      "idx": 185,
+      "en": "%s. %s is mounting a furious comeback!",
+      "pl": "%s. %s rozpoczyna szaleńczy powrót!"
+    },
+    {
+      "col": 1,
+      "idx": 186,
+      "en": "%s. %s is charging up from behind!!",
+      "pl": "%s. %s pędzi od tyłu!"
+    },
+    {
+      "col": 1,
+      "idx": 187,
+      "en": "%s. %s is gaining ground fast!",
+      "pl": "%s. %s szybko zyskuje przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 188,
+      "en": "Which one will brake free!?",
+      "pl": "Kto się wyłamie?"
+    },
+    {
+      "col": 1,
+      "idx": 189,
+      "en": "Who's gonna make the winning move!?",
+      "pl": "Kto wykona decydujący ruch?"
+    },
+    {
+      "col": 1,
+      "idx": 190,
+      "en": "Who will come out on top!?",
+      "pl": "Kto wyjdzie zwycięski?"
+    },
+    {
+      "col": 1,
+      "idx": 191,
+      "en": "Who is going to win!?",
+      "pl": "Kto odniesie zwycięstwo?"
+    },
+    {
+      "col": 1,
+      "idx": 192,
+      "en": "Is %s. %s going to fall behind!?",
+      "pl": "Czy %s. %s zacznie tracić grunt pod nogami?!"
+    },
+    {
+      "col": 1,
+      "idx": 193,
+      "en": "Is this the end of the road for %s. %s!?",
+      "pl": "Czy to już koniec dla %s. %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 194,
+      "en": "Is %s. %s going to fall behind at this critical moment!?",
+      "pl": "Czy %s. %s zawiedzie w tak kluczowym momencie?!"
+    },
+    {
+      "col": 1,
+      "idx": 195,
+      "en": "Is %s. %s done for!?",
+      "pl": "Czy %s. %s dał już za wygraną?!"
+    },
+    {
+      "col": 1,
+      "idx": 196,
+      "en": "Will we finally see some separation in the final stretch!?",
+      "pl": "Czy wreszcie zobaczymy wyraźny podział na finiszu?!"
+    },
+    {
+      "col": 1,
+      "idx": 197,
+      "en": "Is a gap opening up as we enter the final stretch!?",
+      "pl": "Czy na finiszu zaczyna się tworzyć luka?!"
+    },
+    {
+      "col": 1,
+      "idx": 198,
+      "en": "Will there be a twist in the final stretch!?",
+      "pl": "Czy na finiszu wydarzy się coś nieoczekiwanego?!"
+    },
+    {
+      "col": 1,
+      "idx": 199,
+      "en": "Things are heating up as we enter the final stretch!",
+      "pl": "Napięcie rośnie na finiszu!"
+    },
+    {
+      "col": 1,
+      "idx": 200,
+      "en": "Can the chasing pack close the distance!?",
+      "pl": "Czy peleton zdoła odrobić stratę?!"
+    },
+    {
+      "col": 1,
+      "idx": 201,
+      "en": "Can the chasing pack catch up!?",
+      "pl": "Czy peleton dogoni liderów?!"
+    },
+    {
+      "col": 1,
+      "idx": 202,
+      "en": "Will we see a reversal from behind!?",
+      "pl": "Czy jesteśmy świadkami niespodziewanej zmiany na prowadzeniu?!"
+    },
+    {
+      "col": 1,
+      "idx": 203,
+      "en": "What will the others do!?",
+      "pl": "Co zrobią pozostali?"
+    },
+    {
+      "col": 1,
+      "idx": 204,
+      "en": "The frontrunners are engaged in a close battle!",
+      "pl": "Czołówka walczy w zaciętym pojedynku!"
+    },
+    {
+      "col": 1,
+      "idx": 205,
+      "en": "A tense fight for first place in the final stretch!",
+      "pl": "Napięta walka o pierwsze miejsce na finiszu!"
+    },
+    {
+      "col": 1,
+      "idx": 206,
+      "en": "Will someone make a move in the final stretch!?",
+      "pl": "Czy ktoś zaatakuje na ostatniej prostej?!"
+    },
+    {
+      "col": 1,
+      "idx": 207,
+      "en": "The frontrunners are tangled in an epic duel!",
+      "pl": "Czołówka wplątana w epicki pojedynek!"
+    },
+    {
+      "col": 1,
+      "idx": 208,
+      "en": "%s remains in the lead!",
+      "pl": "%s nadal prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 209,
+      "en": "%s maintains the advantage!",
+      "pl": "%s utrzymuje przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 210,
+      "en": "What an amazing run from %s!",
+      "pl": "Niesamowity bieg %s!"
+    },
+    {
+      "col": 1,
+      "idx": 211,
+      "en": "%s is still in front!",
+      "pl": "%s wciąż na czele!"
+    },
+    {
+      "col": 1,
+      "idx": 212,
+      "en": "%s is in front!",
+      "pl": "%s prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 213,
+      "en": "%s is pulling ahead!",
+      "pl": "%s powiększa przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 214,
+      "en": "%s has broken away!",
+      "pl": "%s odskoczył!"
+    },
+    {
+      "col": 1,
+      "idx": 215,
+      "en": "Here comes %s!",
+      "pl": "Nadjeżdża %s!"
+    },
+    {
+      "col": 1,
+      "idx": 216,
+      "en": "Is %s making a move!?",
+      "pl": "Czy %s szykuje atak?"
+    },
+    {
+      "col": 1,
+      "idx": 217,
+      "en": "Is this %s is moment to strike!?",
+      "pl": "Czy to moment, w którym %s zaatakuje?"
+    },
+    {
+      "col": 1,
+      "idx": 218,
+      "en": "Will %s push through!?",
+      "pl": "Czy %s da radę się przebić?"
+    },
+    {
+      "col": 1,
+      "idx": 219,
+      "en": "Can %s pull away!?",
+      "pl": "Czy %s zdoła uciec?"
+    },
+    {
+      "col": 1,
+      "idx": 220,
+      "en": "%s is closing the gap!",
+      "pl": "%s zmniejsza dystans!"
+    },
+    {
+      "col": 1,
+      "idx": 221,
+      "en": "%s is charging forward!",
+      "pl": "%s rusza do przodu!"
+    },
+    {
+      "col": 1,
+      "idx": 222,
+      "en": "%s is mounting a fierce comeback!",
+      "pl": "%s wraca do gry z impetem!"
+    },
+    {
+      "col": 1,
+      "idx": 223,
+      "en": "%s is closing in on the lead!",
+      "pl": "%s zbliża się do prowadzenia!"
+    },
+    {
+      "col": 1,
+      "idx": 224,
+      "en": "What's wrong with %s!?",
+      "pl": "Co się dzieje z %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 225,
+      "en": "How about that!? %s!",
+      "pl": "No popatrz na to! %s!"
+    },
+    {
+      "col": 1,
+      "idx": 226,
+      "en": "Can %s make a comeback!?",
+      "pl": "Czy %s zdoła jeszcze wrócić do gry?"
+    },
+    {
+      "col": 1,
+      "idx": 227,
+      "en": "Is a comeback possible for %s!?",
+      "pl": "Czy %s ma jeszcze szansę na odwrócenie losów?"
+    },
+    {
+      "col": 1,
+      "idx": 228,
+      "en": "It's neck-and-neck at the front!",
+      "pl": "Na czele wyrównana walka!"
+    },
+    {
+      "col": 1,
+      "idx": 229,
+      "en": "A fierce battle for the lead!",
+      "pl": "Zacięta rywalizacja o pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 230,
+      "en": "It's a close fight for first place!",
+      "pl": "Walka o pierwsze miejsce jest wyrównana!"
+    },
+    {
+      "col": 1,
+      "idx": 231,
+      "en": "It's a vicious struggle for the lead!",
+      "pl": "Prawdziwa szarpanina o prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 232,
+      "en": "The free-for-all at the front continues!",
+      "pl": "Na czele trwa chaos!"
+    },
+    {
+      "col": 1,
+      "idx": 233,
+      "en": "It's a free-for-all at the front!",
+      "pl": "Na czele panuje istna swoboda!"
+    },
+    {
+      "col": 1,
+      "idx": 234,
+      "en": "It's still anyone's race!",
+      "pl": "Jeszcze wszystko może się zdarzyć!"
+    },
+    {
+      "col": 1,
+      "idx": 235,
+      "en": "It's anyone's race! Who will break free!?",
+      "pl": "Jeszcze wszystko jest możliwe! Kto się wyłoni z tłumu?"
+    },
+    {
+      "col": 1,
+      "idx": 236,
+      "en": "Is this how it's going to end!?",
+      "pl": "Czy tak to się skończy?!"
+    },
+    {
+      "col": 1,
+      "idx": 237,
+      "en": "Will we still see a thrilling comeback!?",
+      "pl": "Czy jeszcze zobaczymy emocjonujący powrót?"
+    },
+    {
+      "col": 1,
+      "idx": 238,
+      "en": "Is it over for the others!?",
+      "pl": "Czy to już koniec dla pozostałych?!"
+    },
+    {
+      "col": 1,
+      "idx": 239,
+      "en": "Will anyone attempt a last-minute comeback!?",
+      "pl": "Czy ktoś spróbuje ostatniej szarży?"
+    },
+    {
+      "col": 1,
+      "idx": 240,
+      "en": "%s. %s makes a break for it!",
+      "pl": "%s. %s ucieka!"
+    },
+    {
+      "col": 1,
+      "idx": 241,
+      "en": "%s. %s has taken the lead!",
+      "pl": "%s. %s wyszedł na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 242,
+      "en": "%s. %s leaps forward!",
+      "pl": "%s. %s skacze do przodu!"
+    },
+    {
+      "col": 1,
+      "idx": 243,
+      "en": "%s. %s is breaking away from the pack!",
+      "pl": "%s. %s odrywa się od reszty!"
+    },
+    {
+      "col": 1,
+      "idx": 244,
+      "en": "Can %s. %s maintain this incredible pace!?",
+      "pl": "Czy %s. %s utrzyma to niesamowite tempo?!"
+    },
+    {
+      "col": 1,
+      "idx": 245,
+      "en": "%s. %s is showing incredible determination!",
+      "pl": "%s. %s przejawia niezwykłą determinację!"
+    },
+    {
+      "col": 1,
+      "idx": 246,
+      "en": "Can %s. %s secure the win!?",
+      "pl": "Czy %s. %s zapewni sobie zwycięstwo?!"
+    },
+    {
+      "col": 1,
+      "idx": 247,
+      "en": "Can %s. %s hold on!?",
+      "pl": "Czy %s. %s wytrzyma?!"
+    },
+    {
+      "col": 1,
+      "idx": 248,
+      "en": "The chasing pack is catching up to %s. %s!",
+      "pl": "Ścigający doganiają %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 249,
+      "en": "Could %s. %s be overtaken here!?",
+      "pl": "Czyżby %s. %s miał zostać wyprzedzony?!"
+    },
+    {
+      "col": 1,
+      "idx": 250,
+      "en": "%s. %s needs to watch out!!",
+      "pl": "%s. %s musi uważać!"
+    },
+    {
+      "col": 1,
+      "idx": 251,
+      "en": "Can %s. %s keep his lead!?",
+      "pl": "Czy %s. %s utrzyma przewagę?!"
+    },
+    {
+      "col": 1,
+      "idx": 252,
+      "en": "%s. %s is in front.\nThe others can't keep up!",
+      "pl": "%s. %s jest na czele.\nReszta nie może go dogonić!"
+    },
+    {
+      "col": 1,
+      "idx": 253,
+      "en": "%s. %s remains in front!",
+      "pl": "%s. %s nadal prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 254,
+      "en": "%s. %s is in front.\nThe others are far behind!",
+      "pl": "%s. %s jest na czele.\nReszta zostaje daleko w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 255,
+      "en": "%s. %s is in front.\nThe others are out of sight!",
+      "pl": "%s. %s jest na czele.\nReszta zniknęła z pola widzenia!"
+    },
+    {
+      "col": 1,
+      "idx": 256,
+      "en": "So fast! So strong! So amazing!\n%s. %s takes the lead!",
+      "pl": "Tak szybko! Tak silny! Tak niesamowity!\n%s. %s wychodzi na prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 257,
+      "en": "%s. %s leads!\nThe chasing pack can't even dream of catching up!",
+      "pl": "%s. %s prowadzi!\nŚcigający nawet nie marzą o dogonieniu!"
+    },
+    {
+      "col": 1,
+      "idx": 258,
+      "en": "%s. %s is running away with it!!",
+      "pl": "%s. %s zdecydowanie prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 259,
+      "en": "%s. %s is in a league of his own!",
+      "pl": "%s. %s jest nie do pokonania!"
+    },
+    {
+      "col": 1,
+      "idx": 260,
+      "en": "Wow!\n%s. %s is too far ahead!!",
+      "pl": "Wow!\n%s. %s ma zbyt dużą przewagę!"
+    },
+    {
+      "col": 1,
+      "idx": 261,
+      "en": "Wow!\nNo one can catch up to %s. %s!",
+      "pl": "Wow!\nNikt nie dogoni %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 262,
+      "en": "Wow!\n%s. %s is still in front!",
+      "pl": "Wow!\n%s. %s wciąż prowadzi!"
+    },
+    {
+      "col": 1,
+      "idx": 263,
+      "en": "Wow!\nNo one can touch %s. %s!!",
+      "pl": "Wow!\nNikt nie dorówna %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 264,
+      "en": "This is bad! He'll never catch up now",
+      "pl": "Źle to wygląda! Już go nie dogoni."
+    },
+    {
+      "col": 1,
+      "idx": 265,
+      "en": "There's no coming back now\n%s. %sis in front!",
+      "pl": "Nie ma już odwrotu!\n%s. %s jest z przodu!"
+    },
+    {
+      "col": 1,
+      "idx": 266,
+      "en": "There's no way he can turn this around!",
+      "pl": "Nie ma szans, żeby to odwrócił!"
+    },
+    {
+      "col": 1,
+      "idx": 267,
+      "en": "This is bad! Is he running on empty!?",
+      "pl": "Źle to wygląda! Czyżby brakowało mu sił?"
+    },
+    {
+      "col": 1,
+      "idx": 268,
+      "en": "A sudden comeback!\n%s. %s takes the lead!",
+      "pl": "Niespodziewany zwrot akcji!\n%s. %s przejmuje prowadzenie!"
+    },
+    {
+      "col": 1,
+      "idx": 269,
+      "en": "%s. %s makes a comeback!",
+      "pl": "%s. %s wraca do gry!"
+    },
+    {
+      "col": 1,
+      "idx": 270,
+      "en": "%s. %s turns the tables!",
+      "pl": "%s. %s odwraca losy!"
+    },
+    {
+      "col": 1,
+      "idx": 271,
+      "en": "%s. %s takes over!",
+      "pl": "%s. %s przejmuje inicjatywę!"
+    },
+    {
+      "col": 1,
+      "idx": 272,
+      "en": "%s and %s are neck-and-neck!",
+      "pl": "%s i %s idą łeb w łeb!"
+    },
+    {
+      "col": 1,
+      "idx": 273,
+      "en": "%s and %s are neck-and-neck at the front!",
+      "pl": "%s i %s walczą o pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 274,
+      "en": "Will %s prevail? Or will it be %s!?",
+      "pl": "Czy %s zwycięży? A może %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 275,
+      "en": "%s vs %s...\nTo whom will Heaven grant victory!?",
+      "pl": "%s kontra %s...\nKomu okaże łaskę Niebo?!"
+    },
+    {
+      "col": 1,
+      "idx": 276,
+      "en": "It's a free-for-all at the front!",
+      "pl": "Na czele panuje chaos!"
+    },
+    {
+      "col": 1,
+      "idx": 277,
+      "en": "It's neck-and-neck at the front!",
+      "pl": "Na czele wyrównana walka!"
+    },
+    {
+      "col": 1,
+      "idx": 278,
+      "en": "Who will break away in the final stretch!?",
+      "pl": "Kto wyłoni się w decydującej fazie?!"
+    },
+    {
+      "col": 1,
+      "idx": 279,
+      "en": "They're so close! Who will be the winner!?",
+      "pl": "Tak blisko siebie! Kto okaże się zwycięzcą?!"
+    },
+    {
+      "col": 1,
+      "idx": 280,
+      "en": "Can %s hold on!?",
+      "pl": "Czy %s to wytrzyma?!"
+    },
+    {
+      "col": 1,
+      "idx": 281,
+      "en": "Can %s hold on!?",
+      "pl": "Czy %s da radę?!"
+    },
+    {
+      "col": 1,
+      "idx": 282,
+      "en": "Can %s clinch it!?",
+      "pl": "Czy %s zdoła to utrzymać?!"
+    },
+    {
+      "col": 1,
+      "idx": 283,
+      "en": "Can %s keep this up!?",
+      "pl": "Czy %s podoła temu?!"
+    },
+    {
+      "col": 1,
+      "idx": 284,
+      "en": "Here comes %s!",
+      "pl": "Nadchodzi %s!"
+    },
+    {
+      "col": 1,
+      "idx": 285,
+      "en": "Here comes %s!",
+      "pl": "Nadciąga %s!"
+    },
+    {
+      "col": 1,
+      "idx": 286,
+      "en": "Here comes %s!",
+      "pl": "Już się zbliża %s!"
+    },
+    {
+      "col": 1,
+      "idx": 287,
+      "en": "Here comes %s!",
+      "pl": "Patrzcie, %s nadchodzi!"
+    },
+    {
+      "col": 1,
+      "idx": 288,
+      "en": "Will it be %s!?",
+      "pl": "Czy to będzie %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 289,
+      "en": "Will it be %s!?",
+      "pl": "Czy to on, %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 290,
+      "en": "Will it be %s!?",
+      "pl": "Czy to możliwe, że %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 291,
+      "en": "Will it be %s!?",
+      "pl": "Czy to naprawdę %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 292,
+      "en": "No, could it be %s!?",
+      "pl": "Nie, czyżby to był %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 293,
+      "en": "No, could it be %s!?",
+      "pl": "Nie, niemożliwe, że %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 294,
+      "en": "No, could it be %s!?",
+      "pl": "Nie, czy to aby nie %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 295,
+      "en": "No, could it be %s!?",
+      "pl": "Nie, czy to przypadkiem nie %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 296,
+      "en": "Here comes %s!!",
+      "pl": "Nadchodzi %s!!"
+    },
+    {
+      "col": 1,
+      "idx": 297,
+      "en": "%s!!",
+      "pl": "%s!!"
+    },
+    {
+      "col": 1,
+      "idx": 298,
+      "en": "Here comes %s!!",
+      "pl": "Nadciąga %s!!"
+    },
+    {
+      "col": 1,
+      "idx": 299,
+      "en": "%s!!",
+      "pl": "%s!!"
+    },
+    {
+      "col": 1,
+      "idx": 300,
+      "en": "Can %s hold on for victory!?",
+      "pl": "Czy %s zdoła wytrwać i zwyciężyć?!"
+    },
+    {
+      "col": 1,
+      "idx": 301,
+      "en": "%s is in danger!",
+      "pl": "%s jest w niebezpieczeństwie!"
+    },
+    {
+      "col": 1,
+      "idx": 302,
+      "en": "%s is running flawlessly!",
+      "pl": "%s działa bez zarzutu!"
+    },
+    {
+      "col": 1,
+      "idx": 303,
+      "en": "Amazing performance, %s!",
+      "pl": "Niesamowity występ, %s!"
+    },
+    {
+      "col": 1,
+      "idx": 304,
+      "en": "%s is making this look easy!",
+      "pl": "%s radzi sobie z tym z łatwością!"
+    },
+    {
+      "col": 1,
+      "idx": 305,
+      "en": "%s is moving fast!",
+      "pl": "%s pędzi jak wiatr!"
+    },
+    {
+      "col": 1,
+      "idx": 306,
+      "en": "%s is dominating!",
+      "pl": "%s dominuje!"
+    },
+    {
+      "col": 1,
+      "idx": 307,
+      "en": "What a performance from %s!",
+      "pl": "Co za popis ze strony %s!"
+    },
+    {
+      "col": 1,
+      "idx": 308,
+      "en": "The rest of the field can't keep up!",
+      "pl": "Reszta nie ma z nim szans!"
+    },
+    {
+      "col": 1,
+      "idx": 309,
+      "en": "The chasing pack can't catch up!",
+      "pl": "Ścigający nie mogą go dogonić!"
+    },
+    {
+      "col": 1,
+      "idx": 310,
+      "en": "The gap just keeps widening!",
+      "pl": "Różnica wciąż się powiększa!"
+    },
+    {
+      "col": 1,
+      "idx": 311,
+      "en": "The rest of the pack has been left in the dust!",
+      "pl": "Reszta peletonu została daleko w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 312,
+      "en": "%s is charging up from behind!",
+      "pl": "%s nadrabia straty!"
+    },
+    {
+      "col": 1,
+      "idx": 313,
+      "en": "%s is making a move!",
+      "pl": "%s podejmuje manewr!"
+    },
+    {
+      "col": 1,
+      "idx": 314,
+      "en": "%s is in second place!",
+      "pl": "%s jest na drugim miejscu!"
+    },
+    {
+      "col": 1,
+      "idx": 315,
+      "en": "%s is closing in!",
+      "pl": "%s się zbliża!"
+    },
+    {
+      "col": 1,
+      "idx": 316,
+      "en": "%s is charging up from behind!",
+      "pl": "%s atakuje z tyłu!"
+    },
+    {
+      "col": 1,
+      "idx": 317,
+      "en": "%s is making a move as well!",
+      "pl": "%s również próbuje!"
+    },
+    {
+      "col": 1,
+      "idx": 318,
+      "en": "%s is in second place!",
+      "pl": "%s jest na drugim miejscu!"
+    },
+    {
+      "col": 1,
+      "idx": 319,
+      "en": "%s is closing in too!",
+      "pl": "%s również się zbliża!"
+    },
+    {
+      "col": 1,
+      "idx": 320,
+      "en": "%s is there too!",
+      "pl": "I %s też tam jest!"
+    },
+    {
+      "col": 1,
+      "idx": 321,
+      "en": "%s is closing in too!",
+      "pl": "I %s szybko go dogania!"
+    },
+    {
+      "col": 1,
+      "idx": 322,
+      "en": "%s is there too!",
+      "pl": "I %s też tam się pojawił!"
+    },
+    {
+      "col": 1,
+      "idx": 323,
+      "en": "%s is closing in too!",
+      "pl": "I %s nie ustępuje w pościgu!"
+    },
+    {
+      "col": 1,
+      "idx": 324,
+      "en": "Is this the end for %s!?",
+      "pl": "Czy to już koniec dla %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 325,
+      "en": "Can %s catch up anymore!?",
+      "pl": "Czy %s zdoła jeszcze nadrobić straty?!"
+    },
+    {
+      "col": 1,
+      "idx": 326,
+      "en": "Is %s too far behind!?",
+      "pl": "Czy %s jest już za daleko w tyle?!"
+    },
+    {
+      "col": 1,
+      "idx": 327,
+      "en": "Is this the end for %s!?",
+      "pl": "Czy to już koniec dla %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 328,
+      "en": "And %s is close behind!",
+      "pl": "A %s depcze mu po piętach!"
+    },
+    {
+      "col": 1,
+      "idx": 329,
+      "en": "%s joins the pack!",
+      "pl": "%s dołącza do ścisłej czołówki!"
+    },
+    {
+      "col": 1,
+      "idx": 330,
+      "en": "%s is there too!",
+      "pl": "I %s też się włączył!"
+    },
+    {
+      "col": 1,
+      "idx": 331,
+      "en": "%s is closing in too!",
+      "pl": "I %s nie pozostaje w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 332,
+      "en": "%s is there too!",
+      "pl": "I %s jest już blisko!"
+    },
+    {
+      "col": 1,
+      "idx": 333,
+      "en": "%s is closing in too!",
+      "pl": "I %s szybko go dogania!"
+    },
+    {
+      "col": 1,
+      "idx": 334,
+      "en": "%s is there too!",
+      "pl": "I %s jest tuż za nim!"
+    },
+    {
+      "col": 1,
+      "idx": 335,
+      "en": "%s is closing in too!",
+      "pl": "I %s nie odpuszcza!"
+    },
+    {
+      "col": 1,
+      "idx": 336,
+      "en": "%s. %s fends off the others to take the win!",
+      "pl": "%s. %s odpiera ataki rywali i zdobywa zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 337,
+      "en": "%s. %s leaves the others in the dust to take the win!",
+      "pl": "%s. %s zostawia konkurencję w tyle i triumfuje!"
+    },
+    {
+      "col": 1,
+      "idx": 338,
+      "en": "%s. %s dominates the field to take the win!",
+      "pl": "%s. %s dominuje na arenie i zdobywa zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 339,
+      "en": "%s. %s leaves the others behind and claims first place!",
+      "pl": "%s. %s zostawia rywali daleko w tyle i sięga po pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 340,
+      "en": "%s. %s claims victory!",
+      "pl": "%s. %s odnosi zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 341,
+      "en": "What an incredible comeback!\n%s. %s takes first place!",
+      "pl": "Niesamowity powrót!\n%s. %s zajmuje pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 342,
+      "en": "After a stunning reversal, %s. %s takes first place!!",
+      "pl": "Po oszałamiającym zwrocie akcji, %s. %s zajmuje pierwsze miejsce!!"
+    },
+    {
+      "col": 1,
+      "idx": 343,
+      "en": "Against all odds, %s. %s wins!",
+      "pl": "Pomimo wszelkich przeciwności, %s. %s wygrywa!"
+    },
+    {
+      "col": 1,
+      "idx": 344,
+      "en": "First place goes to %s. %s!\nHe held on for the win!",
+      "pl": "Pierwsze miejsce dla %s. %s!\nUtrzymał prowadzenie do końca!"
+    },
+    {
+      "col": 1,
+      "idx": 345,
+      "en": "%s. %s takes first place!\nWhat a dominant performance!",
+      "pl": "%s. %s zajmuje pierwsze miejsce!\nCo za dominująca postawa!"
+    },
+    {
+      "col": 1,
+      "idx": 346,
+      "en": "%s. %s holds on to take first place!",
+      "pl": "%s. %s utrzymuje prowadzenie i zdobywa pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 347,
+      "en": "First place goes to %s. %s!\nThat was close!",
+      "pl": "Pierwsze miejsce dla %s. %s!\nByło blisko!"
+    },
+    {
+      "col": 1,
+      "idx": 348,
+      "en": "First place goes to %s. %s!\nWhat an incredible comeback!",
+      "pl": "Pierwsze miejsce dla %s. %s!\nNiesamowity powrót!"
+    },
+    {
+      "col": 1,
+      "idx": 349,
+      "en": "%s. %s takes first place!\nThat's how it's done!",
+      "pl": "%s. %s zajmuje pierwsze miejsce!\nTak się wygrywa!"
+    },
+    {
+      "col": 1,
+      "idx": 350,
+      "en": "Incredible comeback!\n%s. %s takes first place!",
+      "pl": "Niesamowity powrót!\n%s. %s zajmuje pierwsze miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 351,
+      "en": "First place goes to %s. %s!\nA spectacular victory!",
+      "pl": "Pierwsze miejsce dla %s. %s!\nSpektakularne zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 352,
+      "en": "Incredible! %s. %s wins it at the end!!",
+      "pl": "Niesamowite! %s. %s wygrywa na finiszu!!"
+    },
+    {
+      "col": 1,
+      "idx": 353,
+      "en": "Incredible! %s. %s takes first!!",
+      "pl": "Niesamowite! %s. %s zajmuje pierwsze miejsce!!"
+    },
+    {
+      "col": 1,
+      "idx": 354,
+      "en": "Incredible! %s. %s!\nVictory!",
+      "pl": "Niesamowite! %s. %s!\nZwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 355,
+      "en": "Incredible victory for %s. %s!!",
+      "pl": "Niesamowite zwycięstwo dla %s. %s!!"
+    },
+    {
+      "col": 1,
+      "idx": 356,
+      "en": "%s. %s holds on to take the win!",
+      "pl": "%s. %s utrzymuje prowadzenie i zdobywa zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 357,
+      "en": "%s. %s takes the win!",
+      "pl": "%s. %s zdobywa zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 358,
+      "en": "%s. %s crosses the line first!",
+      "pl": "%s. %s przekracza linię mety jako pierwszy!"
+    },
+    {
+      "col": 1,
+      "idx": 359,
+      "en": "%s. %s claims a hard-earned victory!",
+      "pl": "%s. %s zdobywa zasłużone zwycięstwo!"
+    },
+    {
+      "col": 1,
+      "idx": 360,
+      "en": "Will %s cross the line next!?\nThe others are far behind!",
+      "pl": "Czy %s jako następny przekroczy linię mety!?\nPozostali zostają daleko w tyle!"
+    },
+    {
+      "col": 1,
+      "idx": 361,
+      "en": "Will %s cross the line next!?\nThe others remain far behind!",
+      "pl": "Czy %s jako następny przekroczy linię mety!?\nPozostali wciąż są daleko!"
+    },
+    {
+      "col": 1,
+      "idx": 362,
+      "en": "Will %s cross the line next!?\nWhat are the others doing!?",
+      "pl": "Czy %s jako następny przekroczy linię mety!?\nCo robią pozostali?!"
+    },
+    {
+      "col": 1,
+      "idx": 363,
+      "en": "Will %s cross the line next!?\nThere's no sign of the others!",
+      "pl": "Czy %s jako następny przekroczy linię mety!?\nŻadnego śladu po pozostałych!"
+    },
+    {
+      "col": 1,
+      "idx": 364,
+      "en": "What about position %s!?",
+      "pl": "Co z pozycją %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 365,
+      "en": "Who will take position %s...!?",
+      "pl": "Kto zdobędzie pozycję %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 366,
+      "en": "Who will cross the line next!?",
+      "pl": "Kto jako następny przekroczy linię mety?!"
+    },
+    {
+      "col": 1,
+      "idx": 367,
+      "en": "And what about position %s!?",
+      "pl": "A co z pozycją %s?!"
+    },
+    {
+      "col": 1,
+      "idx": 368,
+      "en": "And in position %s is %s...\nCan he hold on!?",
+      "pl": "Na pozycji %s jest %s...\nCzy zdoła się utrzymać?"
+    },
+    {
+      "col": 1,
+      "idx": 369,
+      "en": "Will position %s go to %s!?\nIt's too close to call!",
+      "pl": "Czy pozycja %s przejdzie na %s!?\nWynik jest niepewny!"
+    },
+    {
+      "col": 1,
+      "idx": 370,
+      "en": "Clinging onto %s position is %s...\nCan he make it!?",
+      "pl": "Trzyma się pozycji %s, %s...\nCzy mu się uda?"
+    },
+    {
+      "col": 1,
+      "idx": 371,
+      "en": "Will position %s end up going to %s!?",
+      "pl": "Czy pozycja %s ostatecznie przypadnie %s!?"
+    },
+    {
+      "col": 1,
+      "idx": 372,
+      "en": "It's fierce battle for position %s!\nWho will take it!?",
+      "pl": "Zacięta walka o pozycję %s!\nKto ją zdobędzie?"
+    },
+    {
+      "col": 1,
+      "idx": 373,
+      "en": "Who will take position %s!?",
+      "pl": "Kto zdobędzie pozycję %s?"
+    },
+    {
+      "col": 1,
+      "idx": 374,
+      "en": "The battle for position %s still rages on!",
+      "pl": "Walka o pozycję %s wciąż trwa!"
+    },
+    {
+      "col": 1,
+      "idx": 375,
+      "en": "Position %s is still anyone's to claim!!",
+      "pl": "Pozycja %s wciąż jest do wzięcia!!"
+    },
+    {
+      "col": 1,
+      "idx": 376,
+      "en": "Finally... %s. %s arrives in position %s.",
+      "pl": "Wreszcie... %s. %s dociera na pozycję %s."
+    },
+    {
+      "col": 1,
+      "idx": 377,
+      "en": "%s. %s finally staggers in at position %s.",
+      "pl": "%s. %s w końcu dociera na pozycję %s, ledwo trzymając się na nogach."
+    },
+    {
+      "col": 1,
+      "idx": 378,
+      "en": "Delayed and defeated, %s. %s takes position %s.",
+      "pl": "Z opóźnieniem i pokonany, %s. %s zajmuje pozycję %s."
+    },
+    {
+      "col": 1,
+      "idx": 379,
+      "en": "After a heroic push, %s. %s settles for position %s.",
+      "pl": "Po heroicznej walce, %s. %s zadowala się pozycją %s."
+    },
+    {
+      "col": 1,
+      "idx": 380,
+      "en": "Did he run out of energy at the end?\n%s. %s takes position %s.",
+      "pl": "Czyżby zabrakło mu sił na finiszu?\n%s. %s zajmuje pozycję %s."
+    },
+    {
+      "col": 1,
+      "idx": 381,
+      "en": "No comeback today for %s. %s, he settles for position %s.",
+      "pl": "Dziś już nie podniesie się, %s. %s zadowala się pozycją %s."
+    },
+    {
+      "col": 1,
+      "idx": 382,
+      "en": "So close yet so far, %s. %s takes position %s.",
+      "pl": "Tak blisko, a jednak tak daleko, %s. %s zajmuje pozycję %s."
+    },
+    {
+      "col": 1,
+      "idx": 383,
+      "en": "Just falling short, %s. %s takes position %s.",
+      "pl": "Niemalże na wyciągnięcie ręki, %s. %s zajmuje pozycję %s."
+    },
+    {
+      "col": 1,
+      "idx": 384,
+      "en": "So close, yet so far!\n%s. %s settles for for position %s!",
+      "pl": "Tak blisko, a jednak tak daleko!\n%s. %s zadowala się miejscem %s!"
+    },
+    {
+      "col": 1,
+      "idx": 385,
+      "en": "%s. %s couldn't catch up, finishing in position %s!",
+      "pl": "%s. %s nie zdołał dogonić, kończąc na miejscu %s!"
+    },
+    {
+      "col": 1,
+      "idx": 386,
+      "en": "So close... %s. %s takes position %s!",
+      "pl": "Tak blisko... %s. %s zajmuje miejsce %s!"
+    },
+    {
+      "col": 1,
+      "idx": 387,
+      "en": "So close! %s. %s takes position %s!",
+      "pl": "Tak blisko! %s. %s zajmuje miejsce %s!"
+    },
+    {
+      "col": 1,
+      "idx": 388,
+      "en": "%s. %s loses the duel and ends up in position %s.",
+      "pl": "%s. %s przegrywa pojedynek i kończy na miejscu %s."
+    },
+    {
+      "col": 1,
+      "idx": 389,
+      "en": "Exhausted, %s. %s arrives in position %s.",
+      "pl": "Wycieńczony, %s. %s dociera na miejsce %s."
+    },
+    {
+      "col": 1,
+      "idx": 390,
+      "en": "%s. %s loses out and settles for position %s.",
+      "pl": "%s. %s ponosi porażkę i zadowala się miejscem %s."
+    },
+    {
+      "col": 1,
+      "idx": 391,
+      "en": "The fallen contender... %s. %s arrives in position %s.",
+      "pl": "Pokonany pretendent... %s. %s dociera na miejsce %s."
+    },
+    {
+      "col": 1,
+      "idx": 392,
+      "en": "Position %s goes to %s. %s.",
+      "pl": "Miejsce %s przypada %s. %s."
+    },
+    {
+      "col": 1,
+      "idx": 393,
+      "en": "Position %s goes to %s. %s.",
+      "pl": "Miejsce %s przypada %s. %s."
+    },
+    {
+      "col": 1,
+      "idx": 394,
+      "en": "Position %s goes to %s. %s.",
+      "pl": "Miejsce %s przypada %s. %s."
+    },
+    {
+      "col": 1,
+      "idx": 395,
+      "en": "Position %s goes to %s. %s.",
+      "pl": "Miejsce %s przypada %s. %s."
+    },
+    {
+      "col": 1,
+      "idx": 396,
+      "en": "Position %s goes to %s. %s in a close finish!",
+      "pl": "Miejsce %s przypada %s. %s w zaciętym finiszu!"
+    },
+    {
+      "col": 1,
+      "idx": 397,
+      "en": "Position %s goes to %s. %s by a hair!",
+      "pl": "Miejsce %s przypada %s. %s o włos!"
+    },
+    {
+      "col": 1,
+      "idx": 398,
+      "en": "Position %s narrowly goes to %s. %s!",
+      "pl": "Miejsce %s nieznacznie przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 399,
+      "en": "Position %s goes to %s. %s by a hair!",
+      "pl": "Miejsce %s o włos przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 400,
+      "en": "A twist at the finish line!\nPosition %s goes to %s. %s!",
+      "pl": "Niespodziewany zwrot akcji na mecie!\nPozycja %s przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 401,
+      "en": "Incredible!\nPosition %s goes to %s. %s!",
+      "pl": "Niesamowite!\nPozycja %s przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 402,
+      "en": "After a dramatic comeback, position %s goes to %s. %s!",
+      "pl": "Po dramatycznym powrocie pozycja %s przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 403,
+      "en": "What a spectacular comeback!\nPosition %s goes to %s. %s!",
+      "pl": "Jaki spektakularny powrót!\nPozycja %s przypada %s. %s!"
+    },
+    {
+      "col": 1,
+      "idx": 404,
+      "en": "Wow, so close!\n%s goes to %s. %s!\n%s. %s settles for position %s!",
+      "pl": "Och, tak blisko!\n%s przypada %s. %s!\n%s. %s zadowala się pozycją %s!"
+    },
+    {
+      "col": 1,
+      "idx": 405,
+      "en": "So close!\n%s goes to %s. %s!\n%s. %s just misses out at position %s!",
+      "pl": "Tak blisko!\n%s przypada %s. %s!\n%s. %s o włos nie zdobywa pozycji %s!"
+    },
+    {
+      "col": 1,
+      "idx": 406,
+      "en": "Nearly a tie!position %s goes to %s. %s!\n%s. %s just misses at position %s!",
+      "pl": "Prawie remis! Pozycja %s przypada %s. %s!\n%s. %s o mały włos nie zdobywa pozycji %s!"
+    },
+    {
+      "col": 1,
+      "idx": 407,
+      "en": "After an incredible battle, position %s goes to %s. %s!\n%s. %s narrowly misses out at position %s!",
+      "pl": "Po niesamowitej walce pozycja %s przypada %s. %s!\n%s. %s ledwo przegrywa, zajmując pozycję %s!"
+    },
+    {
+      "col": 1,
+      "idx": 408,
+      "en": "What a comeback!\n%sst place goes to %s. %s!\n%s. %s was just edged out at the end!",
+      "pl": "Jaki powrót!\n%s miejsce przypada %s. %s!\n%s. %s zostaje wyprzedzony na finiszu!"
+    },
+    {
+      "col": 1,
+      "idx": 409,
+      "en": "Incredible!\nPosition %s goes to %s. %s!\n%s. %s falls just short!",
+      "pl": "Niesamowite!\nPozycja %s przypada %s. %s!\n%s. %s o włos nie sięga celu!"
+    },
+    {
+      "col": 1,
+      "idx": 410,
+      "en": "An incredible position %s finish for %s. %s!\n%s. %s narrowly misses out at position %s!",
+      "pl": "Niesamowite wykończenie na pozycji %s dla %s. %s!\n%s. %s ledwo przegrywa, zajmując pozycję %s!"
+    },
+    {
+      "col": 1,
+      "idx": 411,
+      "en": "Incredible!\nPosition %s goes to %s. %s!\n%s. %s just misses out in position %s!",
+      "pl": "Niesamowite!\nPozycja %s przypada %s. %s!\n%s. %s o mały włos nie zdobywa pozycji %s!"
+    },
+    {
+      "col": 1,
+      "idx": 412,
+      "en": "The results are in!\nOur winner is %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> takes runner-up spot!",
+      "pl": "Wyniki są już znane!\nZwycięzcą jest %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> zajmuje drugie miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 413,
+      "en": "The standings are now official!\nOur winner is %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> takes runner-up spot!",
+      "pl": "Oficjalne wyniki są już znane!\nZwycięzcą jest %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> zajmuje drugie miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 414,
+      "en": "The rankings are locked in!\nOur winner is %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> takes runner-up spot!",
+      "pl": "Rankingi zostały ustalone!\nZwycięzcą jest %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> zajmuje drugie miejsce!"
+    },
+    {
+      "col": 1,
+      "idx": 415,
+      "en": "The finishing order is set!\nOur winner is %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> takes runner-up spot!",
+      "pl": "Kolejność na mecie została ustalona!\nZwycięzcą jest %s. <Color:220,255,255,255>%s<Color:Default>!\n%s. <Color:220,255,255,255>%s<Color:Default> zajmuje drugie miejsce!"
+    }
+  ]
+}

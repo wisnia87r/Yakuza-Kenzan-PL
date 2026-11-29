@@ -1,0 +1,75 @@
+{
+  "file": "uid017c0196.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Dog",
+    "017c02c4"
+  ],
+  "line_count": 9,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Might as well see if there's something there...)",
+      "pl": "(...Może jednak coś tam jest...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "*dig*... *dig*...",
+      "pl": "*kopie*... *kopie*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "W-What the...!!!",
+      "pl": "C-Co to...!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Broken Teacup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pękniętą Filiżankę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got an <Color:255,255,200,255>Old Daiken<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Stary Daiken<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>Jomon Pottery<Color:Default>!",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ceramikę Jomon<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "(...This little guy...\n Was this his way of saying thanks...?)",
+      "pl": "(...Ten mały urwis...\nCzy to był jego sposób na podziękowanie...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

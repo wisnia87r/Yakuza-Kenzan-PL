@@ -1,0 +1,38 @@
+{
+  "file": "uid01b00183.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 70,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Your stomach starts growling. Feeling a little hungry, you\ndecide to take a look at the \"Fullness Gourd\"...",
+      "pl": "...Zaczyna ci burczeć w brzuchu. Czując lekki głód,\ndecydujesz się przyjrzeć „Tykwie Sytości”..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "It looks just like any other gourd from the outside.\nPerhaps you were tricked... But upon looking inside, you see...",
+      "pl": "Wygląda zupełnie jak zwykła tykwa z zewnątrz.\nMoże cię oszukano... Ale spoglądając do środka,\ndostrzegasz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "There's a message that reads,\n\"If you eat too much, you'll end up with a gourd-shaped belly!\"\nBelow it is a drawing of an ugly, obese woman with a huge gut...",
+      "pl": "Znajduje się tam wiadomość, która brzmi: „Jeśli najesz się za\ndużo, skończysz z brzuchem w kształcie tykwy!” Pod nią widnieje\nrysunek brzydkiej, otyłej kobiety z ogromnym brzuchem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(......)",
+      "pl": "(......)"
+    }
+  ]
+}

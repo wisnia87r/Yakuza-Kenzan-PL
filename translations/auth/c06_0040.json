@@ -1,0 +1,105 @@
+{
+  "cutscene": "c06_0040",
+  "par_file": "USRDIR/bin/auth/c06_0040/c06_0040.par",
+  "cmn_par": "C06_0040_cmn.par",
+  "line_count": 12,
+  "word_count": 53,
+  "entries": [
+    {
+      "track_offset": 23208,
+      "index": 0,
+      "start_frame": 350,
+      "end_frame": 426,
+      "en": "I've lost...",
+      "pl": "Przegrałem..."
+    },
+    {
+      "track_offset": 23208,
+      "index": 1,
+      "start_frame": 633,
+      "end_frame": 692,
+      "en": "Wonderful!",
+      "pl": "Wspaniale!"
+    },
+    {
+      "track_offset": 23208,
+      "index": 2,
+      "start_frame": 854,
+      "end_frame": 921,
+      "en": "Sensei...",
+      "pl": "Nauczycielu..."
+    },
+    {
+      "track_offset": 23208,
+      "index": 3,
+      "start_frame": 929,
+      "end_frame": 985,
+      "en": "Sensei?",
+      "pl": "Nauczycielu?"
+    },
+    {
+      "track_offset": 23208,
+      "index": 4,
+      "start_frame": 1001,
+      "end_frame": 1116,
+      "en": "My... your skills are truly magnificent!",
+      "pl": "Pańskie umiejętności są naprawdę niezwykłe!"
+    },
+    {
+      "track_offset": 23208,
+      "index": 5,
+      "start_frame": 1122,
+      "end_frame": 1189,
+      "en": "Please, tell me your name!",
+      "pl": "Proszę, powiedz mi swoje imię!"
+    },
+    {
+      "track_offset": 23208,
+      "index": 6,
+      "start_frame": 1205,
+      "end_frame": 1295,
+      "en": "I am Kiryu Kazumanosuke.",
+      "pl": "Nazywam się Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 23208,
+      "index": 7,
+      "start_frame": 1346,
+      "end_frame": 1391,
+      "en": "Kiryu-san!",
+      "pl": "Kiryu-san!"
+    },
+    {
+      "track_offset": 23208,
+      "index": 8,
+      "start_frame": 1398,
+      "end_frame": 1585,
+      "en": "Your swordsmanship is truly a thing to behold!\nI thought Ueda would never be defeated.",
+      "pl": "Pańska szermierka zapiera dech w piersiach!\nMyślałem, że Ueda nigdy nie zostanie pokonany."
+    },
+    {
+      "track_offset": 23208,
+      "index": 9,
+      "start_frame": 1592,
+      "end_frame": 1644,
+      "en": "And you are?",
+      "pl": "A ty kim jesteś?"
+    },
+    {
+      "track_offset": 23208,
+      "index": 10,
+      "start_frame": 1654,
+      "end_frame": 1713,
+      "en": "Oh, excuse me!",
+      "pl": "Och, przepraszam!"
+    },
+    {
+      "track_offset": 23208,
+      "index": 11,
+      "start_frame": 1715,
+      "end_frame": 1898,
+      "en": "My name is Yoshioka Denshichiro,\nHead Instructor of the Yoshioka Dojo.",
+      "pl": "Nazywam się Yoshioka Denshichiro,\n Główny Instruktor Dojo Yoshioka."
+    }
+  ]
+}

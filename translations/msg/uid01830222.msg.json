@@ -1,0 +1,25 @@
+{
+  "file": "uid01830222.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 6,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm...?)",
+      "pl": "(Hm...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(That's... one of Baiken's underlings...)",
+      "pl": "(To jeden z ludzi Baiken...)"
+    }
+  ]
+}

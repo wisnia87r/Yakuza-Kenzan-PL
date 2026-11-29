@@ -1,0 +1,73 @@
+{
+  "cutscene": "c04_0080",
+  "par_file": "USRDIR/bin/auth/c04_0080/c04_0080.par",
+  "cmn_par": "C04_0080_cmn.par",
+  "line_count": 8,
+  "word_count": 38,
+  "entries": [
+    {
+      "track_offset": 16020,
+      "index": 0,
+      "start_frame": 235,
+      "end_frame": 281,
+      "en": "Hold this for me.",
+      "pl": "Potrzymaj to za mnie."
+    },
+    {
+      "track_offset": 16020,
+      "index": 1,
+      "start_frame": 282,
+      "end_frame": 327,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 16020,
+      "index": 2,
+      "start_frame": 332,
+      "end_frame": 393,
+      "en": "I won't cut down a man like that.",
+      "pl": "Nie zdołam skrzywdzić takiego człowieka."
+    },
+    {
+      "track_offset": 16020,
+      "index": 3,
+      "start_frame": 394,
+      "end_frame": 478,
+      "en": "Huh!?\nYou're going in there unarmed!?",
+      "pl": "Co!?\nWchodzisz tam bez broni!?"
+    },
+    {
+      "track_offset": 16020,
+      "index": 4,
+      "start_frame": 479,
+      "end_frame": 530,
+      "en": "Don't worry.",
+      "pl": "Nie martw się."
+    },
+    {
+      "track_offset": 16020,
+      "index": 5,
+      "start_frame": 544,
+      "end_frame": 622,
+      "en": "He's no ordinary swordsman...",
+      "pl": "To nieprzeciętny mistrz miecza..."
+    },
+    {
+      "track_offset": 16020,
+      "index": 6,
+      "start_frame": 631,
+      "end_frame": 747,
+      "en": "A drunken samurai will be no match for him, armed or not.",
+      "pl": "Pijany samuraj nie ma z nim szans, z bronią czy bez."
+    },
+    {
+      "track_offset": 16020,
+      "index": 7,
+      "start_frame": 917,
+      "end_frame": 965,
+      "en": "Huh...!?",
+      "pl": "Hmm...!?"
+    }
+  ]
+}

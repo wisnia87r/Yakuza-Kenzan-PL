@@ -1,0 +1,329 @@
+{
+  "cutscene": "c01_0090",
+  "par_file": "USRDIR/bin/auth/c01_0090/c01_0090.par",
+  "cmn_par": "C01_0090_cmn.par",
+  "line_count": 40,
+  "word_count": 231,
+  "entries": [
+    {
+      "track_offset": 73284,
+      "index": 1,
+      "start_frame": 343,
+      "end_frame": 447,
+      "en": "We're finally going into battle tomorrow!",
+      "pl": "Wreszcie jutro wyruszymy do boju!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 2,
+      "start_frame": 453,
+      "end_frame": 521,
+      "en": "I can't wait to put my skills to the test!",
+      "pl": "Nie mogę się doczekać, by sprawdzić swoje umiejętności!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 3,
+      "start_frame": 521,
+      "end_frame": 581,
+      "en": "You said it!",
+      "pl": "Masz rację!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 4,
+      "start_frame": 583,
+      "end_frame": 643,
+      "en": "Sekigahara will be the deciding battle...",
+      "pl": "Sekigahara będzie decydującą bitwą..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 5,
+      "start_frame": 654,
+      "end_frame": 787,
+      "en": "Finally, we'll have the chance to put our\nswords to use for the good of the country!",
+      "pl": "Wreszcie będziemy mieli okazję użyć mieczy dla dobra kraju!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 6,
+      "start_frame": 917,
+      "end_frame": 977,
+      "en": "Young Sensei...",
+      "pl": "Młody Sensei..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 7,
+      "start_frame": 987,
+      "end_frame": 1125,
+      "en": "If you keep that glum look on your face,\nyou'll jinx our victory tomorrow.",
+      "pl": "Jeśli nie przestaniesz się smucić, zwiastuje to naszą porażkę\njutro."
+    },
+    {
+      "track_offset": 73284,
+      "index": 8,
+      "start_frame": 1142,
+      "end_frame": 1211,
+      "en": "C'mon, have a drink.",
+      "pl": "No chodź, napij się."
+    },
+    {
+      "track_offset": 73284,
+      "index": 9,
+      "start_frame": 1235,
+      "end_frame": 1392,
+      "en": "No thanks. I don't drink before battle.",
+      "pl": "Nie, dziękuję. Nie piję przed bitwą."
+    },
+    {
+      "track_offset": 73284,
+      "index": 10,
+      "start_frame": 1575,
+      "end_frame": 1708,
+      "en": "You've gotta be kidding me, you're a teetotal!?",
+      "pl": "Żartujesz sobie, prawda? Ty w ogóle nie pijesz?!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 11,
+      "start_frame": 1784,
+      "end_frame": 1929,
+      "en": "Hey, did you hear that!?\nThis little boy doesn't drink!",
+      "pl": "Hej, słyszeliście to!? Ten mały nie pije!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 12,
+      "start_frame": 1939,
+      "end_frame": 1998,
+      "en": "Over here, teetotal boy!",
+      "pl": "Ej, tu, chłopcze, co nie pijesz!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 13,
+      "start_frame": 2021,
+      "end_frame": 2081,
+      "en": "Ah, forgive me...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 14,
+      "start_frame": 2102,
+      "end_frame": 2225,
+      "en": "I just can't believe there's a \"Sensei\" who doesn't drink!",
+      "pl": "Nie mogę uwierzyć, że istnieje „Sensei”, który nie pije!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 15,
+      "start_frame": 2537,
+      "end_frame": 2618,
+      "en": "Here, drink up.",
+      "pl": "No, wypij to!"
+    },
+    {
+      "track_offset": 73284,
+      "index": 16,
+      "start_frame": 2691,
+      "end_frame": 2890,
+      "en": "Ya won't drink his sake, but\nI'm sure you'll drink mine...",
+      "pl": "Nie chcesz pić jego sake, ale jestem pewien, że wypijesz moje..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 17,
+      "start_frame": 2960,
+      "end_frame": 3047,
+      "en": "Hm, what's the matter?",
+      "pl": "Hm, co się stało?"
+    },
+    {
+      "track_offset": 73284,
+      "index": 18,
+      "start_frame": 3067,
+      "end_frame": 3195,
+      "en": "Ya sayin' ya don't wanna drink with me either?",
+      "pl": "Czyli mówisz, że nie chcesz ze mną pić?"
+    },
+    {
+      "track_offset": 73284,
+      "index": 19,
+      "start_frame": 3291,
+      "end_frame": 3355,
+      "en": "Fine, pour it...",
+      "pl": "Dobrze, nalej..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 20,
+      "start_frame": 3409,
+      "end_frame": 3469,
+      "en": "Oh... Good boy.",
+      "pl": "Och... Dobry chłopak."
+    },
+    {
+      "track_offset": 73284,
+      "index": 21,
+      "start_frame": 3497,
+      "end_frame": 3579,
+      "en": "That's what I like to hear.",
+      "pl": "Tak lubię słyszeć."
+    },
+    {
+      "track_offset": 73284,
+      "index": 22,
+      "start_frame": 3599,
+      "end_frame": 3765,
+      "en": "Young people should listen to their betters.",
+      "pl": "Młodzi powinni szanować starszych."
+    },
+    {
+      "track_offset": 73284,
+      "index": 23,
+      "start_frame": 3782,
+      "end_frame": 3875,
+      "en": "So drink up, kid.",
+      "pl": "Więc wypij to, dzieciaku."
+    },
+    {
+      "track_offset": 73284,
+      "index": 24,
+      "start_frame": 3883,
+      "end_frame": 3930,
+      "en": "Musashi...",
+      "pl": "Musashi..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 25,
+      "start_frame": 3930,
+      "end_frame": 3973,
+      "en": "Huh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 73284,
+      "index": 26,
+      "start_frame": 4008,
+      "end_frame": 4068,
+      "en": "Miyamoto Musashi.",
+      "pl": "Miyamoto Musashi."
+    },
+    {
+      "track_offset": 73284,
+      "index": 27,
+      "start_frame": 4068,
+      "end_frame": 4128,
+      "en": "That's my name.",
+      "pl": "To moje imię."
+    },
+    {
+      "track_offset": 73284,
+      "index": 28,
+      "start_frame": 4171,
+      "end_frame": 4231,
+      "en": "Not \"kid.\"",
+      "pl": "Nie mów do mnie \"chłopcze\"."
+    },
+    {
+      "track_offset": 73284,
+      "index": 29,
+      "start_frame": 4312,
+      "end_frame": 4388,
+      "en": "I don't want your sake...",
+      "pl": "Nie chcę twojego sake..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 30,
+      "start_frame": 4409,
+      "end_frame": 4502,
+      "en": "But I'll take a fight any time.",
+      "pl": "Ale na walkę jestem zawsze gotów."
+    },
+    {
+      "track_offset": 73284,
+      "index": 31,
+      "start_frame": 4614,
+      "end_frame": 4781,
+      "en": "Heh... you've got guts, kid.",
+      "pl": "Heh... masz jaja, dzieciaku."
+    },
+    {
+      "track_offset": 73284,
+      "index": 32,
+      "start_frame": 4908,
+      "end_frame": 5061,
+      "en": "I'm Majima Gorohachi, known in\nOmi as \"Gorohachi the Killer\"...",
+      "pl": "Jestem Majima Gorohachi, znany w\nOmi jako \"Gorohachi Zabójca\"..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 33,
+      "start_frame": 5070,
+      "end_frame": 5124,
+      "en": "Ya oughta remember that.",
+      "pl": "Powinieneś o tym pamiętać."
+    },
+    {
+      "track_offset": 73284,
+      "index": 34,
+      "start_frame": 5135,
+      "end_frame": 5283,
+      "en": "Like you, I'm not so good with names.",
+      "pl": "Również nie przepadają mi za imionami."
+    },
+    {
+      "track_offset": 73284,
+      "index": 35,
+      "start_frame": 5366,
+      "end_frame": 5426,
+      "en": "All right then...",
+      "pl": "Dobrze więc..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 36,
+      "start_frame": 5476,
+      "end_frame": 5675,
+      "en": "Let's see if your sword's as quick as your tongue.",
+      "pl": "Sprawdźmy, czy twój miecz jest tak szybki, jak twój język."
+    },
+    {
+      "track_offset": 73284,
+      "index": 37,
+      "start_frame": 5699,
+      "end_frame": 5759,
+      "en": "Well...",
+      "pl": "No cóż..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 38,
+      "start_frame": 5785,
+      "end_frame": 5894,
+      "en": "There's only one way to find out.",
+      "pl": "Jest tylko jeden sposób, żeby to sprawdzić."
+    },
+    {
+      "track_offset": 73284,
+      "index": 39,
+      "start_frame": 5919,
+      "end_frame": 5970,
+      "en": "That's right...",
+      "pl": "Masz rację..."
+    },
+    {
+      "track_offset": 73284,
+      "index": 40,
+      "start_frame": 5979,
+      "end_frame": 6050,
+      "en": "Show me what you've got, kid!",
+      "pl": "Pokaż, co potrafisz, dzieciaku!"
+    }
+  ]
+}

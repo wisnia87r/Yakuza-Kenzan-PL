@@ -1,0 +1,117 @@
+{
+  "file": "uid018302bc.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 15,
+  "word_count": 107,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...I suppose I could've captured him alive.\n But maybe this was what he truly wanted...)",
+      "pl": "(...Wydaje się, że mógłbym go wziąć żywego.\nLecz może tego właśnie pragnął...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(...Somehow I managed to take him alive...)",
+      "pl": "(...W jakiś sposób udało mi się go wziąć żywego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Aha!\nThat's definitely \"Kawatare Nonbei\"!",
+      "pl": "Aha!\nTo na pewno \"Kawatare Nonbei\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "I see he wasn't captured alive... Oh well.",
+      "pl": "Widzę, że nie udało się go złapać żywego... Cóż, niech\nbędzie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>Red Lion Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Grzywę Czerwonego Lwa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "I see he's alive, just unconscious...\nWell done!",
+      "pl": "Widzę, że żyje, tylko nieprzytomny...\nDobrze zrobiony!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got <Color:255,255,200,255>Red Lion Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Grzywę Czerwonego Lwa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

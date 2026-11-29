@@ -1,0 +1,144 @@
+{
+  "file": "uid0049005c.msg",
+  "speakers_hint": [
+    "Candyman",
+    "Kiryu"
+  ],
+  "line_count": 19,
+  "word_count": 237,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh, it's you.\nA strange man came and bought all the candy I was sellin'!",
+      "pl": "O, to ty.\nJakiś dziwak przyszedł i wykupił wszystkie cukierki, które\nsprzedawałem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Now I can afford to go back to the yukaku.\nWa ha ha...\nPlease don't tell my son about this.",
+      "pl": "Teraz mogę sobie pozwolić na powrót do yukaku.\nHa ha ha...\nProszę, nie mów o tym mojemu synowi."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "I want to buy some candy.",
+      "pl": "Chcę kupić trochę cukierków."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Of course! Oh, it's y-you...!?\nI'm runnin' a legitimate business now!\nS-So, what kind of candy would ya like?",
+      "pl": "Oczywiście! Och, to ty...!?\nTeraz prowadzę uczciwy interes!\nCzego więc sobie życzysz?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "I want to buy some candy.",
+      "pl": "Chcę kupić trochę cukierków."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "I'm doing business honestly now!",
+      "pl": "Prowadzę interesy uczciwie!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Tell ya what, to make up for earlier, I'll make everything half\nprice for ya...",
+      "pl": "Posłuchaj, żeby zrekompensować ci wcześniejsze kłopoty,\ndam ci wszystko za pół ceny..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "I see.\nCome back soon.",
+      "pl": "Rozumiem.\nOdwiedź mnie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "You're carrying too much.\nYou can buy from me after you lighten your load.",
+      "pl": "Zbyt wiele dźwigasz.\nMożesz kupić ode mnie, gdy się odciążysz."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "I hope you buy some candy next time ya visit.",
+      "pl": "Mam nadzieję, że następnym razem coś kupisz."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Thank you!",
+      "pl": "Dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Hello! Oh, it's y-you...!?\nI'm runnin' a legitimate business now!\nS-So, what kind of candy would ya like?",
+      "pl": "Witaj! Och, to ty...!?\nTeraz prowadzę uczciwy interes!\nCzego więc sobie życzysz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella.\"\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego „castella”.\nCzy wiesz coś o składnikach takich jak „cukier”, „syrop”,\n„jaja” albo „aromat”?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" and \"flawa\"...\nAre ya sure? I've never heard any of those words before.\nBut, given that they're ingredients for a dessert, then maybe...",
+      "pl": "„Cukier”, „syrop”, „jaja” i „aromat”...\nCzy jesteś pewien? Nigdy nie słyszałem takich słów.\nAle skoro to składniki do deseru, to może…"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "...Okay. I think \"seeryup\" is supposed to be \"syrup.\"\nIf that's the case, I'd be happy to let ya have some.",
+      "pl": "...Dobrze. Chyba „syrop” to po prostu „syrop”.\nJeśli tak, to z przyjemnością ci go dam."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Yes, that would be great.",
+      "pl": "Tak, byłoby wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "I wanna apologize for all the trouble I caused ya earlier.\nSo please, take this syrup for free.",
+      "pl": "Chcę przeprosić za kłopoty, które ci sprawiłem.\nProszę, weź ten syrop na darmo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "You got some <Color:255,255,200,255>Syrup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Syrop<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Well then, I'll be off now.",
+      "pl": "No dobrze, ruszam w drogę."
+    }
+  ]
+}

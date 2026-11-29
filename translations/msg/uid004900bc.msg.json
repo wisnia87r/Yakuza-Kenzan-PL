@@ -1,0 +1,130 @@
+{
+  "file": "uid004900bc.msg",
+  "speakers_hint": [
+    "Anxious Man",
+    "Kiryu"
+  ],
+  "line_count": 17,
+  "word_count": 229,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hold up a minute, bro!\nSorry to bother ya all of a sudden, but would ya mind pretendin'\nfor a minute the two of us were drinking together last night?",
+      "pl": "Zatrzymaj się na chwilę, bracie! Przepraszam, że nagle cię\nzaczepiam, ale czy mógłbyś udawać, że wczoraj piliśmy razem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "C'mon, I need your help here!",
+      "pl": "No chodź, potrzebuję twojej pomocy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Oh, you'll do it!?\nThanks so much... You're a lifesaver!!",
+      "pl": "...O, to pomożesz!?\nBardzo ci dziękuję... Ratujesz mi życie!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I haven't said anything yet!",
+      "pl": "Ja jeszcze nic nie powiedziałem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hey, hey, don't be a stranger!\nUs men gotta help each other out!\nRight!? Right!?",
+      "pl": "Hej, nie bądźmy obcy!\nMężczyźni muszą sobie pomagać!\nJasne!? Jasne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Agh, we're almost outta time!",
+      "pl": "Agh, czas ucieka!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Listen, my wife's close to finding out I've been messin' around in\nGion! She's gonna start asking questions, so you've gotta play it\ncool and cover for me!",
+      "pl": "Słuchaj, moja żona jest bliska odkrycia, że zdradzam ją w\nGion! Zacznie zadawać pytania, więc musisz zachować spokój\ni mnie kryć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...What are you even asking?\nLook, I don't know the first thing about you.",
+      "pl": "...O co ty w ogóle prosisz?\nPosłuchaj, nie mam pojęcia, kim jesteś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Ah, but of course, I've already thought of that!!\nI'll give ya secret signals so you'll know how to answer!",
+      "pl": "Ach, ale oczywiście, już o tym pomyślałem!!\nDam ci sygnały, dzięki którym będziesz wiedział, jak\nodpowiadać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Okay, there's not much time left, so I'll only say this once!!",
+      "pl": "Dobrze, nie zostało dużo czasu, więc powiem to tylko raz!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Seriously, I'll only say this once, so make sure you're payin'\nattention!",
+      "pl": "Serio, powiem to tylko raz, więc upewnij się, że\nsłuchasz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "<Color:125,125,255,255>When I nod my head, play along with the current story!<Color:Default>\nAgree with my wife and say something like \"That's right.\"",
+      "pl": "<Color:125,125,255,255>Kiedy kiwnę głową, podążaj za fabułą!<Color:Default>\nZgodź się z moją żoną i powiedz coś w stylu: „Masz\nrację.”"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Next!",
+      "pl": "Następny!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "<Color:125,125,255,255>Whenever I shake my head, I want ya to deny!<Color:Default>\nSay something like \"No, that's not it.\"",
+      "pl": "<Color:125,125,255,255>Kiedy pokręcę głową, chcę, żebyś zaprzeczał!<Color:Default>\nPowiedz coś w stylu: „Nie, to nie tak.”"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Finally!",
+      "pl": "Wreszcie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "<Color:125,125,255,255>If I raise my arm, I want ya to ad-lib something good!<Color:Default>\nI'll leave the answerin' to you, so just respond however ya see fit!",
+      "pl": "<Color:125,125,255,255>Jeśli podniosę rękę, chcę, żebyś improwizował coś dobrego!<Color:Default>\nZostawiam ci odpowiedź, więc odpowiadaj, jak uważasz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "All right then, I'm countin' on ya!!!",
+      "pl": "Dobrze, liczę na ciebie!"
+    }
+  ]
+}

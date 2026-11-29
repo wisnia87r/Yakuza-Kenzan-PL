@@ -1,0 +1,25 @@
+{
+  "file": "uid0002052c.msg",
+  "speakers_hint": [
+    "Ronin",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That old bastard!\nHow dare he insult a bushi!!",
+      "pl": "Ten stary łajdak!\nJak śmie obrazić bushi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(That must be him...\n Then again, this kind of thing happens a lot around here...)",
+      "pl": "(To musi być on...\nZ drugiej strony, tego typu rzeczy zdarzają się tutaj\nczęsto...)"
+    }
+  ]
+}

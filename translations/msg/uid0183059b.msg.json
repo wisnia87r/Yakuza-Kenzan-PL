@@ -1,0 +1,24 @@
+{
+  "file": "uid0183059b.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hmm... A monk begging here, at this hour...?)",
+      "pl": "(Hmm... Mnich żebrze o tej porze...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...Is he the wanted man \"Kaien the Sinful Monk\"?\n Maybe I should talk to him and see what happens.)",
+      "pl": "(...Czy to ten poszukiwany mnich, \"Kaien Grzeszny Mnich\"?\nMoże powinienem z nim porozmawiać i sprawdzić, co się\nwydarzy.)"
+    }
+  ]
+}

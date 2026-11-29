@@ -1,0 +1,186 @@
+{
+  "file": "uid000203b7.msg",
+  "speakers_hint": [
+    "Apothecary's Apprentice",
+    "Kiryu"
+  ],
+  "line_count": 25,
+  "word_count": 283,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I've got plenty of shiso herbs in stock for medicine ingredients,\nso if you'd like some, I can part with them for 50文.",
+      "pl": "Mam sporo ziół shiso, które nadają się na składniki do\nlekarstw, więc jeśli jesteś zainteresowany, mogę ci je\nsprzedać za 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Sorry, not today.",
+      "pl": "Przepraszam, nie dziś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Ah, most folks aren't interested in shiso anyway.\nI was just testin' the waters, so pay it no mind.",
+      "pl": "...Ach, i tak niewielu interesuje się shiso.\nPo prostu sprawdzałem, czy jest jakieś zainteresowanie,\nwięc nie zwracaj na to uwagi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Seems like I don't have enough money on me.",
+      "pl": "Wygląda na to, że nie mam przy sobie wystarczająco\npieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Well, that's a shame.\nCome back again when you've saved up a bit, all right?",
+      "pl": "Szkoda. Wróć, kiedy uzbierasz trochę monet, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Sell me the shiso.",
+      "pl": "Kupuję shiso."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You bought <Color:255,255,200,255>Shiso<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Shiso (bazylia japońska)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Thank you for your purchase.\nI still have plenty of shiso left, so I'm already ready to sell.\nIt's got a refreshing flavor and works wonders for food poisoning.",
+      "pl": "Dziękuję za zakup. Nadal mam sporo shiso, więc jestem gotów\nsprzedawać. Mają orzeźwiający smak i doskonale sprawdzają się\nna zatrucia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I'm still an apprentice, but I've finally started learnin' how to mix\nmedicine. The cheap medicine here was all mixed by me.",
+      "pl": "Wciąż jestem uczniem, ale w końcu zacząłem uczyć się\nmieszania lekarstw. Wszystkie tanie lekarstwa tutaj\nwymieszałem ja."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm still an apprentice, but I've finally started learnin' how to mix\nmedicine. The cheap medicine here was all mixed by me.",
+      "pl": "Wciąż jestem uczniem, ale w końcu zacząłem uczyć się\nmieszania lekarstw. Wszystkie tanie lekarstwa tutaj\nwymieszałem ja."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Always a pleasure, sir.",
+      "pl": "Zawsze z przyjemnością, panie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "This is a little thanks for always buyin' medicine.\nPlease accept it as a token of my gratitude.",
+      "pl": "To mała podzięka za częste kupowanie lekarstw.\nProszę, przyjmij to jako wyraz mojej wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Special All-Purpose Medicine<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Specjalne Lekarstwo na Wszystko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Always a pleasure, sir.",
+      "pl": "Zawsze z przyjemnością, panie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Thank ya so much for shopping at Etchuya.\nI really appreciate it.",
+      "pl": "Dziękuję bardzo za zakupy w Etchuya.\nNaprawdę to doceniam."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Thank ya so much for shopping at Etchuya.\nI really appreciate it.",
+      "pl": "Dziękuję bardzo za zakupy w Etchuya.\nNaprawdę to doceniam."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Please come and buy again soon.",
+      "pl": "Proszę, wróć po zakupy wkrótce."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "This is a little thank you for buyin' from Etchuya a few times now.\nIt's not much, but please accept it.",
+      "pl": "To małe podziękowanie za częste zakupy w Etchuyi.\nNie jest to wiele, ale proszę, przyjmij."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Pasji<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "Please come and buy again soon.",
+      "pl": "Proszę, wróć po zakupy wkrótce."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "The medicine we sell at Etchuya works well, yeah?\nPlease come and buy again soon.",
+      "pl": "Leki, które sprzedajemy w Etchuyi, dobrze działają,\nprawda?\nWracajcie do nas po więcej."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "The medicine we sell at Etchuya works well, yeah?\nPlease come and buy again soon.",
+      "pl": "Leki, które sprzedajemy w Etchuyi, dobrze działają,\nprawda?\nWracajcie do nas po więcej."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Thank ya very much for buyin' from Etchuya.",
+      "pl": "Dziękuję bardzo za zakupy w Etchuyi."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "file": "uid018302ec.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Rikken",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 89,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Rikken... your time is up.\nGot anything to say for yourself?",
+      "pl": "Rikken... twój czas się skończył.\nMasz coś do powiedzenia?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The merchant I killed... stole my family's home...\nAfter that... I hunted him down...\nI would never be happy... unless I shot that bastard down...",
+      "pl": "Kupiec, którego zabiłem... ukradł mój dom rodzinny... Potem go\nwytropiłem... Nigdy nie zaznałbym spokoju... dopóki nie\npowaliłbym tego łajdaka..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Besides, I was able to fight someone as skilled as you in the end.\nI can die without any regrets...",
+      "pl": "Poza tym, udało mi się stoczyć walkę z kimś tak zręcznym\njak ty aż do końca.\nPotrafię umrzeć bez żalu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Aha!\nThat's definitely \"Golden Gun Rikken\"!\nYou did well to bring him to justice.",
+      "pl": "Aha!\nTo na pewno \"Złoty Pistolet Rikken\"!\nDobrze, że doprowadziłeś go do sprawiedliwości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 EXP."
+    }
+  ]
+}

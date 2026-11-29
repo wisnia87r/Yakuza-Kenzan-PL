@@ -1,0 +1,145 @@
+{
+  "file": "uid00fa0697.msg",
+  "speakers_hint": [
+    "Master Craftsman",
+    "Man",
+    "Kiryu"
+  ],
+  "line_count": 19,
+  "word_count": 224,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, do ya need another bomb?\nHere, take it.",
+      "pl": "Och, potrzebujesz kolejnej bomby?\nTym się poczęstuj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, do ya need another bomb?\n...But you're already carrying one.",
+      "pl": "Och, potrzebujesz kolejnej bomby?\n...Ale już jedną masz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You can only carry one bomb at a time.\nIf ya need one, come back here.",
+      "pl": "Możesz nosić tylko jedną bombę na raz.\nJeśli potrzebujesz, wróć tutaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh! I almost forgot. Be very careful!\nAny contact with fire will cause the bomb to detonate!",
+      "pl": "Och! Prawie zapomniałem. Uważaj na nią!\nKontakt z ogniem spowoduje wybuch."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Whoa! You're a tough guy!",
+      "pl": "Oho! Twardziel z ciebie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Who are you?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "I'm the craftsman in charge of this work site.",
+      "pl": "Jestem rzemieślnikiem odpowiedzialnym za tę budowę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "A strange group of men suddenly turned up and took the place\nover, and now we're in deep shit.",
+      "pl": "Nagle pojawiła się dziwna grupa mężczyzn i przejęła to\nmiejsce,\nteraz mamy przechlapane."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Hm? Are ya tryin' to get inside?",
+      "pl": "Hm? Próbujesz się przedostać do środka?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Unfortunately, there's buildin' materials lying around, blockin'\nthe way through.",
+      "pl": "Niestety, leżą tutaj materiały budowlane, blokujące\nprzejście."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "I have to get inside, is there any way to get through?",
+      "pl": "Muszę się dostać do środka, czy jest jakiś sposób?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Well, we're going to need those stone blocks later, so I'd rather\nya didn't mess with them...",
+      "pl": "No cóż, te kamienne bloki jeszcze nam będą potrzebne, więc\nwolałbym,\nżebyś ich nie ruszał..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Ah, whatever. If it helps us get rid of those guys, you can go\nahead and destroy 'em.",
+      "pl": "A co tam. Jeśli to pomoże nam pozbyć się tych typów,\nmożesz\nśmiało je zniszczyć."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "However, those blocks won't break from any normal attacks.\nHere, take this.",
+      "pl": "Jednak te bloki nie ulegną zniszczeniu od zwykłych ataków.\nPoczęstuj się tym."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Bombs can be used by pressing the <Sign:33>.",
+      "pl": "Bomby można używać, naciskając <Sign:33>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "While carrying a bomb, weapons assigned to the <Sign:33>\nwill be unavailable.",
+      "pl": "Nosząc bombę, broń przypisana do <Sign:33>\nbędzie niedostępna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "You can only carry one bomb at a time, so come back here if ya\nneed another one.",
+      "pl": "Możesz nosić tylko jedną bombę na raz, więc wróć tutaj,\njeśli będziesz potrzebować kolejnej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "There's also other bomb storage areas around, so if ya need one,\nfeel free to take one from those.",
+      "pl": "Są też inne składy bomb w okolicy, więc jeśli\npotrzebujesz, śmiało weź z nich."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Good luck!",
+      "pl": "Powodzenia!"
+    }
+  ]
+}

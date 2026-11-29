@@ -1,0 +1,39 @@
+{
+  "file": "uid017c0068.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 4,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Right now I should be taking these two to Tsuruya...)",
+      "pl": "(Właśnie teraz powinienem zawieźć tych dwóch do\nTsuruya...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę jak najszybciej dotrzeć do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(I'm curious about that yujo named Yoshino.\n I should follow that man named Ito for now.)",
+      "pl": "(Ciekawi mnie ta yujo o imieniu Yoshino.\nNa razie powinienem podążać za tym mężczyzną, Ito.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(A pawn shop...\n It doesn't seem to be open for business now.)",
+      "pl": "(Lombard...\nWygląda na to, że teraz jest zamknięty.)"
+    }
+  ]
+}

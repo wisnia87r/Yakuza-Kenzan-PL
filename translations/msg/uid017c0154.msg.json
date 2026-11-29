@@ -1,0 +1,81 @@
+{
+  "file": "uid017c0154.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 10,
+  "word_count": 102,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, Kiryu.",
+      "pl": "Hej, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(I should focus on finding cats for now...)",
+      "pl": "(Na razie powinienem skupić się na szukaniu kotów...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hey, was there something you needed?",
+      "pl": "Hej, czego potrzebujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>teahouse<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać starca do <Color:255,200,200,255>herbaciarni<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I have to go <Color:255,200,200,255>gambling<Color:Default> with the old man now...)",
+      "pl": "(Muszę teraz zagrać z starcem w <Color:255,200,200,255>gry hazardowe<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(I have to take the old man to see a <Color:255,200,200,255>misemono<Color:Default> show now...)",
+      "pl": "(Muszę teraz zabrać starca na przedstawienie <Color:255,200,200,255>misemono<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(I have to take the old man to an <Color:255,200,200,255>udon shop<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać starca do <Color:255,200,200,255>sklepu z udonem<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>shogi parlor<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać starca do <Color:255,200,200,255>salonu shogi<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(The sun's about to set...\n I have to take the old man to Gion's <Color:255,200,200,255>main gate<Color:Default>...)",
+      "pl": "(Słońce zaraz zajdzie...\n Muszę zaprowadzić staruszka pod <Color:255,200,200,255>główną bramę<Color:Default> Gion...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Now's not the time for detours.\n I have to hurry to Sanjusangendo...)",
+      "pl": "(Teraz nie czas na zbaczanie z drogi.\nMuszę się pospieszyć do Sanjusangendo...)"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "file": "bugeisha00000018.msg",
+  "speakers_hint": [
+    "Assailant"
+  ],
+  "line_count": 4,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I knew you'd be no ordinary opponent...\nI'm ashamed of myself for using such cowardly tactics.",
+      "pl": "Wiedziałem, że nie będziesz zwykłym przeciwnikiem...\nWstyd mi, że uciekałem się do tak podłych sztuczek."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I've gotta get stronger so I can have more self-confidence!",
+      "pl": "Muszę się wzmocnić, żeby nabrać pewności siebie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobądź <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I've gotta get stronger so I can have more self-confidence!",
+      "pl": "Muszę się wzmocnić, żeby nabrać pewności siebie!"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "file": "uid01b00009.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 18,
+  "word_count": 144,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Shall I try putting some money in the <Color:255,50,50,255>Magic Coin Purse<Color:Default>...?)",
+      "pl": "(Spróbować wrzucić trochę monet do <Color:255,50,50,255>Magicznej Torby<Color:Default>?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You put some coins into the <Color:255,50,50,255>Magic Coin Purse<Color:Default> and peer inside.",
+      "pl": "Wrzucasz kilka monet do <Color:255,50,50,255>Magicznej Torby<Color:Default> i zaglądasz do\nśrodka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...It looks like there's <Color:255,50,50,255>ten times<Color:Default> the amount of coins you put in...",
+      "pl": "...Wygląda na to, że jest tam <Color:255,50,50,255>dziesięciokrotnie<Color:Default> więcej\nmonet, niż tam wrzuciłeś..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "The opening contains a round, transparent crystal, and the view\nof the coins inside is repeated <Color:255,50,50,255>ten times<Color:Default> while looking through it...",
+      "pl": "Otwór torby zawiera okrągły, przezroczysty kryształ,\na widok monet wewnątrz jest powielany <Color:255,50,50,255>dziesięciokrotnie<Color:Default>,\npatrząc przez niego..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got 1,200 EXP.",
+      "pl": "Zyskałeś 1200 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(No, not now...)",
+      "pl": "(Nie teraz...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Shall I try putting some money in the <Color:255,50,50,255>Magic Coin Purse<Color:Default> after all...?)",
+      "pl": "(Spróbować wrzucić trochę monet do <Color:255,50,50,255>Magicznej Torby<Color:Default>\nw końcu...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You put some coins into the <Color:255,50,50,255>Magic Coin Purse<Color:Default> and peer inside.",
+      "pl": "Wrzucasz kilka monet do <Color:255,50,50,255>Magicznej Torby<Color:Default> i zaglądasz do\nśrodka."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...It looks like there's <Color:255,50,50,255>ten times<Color:Default> the amount of coins you put in...",
+      "pl": "...Wygląda na to, że jest tam <Color:255,50,50,255>dziesięciokrotnie<Color:Default> więcej\nmonet, niż tam wrzuciłeś..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "The opening contains a round, transparent crystal, and the view\nof the coins inside is repeated <Color:255,50,50,255>ten times<Color:Default> while looking through it...",
+      "pl": "Otwór torby zawiera okrągły, przezroczysty kryształ,\na widok monet wewnątrz jest powielany <Color:255,50,50,255>dziesięciokrotnie<Color:Default>,\npatrząc przez niego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You got 1,200 EXP.",
+      "pl": "Zyskałeś 1200 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "(But I really want to give it a try...)",
+      "pl": "(Ale naprawdę chcę to spróbować...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    }
+  ]
+}

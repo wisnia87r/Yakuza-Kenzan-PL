@@ -1,0 +1,38 @@
+{
+  "file": "touzoku00000019.msg",
+  "speakers_hint": [
+    "Disgraceful Bandit"
+  ],
+  "line_count": 4,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Sorry! I won't do it again!\nIt was just a prank, bro!",
+      "pl": "Przepraszam! Już tego nie powtórzę!\nTo był tylko żart, stary!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You can have this! Just please forgive me!",
+      "pl": "Weź to! Tylko proszę, wybacz mi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I won't do it again!",
+      "pl": "Już tego nie zrobię!"
+    }
+  ]
+}

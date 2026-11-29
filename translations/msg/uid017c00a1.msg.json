@@ -1,0 +1,90 @@
+{
+  "file": "uid017c00a1.msg",
+  "speakers_hint": [
+    "0",
+    "Swordsman",
+    "Musashi",
+    "Majima"
+  ],
+  "line_count": 11,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hold it!",
+      "pl": "Stój!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "We won't let you bastards go any further!",
+      "pl": "Nie puścimy was, łajdaków!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Damn! We're surrounded!",
+      "pl": "Cholera! Jesteśmy okrążeni!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Musashi!\nLeave these guys to me! You go on ahead!",
+      "pl": "Musashiego!\nZajmę się tymi typami, ty idź naprzód!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "The target's bedroom should be just down this hall.\nAre ya ready?",
+      "pl": "Sypialnia celu powinna być na końcu tego korytarza.\nGotowy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "No, not yet.",
+      "pl": "Nie, jeszcze nie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I see.\nLet me know when you're ready.",
+      "pl": "Rozumiem.\nDaj znać, kiedy będziesz gotów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Yeah. Let's get this over with.",
+      "pl": "Tak. Szybko to załatwmy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Okay, let's go.",
+      "pl": "Dobrze, ruszajmy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Let's get this over with.",
+      "pl": "Szybko to załatwmy."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "cutscene": "c04_0090",
+  "par_file": "USRDIR/bin/auth/c04_0090/c04_0090.par",
+  "cmn_par": "C04_0090_cmn.par",
+  "line_count": 20,
+  "word_count": 89,
+  "entries": [
+    {
+      "track_offset": 34632,
+      "index": 0,
+      "start_frame": 234,
+      "end_frame": 301,
+      "en": "Impressive.",
+      "pl": "Imponujące."
+    },
+    {
+      "track_offset": 34632,
+      "index": 1,
+      "start_frame": 663,
+      "end_frame": 708,
+      "en": "Ah...",
+      "pl": "Ach..."
+    },
+    {
+      "track_offset": 34632,
+      "index": 2,
+      "start_frame": 814,
+      "end_frame": 882,
+      "en": "What's wrong? Are you all right?",
+      "pl": "Co się stało? Wszystko dobrze?"
+    },
+    {
+      "track_offset": 34632,
+      "index": 3,
+      "start_frame": 883,
+      "end_frame": 970,
+      "en": "Y-Yes...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 34632,
+      "index": 4,
+      "start_frame": 974,
+      "end_frame": 1033,
+      "en": "Samurai-sama!",
+      "pl": "Samuraju-sama!"
+    },
+    {
+      "track_offset": 34632,
+      "index": 5,
+      "start_frame": 1041,
+      "end_frame": 1135,
+      "en": "Thank you so very much!",
+      "pl": "Dziękuję bardzo!"
+    },
+    {
+      "track_offset": 34632,
+      "index": 6,
+      "start_frame": 1135,
+      "end_frame": 1233,
+      "en": "Here you are, as promised...",
+      "pl": "Proszę, jak obiecałem..."
+    },
+    {
+      "track_offset": 34632,
+      "index": 7,
+      "start_frame": 1556,
+      "end_frame": 1748,
+      "en": "Goodness me! We were lucky to have\nsuch a strong samurai visiting tonight!",
+      "pl": "Och, mieliśmy szczęście gościć\ntak silnego samuraja tej nocy!"
+    },
+    {
+      "track_offset": 34632,
+      "index": 8,
+      "start_frame": 1749,
+      "end_frame": 1798,
+      "en": "Right, Yoshino?",
+      "pl": "Prawda, Yoshino?"
+    },
+    {
+      "track_offset": 34632,
+      "index": 9,
+      "start_frame": 1799,
+      "end_frame": 1913,
+      "en": "Yes...\nThank you, Kiryu-han.",
+      "pl": "Tak...\nDziękuję, Kiryu-han."
+    },
+    {
+      "track_offset": 34632,
+      "index": 10,
+      "start_frame": 1914,
+      "end_frame": 2015,
+      "en": "Well, we've got some tidying up to do...",
+      "pl": "No cóż, trzeba będzie posprzątać..."
+    },
+    {
+      "track_offset": 34632,
+      "index": 11,
+      "start_frame": 2016,
+      "end_frame": 2101,
+      "en": "Please enjoy the rest of your evening.",
+      "pl": "Życzę miłego dalszego wieczoru."
+    },
+    {
+      "track_offset": 34632,
+      "index": 12,
+      "start_frame": 2102,
+      "end_frame": 2176,
+      "en": "Oh, I'll help out too...",
+      "pl": "I ja też pomogę..."
+    },
+    {
+      "track_offset": 34632,
+      "index": 13,
+      "start_frame": 2369,
+      "end_frame": 2452,
+      "en": "There's nothing money can't buy, huh?",
+      "pl": "W Gion wszystko ma swoją cenę, co?"
+    },
+    {
+      "track_offset": 34632,
+      "index": 14,
+      "start_frame": 2453,
+      "end_frame": 2496,
+      "en": "Indeed.",
+      "pl": "Rzeczywiście."
+    },
+    {
+      "track_offset": 34632,
+      "index": 15,
+      "start_frame": 2497,
+      "end_frame": 2578,
+      "en": "...That's Gion for you.",
+      "pl": "...Taki jest Gion."
+    },
+    {
+      "track_offset": 34632,
+      "index": 16,
+      "start_frame": 2660,
+      "end_frame": 2702,
+      "en": "It's settled then.",
+      "pl": "Ustalmy to."
+    },
+    {
+      "track_offset": 34632,
+      "index": 17,
+      "start_frame": 2703,
+      "end_frame": 2782,
+      "en": "Hm? What do you mean?",
+      "pl": "Hm? O co chodzi?"
+    },
+    {
+      "track_offset": 34632,
+      "index": 18,
+      "start_frame": 2786,
+      "end_frame": 2876,
+      "en": "...I'm going to try making a living in this town.",
+      "pl": "...Spróbuję tu zarabiać na życie."
+    },
+    {
+      "track_offset": 34632,
+      "index": 19,
+      "start_frame": 2902,
+      "end_frame": 2962,
+      "en": "You...",
+      "pl": "Ty..."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "gion00000005.msg",
+  "speakers_hint": [
+    "Street-Fighting Playboy"
+  ],
+  "line_count": 5,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You're that kakemawari they call the Dragon of Gion, right!?\nI was just lookin' for someone good to brawl with!",
+      "pl": "To ty jesteś tym kakemawari, którego nazywają Smokiem\nz Gion, prawda!?\nSzukałem kogoś, z kim mógłbym się porządnie zmierzyć!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh... S-So strong...!",
+      "pl": "Ugh... J-Jestem zbyt słaby...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "That was fun!\nLet's do this again sometime!",
+      "pl": "To była niezła zabawa!\nMoże kiedyś powtórzymy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's do this again sometime!",
+      "pl": "Może kiedyś powtórzymy!"
+    }
+  ]
+}

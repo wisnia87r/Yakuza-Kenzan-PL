@@ -1,0 +1,53 @@
+{
+  "file": "uid004900dc.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Man Returning From Work"
+  ],
+  "line_count": 6,
+  "word_count": 82,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Do you know where Hon'ami Koetsu's place is?",
+      "pl": "Czy wiesz, gdzie znajduje się siedziba Hon'ami Koetsu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Koetsu's mansion?\nTurn right up ahead and go down the alleyway.",
+      "pl": "Siedziba Koetsu?\nSkręć w prawo przed sobą i przejdź w dół alejki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Is Koetsu always at home?",
+      "pl": "Czy Koetsu zawsze jest w domu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "He spends most of his time shut in at home working.\nApparently he usually heads to Gion at night to let loose a bit,\nbut he should be home this time of day.",
+      "pl": "Zazwyczaj zamyka się w domu i pracuje.\nPodobno nocami czasem wychodzi do Gion, by się zabawić,\nalle o tej porze dnia powinien być w domu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Well, if you'd like to meet him, I'm sure he has a servant who\nya could ask to arrange a meeting.",
+      "pl": "Jeśli chcesz się z nim spotkać, jestem pewien, że ma\nsłużącego,\nktórego możesz poprosić o zorganizowanie spotkania."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see, thank you.",
+      "pl": "Rozumiem, dziękuję."
+    }
+  ]
+}

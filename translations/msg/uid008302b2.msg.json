@@ -1,0 +1,173 @@
+{
+  "file": "uid008302b2.msg",
+  "speakers_hint": [
+    "Masseur",
+    "Kiryu",
+    "Two-Faced Tatsu"
+  ],
+  "line_count": 23,
+  "word_count": 204,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "My, you look in pretty rough shape.\nHow about I fix you right up?\n...The fee will be 10両.",
+      "pl": "Wyglądasz naprawdę kiepsko.\nPozwól, że cię trochę podreperuję?\n...Usługa kosztuje 10 両."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Are you sure? You don't look so good...",
+      "pl": "...Naprawdę jesteś pewien? Wyglądasz fatalnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...It doesn't matter. I've already said no.",
+      "pl": "...To nic nie zmienia. Już powiedziałem, że nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...I'd really appreciate it if you just hand over the money.",
+      "pl": "...Byłbym wdzięczny, gdybyś po prostu zapłacił."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "If not, I'd be happy to take the sword on your waist instead.",
+      "pl": "Jeśli nie, z przyjemnością odbiorę miecz, który masz\nu pasa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...You must be joking.",
+      "pl": "...Musisz żartować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Oh, I am dead serious... Hehehe...\nThis is exactly why I can't stand bushi...\n...Hey! Boys! Get out here!",
+      "pl": "Och, jestem całkiem poważny... Hehehe...\nTo dlatego nie mogę znieść tych wszystkich bushi...\n...Hej! Chłopaki! Wyjdźcie tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "10両's a bit steep.\nCan't you do any lower?",
+      "pl": "10 両 to trochę za dużo.\nNie możesz zejść z ceny?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You think that's too much...?",
+      "pl": "Uważasz, że to za dużo...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...I don't think it's too much at all.",
+      "pl": "...Wcale nie sądzę, że to za dużo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "...Why?",
+      "pl": "...Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Because it's the price of your life!\n...Hey! Boys! Get out here!",
+      "pl": "Bo to cena twojego życia!\n...Hej! Chłopaki! Wyjdźcie tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Well, well... What are you going to do now?\nLook how many of us you're up against, do you really think\nyou can prevail?",
+      "pl": "No, no... Co teraz zrobisz?\nSpójrz, ilu nas jest. Naprawdę myślisz,\nże dasz sobie z nami radę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Heh.",
+      "pl": "Heh."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "...What's so funny?",
+      "pl": "...Co cię bawi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Who the fuck do you scumbags think you're talking to?\nIf you want to die, come at me!",
+      "pl": "Kim wy jesteście, szumowiny, żeby ze mną rozmawiać?\nJeśli chcecie umrzeć, napadajcie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Hmph... You're going to regret that!\nBoys! Get him!",
+      "pl": "Hmph... Pożałujesz tego!\nChłopaki, do boju!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "(...The poster said that Tatsu gives the money he steals to his\n lackeys. I have to focus on them first to get the money...!)",
+      "pl": "(...Na plakacie było napisane, że Tatsu oddaje skradzione\npieniądze swoim ludziom. Najpierw muszę się zająć nimi, żeby\ngo odzyskać...!)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "That's too much.",
+      "pl": "Dosyć."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No thanks.",
+      "pl": "Nie, dzięki."
+    }
+  ]
+}

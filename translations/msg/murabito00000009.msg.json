@@ -1,0 +1,45 @@
+{
+  "file": "murabito00000009.msg",
+  "speakers_hint": [
+    "Irate Man"
+  ],
+  "line_count": 5,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You just splashed mud on me!!\nHow are ya gonna make this right!?",
+      "pl": "No tak mnie ubłociliście!!\nJak to zamierzacie naprawić?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "P-Please spare me!\nAnd the mud? Who cares about my clothes anyway!?",
+      "pl": "P-Proszę, oszczędźcie mnie!\nA błoto? Kogo obchodzi moja odzież i tak?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "The stain looks kinda like part of the pattern, so it's no big deal...",
+      "pl": "Ta plama wygląda trochę jak część wzoru, więc nic\nwielkiego..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "The stain looks kinda like part of the pattern, so it's no big deal...",
+      "pl": "Ta plama wygląda trochę jak część wzoru, więc nic\nwielkiego..."
+    }
+  ]
+}

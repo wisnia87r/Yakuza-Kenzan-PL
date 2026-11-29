@@ -1,0 +1,32 @@
+{
+  "file": "uid00c000f2.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Master, how would you like to become our in-house kakemawari?\nWe'll pay you well!",
+      "pl": "Panie, czy byłby pan zainteresowany pracą jako nasz\netatowy kakemawari?\nDobrze zapłacimy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm already running a shop of my own, the Tatsuya.\nSorry, I have no plans on working for another shop.",
+      "pl": "Już prowadzę własny sklep, Tatsuya.\nPrzykro mi, nie mam zamiaru pracować dla kogoś innego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I see...\nLet me know if you change your mind.\nSomeone like you would always be welcome here!",
+      "pl": "Rozumiem...\nDajcie znać, jeśli się panowie rozmyślą.\nKogoś takiego jak pan zawsze u nas przyjmiemy!"
+    }
+  ]
+}

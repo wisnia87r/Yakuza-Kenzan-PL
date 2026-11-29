@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000005.msg",
+  "speakers_hint": [
+    "Dramatic Swordsman"
+  ],
+  "line_count": 6,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hold up!\nYour sheath just touched mine!",
+      "pl": "Stój!\nTwoja pochwa właśnie dotknęła mojej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Come on, there's no point in trying to deny it.\nSuch disrespect is... Unforgivable!",
+      "pl": "No już, nie ma sensu tego zaprzeczać.\nTakie bezczelność... Jest niewybaczalna!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wait, let's just talk things out!\nIt's childish to get upset over something so trivial.",
+      "pl": "Zaczekaj, spróbujmy to załatwić polubownie!\nDenerwować się z powodu tak błahostki to dziecinada."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Right? So please forgive me.",
+      "pl": "Zgadzasz się? Więc proszę, wybacz mi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "It's childish to get upset over something so trivial.",
+      "pl": "Denerwować się z powodu tak błahostki to dziecinada."
+    }
+  ]
+}

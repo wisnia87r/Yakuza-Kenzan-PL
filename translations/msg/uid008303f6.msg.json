@@ -1,0 +1,46 @@
+{
+  "file": "uid008303f6.msg",
+  "speakers_hint": [
+    "Elderly Local",
+    "Hunchbacked Local"
+  ],
+  "line_count": 5,
+  "word_count": 91,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah, if it isn't the bushi from earlier!\nYou're not exactly the most in-the-know, if I recall correctly,\nso we'll fill ya in on what happened!",
+      "pl": "A, spójrz no, bushi z wcześniejszej potyczki! Jeśli dobrze\npamiętam, nie jesteś zbyt dobrze poinformowany, więc opowiemy\nci, co się wydarzyło!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Thankfully, Okei-han has returned, safe and sound!\nApparently, when she woke up, she found herself being carried\nhome on Gozo-han's back.",
+      "pl": "Na szczęście Okei-han wróciła cała i zdrowa!\nWygląda na to, że kiedy się obudziła, Gozo-han niósł ją\ndo domu na swoich plecach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But Gozo-han himself won't say a word about what happened...\nWhat could be the reason for that?",
+      "pl": "Ale sam Gozo-han nie chce powiedzieć ani słowa o tym,\nco się stało…\nCo może być tego powodem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Well, let's not get carried away with all the little details!\nAfter all, Okei's engagement ceremony went splendidly!\nIt's time to celebrate!",
+      "pl": "No dobrze, nie doszukujmy się szczegółów!\nW końcu ceremonia zaręczyn Okei przebiegła wspaniale!\nCzas świętować!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You're right! Such wonderful news!",
+      "pl": "Masz rację! To wspaniała wiadomość!"
+    }
+  ]
+}

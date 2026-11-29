@@ -1,0 +1,116 @@
+{
+  "file": "uid00020244.msg",
+  "speakers_hint": [
+    "Head Priest",
+    "Kiryu"
+  ],
+  "line_count": 15,
+  "word_count": 147,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "You there, young fella!\nI've got a quick job for ya! Care to lend an old man a hand?\nI'll make it worth your while!",
+      "pl": "Hej, młody! \nMam dla ciebie szybkie zadanie! Chcesz pomóc staremu?\nDobrze ci zapłacę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "What kind of job?",
+      "pl": "Jakie to zadanie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Well, I'm the head priest of this temple...\nAnd I got some urgent business I can't wiggle out of.",
+      "pl": "Jestem przełożonym tej świątyni...\nI mam pilną sprawę, której nie mogę się wykręcić."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "I need someone to watch over the temple while I'm gone.\nIt won't take long, but I need you to take good care of it.",
+      "pl": "Potrzebuję kogoś, kto zaopiekuje świątynią podczas mojej\nnieobecności.\nNie zajmie to dużo czasu, ale musisz o nią dobrze zadbać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Course I'll pay ya proper.\nSo... whaddya say?\nI'll hurry back as quick as I can... so?",
+      "pl": "Oczywiście, hojnie zapłacę.\nWięc... jak się zgadzasz?\nPostaram się wrócić tak szybko, jak to możliwe... no?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "(What should I do...?)",
+      "pl": "(Co powinienem zrobić...?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Sorry... gotta pass.",
+      "pl": "Przykro mi... nie mogę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "I see. Aah, now what?\nAin't no one else to ask around here...",
+      "pl": "Rozumiem. A więc co teraz?\nNie ma tu nikogo więcej, kogo mógłbym prosić..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Oh, it's you from before.\nSo? Have ya changed yer mind?",
+      "pl": "O, to ty znowu.\nNo? Zmieniłeś zdanie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Fine. I'll do it.",
+      "pl": "Dobrze. Zgadzam się."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Y-Ya serious!? Bless ya!\nC'mon then, let me show ya the ropes!",
+      "pl": "N-Naprawdę!? Niech ci Bóg w oczy patrzy!\nChodź, pokażę ci, co trzeba zrobić!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll do it.",
+      "pl": "Zgadzam się."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll do it.",
+      "pl": "Zgadzam się."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Not interested.",
+      "pl": "Nie jestem zainteresowany."
+    }
+  ]
+}

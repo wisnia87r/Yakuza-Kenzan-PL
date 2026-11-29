@@ -1,0 +1,38 @@
+{
+  "file": "uid008305b1.msg",
+  "speakers_hint": [
+    "Commoner"
+  ],
+  "line_count": 4,
+  "word_count": 83,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did ya hear a thief broke into this shop the other day?",
+      "pl": "Słyszałeś, że włamywacz włamał się do tego sklepu kilka\ndni temu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I heard they caught the perpetrator recently. He was apparently\na real nasty piece of work.",
+      "pl": "Słyszałem, że niedawno złapali sprawcę. Podobno był\nprawdziwym łajdakiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "From what I've heard, if someone put up even the least bit of\nresistance during one of his break-ins, he'd massacre everyone\nwithin the building.",
+      "pl": "Z tego, co wiem, jeśli ktoś choć trochę stawiał opór\npodczas włamania, to wymordowywał wszystkich w budynku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "But the owner of this shop was sound asleep, and even his dog\nstayed quiet, so the thief just stole some stuff and left.\nMan... he sure got lucky there.",
+      "pl": "Ale właściciel tego sklepu spał jak kamień, nawet pies nie\nzaszczekał, więc złodziej po prostu coś ukradł i uciekł.\nNo, miał szczęście."
+    }
+  ]
+}

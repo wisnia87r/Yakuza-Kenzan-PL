@@ -1,0 +1,529 @@
+{
+  "file": "uid0083027a.msg",
+  "speakers_hint": [
+    "Gyotensai",
+    "Kiryu"
+  ],
+  "line_count": 74,
+  "word_count": 743,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "We're getting close to completion...",
+      "pl": "Jesteśmy blisko ukończenia..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "All that's left is to form the wings.\nI've run out of <Color:125,125,255,255>large sheets of paper<Color:Default> to attach to the frame.\nIf you come across any, please bring them to me.",
+      "pl": "Zostało już tylko zamocowanie skrzydeł. Skończyły mi się <Color:125,125,255,255>duże\narkusze papieru<Color:Default>, żeby przymocować je do ramy. Jeśli gdzieś\ntakie znajdziesz, przynieś mi je."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "(...This bundle of <Color:255,255,200,255>Washi<Color:Default> I received might work as a material for\n the flying machine.)",
+      "pl": "(...Ta paczka <Color:255,255,200,255>washi<Color:Default>, którą otrzymałem, może się nadać na\nmateriał\ndo latającej maszyny.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Hand over a bundle of <Color:255,255,200,255>Washi<Color:Default>?",
+      "pl": "Oddać paczkę <Color:255,255,200,255>washi<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "(...I'd better not.)",
+      "pl": "(...Lepiej nie.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Could this be used for the flying machine?",
+      "pl": "Czy to można wykorzystać do latającej maszyny?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "You handed over a bundle of <Color:255,255,200,255>Washi<Color:Default>.",
+      "pl": "Przekazałeś paczkę <Color:255,255,200,255>washi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Oh, you brought some! I've been waiting for this!\nMm, perfect. I can definitely make something good with this!",
+      "pl": "O, przyniosłeś! Na to czekałem!\nMm, idealne. Z tego na pewno coś dobrego powstanie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "All right! It's finally complete!",
+      "pl": "Świetnie! Wreszcie gotowe!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Will this thing really fly?",
+      "pl": "Czy ta rzecz naprawdę poleci?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "It should. But we won't know for sure until we test it.\nWould you mind piloting it for me?",
+      "pl": "Powinna. Ale dowiemy się tego dopiero podczas testów.\nCzy nie przetestujesz jej dla mnie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Sorry, I don't have time for this right now.",
+      "pl": "Przepraszam, teraz nie mam na to czasu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I see......\nBut there's no one better suited for this task than you.\nPlease come back to me when you have some free time.",
+      "pl": "Rozumiem...... Ale nie ma nikogo bardziej odpowiedniego do\ntego zadania niż ty. Proszę, wróć do mnie, kiedy znajdziesz\nchwilę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Ah, there you are!\nHave you changed your mind about testing my flying machine?",
+      "pl": "A, jesteś! \nCzy zmieniłeś zdanie w sprawie testowania mojej latającej\nmaszyny?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zrobię to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "That's the spirit!\nAll right, let's get going then.",
+      "pl": "Tak to brzmi!\nNo dobrze, ruszajmy wtedy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Where are we going?",
+      "pl": "Gdzie idziemy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "To take off, we'll require a strong wind.\nWe'll have to go somewhere high up, like a mountain.",
+      "pl": "Żeby wystartować, potrzebujemy silnego wiatru.\nMusimy udać się w jakieś wysokie miejsce, na przykład na\ngórę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Let's see... The <Color:255,200,200,255>Cliffside Path<Color:Default> should do nicely.\nYou go on ahead without me. I'll meet you there.",
+      "pl": "Hmm... <Color:255,200,200,255>Ścieżka na Klifie<Color:Default> powinna się nadać.\nIdź śmiało bez mnie. Spotkam się z tobą tam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Next we'll need to construct the wingspan.\nThis time, I'll need a <Color:125,125,255,255>bunch of thin wooden sticks<Color:Default>.\nHowever, they must all be of uniform thickness.",
+      "pl": "Następnie musimy zbudować rozpiętość skrzydeł. Potrzebuję\ntym razem <Color:125,125,255,255>pęczku cienkich drewnianych patyków<Color:Default>. Jednak\nwszystkie muszą być o jednakowej grubości."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Don't go bringing them back to me one by one.\nI need them to be in a <Color:125,125,255,255>single bundle<Color:Default>.",
+      "pl": "Nie przynoś mi ich po jednym. \nPotrzebuję, żeby były w <Color:125,125,255,255>jednym wiązaniu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "(...These <Color:255,255,200,255>Bamboo Sticks<Color:Default> I picked up might work as a material for\n the flying machine.)",
+      "pl": "(...Te <Color:255,255,200,255>bambusowe patyki<Color:Default>, które znalazłem, mogą się przydać\njako materiał\ndo latającej maszyny.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Hand over the <Color:255,255,200,255>Bamboo Sticks<Color:Default>?",
+      "pl": "Oddaj <Color:255,255,200,255>bambusowe patyki<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "(...I'd better not.)",
+      "pl": "(...Lepiej nie.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Could these be used for the flying machine?",
+      "pl": "Czy te patyki mogłyby posłużyć do zbudowania latającej\nmaszyny?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "You handed over the <Color:255,255,200,255>Bamboo Sticks<Color:Default>.",
+      "pl": "Oddałeś <Color:255,255,200,255>bambusowe patyki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Aha! These are perfect!\nI'll mount them right away.",
+      "pl": "Aha! Są idealne!\nOd razu je zamontuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "All right, we're getting close to completion...",
+      "pl": "Dobrze, zbliżamy się do ukończenia..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "All that's left is to form the wings.\nI've run out of <Color:125,125,255,255>large sheets of paper<Color:Default> to attach to the frame.\nIf you come across any, please bring them to me.",
+      "pl": "Pozostało nam już tylko uformować skrzydła. Skończyły mi się\n<Color:125,125,255,255>duże arkusze papieru<Color:Default>, które mógłbym przymocować do ramy. Jeśli\ngdzieś takie znajdziesz, przynieś mi je."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "If we're going to build this flying machine, first I'll need something\nfor the frame. Everything else depends on that.",
+      "pl": "Jeśli mamy zbudować tę latającą maszynę, najpierw\npotrzebuję czegoś\ndo ramy. Od tego zależy wszystko."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Something <Color:125,125,255,255>long, wooden, with a split end<Color:Default> would be ideal...",
+      "pl": "Coś <Color:125,125,255,255>długiego, drewnianego, z rozwidlonym końcem<Color:Default> byłoby\nidealne..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "(...This <Color:255,255,200,255>Rake<Color:Default> I picked up might work as a material for\n the flying machine.",
+      "pl": "(...Te <Color:255,255,200,255>grabie<Color:Default>, które znalazłem, mogą się przydać jako\nmateriał\ndo latającej maszyny.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Hand over the <Color:255,255,200,255>Rake<Color:Default>?",
+      "pl": "Oddaj <Color:255,255,200,255>grabie<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "(...I'd better not.)",
+      "pl": "(...Lepiej nie.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Could this be used for the flying machine?",
+      "pl": "Czy to mogłoby posłużyć do zbudowania latającej maszyny?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "You handed over the <Color:255,255,200,255>Rake<Color:Default>.",
+      "pl": "Oddałeś <Color:255,255,200,255>grabie<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Oh...! This could do the trick!\nI'll gladly take it off your hands.",
+      "pl": "Och...! To może się sprawdzić!\nZ przyjemnością je przyjmę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Next we'll need to construct the wingspan.\nThis time, I'll need a <Color:125,125,255,255>bunch of thin wooden sticks<Color:Default>.\nHowever, they must all be of uniform thickness.",
+      "pl": "Następnie musimy zbudować rozpiętość skrzydeł. Potrzebuję\ntym razem <Color:125,125,255,255>pęczku cienkich drewnianych patyków<Color:Default>. Jednak\nwszystkie muszą być o jednakowej grubości."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "Don't go bringing them back to me one by one.\nI need them to be in a <Color:125,125,255,255>single bundle<Color:Default>.",
+      "pl": "Nie przynoś mi ich po jednym. \nPotrzebuję, żeby były w <Color:125,125,255,255>jednym wiązaniu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Good grief, what an obstinate man...",
+      "pl": "Alistraz, uparty jak osioł..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Oh, it's you......\nSay, what do you think about it?",
+      "pl": "Och, to ty......\nPowiedz, co o tym myślisz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "About what?",
+      "pl": "O czym?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "My invention, of course!\nDon't you think it would be amazing if we could fly through\nthe sky?",
+      "pl": "O moim wynalazku, rzecz jasna!\nCzy nie byłoby wspaniale, gdybyśmy mogli latać po\nniebie?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Fly... through the sky?",
+      "pl": "Latać... po niebie?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "That really would be amazing.",
+      "pl": "Rzeczywiście byłoby to niesamowite."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "Right!? I knew you'd get it!",
+      "pl": "No widzisz! Wiedziałem, że zrozumiesz!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "I'm not sure I understand.\nWhat exactly do you mean?",
+      "pl": "Nie jestem pewien, czy dobrze rozumiem.\nCo właściwie masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Hehehe......\nWell, it is a mind-boggling concept.\nI don't blame you for not understanding it.",
+      "pl": "Hehehe......\nTo rzeczywiście zdumiewająca koncepcja.\nNie obwiniałbym cię za to, że jej nie rozumiesz."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "Believe it or not, I'm in the process of constructing a machine\nthat will allow someone to fly through the sky!",
+      "pl": "Czy wierzysz, czy nie, buduję maszynę,\nktóra pozwoli komuś wzbić się w powietrze!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "Is such a thing really possible?",
+      "pl": "Czy to w ogóle możliwe?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Yes.\nBut... I haven't been able to find the right parts.\nAs it stands, the project's at a complete standstill.",
+      "pl": "Tak.\nAle... nie mogę znaleźć odpowiednich części.\nNa razie projekt stoi w miejscu."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "If you happen to come across any good parts, could you bring\nthem to me?",
+      "pl": "Jeśli natrafisz na jakieś dobre części, czy mógłbyś\nprzynieść je do mnie?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Are you sure about this?\nIf you keep inventing, won't you get arrested?",
+      "pl": "Czy jesteś tego pewien?\nWynajdując takie rzeczy, nie ryzykujesz aresztowania?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "Even if I don't do it, someone else will eventually.\nThat's how human history has always moved forward.",
+      "pl": "Nawet jeśli ja tego nie zrobię, ktoś inny ostatecznie to\nzrobi.\nTak to już jest z historią ludzkości."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "If it means contributing to our nation's future, I wouldn't\nhesitate to give up my life.",
+      "pl": "Jeśli miałoby to przyczynić się do przyszłości naszego\nkraju,\nnie zawahałbym się oddać życia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "I see......\nAll right. I'll help you.",
+      "pl": "Rozumiem......\nDobrze. Pomogę ci."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Thanks. I'm counting on you.",
+      "pl": "Dziękuję. Liczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "So, what do you need me to find?",
+      "pl": "Więc czego potrzebujesz, żebym znalazł?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "Let's see......",
+      "pl": "Zastanówmy się......"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 20,
+      "en": "First things first, I need something for the frame.\nEverything else depends on that.",
+      "pl": "Najpierw muszę zdobyć ramę.\nOd tego zależy wszystko."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 21,
+      "en": "Something <Color:125,125,255,255>long, wooden, with a split end<Color:Default> would be ideal...",
+      "pl": "Idealnie byłoby coś <Color:125,125,255,255>długiego, drewnianego, z rozwidlonym\nkońcem<Color:Default>..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over",
+      "pl": "Oddaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Hand Over",
+      "pl": "Nie oddawaj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zrobię to."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zrobię to."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over",
+      "pl": "Oddaj"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Hand Over",
+      "pl": "Nie oddawaj"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over",
+      "pl": "Oddaj"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Hand Over",
+      "pl": "Nie oddawaj"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "That really would be amazing.",
+      "pl": "To byłoby naprawdę wspaniałe."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "I'm not sure I understand.",
+      "pl": "Nie jestem pewien, co masz na myśli."
+    }
+  ]
+}

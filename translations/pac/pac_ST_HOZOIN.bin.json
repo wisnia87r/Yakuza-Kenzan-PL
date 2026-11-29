@@ -1,0 +1,30 @@
+{
+  "file": "pac_ST_HOZOIN.bin",
+  "count": 3,
+  "entries": [
+    {
+      "entry_idx": 3,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I can't believe he actually beat Inshun~!",
+      "pl": "Nie wierzę, że naprawdę pokonał Inshuna!"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I wonder what happened to Musashi...",
+      "pl": "Zastanawiam się, co słychać o Musashim..."
+    }
+  ]
+}

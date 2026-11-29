@@ -1,0 +1,61 @@
+{
+  "file": "uid007c018d.msg",
+  "speakers_hint": [
+    "Weak Dog",
+    "Kiryu",
+    "Friendly Dog"
+  ],
+  "line_count": 7,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...*whimper*",
+      "pl": "...*cichy szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(He looks really weak...\n Maybe I should feed him something...)",
+      "pl": "(Wygląda na naprawdę słabego...\nMoże powinienem go czymś nakarmić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(No, I'd better not...)",
+      "pl": "(Nie, lepiej nie...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...Woof!!\n...*ptui*",
+      "pl": "...Hau!!\n...*pluje*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(...Guess that was a bit too much for him.)",
+      "pl": "(...Wygląda na to, że to było dla niego za dużo.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "*whimper*... *whimper*",
+      "pl": "*cichy szloch*... *cichy szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(Looks like he recovered a bit.)",
+      "pl": "(Wygląda na to, że trochę odzyskał siły.)"
+    }
+  ]
+}

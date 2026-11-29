@@ -1,0 +1,31 @@
+{
+  "file": "uid017c0483.msg",
+  "speakers_hint": [
+    "White Oni"
+  ],
+  "line_count": 3,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Miyamoto Musashi......",
+      "pl": "Miyamoto Musashi......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I never thought the day would arrive when I'd come face to face\nwith the archvillain of Sekigahara...... As a fellow swordsman, I've\nbeen looking forward to the opportunity to cross blades with you.",
+      "pl": "Nigdy nie przypuszczałem, że nadejdzie dzień, w którym stanę\ntwarzą w twarz z głównym złoczyńcą Sekigahary... Jako szermierz,\nz niecierpliwością oczekiwałem na możliwość zmierzenia się z tobą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But I have devoted the might of my sword to Tenkai-sama......\nI can no longer take pleasure in a proper duel.\nCower before my greatsword, Musashi!!",
+      "pl": "Oddałem jednak potęgę swego miecza Tenkai-samie...\nNie mogę już cieszyć się uczciwym pojedynkiem.\nSkryj się przed moim wielkim mieczem, Musashiego!"
+    }
+  ]
+}

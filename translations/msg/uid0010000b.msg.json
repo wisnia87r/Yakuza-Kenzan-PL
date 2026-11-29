@@ -1,0 +1,43 @@
+{
+  "file": "uid0010000b.msg",
+  "speakers_hint": [],
+  "line_count": 5,
+  "word_count": 9,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What do you want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Later.",
+      "pl": "Później."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Request Work",
+      "pl": "Zleć mi robotę"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    }
+  ]
+}

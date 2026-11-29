@@ -1,0 +1,46 @@
+{
+  "file": "uid01830280.msg",
+  "speakers_hint": [
+    "Gyotensai",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 92,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "This spot's perfect! The wind is just right!\nIf we're gonna fly, now's the time to do it!\nHurry, or that child's gonna be a goner!",
+      "pl": "To idealne miejsce! Wiatr jest akurat taki, jak trzeba!\nJeśli mamy wzbić się w powietrze, teraz jest na to czas!\nPośpiesz się, bo to dziecko przepadnie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "How do I fly this thing?",
+      "pl": "Jak mam tym latać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Harness the power of the wind blowing against the mountain.\nY'see, when the air hits the incline, it creates an updraft that...\nArgh, never mind, this isn't the time for explainin' the details!",
+      "pl": "Wykorzystaj moc wiatru uderzającego w zbocze góry. Widzisz, kiedy\npowietrze napotyka nachylenie, tworzy prąd wznoszący, który...\nArgh, zapomnij o szczegółach, nie teraz czas na wyjaśnienia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Just run down the slope as fast as you can.\nIf all goes well, the wind will catch you and you'll ascend\ninto the sky.",
+      "pl": "Po prostu pędź w dół zboczem tak szybko, jak potrafisz. Jeśli\nwszystko pójdzie dobrze, wiatr cię podchwyci i wzbijesz się na\nniebo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    }
+  ]
+}

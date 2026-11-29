@@ -1,0 +1,110 @@
+{
+  "file": "uid000203b3.msg",
+  "speakers_hint": [
+    "Togarashi Girl",
+    "StandM",
+    "Kiryu"
+  ],
+  "line_count": 14,
+  "word_count": 102,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome, Mister.\nLookin' to buy somethin'?\nSomething spicy or the poultice?",
+      "pl": "Witaj, panie.\nSzukasz czegoś do kupienia?\nCoś ostrego albo plastry?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Sorry, not now.",
+      "pl": "...Przepraszam, nie teraz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Aww, what a shame.\nNext time, make sure ya buy some, 'kay?",
+      "pl": "A szkoda, panie. Następnym razem postaraj się coś kupić,\ndobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...Sorry, it looks like I'm short on money.",
+      "pl": "...Przepraszam, widzę, że nie mam dość pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Mister, ya sure are poor, ain'tcha?\nSave up your money and then come again.",
+      "pl": "Pan to biedak, co?\nOdłóż trochę monet i wróć, kiedy będzie pan miał za co."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...I'll buy a togarashi.",
+      "pl": "...Kupię togarashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You bought a <Color:255,255,200,255>Togarashi<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Thanks as always, Mister!\nThey're spicy, but real tasty!",
+      "pl": "Dziękuję jak zawsze, panie!\nOstre, ale pyszne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "...I'll buy a poultice.",
+      "pl": "...Kupię plastry."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "You bought a <Color:255,255,200,255>Togarashi Poultice<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Plaster z Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Thanks as always, Mister!\nStick it on and it'll slowly work its magic.\nYour aches and pains will vanish!",
+      "pl": "Dziękuję jak zawsze, panie!\nPrzyłóż go, a powoli zacznie działać.\nTwoje bóle i dolegliwości znikną!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Togarashi Poultice for 100文",
+      "pl": "Plaster z Togarashi za 100文"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Togarashi for 10文",
+      "pl": "Togarashi za 10文"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ma sprawy."
+    }
+  ]
+}

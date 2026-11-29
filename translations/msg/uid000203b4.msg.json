@@ -1,0 +1,461 @@
+{
+  "file": "uid000203b4.msg",
+  "speakers_hint": [
+    "Togarashi Girl's Father",
+    "Kiryu",
+    "dummy",
+    "Togarashi Girl"
+  ],
+  "line_count": 64,
+  "word_count": 962,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Right now, I'm in the middle of makin' up a new seasoning\nthat uses togarashi. Would you be willin' to give me some\ngood ingredients?",
+      "pl": "Właśnie pracuję nad nową przyprawą z togarashi.\nCzy byłbyś uprzejmy podzielić się ze mną jakimiś dobrymi\nskładnikami?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No can do.",
+      "pl": "Niestety, nie mogę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I see. Well, if you get your hands on anythin', tell me.\nI'll be waiting.",
+      "pl": "Rozumiem. Jeśli coś znajdziesz, daj mi znać.\nBędę czekał."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hmm...\nI don't think I'll be able to make a new recipe with this.",
+      "pl": "Hmm...\nNie sądzę, żeby udało mi się z tego zrobić nowy przepis."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "If you get your hands on anythin', please bring it by.\nI'll be waiting.",
+      "pl": "Jeśli coś znajdziesz, przynieś to proszę.\nBędę czekał."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I see...\nIf you find anythin' ya don't need, please bring it by.\nI'll be waiting.",
+      "pl": "Rozumiem... Jeśli znajdziesz coś, czego nie potrzebujesz,\nprzynieś to proszę. Będę czekał."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...Samurai-han, I see you've got an orange there.\nMind giving it to me?",
+      "pl": "...Samuraju, widzę, że masz pomarańczę.\nMógłbyś mi ją dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz ją."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You handed over an <Color:255,255,200,255>Orange<Color:Default>.",
+      "pl": "Oddałeś <Color:255,255,200,255>Pomarańczę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Thank ya kindly, Samurai-han.\nIf you dry the peel, it becomes what's called \"chinpi,\" which ya\ncan use as an herbal medicine or spice!",
+      "pl": "Dziękuję uprzejmie, Samuraju.\nSusząc skórkę, otrzymuje się coś, co nazywa się \"chinpi\",\nktóre można używać jako lekarstwo ziołowe lub przyprawę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "...Samurai-han, I see you have some nori there.\nMind giving that to me?",
+      "pl": "...Samuraju, widzę, że masz tam nori.\nMógłbyś mi je dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz je."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "You handed over some <Color:255,255,200,255>Nori<Color:Default>.",
+      "pl": "Oddałeś trochę <Color:255,255,200,255>Nori<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Thank ya kindly, Samurai-han.\nBy addin' this nori, I think it'll have a rich taste you can enjoy\nwith a nice briny flavor of the sea.",
+      "pl": "Dziękuję uprzejmie, Samuraju.\nDodając to nori, myślę, że nabierze bogatego smaku,\nktóry możesz cieszyć się słonym aromatem morza."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "...Samurai-han, I see you've got some sesame there.\nMind giving it to me?",
+      "pl": "...Samuraju, widzę, że masz tam sezam.\nMógłbyś mi go dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz go."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "You handed over some <Color:255,255,200,255>Sesame<Color:Default>.",
+      "pl": "Oddałeś trochę <Color:255,255,200,255>Sezamu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Thank ya kindly, Samurai-han.\nThe texture when you chew the sesame and the savory,\naromatic flavor that spreads from it is just wonderful.",
+      "pl": "Dziękuję uprzejmie, Samuraju. Tekstura podczas żucia sezamu\ni pikantny, aromatyczny smak, który się rozprzestrzenia, są\npo prostu wspaniałe."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "...Samurai-han, I see you've got some sansho there.\nMind giving it to me?",
+      "pl": "...Samuraju, widzę, że masz tam sansho.\nMógłbyś mi je dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz je."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "You handed over some <Color:255,255,200,255>Sansho<Color:Default>.",
+      "pl": "Przekazałeś trochę <Color:255,255,200,255>Sansho (pieprz japoński)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Thank ya kindly, Samurai-han.\nI'll try to use the spiciness of the sansho in combination with\nthe togarashi. It should create an interestin' flavor!",
+      "pl": "Dziękuję, Samuraju.\nPostaram się połączyć ostrość pieprzu syczuańskiego z\ntogarashi. Powinno to stworzyć interesujący smak!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "...Samurai-han, I see you've got some shiso there.\nMind giving it to me?",
+      "pl": "...Samuraju, widzę, że masz tu trochę shiso.\nCzy mógłbyś mi je dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz je."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "You handed over some <Color:255,255,200,255>Shiso<Color:Default>.",
+      "pl": "Przekazałeś trochę <Color:255,255,200,255>Shiso (bazylia japońska)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Thank ya kindly, Samurai-han.\nDon'tcha think the purple color and the refreshing flavor of\nthe shiso will make this even better?",
+      "pl": "Dziękuję, Samuraju.\nCzy nie uważasz, że fioletowy kolor i orzeźwiający smak\nshiso sprawią, że to będzie jeszcze lepsze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "...Samurai-han, I see you've got some ginger there.\nMind giving it to me?",
+      "pl": "...Samuraju, widzę, że masz tam trochę imbiru.\nCzy mógłbyś mi go dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "...Fine, you can have it.",
+      "pl": "...Dobrze, masz go."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "You handed over some <Color:255,255,200,255>Ginger<Color:Default>.",
+      "pl": "Przekazałeś trochę <Color:255,255,200,255>Imbiru<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Thank ya kindly, Samurai-han.\nI'll make sure to blend the ginger's spiciness and aroma just\nright, so it doesn't overpower the togarashi.",
+      "pl": "Dziękuję, Samuraju.\nPostaram się odpowiednio połączyć ostrość i aromat imbiru,\naby nie przytłumił togarashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Hm... I already have that one, so I'm good.\nDon'tcha have anythin' else you could give me?",
+      "pl": "Hm... Już to mam, więc nie potrzebuję.\nCzy nie masz czegoś innego, co mógłbyś mi dać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "If you get your hands on any other ingredients that seem like\nthey'd be tasty mixed with togarashi, please give 'em to me.",
+      "pl": "Jeśli znajdziesz jakieś inne składniki, które wydają się\ndobre w połączeniu z togarashi, proszę, daj mi je."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "...Now that I've got two ingredients to mix with the togarashi,\nI'll try makin' the new seasoning. Gimme a moment.",
+      "pl": "...Teraz, gdy mam dwa składniki do zmieszania z togarashi,\nspróbuję zrobić nową przyprawę. Chwilę poczekaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "(I wonder what kind of seasoning will come out of this...)",
+      "pl": "(Zastanawiam się, jaka z tego wyniknie przyprawa...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "...Thank you for waitin'.\nBehold! The 3-Blend Togarashi! A perfect blend of togarashi\nand two other ingredients, three types in all.",
+      "pl": "...Dziękuję za cierpliwość.\nOto! 3-Składnikowe Togarashi! Idealne połączenie togarashi\ni dwóch innych składników, trzy rodzaje w sumie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Here, take this as a thank-you for gatherin' all those ingredients.",
+      "pl": "Proszę, weź to jako podziękowanie za zebranie tych\nskładników."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "You got a <Color:255,255,200,255>3-Blend Togarashi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Trójmieszankowe Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "...But I must say, it's still a far cry from my ideal flavor.\nI'll be continuin' my pursuit of the perfect taste, so if ya get\nyour hands on any more ingredients, please do give 'em to me.",
+      "pl": "...Ale muszę powiedzieć, że to wciąż daleko od mojego\nidealnego smaku. Będę dalej szukał doskonałego smaku, więc\njeśli zdobędziesz jakieś inne składniki, koniecznie mi je daj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "...Now that I've got four ingredients to mix with the togarashi,\nI'll try makin' another new seasoning.\n...Gimme a moment.",
+      "pl": "...Teraz, gdy mam cztery składniki do zmieszania z togarashi,\nspróbuję zrobić kolejną nową przyprawę. ...Chwilę poczekaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "(I wonder what kind of flavor the seasoning will have this time...)",
+      "pl": "(Zastanawiam się, jaki tym razem będzie smak tej\nprzyprawy...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "...Thank you for waitin'.\nBehold! The 5-Blend Togarashi! A blend of togarashi and four\nother ingredients, mixed in just the right proportions.",
+      "pl": "...Dziękuję za czekanie. Oto! Togarashi z pięcioma\nskładnikami! Mieszanka togarashi i czterech innych składników,\nzmieszanych w idealnych proporcjach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "Here, take this as a thank-you for gatherin' all those ingredients.",
+      "pl": "Proszę, przyjmij to jako podziękowanie za zebranie\nwszystkich\ntych składników."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "You got a <Color:255,255,200,255>5-Blend Togarashi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pięciomieszankowy Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "...It's gettin' quite close to my ideal flavor now, but...\nI feel like something is still missin'. If you get your hands on\nany more ingredients, please give 'em to me again.",
+      "pl": "...Coraz bliżej jestem idealnego smaku, ale...\nCzuję, że wciąż czegoś brakuje. Jeśli znajdziesz jakieś\ndalsze składniki, proszę, przynieś mi je ponownie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "...Now that I've got six ingredients to mix with the togarashi,\nI'll challenge myself to make the seasoning. I just hope this\nwill finally be the ideal taste... Well then...",
+      "pl": "...Teraz, gdy mam sześć składników do zmieszania z togarashi,\nstanę przed wyzwaniem stworzenia przyprawy. Mam tylko\nnadzieję, że wreszcie osiągnę idealny smak... No dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "(The pursuit of one's ideals is a harsh road,\n no matter what path you take...)",
+      "pl": "(Dążenie do własnych ideałów to trudna droga,\nniezależnie od obranej ścieżki...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "...Thank you for waitin'.\nBehold! The 7-Blend Togarashi! A blend of togarashi and six\nother ingredients, mixed in a perfect ratio.",
+      "pl": "...Dziękuję za czekanie. Oto! Togarashi z siedmioma\nskładnikami! Mieszanka togarashi i sześciu innych składników,\nzmieszanych w perfekcyjnych proporcjach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Here, take this as a thank-you for gatherin' all those ingredients.",
+      "pl": "Proszę, przyjmij to jako podziękowanie za zebranie\nwszystkich\ntych składników."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "You got a <Color:255,255,200,255>7-Blend Togarashi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Siedmiomieszankowy Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "I've finally done it!\nThis is the ideal taste I've been pursuin'!\nWith this 7-blend togarashi, I'll surpass even the poultice!",
+      "pl": "Udało mi się! To idealny smak, którego tak długo szukałem!\nZ tą przyprawą z siedmioma składnikami prześcignę nawet\nplastry!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "You really went above and beyond for us, Samurai-han.\nHelping my daughter, fixin' my back, and even the seasonings.\nThank ya so much for all you've done.",
+      "pl": "Naprawdę przeszedłeś sam siebie, Samurai-han. Pomogłeś mojej\ncórce, wyleczyłeś mi plecy, a nawet przyprawy. Bardzo ci\ndziękuję za wszystko, co zrobiłeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "We couldn't have made the seven-flavor togarashi without\nyou, Samurai-han! Thank you ⑮",
+      "pl": "Nie dalibyśmy rady stworzyć togarashi z siedmioma\nskładnikami bez\nciebie, Samurai-han! Dziękuję ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 EXP."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Thanks to that poultice, not only is my back better, but my\nfinances are doing better too.",
+      "pl": "Dzięki tym plastrom nie tylko moje plecy są w lepszym\nstanie, ale\nrównież moje finanse się poprawiły."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "We're doin' well financially, but... I feel less like a proper\ntogarashi seller these days, and it makes me a little sad.",
+      "pl": "Finansowo idzie nam dobrze, ale... czuję, że przestaję być\nprawdziwym sprzedawcą togarashi, i trochę mnie to smuci."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "If this keeps up, it'd be a disgrace to the name of a togarashi seller.\nSo I got an idea... I should try makin' a new seasoning with 'em,\none that can sell just as well as those poultices.",
+      "pl": "Jeśli tak dalej, to będzie hańbą dla nazwiska sprzedawcy\ntogarashi.\nWięc wpadłem na pomysł... spróbuję stworzyć nową\nprzyprawę,\nktóra będzie sprzedawać się równie dobrze jak te plastry."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "And so, I got a favor to ask, Samurai-han. If ya happen to come\nacross any ingredients that might taste good mixed with\ntogarashi, I'd be real grateful if ya brought 'em to me.",
+      "pl": "Mam więc prośbę, Samurai-han. Jeśli natrafisz na jakieś\nskładniki, które mogłyby dobrze smakować w połączeniu\nz togarashi, byłbym bardzo wdzięczny, gdybyś mi je przyniósł."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "If ya see any ingredients ya thing might work well in a new recipe,\nwould ya mind giving 'em to me?",
+      "pl": "Jeśli zobaczysz jakieś składniki, które twoim zdaniem\nmogłyby się sprawdzić w nowym przepisie, czy mógłbyś mi je\npodrzucić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "In thanks, I'll give it to ya for free when it's all done.",
+      "pl": "W zamian oddam ci ją za darmo, gdy będzie gotowa."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Hmm... Something to use in a new recipe, huh...",
+      "pl": "Hmm... Coś do wykorzystania w nowym przepisie, co?..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "I've been devoted to nothin' but togarashi my whole life, so I'm\nthinkin' this is a good chance to start lookin' at other ingredients.",
+      "pl": "Całe życie poświęciłem tylko togarashi, więc myślę, że to\ndobra okazja, by zacząć rozglądać się za innymi\nskładnikami."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "By visitin' all kinds of different places, you might just discover\nsomethin', don'tcha think? Well then, I'm counting on you.",
+      "pl": "Odwiedzając różne miejsca, możesz coś odkryć, prawda?\nW takim razie liczę na ciebie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Give",
+      "pl": "Daj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Give",
+      "pl": "Nie daj"
+    }
+  ]
+}

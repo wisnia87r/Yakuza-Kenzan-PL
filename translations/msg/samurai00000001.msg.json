@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000001.msg",
+  "speakers_hint": [
+    "Condescending Samurai"
+  ],
+  "line_count": 6,
+  "word_count": 66,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Tch! I don't care if you're a renowned swordsman or whatever.\nA mere ronin has no right to run around here as he pleases!",
+      "pl": "Tfu! Nie obchodzi mnie, czy jesteś sławnym mistrzem\nmiecza, czy kimkolwiek.\nBezdzietny ronin nie ma prawa tak się tu szwendać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You're a disgrace! Get the hell out of here!",
+      "pl": "Hańba ci! Wynoś się stąd natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "From now on, try not stand out when walking in public...",
+      "pl": "Od teraz staraj się nie rzucać w oczy na ulicach..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I'll show you some mercy. Please take this.",
+      "pl": "Zlituję się nad tobą. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "From now on, try not stand out when walking in public...",
+      "pl": "Od teraz staraj się nie rzucać w oczy na ulicach..."
+    }
+  ]
+}

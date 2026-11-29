@@ -1,0 +1,25 @@
+{
+  "file": "uid000201bb.msg",
+  "speakers_hint": [
+    "Hungry Man",
+    "Hungry Man's Friend"
+  ],
+  "line_count": 2,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wanna grab something to eat before we hit up the ageya?",
+      "pl": "Masz ochotę coś zjeść, zanim ruszymy do ageya?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Shall we go to a casual place like Hatsukaze, then?",
+      "pl": "Może pójdziemy do jakiegoś prostego miejsca, jak\nHatsukaze?"
+    }
+  ]
+}

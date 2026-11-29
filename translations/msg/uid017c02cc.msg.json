@@ -1,0 +1,50 @@
+{
+  "file": "uid017c02cc.msg",
+  "speakers_hint": [],
+  "line_count": 6,
+  "word_count": 105,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Fang and Blade - Two Bones<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Kły i Ostrze – Dwie Kości<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by a dog catching two bones at once.\nIt can be performed when a sword-wielding enemy attacks from\nthe front.",
+      "pl": "Technika zainspirowana psem łapiącym naraz dwie kości.\nMożna ją wykonać, gdy napastnik z mieczem atakuje\nz przodu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Certain Death - Orochi Bladestorm<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Nieuchronna Śmierć – Wir Ostrzy Orochiego<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A technique inspired by Yamata no Orochi's fierce attacks, as\ndescribed by a picture storyteller. It can be performed when an\nenemy is close by.",
+      "pl": "Technika zainspirowana zaciekłymi atakami Yamaty no Orochiego,\njak opowiada to bajarz. Można ją wykonać, gdy wróg zbliży się."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Certain Death - Enmei<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Nieuchronna Śmierć – Enmei<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I saw the spirit of the Sitting Buddha \"Daruma\" in the dog that\nnever left the circle! This technique can be performed when Heat\nis at its maximum level while facing an enemy at long range.",
+      "pl": "Dostrzegłem ducha Siedzącego Buddy „Darumy” w psie,\nktóry nie opuścił koła! Można ją wykonać, gdy pasek Heat\nosiągnie maksimum, a wróg znajduje się w dużej odległości."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file": "uid00830016.msg",
+  "speakers_hint": [
+    "Teenage Girl",
+    "Young Girl",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 10,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ahhh! It's here!",
+      "pl": "Ach! Już jest!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It's here! Eeeek!",
+      "pl": "Już jest! Ojejku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(...Should I keep going?)",
+      "pl": "(...Czy mam iść dalej?)"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "file": "uid00b001f9.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Blacksmith"
+  ],
+  "line_count": 16,
+  "word_count": 208,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to pick up the sword belonging to Ito-san of the Tsuruya.",
+      "pl": "Przybyłem po miecz należący do pana Ito z Tsuruya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Oh, it's you.\nRight, Ittosai's sword. I've got it here.",
+      "pl": "Och, to ty.\nTak, miecz Ittosai'a. Mam go tutaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You know Ito-san is Ito Ittosai?",
+      "pl": "Wiesz, że pan Ito to Ito Ittosai?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Of course!\nHis sword is one of my own works.",
+      "pl": "Oczywiście!\nJego miecz to jedno z moich najlepszych dzieł."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "It's easily among the five best swords I've ever made.\nAnd I've been maintainin' it myself ever since, too.",
+      "pl": "Z łatwością mieści się w pierwszej piątce mieczy, jakie\nkiedykolwiek wykonałem.\nI osobiście go konserwowałem od samego początku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "It seems a bit wasted on a youngster like you...\nBut hey, Ittosai himself trusts you with it.\nSo there's no way ya ain't worthy.",
+      "pl": "Trochę szkoda, że trafia w ręce takiego młodziana jak ty...\nAle skoro sam Ittosai ci go powierza, to znaczy, że na to\nzasługujesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Now, allow me to hand it over.",
+      "pl": "Pozwól, że ci go przekażę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Here's Ittosai's sword, the <Color:255,255,200,255>Kuji Kanesada<Color:Default>.",
+      "pl": "Oto miecz Ittosai'a, <Color:255,255,200,255>Kuji Kanesada<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Have ya been usin' my shop?\nI can temper swords, forge new ones...\nThe sky's the limit, let me tell ya.",
+      "pl": "Korzystałeś kiedyś z mojego warsztatu?\nPotrafię hartować miecze, kuć nowe...\nMożliwości są nieograniczone, zapewniam cię."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Ah, that reminds me.\nI want ya to have this.",
+      "pl": "...Ach, przypomniało mi się.\nChcę, żebyś przyjął to ode mnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got the <Color:255,255,200,255>Ancient Scroll<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Starożytny Zwój<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "...\nWhat is this?",
+      "pl": "...\nCo to jest?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "It's an ancient scroll that describes how to forge a greatsword.\nOnce ya collect the specified <Color:255,255,0,255>materials<Color:Default>, you can forge it.",
+      "pl": "To starożytny zwój opisujący, jak kuć wspaniały miecz.\nKiedy zbierzesz określone <Color:255,255,0,255>materiały<Color:Default>, będziesz mógł go\nwykuć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "You can read the scroll you just received in the pause menu.\nOpen the \"Inventory\" and press <Sign:4> to view your \"Valuables.\"",
+      "pl": "Możesz przeczytać zwój, który właśnie otrzymałeś, w menu\npauzy. Otwórz \"Ekwipunek\" i naciśnij <Sign:4>, aby wyświetlić \"Cenne\nPrzedmioty\"."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "There are lots of tomes out there that tell ya how to forge swords.\nThink of them as the quickest way to get yourself a fine blade.",
+      "pl": "Istnieje wiele tomów, które uczą, jak kuć miecze.\nTraktuj je jako najszybszy sposób na zdobycie doskonałej\nbroni."
+    }
+  ]
+}

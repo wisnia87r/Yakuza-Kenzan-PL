@@ -1,0 +1,39 @@
+{
+  "file": "uid00020068.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Employee"
+  ],
+  "line_count": 4,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, was Ken-san here at all?",
+      "pl": "Hej, czy Ken-san w ogóle tu był?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ken-san was here just a minute ago.\nHe said he was leavin' Gion today.",
+      "pl": "Ken-san był tu przed chwilą.\nPowiedział, że dziś opuszcza Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "He only just left, so ya might be able to catch him if ya run.",
+      "pl": "Wyjechał niedawno, więc możesz go dogonić, jeśli się\npospieszysz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(If he's leaving Gion... he must be heading to the main gate.\n I have to catch up with him right away.)",
+      "pl": "(Jeśli opuszcza Gion... to pewnie zmierza do głównej\nbramy.\nMusi mi się udać go dogonić jak najszybciej.)"
+    }
+  ]
+}

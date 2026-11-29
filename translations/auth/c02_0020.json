@@ -1,0 +1,233 @@
+{
+  "cutscene": "c02_0020",
+  "par_file": "USRDIR/bin/auth/c02_0020/c02_0020.par",
+  "cmn_par": "C02_0020_cmn.par",
+  "line_count": 28,
+  "word_count": 161,
+  "entries": [
+    {
+      "track_offset": 41868,
+      "index": 0,
+      "start_frame": 218,
+      "end_frame": 342,
+      "en": "It's bucketin' down out there...",
+      "pl": "Leje jak z cebra..."
+    },
+    {
+      "track_offset": 41868,
+      "index": 1,
+      "start_frame": 437,
+      "end_frame": 581,
+      "en": "Strange...\nWe've been here a long time, but nobody's come.",
+      "pl": "Dziwne...\nDługo już tu siedzimy, a nikt nie przyszedł."
+    },
+    {
+      "track_offset": 41868,
+      "index": 2,
+      "start_frame": 629,
+      "end_frame": 695,
+      "en": "Why the long face?",
+      "pl": "Co cię trapi?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 3,
+      "start_frame": 724,
+      "end_frame": 767,
+      "en": "It's nothing.",
+      "pl": "Nic."
+    },
+    {
+      "track_offset": 41868,
+      "index": 4,
+      "start_frame": 808,
+      "end_frame": 886,
+      "en": "C'mon, now you're worryin' me.",
+      "pl": "No już, zaczynasz mnie niepokoić."
+    },
+    {
+      "track_offset": 41868,
+      "index": 5,
+      "start_frame": 996,
+      "end_frame": 1119,
+      "en": "Tonight, I... killed a man for the first time.",
+      "pl": "Dziś w nocy... po raz pierwszy zabiłem człowieka."
+    },
+    {
+      "track_offset": 41868,
+      "index": 6,
+      "start_frame": 1122,
+      "end_frame": 1251,
+      "en": "Eh? That was your first time...?",
+      "pl": "Ech? To był twój pierwszy raz...?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 7,
+      "start_frame": 1251,
+      "end_frame": 1358,
+      "en": "I see, that's why you're so depressed.",
+      "pl": "Rozumiem, dlatego jesteś taki przygnębiony."
+    },
+    {
+      "track_offset": 41868,
+      "index": 8,
+      "start_frame": 1359,
+      "end_frame": 1446,
+      "en": "No, that's not it...",
+      "pl": "Nie, nie o to chodzi..."
+    },
+    {
+      "track_offset": 41868,
+      "index": 9,
+      "start_frame": 1447,
+      "end_frame": 1501,
+      "en": "Huh?",
+      "pl": "Hę?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 10,
+      "start_frame": 1514,
+      "end_frame": 1587,
+      "en": "It's just the opposite.",
+      "pl": "Właściwie to wręcz przeciwnie."
+    },
+    {
+      "track_offset": 41868,
+      "index": 11,
+      "start_frame": 1651,
+      "end_frame": 1717,
+      "en": "Y-Ya mean...",
+      "pl": "T-Ty chcesz powiedzieć...?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 12,
+      "start_frame": 1791,
+      "end_frame": 1976,
+      "en": "I always thought killing a man\nwould be a terrible thing.",
+      "pl": "Zawsze uważałem, że zabicie człowieka\nja jest rzeczą straszną."
+    },
+    {
+      "track_offset": 41868,
+      "index": 13,
+      "start_frame": 2011,
+      "end_frame": 2142,
+      "en": "But that isn't how I feel now...",
+      "pl": "Ale teraz tak nie czuję..."
+    },
+    {
+      "track_offset": 41868,
+      "index": 14,
+      "start_frame": 2181,
+      "end_frame": 2360,
+      "en": "When Yuki and his guards were powerless before my blade...",
+      "pl": "Kiedy Yuki i jego strażnicy byli bezsilni przed moim ostrzem..."
+    },
+    {
+      "track_offset": 41868,
+      "index": 15,
+      "start_frame": 2554,
+      "end_frame": 2644,
+      "en": "I came to realize something.",
+      "pl": "Uświadomiłem sobie pewną rzecz."
+    },
+    {
+      "track_offset": 41868,
+      "index": 16,
+      "start_frame": 2646,
+      "end_frame": 2764,
+      "en": "A sword is a tool for cutting people down.",
+      "pl": "Miecz to narzędzie do zabijania."
+    },
+    {
+      "track_offset": 41868,
+      "index": 17,
+      "start_frame": 2806,
+      "end_frame": 2974,
+      "en": "And that means a true swordsman must\nbe ready to take life after life^",
+      "pl": "A to oznacza, że prawdziwy mistrz miecza musi być gotów odbierać\nżycie za życiem^"
+    },
+    {
+      "track_offset": 41868,
+      "index": 18,
+      "start_frame": 2975,
+      "end_frame": 3080,
+      "en": "Ya said your name was Musashi, right?",
+      "pl": "Mówiłeś, że masz na imię Musashi, prawda?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 19,
+      "start_frame": 3130,
+      "end_frame": 3190,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 41868,
+      "index": 20,
+      "start_frame": 3202,
+      "end_frame": 3252,
+      "en": "Stop that.",
+      "pl": "Dosyć."
+    },
+    {
+      "track_offset": 41868,
+      "index": 21,
+      "start_frame": 3260,
+      "end_frame": 3373,
+      "en": "Those are the words of a true murderer.",
+      "pl": "To słowa prawdziwego zabójcy."
+    },
+    {
+      "track_offset": 41868,
+      "index": 22,
+      "start_frame": 3420,
+      "end_frame": 3480,
+      "en": "A murderer...?",
+      "pl": "Zabójcy...?"
+    },
+    {
+      "track_offset": 41868,
+      "index": 23,
+      "start_frame": 3484,
+      "end_frame": 3532,
+      "en": "That's right...",
+      "pl": "Właśnie tak..."
+    },
+    {
+      "track_offset": 41868,
+      "index": 24,
+      "start_frame": 3535,
+      "end_frame": 3654,
+      "en": "The only thing ya value is claimin' other people's lives.",
+      "pl": "Cenisz tylko życie innych."
+    },
+    {
+      "track_offset": 41868,
+      "index": 25,
+      "start_frame": 3657,
+      "end_frame": 3746,
+      "en": "That's what leads a swordsman to ruin.",
+      "pl": "To prowadzi mistrza miecza do ruiny."
+    },
+    {
+      "track_offset": 41868,
+      "index": 26,
+      "start_frame": 3808,
+      "end_frame": 3886,
+      "en": "...I was like that too once.",
+      "pl": "...Sam kiedyś taki byłem."
+    },
+    {
+      "track_offset": 41868,
+      "index": 27,
+      "start_frame": 3898,
+      "end_frame": 3958,
+      "en": "Huh?",
+      "pl": "Co?"
+    }
+  ]
+}

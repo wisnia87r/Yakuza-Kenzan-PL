@@ -1,0 +1,185 @@
+{
+  "cutscene": "c00_0080",
+  "par_file": "USRDIR/bin/auth/c00_0080/c00_0080.par",
+  "cmn_par": "C00_0080_cmn.par",
+  "line_count": 22,
+  "word_count": 101,
+  "entries": [
+    {
+      "track_offset": 26768,
+      "index": 0,
+      "start_frame": 207,
+      "end_frame": 313,
+      "en": "There are so many things I want to\nask you, little girl.",
+      "pl": "Mam do ciebie mnóstwo pytań,\nmała."
+    },
+    {
+      "track_offset": 26768,
+      "index": 1,
+      "start_frame": 349,
+      "end_frame": 401,
+      "en": "First, about that sword, where^",
+      "pl": "Najpierw powiedz, skąd masz ten miecz^"
+    },
+    {
+      "track_offset": 26768,
+      "index": 2,
+      "start_frame": 407,
+      "end_frame": 425,
+      "en": "Um...",
+      "pl": "Yyy..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 3,
+      "start_frame": 455,
+      "end_frame": 487,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 4,
+      "start_frame": 568,
+      "end_frame": 715,
+      "en": "Will you really do whatever I want\nas long as I pay you?",
+      "pl": "Czy naprawdę zrobisz wszystko, czego\nzapragnę, jeśli tylko zapłacę?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 5,
+      "start_frame": 750,
+      "end_frame": 810,
+      "en": "Yes, that's right.",
+      "pl": "Tak, zgadza się."
+    },
+    {
+      "track_offset": 26768,
+      "index": 6,
+      "start_frame": 850,
+      "end_frame": 918,
+      "en": "No matter what it is? You promise?",
+      "pl": "Bez względu na to, co to będzie? Obiecujesz?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 7,
+      "start_frame": 927,
+      "end_frame": 987,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 26768,
+      "index": 8,
+      "start_frame": 1008,
+      "end_frame": 1086,
+      "en": "As long as I get paid accordingly.",
+      "pl": "Pod warunkiem, że zapłata będzie odpowiednia."
+    },
+    {
+      "track_offset": 26768,
+      "index": 9,
+      "start_frame": 1174,
+      "end_frame": 1262,
+      "en": "Then, I have a request for you.",
+      "pl": "W takim razie mam do pana prośbę."
+    },
+    {
+      "track_offset": 26768,
+      "index": 10,
+      "start_frame": 1291,
+      "end_frame": 1351,
+      "en": "Yes?",
+      "pl": "Słucham?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 11,
+      "start_frame": 1571,
+      "end_frame": 1659,
+      "en": "I'm not a mind reader.\nTell me what you want.",
+      "pl": "Nie czytam w myślach.\nMów, czego chcesz."
+    },
+    {
+      "track_offset": 26768,
+      "index": 12,
+      "start_frame": 1716,
+      "end_frame": 1744,
+      "en": "Um...",
+      "pl": "Yyy..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 13,
+      "start_frame": 1761,
+      "end_frame": 1860,
+      "en": "What is it? Speak up.",
+      "pl": "O co chodzi? Mów już."
+    },
+    {
+      "track_offset": 26768,
+      "index": 14,
+      "start_frame": 1908,
+      "end_frame": 1984,
+      "en": "Um... That person...",
+      "pl": "Yyy... Ten człowiek..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 15,
+      "start_frame": 1989,
+      "end_frame": 2138,
+      "en": "Hm? This person... what about them?",
+      "pl": "Hm? Ten człowiek... co z nim?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 16,
+      "start_frame": 2171,
+      "end_frame": 2216,
+      "en": "There's someone...",
+      "pl": "Ktoś tu jest..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 17,
+      "start_frame": 2216,
+      "end_frame": 2276,
+      "en": "There's someone...?",
+      "pl": "Czy ktoś tu jest?"
+    },
+    {
+      "track_offset": 26768,
+      "index": 18,
+      "start_frame": 2448,
+      "end_frame": 2530,
+      "en": "...There's someone I want you to kill.",
+      "pl": "...Mam kogoś, kogo chcesz zabić."
+    },
+    {
+      "track_offset": 26768,
+      "index": 19,
+      "start_frame": 2651,
+      "end_frame": 2685,
+      "en": "Please...",
+      "pl": "Błagam..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 20,
+      "start_frame": 2758,
+      "end_frame": 2870,
+      "en": "Miyamoto... Musashi...",
+      "pl": "Miyamoto... Musashi..."
+    },
+    {
+      "track_offset": 26768,
+      "index": 21,
+      "start_frame": 3017,
+      "end_frame": 3122,
+      "en": "Please kill Miyamoto Musashi.",
+      "pl": "Proszę, zabij Miyamoto Musashiego."
+    }
+  ]
+}

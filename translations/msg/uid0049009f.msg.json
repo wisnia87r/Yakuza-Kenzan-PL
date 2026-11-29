@@ -1,0 +1,223 @@
+{
+  "file": "uid0049009f.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Wakashu",
+    "Kiryu",
+    "Minoya Head Clerk"
+  ],
+  "line_count": 30,
+  "word_count": 357,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah, Tatsuya-san, you've arrived.",
+      "pl": "Ach, Tatsuya-san, już pan przybył."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I'll take my leave now.",
+      "pl": "Zwolnię się już."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "All right, good work.",
+      "pl": "Dobrze, dobra robota."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...All the other head clerks are here too.\nI'm assuming this isn't an ordinary request, seeing as you've\nsummoned me here personally.",
+      "pl": "...Wszyscy inni starszyźni też tu są.\nZakładam, że to nie jest zwykłe zlecenie, skoro wezwał\nmnie pan osobiście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Sharp as a tack.\nI'd expect nothing less from the one and only Tatsuya.",
+      "pl": "...Ostrość umysłu godna podziwu.\nNie oczekiwałbym niczego innego od samego Tatsuya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "M-Maybe we should just call the whole thing off.",
+      "pl": "M-Może powinniśmy to wszystko odwołać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Be quiet, Minoya-san.",
+      "pl": "Milcz, Minoya-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...Here's the deal, there's been wicked zegen operating in\nthese parts of late.",
+      "pl": "...Słuchajcie, sprawa wygląda tak: w tych okolicach\ngrasują źli ludzie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Word is they've been kidnapping young girls from nearby villages\nand selling them in Gion.",
+      "pl": "Mówi się, że porywają młode dziewczęta z pobliskich wiosek\ni sprzedają je w Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Many of the girls who've arrived recently have been whining to us,\nclaiming they were kidnapped. At first we just ignored them,\nthinking it was just the usual nonsense, but...",
+      "pl": "Wiele dziewcząt, które ostatnio tu przybyły, skarżyło się\nnam, twierdząc, że zostały porwane. Początkowo\nignorowaliśmy je, myśląc, że to zwykłe bzdury, ale..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "...Upon closer scrutiny, all of their stories lined up perfectly.\nThe details were too consistent. So, we did some digging of\nour own, and it turns out they really were kidnapped.",
+      "pl": "...Po dokładniejszym przyjrzeniu się, wszystkie ich\nhistorie idealnie do siebie pasowały. Szczegóły były zbyt\nspójne. Zaczęliśmy więc własne śledztwo i okazało się, że\nnaprawdę zostały porwane."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "The authorities already look down on us as it is.\nIf word of this were to reach them, they could use it as an\nexcuse to shut Gion down for good.",
+      "pl": "Władze i tak patrzą na nas spode łba.\nJeśli ta sprawa do nich dotrze, mogą to wykorzystać jako\npretekst do zamknięcia Gion na dobre."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "And that's where you come in.\nWe want you to wipe those zegen out.",
+      "pl": "I tu wkraczasz ty.\nChcemy, żebyś wytępił tych ludzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Of course, under normal circumstances, this isn't the kind of job\nwe'd ask a kakemawari to handle.\nBut, given the situation, we have to deal with this quietly.",
+      "pl": "Oczywiście, w normalnych okolicznościach nie prosilibyśmy\nkakemawari o takie zadanie. Ale, biorąc pod uwagę sytuację,\nmusimy to załatwić po cichu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Besides, you're Kiryu of the Tatsuya, after all.\nYou're far more capable in a fight than your average yojimbo.",
+      "pl": "Poza tym, jesteś Kiryu z Tatsuya.\nJesteś o wiele bardziej zdolny w walce niż przeciętny\nyojimbo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "...That's everything.\nTake them out, and we'll give you 5両 as a reward.\nWhat do you say? Will you take the job?",
+      "pl": "...To wszystko.\nWytęp ich, a damy ci 5両 nagrody.\nCo powiesz? Przyjmujesz to zlecenie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "That's for the best, it's too dangerous!",
+      "pl": "To najlepsza decyzja, zbyt niebezpiecznie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "*sigh*...\nBut, you're the only man in Gion I can turn to!\nI'm begging you! Will you please do the job!?",
+      "pl": "*wzdycha* Ale jesteś jedynym człowiekiem w Gion, do którego\nmogę się zwrócić! Błagam cię! Podejmiesz się tego zadania?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "...All right. I'll take it.",
+      "pl": "...Dobrze. Podejmę się tego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "What!?\nYou'll be killed! Don't do it!",
+      "pl": "Co!?\nZginiesz! Nie rób tego!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Master Kiryu has already said he's taking care of it.\nStay out of this.",
+      "pl": "Pan Kiryu już powiedział, że się tym zajmie.\nNie wtrącaj się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Do we have any leads on the gang's whereabouts?",
+      "pl": "Czy mamy jakieś informacje o miejscu pobytu tej bandy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "According to the girls, they operate in villages near Rendaino.",
+      "pl": "Według dziewcząt działają w wioskach w okolicach Rendaino."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "I see, I'll go check it out.",
+      "pl": "Rozumiem, sprawdzę to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "We're counting on you.",
+      "pl": "Liczymy na ciebie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take it.",
+      "pl": "Przyjmę to."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take it.",
+      "pl": "Przyjmę to."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No.",
+      "pl": "Nie."
+    }
+  ]
+}

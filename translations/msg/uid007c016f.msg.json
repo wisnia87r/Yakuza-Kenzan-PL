@@ -1,0 +1,25 @@
+{
+  "file": "uid007c016f.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 9,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "All right, Kiryu.\nLet's get back to Gion.",
+      "pl": "Dobrze, Kiryu.\nWracamy do Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Sure.",
+      "pl": "Oczywiście."
+    }
+  ]
+}

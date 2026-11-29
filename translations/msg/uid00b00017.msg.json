@@ -1,0 +1,1209 @@
+{
+  "file": "uid00b00017.msg",
+  "speakers_hint": [
+    "Guide",
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 171,
+  "word_count": 2124,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome!\nI'm your guide for 'round here.\n...Oh, if it ain't Kiryu-han!",
+      "pl": "Witajcie!\nJestem przewodnikiem po tej okolicy.\n...Oho, spójrzcie, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Anything ya wanna know?",
+      "pl": "Czym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Tell me about Gion.",
+      "pl": "Opowiedz mi o Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Right then. Let me tell ya 'bout Gion.\nGion's what we call a yukaku.\nAnd that's, well, a paradise for men.",
+      "pl": "Dobrze zatem. Pozwól, że opowiem wam o Gion.\nGion to dzielnica rozrywki, czyli yukaku.\nI to, cóż, raj dla mężczyzn."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "We got the finest, most charmin' ladies from all 'round\nKyo gathered here. Enough to make a man's heart race, isn't it?",
+      "pl": "Zgromadziliśmy tu najpiękniejsze i najurokliwsze kobiety\nz całego Kioto. Dość, by przyspieszyć bicie serca,\nprawdaż?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "The place to enjoy their company's called an ageya.\n'Course, it'll cost ya, but the pleasure's worth every mon.",
+      "pl": "Miejsce, gdzie można korzystać z ich towarzystwa, nazywa się\nageya. Oczywiście, kosztuje to trochę, ale przyjemność jest\nwarta każdego mona."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "If ya wanna get cozy with a girl, go to an ageya.\nThe two top spots I can recommend right now are\n\"Azamiya\" and \"Yumejiya.\"",
+      "pl": "Jeśli chcesz się zbliżyć do którejś z dziewcząt, udaj się do\nageyi. Na chwilę obecną mogę polecić dwa najlepsze miejsca:\n\"Azamiya\" i \"Yumejiya\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Oh, and... don't go shoutin' this about, but...\nI've heard that there's also a gambling den here.\nWhen ya get tired of girls, you should try your luck at the pots.",
+      "pl": "Och, i... nie rozgłaszaj tego, ale... Słyszałem, że w Gion\nznajduje się również nielegalny dom hazardowy. Kiedy znudzisz\nsię kobietami, spróbuj szczęścia przy grach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "There's all sorts of shops and restaurants 'round here.\nHonestly, just wanderin' through Gion's entertainment enough!",
+      "pl": "Wokół jest wiele sklepów i restauracji.\nSzczerze mówiąc, samo spacerowanie po Gion to już\nwystarczająca rozrywka!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Actually, I'm good.",
+      "pl": "Właściwie, wszystko w porządku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "That everythin'?\nCome back anytime.",
+      "pl": "Czy to wszystko?\nWracajcie śmiało w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome!\nI'm your guide for 'round here.",
+      "pl": "Witajcie!\nJestem przewodnikiem po tej okolicy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Is this your first time in Gion, dear customer?",
+      "pl": "Czy to pańskie pierwsze odwiedziny w Gion, szanowny\nkliencie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "At this place, we can guide you to everything within Gion.",
+      "pl": "W tym miejscu możemy zaprowadzić państwa do wszystkiego,\nco znajduje się w Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Anything ya wanna know?",
+      "pl": "Czym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Tell me about Gion.",
+      "pl": "Opowiedz mi o Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Right then. Let me tell ya 'bout Gion.\nGion's what we call a yukaku.\nAnd that's, well, a paradise for men.",
+      "pl": "Dobrze zatem. Pozwól, że opowiem wam o Gion.\nGion to dzielnica rozrywki, czyli yukaku.\nI to, cóż, raj dla mężczyzn."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "We got the finest, most charmin' ladies from all 'round\nKyo gathered here. Enough to make a man's heart race, isn't it?",
+      "pl": "Zgromadziliśmy tu najpiękniejsze i najurokliwsze kobiety\nz całego Kioto. Dość, by przyspieszyć bicie serca,\nprawdaż?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "The place to enjoy their company's called an ageya.\n'Course, it'll cost ya, but the pleasure's worth every mon.",
+      "pl": "Miejsce, gdzie można korzystać z ich towarzystwa, nazywa się\nageya. Oczywiście, kosztuje to trochę, ale przyjemność jest\nwarta każdego mona."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "If ya wanna get cozy with a girl, go to an ageya.\nThe two top spots I can recommend right now are\n\"Azamiya\" and \"Yumejiya.\"",
+      "pl": "Jeśli chcesz się zbliżyć do którejś z dziewcząt, udaj się do\nageyi. Na chwilę obecną mogę polecić dwa najlepsze miejsca:\n\"Azamiya\" i \"Yumejiya\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Oh, and... don't go shoutin' this about, but...\nI've heard that there's also a gambling den here.\nWhen ya get tired of girls, you should try your luck at the pots.",
+      "pl": "Och, i… nie rozgłaszaj tego, ale… Słyszałem, że w okolicy jest\nrównież nielegalny dom hazardowy. Kiedy znudzisz się\nkobietami, spróbuj szczęścia przy grach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "There's all sorts of shops and restaurants 'round here.\nHonestly, just wanderin' through Gion's entertainment enough!",
+      "pl": "Wokół jest mnóstwo sklepów i restauracji.\nSzczerze mówiąc, sam spacer po dzielnicy rozrywki Gion to\njuż wystarczająca przyjemność!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Tell me about ageya.",
+      "pl": "Powiedz mi coś o ageya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Right then, let me tell you about ageya.",
+      "pl": "Dobrze, opowiem ci o ageya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "At an ageya, ya can spend some lovely private time with\ntheir finest yujo.",
+      "pl": "W ageya możesz spędzić miłe chwile w prywatnym\ntowarzystwie najpiękniejszych yujo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "When you arrive, you can pick who you wanna spend time with.\nJust choose whoever you like, based on your preference and mood.",
+      "pl": "Po przybyciu możesz wybrać, z którą yujo chcesz spędzić czas.\nPo prostu wybierz tę, która ci się podoba, kierując się swoimi\nupodobaniami i nastrojem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Enjoy yourself talking and drinking some fine sake\nwith a yujo of your choice. Don't worry, there's many more\nactivities to enjoy with them, if you know what I mean.",
+      "pl": "Ciesz się rozmową i piciem wybornego sake\nz wybraną yujo. Nie martw się, jest wiele innych\nrozrywek, jeśli wiesz, o co chodzi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Though a word of caution, playing the field too much might\nland you in hot water.",
+      "pl": "Jednak ostrzegam, zbyt częste zmiany partnerki mogą\nprzynieść ci kłopoty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "How close you become depends entirely on your charm and\ngenerosity. That's where the real skill comes in.",
+      "pl": "To, jak blisko się do siebie zbliżycie, zależy wyłącznie\nod twojego uroku i\nhojności. W tym tkwi prawdziwy kunszt."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Right now, the real hotspots are \"Azamiya\" and \"Yumejiya.\"\nThough they both appear to be closed at the moment...\nMaybe you should check back later.",
+      "pl": "Obecnie najpopularniejsze są \"Azamiya\" i \"Yumejiya\".\nOba wydają się jednak zamknięte w tej chwili...\nMoże zajrzyj tam później."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Tell me about the gambling den.",
+      "pl": "Powiedz mi coś o domu hazardowym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Shh! Keep yer voice down...",
+      "pl": "Cicho! Ścisz głos..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "All right, I'll tell ya.\nThis stays between us, yeah?",
+      "pl": "Dobrze, opowiem ci.\nAle to ma zostać między nami, jasne?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "The gambling den here operates discreetly.\nAfter all, the Bakufu prohibits such establishments...",
+      "pl": "Dom hazardowy działa tu dyskretnie.\nW końcu siogunat Bakufu zakazuje takich przybytków…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "You know that big Inari shrine here, right?\nWell, on the way there, you'll find this path lined with torii gates.",
+      "pl": "Znasz tę dużą świątynię Inari, prawda?\nNo więc, idąc tam, znajdziesz ścieżkę wyłożoną bramami\ntorii."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "From there, yer gonna come across a shady-looking buildin'.\nYou'll understand once ya go there.",
+      "pl": "Stamtąd natrafisz na podejrznie wyglądający budynek.\nZrozumiesz, kiedy tam zajrzysz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Do you know of any yujo who wears a kimono with a\nbutterfly pattern?",
+      "pl": "Czy znasz jakąś yujo, która nosi kimono z\nwzorem motyla?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "A butterfly pattern?\nHmm, with just that, it's hard to say for sure...",
+      "pl": "Wzór motyla?\nHmm, sam ten szczegół niewiele mówi…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Any other clues?",
+      "pl": "Czy masz jakieś inne wskazówki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "It's likely that the yujo is a tenjin.",
+      "pl": "Prawdopodobnie ta yujo jest tenjin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "A tenjin, ya say?",
+      "pl": "Tenjin, powiadasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Ah! In that case, it's probably Yoshino-san from the Tsuruya!",
+      "pl": "Ach! W takim razie to zapewne Yoshino-san z Tsuruya!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "There are only three tenjin in Gion, and the one who favors\nbutterfly patterns is Yoshino-san.",
+      "pl": "W Gion jest tylko trzech tenjin, a ten, który gustuje we\nwzorach motyli, to Yoshino-san."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Yoshino from the Tsuruya...\nWhere is this Tsuruya located?",
+      "pl": "Yoshino z Tsuruya...\nGdzie znajduje się to Tsuruya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "If ya go straight down this main street until you hit the end,\nyou'll find the largest ageya in Gion. That's the Tsuruya.",
+      "pl": "Prosto tą główną ulicą, aż do samego końca, a tam\nzobaczysz największy ageya w Gion. To właśnie Tsuruya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "I see. Thank you.",
+      "pl": "Rozumiem. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Actually, I'm good.",
+      "pl": "Właściwie, wszystko w porządku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "That everythin'?\nCome back anytime.",
+      "pl": "To wszystko? \nZwracaj się śmiało, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome!\nI'm your guide for 'round here.",
+      "pl": "Witaj! Jestem twoim przewodnikiem po okolicy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Anything ya wanna know?",
+      "pl": "Cokolwiek chcesz wiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Tell me about Gion.",
+      "pl": "Opowiedz mi o Gion."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Right then. Let me tell ya 'bout Gion.\nGion's what we call a yukaku.\nAnd that's, well, a paradise for men.",
+      "pl": "Dobrze. Pozwól, że opowiem ci o Gion. Gion to tak zwany\nyukaku.\nInnymi słowy, raj dla mężczyzn."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "We got the finest, most charmin' ladies from all 'round\nKyo gathered here. Enough to make a man's heart race, isn't it?",
+      "pl": "Zgromadziliśmy tu najpiękniejsze i najbardziej\nurocze kobiety z całego Kioto. Potrafią rozgrzać serce,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "The place to enjoy their company's called an ageya.\n'Course, it'll cost ya, but the pleasure's worth every mon.",
+      "pl": "Miejsce, gdzie można korzystać z ich towarzystwa, to\nageya. Oczywiście, kosztuje to trochę, ale przyjemność\njest warta każdego mon."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "If ya wanna get cozy with a girl, go to an ageya.\nThe two top spots I can recommend right now are\n\"Azamiya\" and \"Yumejiya.\"",
+      "pl": "Jeśli chcesz się zbliżyć do jakiejś dziewczyny, idź do\nageya. Obecnie mogę polecić dwa najlepsze miejsca:\n\"Azamiya\" i \"Yumejiya\"."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Oh, and... don't go shoutin' this about, but...\nI've heard that there's also a gambling den here.\nWhen ya get tired of girls, you should try your luck at the pots.",
+      "pl": "Och, i... nie rozgłaszaj tego, ale... Słyszałem, że w Gion\njest również nielegalny dom hazardu. Gdy znudzisz się\nkobietami, spróbuj szczęścia przy stołach."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "There's all sorts of shops and restaurants 'round here.\nHonestly, just wanderin' through Gion's entertainment enough!",
+      "pl": "Wokół jest mnóstwo sklepów i restauracji.\nSzczerze mówiąc, samo spacerowanie po Gion to już\nświetna rozrywka!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Tell me about ageya.",
+      "pl": "Opowiedz mi o ageya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Right then, let me tell you about ageya.",
+      "pl": "Dobrze, pozwól, że opowiem ci o ageya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "At an ageya, ya can spend some lovely private time with\ntheir finest yujo.",
+      "pl": "W ageya możesz spędzić miłe chwile w prywatnej\nkompanii najpiękniejszych yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "When you arrive, you can pick who you wanna spend time with.\nJust choose whoever you like, based on your preference and mood.",
+      "pl": "Kiedy tam dotrzesz, będziesz mógł wybrać, z kim chcesz spędzić\nczas. Po prostu wybierz tę osobę, która ci się spodoba,\nkierując się swoimi upodobaniami i nastrojem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Enjoy yourself talking and drinking some fine sake\nwith a yujo of your choice. Don't worry, there's many more\nactivities to enjoy with them, if you know what I mean.",
+      "pl": "Ciesz się rozmową i dobrym sake w towarzystwie yujo, którą\nwybierzesz. Nie martw się, jest wiele innych sposobów, by się\nz nimi zabawić, jeśli wiesz, o co chodzi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Though a word of caution, playing the field too much might\nland you in hot water.",
+      "pl": "Jednak ostrzegam, zbyt częste zmiany towarzystwa mogą\nnarazić cię na kłopoty."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "How close you become depends entirely on your charm and\ngenerosity. That's where the real skill comes in.",
+      "pl": "To, jak bliską relację nawiążesz, zależy wyłącznie od\ntwojego uroku i\nhojności. W tym tkwi prawdziwy kunszt."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Right now, the real hotspots are \"Azamiya\" and \"Yumejiya.\"\nThough they both appear to be closed at the moment...\nMaybe you should check back later.",
+      "pl": "Obecnie najpopularniejsze miejsca to „Azamiya” i „Yumejiya”.\nWygląda jednak na to, że oba są obecnie zamknięte... Może\nzajrzyj tam później."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Tell me about the gambling den.",
+      "pl": "Powiedz mi o spelunkach hazardowych."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Shh! Keep yer voice down...",
+      "pl": "Cicho! Ścisz głos..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "All right, I'll tell ya.\nThis stays between us, yeah?",
+      "pl": "Dobrze, powiem ci.\nTylko zostaw to między nami, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "The gambling den here operates discreetly.\nAfter all, the Bakufu prohibits such establishments...",
+      "pl": "Spelunki hazardowe działają tu dyskretnie.\nSiogunat wszak zakazuje takich przybytków..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "You know that big Inari shrine here, right?\nWell, on the way there, you'll find this path lined with torii gates.",
+      "pl": "Znasz tę dużą świątynię Inari, prawda?\nNo więc, idąc tam, znajdziesz ścieżkę wyłożoną bramami\ntorii."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "From there, yer gonna come across a shady-looking buildin'.\nYou'll understand once ya go there.",
+      "pl": "Stamtąd natrafisz na podejrznie wyglądający budynek.\nZrozumiesz, kiedy tam zajrzysz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Actually, I'm good.",
+      "pl": "Właściwie, to dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "That everythin'?\nCome back anytime.",
+      "pl": "Czy to wszystko?\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Welcome!\nI'm your guide for 'round here.\n...Oh, if it ain't Kiryu-han!",
+      "pl": "Witaj!\nJestem twoim przewodnikiem po okolicy.\n...Och, czyż to nie Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Anything ya wanna know?",
+      "pl": "Cokolwiek chcesz wiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Right then. Let me tell ya 'bout Gion.\nGion's what we call a yukaku.\nAnd that's, well, a paradise for men.",
+      "pl": "Dobrze więc. Pozwól, że opowiem ci o Gion.\nGion to tak zwany yukaku.\nCzyli raj dla mężczyzn."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "We got the finest, most charmin' ladies from all 'round\nKyo gathered here. Enough to make a man's heart race, isn't it?",
+      "pl": "Zgromadziłyśmy tu najpiękniejsze i najbardziej czarujące\ndamy z całego\nKioto. Dość, by przyspieszyć bicie serca, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "The place to enjoy their company's called an ageya.\n'Course, it'll cost ya, but the pleasure's worth every mon.",
+      "pl": "Miejsce, gdzie można korzystać z ich towarzystwa, nazywa się\nageya. Oczywiście, kosztuje to trochę, ale przyjemność jest\nwarta każdego mona."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "If ya wanna get cozy with a girl, go to an ageya.\nThe two top spots I can recommend right now are\n\"Azamiya\" and \"Yumejiya.\"",
+      "pl": "Jeśli chcesz się zbliżyć do dziewczyny, idź do ageyi.\nObecnie mogę polecić dwa najlepsze miejsca: „Azamiya”\ni „Yumejiya”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Oh, and... don't go shoutin' this about, but...\nI've heard that there's also a gambling den here.\nWhen ya get tired of girls, you should try your luck at the pots.",
+      "pl": "Och, i... nie rozgłaszaj tego, ale... Słyszałem, że w okolicy\njest nielegalny dom hazardowy. Kiedy znudzisz się kobietami,\nspróbuj szczęścia przy grach."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "There's all sorts of shops and restaurants 'round here.\nHonestly, just wanderin' through Gion's entertainment enough!",
+      "pl": "Wokół jest mnóstwo sklepów i restauracji.\nSzczerze mówiąc, sam spacer po dzielnicy rozrywki Gion to\njuż wystarczająca przyjemność!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Tell me about ageya.",
+      "pl": "Powiedz mi coś o ageya."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "At an ageya, ya can spend some lovely private time with\ntheir finest yujo.",
+      "pl": "W ageya możesz spędzić cudowne chwile w prywatnym\ntowarzystwie najpiękniejszych yujo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Though a word of caution, playing the field too much might\nland you in hot water. So ya best focus your attentions, huh?",
+      "pl": "Jednak ostrzegam, zbyt częste zmiany obiektów westchnień mogą\nprzynieść ci kłopoty. Lepiej skup się na jednej osobie, co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Ya get to share drinks with the yujo in her room, proper good\ntime, I tell ya. And it ain't just talkin' neither, there's all sorts of\nthings to enjoy.",
+      "pl": "Możesz pić z yujo w jej pokoju, to naprawdę miłe chwile,\npowiem ci. I nie chodzi tylko o rozmowy, jest wiele innych\nprzyjemności."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "First time you meet a yujo, ya get two chats together.\nBut once you get chummier with her, ya get up to six chats.",
+      "pl": "Przy pierwszym spotkaniu z yujo możesz z nią porozmawiać dwa\nrazy. Ale kiedy się do siebie zbliżycie, będziesz mógł\nrozmawiać nawet sześć razy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Keep at it, and soon ya can play parlor games, take strolls\n'round Gion, share meals, maybe even do some shoppin'\ntogether, eh?",
+      "pl": "Jeśli będziesz się starać, wkrótce będziecie mogli grać w gry\ntowarzyskie, spacerować po Gion, jeść posiłki, a nawet robić\nzakupy wspólnie, co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "If ya really wanna make a girl fall for ya, let her win at them\nparlor games at least once.",
+      "pl": "Jeśli naprawdę chcesz, żeby dziewczyna się tobą\nzainteresowała,\npozwól jej przynajmniej raz wygrać w te gry towarzyskie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Keep losin' and yer gonna end up as nothin'\nbut a lovesick loser... Sad, eh?",
+      "pl": "Jeśli będziesz ciągle przegrywać, skończysz jako\nzrozpaczony zakochany... Smutne, co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Oh, and when yer out with one, be careful not to order\nsomething she dislikes or make her uncomfortable.",
+      "pl": "Och, i kiedy jesteś z którąś z nich, uważaj, żeby nie\nzamówić czegoś, czego nie lubi, ani nie sprawić, żeby się\nczuła nieswojo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Now here's the real trick. Take her back to the ageya after\nyer stroll and... I'll bet my last coin she'll be yours for the takin'.",
+      "pl": "A teraz prawdziwa sztuczka. Zabierz ją z powrotem do ageya po\nspacerze i... obstawiam, że będzie twoja, jeśli tylko\nzechcesz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "Right now, the real hotspots are \"Azamiya\" and \"Yumejiya.\"",
+      "pl": "Obecnie najpopularniejsze są \"Azamiya\" i \"Yumejiya\"."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "Tell me about the gambling den.",
+      "pl": "Powiedz mi coś o domu hazardowym."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "Shh! Keep yer voice down...",
+      "pl": "Cicho! Ścisz głos..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "All right, I'll tell ya.\nThis stays between us, yeah?",
+      "pl": "Dobrze, powiem ci.\nAle to zostaje między nami, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "The gambling den here operates discreetly.\nAfter all, the Bakufu prohibits such establishments...",
+      "pl": "Dom hazardowy działa tu dyskretnie.\nW końcu szogunat zakazuje takich miejsc..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "You know that big Inari shrine here, right?\nWell, on the way there, you'll find this path lined with torii gates.",
+      "pl": "Znasz tę dużą świątynię Inari, prawda?\nW drodze do niej znajdziesz ścieżkę wyłożoną bramami\ntorii."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "From there, yer gonna come across a shady-looking buildin'.\nYou'll understand once ya go there.",
+      "pl": "Stamtąd natrafisz na podejrznie wyglądający budynek.\nZrozumiesz, kiedy tam zajrzysz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "Actually, I'm good.",
+      "pl": "Właściwie, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 28,
+      "en": "That everythin'?\nCome back anytime.",
+      "pl": "To wszystko?\nWracaj, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "Tell me about Azamiya.",
+      "pl": "Powiedz mi coś o Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "Azamiya's a brand-new ageya that just opened in Gion,\nall done up in gold trim, flashy as a peacock's tail.",
+      "pl": "Azamiya to nowo otwarty ageya w Gion,\ncały zdobiony złotem, wystawny niczym pawie pióro."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 31,
+      "en": "They've mostly got young yujo workin' there,\nI'd bet they're all younger than you, Kiryu-han.",
+      "pl": "Pracują tam głównie młode yujo,\nstawiłbym, że wszystkie są młodsze od ciebie, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": "And their rates are cheaper than the other places, so folks are\nflockin' there like sparrows to rice.",
+      "pl": "A ich ceny są niższe niż gdzie indziej, więc ludzie\nściskają tam tłumnie, jak wróble do ryżu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "Oh, and 'bout the games at Azamiya, the parlor games\nare Iroha Karuta and Tosenkyo.",
+      "pl": "O, i jeśli chodzi o gry w Azamiyi, to w salonikach\ngrasz w Iroha Karuta i Tosenkyo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "Tell me about Yumejiya.",
+      "pl": "Powiedz mi o Yumejii."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "In Gion, there's a high-class ageya so grand, you can feel\nthe history in its walls.",
+      "pl": "W Gion jest luksusowy ageya tak wspaniały,\nże czuć w jego murach historię."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "Their fees are steeper than Azamiya's, but in return,\nthey've got the most sought-after yujo.",
+      "pl": "Ich ceny są wyższe niż w Azamiyi, ale w zamian\nmają najbardziej pożądane yujo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 37,
+      "en": "Rumor has it they even have a legendary girl second only\nto Tayu Yoshino herself. But she's booked solid,\nso ya won't see her unless you're a regular.",
+      "pl": "Krążą plotki, że mają nawet legendarną dziewczynę, drugą\ntylko po Tayu Yoshino. Ale jest zawsze zajęta, tak więc nie\nzobaczysz jej, chyba że jesteś stałym gościem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 38,
+      "en": "Oh, and at Yumejiya, the parlor games are Konpira Fune Fune\nand Tokkuri Toppling.",
+      "pl": "O, i w Yumejii w salonikach grasz w Konpira Fune Fune\ni Tokkuri Toppling."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 39,
+      "en": "Tell me about the yujo at Azamiya.",
+      "pl": "Powiedz mi o yujo w Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 40,
+      "en": "If yer askin' about Azamiya's girls, these'd be my picks.\nYoung, sweet, and guaranteed to give ya a good time.",
+      "pl": "Jeśli pytasz o dziewczyny z Azamiyi, to polecam te.\nMłode, słodkie i gwarantują ci niezapomniane chwile."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 41,
+      "en": "Tell me about Hinagiku.",
+      "pl": "Powiedz mi o Hinagiku."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 42,
+      "en": "Hinagiku's a kakoi. Her fee? 1500文.",
+      "pl": "Hinagiku to *kakoi*. Jej cena? 1500 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 43,
+      "en": "Hinagiku's Azamiya's youngest girl. A real cutie, born and raised\nright here in Gion. She's so naive, some customers treat her\nlike their little sister!",
+      "pl": "Hinagiku to najmłodsza dziewczyna w Azamiyi. Prawdziwa\nsłodkość, urodzona i wychowana tutaj, w Gion. Jest taka\nnaiwna, że niektórzy klienci traktują ją jak siostrę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 44,
+      "en": "But watch yourself, she'll snap at ya if you baby her too much.\nBest to treat her like the woman she is.",
+      "pl": "Ale uważaj, może cię ugryźć, jeśli będziesz ją zbyt czule\ntraktował.\nLepiej traktować ją jak kobietę, jaką jest."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 45,
+      "en": "Tell me about Hanamaru.",
+      "pl": "Powiedz mi o Hanamaru."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 46,
+      "en": "Hanamaru's a kakoi. Her fee? 1500文.",
+      "pl": "Hanamaru to *kakoi*. Jej cena? 1500 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 47,
+      "en": "Hanamaru ain't exactly what you'd call a classic beauty.\nShe's got darker skin and sharp features, but her lovely\npersonality makes up for that, I tell ya.",
+      "pl": "Hanamaru nie jest może typową pięknością.\nMa ciemniejszą skórę i ostre rysy, ale jej urocza\nosobowość to wynagradza, zapewniam cię."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 48,
+      "en": "Though between you and me, I heard she's got sick family at home.\nDespite that, she seems like a hardworking and brave woman.",
+      "pl": "Szczerze mówiąc, słyszałem, że ma chorą rodzinę w domu.\nNiemniej jednak wydaje się pracowitą i odważną kobietą."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 49,
+      "en": "Tell me about Shirayuki.",
+      "pl": "Powiedz mi coś o Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 50,
+      "en": "Shirayuki's a tenjin. Her fee? 4000文.",
+      "pl": "Shirayuki to *tenjin*. Jej stawka? 4000 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 51,
+      "en": "Shirayuki's a rising star in Gion.\nShe's Azamiya's prettiest gal and also quite skilled at playing\nthe shamisen. Clients queue up just to be comforted by her.",
+      "pl": "Shirayuki to wschodząca gwiazda Gion. Najpiękniejsza kobieta\nw Azamiyi, a do tego całkiem nieźle gra na shamisen. Klienci\nustawiają się w kolejce, by móc być przez nią pokochaną."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 52,
+      "en": "There was a time when she had no customers at all,\nbut now she's the most beloved yujo at Azamiya.",
+      "pl": "Był czas, kiedy nie miała żadnych klientów,\nal teraz jest najbardziej lubianą *yujo* w Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 53,
+      "en": "Tell me about the yujo at Yumejiya.",
+      "pl": "Powiedz mi o yujo w Yumejiya."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 54,
+      "en": "Yumejiya's ladies?\nOh, they'll give ya a night straight out of a dream.",
+      "pl": "Panie z Yumejiya?\nOch, zapewnią ci noc jak z najpiękniejszych snów."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 55,
+      "en": "Tell me about Kinuyo.",
+      "pl": "Powiedz mi coś o Kinuyo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 56,
+      "en": "Kinuyo's a kakoi. Her fee? 2500文.",
+      "pl": "Kinuyo to kakoi. Jej stawka? 2500 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 57,
+      "en": "Kinuyo's divorced.\nShe became a yujo to pay off her debts. She's awkward with men,\nthey say it's 'cause her husband betrayed her.",
+      "pl": "Kinuyo jest rozwódką. Została yujo, by spłacić długi. Mówią,\nże jest nieśmiała z mężczyznami, bo mąż ją zdradził."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 58,
+      "en": "But that very shyness drives some men wild,\nso she hasn't been forced to quit yet.",
+      "pl": "Ale właśnie ta nieśmiałość doprowadza niektórych\nmężczyzn do szaleństwa,\nwięc jak na razie nie musiała jeszcze rezygnować."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 59,
+      "en": "Tell me about Suzukaze.",
+      "pl": "Powiedz mi o Suzukaze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 60,
+      "en": "Suzukaze's a kakoi. Her fee? 2500文.",
+      "pl": "Suzukaze to kakoi. Jej stawka? 2500 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 61,
+      "en": "Suzukaze was born and raised in Gion, trained to become a yujo\nsince childhood. Bit too proud for her own good sometimes.",
+      "pl": "Suzukaze urodziła się i wychowała w Gion, od dzieciństwa\nwychowywana, by zostać yujo. Czasem jest zbyt dumna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 62,
+      "en": "Also, rumor has it she's got a half-sister somewhere 'round here.\nThey're quite close, apparently.",
+      "pl": "Mówi się również, że ma gdzieś w pobliżu siostrę.\nPodobno są bardzo blisko."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 63,
+      "en": "Tell me about Momochika.",
+      "pl": "Powiedz mi o Momochice."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 64,
+      "en": "Momochika's a tenjin. Her fee? 5,000文.",
+      "pl": "Momochika to tenjin. Jej stawka? 5000 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 65,
+      "en": "Momochika's Gion's most seductive yujo, no contest.\nA gambling addict, but when it comes to pleasin' men?\nShe's an artist.",
+      "pl": "Momochika to bezapelacyjnie najbardziej uwodzicielska yujo\nw Gion. Uzależniona od hazardu, ale jeśli chodzi\no dogadzanie mężczyznom? To prawdziwa artystka."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 66,
+      "en": "Her gamblin' habit's got her in trouble more than once, but\nshe doesn't seem to care one bit.",
+      "pl": "Jej hazardowe zamiłowanie więcej niż raz wplątało ją\nw kłopoty, ale\nona zdaje się wcale tym nie przejmować."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 67,
+      "en": "Tell me about Asagiri.",
+      "pl": "Powiedz mi o Asagiri."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 68,
+      "en": "Asagiri's a tayu. Her fee? 1両.",
+      "pl": "Asagiri to tayu. Jej honorarium? 1 ryo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 69,
+      "en": "Asagiri rarely goes out, but somehow still became a legendary yujo.\nShe's skilled at dancin' and likes collecting unusual things.\nIt's said that she's been workin' here for a long time.",
+      "pl": "Asagiri rzadko wychodzi, a mimo to stała się legendarną yujo.\nJest biegła w tańcu i lubi kolekcjonować niezwykłe przedmioty.\nMówią, że pracuje tutaj od dawna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 70,
+      "en": "They say any man who wins her heart finds fortune smiling\non him. Now ain't that something?",
+      "pl": "Ponoć każdy mężczyzna, który zdobędzie jej serce, może\nliczyć na\nłaskę fortuny. Co za historia!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about ageya.",
+      "pl": "Powiedz mi o ageya."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about the gambling den.",
+      "pl": "Powiedz mi o domu hazardu."
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Tell me about the yujo with the butterfly kimono.",
+      "pl": "Powiedz mi o yujo w kimonie z motywem motyli."
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about ageya.",
+      "pl": "Powiedz mi o ageya."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about the gambling den.",
+      "pl": "Powiedz mi o domu hazardu."
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about Azamiya.",
+      "pl": "Powiedz mi o Azamiyi."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about the yujo at Azamiya.",
+      "pl": "Powiedz mi o yujo w Azamiyi."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about Yumejiya.",
+      "pl": "Powiedz mi o Yumejiya."
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Tell me about the yujo at Yumejiya.",
+      "pl": "Powiedz mi o yujo w Yumejiya."
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 4,
+      "s": 5,
+      "m": 0,
+      "en": "Tell me about the ageya.",
+      "pl": "Powiedz mi o ageya."
+    },
+    {
+      "g": 4,
+      "s": 6,
+      "m": 0,
+      "en": "Tell me about the gambling den.",
+      "pl": "Opowiedz mi o tej spelunie."
+    },
+    {
+      "g": 4,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 6,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 6,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie ważne."
+    }
+  ]
+}

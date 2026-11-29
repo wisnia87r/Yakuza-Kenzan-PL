@@ -1,0 +1,321 @@
+{
+  "file": "uid01b0009f.msg",
+  "speakers_hint": [
+    "Yujo",
+    "Commoner",
+    "Swordsman",
+    "Kiryu"
+  ],
+  "line_count": 44,
+  "word_count": 527,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "AHHH!",
+      "pl": "Aaaach!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hey, that samurai......\nIsn't he some famous swordsman? \"Kojiro\" or something?\nI saw him walk into the shop not too long ago.",
+      "pl": "Hej, ten samuraj... Czyż to nie jakiś słynny mistrz miecza?\nKojiro, czy coś w tym stylu? Widziałem, jak niedawno\nwchodził do tego lokalu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Yeah. I've heard rumors about him too.\nThey say he's already in the service of a daimyo's clan as a\nswordsmanship shihan, despite his young age.",
+      "pl": "Tak. Słyszałem o nim również plotki.\nMówią, że mimo młodego wieku służy już jako\nnauczyciel szermierki w klanie daimyo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Rumor also has it he was granted a certificate of mastery from\nthe school of Yagyu Shinkage-ryu...",
+      "pl": "Krążą również pogłoski, że otrzymał świadectwo\nopanowania od szkoły Yagyu Shinkage-ryu..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "(Kojiro...!?)",
+      "pl": "(Kojiro...!?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Hey.\nDid you really see Kojiro enter this ageya?",
+      "pl": "Hej.\nCzy naprawdę widziałeś, jak Kojiro wchodzi do tego\nageya?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Eh? Yeah, that's right.\nI saw him with my own two eyes.",
+      "pl": "Ech? Tak, to prawda.\nWidziałem go własnymi oczami."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "But come to think of it, I haven't heard anything about him in years.\nI never would've thought he'd get so obsessed with a yujo in Gion...",
+      "pl": "Ale jeśli dobrze pamiętam, od lat nic o nim nie słyszałem.\nNigdy bym nie przypuszczał, że tak bardzo\nzakochuje się w yujo w Gion..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "And what an uproar he's causin'.\nHis family could be shamed for generations over this.",
+      "pl": "I cóż za zamieszanie narobił.\nJego rodzina może wstydzić się przez pokolenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "As much as I'd like to go stop him, I simply don't stand a chance.\nIt's probably for the best I stay out of this...",
+      "pl": "Chociaż chciałbym go powstrzymać, po prostu\nnie mam z nim szans.\nPrawdopodobnie lepiej, żebym się nie mieszał..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "(I'm curious about Kojiro...\n What should I do?)",
+      "pl": "(Jestem ciekawy Kojiro...\nCo powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...I'm going in.",
+      "pl": "...Wchodzę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "You're gonna go in there and stop him!?\nWell, whatever you do, don't rile him up any further!\nAnd don't say I didn't warn you if things go south!",
+      "pl": "Zamierzasz tam wejść i go powstrzymać!? Cokolwiek zrobisz,\nnie drażnij go bardziej! I nie mów, że cię nie ostrzegałem,\njeśli sprawy pójdą źle!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "(I don't want any trouble.\n I'll just pretend I didn't see this.)",
+      "pl": "(Nie chcę pakować się w kłopoty.\nUdaję, że nic nie widziałem.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "AHHH!",
+      "pl": "Aaaach!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hey, that samurai......\nIsn't he some famous swordsman? \"Kojiro\" or something?\nI saw him walk into the shop not too long ago.",
+      "pl": "Hej, ten samuraj... Czyż to nie jakiś słynny mistrz miecza?\n„Kojiro”, czy coś w tym stylu? Widziałem, jak niedawno\nwchodził do tego lokalu."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "That's right. They say he's a master swordsman.\nBut I hear these days he's up to his neck in debt.",
+      "pl": "Tak, to prawda. Mówią, że jest mistrzem szermierki.\nAle słyszałem, że ostatnio po uszy w długach."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Kojiro's certainly fallen a long way from grace.",
+      "pl": "Kojiro naprawdę daleko upadł."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "(Kojiro...!?)",
+      "pl": "(Kojiro...!?)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Hey.\nWhat kind of guy is this Kojiro?",
+      "pl": "Hej.\nKim właściwie jest ten Kojiro?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Eh? Oh, right.\nIt seems Kojiro was born into a distinguished family, and rose to\nbecome the greatest swordsman in his clan.",
+      "pl": "Ech? Ach, tak. Podobno Kojiro urodził się w szanowanej\nrodzinie i wzniósł się na stopień najwybitniejszego szermierza\nw swoim klanie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "But rumor has it that he became so obsessed with a yujo that he\nabandoned his clan's domain to frequent Gion instead...",
+      "pl": "Ale krążą plotki, że tak bardzo zaprzątał się yujo, że\nopuścił ziemie swojego klanu, by przebywać w Gion..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "And now he's causin' quite the uproar.\nHis family could be shamed for generations over this.",
+      "pl": "I teraz robi niemałe zamieszanie.\nJego rodzina może wstydzić się przez pokolenia."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "As much as I'd like to go stop him, I simply don't stand a chance\nagainst his swordsmanship.\nIt's probably for the best I stay out of this...",
+      "pl": "Chciałbym go powstrzymać, ale po prostu nie mam szans\nw pojedynku z jego mistrzostwem miecza.\nNajlepiej będzie, jeśli zostawię to w spokoju..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "(I'm curious about this \"Kojiro\" guy...\n What should I do?)",
+      "pl": "(Ciekawe, kim jest ten „Kojiro”...\nCo powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Fine then, I guess I'll see what's going on.",
+      "pl": "Dobrze, chyba sprawdzę, co się dzieje."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "You should choose your words carefully so you don't rile him up\nany further. Who knows what he'll do if he gets really mad...",
+      "pl": "Uważaj na słowa, żeby go nie rozgniewać.\nNikt nie wie, co zrobi, jeśli naprawdę się wścieknie..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "(I don't want any trouble.\n I'll just pretend I didn't see this.)",
+      "pl": "(Nie chcę pakować się w kłopoty.\nUdaję, że nic nie widziałem.)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "(I'm curious about Kojiro...\n What should I do?)",
+      "pl": "(Ciekawe, kim jest Kojiro...\nCo powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "(I'm curious about this \"Kojiro\" guy...\n What should I do?)",
+      "pl": "(Ciekawe, kim jest ten „Kojiro”...\nCo powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Fine then, I guess I'll see what's going on.",
+      "pl": "Dobrze, chyba sprawdzę, co się dzieje."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "You should choose your words carefully so you don't rile him up\nany further. Who knows what he'll do if he gets really mad...",
+      "pl": "Uważaj na słowa, żeby go nie rozgniewać.\nNikt nie wie, co zrobi, jeśli naprawdę się wścieknie..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "(I don't want any trouble.\n I'll keep pretending I didn't see this.)",
+      "pl": "(Nie chcę pakować się w kłopoty.\nBędę udawać, że nic nie widziałem.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll go in and stop him.",
+      "pl": "Pójdę tam i go powstrzymam."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pretend I didn't see this.",
+      "pl": "Udaję, że nic nie widziałem."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll go in and stop him.",
+      "pl": "Pójdę tam i go powstrzymam."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pretend I didn't see this.",
+      "pl": "Udaję, że nic nie widziałem."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'll go in and stop him.",
+      "pl": "Wejdę tam i go powstrzymam."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pretend I didn't see this.",
+      "pl": "Udaję, że niczego nie widziałem."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "I'll go in and stop him.",
+      "pl": "Wejdę tam i go powstrzymam."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pretend I didn't see this.",
+      "pl": "Udaję, że niczego nie widziałem."
+    }
+  ]
+}

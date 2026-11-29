@@ -1,0 +1,25 @@
+{
+  "file": "uid017c04b5.msg",
+  "speakers_hint": [
+    "Majima",
+    "Musashi"
+  ],
+  "line_count": 2,
+  "word_count": 9,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "What are ya doin'!?\nC'mon, we gotta go!",
+      "pl": "Co ty tu robisz!?\nNo chodź, musimy lecieć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "R-Right.",
+      "pl": "T-Tak jest."
+    }
+  ]
+}

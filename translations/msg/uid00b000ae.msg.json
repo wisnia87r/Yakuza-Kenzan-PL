@@ -1,0 +1,80 @@
+{
+  "file": "uid00b000ae.msg",
+  "speakers_hint": [
+    "Hanamaru"
+  ],
+  "line_count": 10,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-han.\nAre you ready?",
+      "pl": "Kiryu-han.\nGotowy jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "So, Kiryu-han?\nI'm pretty good, aren't I?",
+      "pl": "Więc, Kiryu-han?\nNieźle mi wychodzi, co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "How disappointin'...\nYou'll have to let me win next time.",
+      "pl": "Jakże rozczarowujące...\nNastępnym razem cię zwyciężę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Kiryu-san, how many rounds shall we play?",
+      "pl": "Kiryu-san, w ile rund mamy się zmierzyć?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Check The Rules",
+      "pl": "Sprawdź zasady"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "15 Rounds",
+      "pl": "15 rund"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "23 Rounds",
+      "pl": "23 rundy"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "47 Rounds",
+      "pl": "47 rund"
+    }
+  ]
+}

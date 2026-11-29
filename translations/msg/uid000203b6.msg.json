@@ -1,0 +1,354 @@
+{
+  "file": "uid000203b6.msg",
+  "speakers_hint": [
+    "Chef in Training",
+    "Kiryu"
+  ],
+  "line_count": 49,
+  "word_count": 497,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "If you'd like some sansho, I can sell it to you for <Color:255,255,200,255>34文<Color:Default>.",
+      "pl": "Jeśli chcesz trochę sansho, mogę ci je sprzedać za <Color:255,255,200,255>34\nmon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Sorry, I'm not buying any sansho.",
+      "pl": "Przepraszam, nie kupuję sansho."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I see, that's a shame.\nPlease come back again if you ever change your mind.",
+      "pl": "Rozumiem, szkoda. Odwiedź mnie ponownie, jeśli zmienisz\nzdanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "It seems I don't have enough money right now.",
+      "pl": "Wygląda na to, że na razie nie mam wystarczająco\npieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Please come back when you've got the money for it.",
+      "pl": "Wróć, kiedy będziesz miał na to fundusze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'll buy the sansho.",
+      "pl": "Kupuję sansho."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You bought <Color:255,255,200,255>Sansho<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Sansho (pieprz japoński)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Feel free to come back whenever you need more sansho.",
+      "pl": "Zapraszam ponownie, kiedy tylko będziesz potrzebował\nwięcej sansho."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I came all the way from the countryside to train at this ryotei.\nI'm hopin' to become a full-fledged chef, but... there's just so\nmuch to learn, it's tougher than I thought.",
+      "pl": "Przybyłem aż z prowincji, by szkolić się w tym ryotei. Mam\nnadzieję zostać pełnoprawnym kucharzem, ale… jest tak wiele\nrzeczy do nauczenia, że to trudniejsze, niż myślałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "The head chef told me to prepare some \"<Color:255,200,200,255>Narihajikami<Color:Default>,\" but...\nI don't even know what that means...",
+      "pl": "Szef kuchni kazał mi przygotować „<Color:255,200,200,255>Narihajikami<Color:Default>”, ale…\nnie mam pojęcia, co to znaczy…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Do you happen to know what \"<Color:255,200,200,255>Narihajikami<Color:Default>\" is?",
+      "pl": "Czy przypadkiem wiesz, czym jest „<Color:255,200,200,255>Narihajikami<Color:Default>”?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Narihaji \"kami\"... maybe it's something to do with paper or a god?",
+      "pl": "Narihaji „kami”… może to ma coś wspólnego z papierem albo\nbogiem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "...The head chef never taught me anythin' about paper or gods,\nso I don't think that's it.",
+      "pl": "...Szef kuchni nigdy nie nauczył mnie nic o papierze ani\nbogach,\nwięc wątpię, że o to chodzi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Maybe it's some kind of tool used in the kitchen?",
+      "pl": "Może to jakieś narzędzie kuchenne?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "You mean like a cutting board or a knife?\nI don't recall any of those ever bein' called \"<Color:255,200,200,255>Narihajikami<Color:Default>.\"",
+      "pl": "Czyli coś w rodzaju deski do krojenia albo noża?\nNie przypominam sobie, żeby któreś z nich nazywało się\n„<Color:255,200,200,255>Narihajikami<Color:Default>”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Well, it's a ryotei... so maybe it's some kind of ingredient?",
+      "pl": "No cóż, to ryotei… więc może to jakiś składnik?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "...Yes, yes, I'm startin' to remember now.\nBut... I still can't recall what ingredient \"<Color:255,200,200,255>Narihajikami<Color:Default>\" was.",
+      "pl": "...Tak, tak, zaczynam to pamiętać.\nAle… nadal nie mogę przypomnieć sobie, jaki to składnik\n„<Color:255,200,200,255>Narihajikami<Color:Default>”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Do you know what kind of ingredient \"<Color:255,200,200,255>Narihajikami<Color:Default>\" is?\nIf you do, please tell me.",
+      "pl": "Czy wiesz, jaki to składnik „<Color:255,200,200,255>Narihajikami<Color:Default>”?\nJeśli tak, powiedz mi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Maybe it's some kind of seafood?",
+      "pl": "Może to jakiś owoc morza?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "...I don't think any fish or shellfish are called \"<Color:255,200,200,255>Narihajikami<Color:Default>.\"",
+      "pl": "...Wątpię, żeby jakąś rybę albo skorupiaka nazywano\n„<Color:255,200,200,255>Narihajikami<Color:Default>”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Maybe it's something from an animal?",
+      "pl": "Może to coś pochodzenia zwierzęcego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "...Do you mean something like meat or eggs?\nI don't remember any of those bein' called \"<Color:255,200,200,255>Narihajikami<Color:Default>\" either.",
+      "pl": "...Czy masz na myśli mięso albo jajka?\nNie przypominam sobie, żeby któreś z nich nazywało się\n„<Color:255,200,200,255>Narihajikami<Color:Default>”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Maybe it's something plant-based?",
+      "pl": "Może to coś pochodzenia roślinnego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "...Yes, yes. That jogs my memory a bit more. I'm pretty sure it's\na plant-based ingredient, and besides \"<Color:255,200,200,255>Narihajikami<Color:Default>,\"\nthere's also somethin' called \"<Color:255,200,200,255>Kureno Hajikami<Color:Default>\"...",
+      "pl": "...Tak, tak. To już trochę sobie przypominam. Jestem pewien,\nże to składnik roślinny, a poza „<Color:255,200,200,255>Narihajikami<Color:Default>”, istnieje\njeszcze coś, co nazywa się „<Color:255,200,200,255>Kureno Hajikami<Color:Default>”..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "I remember havin' to learn both at once, but I still can't recall\nwhat foods they refer to.",
+      "pl": "Musiałem nauczyć się obu naraz, ale nadal nie mogę sobie\nprzypomnieć,\ndo jakich potraw się odnoszą."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "If you know what \"<Color:255,200,200,255>Narihajikami<Color:Default>\" and \"<Color:255,200,200,255>Kureno Hajikami<Color:Default>\" are,\nplease tell me!",
+      "pl": "Jeśli wiesz, czym są „<Color:255,200,200,255>Narihajikami<Color:Default>” i „<Color:255,200,200,255>Kureno Hajikami<Color:Default>”,\npowiedz mi proszę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Narihajikami is ginger, and Kureno Hajikami is sansho.",
+      "pl": "Narihajikami to imbir, a Kureno Hajikami to pieprz\njapoński."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Narihajikami is ginger, and Kureno Hajikami is wasabi.",
+      "pl": "Narihajikami to imbir, a Kureno Hajikami to wasabi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Narihajikami is sansho, and Kureno Hajikami is wasabi.",
+      "pl": "Narihajikami to pieprz japoński, a Kureno Hajikami to\nwasabi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Narihajikami is wasabi, and Kureno Hajikami is ginger.",
+      "pl": "Narihajikami to wasabi, a Kureno Hajikami to imbir."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "...I can't remember clearly, but that doesn't sound right.",
+      "pl": "...Nie pamiętam tego dokładnie, ale to nie brzmi dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Narihajikami is sansho, and Kureno Hajikami is ginger.",
+      "pl": "Narihajikami to pieprz japoński, a Kureno Hajikami to\nimbir."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "...Yes, yes. Now I remember everythin'.\nNarihajikami is sansho, and Kureno Hajikami is ginger.",
+      "pl": "...Tak, tak. Teraz wszystko sobie przypominam.\nNarihajikami to pieprz japoński, a Kureno Hajikami to\nimbir."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Thanks to you, I finally know what the head chef asked for.\nAs a thank-you, I'll give you the Narihajikami or sansho, for free.",
+      "pl": "Dzięki tobie wreszcie wiem, o co pytał szef kuchni.\nJako podziękowanie dam ci Narihajikami albo pieprz\njapoński, za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "You got <Color:255,255,200,255>Sansho<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pieprz Japoński<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "If you ever need some more sansho, feel free to come back.\nBut next time, I'm afraid I'll have to charge you for it.",
+      "pl": "Jeśli kiedykolwiek będziesz potrzebował więcej pieprzu\njapońskiego, śmiało wracaj. Ale następnym razem boję się, że\nbędę musiał cię za niego obciążyć."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Something About Paper or Gods",
+      "pl": "Coś o papierze lub bogach"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Something About Tools",
+      "pl": "Coś o narzędziach"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Something About Ingredients",
+      "pl": "O składnikach"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Seafood",
+      "pl": "Owoce morza"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Animal-Based",
+      "pl": "Pochodzenia zwierzęcego"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Plant-Based",
+      "pl": "Pochodzenia roślinnego"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Narihajikami is ginger, and Kureno Hajikami is sansho.",
+      "pl": "Narihajikami to imbir, a Kureno Hajikami to pieprz\njapoński."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Narihajikami is ginger, and Kureno Hajikami is wasabi.",
+      "pl": "Narihajikami to imbir, a Kureno Hajikami to wasabi."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Narihajikami is sansho, and Kureno Hajikami is ginger.",
+      "pl": "Narihajikami to pieprz japoński, a Kureno Hajikami to\nimbir."
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Narihajikami is sansho, and Kureno Hajikami is wasabi.",
+      "pl": "Narihajikami to pieprz japoński, a Kureno Hajikami to\nwasabi."
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "Narihajikami is wasabi, and Kureno Hajikami is ginger.",
+      "pl": "Narihajikami to wasabi, a Kureno Hajikami to imbir."
+    }
+  ]
+}

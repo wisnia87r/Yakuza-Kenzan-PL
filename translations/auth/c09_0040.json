@@ -1,0 +1,73 @@
+{
+  "cutscene": "c09_0040",
+  "par_file": "USRDIR/bin/auth/c09_0040/c09_0040.par",
+  "cmn_par": "C09_0040_cmn.par",
+  "line_count": 8,
+  "word_count": 36,
+  "entries": [
+    {
+      "track_offset": 14048,
+      "index": 0,
+      "start_frame": 82,
+      "end_frame": 129,
+      "en": "...Mister.",
+      "pl": "...Panie."
+    },
+    {
+      "track_offset": 14048,
+      "index": 1,
+      "start_frame": 176,
+      "end_frame": 221,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 14048,
+      "index": 2,
+      "start_frame": 258,
+      "end_frame": 369,
+      "en": "I'd like you to come to the shop tonight...",
+      "pl": "Chciałbym, żebyś dziś wieczorem przyszedł do sklepu..."
+    },
+    {
+      "track_offset": 14048,
+      "index": 3,
+      "start_frame": 377,
+      "end_frame": 404,
+      "en": "...Is that okay?",
+      "pl": "...Czy to w porządku?"
+    },
+    {
+      "track_offset": 14048,
+      "index": 4,
+      "start_frame": 439,
+      "end_frame": 520,
+      "en": "Yeah... I'll be there.",
+      "pl": "Tak... Będę."
+    },
+    {
+      "track_offset": 14048,
+      "index": 5,
+      "start_frame": 546,
+      "end_frame": 665,
+      "en": "There's something I want to talk to you about...\nSo please come, okay?",
+      "pl": "Jest coś, o czym chciałbym z tobą porozmawiać...\nProszę, przyjdź, dobrze?"
+    },
+    {
+      "track_offset": 14048,
+      "index": 6,
+      "start_frame": 700,
+      "end_frame": 754,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "track_offset": 14048,
+      "index": 7,
+      "start_frame": 851,
+      "end_frame": 911,
+      "en": "See you later.",
+      "pl": "Do zobaczenia."
+    }
+  ]
+}

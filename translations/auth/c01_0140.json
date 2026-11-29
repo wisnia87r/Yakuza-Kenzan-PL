@@ -1,0 +1,129 @@
+{
+  "cutscene": "c01_0140",
+  "par_file": "USRDIR/bin/auth/c01_0140/c01_0140.par",
+  "cmn_par": "C01_0140_cmn.par",
+  "line_count": 15,
+  "word_count": 65,
+  "entries": [
+    {
+      "track_offset": 4912,
+      "index": 0,
+      "start_frame": 133,
+      "end_frame": 212,
+      "en": "Sounds like things are heatin' up out front.",
+      "pl": "Wygląda na to, że przed nami robi się gorąco."
+    },
+    {
+      "track_offset": 4912,
+      "index": 1,
+      "start_frame": 233,
+      "end_frame": 293,
+      "en": "We should get going.",
+      "pl": "Powinniśmy się ruszać."
+    },
+    {
+      "track_offset": 4912,
+      "index": 2,
+      "start_frame": 296,
+      "end_frame": 339,
+      "en": "Right.",
+      "pl": "Masz rację."
+    },
+    {
+      "track_offset": 4912,
+      "index": 3,
+      "start_frame": 342,
+      "end_frame": 487,
+      "en": "Maybe if we get this over with quickly,\nold Marume'll treat us to some good sake.",
+      "pl": "Może jeśli szybko to załatwimy,\nstary Marume poczęstuje nas dobrym sake."
+    },
+    {
+      "track_offset": 4912,
+      "index": 4,
+      "start_frame": 506,
+      "end_frame": 556,
+      "en": "Maybe so...",
+      "pl": "Może..."
+    },
+    {
+      "track_offset": 4912,
+      "index": 5,
+      "start_frame": 560,
+      "end_frame": 626,
+      "en": "Let's move!",
+      "pl": "Ruszajmy!"
+    },
+    {
+      "track_offset": 4912,
+      "index": 6,
+      "start_frame": 702,
+      "end_frame": 765,
+      "en": "Who's there!?",
+      "pl": "Kto tam?!"
+    },
+    {
+      "track_offset": 4912,
+      "index": 7,
+      "start_frame": 1055,
+      "end_frame": 1115,
+      "en": "On your right!",
+      "pl": "Po twojej prawej!"
+    },
+    {
+      "track_offset": 4912,
+      "index": 8,
+      "start_frame": 1377,
+      "end_frame": 1437,
+      "en": "Are ya okay!?",
+      "pl": "Wszystko w porządku?"
+    },
+    {
+      "track_offset": 4912,
+      "index": 9,
+      "start_frame": 1651,
+      "end_frame": 1715,
+      "en": "H-Hey, what's wrong?",
+      "pl": "H-Hej, co się stało?"
+    },
+    {
+      "track_offset": 4912,
+      "index": 10,
+      "start_frame": 1722,
+      "end_frame": 1788,
+      "en": "Did he get ya!?",
+      "pl": "Zrobił ci coś?"
+    },
+    {
+      "track_offset": 4912,
+      "index": 11,
+      "start_frame": 1806,
+      "end_frame": 1898,
+      "en": "N-No... I'm fine.",
+      "pl": "N-Nie... Jestem w porządku."
+    },
+    {
+      "track_offset": 4912,
+      "index": 12,
+      "start_frame": 1920,
+      "end_frame": 1980,
+      "en": "Good. Let's get moving.",
+      "pl": "Dobrze. Ruszajmy."
+    },
+    {
+      "track_offset": 4912,
+      "index": 13,
+      "start_frame": 2294,
+      "end_frame": 2379,
+      "en": "What are ya waitin' for?\nWe have to hurry!",
+      "pl": "Na co czekasz?\nMusimy się śpieszyć!"
+    },
+    {
+      "track_offset": 4912,
+      "index": 14,
+      "start_frame": 2384,
+      "end_frame": 2444,
+      "en": "...R-Right.",
+      "pl": "...T-Tak."
+    }
+  ]
+}

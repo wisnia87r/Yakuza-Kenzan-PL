@@ -1,0 +1,102 @@
+{
+  "file": "uid01b00104.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Suisen"
+  ],
+  "line_count": 13,
+  "word_count": 82,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Isn't that... the yujo who asked me to check on her family...?\n Sounds like something's wrong. Should I head inside?)",
+      "pl": "(Czy to nie... yujo, która prosiła mnie o sprawdzenie, co\nsłychać z jej rodziną...? Wygląda na to, że coś się stało.\nMoże powinienem wejść do środka?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(This looks serious. I might need to intervene.)",
+      "pl": "(Wygląda na poważne. Być może będę musiał się wtrącić.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey, what's going on?",
+      "pl": "Hej, co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(Maybe I shouldn't stick my nose into other people's business...)",
+      "pl": "(Może nie powinienem mieszać się w cudze sprawy...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What the hell!",
+      "pl": "Kurczę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(This looks serious. I might need to intervene.)",
+      "pl": "(Wygląda na poważne. Być może będę musiał się wtrącić.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(All right, I'll go take a look.)",
+      "pl": "(Dobrze, pójdę zobaczyć, co się dzieje.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hey, what's going on?",
+      "pl": "Hej, co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "(Maybe I shouldn't stick my nose into other people's business...)",
+      "pl": "(Może nie powinienem mieszać się w cudze sprawy...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Head Inside",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Stay Out",
+      "pl": "Zostań"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Head Inside",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Stay Out",
+      "pl": "Zostań"
+    }
+  ]
+}

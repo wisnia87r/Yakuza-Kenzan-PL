@@ -1,0 +1,502 @@
+{
+  "file": "uid00b00173.msg",
+  "speakers_hint": [
+    "Momochika",
+    "Kiryu",
+    "Hinagiku"
+  ],
+  "line_count": 70,
+  "word_count": 481,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, shall we head inside?",
+      "pl": "No dobrze, to może wejdziemy do środka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nNow that I think of it, I'm a bit short on money...",
+      "pl": "Zaczekaj chwilę...\nTeraz, kiedy się nad tym zastanawiam, trochę brakuje mi\npieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh?\nKiryu-han, ya don't have any money?",
+      "pl": "Co? \nKiryu, nie masz pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I can't believe it.\nWhy'd ya even take me here at all?",
+      "pl": "Nie mogę w to uwierzyć.\nPo co w ogóle mnie tu przyprowadziłeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Well then, I'm goin' home.\nSee ya.",
+      "pl": "No to wracam do domu.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "(Guess you really can't do anything without money...)",
+      "pl": "(Wygląda na to, że bez pieniędzy ani rusz...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'm so full ⑮\nThat was so tasty ⑮",
+      "pl": "Jestem najedzony do syta ⑮\nTo było takie pyszne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Glad to hear it.",
+      "pl": "Cieszę się, że ci smakowało."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, to może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Thank ya, Kiryu-han.",
+      "pl": "Dziękuję, panie Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "It was all right, I suppose.",
+      "pl": "Było w porządku, przypuszczam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, to może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "We should've gone somewhere else.",
+      "pl": "Powinniśmy byli pójść gdzie indziej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "I'm startin' to feel a bit queasy...",
+      "pl": "Zaczynam się trochę źle czuć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "T-That so...?\nSorry about that...",
+      "pl": "O-Och tak...?\nPrzepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "I'm a little disappointed.\nNext time, make sure to pick a better place, 'kay?",
+      "pl": "Jestem trochę rozczarowana.\nNastępnym razem wybierz lepsze miejsce, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Well then, I'm goin' home.",
+      "pl": "No to wracam do domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "(I messed up making her eat something she hates...)",
+      "pl": "Spaprałem, dając jej coś, czego nienawidzi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Misteeer ⑮",
+      "pl": "Panie ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "What's up?\nDid ya come all this way just to see Hina?",
+      "pl": "Co się stało?\nPrzyszedłeś aż tutaj, żeby zobaczyć Hinę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Ah, no...",
+      "pl": "Ach, nie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Now, now.\nYou shouldn't be gettin' in the way of adults.",
+      "pl": "No już, no.\nNie wtrącaj się do spraw dorosłych."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "All dressed up like a yujo...\nWho even are you? Some kamuro?",
+      "pl": "Ubrany jak yujo...\nKim jesteś? Jakiś kamuro?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Hey, old lady.\nI ain't no kamuro.",
+      "pl": "Hej, staruszko.\nNie jestem żadnym kamuro."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "More importantly, mister ⑮\nLet's go for a walk!",
+      "pl": "A co ważniejsze, panie ⑮\nChodźmy na spacer!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Who're you callin' old lady!?\nYou ain't been taught much manners, have ya?",
+      "pl": "Kim ty mnie nazywasz staruszką!?\nNiewiele cię uczyli dobrych manier, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Ugh... you're so annoyin'...\nHey mister, who is this hag anyway?",
+      "pl": "Ugh... jesteś taki denerwujący...\nHej panie, kim właściwie jest ta starucha?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "(This is bad...)",
+      "pl": "(Źle wygląda...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Kids should go back home.",
+      "pl": "Dzieci powinny wracać do domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Mister! That's so meeeeean!",
+      "pl": "Panie! To takie okrutne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Look at the time.\nYou better head on home, kamuro, or you'll be in big trouble.",
+      "pl": "Spójrz, która godzina.\nLepiej wracaj do domu, kamuro, bo wpadniesz w tarapaty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Liar, liar, mister!\nYou said you'd only meet with me!",
+      "pl": "Kłamco! Mówiłeś, że spotkasz się tylko ze mną!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Ugh!\nSee if I care!",
+      "pl": "Ugh!\nNiech cię to nie obchodzi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "...For crying out loud, what place has such a kamuro?\nI'll go and find out for ya later.",
+      "pl": "...Do diabła, co to za miejsce, gdzie grasują takie\nosobniki jak ty?\nSprawdzę to później."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "I'm in the middle of something.",
+      "pl": "Jestem akurat czymś zajęty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "In the middle of somethin'...\nWhat exactly are ya in the middle of!?",
+      "pl": "Czymś zajęty... \nNo i czymże takim jesteś zajęty?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Look, he's in the middle of adult business.\nKid's ain't supposed to butt in.",
+      "pl": "Posłuchaj, zajmuje się sprawami dorosłych.\nDzieci nie powinny się w to mieszać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "I ain't no kid!",
+      "pl": "Ja nie jestem dzieckiem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "All right, all right. Get him to play with ya another time then.",
+      "pl": "Dobrze, dobrze. Niech się z tobą pobawi innym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "Mister!\nUgh! I'm goin' home!",
+      "pl": "Panie!\nUgh! Idę do domu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "How childish!\nStormin' off all mad like that...",
+      "pl": "Jakież to dziecinne!\nTak się obrażać i stamtąd uciekać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Who does that sassy brat think she is?\nKiryu-han, you can't go spoilin' the kamuro.",
+      "pl": "Kim jest ta zarozumiała dziewczyna?\nKiryu, nie możesz psuć reputacji w Kioto."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "She's just a passerby.",
+      "pl": "To tylko przechodzień."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "H-Hey now.\nKiryu-han, what kinda joke is that?",
+      "pl": "H-Ejże!\nKiryu, co to za żart?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "Ah! Could it be, old lady...\nYou ain't pullin' somethin' here, are ya!?",
+      "pl": "Ach! Czy to możliwe, staruszko...\nNie knujesz czegoś za moimi plecami?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "You better watch your attitude...",
+      "pl": "Uważaj na swój język..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "Kiryu-han!\nWhere is this kamuro from?",
+      "pl": "Kiryu!\nSkąd pochodzi to kamuro?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "You're okay with her messin' things up for us?",
+      "pl": "Zgadzasz się, żeby nam to wszystko psuła?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "N-No...\n...Sorry.",
+      "pl": "N-Nie...\n...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "I've had it!\nEven I have limits!",
+      "pl": "Dosyć tego!\nNawet ja mam granice!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "This hag's all mad!\nSo scary...",
+      "pl": "Ta stara wariatka!\nTak strasznie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "You little!\nGet back here!",
+      "pl": "Ty mały!\nWracaj tu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "I'm not feelin' so well, so I'll be takin' my leave for today.",
+      "pl": "Źle się czuję, więc wybaczę sobie dziś dalszą zabawę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "Well then, see ya.",
+      "pl": "No to do zobaczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Kids should go back home.",
+      "pl": "Dzieci powinny wracać do domu."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm in the middle of something.",
+      "pl": "Jestem czymś zajęty."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "She's just a passerby.",
+      "pl": "To tylko przechodzień."
+    }
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "file": "uid01020514.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Sakuya",
+    "0102051d",
+    "Mochizukiya Head Clerk",
+    "Young Master of Amajiya",
+    "Letter",
+    "00020511",
+    "01020522",
+    "Suspicious Man",
+    "0102051f",
+    "0102051a"
+  ],
+  "line_count": 95,
+  "word_count": 829,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Are you okay!?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah... Many thanks, Tatsuya-han.",
+      "pl": "Tak... Dziękuję, Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "W-What was that noise just now!?",
+      "pl": "C-Co to było za dudnienie?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Ah... The one behind those letters came at us.\nI just finished beating him down. Pretty sure\nthis guy's the one behind everything.",
+      "pl": "Ach... Ten, który rozsyłał te listy, zaatakował nas.\nWłaśnie go spakowałem. Jestem pewien,\nże to on stoi za wszystkim."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...!? Tatsuya-han?",
+      "pl": "...!? Tatsuya-han?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Damn! Just as expected of you! Seriously, thank ya!\nHere's the payment we agreed on.",
+      "pl": "No, jak na ciebie przystało! Naprawdę dziękuję!\nOto zapłata, o której się umówiliśmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "All right, I'll go drag this idiot down to the banya!",
+      "pl": "Dobrze, zabiorę tego palanta do banyi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I can't believe someone actually came to kidnap you...",
+      "pl": "Nie mogę uwierzyć, że ktoś rzeczywiście próbował cię\nporwać..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I was shocked too. Scared the hell outta me...",
+      "pl": "Ja też byłem zaskoczony. Popadłem w panikę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...But I guess I had it comin'.\nAfter all the lies I've been tellin'...\n...This whole mess is my own damn fault.",
+      "pl": "...Ale chyba sam na to zasłużyłem.\nW końcu tyle naginałem prawdę...\n...Całe to zamieszanie to moja wina."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "...Hey, Tatsuya-han. Why didn't ya tell him the truth earlier?\nThat I was the real culprit...",
+      "pl": "...Hej, Tatsuya-han. Dlaczego nie powiedziałeś mu prawdy\nwcześniej?\nŻe to ja byłem sprawcą..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Hm? I didn't see the need to.",
+      "pl": "Hm? Nie widziałem potrzeby."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Huh? What d'ya mean?",
+      "pl": "Co? Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "I didn't think you had to confess everything.",
+      "pl": "Nie sądziłem, że musisz się do wszystkiego przyznawać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "W-What're ya sayin'!? That's way too easy...",
+      "pl": "C-Co ty pieprzysz!? To zbyt łatwe..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You realized your mistake.\nAnd you meant that apology.\nThat's good enough for me.",
+      "pl": "Zrozumiałeś swój błąd.\nI ta przeprosina była szczera.\nTo mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "And besides, it turns out you really were in danger.\nThere's no need to complicate things any further now, right?",
+      "pl": "A poza tym okazało się, że naprawdę byłeś\nw niebezpieczeństwie.\nNie ma potrzeby teraz tego komplikować, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "...Tatsuya-han.",
+      "pl": "...Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Heeey! Sakuya! Where are ya!?\nAre ya safe!? Sakuyaaa!!",
+      "pl": "Hej! Sakuya! Gdzie jesteś!?\nCzy jesteś cały!? Sakuyaa!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "...That voice? Is it the Young Master of Amajiya!?",
+      "pl": "...Ten głos? Czy to Młody Pan z Amajiya?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Good for you.\nNow everything's wrapped up nice and happily.",
+      "pl": "Dobrze, że to już za nami.\nTeraz wszystko ładnie się ułożyło."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Thank ya... Thank ya, Tatsuya-han...\nYer really the best kakemawari there is...",
+      "pl": "Dziękuję... Dziękuję, Tatsuya-han...\nJesteś naprawdę najlepszym kakemawari, jakiego znam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Tatsuya-han. This here's Sakuya, our star yujo.",
+      "pl": "Tatsuya-han. To Sakuya, nasza gwiazda yujo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "P-Pleased to meet ya... Tatsuya-han.",
+      "pl": "M-Miło mi pana poznać... Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So, about this kidnapping threat...",
+      "pl": "Więc, co z tą groźbą porwania...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Well...\nThis letter for Sakuya showed up this mornin'...",
+      "pl": "No cóż...\nTen list do Sakuya dotarł dziś rano..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Today, I shall claim Sakuya for myself.\nPrepare yourself...",
+      "pl": "Dziś odbiorę Sakuya dla siebie.\nPrzygotuj się..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Somethin' wrong, Tatsuya-han?",
+      "pl": "Coś nie tak, Tatsuya-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...Nah. It's nothing.\nYou sure this isn't just some sick joke?",
+      "pl": "...Nie, nic takiego.\nCzy jesteś pewien, że to nie jakiś chory żart?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Well...\nThis ain't the first time.",
+      "pl": "No cóż...\nTo nie pierwszy raz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "We keep gettin' these creepy letters, and recently someone\ntore Sakuya's kimono when nobody was around...",
+      "pl": "Dostajemy te makabryczne listy, a ostatnio ktoś\npodarł kimono Sakuya, gdy nikogo nie było w pobliżu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Point is, she's our top girl. We can't afford to wait till somethin'\nactually happens to her.",
+      "pl": "Chodzi o to, że to nasza najlepsza dziewczyna. Nie możemy\nczekać, póki coś jej się nie stanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "She's popular, right?\nCouldn't this just be some jealous yujo's doing?",
+      "pl": "Jest popularna, prawda?\nCzy to nie może być sprawka zazdrosnej yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "We thought about that too...\nBut it doesn't seem to be the case.",
+      "pl": "Tak o tym myśleliśmy...\nAle wydaje się, że to nie to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "I see...\nSo what do you want me to do?",
+      "pl": "Rozumiem...\nCo więc chcesz, żebym zrobił?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "We'll keep Sakuya in her room all day.\nAnd we need ya to stay close to her.",
+      "pl": "Zamkniemy Sakuyę w pokoju przez cały dzień.\nI chcemy, żebyś trzymał się blisko niej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "So you want a bodyguard?",
+      "pl": "Czyli chcesz ochroniarza?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Damn right!\nDon't even let a stray cat near Sakuya!",
+      "pl": "No pewnie!\nNie pozwól nawet kotu zbliżyć się do Sakuyi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...P-Please, I'll be fine. It's probably just another prank.\nWe don't need to trouble Tatsuya-han with this...",
+      "pl": "...P-Proszę, dam sobie radę. Pewnie to tylko kolejny\npsikus.\nNie chcemy wciągać Tatsuya-hana w to..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Oh, Sakuya!\nDon't you worry 'bout a thing!\nJust let me handle this!",
+      "pl": "Och, Sakuyo!\nNie martw się o nic!\nPozwól, że zajmę się tym!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "All right then, Tatsuya-han! Take good care of her!",
+      "pl": "Dobrze, Tatsuya-han! Dobrze o nią zaopiekuj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "U-Um, Tatsuya-han?",
+      "pl": "U-Um, Tatsuya-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "N-No... It's nothing...",
+      "pl": "N-Nie... Nic ważnego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Tatsuya-han, how are things?",
+      "pl": "Tatsuya-han, co słychać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Nothing's happened so far.",
+      "pl": "Na razie nic się nie wydarzyło."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "That's great! What a relief!",
+      "pl": "Wspaniale! To ulga."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Excuse me! Banto-han!\nHave... have any of my regulars come by?\n...Like the Young Master of Amajiya?",
+      "pl": "Przepraszam! Banto-han!\nCzy... czy któryś z moich stałych gości się pojawił?\n...Na przykład młody pan z Amajiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Huh...? No... I haven't seen him.",
+      "pl": "Hu...? Nie... Nie widziałem go."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "I... I see...",
+      "pl": "R-Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "He sure is taking his sweet time showing up.\nMaybe it really was just a prank after all.",
+      "pl": "Długo się zwleka. Może to jednak był tylko głupi żart."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "...You've been acting weird this whole time...\nAren't you glad no one dangerous actually came?",
+      "pl": "...Od samego początku się dziwnie zachowujesz...\nNie cieszy cię, że nie przyszedł nikt groźny?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "...W-Well, Tatsuya-han...",
+      "pl": "...T-Tak, Tatsuya-han..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Th-The truth is... about that letter...",
+      "pl": "P-Prawdę mówiąc, chodzi o ten list..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "...Are you saying you wrote it yourself?",
+      "pl": "Czyli przyznajesz, że to ty go napisałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "...!! H-How did you!?",
+      "pl": "...!! J-Jak ci się to udało?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Call it... a hunch.\nYour behavior's been off from the start.",
+      "pl": "Nazwijmy to... przeczuciem.\nOd samego początku coś mi nie pasowało w twoim\nzachowaniu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "And when I read that letter, my nose caught something.\nNot a man's fragrance, but a woman's perfume.\nThe same scent coming from you.",
+      "pl": "A kiedy przeczytałem ten list, wyczułem coś w powietrzu.\nNie zapach męski, lecz damskie perfumy.\nTen sam, który od ciebie się unosi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "...I see... So you knew...",
+      "pl": "...Rozumiem... Więc wiedziałeś..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Care to explain?",
+      "pl": "Możesz mi to wyjaśnić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "...I used to have a mabu.\nThe Young Master of Amajiya...",
+      "pl": "...Miałem kiedyś mabu.\nMłodego Mistrza Amajiya..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "But we had a silly fight...\n...And lately he's stopped coming to see me.",
+      "pl": "Ale pokłóciliśmy się o głupotę...\n...I ostatnio przestał mnie odwiedzać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "I thought that... if I were in danger... maybe he'd worry\nand come running back to me. That's what I told myself.",
+      "pl": "Pomyślałem, że... gdybym znalazł się\nw niebezpieczeństwie... może by się o mnie\nzmartwił i do mnie przybiegł. Tak sobie tłumaczyłem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "So you faked your own kidnapping threats?",
+      "pl": "Więc sfabrykowałeś groźby porwania?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "Yes... All of those letters...\nIt was all me...",
+      "pl": "Tak... Wszystkie te listy...\nTo wszystko ja..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "But in the end, he never actually came.\n...A part of me knew all along... that no amount of schemes...\n...would bring back his love for me.",
+      "pl": "Ale ostatecznie nigdy nie przyszedł.\n...W głębi duszy wiedziałem, że żadne podstępy...\n...nie przywrócą jego uczuć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "Even so... I thought I'd try one last time.\nSo I sent that letter addressed to myself...",
+      "pl": "Mimo to... chciałem spróbować jeszcze raz.\nWysłałem więc ten list adresowany do siebie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "...I see now...",
+      "pl": "...Rozumiem teraz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "I never meant for things to escalate this far.\nI'm so sorry, Tatsuya-han.",
+      "pl": "Nigdy nie chciałem, żeby sprawy tak się rozwinęły.\nPrzepraszam, Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "I'll call the head clerk now.\n...And I'll confess everything and apologize properly.",
+      "pl": "Pójdę wezwać głównego urzędnika.\n...Wyznam wszystko i przeproszę jak należy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "(...Sakuya's late. What's taking her so long...?)",
+      "pl": "(Spóźnia się Sakuya... Co ją tak opóźnia...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "Aaah! W-What are you doing!?",
+      "pl": "Aaa! C-Co robisz!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "(That's...!! Sakuya's voice!)",
+      "pl": "(To...!! Głos Saki!)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "Hehehe... I finally got ya, Sakuya!",
+      "pl": "Hehehe... Wreszcie cię dopadłem, Sakuya!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "W-Who the hell are you!?\nI don't even know you!",
+      "pl": "K-Kim jesteś do diabła!?\nNawet cię nie znam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "Don't be like that.\nI've been watchin' you every single day...",
+      "pl": "Nie mów tak.\nObserwowałem cię każdego dnia..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "But you... you're the star yujo.\nYou're way too good for me...",
+      "pl": "Ale ty... jesteś gwiazdą yujo.\nJesteś na mnie za dobra..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "I heard rumors you'd been kidnapped!\nEven though all I can do is watch from the shadows...\nLike hell I'd let someone else take you first!",
+      "pl": "Słyszałem pogłoski, że zostałaś porwana!\nChociaż mogę tylko patrzeć z cienia...\nNie pozwolę, żeby ktoś inny cię zabrał pierwszy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "If you're gonna be kidnapped anyway, I'll do it first!\nSakuya! Let's disappear together, just you and me!",
+      "pl": "Jeśli i tak masz być porwana, zrobię to ja pierwszy!\nSakuya! Zniknijmy razem, tylko ty i ja!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "No! Someone help!",
+      "pl": "Nie! Pomocy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "Hey! Get the hell away from her.",
+      "pl": "Hej! Odczep się od niej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "Huh!?",
+      "pl": "Hę?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "T-Tatsuya-han!",
+      "pl": "T-Tatsuya-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "I don't care who you are.\nMess with me, and I'll gut ya!",
+      "pl": "Nie obchodzi mnie, kim jesteś.\nZadzieraj ze mną, a rozszarpie cię na strzępy!"
+    }
+  ]
+}

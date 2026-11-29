@@ -1,0 +1,46 @@
+{
+  "file": "uid00cd0005.msg",
+  "speakers_hint": [
+    "Puzzled Man",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 64,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I hear Miyamoto Musashi challenged the Yoshioka, but why\ndid he have to do it in such a roundabout way?",
+      "pl": "Słyszałem, że Miyamoto Musashi rzucił wyzwanie Yoshioka,\nale dlaczego musiał to robić w tak zawiły sposób?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "He can call it a duel all he wants, but he's really just trying to\nbreak the dojo, isn't he?",
+      "pl": "Może i to nazywa pojedynkiem, ale tak naprawdę chce\nzniszczyć dojo, nie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Maybe he has his reasons for doing it that way?",
+      "pl": "...Może ma ku temu jakieś powody, robiąc to w ten\nsposób?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Personally, I don't care who wins, but that one detail's really\nbuggin' me......",
+      "pl": "Szczerze mówiąc, nie obchodzi mnie, kto wygra, ale ten\njeden szczegół naprawdę mnie irytuje..."
+    }
+  ]
+}

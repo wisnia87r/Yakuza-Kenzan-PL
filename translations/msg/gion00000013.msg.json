@@ -1,0 +1,38 @@
+{
+  "file": "gion00000013.msg",
+  "speakers_hint": [
+    "Jealous Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You seem real popular with the ladies...\nGuys like you just make my blood boil!",
+      "pl": "Wygląda na to, że masz powodzenie u kobiet...\nTypy takie jak ty naprawdę wyprowadzają mnie\nz równowagi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh, so you're good at fighting too...\nDamn it... Well, please take this.",
+      "pl": "Ugh, więc i ty potrafisz walczyć...\nCholera... No dobrze, proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ugh, so you're good at fighting too...",
+      "pl": "Ugh, więc i ty potrafisz walczyć..."
+    }
+  ]
+}

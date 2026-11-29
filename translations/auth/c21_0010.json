@@ -1,0 +1,129 @@
+{
+  "cutscene": "c21_0010",
+  "par_file": "USRDIR/bin/auth/c21_0010/c21_0010.par",
+  "cmn_par": "C21_0010_cmn.par",
+  "line_count": 15,
+  "word_count": 61,
+  "entries": [
+    {
+      "track_offset": 22016,
+      "index": 0,
+      "start_frame": 260,
+      "end_frame": 312,
+      "en": "Mizuki-chan.",
+      "pl": "Mizuki-chan."
+    },
+    {
+      "track_offset": 22016,
+      "index": 1,
+      "start_frame": 313,
+      "end_frame": 463,
+      "en": "I was going to buy your freedom and take you away from Gion...",
+      "pl": "Miałem zamiar wykupić ci wolność i zabrać z Gion..."
+    },
+    {
+      "track_offset": 22016,
+      "index": 2,
+      "start_frame": 478,
+      "end_frame": 545,
+      "en": "But now that it's come to this...",
+      "pl": "Lecz skoro tak się potoczyło..."
+    },
+    {
+      "track_offset": 22016,
+      "index": 3,
+      "start_frame": 546,
+      "end_frame": 683,
+      "en": "The only way for us to be together is in death!",
+      "pl": "Jedynym sposobem, byśmy byli razem, jest śmierć!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 4,
+      "start_frame": 717,
+      "end_frame": 882,
+      "en": "...I'm going to set you free.",
+      "pl": "...Uwolnię cię."
+    },
+    {
+      "track_offset": 22016,
+      "index": 5,
+      "start_frame": 910,
+      "end_frame": 989,
+      "en": "Hey! Stop this madness!",
+      "pl": "Hej! Dość tego szaleństwa!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 6,
+      "start_frame": 1015,
+      "end_frame": 1064,
+      "en": "W-What!?",
+      "pl": "C-Co?!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 7,
+      "start_frame": 1085,
+      "end_frame": 1179,
+      "en": "You're Kojiro...?",
+      "pl": "To ty jesteś Kojiro...?"
+    },
+    {
+      "track_offset": 22016,
+      "index": 8,
+      "start_frame": 1186,
+      "end_frame": 1235,
+      "en": "T-That's right.",
+      "pl": "T-Tak."
+    },
+    {
+      "track_offset": 22016,
+      "index": 9,
+      "start_frame": 1236,
+      "end_frame": 1336,
+      "en": "I'm Akimoto Kojiro!",
+      "pl": "Jestem Akimoto Kojiro!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 10,
+      "start_frame": 1338,
+      "end_frame": 1388,
+      "en": "Akimoto...?",
+      "pl": "Akimoto...?"
+    },
+    {
+      "track_offset": 22016,
+      "index": 11,
+      "start_frame": 1392,
+      "end_frame": 1453,
+      "en": "Akimoto-san!",
+      "pl": "Akimoto-san!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 12,
+      "start_frame": 1463,
+      "end_frame": 1509,
+      "en": "Snap out of it!",
+      "pl": "Oprzytomnij!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 13,
+      "start_frame": 1510,
+      "end_frame": 1557,
+      "en": "Be quiet!",
+      "pl": "Milcz!"
+    },
+    {
+      "track_offset": 22016,
+      "index": 14,
+      "start_frame": 1588,
+      "end_frame": 1661,
+      "en": "What's going on...!?",
+      "pl": "Co się dzieje...?!"
+    }
+  ]
+}

@@ -1,0 +1,1750 @@
+{
+  "file": "kakemawari.bin",
+  "count": 218,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 0,
+      "flg": 1,
+      "en": "Debt Collection",
+      "pl": "Ściąganie długów"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 2,
+      "flg": 1,
+      "en": "The Appraisal",
+      "pl": "Wycena"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 3,
+      "flg": 1,
+      "en": "Poor Client, Great Master",
+      "pl": "Nędzny klient, znakomity mistrz"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 4,
+      "flg": 1,
+      "en": "The Retiree's True Identity ",
+      "pl": "Prawdziwa tożsamość emeryta"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 5,
+      "flg": 1,
+      "en": "The Ghostwriter",
+      "pl": "Pisarz cieni"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 6,
+      "flg": 1,
+      "en": "Acting Head Clerk",
+      "pl": "Pełniący obowiązki kierownika"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 7,
+      "flg": 1,
+      "en": "The Wicked Zegen",
+      "pl": "Podły Zegen"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 8,
+      "flg": 1,
+      "en": "Oyo the Skanda",
+      "pl": "Oyo Skanda"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 9,
+      "flg": 1,
+      "en": "The Insurmountable Debtor",
+      "pl": "Nie do pokonania dłużnik"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 10,
+      "flg": 1,
+      "en": "Storage Locker Instructions",
+      "pl": "Instrukcje dotyczące skrytek"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 11,
+      "flg": 1,
+      "en": "Food Delivery",
+      "pl": "Dostawa posiłków"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 12,
+      "flg": 1,
+      "en": "Gift Delivery",
+      "pl": "Dostawa prezentów"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 13,
+      "flg": 1,
+      "en": "Yojimbo for Ebisuya",
+      "pl": "Yojimbo dla Ebisuya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 14,
+      "flg": 1,
+      "en": "Moving the Dog",
+      "pl": "Przeprowadzka psa"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 15,
+      "flg": 1,
+      "en": "The Immovable Man",
+      "pl": "Niezachwiany człowiek"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 16,
+      "flg": 1,
+      "en": "A Real Man Never Turns Back",
+      "pl": "Prawdziwy mężczyzna nigdy się nie wycofuje"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 17,
+      "flg": 1,
+      "en": "The Targeted Yujo",
+      "pl": "Wybrana Yujo"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 18,
+      "flg": 1,
+      "en": "The Dine-and-Dasher's True Intentions",
+      "pl": "Prawdziwe intencje uciekiniera"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 19,
+      "flg": 1,
+      "en": "Roshu in Peril",
+      "pl": "Roshu w niebezpieczeństwie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 20,
+      "flg": 1,
+      "en": "A Cry for Help",
+      "pl": "Wołanie o pomoc"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "The head clerk of Azamiya in Gion says he's owed some money...",
+      "pl": "Słyszę, że starszy urzędnik Azamiyi w Gion twierdzi, iż ktoś mu jest winien..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "Apparently Shokichi's house is in Nagayamachi, over in Rakugai.\nLet's get this collection over with.",
+      "pl": "Wygląda na to, że dom Shokichiego znajduje się w Nagayamachi, w dzielnicy Rakugai.\nCzas zabrać się za ściąganie tej pożyczki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 2,
+      "flg": 0,
+      "en": "Looks like I'll have to defeat these guys in order to collect this debt...",
+      "pl": "Wygląda na to, że będę musiał ich pokonać, żeby odzyskać dług..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "Shokichi's making a break for it! I should go to the back of his house.",
+      "pl": "Shokichi próbuje uciec! Powinienem obejść jego dom od tyłu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "He said that he'd pay back the debt.\nI should check with the Azamiya clerk in Gion.",
+      "pl": "Obiecał spłacić dług.\nPowinienem sprawdzić to u urzędnika Azamiyi w Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 5,
+      "flg": 0,
+      "en": "What a stubborn fellow... He really should just pay back his debt...",
+      "pl": "Ale uparty z niego człowiek... Naprawdę powinien po prostu spłacić dług..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "I collected the payment from Shokichi.\nTime to bring it back to the Azamiya clerk in Gion.",
+      "pl": "Odzyskałem płatność od Shokichiego.\nCzas zanieść ją urzędnikowi Azamiyi w Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "I collected the debt and received my payment.\nI wonder where Shokichi went...",
+      "pl": "Odzyskałem dług i otrzymałem zapłatę.\nZastanawiam się, gdzie podział się Shokichi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 8,
+      "flg": 0,
+      "en": "That Shokichi guy really pulled a fast one on me...\nI guess I have much to learn...",
+      "pl": "Ten Shokichi naprawdę mnie przechytrzył...\nWygląda na to, że mam się jeszcze wiele nauczyć..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 10,
+      "flg": 0,
+      "en": "The proprietress of Sake Nakanokura in Gion has a job for me.\nI should go there and speak with her.",
+      "pl": "Właścicielka sake Nakanokura w Gion ma dla mnie zlecenie.\nPowinienem się tam udać i z nią porozmawiać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 11,
+      "flg": 0,
+      "en": "I've been contracted by the proprietress of Sake Nakanokura.\nI'm to collect a debt from a house near the blacksmith in Rakugai.",
+      "pl": "Zostałem zatrudniony przez właścicielkę sake Nakanokura.\nMam ściągnąć dług z domu niedaleko kuźni w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 12,
+      "flg": 0,
+      "en": "I've been contracted by the proprietress of Sake Nakanokura.\nI'm to collect a debt from a house near the blacksmith in Rakugai.",
+      "pl": "Zostałem zatrudniony przez właścicielkę sake Nakanokura.\nMam ściągnąć dług z domu niedaleko kuźni w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 13,
+      "flg": 0,
+      "en": "I've been contracted by the proprietress of Sake Nakanokura.\nI'm to collect a debt from a house near the blacksmith in Rakugai.",
+      "pl": "Zostałem zatrudniony przez właścicielkę sake Nakanokura.\nMam ściągnąć dług z domu niedaleko kuźni w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 14,
+      "flg": 0,
+      "en": "I have to collect goods instead of money to pay this debt.\nTo do that, I'll need to figure out which goods will fetch the\nhighest price.",
+      "pl": "Zamiast pieniędzy mam odzyskać towary w celu spłaty długu.\nMuszę ustalić, które towary przyniosą najwyższą cenę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 15,
+      "flg": 0,
+      "en": "I retrieved some goods to pay off the debt.\nTime to sell these for money.",
+      "pl": "Zdobyłem towary, aby spłacić dług.\nCzas je sprzedać i uzyskać pieniądze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 16,
+      "flg": 0,
+      "en": "I retrieved some goods to pay off the debt.\nI'll need Koetsu's appraisal before I can sell them.",
+      "pl": "Zdobyłem towary, aby spłacić dług.\nPotrzebuję opinii Koetsu, zanim będę mógł je sprzedać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 17,
+      "flg": 0,
+      "en": "Koetsu appraised the goods I collected.\nI'll return the payment to the proprietress of Sake Nakanokura.",
+      "pl": "Koetsu wycenił zgromadzone przeze mnie przedmioty.\nOddam zapłatę właścicielce sake Nakanokura."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 18,
+      "flg": 0,
+      "en": "I returned the payment to the proprietress of Sake Nakanokura.\nThat completes this job.",
+      "pl": "Oddałem zapłatę właścicielce sake Nakanokura.\nTo kończy tę sprawę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 20,
+      "flg": 0,
+      "en": "Those debt collectors... they're wakashu from an ageya.\nWhat, did this old guy not pay his bill?",
+      "pl": "Ci windykatorzy... to wakashu z ageya.\nCo, stary nie zapłacił rachunku?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 21,
+      "flg": 0,
+      "en": "It's the old man's fault for not being able to pay.\nStill, those wakashu seemed pretty aggressive...",
+      "pl": "To wina staruszka, że nie mógł zapłacić.\nNiemniej jednak ci wakashu wydawali się całkiem agresywni..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 22,
+      "flg": 0,
+      "en": "The old man's bill is 5両.\nI don't need to step in, but I feel like I shouldn't just leave\nhim to his fate.",
+      "pl": "Rachunek staruszka wynosi 5両.\nNie muszę się mieszać, ale nie chcę go zostawić\nswojemu losowi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 23,
+      "flg": 0,
+      "en": "Ugh... I paid the 5両 debt and all I got back was a strange scroll.\nThere's no point in keeping it around, so I should sell it.",
+      "pl": "Ugh... Zapłaciłem dług w wysokości 5両 i w zamian dostałem\ndziwny zwój. Nie ma sensu go trzymać, więc powinienem go\nsprzedać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 24,
+      "flg": 0,
+      "en": "I can't believe that calligraphy was really worth 10両...\nTurns out that old man was actually quite the big shot...",
+      "pl": "Nie mogę uwierzyć, że ta kaligrafia naprawdę była warta 10両...\nOkazuje się, że ten stary był kimś ważnym..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 26,
+      "flg": 0,
+      "en": "Apparently there's a customer having a pretty wild time in Gion.\nI wonder what he's like.",
+      "pl": "Podobno w Gion szaleje jakiś klient.\nZastanawiam się, jaki on jest."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 27,
+      "flg": 0,
+      "en": "Apparently there's a customer having a pretty wild time in Gion.\nI wonder what he's like.",
+      "pl": "Podobno w Gion szaleje jakiś klient.\nZastanawiam się, jaki on jest."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 28,
+      "flg": 0,
+      "en": "I've been requested to collect that old guy's debt.\nHe's probably not in Gion anymore.\nI should look for him outside...",
+      "pl": "Poproszono mnie o ściągnięcie długu tego staruszka.\nPrawdopodobnie już nie ma go w Gion.\nPowinienem go poszukać gdzie indziej..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 29,
+      "flg": 0,
+      "en": "I expected it would come to this.\nI'll shut them up quickly and get the money back.",
+      "pl": "Spodziewałem się tego.\nSzybko ich uciszę i odzyskam pieniądze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 30,
+      "flg": 0,
+      "en": "I've collected the money.\nNow to return it to the head clerk who hired me.",
+      "pl": "Odzyskałem pieniądze.\nTeraz muszę je zwrócić głównemu urzędnikowi, który mnie\nzatrudnił."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 31,
+      "flg": 0,
+      "en": "I returned the money to the head clerk and received my commission.\nAnother job complete.",
+      "pl": "Zwróciłem pieniądze głównemu urzędnikowi i otrzymałem prowizję. Kolejna robota za mną."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 33,
+      "flg": 0,
+      "en": "Writing advice for a letter to a customer...\nThe kamuro who hired me said to meet her at the sakaya.",
+      "pl": "Piszę rady do listu dla klienta… Kamuro, która mnie zatrudniła, powiedziała, żeby spotkać się z nią w sake-ya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 34,
+      "flg": 0,
+      "en": "I wonder if that kamuro Tsubaki was able to rewrite her letter well enough...",
+      "pl": "Zastanawiam się, czy kamuro Tsubaki zdołała wystarczająco dopracować swój list…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 35,
+      "flg": 0,
+      "en": "I guess that merchant was the recipient of Tsubaki's letter...\nHe really should just visit that yujo...",
+      "pl": "Wygląda na to, że ten kupiec był odbiorcą listu Tsubaki… Naprawdę powinien odwiedzić yujo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 36,
+      "flg": 0,
+      "en": "It seems the merchant declined to meet the yujo.\nNow I have a second letter requesting my help...\nBack to the sakaya it is.",
+      "pl": "Wygląda na to, że kupiec ponownie odmówił spotkania z yujo. Teraz mam drugi list z prośbą o pomoc… Ponownie ruszam do sake-ya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 37,
+      "flg": 0,
+      "en": "I wonder if this new letter will do the trick...",
+      "pl": "Zastanawiam się, czy ten nowy list poskutkuje…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 38,
+      "flg": 0,
+      "en": "I wonder if Tsubaki was able to rewrite her letter well enough...",
+      "pl": "Ciekawe, czy Tsubaki dobrze przeredagowała list…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 39,
+      "flg": 0,
+      "en": "The merchant receiving these letters really should come to his senses\nand visit that yujo...",
+      "pl": "Ten kupiec naprawdę powinien przyjść do zmysłów i odwiedzić yujo…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 40,
+      "flg": 0,
+      "en": "It seems the merchant declined to meet the yujo again.\nNow I have a third and final letter requesting my help...\nBack to the sakaya it is.",
+      "pl": "Wygląda na to, że kupiec ponownie odmówił spotkania z yujo. Teraz mam trzeci i ostateczny list z prośbą o pomoc… Ponownie ruszam do sake-ya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 41,
+      "flg": 0,
+      "en": "I wonder if Tsubaki was able to rewrite her letter well enough...",
+      "pl": "Zastanawiam się, czy Tsubaki dobrze przeredagowała list…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 42,
+      "flg": 0,
+      "en": "So the merchant finally worked up the courage to go visit that yujo.\nIt's important to be honest about one's feelings, after all.",
+      "pl": "Wygląda na to, że kupiec w końcu zebrał się na odwagę i odwiedził yujo. Przecież ważne jest, by być szczerym wobec swoich uczuć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 43,
+      "flg": 0,
+      "en": "The yujo and the merchant seem to have reconciled.\nBeing a kamuro is hard work.",
+      "pl": "Wygląda na to, że yujo i kupiec się pogodzili. Praca kamuro to ciężki chleb."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 45,
+      "flg": 0,
+      "en": "One of the head clerk's duties is dealing with troublesome customers.\nI'll \"politely\" show him the way out.",
+      "pl": "Jednym z obowiązków starszego urzędnika jest radzenie sobie z kłopotliwymi klientami. „Uprzejmie” wskażę mu drzwi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 46,
+      "flg": 0,
+      "en": "I thought this customer was being a little fishy, and then he suddenly\nattacked me! There's no way I can allow a guy like this to meet a yujo.",
+      "pl": "Pomyślałem, że ten klient zachowuje się podejrzanie, a potem nagle na mnie napadł! Nie mogę pozwolić, by taki osobnik spotkał się z yujo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 47,
+      "flg": 0,
+      "en": "That old man was a thief!\nI was doing so well, too... But I messed up at the very end...",
+      "pl": "Ten starzec okazał się złodziejem! Tak dobrze mi szło… Ale zepsułem wszystko na samym końcu…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 48,
+      "flg": 0,
+      "en": "Not only did a thief break in, I also wasn't very good at\njudging customers. Maybe I'm not cut out to be a head clerk...",
+      "pl": "Nie tylko włamano się do środka, ale i nie potrafiłem ocenić klientów. Może nie nadaję się na starszego urzędnika…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 49,
+      "flg": 0,
+      "en": "I filled in as a head clerk, but I received a complaint.\nI shouldn't have let that suspicious third customer through...",
+      "pl": "Zastąpiłem starszego urzędnika, ale otrzymałem skargę.\nNie powinienem był przepuścić tego podejrzanego trzeciego klienta..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 50,
+      "flg": 0,
+      "en": "I filled in as a head clerk, but I received a complaint.\nI shouldn't have let that suspicious second customer through...",
+      "pl": "Zastąpiłem starszego urzędnika, ale otrzymałem skargę.\nNie powinienem był przepuścić tego podejrzanego drugiego klienta..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 51,
+      "flg": 0,
+      "en": "I filled in as a head clerk, but I received multiple complaints.\nI should've been a bit more careful with who I let in...",
+      "pl": "Zastąpiłem starszego urzędnika, ale otrzymałem wiele skarg.\nPowinienem być bardziej ostrożny, kogo wpuszczam..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 52,
+      "flg": 0,
+      "en": "Maybe I went a bit overboard by turning away all the customers...\nI should've thought my choices through more carefully...",
+      "pl": "Może przesadziłem, odrzucając wszystkich klientów...\nPowinienem był dokładniej przemyśleć swoje decyzje..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 53,
+      "flg": 0,
+      "en": "My judgment of the customers was spot on.\nI'm glad I did well as a stand-in head clerk.",
+      "pl": "Moja ocena klientów okazała się trafna.\nCieszę się, że dobrze sprawdziłem się jako zastępca kierownika."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 55,
+      "flg": 0,
+      "en": "I have no mercy for kidnappers.\nApparently, the abductions are happening most frequently in villages near\nRendaino. I should investigate that area first.",
+      "pl": "Nie mam litości dla porywaczy.\nWydaje się, że porwania najczęściej zdarzają się w wioskach w pobliżu Rendaino. Powinienem najpierw zbadać ten rejon."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 56,
+      "flg": 0,
+      "en": "He's trying to abduct that little girl!\nHe'll be sputtering out his boss's whereabouts by the time I'm through with him.",
+      "pl": "Próbuje porwać to małe dziewczę!\nWyciągnę od niego, kto jest jego szefem, zanim skończymy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 57,
+      "flg": 0,
+      "en": "It seems the kidnappers' base is on the Mountain Path,\nsouth of Kiyomizudera... Time to invite myself in.",
+      "pl": "Wygląda na to, że baza porywaczy znajduje się na Ścieżce Górskiej, na południe od Kiyomizudera… Czas się tam nieproszonym gościem zaprezentować."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 58,
+      "flg": 0,
+      "en": "How did they know I was coming...? I'll force them to answer that, too.",
+      "pl": "Skąd wiedzieli, że nadchodzę…? Wymuszę na nich odpowiedź."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 59,
+      "flg": 0,
+      "en": "I never would've thought the mastermind of this operation was\nMinoya's head clerk... No wonder he was the only one opposed to my involvement.",
+      "pl": "Nigdy bym nie przypuszczał, że mózgiem tej operacji jest kierownik Minoyi… Nic dziwnego, że był jedynym przeciwnikiem mojego zaangażowania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 60,
+      "flg": 0,
+      "en": "I managed to put a stop to the kidnappers...\nAll the kidnapped girls should be back with their families by now.",
+      "pl": "Udało mi się powstrzymać porywaczy… Wszystkie porwane dziewczęta powinny już być z rodzinami."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 62,
+      "flg": 0,
+      "en": "I've been offered work by Kikuya on Nakatsuji Alley East...\nI should head over there and see what the issue is.",
+      "pl": "Kikuya zaproponował mi pracę przy Nakatsuji Alley East… Powinienem się tam udać i sprawdzić, o co chodzi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 63,
+      "flg": 0,
+      "en": "I've been offered work by Kikuya on Nakatsuji Alley East...\nI should head over there and see what the issue is.",
+      "pl": "Kikuya zaproponował mi pracę przy Nakatsuji Alley East… Powinienem się tam udać i sprawdzić, o co chodzi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 64,
+      "flg": 0,
+      "en": "All right, all I have to do is recapture the speedy yujo who keeps running away.",
+      "pl": "Dobrze, muszę tylko ponownie schwytać zwinnego yujo, która ciągle ucieka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 65,
+      "flg": 0,
+      "en": "Oyo slipped away this time, pink kimono and all.\nIt appears she's quite fast...",
+      "pl": "Oyo znowu się wymknęła, w różowym kimono i wszystko.\nWygląda na to, że jest całkiem szybka…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 66,
+      "flg": 0,
+      "en": "Oyo has escaped again.\nShe couldn't have gotten too far away yet...",
+      "pl": "Oyo uciekła ponownie.\nNie mogła jeszcze daleko uciec…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 67,
+      "flg": 0,
+      "en": "Oyo has escaped yet again.\nShe's quite the slippery one...",
+      "pl": "Oyo znowu uciekła.\nJest naprawdę sprytna…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 68,
+      "flg": 0,
+      "en": "Oyo has escaped yet again.\nIt's what I was hired for, so I have no choice but to catch her again.",
+      "pl": "Oyo uciekła po raz kolejny.\nTo moja praca, więc nie mam wyboru i muszę ją dopaść."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 69,
+      "flg": 0,
+      "en": "A strange man is harassing Oyo.\nI'll assist her.",
+      "pl": "Pewien mężczyzna nęka Oyo.\nPomożę jej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 70,
+      "flg": 0,
+      "en": "Let's shut this guy up so I can catch Oyo.",
+      "pl": "Uciszymy tego typa, żeby móc złapać Oyo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 71,
+      "flg": 0,
+      "en": "Oyo has escaped yet again.\nLet's catch her quickly and get this job over with.",
+      "pl": "Oyo znowu uciekła.\nSzybko ją dopadnijmy i skończmy z tym."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 72,
+      "flg": 0,
+      "en": "It seems like Oyo won't be running away anymore.\nThat settles this matter.",
+      "pl": "Wygląda na to, że Oyo już nigdzie nie ucieknie.\nSprawa zamknięta."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 74,
+      "flg": 0,
+      "en": "This Kumanosuke guy who doesn't pay his debts apparently hangs around\na sushi restaurant in Gion.",
+      "pl": "Ten Kumanosuke, co nie płaci długów, ponoć kręci się\nprzy restauracji z sushi w Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 75,
+      "flg": 0,
+      "en": "He looks like a strong guy... I should prepare for this fight.",
+      "pl": "Wygląda na silnego gościa... Powinienem się przygotować\ndo tej walki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 76,
+      "flg": 0,
+      "en": "I'm not losing to him! I'll get the money back once I defeat him.",
+      "pl": "Nie mogę mu przegrać! Odzyskam pieniądze, jak go pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 77,
+      "flg": 0,
+      "en": "I successfully collected the debt.\nA lot of people use their strength the wrong way...",
+      "pl": "Pomyślnie odzyskałem dług.\nWielu ludzi używa siły w niewłaściwy sposób..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 79,
+      "flg": 0,
+      "en": "A man hired me to look for a locker key.\nHe claims a cat ran off with it, so has anyone else seen this cat...?",
+      "pl": "Pewien mężczyzna wynajął mnie, żeby poszukać klucza do skrytki.\nTwierdzi, że kot go ukradł, więc czy ktoś widział tego kota...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 80,
+      "flg": 0,
+      "en": "I found the locker key.\nTime to return it to its owner.",
+      "pl": "Znalazłem klucz do skrytki.\nCzas go oddać właścicielowi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 81,
+      "flg": 0,
+      "en": "I found the locker key and fulfilled my contract.\nIt seems as though there are plenty more locker keys to be found\nall over.",
+      "pl": "Znalazłem klucz do skrytki i wypełniłem zlecenie.\nWygląda na to, że jest jeszcze wiele kluczy do skrytek\nrozrzuconych po całym mieście."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 83,
+      "flg": 0,
+      "en": "A man inside an ageya on Monzen Alley hired me to bring him some food.",
+      "pl": "Mężczyzna w ageyi na Monzen Alley wynajął mnie, żeby przyniósł mu jedzenie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 84,
+      "flg": 0,
+      "en": "A man inside an ageya on Monzen Alley hired me to bring him some food.",
+      "pl": "Mężczyzna w ageyi na Monzen Alley wynajął mnie, żeby przyniósł mu jedzenie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 85,
+      "flg": 0,
+      "en": "I gave some food to the man inside the ageya on Monzen Alley.",
+      "pl": "Przyniosłem jedzenie mężczyźnie w ageyi na Monzen Alley."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 86,
+      "flg": 0,
+      "en": "I completed this job by giving some food to the man inside the ageya on\nMonzen Alley.",
+      "pl": "Wykonam to zlecenie, dostarczając jedzenie mężczyźnie w ageyi na Monzen Alley."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 88,
+      "flg": 0,
+      "en": "The man inside the ageya on Monzen Alley hired me to bring him a hairpin.",
+      "pl": "Mężczyzna w ageyi na Monzen Alley wynajął mnie, żeby przyniósł mu spinkę do włosów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 89,
+      "flg": 0,
+      "en": "The man inside the ageya on Monzen Alley left me a note.\nHe's asking me to give the hairpin to a yujo.",
+      "pl": "Mężczyzna w ageyi na Monzen Alley zostawił mi wiadomość.\nProsi mnie, żeby dać spinkę do włosów yujo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 90,
+      "flg": 0,
+      "en": "The man inside the ageya on Monzen Alley left me a note.\nHe's asking me to give the hairpin to a yujo.",
+      "pl": "Mężczyzna w ageyi na Monzen Alley zostawił mi wiadomość.\nProsi mnie, żeby dać spinkę do włosów yujo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 91,
+      "flg": 0,
+      "en": "I had a rough time with that yujo.\nI'm heading to Gion Inari Shrine to give that guy a piece of my mind.",
+      "pl": "Miałem nieprzyjemności z tą yujo.\nIdę do świątyni Gion Inari, żeby dać temu typowi\nwyraz swojego niezadowolenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 92,
+      "flg": 0,
+      "en": "It turns out that man was a kindhearted cat lover.\nAlthough the cat couldn't be helped this time,\nI still did what I was hired for.",
+      "pl": "Okazało się, że ten człowiek to łagodny miłośnik kotów.\nChoć tym razem nie udało się uratować kota,\nwykonałem zlecenie, za które mnie wynajęto."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 94,
+      "flg": 0,
+      "en": "The owner of Ebisuya hired me to be a yojimbo.\nApparently there's this customer that's become a nuisance.",
+      "pl": "Właściciel Ebisuya wynajął mnie jako yojimbo.\nPodobno ma problem z pewnym klientem, który\ndenerwuje go."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 95,
+      "flg": 0,
+      "en": "The owner of Ebisuya hired me to be a yojimbo.\nTime to keep watch for the troublesome customer outside the store.",
+      "pl": "Właściciel Ebisuya wynajął mnie jako yojimbo.\nCzas czekać na tego kłopotliwego klienta\nprzed sklepem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 96,
+      "flg": 0,
+      "en": "The owner of Ebisuya hired me to be a yojimbo.\nNow I have to defeat this guy who's causing a disturbance.",
+      "pl": "Właściciel Ebisuya wynajął mnie jako yojimbo.\nTeraz muszę uporać się z tym typem, który\nwszystko tu zakłóca."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 97,
+      "flg": 0,
+      "en": "The owner of Ebisuya hired me to be a yojimbo.\nNow I have to defeat this guy who's causing a disturbance.",
+      "pl": "Właściciel Ebisuya wynajął mnie jako yojimbo.\nTeraz muszę uporać się z tym typem, który\nwszystko tu zakłóca."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 98,
+      "flg": 0,
+      "en": "I worked as a yojimbo for Ebisuya and dealt with a bothersome customer.",
+      "pl": "Pracowałem jako yojimbo dla Ebisuya i\nuporałem się z natrętnym klientem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 99,
+      "flg": 0,
+      "en": "I worked as a yojimbo for Ebisuya and dealt with a bothersome customer.",
+      "pl": "Pracowałem jako yojimbo dla Ebisuya i\nuporałem się z natrętnym klientem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 100,
+      "flg": 0,
+      "en": "I worked as a yojimbo for Ebisuya and dealt with a bothersome customer.",
+      "pl": "Pracowałem jako yojimbo dla Ebisuya i\nuporałem się z natrętnym klientem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 102,
+      "flg": 0,
+      "en": "I've been hired to drive away a dog.\nI should head to the lot in front of the gambling den.",
+      "pl": "Zostałem wynajęty, żeby przegonić psa.\nPowinienem udać się na plac przed domem hazardu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 103,
+      "flg": 0,
+      "en": "I've been hired to drive away a dog.\nShould I try feeding it?",
+      "pl": "Zostałem wynajęty, żeby przegonić psa.\nMoże spróbuję go nakarmić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 104,
+      "flg": 0,
+      "en": "I've been hired to drive away a dog.\nShould I try feeding it?",
+      "pl": "Zostałem wynajęty, żeby przegonić psa.\nMoże spróbuję go nakarmić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 105,
+      "flg": 0,
+      "en": "I've been hired to drive away a dog.\nShould I try feeding it some more?",
+      "pl": "Zostałem wynajęty, żeby przegonić psa.\nMoże spróbuję go jeszcze trochę nakarmić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 106,
+      "flg": 0,
+      "en": "The dog moved away, so my work is over now.\nWhat an ordeal.",
+      "pl": "Pies odszedł, więc moja robota dobiegła końca.\nCo za męka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 108,
+      "flg": 0,
+      "en": "This request comes from Chidoriya, an ageya in Gion.\nI have to get rid of the man sitting out front.",
+      "pl": "To zlecenie pochodzi od Chidoriyi, ageya w Gion.\nMam się pozbyć mężczyzny siedzącego na zewnątrz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 109,
+      "flg": 0,
+      "en": "This request comes from Chidoriya, an ageya in Gion.\nI have to get rid of the man sitting out front.",
+      "pl": "To zlecenie pochodzi od Chidoriyi, ageya w Gion.\nMam się pozbyć mężczyzny siedzącego na zewnątrz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 110,
+      "flg": 0,
+      "en": "The loitering man challenged me to a fight.\nI'll deal with him quickly.",
+      "pl": "Ten włóczęga rzucił mi wyzwanie.\nSzybko z nim skończę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 111,
+      "flg": 0,
+      "en": "The loitering man challenged me to a fight.\nI'll deal with him quickly.",
+      "pl": "Ten włóczęga rzucił mi wyzwanie.\nSzybko z nim skończę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 112,
+      "flg": 0,
+      "en": "The loitering man challenged me to a fight.\nI'll deal with him quickly.",
+      "pl": "Ten włóczęga rzucił mi wyzwanie.\nSzybko z nim skończę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 113,
+      "flg": 0,
+      "en": "The loitering man challenged me to a fight.\nI'll deal with him quickly.",
+      "pl": "Ten włóczęga rzucił mi wyzwanie.\nSzybko z nim skończę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 114,
+      "flg": 0,
+      "en": "He seems supercharged with passion now.\nI don't think it's going to help him.",
+      "pl": "Wygląda na przepełnionego pasją.\nWątpię, że mu to pomoże."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 115,
+      "flg": 0,
+      "en": "I completed my work and drove away the man sitting outside the ageya.",
+      "pl": "Wywiązałem się z zadania i przepędziłem mężczyznę siedzącego przed ageya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 117,
+      "flg": 0,
+      "en": "Two massive men somehow wedged themselves into the narrow alley just\nnorth of the sakaya, and now they can't move...",
+      "pl": "Dwóch potężnych mężczyzn w jakiś sposób wcisnęło się w wąską alejkę na północ od sklepu z sake i teraz nie mogą się ruszyć..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 118,
+      "flg": 0,
+      "en": "I should enter the alley from the Kadomachi side and rescue the men\nwho are stuck inside.",
+      "pl": "Powinienem wejść do alei od strony Kadomachi i uratować uwięzionych mężczyzn."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 119,
+      "flg": 0,
+      "en": "I can free the men in no time if I push them out onto Main Street.",
+      "pl": "Jeśli ich popchnę na główną ulicę, uwolnię ich w mgnieniu oka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 120,
+      "flg": 0,
+      "en": "I managed to free the men who were stuck in an alley and couldn't move.\nIt's important to know when one should back down and turn around...",
+      "pl": "Udało mi się uwolnić mężczyzn uwięzionych w alei.\nCzasem trzeba wiedzieć, kiedy się wycofać..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 122,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI should head over to Mochizukiya in Nakanomachi.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nPowinienem udać się do Mochizukiya w Nakanomachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 123,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll ask the head clerk what's going on.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nZapytam głównego urzędnika, co się dzieje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 124,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll protect Sakuya from whoever's after her.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nOchronię Sakuyę przed kimkolwiek, kto jej grozi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 125,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll protect Sakuya from whoever's after her.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nOchronię Sakuyę przed kimkolwiek, kto jej grozi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 126,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll protect Sakuya from whoever's after her.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nOchronię Sakuyę przed kimkolwiek, kto jej grozi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 127,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll protect Sakuya from whoever's after her.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nOchronię Sakuyę przed kimkolwiek, kto jej grozi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 128,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll get rid of this creepy guy.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nPozbędę się tego typa."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 129,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI'll get rid of this creepy guy.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nPozbędę się tego typa."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 130,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI've dealt with the creepy guy.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nRozprawiłem się z tym typem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 131,
+      "flg": 0,
+      "en": "I've been hired to protect a yujo.\nI've dealt with the creepy guy.",
+      "pl": "Zostałem wynajęty do ochrony yujo.\nRozprawiłem się z tym typem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 132,
+      "flg": 0,
+      "en": "I finished protecting the yujo.\nAlthough her dilemma began as a yujo's farce, I think she learned a\nvaluable lesson.",
+      "pl": "Skończyłem chronić yujo.\nChoć jej kłopoty zaczęły się jako zwykła sprzeczka, sądzę, że\nwyniosła z tego cenną lekcję."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 134,
+      "flg": 0,
+      "en": "Yukizasaya's head clerk hired me to collect from a dine-and-dasher.\nHe's outside the udon restaurant in Rakugai, or so he told me...",
+      "pl": "Naczelnik Yukizasaya wynajął mnie do ściągnięcia długu od\njednego oszusta. Podobno czeka na niego na zewnątrz restauracji z\nudon w Rakugai…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 135,
+      "flg": 0,
+      "en": "Yukizasaya's head clerk hired me to collect from a dine-and-dasher.\nI guess I'll follow him so I can collect his debt.",
+      "pl": "Naczelnik Yukizasaya wynajął mnie do ściągnięcia długu od\njednego oszusta. Chyba podążę za nim, żeby odzyskać dług."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 136,
+      "flg": 0,
+      "en": "Yukizasaya's head clerk hired me to collect from a dine-and-dasher.\nI guess I'll follow him so I can collect his debt.",
+      "pl": "Naczelnik Yukizasaya wynajął mnie do ściągnięcia długu od\njednego oszusta. Chyba podążę za nim, żeby odzyskać dług."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 137,
+      "flg": 0,
+      "en": "Yukizasaya's head clerk hired me to collect from a dine-and-dasher.\nI guess I'll follow him so I can collect his debt.",
+      "pl": "Naczelnik Yukizasaya wynajął mnie do ściągnięcia długu od\njednego oszusta. Chyba podążę za nim, żeby odzyskać dług."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 138,
+      "flg": 0,
+      "en": "Yukizasaya's head clerk hired me to collect from a dine-and-dasher.\nI guess I'll follow him so I can collect his debt.",
+      "pl": "Naczelnik Yukizasaya wynajął mnie do ściągnięcia długu od\njednego oszusta. Chyba podążę za nim, żeby odzyskać dług."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 139,
+      "flg": 0,
+      "en": "He set me up for an ambush.\nI'm going to take these guys down, no holding back.",
+      "pl": "Wrobili mnie w zasadzkę.\nRozprawię się z tymi typami bez litości."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 140,
+      "flg": 0,
+      "en": "He set me up for an ambush.\nI'm going to take these guys down, no holding back.",
+      "pl": "Wrobili mnie w zasadzkę.\nRozprawię się z tymi typami bez litości."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 141,
+      "flg": 0,
+      "en": "I finished the debt collection requested by Yukizasaya's head clerk.\nThose men should've thought twice before ambushing someone out of\ntheir league, especially me.",
+      "pl": "Skończyłem ściągać dług na zlecenie naczelnika Yukizasaya.\nCi ludzie powinni byli dwa razy pomyśleć, zanim zaatakują kogoś z mojej ligi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 142,
+      "flg": 0,
+      "en": "I finished the debt collection requested by Yukizasaya's head clerk.\nResentment can drive people to do terrible things.",
+      "pl": "Skończyłem ściągać dług na zlecenie naczelnika Yukizasaya.\nZłość i uraza potrafią popchnąć ludzi do strasznych czynów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 144,
+      "flg": 0,
+      "en": "The roshu of Hamajiya wants to hire me.\nI'll hear him out.",
+      "pl": "Roszu Hamajiyi chce mnie zatrudnić.\nPosłucham, co ma do powiedzenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 145,
+      "flg": 0,
+      "en": "The roshu of Hamajiya hired me to protect him.\nI'll drive any troublemakers away.",
+      "pl": "Roszu Hamajiyi wynajął mnie do ochrony.\nRozprawię się z każdym, kto będzie sprawiał kłopoty."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 146,
+      "flg": 0,
+      "en": "A troublemaker harassing the roshu of Hamajiya picked a fight\nwith me. I'll defeat him quickly.",
+      "pl": "Opryszek, który nękał roshu Hamajiya, wdął się ze mną w bójkę.\nSzybko go pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 147,
+      "flg": 0,
+      "en": "A troublemaker harassing the roshu of Hamajiya picked a fight\nwith me. I'll defeat him quickly.",
+      "pl": "Opryszek, który nękał roshu Hamajiya, wdął się ze mną w bójkę.\nSzybko go pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 148,
+      "flg": 0,
+      "en": "The roshu of Hamajiya hired me to protect him.\nI'll drive any troublemakers away.",
+      "pl": "Roszu Hamajiyi wynajął mnie, by go chronił.\nOdegnam każdego awanturnika."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 149,
+      "flg": 0,
+      "en": "Another troublemaker harassing the roshu of Hamajiya picked a fight\nwith me. I'll defeat him quickly.",
+      "pl": "Kolejny opryszek, który nękał roshu Hamajiya, wdął się ze mną w bójkę.\nSzybko go pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 150,
+      "flg": 0,
+      "en": "Another troublemaker harassing the roshu of Hamajiya picked a fight\nwith me. I'll defeat him quickly.",
+      "pl": "Kolejny opryszek, który nękał roshu Hamajiya, wdął się ze mną w bójkę.\nSzybko go załatwię."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 151,
+      "flg": 0,
+      "en": "The roshu of Hamajiya hired me to protect him.\nI'll drive any troublemakers away.",
+      "pl": "Roszu Hamajiyi wynajął mnie, by go chronił.\nOdegnam każdego awanturnika."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 152,
+      "flg": 0,
+      "en": "The rest of the troublemakers harassing the roshu of Hamajiya\nattacked me. I'll defeat them quickly.",
+      "pl": "Reszta opryszków nękających roshu Hamajiya zaatakowała mnie.\nSzybko ich pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 153,
+      "flg": 0,
+      "en": "The rest of the troublemakers harassing the roshu of Hamajiya\nattacked me. I'll defeat them quickly.",
+      "pl": "Reszta opryszków nękających roshu Hamajiya zaatakowała mnie.\nSzybko ich pokonam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 154,
+      "flg": 0,
+      "en": "I finished protecting the roshu of Hamajiya. I had to take down\na lot more troublemakers than I initially anticipated.",
+      "pl": "Skończyłem chronić roshu Hamajiya. Musiałem się rozprawić z\nznacznie większą liczbą opryszków, niż się spodziewałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 156,
+      "flg": 0,
+      "en": "A yujo at Mifuneya seems to be in grave danger.\nI'd better get over to Kadomachi and rescue her!",
+      "pl": "Wygląda na to, że yujo w Mifuneyi jest w poważnym niebezpieczeństwie.\nLepiej ruszę do Kadomachi i ją uratuję!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 157,
+      "flg": 0,
+      "en": "A man suddenly sprung out at me.\nI'll defeat him.",
+      "pl": "Nagle wyskoczył na mnie jakiś mężczyzna.\nPokonam go."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 158,
+      "flg": 0,
+      "en": "I would never have guessed \"Yayoi will murder me\" was the actual request...\nThat was a confusing situation, but it all worked out in the end.",
+      "pl": "Nigdy bym nie przypuszczał, że prawdziwe zlecenie brzmiało: „Yayoi mnie zabije”...\nTo była dziwna sytuacja, ale ostatecznie wszystko się ułożyło."
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 0,
+      "flg": 1,
+      "en": "Azamiya Head Clerk",
+      "pl": "Starszy urzędnik Azamiyi"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 2,
+      "flg": 1,
+      "en": "Sake Nakanokura Owner",
+      "pl": "Właściciel sklepu z sake Nakanokura"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 3,
+      "flg": 1,
+      "en": "Calligrapher",
+      "pl": "Kaligraf"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 4,
+      "flg": 1,
+      "en": "Shikiya Head Clerk",
+      "pl": "Starszy urzędnik Shikiya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 6,
+      "flg": 1,
+      "en": "Tsubaki",
+      "pl": "Tsubaki"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 7,
+      "flg": 1,
+      "en": "Horaiya Head Clerk",
+      "pl": "Starszy urzędnik Horaiya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 8,
+      "flg": 1,
+      "en": "Head Clerk Committee",
+      "pl": "Komitet starszych urzędników"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 9,
+      "flg": 1,
+      "en": "Kikuya Head Clerk",
+      "pl": "Starszy urzędnik Kikuya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 10,
+      "flg": 1,
+      "en": "Pharmacy Kakemawari",
+      "pl": "Kakemawari apteki"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 11,
+      "flg": 1,
+      "en": "Yukaku Tourist",
+      "pl": "Turysta z Yukaku"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 12,
+      "flg": 1,
+      "en": "Konkita",
+      "pl": "Konkita"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 13,
+      "flg": 1,
+      "en": "Ebisuya Pawn Owner",
+      "pl": "Właściciel lombardu Ebisuya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 14,
+      "flg": 1,
+      "en": "Yosuke",
+      "pl": "Jósuke"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 15,
+      "flg": 1,
+      "en": "Chidoriya Owner",
+      "pl": "Właściciel Chidoriyi"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 16,
+      "flg": 1,
+      "en": "Men Who Are Stuck",
+      "pl": "Ludzie w kłopotach"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 17,
+      "flg": 1,
+      "en": "Mochizukiya Head Clerk",
+      "pl": "Starszy urzędnik Mochizukiya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 18,
+      "flg": 1,
+      "en": "Yukizasaya Head Clerk",
+      "pl": "Starszy urzędnik Yukizasaya"
+    },
+    {
+      "col": 6,
+      "col_name": "依頼主",
+      "idx": 19,
+      "flg": 1,
+      "en": "Hamajiya Roshu",
+      "pl": "Rośu Hamajiyi"
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 0,
+      "flg": 1,
+      "en": "Collect a 1両 debt from a man\nnamed Shokichi.\nHe lives in Nagayamachi.",
+      "pl": "Ściągnij dług w wysokości 1 ryo od mężczyzny o imieniu Shokichi. Mieszka w Nagayamachi."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 2,
+      "flg": 1,
+      "en": "I'm the owner of Sake Nakanokura.\nI have a problem with a customer\nwho won't pay his tab.\nPlease come over and I'll tell you\nmore.",
+      "pl": "Jestem właścicielem sake Nakanokura. Mam problem z klientem, który nie chce zapłacić rachunku. Proszę, zajrzyj do mnie, a opowiem ci wszystko szczegółowo."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 3,
+      "flg": 1,
+      "en": "I'm an old man who had too much\nfun and I've racked up a considerable\ndebt, and now the collectors are after\nme. Please help me.",
+      "pl": "Jestem staruszkiem, który za bardzo poszalał i narobił sobie niemały dług. Teraz windykatorzy depczą mi po piętach. Proszę, pomóż mi."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 4,
+      "flg": 1,
+      "en": "Please collect the bill from a\nmysterious group of patrons.\nThey're too imposing for us to\nhandle ourselves.",
+      "pl": "Proszę, ściągnij rachunek od tajemniczej grupy gości. Są zbyt groźni, byśmy mogli poradzić sobie z nimi sami."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 6,
+      "flg": 1,
+      "en": "My neesan's top customer hasn't\nbeen visiting the shop lately.\nPlease help me write a letter that\nwill get him to come back.",
+      "pl": "Mój neesan ma problem – jej stały klient ostatnio nie odwiedza sklepu. Proszę, pomóż mi napisać list, który go zachęci do powrotu."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 7,
+      "flg": 1,
+      "en": "I've fallen ill with food poisoning.\nPlease stand in as Horaiya's head\nclerk.",
+      "pl": "Zatrułem się jedzeniem. Proszę, zastąp mnie na stanowisku starszego urzędnika Horaiyi."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 8,
+      "flg": 1,
+      "en": "Can you deal with the wicked zegen?\nUs head clerks of Gion are in real\ntrouble!",
+      "pl": "Czy możesz rozprawić się z tym nikczemnym zegenem? My, starszy urzędnicy Gion, mamy prawdziwe kłopoty!"
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 9,
+      "flg": 1,
+      "en": "Catch the yujo who keeps running\naway. We need your help.",
+      "pl": "Proszę, doprowadź uciekającą yujo. Potrzebujemy twojej pomocy."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 10,
+      "flg": 1,
+      "en": "Collect the debts owed by a man\nnamed Kumanosuke.",
+      "pl": "Ściągnij długi od mężczyzny imieniem Kumanosuke."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 11,
+      "flg": 1,
+      "en": "Please find my locker key.\nSomething very important to me is\nin that locker, but a cat ran off\nwith the key.",
+      "pl": "Proszę, znajdź mój klucz do szafki. W szafce trzymam coś bardzo ważnego, ale kot ukradł klucz."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 12,
+      "flg": 1,
+      "en": "I've been locked inside an ageya\nfor three days and I'm starving.\nPlease give me something to eat.\nThe ageya is some way down\nMonzen Alley.",
+      "pl": "Jestem zamknięty w ageya już trzy dni i umieram z głodu. Proszę, daj mi coś do jedzenia. Ageya znajduje się dalej w dół alleji Monzen."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 13,
+      "flg": 1,
+      "en": "I need your help again.\nCould you bring a hairpin to me?\nI want to give it to a lady.\nI'm at the same place as last time.",
+      "pl": "Potrzebuję ponownie twojej pomocy. Czy mógłbyś przynieść mi spinkę do włosów? Chcę ją podarować pewnej damie. Czekam w tym samym miejscu co ostatnim razem."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 14,
+      "flg": 1,
+      "en": "I'm having trouble with a customer\nwho wants the goods he pawned\nback for free.\nPlease keep him away.\nI'm at the Ebisuya in Kadomachi.",
+      "pl": "Mam problem z klientem, który chce odzyskać zastawione towary za darmo. Proszę, powstrzymaj go. Czekam w Ebisuya w Kadomachi."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 15,
+      "flg": 1,
+      "en": "I'm afraid of dogs, and there's a big\none sitting on top of my cologne\nsachet! I'm waiting at the clearing\nnear Inari Shrine Path.",
+      "pl": "Boję się psów, a duży siedzi na moim woreczku z perfumami! Czekam na polanie blisko ścieżki do świątyni Inari."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 16,
+      "flg": 1,
+      "en": "I'm from Chidoriya, an ageya.\nA man has been sitting in front of\nthe shop entrance for many days\nand refuses to move. Please get rid\nof him. Our shop is on Monzen Alley.",
+      "pl": "Pochodzę z ageya Chidoriya.\nPrzed wejściem do sklepu od wielu dni siedzi\npewien mężczyzna i nie chce się ruszyć. Proszę, pozbądź się\njego. Nasz sklep znajduje się na allei Monzen."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 17,
+      "flg": 1,
+      "en": "We're stuck in an alleyway and we\nneed your help.\nPlease push us out onto\nMain Street.",
+      "pl": "Utknęliśmy w alejce i potrzebujemy\ntwojej pomocy.\nProszę, wypchnij nas na\nulicę główną."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 18,
+      "flg": 1,
+      "en": "Please protect our number one girl,\nSakuya.",
+      "pl": "Proszę, chroń naszą najlepszą yujo,\nSakuyę."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 19,
+      "flg": 1,
+      "en": "Collect a debt of 2両 from a customer\nwho ran away without paying.\nHe's said to be at an udon shop in\nRakugai.",
+      "pl": "Ściągnij dług w wysokości 2 ryo od klienta,\nktóry uciekł bez zapłaty.\nPodobno przebywa w sklepie z udon w\nRakugai."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 20,
+      "flg": 1,
+      "en": "I'm having trouble with whoever's\nbeen stalking me.\nPlease stand guard and protect me\nand my shop.",
+      "pl": "Mam kłopoty z kimś,\nkto mnie prześladuje.\nProszę, stań na straży i chroń mnie\ni mój sklep."
+    },
+    {
+      "col": 7,
+      "col_name": "依頼内容",
+      "idx": 21,
+      "flg": 1,
+      "en": "Tatsuya... help\nYayoi... murder\nKadomachi... hurry",
+      "pl": "Tatsuya... pomóż\nYayoi... morderstwo\nKadomachi... pospiesz się"
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 0,
+      "flg": 1,
+      "en": "Collect a 1両 debt from a man named Shokichi.\nHe lives in Nagayamachi.",
+      "pl": "Ściągnij dług w wysokości 1 ryo od mężczyzny o imieniu Shokichi.\nMieszka w Nagayamachi."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 2,
+      "flg": 1,
+      "en": "I'm the owner of Sake Nakanokura.\nI have a problem with a customer who won't pay his tab.\nPlease come over and I'll tell you more.",
+      "pl": "Jestem właścicielem Sake Nakanokura.\nMam problem z klientem, który nie chce\nzapłacić rachunku.\nProszę, przyjdź, a opowiem ci więcej."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 3,
+      "flg": 1,
+      "en": "I'm an old man who had too much fun and I've racked up a\nconsiderable debt, and now the collectors are after me.\nPlease help me.",
+      "pl": "Jestem starcem, który za bardzo się\nbawił i narobił sobie\nspory dług, a teraz windykatorzy\nmnie ścigają.\nProszę, pomóż mi."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 4,
+      "flg": 1,
+      "en": "Please collect the bill from a mysterious group of patrons.\nThey're too imposing for us to handle ourselves.",
+      "pl": "Proszę, ściągnij rachunek od tajemniczej\ngrupy gości.\nSą zbyt groźni, byśmy mogli sobie\nporadzić sami."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 6,
+      "flg": 1,
+      "en": "My neesan's top customer hasn't been visiting the shop lately.\nPlease help me write a letter that will get him to come back.",
+      "pl": "Moja neesan ma klienta, który od dłuższego\nczasu nie odwiedza sklepu.\nProszę, pomóż mi napisać list,\nktóry skłoni go do powrotu."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 7,
+      "flg": 1,
+      "en": "I've fallen ill with food poisoning. Please stand in as Horaiya's head clerk.",
+      "pl": "Zatrułem się jedzeniem. Proszę, zastąp mnie\nna stanowisku głównego urzędnika Horaiya."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 8,
+      "flg": 1,
+      "en": "Can you deal with the wicked zegen?\nUs head clerks of Gion are in real trouble!",
+      "pl": "Czy możesz rozprawić się z tym nikczemnym zegenem?\nMy, starszyzna Gion, mamy prawdziwe problemy!"
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 9,
+      "flg": 1,
+      "en": "Catch the yujo who keeps running away.\nWe need your help.",
+      "pl": "Dopadnij yujo, która ciągle ucieka.\nPotrzebuję twojej pomocy."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 10,
+      "flg": 1,
+      "en": "Collect the debts owed by a man named Kumanosuke.",
+      "pl": "Ściągnij długi od pewnego Kumanosuke."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 11,
+      "flg": 1,
+      "en": "Please find my locker key.\nSomething very important to me is in that locker, but a cat ran off\nwith the key.",
+      "pl": "Proszę, znajdź mój klucz do skrytki.\nW tej skrytce trzymam coś bardzo cennego, ale kot zwiał\nz kluczem."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 12,
+      "flg": 1,
+      "en": "I've been locked inside an ageya for three days and I'm starving.\nPlease give me something to eat.\nThe ageya is some way down Monzen Alley.",
+      "pl": "Jestem zamknięty w ageya już trzy dni i głoduję.\nProszę, daj mi coś do jedzenia.\nAgeya znajduje się gdzieś na ulicy Monzen."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 13,
+      "flg": 1,
+      "en": "I need your help again.\nCould you bring a hairpin to me? I want to give it to a lady.\nI'm at the same place as last time.",
+      "pl": "Potrzebuję twojej pomocy ponownie.\nCzy mógłbyś przynieść mi szpilkę do włosów? Chcę ją podarować damie.\nCzekam w tym samym miejscu co ostatnio."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 14,
+      "flg": 1,
+      "en": "I'm having trouble with a customer who wants the goods he pawned\nback for free.\nPlease keep him away. I'm at the Ebisuya in Kadomachi.",
+      "pl": "Mam kłopoty z klientem, który chce odzyskać zastawione towary za darmo.\nProszę, powstrzymaj go. Jestem w Ebisuya w Kadomachi."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 15,
+      "flg": 1,
+      "en": "I'm afraid of dogs, and there's a big one sitting on top of\nmy cologne sachet! I'm waiting at the clearing near Inari Shrine Path.",
+      "pl": "Boję się psów, a duży siedzi na moim woreczku z perfumami!\nCzekam na polanie w pobliżu ścieżki do świątyni Inari."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 16,
+      "flg": 1,
+      "en": "I'm from Chidoriya, an ageya.\nA man has been sitting in front of the shop entrance for many days\nand refuses to move. Please get rid of him. Our shop is on Monzen Alley.",
+      "pl": "Pochodzę z Chidoriya, ageya.\nOd wielu dni mężczyzna siedzi przed naszym lokalem i nie chce się stamtąd ruszyć. Proszę, pozbądź się go. Nasz lokal znajduje się na ulicy Monzen."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 17,
+      "flg": 1,
+      "en": "We're stuck in an alleyway and we need your help.\nPlease push us out onto Main Street.",
+      "pl": "Utknęliśmy w alejce i potrzebujemy twojej pomocy.\nWypchnij nas na główną ulicę."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 18,
+      "flg": 1,
+      "en": "Please protect our number one girl, Sakuya.",
+      "pl": "Proszę, chroń naszą najlepszą yujo, Sakuyę."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 19,
+      "flg": 1,
+      "en": "Collect a debt of 2両 from a customer who ran away without paying.\nHe's said to be at an udon shop in Rakugai.",
+      "pl": "Ściągnij dług w wysokości 2 ryo od klienta, który uciekł bez płacenia.\nPodobno przebywa w restauracji z udonem w Rakugai."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 20,
+      "flg": 1,
+      "en": "I'm having trouble with whoever's been stalking me.\nPlease stand guard and protect me and my shop.",
+      "pl": "Mam problemy z kimś, kto mnie prześladuje.\nProszę, stań na straży i chroń mnie oraz mój lokal."
+    },
+    {
+      "col": 9,
+      "col_name": "依頼内容_Long",
+      "idx": 21,
+      "flg": 1,
+      "en": "Tatsuya... help\nYayoi... murder\nKadomachi... hurry",
+      "pl": "Tatsuya... pomóż\nYayoi... morderstwo\nKadomachi... pospiesz się"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "file": "uid007c0399.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Tsuruya Wakashu"
+  ],
+  "line_count": 7,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey. I'm here for Haruka.",
+      "pl": "Hej. Przybyłem po Harukę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ah, Master Tatsuya!\nOharu's working at the moment, so I'm afraid I can't get her.",
+      "pl": "Ach, panie Tatsuya!\nOharu jest akurat zajęta, więc obawiam się, że nie mogę\njej sprowadzić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Would you like me to pass along a message to her?",
+      "pl": "Czy życzy sobie pan, abym przekazał jej wiadomość?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "No. I'm here today as a customer.",
+      "pl": "Nie. Dziś przyszedłem jako klient."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh...?\n...You're requesting Oharu?",
+      "pl": "Hę...? \n...Żąda pan Oharu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "That's right.",
+      "pl": "Dokładnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...!! My apologies!\nI'll have a room prepared for you at once!",
+      "pl": "...!! Przepraszam!\nNatychmiast przygotuję dla pana pokój!"
+    }
+  ]
+}

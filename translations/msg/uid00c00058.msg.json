@@ -1,0 +1,124 @@
+{
+  "file": "uid00c00058.msg",
+  "speakers_hint": [
+    "Azamiya Head Clerk",
+    "dummy",
+    "Kiryu"
+  ],
+  "line_count": 16,
+  "word_count": 243,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "How'd it go? Were ya able to collect the debt from Shokichi?\n...Wow, you did it!\nI knew ya were the right man for the job!",
+      "pl": "Jak poszło? Udało ci się wyciągnąć dług od Shokichiego?\n...Wow, udało się! Wiedziałem, że jesteś odpowiednim\nczłowiekiem do tej roboty!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You handed over <Color:255,255,200,255>Shokichi's Payment<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Zapłatę od Shokichiego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hm, it's all loose change... *counts money*\n...But it does add up to 1両.\nAll right, here's yer reward as promised.",
+      "pl": "Hm, same drobne... *liczy pieniądze*\n...Ale sumuje się do 1 ryo.\nDobrze, oto twoja nagroda, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5 000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Thanks for your trouble.\nI look forward to workin' with ya again!",
+      "pl": "Dziękuję za pomoc.\nMam nadzieję, że jeszcze kiedyś będziemy współpracować!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1 500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "How'd it go?\nWere ya able to collect the debt from Shokichi?",
+      "pl": "Jak poszło?\nUdało ci się wyciągnąć dług od Shokichiego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Eh?\nShokichi's coming to the shop to pay off his debt!?",
+      "pl": "...Co?\nShokichi przychodzi do sklepu, żeby spłacić dług!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh dear... you were completely fooled by Shokichi.\nIf he were the kind of guy who would honor such promises, he\nwould've paid off his debt long ago.",
+      "pl": "Och, nie... Shokichi całkowicie cię oszukał.\nGdyby był człowiekiem, który dotrzymuje słowa, dawno by\nspłacił dług."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Shokichi ain't coming here to pay up. I can guarantee it.\n...Since ya failed to collect the money, I'm afraid I won't be able\nto give ya any payment.",
+      "pl": "Shokichi nie przyjdzie tutaj płacić. Gwarantuję. ...Skoro nie\nudało ci się wyciągnąć pieniędzy, boję się, że nie będę mógł\nci zapłacić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1 500 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Shokichi, the man who owes me 1両, lives in the poor part of\nRakugai called Nagayamachi.\nI'm countin' on ya!",
+      "pl": "Shokichi, ten, który jest mi winien 1 ryo, mieszka w biednej\nczęści Rakugai, zwanej Nagayamachi. Liczę na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Master, I need ya to collect 1両 from a scoundrel named\nShokichi who refuses to pay his debt.\nCan ya do that for me?",
+      "pl": "Panie, potrzebuję, żebyś wyciągnął 1 ryo od łobuza imieniem\nShokichi, który odmawia spłaty długu. Czy możesz to zrobić\ndla mnie?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "A job, huh? ...All right.",
+      "pl": "Praca, co? ...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "I know this may be a boring job for someone called the\n\"Dragon of Gion,\" but you're the only man I can trust.",
+      "pl": "Wiem, że to może być nudna robota dla kogoś zwanego \"Smokiem\nz Gion,\" ale jesteś jedynym człowiekiem, któremu ufam."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "The debtor, Shokichi, lives in the poor part of Rakugai called\nNagayamachi. You'll find him there.",
+      "pl": "Dłużnik, Shokichi, mieszka w biednej części Rakugai,\nzwanej\nNagayamachi. Znajdziesz go tam."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "file": "uid017c021d.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 11,
+  "word_count": 138,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I think I've trained enough here.\n I think I'll train some more at Koetsu's place...)",
+      "pl": "(Myślę, że dosyć potrenowałem tutaj.\n Chyba pójdę popraktykować jeszcze do Koetsu...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Shibusawa isn't here...\n I can't come here anymore...)",
+      "pl": "(Shibusawa nigdzie nie ma...\n Nie mogę tu już wracać...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(...The dojo's closed.\n Did something happen?\n I'll come back later and check again...)",
+      "pl": "(...Dojo zamknięte.\n Coś się stało?\n Wracam później, żeby to sprawdzić...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>teahouse<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać staruszka do <Color:255,200,200,255>herbaciarni<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "(I have to go <Color:255,200,200,255>gambling<Color:Default> with the old man now...)",
+      "pl": "(Muszę teraz zagrać ze staruszkiem w <Color:255,200,200,255>gry hazardowe<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "(I have to take the old man to see a <Color:255,200,200,255>misemono<Color:Default> show now...)",
+      "pl": "(Muszę teraz zabrać staruszka na <Color:255,200,200,255>przedstawienie\nmisemono<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "(I have to take the old man to an <Color:255,200,200,255>udon shop<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać staruszka do <Color:255,200,200,255>sklepu z udon<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>shogi parlor<Color:Default> now...)",
+      "pl": "(Muszę teraz zabrać staruszka do <Color:255,200,200,255>salonu shogi<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "(The sun's about to set...\n I have to take the old man to Gion's <Color:255,200,200,255>main gate<Color:Default>...)",
+      "pl": "(Słońce zaczyna zachodzić...\n Muszę zabrać staruszka do <Color:255,200,200,255>głównej bramy Gion<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(This looks like a dojo, but it seems to be closed at the moment.)",
+      "pl": "(Wygląda to na dojo, ale chwilowo jest zamknięte.)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "(This looks like a dojo, but it seems to be closed at the moment.)",
+      "pl": "(Wygląda to na dojo, ale chwilowo jest zamknięte.)"
+    }
+  ]
+}

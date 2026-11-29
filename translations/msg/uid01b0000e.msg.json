@@ -1,0 +1,39 @@
+{
+  "file": "uid01b0000e.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 4,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Right now I should be taking these two to Tsuruya...)",
+      "pl": "(Teraz powinienem zawieźć tych dwóch do Tsuruyi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę jak najszybciej dotrzeć do Tsuruyi.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(This is... a ryotei, right?\n But it doesn't look like they're open yet.)",
+      "pl": "(Czy to... ryotei?\nAle wygląda na to, że jeszcze nie otworzyli.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(This is... a ryotei, right?\n But it doesn't look like they're open yet.)",
+      "pl": "(Czy to... ryotei?\nAle wygląda na to, że jeszcze nie otworzyli.)"
+    }
+  ]
+}

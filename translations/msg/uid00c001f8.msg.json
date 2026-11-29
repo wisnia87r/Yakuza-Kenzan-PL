@@ -1,0 +1,39 @@
+{
+  "file": "uid00c001f8.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Some guy with an eyepatch was draggin' a yujo away with him.\nSay, weren't they headin' out through the main gate to leave Gion?",
+      "pl": "Jakiś typ z opaską na oku ciągnął ze sobą yujo.\nSłuchaj, czy nie wychodzili przez główną bramę, żeby\nopuścić Gion?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You saw the two of them?",
+      "pl": "Widziałeś ich obu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yeah. The man had a real menacin' look in his eye.\nAnd the yujo he took was still really young.",
+      "pl": "Tak. Ten mężczyzna miał naprawdę złowieszcze spojrzenie.\nA ta yujo, którą zabrał, była jeszcze bardzo młoda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I see. Thank you.",
+      "pl": "Rozumiem. Dziękuję."
+    }
+  ]
+}

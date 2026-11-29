@@ -1,0 +1,137 @@
+{
+  "cutscene": "c26_0030",
+  "par_file": "USRDIR/bin/auth/c26_0030/c26_0030.par",
+  "cmn_par": "C26_0030_cmn.par",
+  "line_count": 16,
+  "word_count": 70,
+  "entries": [
+    {
+      "track_offset": 41928,
+      "index": 0,
+      "start_frame": 407,
+      "end_frame": 509,
+      "en": "Now! Finish him, Kaede!",
+      "pl": "Teraz! Dobij go, Kaede!"
+    },
+    {
+      "track_offset": 41928,
+      "index": 1,
+      "start_frame": 744,
+      "end_frame": 844,
+      "en": "...Why did you come back?",
+      "pl": "...Dlaczego wróciłaś?"
+    },
+    {
+      "track_offset": 41928,
+      "index": 2,
+      "start_frame": 853,
+      "end_frame": 959,
+      "en": "You should have just let me go...",
+      "pl": "Powinnaś była mnie puścić..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 3,
+      "start_frame": 993,
+      "end_frame": 1038,
+      "en": "You're...",
+      "pl": "Ty jesteś..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 4,
+      "start_frame": 1079,
+      "end_frame": 1125,
+      "en": "Momiji...",
+      "pl": "Momiji..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 5,
+      "start_frame": 1148,
+      "end_frame": 1273,
+      "en": "What are you doing, Kaede!?\nKill him!",
+      "pl": "Co robisz, Kaede!?\nZabij go!"
+    },
+    {
+      "track_offset": 41928,
+      "index": 6,
+      "start_frame": 1298,
+      "end_frame": 1458,
+      "en": "That night was all a setup\nto lure you in and kill you.",
+      "pl": "Tej nocy to była zasadzka,\nby zwabić cię i cię zabić."
+    },
+    {
+      "track_offset": 41928,
+      "index": 7,
+      "start_frame": 1536,
+      "end_frame": 1611,
+      "en": "But, you...",
+      "pl": "Ale ty..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 8,
+      "start_frame": 1635,
+      "end_frame": 1693,
+      "en": "Y-You...",
+      "pl": "T-Ty..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 9,
+      "start_frame": 1754,
+      "end_frame": 1799,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 10,
+      "start_frame": 1881,
+      "end_frame": 2008,
+      "en": "But I am a shinobi.",
+      "pl": "Lecz jestem shinobi."
+    },
+    {
+      "track_offset": 41928,
+      "index": 11,
+      "start_frame": 2024,
+      "end_frame": 2093,
+      "en": "And I have my orders...",
+      "pl": "I mam rozkazy..."
+    },
+    {
+      "track_offset": 41928,
+      "index": 12,
+      "start_frame": 2171,
+      "end_frame": 2287,
+      "en": "I was worried about you.",
+      "pl": "Martwiłam się o ciebie."
+    },
+    {
+      "track_offset": 41928,
+      "index": 13,
+      "start_frame": 2311,
+      "end_frame": 2356,
+      "en": "Eh...?",
+      "pl": "Ehh...?"
+    },
+    {
+      "track_offset": 41928,
+      "index": 14,
+      "start_frame": 2417,
+      "end_frame": 2523,
+      "en": "Everyone at Kamenoya was worried too.",
+      "pl": "Wszyscy w Kamenoya też się martwili."
+    },
+    {
+      "track_offset": 41928,
+      "index": 15,
+      "start_frame": 2544,
+      "end_frame": 2660,
+      "en": "Stop wasting your time with this.",
+      "pl": "Przestań tracić na to czas."
+    }
+  ]
+}

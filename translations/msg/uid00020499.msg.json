@@ -1,0 +1,31 @@
+{
+  "file": "uid00020499.msg",
+  "speakers_hint": [
+    "Ninja #5"
+  ],
+  "line_count": 3,
+  "word_count": 71,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The <Color:255,255,0,255>Storage Lockers<Color:Default> in Gion is a most peculiar establishment.\nAnyone who leaves their luggage there always seems to lose their key.\n...I can't help but feel there's something supernatural going on.",
+      "pl": "Słyszałem, że <Color:255,255,0,255>skrytki bagażowe<Color:Default> w Gion to osobliwe miejsce.\nKażdy, kto tam zostawia bagaż, zdaje się gubić klucz... Nie mogę\nsię powstrzymać od myśli, że coś nadnaturalnego się dzieje."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Moreover, the luggage left in the lockers is said to contain<Color:255,255,0,255> valuable\nitems<Color:Default>. I'm looking for the wooden keys under orders from Koetsu-sama.\nIf you're interested, you might want to <Color:255,255,0,255>look around<Color:Default> for them too.",
+      "pl": "Ponadto, mówi się, że w skrytkach znajdują się <Color:255,255,0,255>cenne\nprzedmioty<Color:Default>. Szukam drewnianych kluczy na rozkaz Koetsu-sama.\nJeśli jest pan zainteresowany, może pan również <Color:255,255,0,255>się rozejrzeć<Color:Default>."
+    }
+  ]
+}

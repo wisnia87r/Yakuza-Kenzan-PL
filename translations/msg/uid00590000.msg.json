@@ -1,0 +1,327 @@
+{
+  "file": "uid00590000.msg",
+  "speakers_hint": [
+    "Fortune Teller",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 45,
+  "word_count": 559,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Eeeeek...!\nYou're too strong...!",
+      "pl": "Eeeeek...!\nJesteś zbyt silny...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "P-Please have mercy...!",
+      "pl": "P-Proszę, okaż miłosierdzie...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Good grief...\nHow long have you been pulling this scam?",
+      "pl": "No nie wierzę...\nJak długo już to robisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "W-We just started today.\nYou were our first mark.",
+      "pl": "Z-Zaczęliśmy dzisiaj.\nByłeś naszym pierwszym celem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "But... I didn't expect something like this to happen...",
+      "pl": "Ale... nie spodziewałem się, że coś takiego się\nwydarzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...I guess things don't always go the way my fortunes predict.\nI've come to my senses, thanks to you.",
+      "pl": "...Wygląda na to, że przepowiednie nie zawsze się\nsprawdzają.\nOdzyskałem rozsądek dzięki tobie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...I just knew 100両 was too much to ask for!",
+      "pl": "...Wiedziałem, że żądanie 100 両 to za dużo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I'll set more realistic prices from now on!\nGoing forward, I'll start by charging 10両 and work my way up!",
+      "pl": "Od teraz będę ustalał bardziej rozsądne ceny!\nNa początek poproszę o 10 両, a potem będę podnosił."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Take this talisman as a token of my gratitude.\nI spent all night muttering incantations and pouring my spiritual\nenergy into this evil-spirit-banishing talisman!",
+      "pl": "Przyjmij ten talizman jako wyraz wdzięczności. Całą noc\nmamrocząc inkantacje i wlewając w niego moją duchową energię,\nstworzyłem ten amulet odpędzający złe duchy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I insist that you accept it.\nNo need for modesty here.",
+      "pl": "Nalegam, żebyś go przyjął.\nNie ma potrzeby skromności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got a <Color:255,255,200,255>Snake Eyes Seal<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pieczęć Wężowych Oczu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "(How could a fake-looking talisman like this possibly drive away\n evil spirits!?)",
+      "pl": "(Jak taki tandetny talizman może odpędzić złe duchy!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Well then, I suppose I shall excuse myself.\nHeh heh heh heh... May fortune favor you in the days ahead!",
+      "pl": "W takim razie, wybacz mi odejście.\nHeh heh heh heh... Niech fortuna sprzyja ci w przyszłości!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Just a moment!\nHey, you, yes, you!\nWait up a minute!",
+      "pl": "Chwileczkę!\nHej, ty, tak, ty!\nPoczekaj chwilę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hm...?\nWhat do you want?",
+      "pl": "Hm...?\nCzego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "You're in big, big trouble! If you persist down your current path,\na swift descent into the underworld awaits you!\nYour future appears most dire indeed, I daresay!",
+      "pl": "Spodziewają cię wielkie kłopoty! Jeśli tak dalej pójdzie,\nczeka cię szybki upadek w otchłań!\nTwoja przyszłość wygląda naprawdę ponuro, śmiem twierdzić!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "W-What's with you?",
+      "pl": "C-Co się z tobą dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "I am a fortune teller said to eclipse even the great Abe no Seimei.\nThere is no one beneath the heavens who can compare to me.",
+      "pl": "Mówią o mnie, że góruję nawet nad wielkim Abe no Seimei.\nNie ma pod niebem nikogo, kto by się ze mną równał."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Through the art of my fortune-telling, the future of any person\ncan be instantly revealed.",
+      "pl": "Poprzez sztukę przepowiadania przyszłości, los każdej\nosoby\nmożna natychmiast ujawnić."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "A shadow lingers just behind you... a messenger sent forth from\nthe land of Yomi.",
+      "pl": "Tuż za tobą czai się cień... posłaniec wysłany z\nkrainy Yomi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "It's terrifying! Terrifying!\nI'm trembling where I stand...",
+      "pl": "Przerażające! Strasznie przerażające!\nDrżę na całym ciele..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "You see a messenger from Yomi, the underworld...?",
+      "pl": "Widzisz posłańca z Yomi, świata podziemnego...?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Precisely.\nOne might liken it to a shinigami, a \"death god.\"",
+      "pl": "Dokładnie.\nMożna by go porównać do shinigami, „boga śmierci”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Should things proceed as they are, you and those in your\ncompany shall find yourselves bound for the depths of\ndamnation!",
+      "pl": "Jeśli sprawy tak się potoczą, ty i ci, którzy\ncię otaczają, skończycie na dnie\npiekła!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "...Sounds like you're full of it.\nAre you being serious?",
+      "pl": "...Brzmi to jak bzdury.\nCzy mówisz poważnie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Most certainly!",
+      "pl": "Całkowicie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "But! Even for someone as inevitably doomed as yourself, I still\nsense a singular ray of hope! There is one way, and one alone,\nby which you may yet be saved!",
+      "pl": "Lecz! Nawet dla kogoś tak nieuchronnie skazanego jak ty,\nwyczuwam promyk nadziei! Jest tylko jeden sposób, i tylko\njeden, na który możesz jeszcze liczyć!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "...And what is that?",
+      "pl": "...A jakiż to sposób?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "Simply by purchasing this sacred talisman!",
+      "pl": "Po prostu kup ten święty talizman!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "A talisman?",
+      "pl": "Talizman?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Indeed.",
+      "pl": "Rzeczywiście."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "I, the most renowned fortune teller in all of Kyo, spent one night\ninfusing this talisman with sacred murmurings that ward off evil.\nI daresay it is a masterpiece imbued with my heart and soul.",
+      "pl": "Ja, najsłynniejszy przepowiadacz przyszłości w całym\nKioto, spędziłem noc, nasycając ten talizman świętymi\nszeptami, które odpędzają zło. Powiedzmy, że to\narcydzieło, w które włożyłem całe serce i duszę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "With this talisman in your possession, even the dreadful\nshinigami haunting you shall retreat in fear. Surely a solitary\ntalisman is but a small price to pay for one's salvation.",
+      "pl": "Z tym talizmanem w posiadaniu, nawet straszliwe shinigami,\nktóre cię prześladuje, wycofa się w strachu. Z pewnością\nsamotny talizman to niewielka cena za ocalenie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "...Well, how much do you want for it?",
+      "pl": "...No dobrze, ile za niego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "Only a mere 100両!!!\nA trifling price to pay when weighed against the lives of those\nyou hold dear.",
+      "pl": "Zaledwie 100 ryo!!!\nBłaha cena w porównaniu z życiem tych, których kochasz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "...I think I've heard enough. I'm leaving.",
+      "pl": "...Myślę, że dosyć tego. Odchodzę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "Ah, hold on just a moment!\nIf that price felt a touch too steep...\nI'll do 80両! How does 80両 sound!?",
+      "pl": "Ach, poczekaj chwilę!\nJeśli ta cena wydała ci się zbyt wysoka...\nZrobię 80 ryo! Co powiesz na 80 ryo?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "There's no way I'd ever pay that much.\n...Goodbye.",
+      "pl": "Nigdy bym tyle nie zapłacił.\n...Żegnaj."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "Heh heh heh...\nKeep on your current path and you'll be going straight to hell.\nIt's just like I predicted, no?",
+      "pl": "Heh heh heh...\nIdź dalej tą drogą, a prosto do piekła.\nTak jak przewidziałem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "...What the-!?\n...Who are these guys?",
+      "pl": "...Co do diabła-!?\n...Kim są ci ludzie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "Heh heh heh...\nThey are messengers from Yomi, shinigami no less.\nHas my prophecy not come to fruition?",
+      "pl": "Heh heh heh...\nTo posłańcy z Yomi, prawdziwi shinigami.\nCzy moja przepowiednia się nie spełniła?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 31,
+      "en": "Heh heh heh...\nAll right, boys!\nCast this cheapskate wretch into the depths of hell!",
+      "pl": "Heh heh heh...\nNo dobrze, chłopaki!\nRzućcie tego skąpca w otchłań piekła!"
+    }
+  ]
+}

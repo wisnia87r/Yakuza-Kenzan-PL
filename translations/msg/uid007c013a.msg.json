@@ -1,0 +1,25 @@
+{
+  "file": "uid007c013a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Commoner"
+  ],
+  "line_count": 2,
+  "word_count": 16,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Do you know a man named Koetsu?",
+      "pl": "Czy znasz człowieka o imieniu Koetsu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sure, he lives a little ways past Shijo Bridge.",
+      "pl": "Owszem, mieszka niedaleko Mostu Shijo."
+    }
+  ]
+}

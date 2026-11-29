@@ -1,0 +1,32 @@
+{
+  "file": "uid000201b6.msg",
+  "speakers_hint": [
+    "Sour-Looking Man",
+    "Worried Man"
+  ],
+  "line_count": 3,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "It seems like there was some kinda fight 'round here.",
+      "pl": "Wygląda na to, że niedawno doszło tutaj do jakiejś\nbójki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Really? Things have been gettin' pretty dangerous lately, what\nwith that big fire at Tsuruya and all...",
+      "pl": "Naprawdę? Ostatnio zrobiło się tu niebezpiecznie,\nzwłaszcza po pożarze w Tsuruya..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Yeah... You never know what might happen.\nWe've both gotta be careful.",
+      "pl": "Tak... Nigdy nie wiadomo, co może się przydarzyć.\nMusimy obaj uważać."
+    }
+  ]
+}

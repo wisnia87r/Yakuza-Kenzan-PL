@@ -1,0 +1,45 @@
+{
+  "file": "gion00000003.msg",
+  "speakers_hint": [
+    "Cash-Strapped Playboy"
+  ],
+  "line_count": 5,
+  "word_count": 51,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey bro, lend me a little money, will ya!?",
+      "pl": "Hej, brachu, pożycz mi trochę pieniędzy, no co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You've gotta be loaded if you're in a place like this!\nSo don't even think about refusin' me!",
+      "pl": "Musisz mieć niezłe pieniądze, skoro tu przyszedłeś!\nNie waż się mi odmówić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh... J-Just what kinda monster are ya...?\nP-Please, take this and forgive me, okay?",
+      "pl": "Ugh... J-Jaki ty jesteś potwór...\nP-Proszę, weź to i daruj mi, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ugh... J-Just what kinda monster are ya...?",
+      "pl": "Ugh... J-Jaki ty jesteś potwór...?"
+    }
+  ]
+}

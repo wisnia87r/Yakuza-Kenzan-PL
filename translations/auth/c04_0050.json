@@ -1,0 +1,89 @@
+{
+  "cutscene": "c04_0050",
+  "par_file": "USRDIR/bin/auth/c04_0050/c04_0050.par",
+  "cmn_par": "C04_0050_cmn.par",
+  "line_count": 10,
+  "word_count": 44,
+  "entries": [
+    {
+      "track_offset": 3440,
+      "index": 0,
+      "start_frame": 794,
+      "end_frame": 902,
+      "en": "...So this is Gion.",
+      "pl": "...Więc to Gion."
+    },
+    {
+      "track_offset": 3440,
+      "index": 1,
+      "start_frame": 911,
+      "end_frame": 999,
+      "en": "Quite a place, isn't it?",
+      "pl": "Niezwykłe miejsce, prawda?"
+    },
+    {
+      "track_offset": 3440,
+      "index": 2,
+      "start_frame": 1009,
+      "end_frame": 1163,
+      "en": "Everything can be bought with money here, even dreams.",
+      "pl": "Tutaj za pieniądze można kupić wszystko, nawet marzenia."
+    },
+    {
+      "track_offset": 3440,
+      "index": 3,
+      "start_frame": 1171,
+      "end_frame": 1294,
+      "en": "In Gion, the rich man is king.",
+      "pl": "W Gion rządzi pieniądz."
+    },
+    {
+      "track_offset": 3440,
+      "index": 4,
+      "start_frame": 1863,
+      "end_frame": 1911,
+      "en": "Ukiyo...?",
+      "pl": "Ukiyo...?"
+    },
+    {
+      "track_offset": 3440,
+      "index": 5,
+      "start_frame": 1929,
+      "end_frame": 2000,
+      "en": "Hm...? Oh...",
+      "pl": "Hm...? Och..."
+    },
+    {
+      "track_offset": 3440,
+      "index": 6,
+      "start_frame": 2022,
+      "end_frame": 2114,
+      "en": "She's a beauty, isn't she?",
+      "pl": "Prawdziwa piękność, co?"
+    },
+    {
+      "track_offset": 3440,
+      "index": 7,
+      "start_frame": 2223,
+      "end_frame": 2294,
+      "en": "What's the matter?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "track_offset": 3440,
+      "index": 8,
+      "start_frame": 2294,
+      "end_frame": 2365,
+      "en": "Have you fallen in love already?",
+      "pl": "Już się zauroczyłeś?"
+    },
+    {
+      "track_offset": 3440,
+      "index": 9,
+      "start_frame": 2374,
+      "end_frame": 2451,
+      "en": "Uh, n-no...",
+      "pl": "U-uh... Nie..."
+    }
+  ]
+}

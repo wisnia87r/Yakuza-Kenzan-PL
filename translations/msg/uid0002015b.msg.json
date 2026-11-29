@@ -1,0 +1,340 @@
+{
+  "file": "uid0002015b.msg",
+  "speakers_hint": [
+    "Udon Shop Clerk",
+    "Kiryu"
+  ],
+  "line_count": 47,
+  "word_count": 708,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I wanna stock up on more of that popular 7-blend togarashi.\nCould ya please tell the person who makes it to come by?\nCome back soon now, y'hear?",
+      "pl": "Chciałbym dokupić trochę tej popularnej siedmiogwiazdkowej\ntogarashi. Czy mógłbyś poprosić osobę, która ją robi, żeby\nwpadła? Wracaj szybko, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "If ya bring me somethin' that could be popular, I'll pay ya for it.\nGot anythin' good on ya right now?",
+      "pl": "Jeśli przyniesiesz mi coś, co może się spodobać, zapłacę\nci za to.\nMasz coś dobrego przy sobie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "...I don't know why, but our shop hasn't been doin' too well lately...",
+      "pl": "...Nie wiem dlaczego, ale nasz sklep ostatnio nie idzie\nzbyt dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hm, what's wrong?",
+      "pl": "Hm, co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "The number of customers hasn't been increasin' much lately.\nIt's actually startin' to decline, in fact.\nWhat should I do?",
+      "pl": "Liczba klientów ostatnio nie wzrasta.\nWręcz przeciwnie, zaczyna spadać.\nCo powinienem zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "How about dropping your prices?",
+      "pl": "A co z obniżką cen?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Even if that brings in more customers, profits would drop\naccordingly, so I can't just slash prices.\nI'd rather not go that route.",
+      "pl": "Nawet jeśli to przyciągnie więcej klientów, zyski by spadły,\nwięc nie mogę po prostu obniżyć cen. Wolałbym tego uniknąć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "What about changing the flavor of the udon?",
+      "pl": "A co z zmianą smaku udonu?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "...We'd lose our regulars if we changed the udon flavor we've\nkept for over ten years.\nThat's not something I can do.",
+      "pl": "...Stracilibyśmy stałych klientów, gdybyśmy zmienili smak\nudonu, który utrzymujemy od ponad dziesięciu lat. Nie mogę\ntego zrobić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Only the owner can make that call.\nI think it's the best idea too, but unless the boss says it, it's no\n happenin'...",
+      "pl": "Tylko właściciel może podjąć taką decyzję. Myślę, że to\nnajlepszy pomysł, ale dopóki szef nie powie, nic się nie\nwydarzy..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "How about trying out a new spice?",
+      "pl": "A co z wypróbowaniem nowej przyprawy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "If just addin' a new spice brings in more customers, that'd be\na dream come true.",
+      "pl": "Jeśli dodanie nowej przyprawy przyciągnęłoby więcej\nklientów,\nbyłoby to spełnienie marzeń."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "I doubt it's going to be as easy as that, but it might be worth a\nshot.",
+      "pl": "Wątpię, że to będzie takie proste, ale może warto\nspróbować."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "If ya bring me somethin' that could be popular, I'll pay ya for it.\nGot anythin' good on ya right now?",
+      "pl": "Jeśli przyniesiesz mi coś, co może się spodobać, zapłacę\nci za to.\nMasz coś dobrego przy sobie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "What's that?\nThere's no way I can serve that to customers!",
+      "pl": "Co to jest?\nNie ma mowy, żebym to podawał klientom!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Don't have anythin' good right now?\nWell, nothin' I can do then.\nAll right, see ya.",
+      "pl": "Nie masz nic dobrego?\nNo cóż, nic nie poradzę.\nDobrze, do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I think usin' a plain mandarin orange is a bit of a stretch.\nSorry, but I'll have to pass on that idea.",
+      "pl": "Użycie zwykłej mandarynki wydaje mi się trochę naciągane.\nPrzykro mi, ale nie mogę się na to zgodzić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "...Kinda wanna try it, but I don't think that alone has enough\nappeal to attract more customers. Sorry, but I'll have to pass.",
+      "pl": "...Chciałbym spróbować, ale wątpię, że to wystarczy,\nby przyciągnąć więcej klientów. Przykro mi, ale nie mogę\nsię na to zgodzić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "In that case, since it's already sometimes used as a hidden\ningredient in udon toppings or broth, it wouldn't really be\nsomething new.",
+      "pl": "W takim razie, skoro już jest czasami używane jako ukryty\nskładnik w dodatkach do udonu lub bulionie, to nie będzie to\nnic nowego."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "In that case, it's already something we use, and people who\nlike spicy stuff sprinkle it on, so it's not exactly new or anythin'.",
+      "pl": "W takim razie to już używamy, a ludzie, którzy lubią\nostre,\nsypią to na wierzch, więc to nie jest nic nowego."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Something made from togarashi and two other ingredients?\nWell then, wanna let me stock it and see if it becomes popular?",
+      "pl": "Coś z togarashi i jeszcze dwóch składników?\nNo to może wystawię to i zobaczę, czy się sprzeda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "(The togarashi seller said it's still far from his ideal flavor,\n but I'm curious how it'll turn out.)",
+      "pl": "(Sprzedawca togarashi mówił, że to jeszcze nie jest\nidealny smak,\nalec jestem ciekaw, jak to wyjdzie.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "...Well, customer traffic hasn't improved much, but it's richer\nin flavor than regular chili powder, so it's not all bad.",
+      "pl": "...No cóż, ruch klientów się nie poprawił, ale ma bogatszy\nsmak\nniż zwykła papryczka chili, więc nie jest tak źle."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "For now, here's <Color:255,255,200,255>33文<Color:Default> for this 3-blend togarashi.",
+      "pl": "Na razie, oto <Color:255,255,200,255>33文<Color:Default> za to togarashi z trzema składnikami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "You got <Color:255,255,200,255>33文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>33文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "If ya happen to come across anything better, be sure to let me\nknow, all right?",
+      "pl": "Jeśli natrafisz na coś lepszego, koniecznie daj mi znać,\ndobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "Ya already showed me that 3-blend togarashi.\nIf ya find anything better than that, be sure to give 'em to me, yeah?",
+      "pl": "Już mi pokazałeś to togarashi z trzema składnikami.\nJeśli znajdziesz coś lepszego, koniecznie mi to przynieś,\ntak?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "Something made from togarashi and four other ingredients?\nWell then, wanna let me stock it and see if it becomes popular?",
+      "pl": "Coś z togarashi i czterema składnikami?\nNo to może wystawię to i zobaczę, czy się sprzeda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "(The togarashi seller said this one's closer to his ideal flavor...\n I might be able to sell it for a good price.)",
+      "pl": "(Sprzedawca togarashi mówił, że to bliżej jego idealnego\nsmaku...\nMoże uda mi się to sprzedać za dobrą cenę.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "...Looks like customer traffic has increased a bit.\nIt seems to pair better with udon than previous condiments,\nand the response has been pretty favorable.",
+      "pl": "...Wygląda na to, że ruch klientów trochę wzrósł. Zdaje się,\nże lepiej pasuje do udonu niż poprzednie przyprawy, i reakcje\nsą całkiem pozytywne."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "I'll pay ya <Color:255,255,200,255>555文<Color:Default> for this 5-blend togarashi.",
+      "pl": "Zapłacę ci <Color:255,255,200,255>555文<Color:Default> za to togarashi z pięcioma składnikami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "You got <Color:255,255,200,255>555文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>555文<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "But honestly, it's still not quite reached the level where I'd fully\nadopt it. If ya find anything even better, be sure to tell me, yeah?",
+      "pl": "Ale szczerze mówiąc, to jeszcze nie osiągnęło poziomu,\nprzy którym bym to w pełni zaakceptował. Jeśli znajdziesz\ncoś lepszego, koniecznie mi powiedz, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "Ya already showed me that 5-blend togarashi.\nIf ya find anything better than that, be sure to give 'em to me, yeah?",
+      "pl": "Już mi pokazałeś to togarashi z pięcioma składnikami.\nJeśli znajdziesz coś lepszego, koniecznie mi to przynieś,\ntak?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "Something made from togarashi and six other ingredients?\nWell then, wanna let me stock it and see if it becomes popular?",
+      "pl": "Coś z togarashi i sześcioma składnikami? No to może\nspróbuję to wystawić i zobaczyć, czy się sprzeda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "(The togarashi seller claimed this is his ideal flavor...\n I wonder if it's really as good as he says.)",
+      "pl": "(Sprzedawca togarashi twierdzi, że to jego idealny smak…\nZastanawiam się, czy naprawdę jest tak dobry, jak mówi.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "...I can hardly believe it, but thanks to this, customer numbers\nhave seriously shot up. The harmony of flavors from those\nseven ingredients seems to be a huge hit.",
+      "pl": "...Niemogę w to uwierzyć, ale dzięki temu liczba klientów\nznacznie wzrosła. Harmonia smaków tych siedmiu składników\nwydaje się być ogromnym sukcesem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "I'll pay ya <Color:255,255,200,255>7777文<Color:Default> for this 7-blend togarashi.\nI absolutely must have it!",
+      "pl": "Zapłacę ci <Color:255,255,200,255>7777文<Color:Default> za to togarashi z siedmioma\nskładnikami. Absolutnie muszę je mieć!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 50,
+      "en": "You got <Color:255,255,200,255>7777文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>7777文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "Also, I'd like to stock more of this 7-blend togarashi, so please\ntell the person who makes it to come by the shop.\nWell then, I'm countin' on ya.",
+      "pl": "Chciałbym również wystawić więcej tego togarashi\nz siedmioma składnikami, więc poproś osobę, która je robi,\nżeby wpadła do sklepu. No cóż, liczę na ciebie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Lower The Prices",
+      "pl": "Obniż ceny"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Change Udon Flavor",
+      "pl": "Zmień smak udonu"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Add New Spices",
+      "pl": "Dodaj nowe przyprawy"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    }
+  ]
+}

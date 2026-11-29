@@ -1,0 +1,68 @@
+{
+  "file": "uid00020050.msg",
+  "speakers_hint": [
+    "Aggressive Wakashu",
+    "Loud Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 103,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey there~! We're here to collect the moneyyy!",
+      "pl": "Hej tam~! Przyszliśmy po pieniądze!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, perhaps that old guy was loaded after all!\nCould ya imagine that? Hahaha!",
+      "pl": "Hej, może ten staruszek jednak miał sakiewkę pełną?\nWyobraź sobie tylko! Hahaha!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Heh heh heh...\nOne look at your face and I can already tell how it went.\nLooks like ya didn't get any money out of him.",
+      "pl": "Heh heh heh...\nPatrząc na twoją minę, od razu widzę, jak poszło.\nWygląda na to, że nie udało ci się nic wyciągnąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Well then, will ya pay us the full amount we agreed upon?",
+      "pl": "No dobrze, czy zapłacisz nam całą kwotę, o której się\numówiliśmy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Take it.",
+      "pl": "...Weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You paid <Color:255,255,200,255>5両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>5両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Heh heh heh... Yep, it's all there!\nAll right then, see ya 'round!",
+      "pl": "Heh heh heh... Tak, wszystko się zgadza!\nNo dobrze, do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(...Damn. Well, I may as well see what I can get in exchange for\n that scribble he gave me. A little money's better than none.)",
+      "pl": "(...Cholera. Cóż, może sprawdzę, co mogę dostać w zamian\nza ten szkic, który mi dał. Lepszy grosz niż wcale.)"
+    }
+  ]
+}

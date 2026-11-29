@@ -1,0 +1,52 @@
+{
+  "file": "uid067c058d.msg",
+  "speakers_hint": [
+    "Musashi"
+  ],
+  "line_count": 6,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's something on the ground...)",
+      "pl": "(Leży tu coś na ziemi...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take the <Color:255,255,200,255>Passion Pill<Color:Default>?",
+      "pl": "Podnieść <Color:255,255,200,255>Pigułkę Żywiołowości<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Passion Pill<Color:Default>.",
+      "pl": "Otrzymano <Color:255,255,200,255>Pigułkę Żywiołowości<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Zostawię to tutaj na razie...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Podnieś"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie podnoś"
+    }
+  ]
+}

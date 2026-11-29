@@ -1,0 +1,395 @@
+{
+  "file": "uid01020063.msg",
+  "speakers_hint": [
+    "Sick Man",
+    "Kiryu",
+    "Doctor",
+    "StandM",
+    "0",
+    "Ken-san",
+    "Wakamatsu",
+    "dummy"
+  ],
+  "line_count": 54,
+  "word_count": 518,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Uuh... Ugh...",
+      "pl": "Ugh... Augh..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sorry about the wait.\nI've brought a doctor.",
+      "pl": "Przepraszam za czekanie.\nPrzyprowadziłem lekarza."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "S-Sorry for the trouble...",
+      "pl": "P-Przepraszam za kłopoty..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Hmm... Let me take a look.",
+      "pl": "Hmm... Pozwól, że to obejrzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Mmm. I see. I recognize these symptoms.\nWait just a moment and I'll make some medicine.",
+      "pl": "...Mmm. Widzę. Rozpoznaję te objawy.\nPoczekaj chwilę, przygotuję lekarstwo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...It's ready.\nHere, drink the whole thing.",
+      "pl": "...Gotowe.\nWypij to wszystko na raz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "*gulp*... *gulp*...",
+      "pl": "*chlap*... *chlap*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "...How do you feel?",
+      "pl": "...Jak się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Ugh...\n...W-Wait, what's this?\nWow! It doesn't hurt at all anymore!!",
+      "pl": "Augh...\n...Czekaj, co się dzieje?\nWow! Już w ogóle nie boli!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "...!!",
+      "pl": "...!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Heh...",
+      "pl": "Heh..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "T-This is incredible! You're amazin'!\nA miracle worker! You saved me...!\nThank you so, so much!!",
+      "pl": "T-To niewiarygodne! Jesteś niesamowity!\nCudotwórca! Uratowałeś mnie...!\nDziękuję ci bardzo, bardzo!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "This is to cover the treatment.\nPlease, take it with my thanks.",
+      "pl": "To na pokrycie leczenia.\nProszę, przyjmij to jako wyraz wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "And I owe you as well.\nThis is to show my gratitude.",
+      "pl": "Ja również jestem ci wdzięczny.\nNaprawdę potrzebowałem twojej pomocy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Well then, see ya later! And thanks again!\nWoo-hoo!",
+      "pl": "No to do widzenia! I jeszcze raz dziękuję!\nWoo-hoo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Hmm... Perhaps the recovery was a bit too energetic...",
+      "pl": "Hmm... Wygląda na to, że rekonwalescencja przebiegła\nzbyt burzliwie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "I owe you my thanks too.\nI really needed your help.",
+      "pl": "Ja również jestem ci wdzięczny.\nNaprawdę potrzebowałem twojej pomocy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "It's not a big deal...\nIt's only natural for a doctor to help the sick.",
+      "pl": "To nic wielkiego...\nTo naturalne, że lekarz pomaga chorym."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "...My name's Doctor Ken.\nNice to meet you.",
+      "pl": "Nazywam się Doktor Ken.\nMiło mi pana poznać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Well, well, look who it is.\nShould I be surprised it's Ken-san, the quack doctor?",
+      "pl": "No, no, spójrz, kto tu się nawinął.\nCzy powinienem się zdziwić, że to Ken-san, szarlatan?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "W-Wakamatsu...!",
+      "pl": "Wakamatsu...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "And who are you?",
+      "pl": "A ty kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "That's pretty rude, asking about me like that.",
+      "pl": "To dość niegrzeczne, wypytywanie o mnie w ten sposób."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "The name's Wakamatsu.\nI'm Gion's best doctor, and don't you forget it!",
+      "pl": "Mam na imię Wakamatsu.\nJestem najlepszym lekarzem w Gion, żeby pan o tym nie\nzapomniał!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "Hmph... Some doctor he is...",
+      "pl": "Hmph... Cóż to za lekarz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "Oh? And this is coming from the quack who killed someone?\nYou're the last person who should be talking, Ken-san.",
+      "pl": "Oho? A to mówi szarlatan, który kogoś zabił?\nPan jest ostatnią osobą, która powinna się wypowiadać,\nKen-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "He... killed someone?",
+      "pl": "On... kogoś zabił?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "Huh?\nYou didn't know?",
+      "pl": "Co?\nNie wiedziałeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "A while back, Ken-san here messed up so badly he ended up\nkilling the person he was trying to treat.",
+      "pl": "Pewien czas temu Ken-san tak się pomylił, że\nzabił osobę, którą próbował leczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "...Is that true?",
+      "pl": "...Czy to prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "After that, everyone started calling him \"Killer Ken\"!",
+      "pl": "Potem wszyscy zaczęli nazywać go „Killer Ken”!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 50,
+      "en": "He used to be known as \"Gion's Famous Doctor,\" but no one's\ntrusted him ever since that incident.",
+      "pl": "Kiedyś był znany jako „Słynny Lekarz Gion”, ale nikt\nnie ufał mu od tego czasu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "I thought he'd have left town by now, but for some reason he's\nstill sticking around in Gion...\nHey Ken-san, why don't you hurry up and get lost already!?",
+      "pl": "Myślałem, że dawno opuścił miasto, ale z jakiegoś\npowodu nadal kręci się po Gion...\nNo, Ken-san, pospiesz się i znikaj stąd!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 52,
+      "en": "You son of a bitch...\nI've let you run your mouth for long enough already...!",
+      "pl": "Ty sukinsyn...\nJuż dosyć znosiłem twoje wywody...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 53,
+      "en": "It's fine...",
+      "pl": "Wszystko w porządku..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 54,
+      "en": "But...!",
+      "pl": "Ale...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 55,
+      "en": "He's right. I did kill one of my patients.\nI only have myself to blame.",
+      "pl": "Ma rację. Zabiłem jednego ze swoich pacjentów.\nSam jestem sobie winien."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 56,
+      "en": "It's a doctor's job to save lives, and that's why what I did...\nWas the worst thing a doctor could ever do.",
+      "pl": "Praca lekarza polega na ratowaniu życia i dlatego to, co\nzrobiłem...\nByło najgorszą rzeczą, jaką lekarz mógłby zrobić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 57,
+      "en": "...There's no excuse for it.\nI did something that can never be taken back...",
+      "pl": "...Nie ma dla tego wytłumaczenia.\nZrobiłem coś, czego nie da się odkręcić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 58,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 59,
+      "en": "Heh heh heh... Now ya get it. Good job! \nNow pack your shit and get out of here, you mopey fool!",
+      "pl": "Heh heh heh... No, teraz rozumiesz. Brawo! \nSpakuj się i zmykaj stąd, ty nieszczęśniku!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 60,
+      "en": "Gion has its new \"Famous Doctor,\" Wakamatsu-sama!\nThere's no place here for a quack like you, Ken-san.",
+      "pl": "Gion ma teraz nowego „Słynnego Lekarza”, Wakamatsu-sama!\nNie ma tu miejsca dla szarlatana takiego jak ty,\nKen-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 61,
+      "en": "Bwahaha!\nSo long! Farewell!\nThanks for all your \"hard work\"!",
+      "pl": "Bwahaha!\nŻegnaj! Do widzenia!\nDziękuję za całą tę „pracę”!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 66,
+      "en": "I'm sorry...\nI didn't mean to make you sit through my pathetic story.",
+      "pl": "Przepraszam...\nNie chciałem, żebyś musiał słuchać mojej żałosnej\nhistorii."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 67,
+      "en": "Yes, it's just as he said, I'm a doctor who killed a patient.\nBecause of that, I've lost the trust of everyone in Gion.",
+      "pl": "Tak, to prawda. Jestem lekarzem, który zabił pacjenta.\nZ tego powodu straciłem zaufanie wszystkich w Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 68,
+      "en": "Once a doctor loses people's trust, it's all over.\nJust like he said... I'm thinking of leaving this place soon.",
+      "pl": "Gdy lekarz straci zaufanie ludzi, to z nim koniec.\nTak jak powiedział... Myślę, że wkrótce stąd odejdę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 69,
+      "en": "Truthfully, though... I want to keep working as a doctor here in\nGion, the place that raised me...",
+      "pl": "W głębi duszy jednak... Chcę dalej pracować jako lekarz\ntutaj, w Gion,\nmiejscu, które mnie wychowało..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 70,
+      "en": "Ken-san...",
+      "pl": "Ken-san..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 71,
+      "en": "Take care.\nThanks for believing in someone like me today.",
+      "pl": "Życzę ci wszystkiego dobrego.\nDziękuję, że dziś we mnie uwierzyłeś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 73,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

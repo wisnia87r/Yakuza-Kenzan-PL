@@ -1,0 +1,234 @@
+{
+  "file": "uid00020409.msg",
+  "speakers_hint": [
+    "Hanaoka",
+    "Kiryu",
+    "Kyorokyoro",
+    "Mob",
+    "Customer",
+    "01020431",
+    "Old Lady from Kyo",
+    "01020432"
+  ],
+  "line_count": 31,
+  "word_count": 259,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah, if it isn't you again...\nDo you need something?",
+      "pl": "Ach, znowu ty...\nCzego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Nah, I came across this sword.\nThought I'd give it to you.",
+      "pl": "Nie, znalazłem ten miecz.\nChciałem ci go dać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "What's special about it?",
+      "pl": "Co w nim takiego wyjątkowego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "It's a lucky sword that's supposed to attract people.\nThey say it'll make your business thrive.",
+      "pl": "To szczęśliwy miecz, który ponoć przyciąga klientów.\nPodobno dzięki niemu twój interes rozkwitnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You handed over the <Color:255,255,200,255>Beckoning Sword<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Miecz Wabiący<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Are you sure? Thank you very much.\nIt's all about havin' a positive mindset, after all.\nWell then, let's see...",
+      "pl": "Jesteś pewien? Bardzo dziękuję.\nPrzecież wszystko zależy od pozytywnego nastawienia.\nNo dobrze, popatrzmy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "*rumble rumble*...",
+      "pl": "*grzmot*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Oh! I can hear footsteps comin'!",
+      "pl": "Och! Słyszę kroki!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "*rumble rumble*...",
+      "pl": "*grzmot*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "They're gettin' closer and closer!\nThis sword's the real deal!\nEveryone! Welcome to the Hanaokayaaaa~♪",
+      "pl": "Zbliżają się coraz bliżej!\nTen miecz to prawdziwa gratka!\nWszyscy! Witajcie w Hanaokayaaaa~♪"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Welcome to...\nHuh!?",
+      "pl": "Witajcie w...\nHę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Hey! I'll kill you!",
+      "pl": "Hej! Zastrzelę cię!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Oh dear? Such... energetic customers...\nWhy does it look like they're about to wreck the place...?",
+      "pl": "Och, cóż... Tacy energiczni goście...\nCzemuż to wygląda na to, że zaraz wszystko rozbiją...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Huh!?",
+      "pl": "Hę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "H-Hold on a second!\nW-What's going on here!?",
+      "pl": "P-Poczekajcie chwilę!\nC-Co tu się dzieje?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "(...So that's why that merchant was so desperate to sell it...)",
+      "pl": "(...Właśnie dlatego ten kupiec tak bardzo chciał się go\npozbyć...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Hey, don't just stand there! Do something!",
+      "pl": "Hej, nie stój tak! Zrób coś!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "R-Right.",
+      "pl": "T-Tak jest."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "This here's specially made. You won't find it anywhere else!",
+      "pl": "To wyjątkowy wyrób. Nie znajdziesz go nigdzie indziej!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "But for a lovely lady like you, I'll sell it for just <Color:255,255,200,255>1,000文<Color:Default>!",
+      "pl": "Ale dla tak uroczej damy sprzedam go za jedyne <Color:255,255,200,255>1,000 mon<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "My, you're quite the charmer.\nWell then, I suppose I'll take it...",
+      "pl": "No, całkiem niezły z ciebie łowca przygód.\nNo dobrze, chyba wezmę to..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "You! Wait!",
+      "pl": "Hej! Stój!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "That thing I bought from you broke right away!",
+      "pl": "Ej! Zaczekaj! Ta rzecz, którą od ciebie kupiłam, od razu\nsię zepsuła!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "W-What? That can't be...",
+      "pl": "C-Co? To niemożliwe..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Well!\nI almost fell for your nonsense too!\nHow awful!",
+      "pl": "No cóż!\nOmal nie dałem się nabrać na te bzdury!\nJakież to straszne!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "*sigh*...",
+      "pl": "*westchnienie*..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "What's wrong?",
+      "pl": "Co cię trapi?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Ah, it's nothing.\nBusiness just isn't goin' well...",
+      "pl": "Ach, nic takiego.\nPo prostu interesy nie idą dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "I'm confident in my talk, but unfortunately,\nI've got no eye for quality...",
+      "pl": "Jestem pewna swych słów, ale niestety,\nnie mam oka do jakości..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "*sigh*... I'm jealous of Keisuke...\nHe's got a real talent for pickin' good products...",
+      "pl": "*wzdycha*... Zazdroszczę Keisukemu...\nMa prawdziwy talent do wybierania dobrych produktów..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "(Hanaoka has no eye for products, and Keisuke can't talk...\n Neither shop seems to be doing well.)",
+      "pl": "(Hanaoka nie ma wyczucia w towarze, a Keisuke nie potrafi\nmówić... Wygląda na to, że żaden z tych sklepów nie radzi\nsobie zbyt dobrze.)"
+    }
+  ]
+}

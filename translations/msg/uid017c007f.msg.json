@@ -1,0 +1,555 @@
+{
+  "file": "uid017c007f.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Blacksmith",
+    "Blacksmith Guide: Services",
+    "Odachi Tutorial: Equipping",
+    "Bandit #1",
+    "Bandit #2",
+    "Bandit #3"
+  ],
+  "line_count": 77,
+  "word_count": 1034,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...This odachi of yours is pretty powerful. I like it.\nI'll buy the next one whenever it's ready.",
+      "pl": "Ten twój odachi jest całkiem potężny. Podoba mi się.\nKupię następny, jak tylko będzie gotowy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...You're handlin' it even better than I expected...\nTell me, what's your name?",
+      "pl": "...Radzisz sobie z nim nawet lepiej, niż się\nspodziewałem...\nPowiedz mi, jak masz na imię?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Kiryu... Kiryu Kazumanosuke.",
+      "pl": "...Kiryu... Kiryu Kazumanosuke."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Kiryu... sure. You can keep the odachi.\nYou'll need it if you're gonna face Shishido.",
+      "pl": "Kiryu... dobrze. Możesz zatrzymać ten odachi.\nBędziesz go potrzebował, jeśli zamierzasz zmierzyć się\nz Shishido."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'd be happy to take it.\nI'll make good use of it.",
+      "pl": "Z przyjemnością go przyjmę.\nDobrze go wykorzystam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "This here's where I work as a blacksmith.\nI can work on any swords ya find out there.",
+      "pl": "Tutaj pracuję jako kowal.\nMogę przerobić dowolny miecz, który znajdziesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Are ya familiar with what a blacksmith does?",
+      "pl": "Wiesz, czym zajmuje się kowal?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "No, not really. In my hometown there was someone who did\nsome swordsmithing on the side, but this is my first time meeting\na professional blacksmith.",
+      "pl": "Nie, tak naprawdę nie. W moim rodzinnym mieście był ktoś, kto\nprzy okazji zajmował się kowaniem mieczy, ale to moje pierwsze\nspotkanie z profesjonalnym kowalem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Hm.\n...Then let me explain.",
+      "pl": "Hm.\n...Pozwól, że ci to wyjaśnię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "The biggest difference is that I can both improve existing\nswords and create entirely new ones.",
+      "pl": "Największa różnica polega na tym, że mogę zarówno ulepszać\n istniejące miecze, jak i tworzyć zupełnie nowe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Strengthening an existing sword is called \"Tempering,\"\nand making a brand-new sword is called \"Forging.\"\nKeep that in mind.",
+      "pl": "Wzmocnienie istniejącego miecza nazywa się „hartowaniem”,\na stworzenie zupełnie nowego – „kucem”. Pamiętaj o tym."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Tempering: Strengthens a given sword.\nForging: Creates a new sword from a list of materials as well as\na pre-existing sword, which acts as the base.\n\n\"Tempering\" and \"Forging\" can be performed on all kinds\n of swords, including swords, kodachi, odachi, and kanabo.",
+      "pl": "Hartowanie: Wzmacnia dany miecz.\nKucie: Tworzy nowy miecz z listy materiałów oraz\n istniejącego miecza, który służy jako baza.\n\n„Hartowanie” i „Kucie” można wykonywać na wszystkich\n rodzajach mieczy, w tym na mieczach, kodachi, odachi\n i kanabo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Most blacksmiths only know how to forge new swords.\nI'm the only one in the world who can improve existing ones.",
+      "pl": "Większość kowali potrafi tylko kuć nowe miecze.\nJa jestem jedynym na świecie, który potrafi ulepszać\nistniejące."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Don't hurry to sell off your old weapons.\nYou should bring them to me instead.",
+      "pl": "Nie spiesz się z sprzedawaniem starych broni.\nPrzynieś je raczej do mnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Do you understand what I just told ya?",
+      "pl": "Czy rozumiesz, co ci powiedziałem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Yes, I do.",
+      "pl": "Tak, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "...Well, that's about the best explanation I could muster.\nDon't wanna confuse ya now. Next time you find a sword ya\nwanna improve, just bring it to me and I'll temper it for cheap!",
+      "pl": "...No cóż, to chyba najlepsze wyjaśnienie, jakie mogłem\nwymyślić.\nNie chcę cię teraz zamieszać. Następnym razem, gdy\nznajdziesz miecz, który chcesz ulepszyć, po prostu\nprzynieś go do mnie, a ja go za niewielką opłatą\nzahartuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "...I'll be sure to visit when I find such a sword.\nThanks for all your help. I should be going now.",
+      "pl": "...Na pewno zajrzę, gdy znajdę taki miecz.\nDziękuję za pomoc. Muszę już iść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "...Ah, that's right.\nI'll let ya have this too.",
+      "pl": "...Ach, tak, racja.\nPozwolę ci jeszcze na to spojrzeć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got the <Color:255,255,200,255>Treasure Sword Manual<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Przewodnik po Skarbnych Mieczach<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Well then... I guess that's it for now.\nI'd also like to check on how my sword's holdin' up.\nBe sure to stop by the shop sometime.",
+      "pl": "No cóż... Chyba na razie to wszystko.\nChciałbym też sprawdzić, jak się trzyma mój miecz.\nOdwiedź sklep, kiedy znajdziesz czas."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "...Sure, you got it.",
+      "pl": "...Jasne, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Here's the odachi I forged.",
+      "pl": "Oto odachi, które dla ciebie wykulem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You got an <Color:255,255,200,255>Iron Odachi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Żelazne Odachi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You'll first need to equip it before you can use it.\nGo ahead and try equipping it.",
+      "pl": "Najpierw musisz je wyposażyć, żeby móc z niego\nkorzystać.\nSpróbuj to zrobić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Press <Sign:21> to open the pause menu.\nThen select \"Equipment\" to enter the equipment menu.\nOdachi are equipped as an \"Other\" weapon.\nIn the equipment menu, select \"Other,\" and from the\n\"Odachi\" page, select the \"<Color:255,255,200,255>Iron Odachi<Color:Default>\" to equip it.",
+      "pl": "Naciśnij <Sign:21>, aby otworzyć menu pauzy.\nNastępnie wybierz \"Ekwipunek\", aby wejść do menu\nwyposażenia.\nOdachi wyposaża się jako broń typu \"Inne\".\nW menu wyposażenia wybierz \"Inne\", a następnie na\nstronie \"Odachi\" wybierz \"<Color:255,255,200,255>Żelazne Odachi<Color:Default>\", aby je\nwyposażyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "What are ya doin'!?\nYou just threw away my precious odachi!",
+      "pl": "Co ty robisz!?\nWłaśnie wyrzuciłeś moje cenne odachi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "We'll try this again, and don't throw it away this time!",
+      "pl": "Spróbujemy jeszcze raz, i tym razem go nie wyrzucaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You got an <Color:255,255,200,255>Iron Odachi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Żelazne Odachi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "What are ya doin'!?\nYou can't use my sword unless ya equip it properly!",
+      "pl": "Co ty robisz!?\nNie możesz używać mojego miecza, dopóki go nie\nwyposażysz prawidłowo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "All right, there we go. It suits ya well.\nWhen you get ahold of other swords, equip 'em in the exact\nsame way in order to use them.",
+      "pl": "Dobrze, teraz pasuje. Ciężko ci z nim będzie.\nKiedy zdobędziesz inne miecze, wyposaż je dokładnie tak\nsamo, aby móc z nich korzystać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Now let's see what this odachi can do.\nFollow me outside and let's give it a try!",
+      "pl": "Teraz sprawdźmy, co to odachi potrafi.\nPójź ze mną na zewnątrz i spróbujmy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Sure thing.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Mhm.\nWell, let's go.",
+      "pl": "Mhm.\nNo, chodźmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Hey! Blacksmith guy! Ya here!?\nWe're baaaaack! Heh heh heh heh...",
+      "pl": "Hej! Kowal! Jesteś tam!?\nWróciliśmy! Heh heh heh heh..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Tch... They're back again.\nSuch a pain...",
+      "pl": "Tch... Znowu oni.\nCo za zamieszanie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "...!? Who are they?",
+      "pl": "...!? Kim oni są?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "A group of bandits who've been stirrin' up trouble lately.\nThey're members of Shishido's gang.",
+      "pl": "Grupa bandytów, którzy ostatnio wszczynają zamieszki.\nSą członkami gangu Shishido."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Did you say Shishido...?",
+      "pl": "Shishido...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Hey, blacksmith guy!\nWe're droppin' by today 'cuz we've got somethin' to show ya!!",
+      "pl": "Hej, kowalu!\nZnowu się zjawiliśmy, bo mamy ci coś pokazać!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Let me guess, it's that gun of yours again.",
+      "pl": "Zgaduję, znowu chodzi o twój pistolet."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Yep! That's right!\nIt's the same gun ya told us ya weren't able to fix the other day!!",
+      "pl": "Trafnie! Dokładnie!\nTo ten sam pistolet, którego rzekomo nie mogłeś naprawić\nostatnio!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "I never said I wasn't able to fix it. What I said was...\nI'm not fixin' anything for scum like you!!",
+      "pl": "Nigdy nie powiedziałem, że nie mogę go naprawić.\nPowiedziałem, że... Nie zamierzam nic naprawiać dla takiego\nszumowiny jak ty!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Same thing!!",
+      "pl": "To samo!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "So, why are you guys here today?",
+      "pl": "Więc po co dzisiaj przyszliście?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Hahaha! We're here to show ya the power of the very same gun\nya refused to repair!!",
+      "pl": "Hahaha! Przyszliśmy pokazać ci moc tego samego pistoletu,\nktórego odmówiłeś naprawy!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Power? Wait, did you really fix it?",
+      "pl": "Moc? Poczekaj, naprawdę go naprawiliście?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "That's right! But it ain't like we even needed to repair it!\nWe just put some rope on it and it works fine now.",
+      "pl": "Dokładnie! Ale w sumie nawet nie musieliśmy go naprawiać!\nPo prostu owinęliśmy go liną i działa idealnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Well, obviously!\nThat gun's a \"matchlock,\" after all.",
+      "pl": "Oczywiście!\nW końcu to arkebuz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "A ma-ch-lah-k......?",
+      "pl": "Arkebuz...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Well, regardless...\nDo you guys even know how to use that thing?",
+      "pl": "Nieważne...\nCzy w ogóle wiecie, jak się nim posługiwać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Sh-Shut up!!!\nWe're gonna show ya what this gun can really do!!!",
+      "pl": "Z-Zamknij się!!!\nPokażemy ci, na co naprawdę stać ten arkebuz!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Are you guys really planning on firin' that gun in here?",
+      "pl": "Naprawdę zamierzacie strzelać z tego arkebuza tutaj?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Damn right we are!!!\nThis place is gonna have more holes in it than a beehive after\nwe're done here! And that includes you, blacksmith guy!!!",
+      "pl": "Jasne, że tak!!!\nTo miejsce będzie pełne dziur jak sito po naszym\nprzejściu! I ty też, kowalu!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "So they say. How are you going to deal with this?",
+      "pl": "Tak mówią. Jak sobie z tym poradzisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Hmm......",
+      "pl": "Hmm......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "I'm in a hurry, so I'd rather not get caught up in any trouble.",
+      "pl": "Spieszę się, więc wolałbym nie wdawać się w kłopoty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Hey now, just a moment...\nI think this might be a good opportunity to try \"that thing\" out.",
+      "pl": "Ej, zaczekajcie chwilę...\nMyślę, że to dobra okazja, żeby przetestować \"to\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "What do you mean by \"that thing\"?",
+      "pl": "Co masz na myśli, mówiąc \"to\"?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "You see, odachi have the power to block bullets!",
+      "pl": "Widzisz, odachi mają moc blokowania kul!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Bullets? Like, from a gun?",
+      "pl": "Kul? Jak z broni palnej?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Mhm.\nNow, a tachi or kodachi can't block bullets.",
+      "pl": "Mhm.\nTak czy inaczej, tachi czy kodachi nie zatrzymają kul."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "But for an odachi it's a different story.\nThey're strong and thick enough to deflect such projectiles.",
+      "pl": "Ale odachi to już inna sprawa.\nSą wystarczająco mocne i grube, by odbić pociski."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "So it should be effective at defending against gunfire.",
+      "pl": "Więc powinno być skuteczne w obronie przed ogniem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Did you say it \"should\" be effective?\nYou've never tested it yourself?",
+      "pl": "Mówisz, że „powinno” być skuteczne?\nNigdy tego sam nie testowałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "You're going to be testing it soon.\nThis is the perfect opportunity.",
+      "pl": "Wkrótce będziesz miał okazję to sprawdzić.\nTo idealna sytuacja."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Do you even care how many selfish favors you've asked of me?",
+      "pl": "Czy w ogóle zdajesz sobie sprawę, ile samolubnych przysług\njuż ode mnie wymogłeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Oi! Oi!! Oi!!!\nWhat have you two been yappin' about all this time!?\nOr are ya fine with this whole shop gettin' destroyed!?",
+      "pl": "Ej! Ej!! Ej!!!\nO czym tak rozmawialiście od tak dawna!?\nCzy wam się nie zależy, że cały sklep pójdzie z dymem?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "All right, all right.\nIf you guys want to fire that thing, then go ahead and fire it.\nJust take it outside first... yeah?",
+      "pl": "Dobrze, dobrze.\nJeśli chcecie to wystrzelić, to strzelajcie.\nTylko wynieście to najpierw na zewnątrz... tak?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Ha ha ha!!\nSo, you're finally ready now!!\nLet's go outside, then! It's time to blast away!!!",
+      "pl": "Ha ha ha!!\nWięc wreszcie jesteś gotów!!\nWychodzimy na zewnątrz! Czas postrzelać!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Hey! You're not in charge here.",
+      "pl": "Hej! To nie ty tu rządzisz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "It'll be fine. Have some trust in my craftsmanship.\nNot to mention, Shishido's gang is armed with guns.",
+      "pl": "Wszystko będzie dobrze. Zaufaj mojej kunsztowi.\nPoza tym, banda Shishido jest uzbrojona w broń palną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "Ya said you're already on your way to fight Shishido, so doin' a\nlittle test here first wouldn't hurt.",
+      "pl": "Mówiłeś, że już zmierzasz walczyć z Shishido, więc\nprzetestowanie tego teraz nie zaszkodzi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "...All right.\nI'll put my trust in you and give this thing a try.",
+      "pl": "...Dobrze.\nZaufam ci i spróbuję tego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Hey, hey! What is it now!?\nGet yer ass outside, ya son of a bitch!!!",
+      "pl": "Hej, hej! Co znowu chcesz!?\nRusz dupę na zewnątrz, ty łajdaku!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "I'm the one you're going to face.\nGo ahead and fire that gun at me all you want.",
+      "pl": "To ja jestem twoim przeciwnikiem.\nŚmiało, strzelaj do mnie tą bronią, jeśli masz ochotę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "...!! Pah, works for us!\nC'mon, boys! Let's do this!",
+      "pl": "...!! Idealnie!\nNo dalej, chłopaki! Do dzieła!"
+    }
+  ]
+}

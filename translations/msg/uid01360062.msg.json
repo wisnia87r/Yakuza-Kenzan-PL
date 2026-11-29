@@ -1,0 +1,22 @@
+{
+  "file": "uid01360062.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 10,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You've been sent a letter.",
+      "pl": "Otrzymałeś list."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You've been sent a letter.",
+      "pl": "Przyniesiono ci list."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "cutscene": "c24_0010",
+  "par_file": "USRDIR/bin/auth/c24_0010/c24_0010.par",
+  "cmn_par": "C24_0010_cmn.par",
+  "line_count": 6,
+  "word_count": 41,
+  "entries": [
+    {
+      "track_offset": 42252,
+      "index": 0,
+      "start_frame": 561,
+      "end_frame": 683,
+      "en": "Hm? Where have I seen that face before...",
+      "pl": "Hm? Gdzieś już tę twarz widziałem..."
+    },
+    {
+      "track_offset": 42252,
+      "index": 1,
+      "start_frame": 695,
+      "end_frame": 791,
+      "en": "Ah! You're one of those wanted men, aren't you!?",
+      "pl": "Aha! Jesteś jednym z poszukiwanych, co?"
+    },
+    {
+      "track_offset": 42252,
+      "index": 2,
+      "start_frame": 1129,
+      "end_frame": 1330,
+      "en": "That's a fine sword. Too good for a thief like you.",
+      "pl": "To piękna katana. Zbyt dobra dla takiego złodzieja."
+    },
+    {
+      "track_offset": 42252,
+      "index": 3,
+      "start_frame": 2199,
+      "end_frame": 2288,
+      "en": "This sword is amazing.",
+      "pl": "Ta broń jest niesamowita."
+    },
+    {
+      "track_offset": 42252,
+      "index": 4,
+      "start_frame": 2341,
+      "end_frame": 2386,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 42252,
+      "index": 5,
+      "start_frame": 2679,
+      "end_frame": 2765,
+      "en": "With a sword like this in my hands...!",
+      "pl": "Z taką kataną w dłoniach...!"
+    }
+  ]
+}

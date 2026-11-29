@@ -1,0 +1,26 @@
+{
+  "file": "uid004900b9.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "0183042a",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm...? Isn't that \"Coin-Toss Kota\"?\n Now that I think of it, the shrine should be just ahead...)",
+      "pl": "(Hm...? Czy to nie \"Kota-Orzeł\"?\n Teraz, kiedy się nad tym zastanawiam, świątynia powinna\n być tuż przed nami...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(...Something seems off.\n He's acting strange... almost paranoid.)",
+      "pl": "(...Coś jest nie tak.\n Zachowuje się dziwnie... niemal paranoicznie.)"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "file": "pac_ST_SUSHIYA.bin",
+  "count": 9,
+  "entries": [
+    {
+      "entry_idx": 5,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Would you like the bill, sir?",
+      "pl": "Czy mogę przynieść rachunek, panie?"
+    },
+    {
+      "entry_idx": 6,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Take my order, will ya~!",
+      "pl": "Przyjmij moje zamówienie, no!"
+    },
+    {
+      "entry_idx": 10,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I've had enough for today...",
+      "pl": "Na dziś mi wystarczy..."
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Let's go again tomorrow, shall we?",
+      "pl": "Może wrócę tu jutro, co?"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "I can't decide what to order...",
+      "pl": "Nie mogę się zdecydować, co zamówić..."
+    },
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "There's so much to choose from!",
+      "pl": "Tyle tu wyborów!"
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "So they sell ginger here too, huh?",
+      "pl": "Czyli sprzedają tu też imbir, co?"
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "So they call tea \"agari\" here, huh...",
+      "pl": "A więc herbatę tutaj nazywają \"agari\", hmm..."
+    },
+    {
+      "entry_idx": 41,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Gahahaha!\nBein' a kakemawari is a piece of cake!",
+      "pl": "Gahahaha!\nPraca *kakemawari* to bułka z masłem!"
+    }
+  ]
+}

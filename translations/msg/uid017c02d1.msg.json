@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d1.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Snatching Kite<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Ostrz - Porywający Orzeł<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by a kite engulfing its prey and carrying it\ninto the sky. It can be performed when a sword-wielding enemy\nattacks from the front.",
+      "pl": "Technika inspirowana latającym orłem, który pochłania\nzdobycz i unosi ją w górę. Można ją wykonać, gdy napastnik\nz mieczem atakuje od przodu."
+    }
+  ]
+}

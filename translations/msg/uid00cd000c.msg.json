@@ -1,0 +1,32 @@
+{
+  "file": "uid00cd000c.msg",
+  "speakers_hint": [
+    "Tsuruya Regular",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 57,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I heard the Tsuruya reopened, so I rushed over there right away.\nAnd let me tell ya, there was this real sweetheart of a girl there!",
+      "pl": "Słyszałem, że Tsuruya znów otworzyła się dla gości, więc\nod razu tam pobiegłem.\nI wiesz co? Była tam naprawdę urocza dziewczyna!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oh yeah...? What was her name?",
+      "pl": "O tak...? Jak miała na imię?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I think it was Oharu or somethin'.\nShe's only just become a shinzo.\nI'm tellin' ya, she's going to be a fine woman some day.",
+      "pl": "Chyba Oharu, coś w tym stylu.\nZaledwie niedawno została shinzo.\nMówię ci, z tej dziewczyny wyrośnie wspaniała kobieta."
+    }
+  ]
+}

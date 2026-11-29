@@ -1,0 +1,45 @@
+{
+  "file": "uid01830309.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...I haven't seen any members of the Kuromon Family around...\n Should I check inside?)",
+      "pl": "(...Nie widziałem żadnych członków klanu Kuromon\nw pobliżu...\n Może powinienem sprawdzić w środku?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...All right, I'll take a look.)",
+      "pl": "(...Dobrze, rozejrzę się.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...I guess not.)",
+      "pl": "(...Wygląda na to, że nie.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Enter",
+      "pl": "Nie wchodź"
+    }
+  ]
+}

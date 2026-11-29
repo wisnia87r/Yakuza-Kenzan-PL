@@ -1,0 +1,74 @@
+{
+  "file": "uid01b00010.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 9,
+  "word_count": 122,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Right now I should be taking these two to Tsuruya...)",
+      "pl": "(Właśnie teraz powinienem zawieźć tych dwóch do\nTsuruya...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę jak najszybciej dotrzeć do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(This is... an ageya. It's called Azamiya.)",
+      "pl": "(To... ageya. Nazywa się Azamiya.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(But it doesn't seem to be open now.\n Looks like I'll have to come back another time...)",
+      "pl": "(Ale wygląda na to, że teraz jest zamknięta.\n Chyba wrócę innym razem...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(This is... an ageya. It's where you can have fun with yujo.\n This one's called Azamiya.)",
+      "pl": "(To... ageya. Miejsce, gdzie można zabawić się z yujo.\n Ta nazywa się Azamiya.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Azamiya...\n I'm concerned about Suzukaze from Yumejiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Azamiyi...\n Martwię się o Suzukaze z Yumejiya...)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Azamiya...\n I'm concerned about Momochika from Yumejiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Azamiyi...\n Martwię się o Momochikę z Yumejiya...)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Azamiya...\n I'm concerned about Kinuyo from Yumejiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Azamiyi...\n Martwię się o Kinuyo z Yumejiya...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Azamiya...\n I'm concerned about Asagiri from Yumejiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Azamiyi...\n Martwię się o Asagiri z Yumejiya...)"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "file": "uid004e0040.msg",
+  "speakers_hint": [
+    "Man"
+  ],
+  "line_count": 55,
+  "word_count": 118,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Concluding escort test.",
+      "pl": "Zakończono test eskorty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "How about the shopping test?",
+      "pl": "A co z testem zakupów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Test changing affection level in ADV mode.\nSet flag during gameplay.",
+      "pl": "Test zmiany poziomu sympatii w trybie ADV.\nUstaw flagę w trakcie rozgrywki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Affection level UP!",
+      "pl": "Poziom sympatii wzrósł!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Completed test changing affection level in ADV mode.\nUnset flag during gameplay.",
+      "pl": "Zakończono test zmiany poziomu sympatii w trybie ADV.\nUsuń flagę w trakcie rozgrywki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Concluding escort test.",
+      "pl": "Zakończono test eskorty."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "How about the shopping test?",
+      "pl": "A co z testem zakupów?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Concluding escort test.",
+      "pl": "Zakończono test eskorty."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "How about the shopping test?",
+      "pl": "A co z testem zakupów?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Concluding escort test.",
+      "pl": "Zakończono test eskorty."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "How about the shopping test?",
+      "pl": "A co z testem zakupów?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "OK! Bye!",
+      "pl": "Dobrze! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Finishing mini-mission.",
+      "pl": "Zakończenie mini-zlecenia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Finishing mini-mission.",
+      "pl": "Zakończenie mini-zlecenia."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Finishing mini-mission.",
+      "pl": "Zakończenie mini-zlecenia."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Finishing mini-mission.",
+      "pl": "Zakończenie mini-zlecenia."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Last words.",
+      "pl": "Ostatnie słowa."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Last words.",
+      "pl": "Ostatnie słowa."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Last words.",
+      "pl": "Ostatnie słowa."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Last words.",
+      "pl": "Ostatnie słowa."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "Bye!",
+      "pl": "Do widzenia!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Success",
+      "pl": "Sukces"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Failure",
+      "pl": "Niepowodzenie"
+    }
+  ]
+}

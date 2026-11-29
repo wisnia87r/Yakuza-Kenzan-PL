@@ -1,0 +1,60 @@
+{
+  "file": "uid000204fc.msg",
+  "speakers_hint": [
+    "Dine-and-Dasher",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 101,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah...\nYou must be the one the Yukizasaya hired to collect the bill.",
+      "pl": "Ach...\nMusisz być tym, kogo Yukizasaya wynajęła, by ściągnąć\ndług."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That's right.\nNow, are you going to pay up?",
+      "pl": "Zgadza się.\nA więc, czy zamierzasz zapłacić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yes, of course...\nHowever, I don't have the money on me right now.\nSorry, but I'll have to go home for it.",
+      "pl": "Tak, oczywiście...\nNiestety, nie mam teraz pieniędzy przy sobie.\nPrzepraszam, ale będę musiał wrócić do domu po nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "What?\n...Do you really think that lame excuse is going to fly?",
+      "pl": "Co?!...\nNaprawdę myślisz, że to przejdzie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I-I'm telling the truth! I'll pay the debt in full!\n...If you don't trust me, you're welcome to come along with me\nback to my house.",
+      "pl": "P-prawda mówię! Spłacę dług w całości!\n...Jeśli mi nie wierzysz, śmiało, możesz pójść ze mną do\ndomu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(...I can't afford to let him out of my sight...)",
+      "pl": "(...Nie mogę go wypuścić z oczu...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "All right, I'll come with you.\nLead the way.",
+      "pl": "Dobrze, pójdę z tobą.\nProwadź."
+    }
+  ]
+}

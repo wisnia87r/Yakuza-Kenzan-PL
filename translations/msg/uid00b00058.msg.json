@@ -1,0 +1,307 @@
+{
+  "file": "uid00b00058.msg",
+  "speakers_hint": [
+    "0",
+    "Old Man",
+    "Kiryu",
+    "Gambler"
+  ],
+  "line_count": 42,
+  "word_count": 252,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Oh, is this a gambling den?",
+      "pl": "Oho, to chyba przybytek hazardu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "No, not quite...",
+      "pl": "Nie do końca…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Whoa!\nHe's throwing dice into a bowl.\nI want to try that!",
+      "pl": "Ojej!\nRzuca kostkami do miski.\nChcę spróbować!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Hey bro! Wanna play some cee-lo?\nLooks like you don't have any points.\nDo you want to buy some?",
+      "pl": "Hej, brachu! Chcesz zagrać w cee-lo?\nWygląda na to, że nie masz żadnych punktów.\nKupisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I'll buy 1萬0000 points.",
+      "pl": "Kupię 1萬0000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Here ya go!",
+      "pl": "Proszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "I'll buy 1000 points.",
+      "pl": "Kupię 1000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Here ya go!",
+      "pl": "Proszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "No, I'm fine for now.",
+      "pl": "Nie, na razie mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Understood.\nWell, feel free to come back anytime.",
+      "pl": "Rozumiem.\nWracaj śmiało, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Hey bro! You're a little short on cash!",
+      "pl": "Hej, brachu! Brakuje ci trochę pieniędzy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Would you like to play a game, sir?",
+      "pl": "Czy pan życzy sobie zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Yeah, let's do it.",
+      "pl": "Tak, zagrajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Right on!\nFollow me!",
+      "pl": "Świetnie!\nChodź za mną!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "No, I'll give it a miss.",
+      "pl": "Nie, podziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Is that so?\nCome back some other time then.",
+      "pl": "Naprawdę?\nW takim razie wróć innym razem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "What? ...You're not going to play?\nI was really looking forward to it, too...",
+      "pl": "Co? ...Nie zamierzasz grać?\nNaprawdę się na to liczyłem…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey bro! Wanna play some cee-lo?",
+      "pl": "Hej, brachu! Chcesz zagrać w cee-lo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Now's not the time to be playing games...\n I have to show this old man around.)",
+      "pl": "(Teraz nie czas na zabawy…\nMam pokazać temu staruszkowi Kioto.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hey bro! Wanna play some cee-lo?\nLooks like ya don't have any points.\nWanna buy some?",
+      "pl": "Hej, brachu! Chcesz zagrać w cee-lo?\nWygląda na to, że nie masz punktów.\nKupisz?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "I'll buy 1萬0000 points.",
+      "pl": "Kupuję 10000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "There ya go!\nHave fun now.",
+      "pl": "Proszę bardzo!\nMiłej zabawy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "I'll buy 1000 points.",
+      "pl": "Kupuję 1000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "There ya go!\nHave fun now.",
+      "pl": "Proszę bardzo!\nMiłej zabawy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "No, I'm fine for now.",
+      "pl": "Nie, na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Understood.\nWell, feel free to come back anytime.",
+      "pl": "Rozumiem.\nWracaj śmiało, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Hey bro! You're a little short on cash!\nCome back after you've saved up some more!",
+      "pl": "Hej, bracie! Brakuje ci trochę pieniędzy!\nWróć, jak uzbierasz więcej!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Hey bro! Wanna play some cee-lo?",
+      "pl": "Hej, bracie! Masz ochotę na partyjkę cee-lo?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Yeah, let's do it.",
+      "pl": "Tak, zagrajmy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "All right! Here we go!",
+      "pl": "Świetnie! Zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "All right.\nCome back some other time then.",
+      "pl": "Dobrze.\nWróć innym razem."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "1萬0000 Points",
+      "pl": "10000 Punktów"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "1000 Points",
+      "pl": "1000 Punktów"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "1萬0000 Points",
+      "pl": "10000 Punktów"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "1000 Points",
+      "pl": "1000 Punktów"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    }
+  ]
+}

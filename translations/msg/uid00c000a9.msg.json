@@ -1,0 +1,24 @@
+{
+  "file": "uid00c000a9.msg",
+  "speakers_hint": [
+    "Glory-Seeking Ronin"
+  ],
+  "line_count": 2,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I finally found the onryo on Shijo Bridge, but I got so scared\nI had to run away... Ugh!",
+      "pl": "Wreszcie odnalazłem onryo na Moście Shijo, ale tak się\nprzestraszyłem, że musiałem uciekać... Ech!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What a disgrace...\nNow my hopes of getting a retainership are dead.\nPlease, go and avenge my honor...",
+      "pl": "Jakież hańbiące... \nTeraz nie mam już żadnej nadziei na uzyskanie służby.\nProszę, pomścij moją cześć..."
+    }
+  ]
+}

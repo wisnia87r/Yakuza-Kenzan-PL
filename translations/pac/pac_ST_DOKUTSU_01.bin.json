@@ -1,0 +1,14 @@
+{
+  "file": "pac_ST_DOKUTSU_01.bin",
+  "count": 1,
+  "entries": [
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "It's just a stupid rumor...",
+      "pl": "To tylko głupie plotki..."
+    }
+  ]
+}

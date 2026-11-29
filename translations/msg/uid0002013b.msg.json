@@ -1,0 +1,25 @@
+{
+  "file": "uid0002013b.msg",
+  "speakers_hint": [
+    "Boastful Man",
+    "Proud Man"
+  ],
+  "line_count": 2,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You shoulda seen that girl's skin the other day ^ it was so white!",
+      "pl": "Powinieneś był zobaczyć, jaka była biała skóra tej\ndziewczyny! ^"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Well that girl at the other shop was pretty good too, you know~",
+      "pl": "No i ta dziewczyna z tamtego sklepu też była całkiem\nniezła, wiesz~"
+    }
+  ]
+}

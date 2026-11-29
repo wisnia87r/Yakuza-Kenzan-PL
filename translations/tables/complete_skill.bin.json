@@ -1,0 +1,1446 @@
+{
+  "file": "complete_skill.bin",
+  "count": 180,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Fighting Spirit",
+      "pl": "Duch Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 7,
+      "flg": 0,
+      "en": "All-Purpose",
+      "pl": "Uniwersalna"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 8,
+      "flg": 0,
+      "en": "All-Purpose",
+      "pl": "Uniwersalna"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 9,
+      "flg": 0,
+      "en": "All-Purpose",
+      "pl": "Uniwersalna"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Unarmed",
+      "pl": "Walka Wręcz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Unarmed",
+      "pl": "Walka Wręcz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Unarmed",
+      "pl": "Walka Wręcz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Unarmed",
+      "pl": "Walka Wręcz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Unarmed",
+      "pl": "Walka Wręcz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Martial Arts Secret",
+      "pl": "Tajemnica Sztuk Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Martial Arts Secret",
+      "pl": "Tajemnica Sztuk Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Martial Arts Secret",
+      "pl": "Tajemnica Sztuk Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Martial Arts Secret",
+      "pl": "Tajemnica Sztuk Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Martial Arts Secret",
+      "pl": "Tajemnica Sztuk Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Single Sword",
+      "pl": "Pojedynczy Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Ostrz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Ostrz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Ostrz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Dual Sword",
+      "pl": "Podwójny Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Dual Sword",
+      "pl": "Podwójny Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Dual Sword",
+      "pl": "Podwójny Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Dual Sword",
+      "pl": "Podwójny Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Dual Sword",
+      "pl": "Podwójny Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Kodachi",
+      "pl": "Kodachi"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kły i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kły i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kły i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 56,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 57,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 58,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 59,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Najwyższa Tajemnica Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Iron Body Discipline",
+      "pl": "Żelazne Ciało"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 1,
+      "flg": 0,
+      "en": "True Iron Body Discipline",
+      "pl": "Prawdziwe Żelazne Ciało"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Red Spirit",
+      "pl": "Czerwony Duch"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 3,
+      "flg": 0,
+      "en": "White Spirit",
+      "pl": "Biały Duch"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Black Spirit",
+      "pl": "Czarny Duch"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Blue Spirit",
+      "pl": "Niebieski Duch"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Yellow Spirit",
+      "pl": "Żółty Duch"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Gion Martial Arts - Cat Flip",
+      "pl": "Sztuki Walki Gion - Przewrót Kota"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Zanki Style - Serene Soul",
+      "pl": "Styl Zanki - Spokojna Dusza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Hidden Body - Tengu Step",
+      "pl": "Ukryte Ciało - Krok Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Gion Martial Arts - Breaking Throw",
+      "pl": "Sztuki Walki Gion - Łamiący Rzut"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Gion Martial Arts - Surviving Fist",
+      "pl": "Sztuki Walki Gion - Pięść Przetrwania"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Gion Martial Arts - Purgatory Palm",
+      "pl": "Sztuki Walki Gion - Dłoń Czyśćca"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Gion Martial Arts - Herculean Throw",
+      "pl": "Sztuki Walki Gion - Herkulesowy Rzut"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Gion Martial Arts - Herculean Throw 2",
+      "pl": "Sztuki Walki Gion - Herkulesowy Rzut 2"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Gion Martial Arts - Swordless Catch",
+      "pl": "Sztuki Walki Gion - Chwyt bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Gion Martial Arts - Bowl Crusher",
+      "pl": "Sztuki Walki Gion - Niszczyciel Miski"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Gion Martial Arts - Fist Reversal",
+      "pl": "Sztuki Walki Gion - Odwrócenie Ciosu"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Gion Martial Arts - Shot Stopper",
+      "pl": "Sztuki Walki Gion - Blok Strzały"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Gion Martial Arts - Swordless Justice",
+      "pl": "Sztuki Walki Gion - Sprawiedliwość bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Dodge Strike",
+      "pl": "Unik z Atakiem"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Slash Combo Extension",
+      "pl": "Przedłużony Ciąg Ciosów"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Zanki Style - Rock Cutter",
+      "pl": "Styl Zanki – Kamienne Cięcie"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Zanki Style - Chasing Slice",
+      "pl": "Styl Zanki – Pogoń za Cięciem"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Zanki Style - Whirlwind Slash",
+      "pl": "Styl Zanki – Wirujący Ciąg"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Zanki Style - Riposte",
+      "pl": "Styl Zanki – Kontratak"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Zanki Blade",
+      "pl": "Ostrze Zanki"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki – 2. Stopień"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki – 3. Stopień"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Ascending Fish",
+      "pl": "Wstępujący Karp"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Soundless Serpent",
+      "pl": "Bezszelestny Wąż"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Diving Swallow",
+      "pl": "Nurzająca Jaskółka"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Spectacular Squirrel",
+      "pl": "Wspaniała Wiewiórka"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Oblivious Cat",
+      "pl": "Niedbający Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Snatching Kite",
+      "pl": "Chwytający Jastrząb"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Raging Bull",
+      "pl": "Wściekły Byk"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Slash Combo Extension",
+      "pl": "Przedłużony Ciąg Ciosów"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Slash Combo Extension 2",
+      "pl": "Przedłużony Ciąg Ciosów 2"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Cartwheel Slash",
+      "pl": "Szermierczy Salt"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Onmyo Reversal",
+      "pl": "Kontra Onmyo"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Tengu Drop",
+      "pl": "Upadek Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 41,
+      "flg": 0,
+      "en": "True Dual Sword Dance",
+      "pl": "Prawdziwy Taniec Podwójnego Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Devastating Duo",
+      "pl": "Niszczycielski Duet"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Dancing Cat",
+      "pl": "Tańczący Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Orochi Bladestorm",
+      "pl": "Wir Orochiego"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Enmei",
+      "pl": "Enmei"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Haymaker",
+      "pl": "Potężny Cios"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Fly Swatter",
+      "pl": "Łapacz Much"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Monkey Drop",
+      "pl": "Rzut Małpy"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Karakuri Spin",
+      "pl": "Obrót Karakuri"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Running Stab",
+      "pl": "Biegający Pchnięcie"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Two Bones",
+      "pl": "Dwa Kości"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Dragon Catch",
+      "pl": "Smoczy Chwyt"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Illusory Wolf",
+      "pl": "Iluzoryczny Wilk"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Flowing Stream",
+      "pl": "Płynący Strumień"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Strong Judgment",
+      "pl": "Silny Osąd"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 56,
+      "flg": 0,
+      "en": "Heavens Converge",
+      "pl": "Zbiegają się Niebiosa"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 57,
+      "flg": 0,
+      "en": "Dry Leaf Smash",
+      "pl": "Uderzenie Suchego Liścia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 58,
+      "flg": 0,
+      "en": "Unshackling Slash",
+      "pl": "Wyzwolenie Ciosem"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 59,
+      "flg": 0,
+      "en": "Swallow Drop",
+      "pl": "Lot Jaskółki"
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "You are harder to knock down while in Heat Mode.\nA secret technique learned through training at Koetsu's Mansion.",
+      "pl": "Trudniej cię powalić w trybie Rozgrzania.\nTajny chwyt nabyty podczas treningu w rezydencji Koetsu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "You are even harder to knock down while in Heat Mode.\nA true secret technique learned through training at Koetsu's Mansion.",
+      "pl": "Nawet trudniej cię powalić w trybie Rozgrzania.\nPrawdziwy tajny chwyt nabyty podczas treningu w rezydencji Koetsu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "Heat gradually increases when the health gauge is low and flashing red.\nLearned through Waterfall Training.",
+      "pl": "Rozgrzanie stopniowo narasta, gdy pasek życia jest niski i miga na czerwono.\nNabyty podczas treningu pod Wodospadem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "Raises the amount of Heat generated by Zanshin.\nLearned through Waterfall Training.",
+      "pl": "Zwiększa ilość Rozgrzania generowaną przez Zanshin.\nNabyty podczas treningu pod Wodospadem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "Successfully blocking attacks builds up Heat.\nLearned through Waterfall Training.",
+      "pl": "Skuteczne blokowanie ataków napełnia pasek Rozgrzania.\nNabyty podczas treningu pod Wodospadem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "You cannot die while in Heat Mode.\nLearned through Waterfall Training.",
+      "pl": "Nie możesz umrzeć w trybie Rozgrzania.\nNabyty podczas treningu pod Wodospadem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "Hold down <Sign:5> while unarmed to continuously generate Heat.\nLearned through Waterfall Training.",
+      "pl": "Przytrzymaj <Sign:5> będąc bez broni, aby stale generować Rozgrzanie.\nNabyty podczas treningu pod Wodospadem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "Press <Sign:3> when sent flying to land on your feet.",
+      "pl": "Naciśnij <Sign:3> w momencie lotu, aby wylądować na nogach."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "If your guard is broken, you can re-guard by pressing <Sign:6> again.",
+      "pl": "Jeśli stracisz gardę, możesz ją ponownie podnieść, naciskając <Sign:6>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "Press <Sign:3> to quickstep during a <Sign:2> attack.\nConsumes Heat as a consequence.",
+      "pl": "Naciśnij <Sign:3> podczas ataku <Sign:2>, aby wykonać szybki unik. Zużywa energię."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "When grabbed by an enemy, repeatedly press <Sign:0> to throw them instead.",
+      "pl": "Gdy wróg cię chwyci, szybko naciskaj <Sign:0>, aby go odepchnąć."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "Press <Sign:1> when sent flying to instantly recover with a counterattack.",
+      "pl": "Naciśnij <Sign:1> w momencie odrzucenia, aby natychmiast się podnieść i kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "Hold down <Sign:1> and release to perform a palm strike.",
+      "pl": "Przytrzymaj <Sign:1> i zwolnij, aby wykonać uderzenie dłonią."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 13,
+      "flg": 0,
+      "en": "The damage dealt by your throwing attacks has increased.",
+      "pl": "Zwiększona siła ataków rzutowych."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 14,
+      "flg": 0,
+      "en": "The collateral damage dealt by your throwing attacks has increased.",
+      "pl": "Zwiększone obrażenia poboczne ataków rzutowych."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 15,
+      "flg": 0,
+      "en": "Wrest away and capture an enemy's sword the moment they attack.\nA deadly secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Odbij atak wroga i odbierz jego broń. Śmiertelna technika sekretna Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 16,
+      "flg": 0,
+      "en": "Hurl an attacking enemy onto an elevated surface behind you.\nA deadly secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Rzuć atakującego wroga na podwyższenie za swoimi plecami. Śmiertelna technika sekretna Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 17,
+      "flg": 0,
+      "en": "Retaliate against unarmed attacks from all sides while unarmed yourself.\nA deadly secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Kontruj ataki bezbronnych wrogów ze wszystkich stron, będąc sam bezbronny. Śmiertelna technika sekretna Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 18,
+      "flg": 0,
+      "en": "Disarm an enemy attempting to fire a matchlock and bludgeon them.\nA deadly secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Rozbrój wroga próbującego strzelić z arkebuza i go obezwładnij. Śmiertelna technika sekretna Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 19,
+      "flg": 0,
+      "en": "Snatch an opponent's sword and stab them with it.\nUsable only when your health is critically low.\nThe ultimate secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Zgarnij broń przeciwnika i wbij ją w niego. Dostępne tylko, gdy twoje zdrowie jest krytycznie niskie. Ostateczna technika sekretna Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 20,
+      "flg": 0,
+      "en": "Press <Sign:1> after a quickstep with <Sign:3> to perform an evasive sword attack.",
+      "pl": "Naciśnij <Sign:1> po szybkim uniknięciu <Sign:3>, aby wykonać uniki z uderzeniem mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 21,
+      "flg": 0,
+      "en": "An additional consecutive single-sword <Sign:2> attack can be performed.\nThe number of consecutive attacks cannot be increased any further.",
+      "pl": "Można wykonać dodatkowy, ciągły atak pojedynczym mieczem <Sign:2>. Liczba kolejnych ataków nie może zostać już zwiększona."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 22,
+      "flg": 0,
+      "en": "Press <Sign:1> while holding <Sign:4> and <Sign:37> forwards to unleash an\nupward slice.",
+      "pl": "Przytrzymaj <Sign:1> i naciśnij <Sign:4> oraz <Sign:37> do przodu, aby wykonać cios w górę."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 23,
+      "flg": 0,
+      "en": "A blow delivered by pressing <Sign:1> while running.",
+      "pl": "Uderzenie zadawane podczas biegu, poprzez naciśnięcie <Sign:1>"
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 24,
+      "flg": 0,
+      "en": "Press <Sign:1> while holding <Sign:4> and <Sign:37> backwards to deliver a\npouncing blow.",
+      "pl": "Naciśnij <Sign:1> podczas przytrzymywania <Sign:4> i odchylenia się do tyłu (<Sign:37>), by wyprowadzić gwałtowny atak."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 25,
+      "flg": 0,
+      "en": "Press <Sign:6> to guard the moment before an attack connects to parry it,\nthen press <Sign:1> to counterattack.",
+      "pl": "Naciśnij <Sign:6>, by zablokować tuż przed atakiem, parując go, a następnie <Sign:1>, by natychmiast kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 26,
+      "flg": 0,
+      "en": "Hold, then release <Sign:1> to perform a powerful stab.",
+      "pl": "Przytrzymaj, a następnie puść <Sign:1>, by wykonać potężne pchnięcie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 27,
+      "flg": 0,
+      "en": "Press <Sign:1> after Zanki Blade to perform a powerful follow-up attack.",
+      "pl": "Naciśnij <Sign:1> po Ostrzu Zanki, by wyprowadzić potężny atak dołączony."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 28,
+      "flg": 0,
+      "en": "Press <Sign:1> after Zanki Blade - 2nd Degree to unleash an oni-killing\nfollow-up attack.",
+      "pl": "Naciśnij <Sign:1> po Ostrzu Zanki – Drugim Stopniu, by uwolnić niszczycielski cios."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 29,
+      "flg": 0,
+      "en": "Reminiscent of a fish leaping up to devour its prey.\nLearned through a Revelation.",
+      "pl": "Przypomina skok ryby, by pochłonąć zdobycz. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 30,
+      "flg": 0,
+      "en": "Reminiscent of a snake's stealthy takedown.\nLearned through a Revelation.",
+      "pl": "Przypomina skradanie się węża. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 31,
+      "flg": 0,
+      "en": "Reminiscent of a swallow's aerial acrobatics.\nLearned through a Revelation.",
+      "pl": "Przypomina akrobatyczne loty jaskółki. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 32,
+      "flg": 0,
+      "en": "Reminiscent of losing your footing while distracted.\nLearned through a Revelation.",
+      "pl": "Przypomina utratę równowagi w chwili nieuwagi. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 33,
+      "flg": 0,
+      "en": "Reminiscent of a clever cat's deceptive nonchalance.\nLearned through a Revelation.",
+      "pl": "Przypomina spryt kota i jego zwodniczą obojętność. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 34,
+      "flg": 0,
+      "en": "Reminiscent of a kite ensnaring its prey.\nLearned through a Revelation.",
+      "pl": "Przypomina latającego orła łapiącego zdobycz. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 35,
+      "flg": 0,
+      "en": "Reminiscent of a bull's fearsome charge.\nLearned through a Revelation.",
+      "pl": "Przypomina szarżę rozwścieczonego byka. Zdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 36,
+      "flg": 0,
+      "en": "An additional consecutive dual-sword <Sign:2> attack can be performed.",
+      "pl": "Można wykonać dodatkowy, ciągły atak podwójnym mieczem <Sign:2>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 37,
+      "flg": 0,
+      "en": "An additional consecutive dual-sword <Sign:2> attack can be performed.\nThe number of consecutive attacks cannot be increased any further.",
+      "pl": "Można wykonać dodatkowy, ciągły atak podwójnym mieczem <Sign:2>. Liczba kolejnych ataków nie może zostać już zwiększona."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 38,
+      "flg": 0,
+      "en": "Roll to the left or right with (<Sign:3>→<Sign:3>), then press <Sign:1> for a spinning attack.",
+      "pl": "Przeturlaj się w lewo lub w prawo (<Sign:3>→<Sign:3>), a następnie naciśnij <Sign:1>, by wykonać wirujący atak."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 39,
+      "flg": 0,
+      "en": "Press <Sign:6> to guard the moment before an attack connects to parry it,\nthen press <Sign:1> to counterattack.",
+      "pl": "Naciśnij <Sign:6>, by zablokować tuż przed atakiem, parując go, a następnie <Sign:1>, by natychmiast kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 40,
+      "flg": 0,
+      "en": "Hold <Sign:4> and press <Sign:1> at the exact moment of an enemy's attack to\nperform a lightning-quick dual thrust.",
+      "pl": "Przytrzymaj <Sign:4> i naciśnij <Sign:1> w momencie ataku przeciwnika, by wykonać błyskawiczny podwójny atak."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 41,
+      "flg": 0,
+      "en": "Reminiscent of a yujo's dance with two fans.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do tańca yujo z dwoma wachlarzami.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 42,
+      "flg": 0,
+      "en": "Reminiscent of a bull getting its horns stuck against a tree.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do wściekłego byka, który zaplątał się rogami w drzewo.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 43,
+      "flg": 0,
+      "en": "Reminiscent of a cat scaling a wall with skillful leaps.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do zwinności kota wspinającego się po ścianie.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 44,
+      "flg": 0,
+      "en": "Reminiscent of Yamata no Orochi's ferocity as told by a storyteller.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do dzikości Yamata no Orochi, jak opowiada to bajarz.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 45,
+      "flg": 0,
+      "en": "Reminiscent of a truly unshakeable dog.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do niezachwianej wierności psa.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 46,
+      "flg": 0,
+      "en": "Hold <Sign:1> and release when fully charged to unleash a spinning slash.",
+      "pl": "Przytrzymaj <Sign:1> i zwolnij po naładowaniu, by wyprowadzić wirujący atak."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 47,
+      "flg": 0,
+      "en": "Reminiscent of a fly getting squished.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do muchy zmiażdżonej przez dłoń.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 48,
+      "flg": 0,
+      "en": "Reminiscent of a monkey's pole vaulting performance.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do akrobatycznego skoku małpy na tyczce.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 49,
+      "flg": 0,
+      "en": "Reminiscent of a complex timekeeping mechanism.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do skomplikowanego mechanizmu odmierzającego czas.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 50,
+      "flg": 0,
+      "en": "Press <Sign:1> while running with a shortsword to perform an agile stab.",
+      "pl": "Naciśnij <Sign:1> podczas biegu z krótkim mieczem, by wykonać zwinne pchnięcie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 51,
+      "flg": 0,
+      "en": "Reminiscent of a dog's bone-catching trick.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do sztuczki psa łapiącego kość.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 52,
+      "flg": 0,
+      "en": "Reminiscent of a little girl's rolling throw.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do rzucanego przez małą dziewczynkę obrotowego uderzenia.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 53,
+      "flg": 0,
+      "en": "Reminiscent of a wolf scaling the cliffside.\nLearned through a Revelation.",
+      "pl": "Nawiązuje do wilka wspinającego się po zboczu klifu.\nZdobyte dzięki Objawieniu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 54,
+      "flg": 0,
+      "en": "Usable against a formidable foe while wielding one sword.\nA deadly secret technique learned by performing feats of iaigiri with\nthe aid of a shugenja.",
+      "pl": "Używane przeciw potężnemu wrogowi, posługując się jednym mieczem.\nŚmiertelna tajna technika, której nauczyłeś się, wykonując mistrzowskie iaigiri za pomocą shugenji."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 55,
+      "flg": 0,
+      "en": "Usable against a formidable foe while wielding a greatsword.\nA deadly secret technique learned by performing feats of iaigiri with\nthe aid of a shugenja.",
+      "pl": "Używane przeciw potężnemu wrogowi, posługując się mieczem dwuręcznym.\nŚmiertelna tajna technika, której nauczyłeś się, wykonując mistrzowskie iaigiri za pomocą shugenji."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 56,
+      "flg": 0,
+      "en": "Usable against a formidable foe while wielding dual swords.\nA deadly secret technique learned by performing feats of iaigiri with\nthe aid of a shugenja.",
+      "pl": "Używane przeciw potężnemu wrogowi podczas walki z dwoma katanami.\nŚmiertelna technika, której nauczyłeś się, wykonując niezwykłe popisy iaigiri z pomocą shugenji."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 57,
+      "flg": 0,
+      "en": "A deadly technique devised to settle the battle with Hozoin Inshun.\nLearned by performing feats of iaigiri with the aid of a shugenja.",
+      "pl": "Śmiertelna technika stworzona, by zakończyć walkę z Hozoin Inshunem.\nNauczyłeś się jej, wykonując niezwykłe popisy iaigiri z pomocą shugenji."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 58,
+      "flg": 0,
+      "en": "A deadly technique devised to settle the battle with Shishido Baiken.\nLearned by performing feats of iaigiri with the aid of a shugenja.",
+      "pl": "Śmiertelna technika stworzona, by zakończyć walkę z Shishido Baikenem.\nNauczyłeś się jej, wykonując niezwykłe popisy iaigiri z pomocą shugenji."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 59,
+      "flg": 0,
+      "en": "A deadly technique devised to settle the battle with Sasaki Kojiro.\nLearned by performing feats of iaigiri with the aid of a shugenja.",
+      "pl": "Śmiertelna technika stworzona, by zakończyć walkę z Sasaki Kojiro.\nNauczyłeś się jej, wykonując niezwykłe popisy iaigiri z pomocą shugenji."
+    }
+  ]
+}

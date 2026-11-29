@@ -1,0 +1,41 @@
+{
+  "file": "uid00020531.msg",
+  "speakers_hint": [
+    "Samurai",
+    "Shopkeeper",
+    "Plasterer",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Let me in~!",
+      "pl": "Wpuść mnie~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Let me see Matsukaze-dono~!",
+      "pl": "Chcę zobaczyć Matsukaze-dono~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Ohhh, Wakamurasaki-chan~!",
+      "pl": "Och, Wakamurasaki-chan~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Well... here's the other three.\nI'll just deal with them all at once.",
+      "pl": "No cóż... oto pozostała trójka.\nRozprawię się z nimi wszystkimi od razu."
+    }
+  ]
+}

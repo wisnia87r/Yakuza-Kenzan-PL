@@ -1,0 +1,779 @@
+{
+  "file": "uid0102023e.msg",
+  "speakers_hint": [
+    "01b0024f",
+    "0",
+    "Kiryu",
+    "Smoker",
+    "Kyorokyoro",
+    "dummy",
+    "Innkeeper's Daughter"
+  ],
+  "line_count": 109,
+  "word_count": 839,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "*SMACK*",
+      "pl": "*ŁAP*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Oof!",
+      "pl": "Auu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Oops!",
+      "pl": "Ups!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Whoa...! Sorry about that, man.\nI got a little distracted by the nice weather we're havin'.\nAre ya okay?",
+      "pl": "Ojej... Przepraszam, panie.\nZamyśliłem się trochę, podziwiając tę pogodę.\nCzy wszystko z panem w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Yes, I'm fine.",
+      "pl": "Tak, wszystko w porządku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "All right, that's a relief.\nSorry again. Take care now...",
+      "pl": "Dobrze, to ulga.\nJeszcze raz przepraszam. Proszę uważać na siebie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "*crackle* *crackle*",
+      "pl": "*trzask* *trzask*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "*crackle* *crackle*",
+      "pl": "*trzask* *trzask*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "...Hot day today.",
+      "pl": "Ale upał dziś..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "*crackle* *crackle*",
+      "pl": "*trzask* *trzask*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "And what's that popping sound I've been hearing...?",
+      "pl": "I co to za trzask, który słyszę...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "*crackle* *crackle* *FWOOOOOSH!!*",
+      "pl": "*trzask* *trzask* *BUUUUM!!*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Oh!?",
+      "pl": "Oho!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Oh no, oh no...!!\nD-Did an ember from my kiseru start this...?",
+      "pl": "O nie, o nie...!!\nCzy to iskra z mojego kiseru zapaliła to...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Uh... uh... uh! W-What should I do!?\nSorry! Sorry!",
+      "pl": "Ech... ech... ech! C-Co mam robić!?\nPrzepraszam! Przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Agh, come on! I can't put it out! What now!?\nUm... What am I supposed to do at a time like this again?",
+      "pl": "Agh, no co tu robić! Nie mogę tego ugasić! Co teraz!?\nUmm... Jak mam się zachować w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Call a doctor!",
+      "pl": "Wezwij lekarza!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Well... perhaps you'll need a doctor afterwards...\nBut why don't we focus on puttin' out the fire first!?",
+      "pl": "No cóż... może będzie pan potrzebował lekarza później...\nAle najpierw skupmy się na ugaszeniu ognia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "There's gotta be something else I can do, right!?",
+      "pl": "Na pewno jest coś jeszcze, co mogę zrobić, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Um... uh...\nWhat else can I do in a situation like this?",
+      "pl": "Eee... no...\nCo jeszcze można zrobić w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Call a monk!",
+      "pl": "Zawołajcie mnicha!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "Sure, we'll have him chant sutras for ya, and...\n...Wait, what!? Are you crazy!?",
+      "pl": "Jasne, niech recytuje sutry dla ciebie, i...\n...Poczekaj chwilę! Czy ty oszalałeś?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "What's the point of callin' a monk!?\nAre you already plannin' your funeral, mister!?",
+      "pl": "Jaki sens ma wołanie mnicha!?\nCzy już planujesz własny pogrzeb, panie?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "That's not right...\nSurely there must be a better option!?",
+      "pl": "To nie tak...\nNa pewno musi być jakieś lepsze wyjście?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Um... uh...\nWhat else can I do in a situation like this?",
+      "pl": "Eee... no...\nCo jeszcze można zrobić w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Call the hikeshi!",
+      "pl": "Zawołajcie hikeshi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "O-Oh, right! The hikeshi! Someone get the hikeshi!",
+      "pl": "O-Och, racja! Straż pożarna! Ktoś sprowadźcie strażaków!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "...B-But still...\nWith the way this fire's raging, you'll be burnt to a crisp before\nthe hikeshi have a chance to get here!!",
+      "pl": "...Ale i tak...\nPrzy takim pożarze spalicie się na popiół, zanim\nstraż pożarna zdąży przybyć!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Ahhh...! W-What should we do!?",
+      "pl": "Ahhh...! C-Co robimy?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "(Shit... I'm getting toasted here...)",
+      "pl": "(Cholera... Już się palę...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 50,
+      "en": "(Shit... I'm getting toasted here...)",
+      "pl": "(Cholera... Już się palę...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "(Damn...... This is really bad!! What now!?)",
+      "pl": "(Do cholery... To naprawdę poważne! Co teraz!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 54,
+      "en": "*SPLASH*",
+      "pl": "*PLUSK*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 55,
+      "en": "*tsss......*",
+      "pl": "*syk......*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 58,
+      "en": "T-The fire's out... Thank goodness...\nBut where did all that water come from...?",
+      "pl": "O-Ogień zgasł... Na szczęście...\nAle skąd się tu tyle wody wzięło...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 59,
+      "en": "Ahh! Sorry! Sorry!",
+      "pl": "A-Przepraszam! Przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 63,
+      "en": "Sorry! Sorr^",
+      "pl": "Przepraszam! Przepra^"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 64,
+      "en": "That was you?\nYou splashed water on him?",
+      "pl": "To ty?\nOchlapiesz go wodą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 65,
+      "en": "Huh...?\nYes... That's right...",
+      "pl": "Hm...?\nTak... To prawda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 66,
+      "en": "I see! Wow, ya really saved us!",
+      "pl": "Rozumiem! Wow, naprawdę nas uratowałaś!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 67,
+      "en": "Huh...?",
+      "pl": "Hm...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 68,
+      "en": "If it weren't for you, my good man here would've been burnt to\na crisp thanks to a fire I started!",
+      "pl": "Gdyby nie ty, mój dobry człowieku, spłonąłby żywcem\nz powodu ognia, który sam rozpętałem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 69,
+      "en": "...But bein' serious here...\nEven the thought of what could've happened...\n...That woulda taken years off my life...",
+      "pl": "...Ale mówiąc poważnie...\nSama myśl o tym, co mogło się stać...\n...Skróciłaby mi życie o lata..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 70,
+      "en": "...But we narrowly avoided disaster, all thanks to you!\nSo really, thank ya so much!",
+      "pl": "...Ale ledwo uniknęliśmy katastrofy, wszystko dzięki tobie!\nNaprawdę, bardzo ci dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 71,
+      "en": "S-Sure...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 72,
+      "en": "As for you, mister...\nI'm really, really sorry about what happened...",
+      "pl": "Jeśli chodzi o ciebie, panie...\nBardzo przepraszam za to, co się stało..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 73,
+      "en": "Just be more careful from now on.",
+      "pl": "Po prostu bądź bardziej ostrożny od teraz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 74,
+      "en": "Yes, of course.\n...Here, do ya mind acceptin' this, as my way of sayin' sorry?",
+      "pl": "Tak, oczywiście.\n...Proszę, czy zechcesz przyjąć to na znak moich przeprosin?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 75,
+      "en": "You got a <Color:255,255,200,255>Decorated Tobacco Pouch<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>Bogato zdobioną sakiewkę na tytoń<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 77,
+      "en": "Sorry again... Take care now...",
+      "pl": "Jeszcze raz przepraszam... Żegnaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 81,
+      "en": "You really saved me today. Thank you.",
+      "pl": "Naprawdę mnie dziś uratowałeś. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 82,
+      "en": "N-No, I didn't do anything...\nPlease don't thank me...",
+      "pl": "N-Nie, nic nie zrobiłam...\nProszę, nie dziękuj mi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 83,
+      "en": "This has made one thing very clear.\nYou're not useless at all.",
+      "pl": "To uświadomiło mi jedną rzecz.\nNie jesteś bezużyteczna wcale."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 84,
+      "en": "Huh...?\nN-No, that was... me bein' careless like last time...\nI accidentally splashed water on ya again, Samurai-san...",
+      "pl": "Hm...?\nN-Nie, to ja byłam nieostrożna, jak poprzednio...\nZnowu przypadkowo ochlapałam cię wodą, Samurai-san..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 85,
+      "en": "And yet if it hadn't been for the water from your ladle...\nI could've burned to death today.",
+      "pl": "A jednak gdyby nie woda z twojej chochelki...\nSpłonąłbym dziś żywcem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 86,
+      "en": "H-Hold on!\nThat was just a lucky accident!",
+      "pl": "P-Poczekaj!\nTo był tylko szczęśliwy przypadek!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 87,
+      "en": "Well, perhaps it was just an accident...\nBut even so, the fact remains you saved my life.",
+      "pl": "Może i przypadek...\nAle nawet tak, fakt pozostaje – uratowałaś mi życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 88,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 89,
+      "en": "As long as you wish to help others and keep acting on that wish,\nyou'll never be useless.",
+      "pl": "Dopóki chcesz pomagać innym i działasz tak, jak tego\npragniesz, nigdy nie będziesz zbędny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 90,
+      "en": "In fact, I'm sure there are others out there who need your help,\njust as I did today.",
+      "pl": "W istocie, jestem pewien, że są tacy, którzy potrzebują twojej\npomocy, tak jak ja dziś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 91,
+      "en": "Samurai-sama......",
+      "pl": "Samuraju-sama......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 92,
+      "en": "U-Understood!\nI'll keep tryin' my very hardest!!",
+      "pl": "R-Rozumiem!\nBędę się starać jak najmocniej!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 93,
+      "en": "Thank ya so much, Samurai-sama!",
+      "pl": "Dziękuję serdecznie, Samuraju-sama!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 95,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "*crackle* *crackle*",
+      "pl": "*trzask* *trzask*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Hot day today.",
+      "pl": "...Gorąco dziś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "*crackle* *crackle*",
+      "pl": "*trzask* *trzask*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "And what's that popping sound I've been hearing...?",
+      "pl": "I co to za trzask, który słyszę...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "*crackle* *crackle* *FWOOOOOSH!!*",
+      "pl": "*trzask* *trzask* *WHOOSH!!*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Oh!?",
+      "pl": "Och?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Oh no, oh no...!!\nD-Did an ember from my kiseru start this...?",
+      "pl": "Och nie, och nie...!!\nCzy iskra z mojego kiseru wywołała to...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Uh... uh... uh! W-What should I do!?\nSorry! Sorry!",
+      "pl": "Uh... uh... uh! C-Co mam robić!?\nPrzepraszam! Przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Agh, come on! I can't put it out! What now!?\nUm... What am I supposed to do at a time like this again?",
+      "pl": "Agh, no co ty! Nie mogę tego ugasić! Co teraz!?\nUm... Jak mam się zachować w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Call a doctor!",
+      "pl": "Wezwijcie lekarza!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Well... perhaps you'll need a doctor afterwards...\nBut why don't we focus on puttin' out the fire first!?",
+      "pl": "No cóż... może pan będzie potrzebował lekarza później...\nAle może skupmy się najpierw na ugaszeniu ognia!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "There's gotta be something else I can do, right!?",
+      "pl": "Na pewno jest coś jeszcze, co mogę zrobić, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Um... uh...\nWhat else can I do in a situation like this?",
+      "pl": "Eee... no...\nCo jeszcze mogę zrobić w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Call a monk!",
+      "pl": "Wezwijcie mnicha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Sure, we'll have him chant sutras for ya, and...\n...Wait, what!? Are you crazy!?",
+      "pl": "Jasne, niech dla pana recytuje sutry, i...\n...Poczekaj, co!? Czy pan oszalał?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "What's the point of callin' a monk!?\nAre you already plannin' your funeral, mister!?",
+      "pl": "Jaki sens ma wzywanie mnicha!?\nCzy pan już planuje pogrzeb, panie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "That's not right...\nSurely there must be something better I can do!?",
+      "pl": "To nie tak...\nNa pewno jest coś lepszego, co mogę zrobić!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Um... uh...\nWhat else can I do in a situation like this?",
+      "pl": "Eee... no...\nCo jeszcze mogę zrobić w takiej sytuacji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "(Shit! I think I've been burned a little.)",
+      "pl": "(Cholera! Chyba się trochę poparzyłem.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Call the hikeshi!",
+      "pl": "Wezwijcie hikeshi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "O-Oh, right! The hikeshi! Someone get the hikeshi!",
+      "pl": "O-Och, racja! Hikeshi! Ktoś sprowadźcie hikeshi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "...B-But still...\nWith the way this fire's raging, you'll be burnt to a crisp before\nthe hikeshi have a chance to get here!!",
+      "pl": "...A-Ale i tak...\nPrzy takim szale ognia, spłonie pan na popiół, zanim\nhikeshi zdążą przybyć!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Ahhh...! W-What should we do!?",
+      "pl": "Ahhh...! C-Co mamy robić!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "(Shit... I'm getting toasted here...)",
+      "pl": "(Cholera... jestem tu pieczony...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "(Shit... I'm getting toasted here...)",
+      "pl": "(Cholera... jestem tu pieczony...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "(Damn...... This is really bad!! What now!?)",
+      "pl": "(Cholera... To naprawdę kiepsko!! Co teraz!?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "*SPLASH*",
+      "pl": "*Plusk!*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "*tsss......*",
+      "pl": "*Syknienie...*"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Call a doctor!",
+      "pl": "Wezwijcie lekarza!"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Call a monk!",
+      "pl": "Wezwijcie mnicha!"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Call the fire brigade!",
+      "pl": "Wezwijcie straż pożarną!"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Call a doctor!",
+      "pl": "Wezwijcie lekarza!"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Call a monk!",
+      "pl": "Wezwijcie mnicha!"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Call the fire brigade!",
+      "pl": "Wezwijcie straż pożarną!"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "file": "uid007c0334.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 26,
+  "word_count": 221,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah, Master Tatsuya!\nOyo just came back.\nYou're the one who caught her, right!?",
+      "pl": "Ach, Panie Tatsuya!\nOyo właśnie wróciła.\nTo pan ją złapał, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Here's your payment.\nPlease take it.",
+      "pl": "Oto pańska zapłata.\nProszę ją przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>1,000文<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>1000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thanks a lot!",
+      "pl": "Bardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymał pan 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Master! What are you waiting for!?\nHurry up and catch Oyo!",
+      "pl": "Panie! Na co czeka!?\nPośpiesz się i złap Oyo!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Ah, Master Tatsuya!\nCould you please catch Oyo for us?",
+      "pl": "Ach, Panie Tatsuya!\nCzy mógłby pan złapać Oyo dla nas?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Ah, Master Tatsuya!\nSorry to bother you, but could you please help us out?",
+      "pl": "Ach, Panie Tatsuya!\nPrzepraszam, że przeszkadzam, ale czy mógłby pan nam\npomóc?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "We have a yujo here named Oyo, and she's a real handful.",
+      "pl": "Mamy tu yujo o imieniu Oyo, i to niezłe ziółko."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "The thing is, she's an incredibly fast runner, and she tries to\nescape every chance she gets.",
+      "pl": "Rzecz w tym, że jest niezwykle szybka i próbuje uciec przy\nkażdej okazji."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "We have to move heaven and earth to catch her, but when we do,\nshe just takes off again!",
+      "pl": "Musimy się nagimnastykować, żeby ją złapać, ale kiedy już\nto zrobimy, od razu znowu ucieka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Just the other day, by some miracle, someone came and\nbought her contract. Right when I thought this nightmare was\nfinally over, she took off again!",
+      "pl": "Zaledwie kilka dni temu, jakimś cudem, przyszedł ktoś\ni kupił jej kontrakt. Kiedy myślałem, że ten koszmar\nwreszcie się skończył, znowu uciekła!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Sorry to bother you, but could you please catch Oyo for us?",
+      "pl": "Przepraszam, że przeszkadzam, ale czy mógłby pan złapać\nOyo dla nas?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "You're a lifesaver!",
+      "pl": "Jest pan naszym wybawcą!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "So you want me to catch this yujo and bring her back here?",
+      "pl": "Czyli chcesz, żebym złapał tę yujo i przyprowadził ją tu?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "Yes. We're counting on you!",
+      "pl": "Tak. Bardzo na ciebie liczymy!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "Oh, Master! That's Oyo over there!",
+      "pl": "Och, Panie! To Oyo tam!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "That's her in the pink kimono!\nHurry up and catch her!",
+      "pl": "To ona w różowym kimono!\nPośpiesz się i ją dopadnij!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "Well, I guess it can't be helped......\nIf you find the time, please come back!",
+      "pl": "No cóż, chyba nie ma wyjścia…\nJeśli znajdziesz czas, proszę, wróć!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "All right.",
+      "pl": "Dobrze."
+    }
+  ]
+}

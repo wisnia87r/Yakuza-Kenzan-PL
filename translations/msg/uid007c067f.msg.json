@@ -1,0 +1,46 @@
+{
+  "file": "uid007c067f.msg",
+  "speakers_hint": [
+    "Okappiki",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Mm? Who're you?",
+      "pl": "Hm? Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What happened to the okappiki who was here before?",
+      "pl": "Co się stało z tym, który tu wcześniej dyżurował?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hmm? The okappiki who was here before??\nNobody was stationed at this banya until now.\nAre ya sure you weren't dreamin' or somethin'?",
+      "pl": "Hmm? Tym, który tu wcześniej dyżurował??\nNikt dotąd nie strzegł tej banyi. \nCzy jesteś pewien, że ci się nie śniło?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I'm very busy here. Go, get lost!",
+      "pl": "Jestem bardzo zajęty. Znikaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(Was he even working for the Bakufu in the first place...?)",
+      "pl": "(Czy on w ogóle pracował dla shogunatu...?)"
+    }
+  ]
+}

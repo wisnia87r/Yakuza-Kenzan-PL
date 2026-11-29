@@ -1,0 +1,24 @@
+{
+  "file": "uid017c0153.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 20,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Koetsu's place is somewhere on this street...)",
+      "pl": "(Lokal Koetsu gdzieś na tej ulicy...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Ito-san said I'd be sure to find it if I asked the locals...)",
+      "pl": "(Ito-san powiedział, że pytając miejscowych na pewno go\nznajdę...)"
+    }
+  ]
+}

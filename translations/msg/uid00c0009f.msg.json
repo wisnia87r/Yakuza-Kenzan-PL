@@ -1,0 +1,102 @@
+{
+  "file": "uid00c0009f.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Kumanosuke"
+  ],
+  "line_count": 13,
+  "word_count": 95,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Are you the guy who doesn't pay his bills?",
+      "pl": "Czy jesteś tym, co nie płaci rachunków?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hm? Who are ya?\nAnother kakemawari?",
+      "pl": "Hm? A kim jesteś?\nKolejny kakemawari?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's right.\nAnd you're going to pay me everything you owe.",
+      "pl": "Zgadza się.\nI oddasz mi wszystko, co mi jesteś winien."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hm, we'll see who's going to pay.\nI'll hand over all the money if you beat me in a fight.\nWhaddya say?",
+      "pl": "Hm, zobaczymy, kto komu zapłaci.\nOddam ci pieniądze, jeśli mnie pokonasz.\nCo ty na to?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Oh? Are ya finally ready to fight me for the money I owe?",
+      "pl": "Oho? To wreszcie gotów walczyć o pieniądze, które mi\nwinisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Hold on a moment.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Hahaha! I'll wait as long as it takes!",
+      "pl": "Hahaha! Poczekam, aż się zmęczysz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Let's go.",
+      "pl": "No to zaczynajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Hahaha!\nThen let's step outside!",
+      "pl": "Hahaha!\nW takim razie wyjdźmy!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm ready any time.",
+      "pl": "Jestem gotów w każdej chwili."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hold on a moment.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'm ready now.",
+      "pl": "Teraz jestem gotów."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Hold on a moment.",
+      "pl": "Zaczekaj."
+    }
+  ]
+}

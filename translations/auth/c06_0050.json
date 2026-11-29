@@ -1,0 +1,265 @@
+{
+  "cutscene": "c06_0050",
+  "par_file": "USRDIR/bin/auth/c06_0050/c06_0050.par",
+  "cmn_par": "C06_0050_cmn.par",
+  "line_count": 32,
+  "word_count": 157,
+  "entries": [
+    {
+      "track_offset": 63064,
+      "index": 0,
+      "start_frame": 58,
+      "end_frame": 146,
+      "en": "What's the problem, Denshichiro?",
+      "pl": "W czym problem, Denshichiro?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 1,
+      "start_frame": 154,
+      "end_frame": 203,
+      "en": "Brother...!",
+      "pl": "Bracie...!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 2,
+      "start_frame": 225,
+      "end_frame": 393,
+      "en": "We invite skilled swordsmen to come here\nand improve their skills together...",
+      "pl": "Zapraszamy tu biegłych szermierzy,\nby doskonalili swoje umiejętności wspólnie..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 3,
+      "start_frame": 444,
+      "end_frame": 522,
+      "en": "That's what a dojo should be.",
+      "pl": "Taki powinien być cel dojo."
+    },
+    {
+      "track_offset": 63064,
+      "index": 4,
+      "start_frame": 530,
+      "end_frame": 616,
+      "en": "No, brother, he...",
+      "pl": "Nie, bracie, on..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 5,
+      "start_frame": 645,
+      "end_frame": 793,
+      "en": "Why shouldn't we accept him?",
+      "pl": "Dlaczego mielibyśmy go nie przyjąć?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 6,
+      "start_frame": 800,
+      "end_frame": 811,
+      "en": " ",
+      "pl": ""
+    },
+    {
+      "track_offset": 63064,
+      "index": 7,
+      "start_frame": 887,
+      "end_frame": 1011,
+      "en": "You must be Kiryu-dono...",
+      "pl": "Musi pan być Kiryu-dono..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 8,
+      "start_frame": 1012,
+      "end_frame": 1056,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 63064,
+      "index": 9,
+      "start_frame": 1062,
+      "end_frame": 1199,
+      "en": "I am Yoshioka Seijuro,\nLeader of the Yoshioka Clan.",
+      "pl": "Jestem Yoshioka Seijuro,\nPrzywódcą klanu Yoshioka."
+    },
+    {
+      "track_offset": 63064,
+      "index": 10,
+      "start_frame": 1216,
+      "end_frame": 1300,
+      "en": "Brother! Are you sure about this!?",
+      "pl": "Bracie! Czy jesteś pewien!?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 11,
+      "start_frame": 1301,
+      "end_frame": 1399,
+      "en": "Allowing a man of unknown origin into our ranks!",
+      "pl": "Pozwolenie na przyjęcie do naszych szeregów człowieka o nieznanym\npochodzeniu!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 12,
+      "start_frame": 1400,
+      "end_frame": 1453,
+      "en": "It's fine by me.",
+      "pl": "Nie mam nic przeciwko."
+    },
+    {
+      "track_offset": 63064,
+      "index": 13,
+      "start_frame": 1472,
+      "end_frame": 1544,
+      "en": "He defeated Ueda, after all.",
+      "pl": "W końcu pokonał Uedę."
+    },
+    {
+      "track_offset": 63064,
+      "index": 14,
+      "start_frame": 1544,
+      "end_frame": 1650,
+      "en": "Brother, are you even considering Yoshioka's reputation!?",
+      "pl": "Bracie, czy w ogóle bierzesz pod uwagę reputację Yoshioki!?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 15,
+      "start_frame": 1651,
+      "end_frame": 1765,
+      "en": "If we permit this, the dojo's credibility\nwill be called into question!",
+      "pl": "Jeśli na to pozwolimy, wiarygodność dojo\nzostanie podważona!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 16,
+      "start_frame": 1766,
+      "end_frame": 1889,
+      "en": "And in time even our own disciples will abandon us!",
+      "pl": "A z czasem nawet nasi uczniowie nas opuszczą!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 17,
+      "start_frame": 1970,
+      "end_frame": 2045,
+      "en": "Uh, well...",
+      "pl": "Ech, no cóż..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 18,
+      "start_frame": 2080,
+      "end_frame": 2128,
+      "en": "...Very well.",
+      "pl": "Dobrze."
+    },
+    {
+      "track_offset": 63064,
+      "index": 19,
+      "start_frame": 2156,
+      "end_frame": 2297,
+      "en": "In that case, I shall be your opponent, Kiryu-dono.",
+      "pl": "W takim razie stanę do walki z panem, Kiryu-dono."
+    },
+    {
+      "track_offset": 63064,
+      "index": 20,
+      "start_frame": 2298,
+      "end_frame": 2343,
+      "en": "Eh!?",
+      "pl": "Co!?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 21,
+      "start_frame": 2371,
+      "end_frame": 2419,
+      "en": "Sensei!",
+      "pl": "Sensei!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 22,
+      "start_frame": 3381,
+      "end_frame": 3489,
+      "en": "...Is that all right with you, Kiryu-dono?",
+      "pl": "...Czy to panu odpowiada, Kiryu-dono?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 23,
+      "start_frame": 3509,
+      "end_frame": 3555,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 24,
+      "start_frame": 3635,
+      "end_frame": 3678,
+      "en": "...This is!",
+      "pl": "...Świetnie!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 25,
+      "start_frame": 3679,
+      "end_frame": 3710,
+      "en": "Brother...!",
+      "pl": "Bracie...!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 26,
+      "start_frame": 3712,
+      "end_frame": 3757,
+      "en": "Sensei!",
+      "pl": "Sensei!"
+    },
+    {
+      "track_offset": 63064,
+      "index": 27,
+      "start_frame": 3817,
+      "end_frame": 3987,
+      "en": "A swordsman must constantly walk\nthe line between life and death...",
+      "pl": "Samuraj musi nieustannie balansować\nna granicy życia i śmierci..."
+    },
+    {
+      "track_offset": 63064,
+      "index": 28,
+      "start_frame": 4104,
+      "end_frame": 4297,
+      "en": "Only by fighting with a real sword\ncan one discover their true strength.",
+      "pl": "Tylko prawdziwa walka ostrzem\npozwala odkryć własną siłę."
+    },
+    {
+      "track_offset": 63064,
+      "index": 29,
+      "start_frame": 4493,
+      "end_frame": 4616,
+      "en": "Kiryu-dono...\nDo you have any objections?",
+      "pl": "Kiryu-dono...\nCzy masz coś przeciwko?"
+    },
+    {
+      "track_offset": 63064,
+      "index": 30,
+      "start_frame": 4639,
+      "end_frame": 4684,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "track_offset": 63064,
+      "index": 31,
+      "start_frame": 4885,
+      "end_frame": 4944,
+      "en": "Begin!",
+      "pl": "Zaczynamy!"
+    }
+  ]
+}

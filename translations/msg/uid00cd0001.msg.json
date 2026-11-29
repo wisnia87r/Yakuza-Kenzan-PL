@@ -1,0 +1,53 @@
+{
+  "file": "uid00cd0001.msg",
+  "speakers_hint": [
+    "Disappointed Man",
+    "Logical Man"
+  ],
+  "line_count": 6,
+  "word_count": 90,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "So the rumor that Miyamoto Musashi was coming was a lie after\nall. I was really looking forward to seeing him fight Inshun.",
+      "pl": "Więc plotka o przybyciu Miyamoto Musashiego okazała się\nkłamstwem. Naprawdę nie mogłem się doczekać, żeby zobaczyć\njego walkę z Inshunem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Maybe he was one of the participants and we just don't know it.",
+      "pl": "Może brał udział w zawodach, ale po prostu o tym nie\nwiemy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What do you mean?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "They say Musashi is a master of dual swords, but that doesn't\nmean he uses them all the time, does it?",
+      "pl": "Mówią, że Musashi jest mistrzem szermierki dwoma mieczami,\nale to\nnie znaczy, że używa ich cały czas, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Besides, he's a wanted man.\nI doubt he'd show up and use his real name.",
+      "pl": "Poza tym jest poszukiwany.\nWątpię, żeby pokazał się z prawdziwym imieniem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "That makes sense.\nMaybe that Kiryu guy who beat Inshun was actually Musashi!\nAhahaha!",
+      "pl": "To ma sens. Może ten Kiryu, co pokonał Inshuna, wcale nie był\nKiryu, tylko Musashi! Ha ha ha!"
+    }
+  ]
+}

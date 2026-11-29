@@ -1,0 +1,235 @@
+{
+  "file": "uid00020202.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Stern Commoner",
+    "Distressed Commoner",
+    "Shrieking Commoner",
+    "010201bf",
+    "Gonnosuke",
+    "Threatened Commoner",
+    "0102036e",
+    "dummy"
+  ],
+  "line_count": 31,
+  "word_count": 278,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, any idea where Gonnosuke went?",
+      "pl": "Ej, masz pojęcie, gdzie podział się Gonnosuke?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ah, Gonnosuke-sama...\nI saw him running toward Rakugai.",
+      "pl": "Ach, Gonnosuke-sama...\nWidziałem, jak biegł w stronę Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "He looked like he was in a hurry...\nI wonder if something happened...",
+      "pl": "Wyglądał na bardzo spiesznego...\nZastanawiam się, czy coś się stało..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Got it, thanks.\n(Rakugai, huh...)",
+      "pl": "Rozumiem, dziękuję.\n(Rakugai, hmm...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "What's wrong with you?",
+      "pl": "Co ci się stało?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Ahh!\n...H-Hello, Samurai-sama.",
+      "pl": "Aaa!\n...W-Witaj, Samurai-sama."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "N-Nothing's wrong, nothing at all.",
+      "pl": "N-Nic mi nie jest, naprawdę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Gonnosuke-sama's coming!",
+      "pl": "Gonnosuke-sama nadchodzi!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Hey! You just walked right into me!",
+      "pl": "Hej! Wpadłeś na mnie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "N-No... Gonnosuke-sama.\nI swear, I didn't mean to...!",
+      "pl": "N-Nie... Gonnosuke-sama.\nPrzysięgam, nie chciałem...!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Argh! Shut up!\nI have the right to kill you! Do you know that!?",
+      "pl": "Argh! Zamknij się!\nMam prawo cię zabić! Wiesz o tym?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Eeeek!\nP-Please, take this! Have mercy on me!",
+      "pl": "Eeeek!\nP-Proszę, weź to! Oszczędź mnie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "...Hmph! Very well!\nI'll let you off the hook for today. Gahahaha!",
+      "pl": "...Hmph! Dobrze!\nDaruję ci życie na dziś. Gahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "Who was that samurai?",
+      "pl": "Kim był ten samuraj?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "...That's Gonnosuke-sama...",
+      "pl": "...To Gonnosuke-sama..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Gonnosuke-sama?",
+      "pl": "Gonnosuke-sama?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Yes.\nHe's been showing up a lot here lately.",
+      "pl": "Tak.\nOstatnio często tu bywa."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "He goes around looking for excuses to cause trouble...\nWhen opposed, he says \"I have the right to kill you!\"",
+      "pl": "Szuka pretekstów do wszczynania bójek...\nKiedy ktoś się mu sprzeciwi, mówi: \"Mam prawo cię\nzabić!\""
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "...! Has he killed anyone?",
+      "pl": "...! Czy kogoś już zabił?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "No...\nNobody's been killed yet, but...",
+      "pl": "Nie...\nNa razie nikogo nie zabił, ale..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "He starts arguments over any little thing and shakes us down\nfor money every time.",
+      "pl": "Zaczepia się o byle co i za każdym razem wymusza\npieniądze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "And if we refuse him, he'll just say \"I have the right to kill you!\"\n...We can't take it anymore...",
+      "pl": "A jeśli mu odmówimy, grozi nam śmiercią: \"Mam prawo was\nzabić!\"\n...Nie możemy tego dłużej wytrzymać..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "Why doesn't everyone stand up to him together?\nThere's only one of him, right?",
+      "pl": "Dlaczego więc wszyscy nie sprzeciwicie się jemu razem?\nPrzecież jest tylko jeden, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "...Samurai-sama... That's impossible...\nWe are merely chonin...\n...Our social standing is just too far apart...",
+      "pl": "...Samuraju-sama... To niemożliwe...\nJesteśmy tylko chonin...\n...Nasza pozycja społeczna jest zbyt różna..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "What's more, Gonnosuke-sama's no ordinary samurai,\nhe's the third son of a certain tozamadaimyo...",
+      "pl": "Co więcej, Gonnosuke-sama nie jest zwykłym samurajem,\njest trzecim synem pewnego tozamadaimyo..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "What?\nBut I heard he was the eldest son of a powerful hatamoto.",
+      "pl": "Co?\nAle słyszałem, że jest najstarszym synem potężnego\nhatamoto."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 28,
+      "en": "Huh?\nI heard he was the son of a military commander who became\nfamous at the Battle of Sekigahara.",
+      "pl": "Hu? Słyszałem, że jest synem dowódcy wojskowego, który\nzasłynął b bitwie pod Sekigaharą."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "*sigh*... Whatever the case may be, there's nothing people like\nus can do about Gonnosuke-sama.",
+      "pl": "*wzdycha*... Jakkolwiek by było, my, zwykli ludzie,\nnic nie możemy zrobić w sprawie Gonnosuke-sama."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 31,
+      "en": "I guess we've no choice but to endure it...",
+      "pl": "Wydaje się, że pozostaje nam tylko to znosić..."
+    }
+  ]
+}

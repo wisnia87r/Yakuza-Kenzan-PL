@@ -1,0 +1,38 @@
+{
+  "file": "gion00000019.msg",
+  "speakers_hint": [
+    "Sober Drunk"
+  ],
+  "line_count": 4,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I need something that'll get me warm again after soberin' up.\nLet's all go a little crazy!",
+      "pl": "Potrzebuję czegoś, co mnie rozgrzeje po otrzeźwieniu.\nZabawmy się, szaleńcy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I think I'm done for now...",
+      "pl": "M-Myślę, że na razie wystarczy..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I-I think I'm done for now...",
+      "pl": "M-Myślę, że na razie wystarczy..."
+    }
+  ]
+}

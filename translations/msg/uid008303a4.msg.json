@@ -1,0 +1,31 @@
+{
+  "file": "uid008303a4.msg",
+  "speakers_hint": [
+    "Yumejiya Master"
+  ],
+  "line_count": 3,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Please hurry to Yumejiya!",
+      "pl": "Proszę, pośpiesz się do Yumejiya!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I rushed over here despite my old age, and now I'm worn out...\n*huff* *huff*",
+      "pl": "Przyspieszyłem tu mimo podeszłego wieku i jestem\nwyczerpany...\n*sapnięcie* *sapnięcie*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'll be running back myself in a moment.",
+      "pl": "Już za chwilę sam wrócę."
+    }
+  ]
+}

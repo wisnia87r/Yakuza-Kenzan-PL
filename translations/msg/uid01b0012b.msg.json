@@ -1,0 +1,82 @@
+{
+  "file": "uid01b0012b.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 10,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "That vase...",
+      "pl": "Ten wazon..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Sure, it's an antique and all, but...\nIt's in pretty bad shape.",
+      "pl": "Jasne, to antyk, ale...\nJest w kiepskim stanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "That's how I got it so cheap in the first place.",
+      "pl": "Dlatego udało mi się go tak tanio kupić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Should I take it...?)",
+      "pl": "(Może powinienem go wziąć...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(Maybe I should take something else...)",
+      "pl": "(Może powinienem wybrać coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Good, that makes us even then.",
+      "pl": "Dobrze, to teraz jesteśmy kwita."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got a <Color:255,255,200,255>Vase<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wazon<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Reconsider",
+      "pl": "Przemyśl to."
+    }
+  ]
+}

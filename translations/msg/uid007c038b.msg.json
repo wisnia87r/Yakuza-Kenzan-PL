@@ -1,0 +1,312 @@
+{
+  "file": "uid007c038b.msg",
+  "speakers_hint": [
+    "Kojiro",
+    "Kiryu"
+  ],
+  "line_count": 43,
+  "word_count": 421,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Long time no see... Musashi.",
+      "pl": "Dawno się nie widzieliśmy, Musashiego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You...\nWhy did you come here...?",
+      "pl": "Ty...\nDlaczego tu przyszedłeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I came to see you.\nI've been wanting to speak one-on-one for a very long time.",
+      "pl": "Przyszedłem cię zobaczyć.\nOd dawna chciałem z tobą porozmawiać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What the hell are you after!?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hey, no need to be so aggressive.\n...I'm unarmed just like you. I didn't come for a fight.",
+      "pl": "Hej, nie ma potrzeby być aż tak agresywnym.\n...Jestem bezbronny, tak jak ty. Nie przyszedłem się\nbić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...What are you here to say?",
+      "pl": "...Co chcesz mi powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You went to see my father, right...?",
+      "pl": "Odwiedziłeś mojego ojca, prawda...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Yes... He told me the truth about five years ago, about your\nreal identity... Everything.",
+      "pl": "Tak... Opowiedział mi prawdę pięć lat temu, o twojej\nprawdziwej tożsamości... O wszystkim."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "So then, what are you going to do?",
+      "pl": "Więc co zamierzasz zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "About what?",
+      "pl": "W związku z czym?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "About me.\n...Do you want to fight me again?",
+      "pl": "Ze mną.\n...Chcesz mnie znowu wyzwać na pojedynek?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "When the time comes.\n...But for now, I have no reason to fight you.",
+      "pl": "Kiedy nadejdzie czas.\n...Ale na razie nie mam powodu, by z tobą walczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Well, what if I said the fate of a little girl named Haruka was at\nstake? What would you do then?",
+      "pl": "A co, jeśli powiem, że stawką jest życie Haruki? Co wtedy\nzrobisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "What? Did you say Haruka...!?",
+      "pl": "Co? Czy powiedziałeś Haruka?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "That's right.\n...She's in our hands now. Just as Tenkai ordered.",
+      "pl": "Właśnie tak.\n...Teraz jest w naszych rękach. Tak jak rozkazał Tenkai."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "What's your goal!? Are you going to kill Haruka!?",
+      "pl": "Jaki jest twój cel!? Czy chcesz zabić Harukę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "No. We're done trying to kill her.\n...Now it's quite the opposite.",
+      "pl": "Nie. Skończyliśmy z próbami jej zabicia.\n...Teraz chodzi o coś zupełnie innego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "What do you mean!?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Tenkai has devised a new plan, putting her bloodline to use.",
+      "pl": "Tenkai opracował nowy plan, wykorzystujący jej\npochodzenie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Haruka's bloodline?",
+      "pl": "Rodowód Haruki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Tenkai intends to make use of the girl, a direct descendant of\nYuki Hideyasu, as a means to overthrow Hidetada-sama.",
+      "pl": "Tenkai zamierza wykorzystać dziewczynę, bezpośrednią\npotomczynię\nYuki Hideyasu, by obalić Hidetadę-sama."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "No way...\nSo he's planning a coup......",
+      "pl": "Niemożliwe...\nCzyli planuje przewrót..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Five years ago at Sekigahara......",
+      "pl": "Pięć lat temu w Sekigaharze..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Tenkai used me, Marume, and you to deal with Yuki Hideyasu,\na figure who had become problematic to him.",
+      "pl": "Tenkai wykorzystał mnie, Marume i ciebie, by rozprawić się\nz Yukim\nHideyasu, postacią, która stała się dla niego kłopotliwa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "His plan worked flawlessly......",
+      "pl": "Jego plan powiódł się bez zarzutu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Hidetada-sama became Shogun, and Tenkai, serving as his\nmilitary advisor, was able to easily manipulate the still-young\nHidetada and control the Bakufu as he desired.",
+      "pl": "Hidetada-sama został Siogunem, a Tenkai, pełniąc funkcję jego\nwojskowego doradcy, z łatwością manipulował młodym jeszcze\nHidetadą i przejął kontrolę nad Bakufu, jak tylko zapragnął."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "However... over time, Hidetada-sama has become increasingly\nsuspicious of the circumstances surrounding his brother's death.",
+      "pl": "Jednak... z czasem Hidetada-sama zaczął coraz bardziej\npodejrzewać\nokoliczności śmierci swojego brata."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "I see...\nSo Tenkai plans to overthrow Hidetada and install a new Shogun\nin his place.",
+      "pl": "Rozumiem... Czyli Tenkai planuje obalić Hidetadę i osadzić na\njego miejscu nowego Sioguna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "But he can't do something like that without \"proper cause.\"",
+      "pl": "Ale nie może zrobić czegoś takiego bez \"właściwego\npowodu\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "And so Tenkai sought the bloodline of the rightful heir to the\nTokugawa Bakufu. That's what led him to the girl.",
+      "pl": "I dlatego Tenkai poszukiwał rodowodu prawowitego dziedzica\nBakufu Tokugawa. To zaprowadziło go do dziewczyny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "So, is that why you guys kidnapped Haruka?",
+      "pl": "Czyli dlatego porwaliście Harukę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Yes. When we told her you were in danger, she rushed out of\ntown as quickly as she could.",
+      "pl": "Tak. Kiedy powiedzieliśmy jej, że jesteś\nw niebezpieczeństwie, wybiegła z miasta tak szybko, jak\ntylko mogła."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Completely unaware she was actually the one in danger.",
+      "pl": "W ogóle nie wiedziała, że to ona jest w rzeczywistości\nzagrożona."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "We haven't done anything to hurt her, so don't worry.",
+      "pl": "Nie chcieliśmy jej skrzywdzić, więc się nie martw."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Where is Haruka now?",
+      "pl": "Gdzie teraz jest Haruka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "...Nagato Province, on an isolated island a mile off the mainland.\nShe's being kept there.",
+      "pl": "...Prowincja Nagato, na odizolowanej wyspie oddalonej\no milę od lądu. Tam ją przetrzymują."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "What's this island called?",
+      "pl": "Jak się nazywa ta wyspa?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "Ganryujima.\n...That's what we call it.",
+      "pl": "Ganryujima.\n...Tak ją nazywamy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "Ganryujima......",
+      "pl": "Ganryujima..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "If you're intent on saving the girl... then come to the island.",
+      "pl": "Jeśli tak bardzo chcesz ją uratować... przyjdź na wyspę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "Goodbye.",
+      "pl": "Żegnam."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "file": "uid017c02d0.msg",
+  "speakers_hint": [],
+  "line_count": 4,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Spectatular Squirrel<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Cios - Spektakularna Wiewiórka<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique that recreates the experience of losing your footing\nwhile distracted by something flying overhead. It can be performed\nwhen an enemy is far away.",
+      "pl": "Technika odtwarzająca wrażenie utraty równowagi, gdy\nrozprasza cię coś przelatującego nad głową. Można ją\nwykonać, gdy wróg jest daleko."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Soundless Serpent<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Cios - Bezszelestny Wąż<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A lightning-fast technique mimicking a lunge to capture prey.\nIt can be performed on an enemy who is about to stand up or\notherwise incapacitated.",
+      "pl": "Błyskawiczna technika naśladująca atak drapieżnika. Można\nją wykonać na wrogu, który zamierza wstać lub jest w inny\nsposób unieruchomiony."
+    }
+  ]
+}

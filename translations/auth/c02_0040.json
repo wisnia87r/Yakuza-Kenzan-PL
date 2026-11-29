@@ -1,0 +1,137 @@
+{
+  "cutscene": "c02_0040",
+  "par_file": "USRDIR/bin/auth/c02_0040/c02_0040.par",
+  "cmn_par": "C02_0040_cmn.par",
+  "line_count": 16,
+  "word_count": 81,
+  "entries": [
+    {
+      "track_offset": 100736,
+      "index": 0,
+      "start_frame": 84,
+      "end_frame": 228,
+      "en": "W-What the hell is goin' on?",
+      "pl": "C-Co, do diabła, się dzieje?"
+    },
+    {
+      "track_offset": 100736,
+      "index": 1,
+      "start_frame": 264,
+      "end_frame": 360,
+      "en": "Just as I expected from you two.",
+      "pl": "Tak jak się spodziewałem po was dwóch."
+    },
+    {
+      "track_offset": 100736,
+      "index": 2,
+      "start_frame": 423,
+      "end_frame": 516,
+      "en": "But we're not finished yet.",
+      "pl": "Ale to jeszcze nie koniec."
+    },
+    {
+      "track_offset": 100736,
+      "index": 3,
+      "start_frame": 532,
+      "end_frame": 608,
+      "en": "Marume-san, explain yourself!",
+      "pl": "Marume-san, wytłumacz się!"
+    },
+    {
+      "track_offset": 100736,
+      "index": 4,
+      "start_frame": 615,
+      "end_frame": 675,
+      "en": "Why are you doing this!?",
+      "pl": "Dlaczego to robisz?!"
+    },
+    {
+      "track_offset": 100736,
+      "index": 5,
+      "start_frame": 1071,
+      "end_frame": 1188,
+      "en": "What's the hold-up, Marume?",
+      "pl": "Co się dzieje, Marume?"
+    },
+    {
+      "track_offset": 100736,
+      "index": 6,
+      "start_frame": 1455,
+      "end_frame": 1514,
+      "en": "Kojiro-sama.",
+      "pl": "Kojiro-sama."
+    },
+    {
+      "track_offset": 100736,
+      "index": 7,
+      "start_frame": 1519,
+      "end_frame": 1563,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "track_offset": 100736,
+      "index": 8,
+      "start_frame": 1564,
+      "end_frame": 1685,
+      "en": "So these are the ones who killed Yuki Hideyasu...",
+      "pl": "Więc to wy zabiliście Yuki Hideyasu..."
+    },
+    {
+      "track_offset": 100736,
+      "index": 9,
+      "start_frame": 1767,
+      "end_frame": 1845,
+      "en": "Which one of you did the deed?",
+      "pl": "Kto z was dokonał tego czynu?"
+    },
+    {
+      "track_offset": 100736,
+      "index": 10,
+      "start_frame": 1863,
+      "end_frame": 1937,
+      "en": "Me.",
+      "pl": "Ja."
+    },
+    {
+      "track_offset": 100736,
+      "index": 11,
+      "start_frame": 2033,
+      "end_frame": 2093,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 100736,
+      "index": 12,
+      "start_frame": 2110,
+      "end_frame": 2210,
+      "en": "Thanks for your hard work.",
+      "pl": "Dziękuję za waszą pracę."
+    },
+    {
+      "track_offset": 100736,
+      "index": 13,
+      "start_frame": 2237,
+      "end_frame": 2391,
+      "en": "Unfortunately, the two of you will have to die here.",
+      "pl": "Niestety, obaj musicie tutaj zginąć."
+    },
+    {
+      "track_offset": 100736,
+      "index": 14,
+      "start_frame": 3125,
+      "end_frame": 3293,
+      "en": "Heh, that stance...\nDo you really intend to fight like that?",
+      "pl": "Heh, ta postawa...\nNaprawdę zamierzasz walczyć w ten sposób?"
+    },
+    {
+      "track_offset": 100736,
+      "index": 15,
+      "start_frame": 3370,
+      "end_frame": 3450,
+      "en": "No matter. Kill him!",
+      "pl": "Nieważne. Zabij go!"
+    }
+  ]
+}

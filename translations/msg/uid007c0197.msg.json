@@ -1,0 +1,439 @@
+{
+  "file": "uid007c0197.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Boy",
+    "Mametaro"
+  ],
+  "line_count": 61,
+  "word_count": 473,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Is something wrong?",
+      "pl": "Czy coś cię niepokoi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Well, I just started school at the local terakoya, but I don't\nunderstand anything the teacher says.",
+      "pl": "No cóż, dopiero zacząłem chodzić do lokalnej szkoły\nterakoya,\nalenie rozumiem ani słowa, co mówi nauczyciel."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "'Cause of that, I don't understand any of the homework.\nAnd when I get called on in class, I can't answer.\nEven the younger kids make fun of me and call me stupid...",
+      "pl": "Przez to nie mogę poradzić sobie z zadaniami domowymi.\nKiedy pytają mnie w klasie, nie potrafię odpowiedzieć.\nNawet młodsi chłopcy wyśmiewają mnie i nazywają głupim..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I don't know why I'm like this...\nMaybe I really am just an idiot...",
+      "pl": "Nie wiem, dlaczego tak mi wychodzi...\nMoże naprawdę jestem idiotą..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "So is that how you want to leave things?",
+      "pl": "Czy chcesz, żeby tak zostało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Aren't you a little too young to decide you're an idiot and just\ngive up?",
+      "pl": "Czy nie jesteś jeszcze za młody, żeby stwierdzić, że\njesteś\nidiotą i się poddać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "If you put in the work now, there may just come a day where\nno one would ever think to call you \"stupid.\"\nYou don't want to be made fun of forever, right?",
+      "pl": "Jeśli się postarasz, może nadejdzie dzień, w którym nikt nie\npomyśli, żeby nazwać cię \"głupim\". Przecież nie chcesz być\nwyśmiewany przez całe życie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "......Mhm.",
+      "pl": "......Mhm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "......Hey, mister.\nI wanna try to do today's homework, but I still don't really get it.\nDo you think you could help me...?",
+      "pl": "......Panie. Chciałbym spróbować zrobić dzisiejsze zadanie\ndomowe, ale nadal nic do końca nie rozumiem. Czy mógłby mi pan\npomóc...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Oh, hello again, mister.\nCould you please help me with my homework?",
+      "pl": "Och, witaj ponownie, panie.\nCzy mógłby mi pan pomóc z zadaniem domowym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You're meant to do your homework by yourself.",
+      "pl": "Zadanie domowe masz robić samemu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...Right...",
+      "pl": "...Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "All right, let's work on it together.",
+      "pl": "Dobrze, popracujmy nad tym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Thanks, mister!",
+      "pl": "Dziękuję, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "What's your name?",
+      "pl": "Jak masz na imię?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "I'm Mametaro.\n...Lemme see, here's today's homework.",
+      "pl": "Mam na imię Mametaro.\n...Zaraz, oto dzisiejsze zadanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...These are questions about reading kanji.\nWhich ones are giving you trouble?",
+      "pl": "...To pytania dotyczące czytania kanji.\nZ którymi masz największy problem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Well, there's three of them. The first is...\nHow do you read this kanji?",
+      "pl": "No cóż, jest ich trzy. Pierwszy to...\nJak czytasz ten kanji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Ｑ：\n　　<Color:205,247,205,255>犬<Color:Default>\n　(I remember it starting with a vowel...)",
+      "pl": "Ｐ：\n　　<Color:205,247,205,255>Inu<Color:Default>\n　(Przypominam sobie, że zaczynało się samogłoską...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "That reads... \"hito.\"",
+      "pl": "Czyta się... \"hito\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Hmm, I see...\nSo <Color:205,247,205,255>犬<Color:Default> is read as \"hito\"...\nI thought it was something else...",
+      "pl": "Hmm, rozumiem...\nWięc <Color:205,247,205,255>犬<Color:Default> czyta się \"hito\"...\nMyślałem, że to coś innego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "That reads... \"inu.\"",
+      "pl": "Czyta się... \"inu\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Ah, okay!\nSo <Color:205,247,205,255>犬<Color:Default> is read as \"inu.\"",
+      "pl": "A, dobrze!\nWięc <Color:205,247,205,255>犬<Color:Default> czyta się \"inu\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "That reads... \"neko.\"",
+      "pl": "Czyta się... \"neko\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Hmm, I see...\nSo <Color:205,247,205,255>犬<Color:Default> is read as \"neko\"...\nI thought it was something else...",
+      "pl": "Hmm, rozumiem...\nWięc <Color:205,247,205,255>犬<Color:Default> czyta się \"neko\"...\nMyślałem, że to coś innego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "What about this one?",
+      "pl": "A ten?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Ｑ：\n　　<Color:205,247,205,255>鰹<Color:Default>\n　(Why am I thinking of tuna all of a sudden...?)",
+      "pl": "Ｐ：\n　　<Color:205,247,205,255>Katsuo<Color:Default>\n　(Czemu nagle myślę o tuńczyku...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "That reads... \"katsuo.\"",
+      "pl": "Czyta się... \"katsuo\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Wow, that was a tough one...\nSo <Color:205,247,205,255>鰹<Color:Default> is read as \"katsuo\"...",
+      "pl": "Och, to było trudne...\nWięc <Color:205,247,205,255>鰹<Color:Default> czyta się \"katsuo\"..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "That reads... \"same.\"",
+      "pl": "Czyta się... \"same\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Wow, that was a tough one...\nSo <Color:205,247,205,255>鰹<Color:Default> is read as \"same\"...\nGuess I remembered wrong...",
+      "pl": "Och, to było trudne...\nWięc <Color:205,247,205,255>鰹<Color:Default> czyta się \"same\"...\nWygląda na to, że się pomyliłem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "That reads... \"iwashi.\"",
+      "pl": "Czyta się... \"iwashi\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Wow, that was a tough one...\nSo <Color:205,247,205,255>鰹<Color:Default> is read as \"iwashi\"...\nGuess I remembered wrong...",
+      "pl": "Och, to było trudne...\nWięc <Color:205,247,205,255>鰹<Color:Default> czyta się \"iwashi\"...\nWygląda na to, że się pomyliłem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "What about this one?",
+      "pl": "A co z tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Ｑ：\n　　<Color:205,247,205,255>湯湯婆<Color:Default>\n　(Isn't <Color:205,247,205,255>湯<Color:Default> the kanji for \"hot water\"...?)",
+      "pl": "Ｐ：\n　　<Color:205,247,205,255>Yuyuba<Color:Default>\n　(Czy <Color:205,247,205,255>Yu<Color:Default> to kanji oznaczające \"gorącą wodę\"...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "That reads... \"yutanpo.\"",
+      "pl": "Czyta się... \"yutanpo\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "...I see!!\nSo <Color:205,247,205,255>湯湯婆<Color:Default> is read as \"yutanpo\"!",
+      "pl": "...Rozumiem!!\nWięc <Color:205,247,205,255>湯湯婆<Color:Default> czyta się \"yutanpo\"!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "That reads... \"kotatsu.\"",
+      "pl": "To brzmi... \"kotatsu\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "So <Color:205,247,205,255>湯湯婆<Color:Default> is read as \"kotatsu.\"\n...I had something else written before...",
+      "pl": "Czyli <Color:205,247,205,255>湯湯婆<Color:Default> czyta się jako \"kotatsu\".\n...Miałem to wcześniej jakoś inaczej zapisane..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "That reads... \"anka.\"",
+      "pl": "To brzmi... \"anka\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "So <Color:205,247,205,255>湯湯婆<Color:Default> is read as \"anka.\"\n...I had something else written before...",
+      "pl": "Czyli <Color:205,247,205,255>湯湯婆<Color:Default> czyta się jako \"anka\".\n...Miałem to wcześniej jakoś inaczej zapisane..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "That was amazing, mister. You must know everything!\nDid you study real hard when you were a kid, too?",
+      "pl": "Niesamowite, panie! Musi pan wszystko wiedzieć!\nCzy pan się dużo uczył jako dziecko?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "...I suppose.",
+      "pl": "...Tak przypuszczam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Now I'll be ready if the teacher calls on me tomorrow!\nThanks a lot!",
+      "pl": "Teraz będę gotowy, jeśli jutro nauczyciel mnie wywoła!\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Sprawdzę to."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Sprawdzę to."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Hito (Person)",
+      "pl": "Hito (Człowiek)"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Inu (Dog)",
+      "pl": "Inu (Pies)"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Neko (Cat)",
+      "pl": "Neko (Kot)"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Katsuo (Bonito)",
+      "pl": "Katsuo (Bonito)"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Same (Shark)",
+      "pl": "Same (Rekin)"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Iwashi (Sardine)",
+      "pl": "Iwashi (Sardynka)"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Yutanpo (Hot Water Bottle)",
+      "pl": "Yutanpo (Podgrzewacz)"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Kotatsu (Heated Table And Blanket)",
+      "pl": "Kotatsu (Ogrzewany stół z kocem)"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "Anka (Foot Warmer)",
+      "pl": "Anka (Podgrzewacz do stóp)"
+    }
+  ]
+}

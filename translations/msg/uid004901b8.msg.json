@@ -1,0 +1,46 @@
+{
+  "file": "uid004901b8.msg",
+  "speakers_hint": [
+    "Depressed Man",
+    "Depressed Man's Friend"
+  ],
+  "line_count": 5,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I hear the Tsuruya's closed until the repairs are complete.",
+      "pl": "Słyszałem, że Tsuruya jest zamknięte do czasu zakończenia\nnapraw."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What happened to all their yujo?",
+      "pl": "Co się stało ze wszystkimi yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Word is they're being looked after at the Kamenoya.\nYou know, the place over on Kamemachi.",
+      "pl": "Mówią, że opiekują się nimi w Kamenoya.\nWiesz, to miejsce na Kamemachi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I see......\nIt's a shame the place is closed, but I'm glad no one was seriously\ninjured.",
+      "pl": "Rozumiem... Szkoda, że lokal jest zamknięty, ale cieszę się,\nże nikt nie ucierpiał poważnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "No kidding.\nA fire that big and not even a single casualty, it's like a miracle.",
+      "pl": "No tak.\nTak duży pożar, a nawet jednej ofiary śmiertelnej – to\nprawdziwy cud."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "file": "uid00b00005.msg",
+  "speakers_hint": [
+    "Pharmacy Owner",
+    "Kiryu",
+    "Apothecary"
+  ],
+  "line_count": 8,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome!\nWhat can I get for ya today?",
+      "pl": "Witaj!\nCo mogę ci dziś zaoferować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Do you have anything that will wake someone up?",
+      "pl": "Masz coś, co by kogoś obudziło?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Let's see... Something that'll wake ya up...\nA <Color:255,255,200,255>Special Vitality Pill<Color:Default> oughta do the trick.",
+      "pl": "Hmm... Coś, co cię postawi na nogi...\n<Color:255,255,200,255>Specjalny Eliksir Witalności<Color:Default> powinien wystarczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Thanks as always.\nDo come back and see us again.",
+      "pl": "Dziękuję jak zawsze.\nOdwiedź nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome!\nWhat can I get for ya today?",
+      "pl": "Witaj!\nCo mogę ci dziś zaoferować?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Thanks as always.\nTake care now.",
+      "pl": "Dziękuję jak zawsze.\nStrzeż się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "All right.\nCome back anytime.",
+      "pl": "Dobrze.\nWpadaj w każdej chwili."
+    }
+  ]
+}

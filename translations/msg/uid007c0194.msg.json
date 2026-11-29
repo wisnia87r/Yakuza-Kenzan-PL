@@ -1,0 +1,59 @@
+{
+  "file": "uid007c0194.msg",
+  "speakers_hint": [
+    "Peddler"
+  ],
+  "line_count": 7,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Step right up! Get yer fresh chicken here!",
+      "pl": "No, no, proszę podejść! Świeże kurczaki prosto z pieca!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "How 'bout it, Master!? Want one!?\nIt's delicious boiled or grilled! Puts a fire in yer belly!!",
+      "pl": "Co powiesz na to, panie!? Chcesz jednego?\nWyśmienite w wodzie lub na grillu! Rozgrzeje cię do szpiku\nkości!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Oh? You sure?",
+      "pl": "Och? Naprawdę jesteś pewien?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Take care now!",
+      "pl": "Życzę miłego dnia!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

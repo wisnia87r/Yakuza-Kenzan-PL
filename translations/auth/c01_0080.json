@@ -1,0 +1,65 @@
+{
+  "cutscene": "c01_0080",
+  "par_file": "USRDIR/bin/auth/c01_0080/c01_0080.par",
+  "cmn_par": "C01_0080_cmn.par",
+  "line_count": 7,
+  "word_count": 68,
+  "entries": [
+    {
+      "track_offset": 38164,
+      "index": 0,
+      "start_frame": 244,
+      "end_frame": 432,
+      "en": "So what's it going to be? This is your\nlast chance to back out, Miyamoto-dono.",
+      "pl": "Więc jak będzie? To twoja ostatnia szansa,\nby się wycofać, Miyamoto-dono."
+    },
+    {
+      "track_offset": 38164,
+      "index": 1,
+      "start_frame": 521,
+      "end_frame": 568,
+      "en": "No...",
+      "pl": "Nie..."
+    },
+    {
+      "track_offset": 38164,
+      "index": 2,
+      "start_frame": 578,
+      "end_frame": 883,
+      "en": "I don't plan on rotting away in this backwater dojo.\nI want to test myself in real battle, no matter the risk.",
+      "pl": "Nie zamierzam rdzewieć w tej zapadłej dojo.\nChcę sprawdzić się w prawdziwej walce, niezależnie od ryzyka."
+    },
+    {
+      "track_offset": 38164,
+      "index": 3,
+      "start_frame": 948,
+      "end_frame": 1008,
+      "en": "Sorry to have kept you up so late.",
+      "pl": "Przepraszam, że pana tak długo zatrzymałem."
+    },
+    {
+      "track_offset": 38164,
+      "index": 4,
+      "start_frame": 1206,
+      "end_frame": 1304,
+      "en": "Miyamoto Musashi...",
+      "pl": "Miyamoto Musashi..."
+    },
+    {
+      "track_offset": 38164,
+      "index": 5,
+      "start_frame": 1353,
+      "end_frame": 1441,
+      "en": "It will be a shame for him to die.",
+      "pl": "Szkoda, że musi zginąć."
+    },
+    {
+      "track_offset": 38164,
+      "index": 6,
+      "start_frame": 1491,
+      "end_frame": 1620,
+      "en": "...But it can't be helped.\nThat's the fate of a swordsman.",
+      "pl": "...Ale nie ma innego wyjścia.\nTo los szermierza."
+    }
+  ]
+}

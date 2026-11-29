@@ -1,0 +1,35 @@
+{
+  "file": "uid0183021a.msg",
+  "speakers_hint": [
+    "01830218",
+    "01830219",
+    "Young Girl",
+    "Eligible Woman",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 16,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Kyaaa! Ahhh!",
+      "pl": "Kyaaa! Achhh!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Ahhh! Kyaaa!",
+      "pl": "Achhh! Kyaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(What was that just now? ...Maybe I should go check it out.)",
+      "pl": "(Co to przed chwilą było? ...Może powinienem się tam\nprzyjrzeć.)"
+    }
+  ]
+}

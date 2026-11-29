@@ -1,0 +1,382 @@
+{
+  "file": "uid007c00f6.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 53,
+  "word_count": 566,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "So you're going to try to enroll...\nDo you know there's an entrance exam?",
+      "pl": "Więc chcesz się zapisać…\nWiesz, że jest egzamin wstępny?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "An entrance exam?",
+      "pl": "Egzamin wstępny?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yes. At the Yoshioka, the top three students serve as the dojo's\nshihandai. The only way to be accepted is to fight one of them\nand prove yourself worthy.",
+      "pl": "Tak. W Yoshioka trójka najlepszych uczniów służy jako\nshihandai dojo. Jedynym sposobem na przyjęcie jest walka\nz jednym z nich i udowodnienie, że jesteś godzien."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Is that so?",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I know you've got a reputation for being tough, but that's just\nhere in Gion. Dueling a swordsman is a different story altogether.",
+      "pl": "Słyszałem o twojej reputacji, ale to tylko w Gion.\nPojedynek z mistrzem miecza to zupełnie inna historia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Don't worry. I can handle myself.",
+      "pl": "Nie martw się. Dam sobie radę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "No. That's not what I meant.",
+      "pl": "Nie o to chodzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "The Yoshioka Dojo is one of the most prestigious schools in the\ncountry. Strength isn't the only deciding factor for approval.",
+      "pl": "Dojo Yoshioka to jedna z najbardziej prestiżowych szkół\nw kraju.\nSiła to nie jedyny czynnik decydujący o przyjęciu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "What else is there?",
+      "pl": "Co jeszcze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "It's all about your status as a swordsman.",
+      "pl": "Liczy się twoje uznanie jako miecznika."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Status?",
+      "pl": "Uznanie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "That's right. A dojo as famous as the Yoshioka is bound to attract\nswordsmen from all over, men who've all achieved mastery in a\nvariety of styles.",
+      "pl": "Właśnie. Tak słynne dojo jak Yoshioka przyciąga mieczników\nz całego kraju,\nmężczyzn, którzy osiągnęli mistrzostwo w różnych stylach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "No matter how strong you may be, unless you have a referral\nfrom a famous swordsman, you'll be turned away.",
+      "pl": "Nieważne, jak silny jesteś, jeśli nie masz rekomendacji od\nsłynnego miecznika, zostaniesz odrzucony."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "So you're saying I've got no chance.",
+      "pl": "Czyli mówisz, że nie mam szans."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Yeah...",
+      "pl": "Tak…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "No, hang on...\nMaybe there's some way we can get you in...",
+      "pl": "Nie, poczekaj…\nMoże znajdziemy jakiś sposób, żeby cię wpuścić…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "What? Do you have an idea?",
+      "pl": "Co? Masz jakiś pomysł?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Yeah...",
+      "pl": "Tak…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Tell me.",
+      "pl": "Mów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Right now, the Yoshioka Clan is split into two factions.",
+      "pl": "Obecnie klan Yoshioka podzielił się na dwie frakcje."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Two factions?",
+      "pl": "Dwie frakcje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Yes.\nOne faction is comprised of veterans who are in support of Seijuro,\nthe current leader of the clan.",
+      "pl": "Tak.\nJedna składa się z weteranów popierających Seijuro,\nobecnego przywódcę klanu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "The other is centered around Seijuro's younger brother,\nDenshichiro. Most of the younger students are on his side.",
+      "pl": "Druga skupia się wokół młodszego brata Seijuro,\nDenshichiro. Większość młodszych uczniów jest po jego\nstronie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "So the brothers have fallen out?",
+      "pl": "Więc bracia się pokłócili?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Well, you could say... It's complicated.",
+      "pl": "Powiedzmy, że to skomplikowane."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Have you ever heard of \"kenpo-zome\"?",
+      "pl": "Czy słyszałeś o \"kenpo-zome\"?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "It's a method of dyeing fabric that's pretty popular in Gion these days.",
+      "pl": "To metoda barwienia tkanin, która jest ostatnio dość\npopularna w Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Making this dye is another source of income for the family.\nThe older brother, Seijuro, runs the business.",
+      "pl": "Wytwarzanie tych barwników to dodatkowe źródło dochodu dla\nrodziny.\nStarszy brat, Seijuro, prowadzi ten interes."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Why are you telling me this?",
+      "pl": "Dlaczego mi o tym mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "What I'm saying is, the Yoshioka Dojo can't survive just by teaching\nswordsmanship.",
+      "pl": "Chcę powiedzieć, że dojo Yoshioka nie może przetrwać tylko\nz nauki\nsztuki miecza."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "So, they're broke.",
+      "pl": "Czyli są spłukani."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Yeah. However, many of the dojo's members criticize Seijuro,\nsaying that he's neglecting his sword to focus on business.\nChief among them is his brother, Denshichiro.",
+      "pl": "Tak. Jednak wielu członków dojo krytykuje Seijuro, twierdząc,\nże zaniedbuje trening na rzecz interesów. Najbardziej\nzagorzałym krytykiem jest jego brat, Denshichiro."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "As it stands, Denshichiro is the one running the dojo these days.\nIf you could somehow find a way into his faction, there might be\nsome hope for you to get inside.",
+      "pl": "Obecnie to Denshichiro prowadzi dojo. Jeśli jakimś cudem uda\nci się wślizgnąć do jego frakcji, może pojawi się szansa na\ndostanie się do środka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "So, what exactly is your plan, Ito-san?",
+      "pl": "Jaki jest więc twój plan, Ito-san?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "A bribe.",
+      "pl": "Łapówka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "Bribe?",
+      "pl": "Łapówka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "Yes.\nOne of the central figures in Denshichiro's faction is a man named\n\"Gion Toji.\"",
+      "pl": "Tak. Jedną z kluczowych postaci w frakcji Denshichiro jest\nmężczyzna o imieniu \"Gion Toji\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Gion Toji...",
+      "pl": "Gion Toji..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "His friends just call him Toji, and he's quite the playboy.\nHe's run up a huge tab at the Tsuruya.",
+      "pl": "Jego znajomi zwą go Toji, i to niezły kobieciarz.\nNarobił spory dług w Tsuruya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "In other words, he can't afford to keep up his habit...",
+      "pl": "Innymi słowy, nie stać go na utrzymanie tego nałogu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "Exactly. But whenever our kakemawari go to collect from him,\nthey always get chased off empty-handed.\nHe's a highly skilled swordsman, after all.",
+      "pl": "Dokładnie. Ale za każdym razem, gdy nasi *kakemawari* próbują\nścignąć z niego dług, zostają przegnani z niczym. Przecież\njest wybitnym szermierzem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Do you really think I can get into the dojo through Toji?",
+      "pl": "Naprawdę myślisz, że dzięki Toji dostanę się do dojo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "Yes. All you have to do is dangle some money in front of him\nand he'll agree to take you under his wing.",
+      "pl": "Tak. Wystarczy, że zachęcisz go pieniędzmi,\na zgodzi się cię wziąć pod swoje skrzydła."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "Got it.\n...I'll focus on finding Toji then.",
+      "pl": "Rozumiem.\n...Skupię się na odnalezieniu Toji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Oh, in that case, come to the shop tonight.",
+      "pl": "O, w takim razie, wpadnij dziś wieczorem do sklepu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "The Tsuruya?",
+      "pl": "Do Tsuruya?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "Yeah, Toji's had his eye on one of our girls lately.\nHe's been coming around every night.",
+      "pl": "Tak, Toji ostatnio zwrócił uwagę na jedną z naszych\ndziewczyn.\nPrzychodzi każdego wieczoru."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 50,
+      "en": "I'll make sure he goes out the back door of the shop during the\nbreak. In the meantime, you better get some money together.",
+      "pl": "Postaram się, żeby wyszedł tylnym wyjściem ze sklepu w\nczasie przerwy. W międzyczasie lepiej coś porządnie zarób."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "How much will I need?",
+      "pl": "Ile będę potrzebował?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 52,
+      "en": "Hmm... I'd say...\n2両 would probably do the trick.",
+      "pl": "Hmm... Powiedziałbym...\n2 両 powinny wystarczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 53,
+      "en": "All right.",
+      "pl": "Dobrze."
+    }
+  ]
+}

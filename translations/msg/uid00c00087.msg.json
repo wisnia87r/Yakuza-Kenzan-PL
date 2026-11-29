@@ -1,0 +1,328 @@
+{
+  "file": "uid00c00087.msg",
+  "speakers_hint": [
+    "Shady Man",
+    "Kiryu",
+    "0",
+    "dummy"
+  ],
+  "line_count": 45,
+  "word_count": 335,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh! Have ya changed your mind about my offer?",
+      "pl": "Oho! Zmieniłeś zdanie w sprawie mojej propozycji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Oh, it's you! Well, how about it?\nWill you hear my wonderful proposition?",
+      "pl": "O, to ty! No więc, jak leci?\nPosłuchasz mojej wspaniałej oferty?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You... You have the look of a man with ambition.\nI have a wonderful proposition for ya.",
+      "pl": "Ty... Wyglądasz na człowieka z ambicjami.\nMam dla ciebie wspaniałą propozycję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Come on, don't be like that.\nWell, whatever. Come back if ya change your mind.",
+      "pl": "No co ty, nie bądź taki.\nNo cóż, jak zmienisz zdanie, to wracaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Let's hear it.",
+      "pl": "Słucham."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Yes! I know you'd jump on board.",
+      "pl": "Tak! Wiedziałem, że się złapiesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "You know what soy sauce is, right?\nEven the old ladies here in Kyo make their own, but apparently\nthe folks in Edo don't have a clue how to make it.",
+      "pl": "Wiesz, co to sos sojowy, prawda?\nNawet stare babcie w Kioto robią go same, ale podobno\nludzie w Edo nie mają pojęcia, jak go wytwarzać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "All of their soy sauce is imported from the west.\nProblem is, they can't keep up with the demand!",
+      "pl": "Cały ich sos sojowy jest importowany z zachodu.\nProblem w tym, że nie nadążają z produkcją!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "In Edo, they call Kansai soy sauce \"kudari shoyu,\" or \"downstream\nsoy sauce.\" It's like liquid gold up there!",
+      "pl": "W Edo sos sojowy z Kansai nazywają \"kudari shoyu\", czyli\n\"sos sojowy z prądu\".\nTo tam jak płynne złoto!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Hmm.",
+      "pl": "Hmm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "So, here's the plan! We'll gather up all the soy sauce around here\nand sell it for a massive profit in Edo!",
+      "pl": "Więc mam plan! Zbierzemy cały sos sojowy w okolicy\ni sprzedamy go z ogromnym zyskiem w Edo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "That's why I'm lookin' for investors like you.\nWhaddaya say? You in?",
+      "pl": "Dlatego szukam inwestorów takich jak ty.\nNo co ty na to? Jesteś w grze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Sorry, but I'm not interested.",
+      "pl": "Przepraszam, ale nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "No way! You're just gonna walk away after hearin' all that!?\nWell, if ya change your mind, come back to me.",
+      "pl": "No niemożliwe! Po usłyszeniu tego od razu odchodzisz!?\nNo cóż, jeśli zmienisz zdanie, wracaj do mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "All right, I'm in.",
+      "pl": "Dobrze, biorę się w to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Great! How much are you gonna invest?",
+      "pl": "Świetnie! Ile chcesz zainwestować?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "You're backin' out now!?\nWell, I'll be here if ya change your mind.",
+      "pl": "Wycofujesz się teraz!?\nNo cóż, jeśli zmienisz zdanie, będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "...I'll invest 100文.",
+      "pl": "...Zainwestuję 100 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You handed over <Color:255,255,200,255>100文<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>100 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "...That's kinda lame.\nWell, let's see how it pans out.",
+      "pl": "...To trochę mało.\nNo cóż, zobaczymy, co z tego wyniknie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "...I'll invest 1,000文.",
+      "pl": "...Włożę 1000 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "You handed over <Color:255,255,200,255>1,000文<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>1000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Great, your investment's in safe hands!\nSit tight and wait for the good news!",
+      "pl": "Świetnie, twoja inwestycja jest w dobrych rękach!\nCierpliwości, a wkrótce usłyszysz dobre wieści!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "...I'll invest 5,000文.",
+      "pl": "...Włożę 5000 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "You handed over <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>5000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Whoa... I didn't expect that much...!\nNow I'm fired up! Let's see how it pans out!",
+      "pl": "Oho... Nie spodziewałem się aż tak hojnej sumy!\nTeraz jestem naprawdę zmotywowany! Zobaczymy, jak to się\nrozwinie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "...I'll invest 1両.",
+      "pl": "...Włożę 1 ryo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "You handed over <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Whoa... A whole ryo!?\nNow I'm fired up! Let's see how it pans out!",
+      "pl": "Oho... Całe ryo!?\nTeraz jestem naprawdę zmotywowany! Zobaczymy, jak to się\nrozwinie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "(...I don't have that much money on me...)",
+      "pl": "(...Nie mam tyle pieniędzy przy sobie...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm in.",
+      "pl": "Wchodzę w to."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm not interested.",
+      "pl": "Nie jestem zainteresowany."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Hear Him Out",
+      "pl": "Wysłuchaj go"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Hear Him Out",
+      "pl": "Wysłuchaj go"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "I'm in.",
+      "pl": "Wchodzę w to."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I'm not interested.",
+      "pl": "Nie jestem zainteresowany."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Back Out",
+      "pl": "Wyjdź"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "100文",
+      "pl": "100 mon"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "1,000文",
+      "pl": "1 000 mon"
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "5,000文",
+      "pl": "5 000 mon"
+    },
+    {
+      "g": 5,
+      "s": 4,
+      "m": 0,
+      "en": "1両",
+      "pl": "1 ryo"
+    }
+  ]
+}

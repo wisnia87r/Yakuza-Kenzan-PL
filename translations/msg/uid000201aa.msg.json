@@ -1,0 +1,46 @@
+{
+  "file": "uid000201aa.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Gion Resident"
+  ],
+  "line_count": 5,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey, old man.\nYou're praying awful fervently.",
+      "pl": "Hej, staruszku.\nModlisz się z taką żarliwością."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Oh... If it isn't Tatsuya-han...\nI was prayin' to the gods that those of us who live and work\nhere in Gion can do so in peace and tranquility.",
+      "pl": "Och... Widzę, że to Tatsuya-han... Modliłem się do bogów,\nabyśmy my, którzy żyjemy i pracujemy tu, w Gion, mogli to\nrobić w pokoju i ciszy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I don't know why, but... I feel like there's somethin' ominous in\nthe air of late... Make sure to watch your back out there, y'hear?",
+      "pl": "Nie wiem dlaczego, ale... ostatnio czuję, że w powietrzu\nwisi coś złego... Uważaj na siebie, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Sure... Thanks.",
+      "pl": "Jasne... Dzięki."
+    }
+  ]
+}

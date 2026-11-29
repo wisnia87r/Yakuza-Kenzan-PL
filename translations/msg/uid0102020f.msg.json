@@ -1,0 +1,188 @@
+{
+  "file": "uid0102020f.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Okami",
+    "Kamuro",
+    "dummy"
+  ],
+  "line_count": 25,
+  "word_count": 216,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(There's a red book lying on the ground.\n Someone must have dropped it...)",
+      "pl": "(Na ziemi leży czerwona książeczka.\nKtoś ją chyba zgubił...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...Hm? What's this...?\n A red book? Did someone drop this?)",
+      "pl": "(...Hm? Co to jest...?\nCzerwona książeczka? Ktoś to chyba zgubił?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Pick up the book?",
+      "pl": "Podnieść książkę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(Whose could this be...?\n Maybe I'll take a quick peek inside.)",
+      "pl": "(Czyja to może być...?\nMoże zerknę do środka.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Red Book<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Czerwoną Książeczkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "The other day:\n\"Today our shop was packed with customers.\"",
+      "pl": "Ostatnio:\n\"Dziś nasz sklep pękał w szwach od klientów.\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "\"Recently all of Gion seems to be booming.\nI hear even the other ageya are doing quite well.\"",
+      "pl": "\"Ostatnio cały Gion wydaje się prosperować.\nSłyszałem, że nawet inne ageya radzą sobie całkiem\ndobrze.\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "(Seems like someone's diary. Judging by the content, it likely\n belongs to a yujo in Gion... What should I do?)",
+      "pl": "(Wygląda na czyjś pamiętnik. Sądząc po treści,\nprawdopodobnie\nnależy do yujo z Gion... Co powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "(Not my problem. Maybe I'll just leave it here...)",
+      "pl": "(Nie moja sprawa. Może zostawię ją tutaj...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Ah! That red book...!",
+      "pl": "Ach! Ta czerwona książeczka...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "I knew it. This is the diary I lost!\nI'm so glad to get it back...",
+      "pl": "Wiedziałam! To mój zgubiony pamiętnik!\nCieszę się, że go odzyskałam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Did you find it, dear? Many thanks.",
+      "pl": "Odzyskałeś go, kochanie? Bardzo dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "You handed over the <Color:255,255,200,255>Red Book<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Czerwoną Książeczkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "How wonderful, Okami.\nSay... what kind of things do you write about in your diary?",
+      "pl": "Jak wspaniale, Okami.\nPowiedz... co zazwyczaj zapisujesz w swoim pamiętniku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Hehehe... Oh my, where to begin?\nIt's all in here. Every tiny detail about our girls.\nThe reality.",
+      "pl": "Hehehe... O mój, od czego zacząć? Wszystko jest tutaj. Każdy\nnajdrobniejszy szczegół o naszych dziewczynach.\nRzeczywistość."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "The reality...?",
+      "pl": "Rzeczywistość...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Yes. Ｒｅａｌｉｔｙ.\nThough I suppose you're still too young to understand. Hehe...",
+      "pl": "Tak. Ｒｅａｌｉｔｙ.\nChoć przypuszczam, że jesteś jeszcze za młoda, by to\nzrozumieć. Hehe..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "(The reality of the yujo, huh...\n Maybe I should've kept reading.)",
+      "pl": "(Rzeczywistość yujo, co...?\nMoże powinienem był to przeczytać dalej.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "(Guess I'll return it to its owner.\n For now, I'll check the usual ageya spots.)",
+      "pl": "(Wydaje się, że powinienem go zwrócić właścicielowi.\nNa razie sprawdzę zwykłe ageya.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Look for the Owner",
+      "pl": "Poszukaj właściciela"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Leave It",
+      "pl": "Zostaw to"
+    }
+  ]
+}

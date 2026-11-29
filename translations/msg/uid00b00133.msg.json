@@ -1,0 +1,172 @@
+{
+  "file": "uid00b00133.msg",
+  "speakers_hint": [
+    "Turtle Master",
+    "Kiryu"
+  ],
+  "line_count": 23,
+  "word_count": 236,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What is it?\nDo ya want somethin' from me?",
+      "pl": "Coś chcesz?\nPotrzebujesz czegoś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I have a turtle I want you to look at...",
+      "pl": "Mam żółwia, chciałbym, żebyś go obejrzał…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Oh, yes, that's fantastic...\nBut, you see, I'd like to first buy some food for these turtles here.\nCould ya spare me 10文...?",
+      "pl": "O, wspaniale… Ale wiesz co, najpierw chciałbym kupić trochę\njedzenia dla tych żółwi. Mógłbyś mi pożyczyć 10文…?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Sure, here you are.",
+      "pl": "Jasne, proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "It seems you don't have enough money.\nThe money's not for me, I just want to be able to feed these\nturtles something they'll like...",
+      "pl": "Wygląda na to, że nie masz wystarczająco pieniędzy.\nNie dla mnie te pieniądze, chcę tylko nakarmić te żółwie\nczymś, co im posmakuje…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Sure, here you are.",
+      "pl": "Jasne, proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Great.\nOkay, which turtle do ya want me to look at?",
+      "pl": "Świetnie.\nDobrze, którego żółwia chcesz, żebym obejrzał?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "...And that's about it. If you want to know more about another\nturtle of yours, please come see me again.",
+      "pl": "...I to by było na tyle. Jeśli chcesz dowiedzieć się\nczegoś więcej o innym żółwiu, zajrzyj do mnie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "I see.\nCome back whenever ya want to learn about one of your turtles.\nTurtles are sweet, from shell to feet.",
+      "pl": "Rozumiem. Wracaj, kiedy tylko zechcesz dowiedzieć się czegoś\no swoich żółwiach. Żółwie są urocze, od skorupy po łapki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "No, never mind.",
+      "pl": "Nie, zapomnij."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I see.\nCome back if ya feel like learnin' about one of your turtles.\nI just want to feed these ones here something they'll like...",
+      "pl": "Rozumiem. Wracaj, jeśli będziesz miał ochotę dowiedzieć się\nczegoś o swoich żółwiach. Chcę tylko nakarmić te tutaj czymś,\nco im posmakuje…"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "What is it?\nDo ya want somethin' from me?",
+      "pl": "Coś chcesz?\nPotrzebujesz czegoś?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "I'm quite fond of turtles, you see. Whether I'm awake or asleep,\nmy mind is full of nothing but turtles.",
+      "pl": "Bardzo lubię żółwie, wiesz. Czy jestem na jawie, czy śpię,\nmoje myśli wypełniają tylko żółwie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "If ya happen to have a turtle, you can show it to me.\nI can tell ya all about its abilities. That's right...\nBut, um... 10文 is my fee.",
+      "pl": "Jeśli masz żółwia, możesz mi go pokazać.\nPowiem ci wszystko o jego zdolnościach. Tak właśnie...\nAle, um… 10文 to moja opłata."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I have a turtle I want you to look at.",
+      "pl": "Mam żółwia, chciałbym, żebyś go obejrzał."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    }
+  ]
+}

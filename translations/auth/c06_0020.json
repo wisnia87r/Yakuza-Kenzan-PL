@@ -1,0 +1,425 @@
+{
+  "cutscene": "c06_0020",
+  "par_file": "USRDIR/bin/auth/c06_0020/c06_0020.par",
+  "cmn_par": "C06_0020_cmn.par",
+  "line_count": 52,
+  "word_count": 257,
+  "entries": [
+    {
+      "track_offset": 58056,
+      "index": 0,
+      "start_frame": 454,
+      "end_frame": 500,
+      "en": "Oharu.",
+      "pl": "Oharu."
+    },
+    {
+      "track_offset": 58056,
+      "index": 1,
+      "start_frame": 506,
+      "end_frame": 632,
+      "en": "...You have some nerve for a kamuro.",
+      "pl": "...Masz czelność, jak na kamuro."
+    },
+    {
+      "track_offset": 58056,
+      "index": 2,
+      "start_frame": 651,
+      "end_frame": 705,
+      "en": "Seriously.",
+      "pl": "Serio."
+    },
+    {
+      "track_offset": 58056,
+      "index": 3,
+      "start_frame": 706,
+      "end_frame": 803,
+      "en": "Ya don't even know the first thing\nabout tatami room etiquette...",
+      "pl": "Nie znasz nawet podstaw etykiety\nw pokoju na tatami..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 4,
+      "start_frame": 805,
+      "end_frame": 920,
+      "en": "Flirtin' with the customers like that.",
+      "pl": "Flirtujesz z klientami."
+    },
+    {
+      "track_offset": 58056,
+      "index": 5,
+      "start_frame": 960,
+      "end_frame": 1012,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 6,
+      "start_frame": 1013,
+      "end_frame": 1098,
+      "en": "Got something you want to say to us?",
+      "pl": "Masz coś do powiedzenia?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 7,
+      "start_frame": 1108,
+      "end_frame": 1215,
+      "en": "Come on, spit it out. Huh?",
+      "pl": "No, mów już. No dalej?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 8,
+      "start_frame": 1231,
+      "end_frame": 1271,
+      "en": "I...",
+      "pl": "Ja..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 9,
+      "start_frame": 1272,
+      "end_frame": 1318,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 10,
+      "start_frame": 1375,
+      "end_frame": 1443,
+      "en": "I wasn't flirting with anyone!",
+      "pl": "Ja nie flirtowałam z nikim!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 11,
+      "start_frame": 1518,
+      "end_frame": 1609,
+      "en": "What's with that look!?",
+      "pl": "Co to za spojrzenie?!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 12,
+      "start_frame": 1623,
+      "end_frame": 1675,
+      "en": "Stop that.",
+      "pl": "Przestań."
+    },
+    {
+      "track_offset": 58056,
+      "index": 13,
+      "start_frame": 1693,
+      "end_frame": 1766,
+      "en": "N-Neesan!",
+      "pl": "N-Neesan!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 14,
+      "start_frame": 1779,
+      "end_frame": 1972,
+      "en": "Surely this isn't how you lot are supposed\nto spend your time between appointments, is it?",
+      "pl": "Czy naprawdę tak spędzacie czas między\nspotkaniami?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 15,
+      "start_frame": 1996,
+      "end_frame": 2056,
+      "en": "N-No...",
+      "pl": "N-Nie..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 16,
+      "start_frame": 2085,
+      "end_frame": 2267,
+      "en": "And how dare you take out your\nanger on the new girl.",
+      "pl": "I śmiesz jeszcze wyładowywać gniew\nna nową dziewczynę?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 17,
+      "start_frame": 2293,
+      "end_frame": 2332,
+      "en": "But Neesan!",
+      "pl": "Ależ Neesan!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 18,
+      "start_frame": 2333,
+      "end_frame": 2442,
+      "en": "She's just a kamuro, yet she keeps\nflirting with our customers...",
+      "pl": "Jest tylko kamuro, a wciąż\nflirtuje z naszymi klientami..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 19,
+      "start_frame": 2442,
+      "end_frame": 2497,
+      "en": "Enough!",
+      "pl": "Dosyć!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 20,
+      "start_frame": 2534,
+      "end_frame": 2657,
+      "en": "If you're gonna to act like this every\ntime you lose a customer.",
+      "pl": "Jeśli za każdym razem, gdy stracisz klienta,\nbędziesz tak postępować..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 21,
+      "start_frame": 2657,
+      "end_frame": 2762,
+      "en": "You'll never be able to rise any higher than \"shinzo\"...",
+      "pl": "Nigdy nie wzbijesz się wyżej niż na poziom \"shinzo\"..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 22,
+      "start_frame": 2803,
+      "end_frame": 3016,
+      "en": "If you're hopin' to succeed here at the Tsuruya...\nYou need to focus on improving yourself!",
+      "pl": "Jeśli chcesz odnieść sukces w Tsuruya...\nMusisz skupić się na własnym rozwoju!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 23,
+      "start_frame": 3039,
+      "end_frame": 3094,
+      "en": "Yes!",
+      "pl": "Tak!"
+    },
+    {
+      "track_offset": 58056,
+      "index": 24,
+      "start_frame": 3153,
+      "end_frame": 3252,
+      "en": "All right, now get back inside.",
+      "pl": "Dobrze, teraz wróć do środka."
+    },
+    {
+      "track_offset": 58056,
+      "index": 25,
+      "start_frame": 3260,
+      "end_frame": 3310,
+      "en": "We're so sorry...",
+      "pl": "Przepraszamy..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 26,
+      "start_frame": 3913,
+      "end_frame": 4040,
+      "en": "Right then, I'm going back to my room.",
+      "pl": "W takim razie wracam do swojego pokoju."
+    },
+    {
+      "track_offset": 58056,
+      "index": 27,
+      "start_frame": 4066,
+      "end_frame": 4212,
+      "en": "Why don't ya come visit me\nonce you've washed up?",
+      "pl": "Może wpadniesz do mnie, jak się umyjesz?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 28,
+      "start_frame": 5015,
+      "end_frame": 5059,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 29,
+      "start_frame": 5085,
+      "end_frame": 5180,
+      "en": "What's the matter, young lady?",
+      "pl": "Co się stało, młoda damo?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 30,
+      "start_frame": 5222,
+      "end_frame": 5328,
+      "en": "What's wrong? Why are you crying?",
+      "pl": "Co jest? Czemu płaczesz?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 31,
+      "start_frame": 5337,
+      "end_frame": 5431,
+      "en": "No... It's nothing.",
+      "pl": "Nie... Nic."
+    },
+    {
+      "track_offset": 58056,
+      "index": 32,
+      "start_frame": 5517,
+      "end_frame": 5579,
+      "en": "Are you new here?",
+      "pl": "Jesteś tu nowa?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 33,
+      "start_frame": 5630,
+      "end_frame": 5678,
+      "en": "What's your name?",
+      "pl": "Jak masz na imię?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 34,
+      "start_frame": 5685,
+      "end_frame": 5775,
+      "en": "O-Oharu...",
+      "pl": "O-Oharu..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 35,
+      "start_frame": 5793,
+      "end_frame": 5889,
+      "en": "Oharu, what a lovely name.",
+      "pl": "Oharu, jakże to miłe imię."
+    },
+    {
+      "track_offset": 58056,
+      "index": 36,
+      "start_frame": 5989,
+      "end_frame": 6068,
+      "en": "Are you still a kamuro?",
+      "pl": "Nadal jesteś kamuro?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 37,
+      "start_frame": 6084,
+      "end_frame": 6130,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 58056,
+      "index": 38,
+      "start_frame": 6174,
+      "end_frame": 6218,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 58056,
+      "index": 39,
+      "start_frame": 6386,
+      "end_frame": 6451,
+      "en": "How about I buy your freedom?",
+      "pl": "Co powiesz, żeby wykupić twoją wolność?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 40,
+      "start_frame": 6452,
+      "end_frame": 6496,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 41,
+      "start_frame": 6513,
+      "end_frame": 6582,
+      "en": "Be my girl.",
+      "pl": "Bądź moją kobietą."
+    },
+    {
+      "track_offset": 58056,
+      "index": 42,
+      "start_frame": 6600,
+      "end_frame": 6748,
+      "en": "I'll make you the number one woman in this town.\nHow does that sound?",
+      "pl": "Uczynię z ciebie pierwszą kobietę w tym mieście.\nJak ci się to widzi?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 43,
+      "start_frame": 6753,
+      "end_frame": 6838,
+      "en": "Um, I...",
+      "pl": "Ja... No..."
+    },
+    {
+      "track_offset": 58056,
+      "index": 44,
+      "start_frame": 6839,
+      "end_frame": 6900,
+      "en": "Hold it right there.",
+      "pl": "Stój na baczność."
+    },
+    {
+      "track_offset": 58056,
+      "index": 45,
+      "start_frame": 6975,
+      "end_frame": 7025,
+      "en": "...Who are you?",
+      "pl": "...Kim jesteś?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 46,
+      "start_frame": 7031,
+      "end_frame": 7137,
+      "en": "Are you Gion Toji?",
+      "pl": "Czy jesteś Gion Toji?"
+    },
+    {
+      "track_offset": 58056,
+      "index": 47,
+      "start_frame": 7162,
+      "end_frame": 7222,
+      "en": "...That's right.",
+      "pl": "...Tak."
+    },
+    {
+      "track_offset": 58056,
+      "index": 48,
+      "start_frame": 7228,
+      "end_frame": 7288,
+      "en": "I'm Kiryu.",
+      "pl": "Jestem Kiryu."
+    },
+    {
+      "track_offset": 58056,
+      "index": 49,
+      "start_frame": 7313,
+      "end_frame": 7402,
+      "en": "I told Ito-san to call you out here.",
+      "pl": "Poprosiłem Ito, żeby cię tutaj sprowadził."
+    },
+    {
+      "track_offset": 58056,
+      "index": 50,
+      "start_frame": 7421,
+      "end_frame": 7503,
+      "en": "Ah... So you're Kiryu-san.",
+      "pl": "Ach... Więc jesteś Kiryu-san."
+    },
+    {
+      "track_offset": 58056,
+      "index": 51,
+      "start_frame": 7669,
+      "end_frame": 7734,
+      "en": "...Excuse me.",
+      "pl": "...Wybacz mi."
+    }
+  ]
+}

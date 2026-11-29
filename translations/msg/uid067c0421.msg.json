@@ -1,0 +1,52 @@
+{
+  "file": "uid067c0421.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's something on the ground......)",
+      "pl": "(Leży tu coś na ziemi...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You found a <Color:255,255,200,255>Scrap of Paper<Color:Default>!",
+      "pl": "Znalazłeś <Color:255,255,200,255>Strzęp Papieru<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...Perhaps I should show this to Tagosaku...)",
+      "pl": "(Może powinienem to pokazać Tagosaku...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Na razie go tu zostawię...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Zabierz"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie zabieraj"
+    }
+  ]
+}

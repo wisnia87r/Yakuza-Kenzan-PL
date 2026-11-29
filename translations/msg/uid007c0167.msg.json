@@ -1,0 +1,1756 @@
+{
+  "file": "uid007c0167.msg",
+  "speakers_hint": [
+    "Antique Dealer",
+    "Kiryu",
+    "dummy",
+    "Man"
+  ],
+  "line_count": 249,
+  "word_count": 2393,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'll have a new item ready for you the next time we meet.",
+      "pl": "Przy następnym spotkaniu będę miał dla ciebie coś\nnowego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh! Bugeisha-san!\n...I've got something amazing!",
+      "pl": "Och! Bugeisha-san!\n...Mam coś niesamowitego!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...!? What is it?",
+      "pl": "...!? Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "It's a <Color:255,255,0,255>Great Tengu Mask<Color:Default>!\nThis is amazing!\nIt's got the scent of an <Color:255,255,0,255>extremely high-end antique<Color:Default>!",
+      "pl": "To <Color:255,255,0,255>Wspaniała Maska Tengu<Color:Default>!\nTo jest wspaniałe!\nCzuję od niej zapach <Color:255,255,0,255>wyjątkowo drogiego antyku<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I sense a <Color:255,255,0,255>mysterious antique aura<Color:Default> coming off it...\nYeah!",
+      "pl": "Wyczuwam od niej <Color:255,255,0,255>tajemniczą aurę antyku<Color:Default>...\nTak!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Great Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Wspaniałą Maskę Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja!\nNie przegap szansy, bo będziesz tego żałować!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You can have this <Color:255,255,0,255>Great Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Wspaniałą Maskę Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! Nie przegap szansy, bo będziesz tego żałować! Co\npowiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję ją."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You got a <Color:255,255,0,255>Mysterious Great Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,0,255>Tajemniczą Wspaniałą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Thanks very much!",
+      "pl": "Dziękuję bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Aah!\nEverything's sold out!",
+      "pl": "Aaa!\nWszystko jest wyprzedane!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...What exactly sold out?",
+      "pl": "...Co dokładnie się wyprzedało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "I sold all the stolen goods!\nThat \"Great Tengu Mask\" was the final item.\nPhew... Thanks for your help.",
+      "pl": "Sprzedałem cały skradziony towar!\nTa \"Wspaniała Maska Tengu\" była ostatnim przedmiotem.\nUff... Dzięki za pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "What are you going to do now?",
+      "pl": "Co teraz zamierzasz robić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "I can walk around without any fear now...\nI'm going to go on a nationwide adventure!\nThanks for everything, Bugeisha-san!",
+      "pl": "Teraz mogę chodzić bez obaw...\nWyruszam w podróż po całym kraju!\nDziękuję za wszystko, Bugeisha-san!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I see...\nWell, be careful not to run into any more thieves.",
+      "pl": "Rozumiem...\nUważaj, żeby nie natknąć się znowu na złodziei."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie chcę tego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nProszę wróć, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWróć, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...I co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "It's <Color:255,255,0,255>Dragon Entrails<Color:Default>.\nEven though it's called \"entrails,\" it's more like a lump of stone or wood.\nJudging by the name, it seems to be a <Color:255,255,0,255>medicinal<Color:Default> ingredient.",
+      "pl": "To <Color:255,255,0,255>Smocze Wnętrzności<Color:Default>. Choć nazywa się \"wnętrznościami\", to\nbardziej przypomina bryłę kamienia lub drewna. Sądząc po\nnazwie, wydaje się być <Color:255,255,0,255>leczniczym<Color:Default> składnikiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "You can have these <Color:255,255,0,255>Dragon Entrails<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć te <Color:255,255,0,255>Smocze Wnętrzności<Color:Default> za zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja!\nNie przegap szansy, bo pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "You can have these <Color:255,255,0,255>Dragon Entrails<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć te <Color:255,255,0,255>Smocze Wnętrzności<Color:Default> za zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! Nie przegap szansy, bo pożałujesz! No co powiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>Dragon Entrails<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Smocze Wnętrzności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZajrzyj ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWróć, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWróć, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...I co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "It's a <Color:255,255,0,255>Tengu Mask<Color:Default>.\nIt looks like an ordinary tengu mask, but...",
+      "pl": "To <Color:255,255,0,255>Maska Tengu<Color:Default>.\nWygląda jak zwykła maska tengu, ale..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "What is it?",
+      "pl": "Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "I sense a mysterious antique aura coming off it...",
+      "pl": "Wyczuwam tajemniczą, antyczną aurę, która od niej\nemanuje..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "You can have this <Color:255,255,0,255>Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Maskę Tengu<Color:Default> zaledwie za <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy, bo pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "You can have this <Color:255,255,0,255>Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Maskę Tengu<Color:Default> zaledwie za <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy, bo pożałujesz!\nCo ty na to?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję ją."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "You got a <Color:255,255,0,255>Mysterious Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,0,255>Tajemniczą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZapraszam ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWróć, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWróć, kiedy będziesz miał wystarczająco gotówki.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...Co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "It's <Color:255,255,0,255>Oni Hair<Color:Default>.\nIt's supposed to be an oni's hair, but...",
+      "pl": "To <Color:255,255,0,255>Włos Oni<Color:Default>.\nPodobno to włos demona, ale..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "It smells awful...\nIt's an odor unlike anything I've ever smelled before.\nIt looks like some kind of ingredient... Is it medicine?",
+      "pl": "Okropnie śmierdzi...\nTo zapach, jakiego nigdy wcześniej nie czułem.\nWygląda na jakiś składnik... Czy to lekarstwo?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "You can have this <Color:255,255,0,255>Oni Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Włos Oni<Color:Default> zaledwie za <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy, bo pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "You can have this <Color:255,255,0,255>Oni Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Włos Oni<Color:Default> zaledwie za <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy, bo pożałujesz!\nCo ty na to?!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>Oni Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Włosy Oni<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZwracaj śmiało!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie chcę tego."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...Co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "It's a <Color:255,255,0,255>Raven Tengu Mask<Color:Default>.\nThis mask depicts a cute raven tengu. It gives off an aura of\n<Color:255,255,0,255>enchantment and mystery<Color:Default>. It's a masterpiece!",
+      "pl": "To <Color:255,255,0,255>Maska Kruka Tengu<Color:Default>.\nTa maska przedstawia uroczego kruka tengu. Emituje aurę\n<Color:255,255,0,255>uroku i tajemniczości<Color:Default>. To arcydzieło!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Raven Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Maskę Kruka Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy na zakup teraz, bo będziesz tego żałować!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Raven Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Maskę Kruka Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy na zakup teraz, bo będziesz tego żałować!\nCo powiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "You got a <Color:255,255,0,255>Mysterious Raven Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,0,255>Tajemniczą Maskę Kruka Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZwracaj śmiało!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie chcę tego."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś porządnego!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...I co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "It's <Color:255,255,0,255>Red Lion Hair<Color:Default>.\nAs the name suggests, it's a bundle of red lion hair!\nThis is a must-have item for collectors!",
+      "pl": "Mam <Color:255,255,0,255>Lwią Grzywę Czerwonego Lwa<Color:Default>.\nJak sama nazwa wskazuje, to kępka czerwonej lwią grzywy!\nTo rzadki okaz dla kolekcjonerów!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Red Lion Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Za tę <Color:255,255,0,255>Lwią Grzywę Czerwonego Lwa<Color:Default> zapłacisz zaledwie <Color:255,255,0,255>2 ryo<Color:Default>!\nTo okazja!\nNie przegap jej, bo pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Red Lion Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Za tę <Color:255,255,0,255>Lwią Grzywę Czerwonego Lwa<Color:Default> zapłacisz zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! Nie przegap jej, bo pożałujesz! No, jak się masz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>Red Lion Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Lwią Grzywę Czerwonego Lwa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZajrzyj do mnie ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWróć, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWróć, kiedy będziesz miał wystarczająco gotówki.\nZawsze tutaj jestem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś porządnego!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...I co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "It's a <Color:255,255,0,255>Celestial Hagoromo<Color:Default>.\nThis is said to be a featherlike cloak once worn by a celestial maiden!\nIt's a mysterious cloak that seems to flutter even without wind.",
+      "pl": "Mam <Color:255,255,0,255>Niebiański Hagoromo<Color:Default>. Mówi się, że to płaszcz przypominający\npióra, niegdyś noszony przez niebiańską pannę! To tajemniczy\npłaszcz, który zdaje się falować nawet bez wiatru."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Celestial Hagoromo<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Za ten <Color:255,255,0,255>Niebiański Hagoromo<Color:Default> zapłacisz zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja!\nNie przegap jej, bo pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Celestial Hagoromo<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nIt's a mysterious cloak that seems to flutter even without wind.\nWhat do you say!?",
+      "pl": "Za ten <Color:255,255,0,255>Niebiański Hagoromo<Color:Default> zapłacisz zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! To tajemniczy płaszcz, który zdaje się falować nawet\nbez wiatru. Co powiesz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "You got a <Color:255,255,200,255>Celestial Hagoromo<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Niebiańską Hagoromo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZwracaj, jeśli będziesz miał ochotę!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie chcę tego."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...I co tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "It's <Color:255,255,0,255>Fine Steel<Color:Default>.\nDid you know that this is even higher-quality steel than tamahagane?\nIt's ideal not only as a sword material, but also as a pickling stone.",
+      "pl": "To <Color:255,255,0,255>Wysokogatunkowa Stal<Color:Default>. Czy wiesz, że to stal lepszej jakości\nniż tamahagane? Idealnie nadaje się nie tylko jako materiał na\nostrze, ale również jako kamień do ostrzenia."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Fine Steel<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Wysokogatunkową Stal<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja!\nNie przegap szansy, bo będziesz tego żałować!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Fine Steel<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć tę <Color:255,255,0,255>Wysokogatunkową Stal<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! Nie przegap szansy, bo będziesz tego żałować! Co\npowiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>Fine Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wysokogatunkową Stal<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZwracaj, jeśli będziesz miał ochotę!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie chcę tego."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, kiedy uzbierasz odpowiednią sumę.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...Czego tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "It's <Color:255,255,0,255>Onryo Hair<Color:Default>.\nThis is said to be hair imbued with some kind of grudge, but\nI think it's the kind of hair used for antique dolls!",
+      "pl": "To <Color:255,255,0,255>Włosy Onryo<Color:Default>.\nPodobno są to włosy przesycone jakąś urazą, ale\nja myślę, że to włosy używane do starych lalek!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "...Isn't that a little bit far-fetched?",
+      "pl": "...Czy to nie jest trochę naciągane?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "No, I can see the <Color:255,255,0,255>aura of a terrifying antique<Color:Default> within!\nYou can have this <Color:255,255,0,255>Onryo Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nIf you don't buy it now, I'll put a grudge into it myself!",
+      "pl": "Nie, widzę w nich <Color:255,255,0,255>aurę przerażającej antycznej rzeczy<Color:Default>!\nMożesz mieć te <Color:255,255,0,255>Włosy Onryo<Color:Default> za zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! Okazja!\nJeśli teraz nie kupisz, to ja sam w nie włożę urazę!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 7,
+      "en": "You can have this <Color:255,255,0,255>Onryo Hair<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nIf you don't buy it now, I'll put a grudge into it myself!\nWhat do you say!?",
+      "pl": "Możesz mieć te <Color:255,255,0,255>Włosy Onryo<Color:Default> za zaledwie <Color:255,255,0,255>2 ryo<Color:Default>! Okazja!\nJeśli teraz nie kupisz, to ja sam w nie włożę urazę!\nNo co ty na to?!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 9,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 11,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>Onryo Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Włosy Onryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 14,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nProszę, wpadaj częściej!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 16,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 17,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWpadaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 18,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 19,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWpadaj, kiedy będziesz miał wystarczająco gotówki.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "...What is it this time?",
+      "pl": "...Czego tym razem?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "It's an <Color:255,255,0,255>Oni Blade Forging Guide<Color:Default>.\nIt's an ancient document with instructions for forging swords.\nThis could be the only copy in existence.",
+      "pl": "To <Color:255,255,0,255>Przewodnik po Kowaniu Ostrzy Oni<Color:Default>. To starożytny dokument\nz instrukcjami dotyczącymi kowania mieczy. To może być jedyny\nistniejący egzemplarz."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Oni Blade Forging Guide<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Przewodnik po Kowaniu Ostrzy Oni<Color:Default> za\nzaledwie <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nNie przegap szansy, bo będziesz tego żałował!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Oni Blade Forging Guide<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Przewodnik po Kowaniu Ostrzy Oni<Color:Default> za zaledwie <Color:255,255,0,255>2\nryo<Color:Default>! To okazja! Nie przegap szansy, bo będziesz tego żałował!\nNo co ty na to?!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 12,
+      "en": "You got the <Color:255,255,0,255>Oni Blade Forging Guide<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,0,255>Przewodnik po Kowaniu Ostrzy Oni<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZwracaj się śmiało ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, gdy będziesz miał wystarczająco gotówki.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "Hey! Bugeisha-san!\nI've got something good for you!",
+      "pl": "Hej! Bugeisha-san!\nMam dla ciebie coś porządnego!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 3,
+      "en": "...What is it?",
+      "pl": "...Co takiego?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 4,
+      "en": "It's a <Color:255,255,0,255>Gold Tortoiseshell<Color:Default>.\nThis isn't just an ordinary shell!\nThis kind of item only comes around once a decade!",
+      "pl": "To <Color:255,255,0,255>Złoty Pancerz Żółwia<Color:Default>.\nTo nie jest zwyczajny pancerz!\nTakie przedmioty pojawiają się tylko raz na dekadę!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "You can have this <Color:255,255,0,255>Gold Tortoiseshell<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Złoty Pancerz Żółwia<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja!\nNie przegap szansy, bo będziesz tego żałował!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 6,
+      "en": "You can have this <Color:255,255,0,255>Gold Tortoiseshell<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nDon't miss the chance to buy it now, or you'll regret it!\nWhat do you say!?",
+      "pl": "Możesz mieć ten <Color:255,255,0,255>Złoty Pancerz Żółwia<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To\nokazja! Nie przegap szansy, bo będziesz tego żałował! No co,\nbierzemy?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 8,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 10,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 11,
+      "en": "You got a <Color:255,255,200,255>Gold Tortoiseshell<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Złoty Pancerz Żółwia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 13,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nZapraszam ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 15,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 16,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 17,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 18,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWracaj, gdy będziesz miał wystarczająco gotówki.\nZawsze będę tutaj."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "Hey, what are you hanging around here for?",
+      "pl": "Hej, czego tu jeszcze szukasz?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "Huh!?\n...Oh, this is where I conduct my \"business.\"",
+      "pl": "Hu!?\n...Och, to tutaj prowadzimy interesy."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "...And what kind of business is that?",
+      "pl": "...A czym się zajmujesz?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "Well, I'm a traveling salesman...\nI sell antiques and things of that nature.",
+      "pl": "Jestem komiwojażerem...\nHandluję starożytnościami i podobnymi rzeczami."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "If that's the case, why do you bother doing business here?\nWhy not walk a bit further and go to Rakugai? There's all kinds\nof people there, you won't have any trouble finding customers.",
+      "pl": "Jeśli tak, to po co trudzisz się tutaj? Dlaczego nie\nprzejdziesz się kawałek dalej do Rakugai? Tam jest wszelkiego\nrodzaju klientela, na pewno znajdziesz nabywców."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 7,
+      "en": "I... can't do that.\nIf I could, I'd have gone to Rakugai already.",
+      "pl": "Ja... nie mogę tego zrobić.\nGdybym mógł, dawno już byłbym w Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 8,
+      "en": "Why can't you?",
+      "pl": "Dlaczego nie możesz?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 9,
+      "en": "Let's just say the goods I'm selling have \"<Color:255,255,0,255>character<Color:Default>.\"",
+      "pl": "Powiedzmy, że towary, którymi handluję, mają\n\"<Color:255,255,0,255>charakter<Color:Default>.\""
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 10,
+      "en": "To put it simply, I sell <Color:255,255,0,255>stolen goods<Color:Default>, <Color:255,255,0,255>cursed items<Color:Default>, all that\nkind of stuff.",
+      "pl": "Mówiąc wprost, sprzedaję <Color:255,255,0,255>skradzione przedmioty<Color:Default>, <Color:255,255,0,255>przeklęte\nartefakty<Color:Default> i tego typu rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 11,
+      "en": "...I'd be in big trouble if the authorities found out, so I've no choice\nbut to do my business here.",
+      "pl": "...Miałbym poważne problemy, gdyby władze się dowiedziały,\nwięc nie mam wyboru i muszę prowadzić interesy tutaj."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 12,
+      "en": "Where do you get your stock from?",
+      "pl": "Skąd bierzesz swój towar?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 13,
+      "en": "It seems like everyone who's come to sell things to me is a thief.\nThey all say that they were referred to me by a friend, but it's\nobvious that they were thieves...",
+      "pl": "Wygląda na to, że wszyscy, którzy przychodzą mi coś sprzedać,\nsą złodziejami. Mówią, że zostali do mnie skierowani przez\nznajomego, ale wyraźnie widać, że to łotry..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 14,
+      "en": "...Why don't you just refuse to buy their items?",
+      "pl": "...Dlaczego po prostu nie odmawiasz zakupu?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 15,
+      "en": "No way, I'm too scared to do that!\nThey all have that crazy look in their eyes, like they'd have\nno problem slaughtering 200 to 300 people, you know!?",
+      "pl": "Nie ma mowy, boję się tego zrobić!\nPatrzą na mnie jak wariat, jakby bez wahania\npowystrzelali 200–300 osób, rozumiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 16,
+      "en": "Just the other day, a man came by wearing a tengu mask...\nHe said something so scary I had to run away before he finished\nwhat he was saying.",
+      "pl": "Zaledwie kilka dni temu przyszedł do mnie mężczyzna w masce\ntengu... Powiedział coś tak strasznego, że uciekłem, zanim\ndokończył."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 17,
+      "en": "People who wear masks like that gotta be wanted by the\nauthorities, right?",
+      "pl": "Ludzie, którzy noszą takie maski, na pewno są\nposzukiwani\nprzez władze, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 18,
+      "en": "There's no way a wanted man would wear something so conspicuous.\nThey'd get caught immediately if they did.",
+      "pl": "Żaden poszukiwany nie założyłby czegoś tak rzucającego się\nw oczy.\nZostali by złapani od razu."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 19,
+      "en": "No! He must've been!\nEveryone who comes up to me is like that!\n...Wait... Are you one of those thieves too?",
+      "pl": "Nie! Musiał być!\nKażdy, kto się do mnie zbliża, jest taki!\n...Chwila... Czy ty też jesteś złodziejem?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 20,
+      "en": "Don't worry... I'm just a swordsman.",
+      "pl": "Nie martw się... jestem tylko miecznikiem."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 21,
+      "en": "...Good.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 22,
+      "en": "...Oh, that's right!",
+      "pl": "...Ach, tak!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 23,
+      "en": "Pardon me for offering stolen goods, but would you like to buy\nsomething? The source may be suspicious, but the items\nthemselves are genuine.",
+      "pl": "Przepraszam, że oferuję skradzione rzeczy, ale czy nie\nchciałbyś czegoś kupić? Źródło może być podejrzane, ale\nprzedmioty są autentyczne."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 24,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 25,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 26,
+      "en": "...But what?",
+      "pl": "...Ale co?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 27,
+      "en": "I only sell one item at a time.\nI've got the rest of the items in hiding.",
+      "pl": "Sprzedaję tylko jeden przedmiot naraz.\nResztę mam ukrytą."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 28,
+      "en": "...?\nWhy?",
+      "pl": "...?\nDlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 29,
+      "en": "As I mentioned earlier, I'm constantly around thieves.\nSo I never take all of my valuables with me, I only bring one\ngood item out with me each time.",
+      "pl": "Jak już wspomniałem, często mam do czynienia ze złodziejami.\nDlatego nigdy nie zabieram wszystkich kosztowności, tylko\njedną porządną rzecz."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 30,
+      "en": "...All right, let's see it.",
+      "pl": "...Dobrze, pokaż."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 31,
+      "en": "Well... it's a mask.\nI'm selling a <Color:255,255,0,255>Small Tengu Mask<Color:Default> for <Color:255,255,0,255>2両<Color:Default>.",
+      "pl": "No cóż... to maska.\nSprzedaję <Color:255,255,0,255>Małą Maskę Tengu<Color:Default> za <Color:255,255,0,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 32,
+      "en": "...Isn't that a bit expensive?",
+      "pl": "...Czy to nie jest trochę drogie?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 33,
+      "en": "Not at all!\nThis is a valuable antique.\nIt gives off an aura of <Color:255,255,0,255>enchantment and mystery<Color:Default>.",
+      "pl": "Wcale nie!\nTo cenny antyk.\nRoztacza aurę <Color:255,255,0,255>uroku i tajemnicy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 34,
+      "en": "A <Color:255,255,0,255>Small Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nIt's a special price for first-time customers!\nWhat do you say!?",
+      "pl": "<Color:255,255,0,255>Mała Maska Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nSpecjalna cena dla pierwszych klientów!\nCo powiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 35,
+      "en": "A <Color:255,255,0,255>Small Tengu Mask<Color:Default> for just <Color:255,255,0,255>2両<Color:Default>! It's a steal!\nIt's a special price for first-time customers!\nWhat do you say!?",
+      "pl": "<Color:255,255,0,255>Mała Maska Tengu<Color:Default> za jedyne <Color:255,255,0,255>2 ryo<Color:Default>! To okazja!\nSpecjalna cena dla pierwszych klientów!\nCo powiesz?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 37,
+      "en": "All right, I'll buy it.",
+      "pl": "Dobrze, kupuję."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 39,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 41,
+      "en": "You got a <Color:255,255,0,255>Mysterious Small Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,0,255>Tajemniczą Małą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 42,
+      "en": "Thanks very much!\nPlease come by again!",
+      "pl": "Dziękuję bardzo!\nProszę, wpadaj jeszcze!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 44,
+      "en": "No thanks, I don't want it.",
+      "pl": "Nie, dziękuję, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 45,
+      "en": "I understand.\nPlease come back if you change your mind.",
+      "pl": "Rozumiem.\nWracaj, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 46,
+      "en": "I don't have enough money on me.",
+      "pl": "Nie mam przy sobie wystarczająco pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 47,
+      "en": "Sorry to hear that...\nPlease come back when you've got enough cash.\nI'll always be here.",
+      "pl": "Przykro mi to słyszeć...\nWrócisz, kiedy uzbierasz wystarczająco pieniędzy.\nZawsze tutaj będę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kupuję."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuję."
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 18,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 18,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 19,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 19,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 20,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 20,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 21,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 21,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 22,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 22,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 23,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 23,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 24,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj tego"
+    },
+    {
+      "g": 24,
+      "s": 1,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    }
+  ]
+}

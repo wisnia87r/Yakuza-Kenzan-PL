@@ -1,0 +1,24 @@
+{
+  "file": "uid00c001fd.msg",
+  "speakers_hint": [
+    "Mistaken Swordsman"
+  ],
+  "line_count": 2,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I was planning on going to Yagyu Village, but I guess this is the\nwrong way.",
+      "pl": "Miałem zamiar udać się do wioski Yagyu, ale widocznie\nzjechałem w złą stronę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I tried taking the road to the Hozoin, since it's also in Nara, but\nit seems Yagyu Village is down an entirely different road.",
+      "pl": "Próbowałem jechać drogą do Hozoin, skoro leży również\nw prowincji Nara, ale wioska Yagyu znajduje się na\nzupełnie innej drodze."
+    }
+  ]
+}

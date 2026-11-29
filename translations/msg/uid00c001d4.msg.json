@@ -1,0 +1,74 @@
+{
+  "file": "uid00c001d4.msg",
+  "speakers_hint": [
+    "Woman",
+    "Man"
+  ],
+  "line_count": 9,
+  "word_count": 86,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I heard there might be a killer samurai around these parts.\nWe should get out of here... I'm scared...",
+      "pl": "Słyszałam, że w tych okolicach grasuje zabójczy samuraj.\nPowinniśmy stąd uciekać... Boję się..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Don't you worry.\nIf it comes down to it, I'll protect you!",
+      "pl": "Nie martw się.\nJeśli będzie trzeba, ochronię cię!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Really!? You're the best!",
+      "pl": "Naprawdę!? Jesteś najlepszy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Wait.\nThere's a scary-looking man over there staring at us.\nCould that be him?",
+      "pl": "...Zaczekaj.\nTamten o, spogląda na nas groźnie.\nCzy to on?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Huh!?",
+      "pl": "Co?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Come on then, go get him!",
+      "pl": "No więc, ruszaj i załatw go!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Whoa, hold on, don't just spring that on me...\nI need to mentally prepare...",
+      "pl": "Ojej, chwilę, nie zrzucaj mi tego na głowę...\nPotrzebuję się na to przygotować..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "What are you doing!?\nHurry up and take care of him!",
+      "pl": "Co robisz!?\nPośpiesz się i się nim zajmij!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Please, just walk past us...",
+      "pl": "Proszę, po prostu przejdź obok nas..."
+    }
+  ]
+}

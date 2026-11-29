@@ -1,0 +1,84 @@
+{
+  "file": "uid007c04a9.msg",
+  "speakers_hint": [
+    "Musashi",
+    "Ito",
+    "Mysterious Monk",
+    "0",
+    "087c04a6"
+  ],
+  "line_count": 10,
+  "word_count": 99,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Sorry to keep you waiting.",
+      "pl": "Przepraszam za czekanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oh! There you are.",
+      "pl": "Och! Już cię widzę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "All right, let's get going!\n...Wait a minute, the monk you have with you is looking pretty\nshabby too.",
+      "pl": "Dobrze, ruszajmy!\nWstrzymaj... Ten mnich, którego masz przy sobie, wygląda\nniezbyt dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You guys sure you can really afford this?",
+      "pl": "Czy jesteście pewni, że was stać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hahahaha!\nThat's quite a way to speak to your customers.",
+      "pl": "Hahahaha!\nCiekawe, jak tak mówisz do klientów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Don't you worry! We have money!\nI've got it right here, see?",
+      "pl": "Nie martw się! Mamy pieniądze!\nMam je tutaj, widzisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Whoa, my apologies.\nMe and my foul mouth again.\nWhat you've got there is plenty.",
+      "pl": "Ojej, przepraszam.\nZnowu mi się język rozbiegł.\nMasz wystarczająco, to pewne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Now then, follow me gentlemen.",
+      "pl": "No dobrze, proszę za mną, panowie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Go get your friend and I'll show you the way to Tsuruya.",
+      "pl": "Idź po swojego towarzysza, a ja wskażę wam drogę do\nTsuruya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I'll be waiting in front of the Information Booth.",
+      "pl": "Poczekam przed Stanowiskiem Informacyjnym."
+    }
+  ]
+}

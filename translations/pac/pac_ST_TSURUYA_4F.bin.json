@@ -1,0 +1,38 @@
+{
+  "file": "pac_ST_TSURUYA_4F.bin",
+  "count": 4,
+  "entries": [
+    {
+      "entry_idx": 9,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 10,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ahh...",
+      "pl": "Ahh..."
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Nooo!",
+      "pl": "Nieee!"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Oh...\nWe can't do anything now...",
+      "pl": "Och...\nNiewiele możemy teraz zdziałać..."
+    }
+  ]
+}

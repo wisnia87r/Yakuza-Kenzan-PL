@@ -1,0 +1,32 @@
+{
+  "file": "uid00020500.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Dine-and-Dasher"
+  ],
+  "line_count": 3,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey. Are we near your house yet?",
+      "pl": "Hej. Już blisko twojego domu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "It's just a little further ahead.\nSorry about this, please bear with me.",
+      "pl": "Jeszcze tylko kawałek.\nPrzepraszam za kłopoty, proszę, poczekaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...All right.",
+      "pl": "...W porządku."
+    }
+  ]
+}

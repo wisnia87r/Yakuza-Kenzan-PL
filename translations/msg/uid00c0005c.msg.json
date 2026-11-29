@@ -1,0 +1,38 @@
+{
+  "file": "uid00c0005c.msg",
+  "speakers_hint": [
+    "Poor Man"
+  ],
+  "line_count": 4,
+  "word_count": 77,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Shokichi managed to slip away yet again.\nYou were right not to fight with the other debt collectors.",
+      "pl": "Shokichi znowu zdołał się wymknąć.\nMiałeś rację, nie walcząc z innymi windykatorami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Shokichi managed to slip away yet again.\nYou were right not to fight with the other debt collectors.",
+      "pl": "Shokichi znowu zdołał się wymknąć.\nMiałeś rację, nie walcząc z innymi windykatorami."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Oh dear, Shokichi's gonna be killed if he doesn't get outta\nthere quick.",
+      "pl": "Och, Shokichiego zabiją, jeśli szybko stamtąd nie\nucieknie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "He hasn't stepped outside his house in a while...\nI bet he's waiting for an opportunity to somehow trick the debt\ncollectors and make a run for it.",
+      "pl": "Od dłuższego czasu nie wychodzi z domu...\nPewnie czeka na okazję, by jakoś przechytrzyć windykatorów\ni uciec."
+    }
+  ]
+}

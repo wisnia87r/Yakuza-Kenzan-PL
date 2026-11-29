@@ -1,0 +1,313 @@
+{
+  "cutscene": "c06_0060",
+  "par_file": "USRDIR/bin/auth/c06_0060/c06_0060.par",
+  "cmn_par": "C06_0060_cmn.par",
+  "line_count": 38,
+  "word_count": 207,
+  "entries": [
+    {
+      "track_offset": 63080,
+      "index": 0,
+      "start_frame": 250,
+      "end_frame": 341,
+      "en": "Well done.",
+      "pl": "Brawo."
+    },
+    {
+      "track_offset": 63080,
+      "index": 1,
+      "start_frame": 550,
+      "end_frame": 608,
+      "en": "That's enough!",
+      "pl": "To już wystarczy!"
+    },
+    {
+      "track_offset": 63080,
+      "index": 2,
+      "start_frame": 856,
+      "end_frame": 921,
+      "en": "The match is already over.",
+      "pl": "Pojedynek już się zakończył."
+    },
+    {
+      "track_offset": 63080,
+      "index": 3,
+      "start_frame": 945,
+      "end_frame": 1047,
+      "en": "Isn't that right, Seijuro-sensei?",
+      "pl": "Czyż tak nie jest, Seijuro-sensei?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 4,
+      "start_frame": 1063,
+      "end_frame": 1108,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 63080,
+      "index": 5,
+      "start_frame": 1139,
+      "end_frame": 1234,
+      "en": "Are you satisfied now, Denshichiro?",
+      "pl": "Czy jesteś teraz zadowolony, Denshichiro?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 6,
+      "start_frame": 1298,
+      "end_frame": 1343,
+      "en": "...Yes.",
+      "pl": "...Tak."
+    },
+    {
+      "track_offset": 63080,
+      "index": 7,
+      "start_frame": 1433,
+      "end_frame": 1490,
+      "en": "Denshichiro-san...!",
+      "pl": "Denshichiro-san...!"
+    },
+    {
+      "track_offset": 63080,
+      "index": 8,
+      "start_frame": 1635,
+      "end_frame": 1753,
+      "en": "I apologize for my brother's rudeness.",
+      "pl": "Przepraszam za zachowanie mojego brata."
+    },
+    {
+      "track_offset": 63080,
+      "index": 9,
+      "start_frame": 1766,
+      "end_frame": 1811,
+      "en": "It's fine...",
+      "pl": "W porządku..."
+    },
+    {
+      "track_offset": 63080,
+      "index": 10,
+      "start_frame": 1834,
+      "end_frame": 1908,
+      "en": "You are formally accepted into the dojo.",
+      "pl": "Jesteś oficjalnie przyjęty do dojo."
+    },
+    {
+      "track_offset": 63080,
+      "index": 11,
+      "start_frame": 1915,
+      "end_frame": 2055,
+      "en": "I hope you'll continue to do Yoshioka proud, Kiryu-dono.",
+      "pl": "Mam nadzieję, że nadal będziesz dumnie reprezentować Yoshioka,\nKiryu-dono."
+    },
+    {
+      "track_offset": 63080,
+      "index": 12,
+      "start_frame": 2056,
+      "end_frame": 2101,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "track_offset": 63080,
+      "index": 13,
+      "start_frame": 2142,
+      "end_frame": 2261,
+      "en": "Well then, it's time for me to get back to work.",
+      "pl": "W takim razie wracam do pracy."
+    },
+    {
+      "track_offset": 63080,
+      "index": 14,
+      "start_frame": 2261,
+      "end_frame": 2303,
+      "en": "...Excuse me.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "track_offset": 63080,
+      "index": 15,
+      "start_frame": 2686,
+      "end_frame": 2843,
+      "en": "That wasn't so bad, was it?\nYou're a full member of the dojo now.",
+      "pl": "Nie było tak źle, prawda?\nJesteś teraz pełnoprawnym członkiem dojo."
+    },
+    {
+      "track_offset": 63080,
+      "index": 16,
+      "start_frame": 2902,
+      "end_frame": 2958,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 63080,
+      "index": 17,
+      "start_frame": 2991,
+      "end_frame": 3052,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 18,
+      "start_frame": 3059,
+      "end_frame": 3139,
+      "en": "You don't seem too thrilled.",
+      "pl": "Nie wyglądasz na zbyt zadowolonego."
+    },
+    {
+      "track_offset": 63080,
+      "index": 19,
+      "start_frame": 3224,
+      "end_frame": 3378,
+      "en": "Is this what the famous Yoshioka Dojo is really like?",
+      "pl": "Czy to wszystko, czym jest słynne dojo Yoshioka?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 20,
+      "start_frame": 3397,
+      "end_frame": 3442,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 21,
+      "start_frame": 3452,
+      "end_frame": 3551,
+      "en": "Seijuro is an incredible swordsman, but...",
+      "pl": "Seijuro to niezwykle utalentowany szermierz, lecz…"
+    },
+    {
+      "track_offset": 63080,
+      "index": 22,
+      "start_frame": 3558,
+      "end_frame": 3739,
+      "en": "He lacked the killer instinct required to defeat me.",
+      "pl": "Brakowało mu zabójczego instynktu, by mnie pokonać."
+    },
+    {
+      "track_offset": 63080,
+      "index": 23,
+      "start_frame": 3752,
+      "end_frame": 3849,
+      "en": "On the battlefield, he wouldn't even be able to kill a fly...",
+      "pl": "Na polu bitwy nie zabiłby nawet muchy…"
+    },
+    {
+      "track_offset": 63080,
+      "index": 24,
+      "start_frame": 3986,
+      "end_frame": 4113,
+      "en": "...You're not a good judge of character, are you?",
+      "pl": "...Źle oceniasz ludzi, prawda?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 25,
+      "start_frame": 4120,
+      "end_frame": 4165,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 26,
+      "start_frame": 4299,
+      "end_frame": 4357,
+      "en": "Look at this.",
+      "pl": "Popatrz na to."
+    },
+    {
+      "track_offset": 63080,
+      "index": 27,
+      "start_frame": 4643,
+      "end_frame": 4693,
+      "en": "...This is!",
+      "pl": "...To jest!"
+    },
+    {
+      "track_offset": 63080,
+      "index": 28,
+      "start_frame": 4716,
+      "end_frame": 4775,
+      "en": "...A fake sword.",
+      "pl": "...Fałszywa katana."
+    },
+    {
+      "track_offset": 63080,
+      "index": 29,
+      "start_frame": 4783,
+      "end_frame": 4829,
+      "en": "That's right.",
+      "pl": "Dokładnie."
+    },
+    {
+      "track_offset": 63080,
+      "index": 30,
+      "start_frame": 4835,
+      "end_frame": 5006,
+      "en": "When Seijuro-san was choosing the\nswords, he took that one deliberately.",
+      "pl": "Kiedy Seijuro-san wybierał miecze,\ncelowo wybrał właśnie ten."
+    },
+    {
+      "track_offset": 63080,
+      "index": 31,
+      "start_frame": 5193,
+      "end_frame": 5292,
+      "en": "To make sure he didn't kill you by mistake.",
+      "pl": "By upewnić się, że cię przypadkiem nie zabije."
+    },
+    {
+      "track_offset": 63080,
+      "index": 32,
+      "start_frame": 5310,
+      "end_frame": 5358,
+      "en": "Why?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 33,
+      "start_frame": 5358,
+      "end_frame": 5480,
+      "en": "Maybe he took a liking to you...",
+      "pl": "Może cię polubił…"
+    },
+    {
+      "track_offset": 63080,
+      "index": 34,
+      "start_frame": 5480,
+      "end_frame": 5530,
+      "en": "To me?",
+      "pl": "Do mnie?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 35,
+      "start_frame": 5539,
+      "end_frame": 5820,
+      "en": "If not for that reason, why else would Seijuro-san\nduel with you when he hasn't used a sword in years?",
+      "pl": "Gdyby nie to, to dlaczego Seijuro-san\nstanąłby z tobą do walki, skoro od lat nie brał do ręki miecza?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 36,
+      "start_frame": 5842,
+      "end_frame": 5976,
+      "en": "Hey, at least you didn't get killed, right?",
+      "pl": "Hej, przynajmniej żyjesz, prawda?"
+    },
+    {
+      "track_offset": 63080,
+      "index": 37,
+      "start_frame": 6077,
+      "end_frame": 6203,
+      "en": "So that's the kind of man Yoshioka Seijuro is...",
+      "pl": "Takim człowiekiem jest więc Yoshioka Seijuro…"
+    }
+  ]
+}

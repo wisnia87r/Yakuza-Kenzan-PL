@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02cd.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Diving Swallow<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Ostrz - Nurzająca Jaskółka<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by the amazing tactics of a swallow,\noverwhelming its prey with sudden dives from great heights.\nIt can be performed while falling off raised or high ledges.",
+      "pl": "Technika inspirowana zdumiewającą taktyką jaskółki,\nzaskakującej ofiarę nagłymi lotami z wysokości. Można ją\nwykonać podczas spadania z podwyższeń lub wysokich krawędzi."
+    }
+  ]
+}

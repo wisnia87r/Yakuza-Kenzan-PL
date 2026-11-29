@@ -1,0 +1,25 @@
+{
+  "file": "uid01b00039.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 2,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Now's not the time for detours.\n I have to hurry to Sanjusangendo...)",
+      "pl": "(Teraz nie czas na zbaczanie z drogi.\nMuszę się pospieszyć do Sanjusangendo...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Looks like a misemono tent, but now's no time for detours.\n I should keep moving.)",
+      "pl": "(Wygląda na namiot z wystawą osobliwości, ale teraz nie\nmogę\nzatrzymywać się. Powinienem iść dalej.)"
+    }
+  ]
+}

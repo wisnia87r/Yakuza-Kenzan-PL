@@ -1,0 +1,45 @@
+{
+  "file": "uid00b000a9.msg",
+  "speakers_hint": [
+    "Restaurant Cook"
+  ],
+  "line_count": 5,
+  "word_count": 125,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That foreigner was eatin' grilled fish at my restaurant earlier,\nbut it seems a fish bone got stuck in his throat, which made him\nstart to choke.",
+      "pl": "Ten cudzoziemiec jadł wcześniej w mojej restauracji\npieczoną rybę, ale wygląda na to, że w gardle zaklinowała\nmu się ość, przez co zaczął się dusić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "We tried smackin' him hard on the back, and even gave him\nsmall chunks of rice to swallow, but nothing was working.\nSo it was a real good thing ya startled him like that!",
+      "pl": "Próbowaliśmy go klepać po plecach i dawaliśmy mu małe\nkawałki ryżu do połknięcia, ale nic nie pomagało.\nDobrze, że przestraszyłeś go w taki sposób!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I'm sure the shock was what caused him to spit it out.\n...How'd ya even pull that off? What? Using your hearts?\nYeah, no. That was a bomb.",
+      "pl": "Jestem pewien, że szok sprawił, że ją wypluł.\n...Jak ty to zrobiłeś? Co? Używając serc?\nNie, to był wybuch."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I guess \"heart\" and \"fuse\" do sound the same in our language...\nAnyway, I'd say ya made out pretty well, gettin' an exotic foreign\nitem as thanks. That's some luck you've got.",
+      "pl": "Rozumiem, że \"serce\" i \"zapłonnik\" brzmią podobnie\nw naszym języku… W każdym razie, całkiem nieźle wyszedłeś\nna tym, otrzymując w podzięce egzotyczny przedmiot\nz zagranicy. Masz szczęście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    }
+  ]
+}

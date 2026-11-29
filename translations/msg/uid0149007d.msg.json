@@ -1,0 +1,377 @@
+{
+  "file": "uid0149007d.msg",
+  "speakers_hint": [
+    "0183063d",
+    "Fallen Man",
+    "Kiryu",
+    "01830640",
+    "01830641",
+    "01830643",
+    "01830642",
+    "Shop Watchman",
+    "01830646",
+    "dummy",
+    "Man On Roof"
+  ],
+  "line_count": 51,
+  "word_count": 764,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Crap, I dropped the most important thing!",
+      "pl": "Cholera, zgubiłem najważniejszą rzecz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Oh, that's the box right there!\nI ran back here to get it!",
+      "pl": "O, tam jest to pudło!\nWróciłem tu po nie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Aren't you supposed to be running away?\nThe guards will be here any minute.\nWhat are you doing?",
+      "pl": "Nie powinieneś uciekać?\nStraże będą tu za chwilę. Co ty robisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Damn it! I've got no choice but to face them head on!\nMeeting you here must've been fate. Since you're already dragged\ninto this mess anyway, how about lending me a hand!?",
+      "pl": "Przeklęty! Nie mam innego wyjścia, jak stawić im czoła!\nSpotkanie cię tutaj musiało być przeznaczeniem. Skoro i tak\nwpakowałeś się w ten bałagan, to może mi pomożesz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "All right, fine.\nI can't afford to be arrested and sent to the banya.",
+      "pl": "Dobrze, niech będzie.\nNie mogę sobie pozwolić na areszt i zesłanie do banyi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I owe you one!\nMan, your decisiveness is so impressive!\nIf I were a woman, I'd fall in love with you on the spot!",
+      "pl": "Jestem ci winien przysługę!\nCzłowieku, twoja zdecydowanie jest imponująca!\nGdybym był kobietą, zakochałbym się w tobie od razu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Save the jokes for later.\nThe guards are coming!",
+      "pl": "Zostaw te żarty na później.\nStraże nadchodzą!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got it, boss!",
+      "pl": "Rozumiem, szefie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...No, I'm not helping you.",
+      "pl": "...Nie, nie pomogę ci."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Aw, don't be so mean!\nAnyway, whilst we've been talking the guards have closed in!\nLook! Over there!",
+      "pl": "No co ty, nie bądź taki złośliwy!\nA tak w ogóle, podczas naszej rozmowy straże nas otoczyły!\nPatrz! Tam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Damn, we've got no choice but to fight...!",
+      "pl": "Cholera, nie mamy innego wyjścia, jak walczyć...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Right, we've got no choice but to fight...!",
+      "pl": "Tak, nie mamy innego wyjścia, jak walczyć...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...Ngh! He's too strong!\nFall back~! Get out of here!",
+      "pl": "...Ngh! Jest za silny!\nWycofuj się~! Uciekaj stąd!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Wow, you're so strong!\nI'm blown away! That was amazing!",
+      "pl": "Wow, jesteś taki silny!\nJestem pod wrażeniem! To było niesamowite!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Thanks to you, I was able to retrieve the box I left behind!\nHere, take this as thanks!",
+      "pl": "Dzięki tobie udało mi się odzyskać zgubione pudło!\nWeź to jako podziękowanie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I became a thief because I admired Ishikawa Goemon, who was\nboiled alive in a cauldron about ten years ago.\nThey call me Asakusa Rokuzaemon!",
+      "pl": "Zostałem złodziejem, bo podziwiałem Ishikawę Goemona, którego\nprzegotowano w kotle około dziesięć lat temu. Nazywają mnie\nAsakusa Rokuzaemon!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "The merchant who lives there's a real nasty piece of work, he\nmakes a fortune by cheating the locals!\nThe load I was carrying is the coin chest I stole from him!",
+      "pl": "Kupiec, który tam mieszka, to prawdziwy łajdak, on robi\nfortunę, oszukując miejscowych! Ładunek, który niosłem, to\nskrzynia z monetami, którą mu ukradłem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I'm just taking back the money he conned the locals out of...\nIf you wanted to put a label on it, I'm what you call a gizoku!",
+      "pl": "Po prostu odzyskuję pieniądze, które oszukał od\nmiejscowych...\nJeśli chcesz to nazwać, jestem tym, kogo nazywają gizoku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I'm going to distribute this money to the poor!\nAnyway, thanks again for your help. Later!",
+      "pl": "Zamierzam rozdać te pieniądze biednym!\nW każdym razie, jeszcze raz dzięki za pomoc. Do\nzobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "...Whoa! This is bad, real bad!\nThis thing's way too heavy, I'm losing my balance~! \nEverything was going so smoothly too... What a disaster!",
+      "pl": "...Ojej! To niedobrze, naprawdę niedobrze!\nTo zdecydowanie za ciężkie, tracę równowagę~! \nPrzecież wszystko szło tak gładko... Co za katastrofa!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "I can't hold on much longer! Whoa~!\nJ-Just a little bit further... Whoa, whoa, easy, easy!\nAh, it's no use! I'm gonna fall!!",
+      "pl": "Nie wytrzymam już długo! Ojej~! J-Jeszcze tylko trochę\ndalej... Ojej, ojej, ostrożnie, ostrożnie! Ach, nie da rady!\nZaraz spadnę!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "...WAAAAAAAAAHHH!!",
+      "pl": "...WAAAAAAAAAHHH!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "...Ugh! W-What the!? Someone just fell from the roof...!",
+      "pl": "...Ugh! C-Co się stało!? Ktoś właśnie spadł z dachu...!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...Ow-ow-ow! ...That was a crazy fall!\nSorry about that, Samurai-san!",
+      "pl": "...Auć, auć, auć... To był szalony upadek!\nPrzepraszam, Samurai-san!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Lucky for me, you were there to break my fall!\nThanks! Are you all right?",
+      "pl": "Miałem szczęście, że byłeś tam, żeby mnie złapać!\nDzięki! Wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "I'm fine.\nI'm not that fragile.",
+      "pl": "Wszystko w porządku.\nNie jestem taki delikatny."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Phew, glad to hear it!\nWell, I'm in a bit of a rush, so please excuse me.\nLater!",
+      "pl": "Uff, dobrze to słyszeć!\nMuszę się pospieszyć, więc wybacz.\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "I think I hurt something when you landed on me...\nIt stings a bit.",
+      "pl": "Chyba coś sobie naderwałem, kiedy wylądowałeś na mnie...\nTrochę boli."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Aw man, I'm really sorry!\nI don't know how bad it is, but please take this as payment\nfor your treatment.",
+      "pl": "Och, strasznie mi przykro!\nNie wiem, jak bardzo, ale proszę, weź to na leczenie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "That should be enough, right?\nWell, I'm in a bit of a rush, so please excuse me.\nLater!",
+      "pl": "Powinno wystarczyć, prawda?\nMuszę się pospieszyć, więc wybacz.\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "...Wait!\nWhat the hell were you doing up there anyway?",
+      "pl": "...Zaczekaj!\nCo ty w ogóle robiłeś na tym dachu?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Look, I'd love to stay and chat, but the noise I made falling off\nthe roof definitely alerted the guards!\nThey're probably going to come out any second now!",
+      "pl": "Słuchaj, chętnie bym pogadał, ale hałas, który zrobiłem\nspadając z dachu, na pewno zaalarmował strażników!\nPrawdopodobnie zaraz wyjdą."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "Screwing up my first job in Kyo would be embarrassing...\nAnyway, later!",
+      "pl": "Zepsułbym swoją pierwszą robotę w Kioto... To\nwstydliwe...\nW każdym razie, do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "Hey, you!\nYou've got nowhere to run!\nReturn the money you just stole!",
+      "pl": "Hej, ty!\nNie masz gdzie uciekać!\nOddaj pieniądze, które właśnie ukradłeś!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "...I was just passing by when a man fell from the roof and landed\non me. He's the one who stole your money, not me.",
+      "pl": "...Przechodziłem tylko obok, kiedy mężczyzna spadł z dachu\ni wylądował na mnie. To on ukradł twoje pieniądze, nie ja."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 28,
+      "en": "And where's this other man now!?\nYou're the only one I can see standing here!!",
+      "pl": "A gdzie ten mężczyzna teraz!?\nTy jesteś jedyny, którego widzę tutaj!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "He already ran away...\nI didn't steal anything from you.\nNow get out of my way!",
+      "pl": "On już uciekł...\nNic od ciebie nie ukradłem.\nTeraz z drogi!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "You didn't steal anything, huh!?\nThen why's there a coin chest sitting right next to you!?",
+      "pl": "Więc nic nie ukradłeś, co!?\nTo dlaczego obok ciebie stoi skrzynia z monetami?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 31,
+      "en": "That chest belongs to us, it's all the proof we need that you're\nthe one who stole it!\nDon't play dumb with me! Return the money now!",
+      "pl": "Ta skrzynia należy do nas, to wystarczający dowód, że to\nty ją ukradłeś!\nNie udawaj głupiego! Oddaj pieniądze natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": "Oh, so that's a coin chest?\nLook, I can't return what I didn't steal, this has nothing to do\nwith me. Pick it up yourselves and bring it back.",
+      "pl": "Ach, to skrzynia z monetami?\nPosłuchaj, nie mogę oddać tego, czego nie ukradłem, to nic\ndo mnie. Sami ją podnieście i zanieście z powrotem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "There were two coin chests stolen!\nBut, there's only one here...\nWhere's the other one!?",
+      "pl": "Ukradziono dwie skrzynie z monetami!\nAle tu jest tylko jedna...\nGdzie jest druga?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "It must've been taken away by the man who fell off the roof.\nHe had something heavy strapped to his back.",
+      "pl": "Musiała zostać zabrana przez tego człowieka, który spadł\nz dachu.\nMiał coś ciężkiego przywiązane do pleców."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "...Who's to say this other man isn't your partner in crime!?\nIf that's the case, we'll have to seize you and you can tell us\nwhere he is! Give it up!",
+      "pl": "...Kto wie, czy ten drugi człowiek nie jest twoim\nwspólnikiem!? Jeśli tak, aresztujemy cię i powiesz nam, gdzie\non jest! Poddaj się!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "...Looks like I got dragged into a real mess. \nI have nothing against you, but if you won't step aside,\nI'm going to have to make you move the hard way.",
+      "pl": "...Wygląda na to, że wplątałem się w niezłe tarapaty. \nNie mam nic do ciebie, ale jeśli nie ustąpisz, będę\nzmuszony cię do tego przekonać."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'm fine.",
+      "pl": "Mam się dobrze."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'm hurt.",
+      "pl": "Jestem ranny."
+    }
+  ]
+}

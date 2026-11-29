@@ -1,0 +1,97 @@
+{
+  "cutscene": "c04_0030",
+  "par_file": "USRDIR/bin/auth/c04_0030/c04_0030.par",
+  "cmn_par": "C04_0030_cmn.par",
+  "line_count": 11,
+  "word_count": 56,
+  "entries": [
+    {
+      "track_offset": 24704,
+      "index": 0,
+      "start_frame": 183,
+      "end_frame": 233,
+      "en": "...That should do it.",
+      "pl": "To powinno wystarczyć."
+    },
+    {
+      "track_offset": 24704,
+      "index": 1,
+      "start_frame": 235,
+      "end_frame": 324,
+      "en": "Give it a few days and you'll be back in action.",
+      "pl": "Daj mu kilka dni, a wróci do sił."
+    },
+    {
+      "track_offset": 24704,
+      "index": 2,
+      "start_frame": 351,
+      "end_frame": 397,
+      "en": "Thank you...",
+      "pl": "Dziękuję..."
+    },
+    {
+      "track_offset": 24704,
+      "index": 3,
+      "start_frame": 1151,
+      "end_frame": 1190,
+      "en": "Um...",
+      "pl": "Ehm..."
+    },
+    {
+      "track_offset": 24704,
+      "index": 4,
+      "start_frame": 1191,
+      "end_frame": 1236,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 24704,
+      "index": 5,
+      "start_frame": 1275,
+      "end_frame": 1364,
+      "en": "Why did you help me...?",
+      "pl": "Dlaczego mi pan pomógł...?"
+    },
+    {
+      "track_offset": 24704,
+      "index": 6,
+      "start_frame": 1423,
+      "end_frame": 1491,
+      "en": "No particular reason.",
+      "pl": "Nie ma szczególnego powodu."
+    },
+    {
+      "track_offset": 24704,
+      "index": 7,
+      "start_frame": 1492,
+      "end_frame": 1680,
+      "en": "I'm not one to stand by while a man gets cut down.",
+      "pl": "Nie lubię patrzeć, jak człowieka rzeźnią."
+    },
+    {
+      "track_offset": 24704,
+      "index": 8,
+      "start_frame": 1843,
+      "end_frame": 1948,
+      "en": "I don't know why they're chasing\nyou, but aren't you tired?",
+      "pl": "Nie wiem, co za tobą gonią,\nalę czy nie jesteś zmęczony?"
+    },
+    {
+      "track_offset": 24704,
+      "index": 9,
+      "start_frame": 1949,
+      "end_frame": 2021,
+      "en": "You should get some rest.",
+      "pl": "Powinieneś się trochę przespać."
+    },
+    {
+      "track_offset": 24704,
+      "index": 10,
+      "start_frame": 2168,
+      "end_frame": 2214,
+      "en": "Right...",
+      "pl": "Tak..."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "uid00020496.msg",
+  "speakers_hint": [
+    "Ninja #2"
+  ],
+  "line_count": 3,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy wiedział pan?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Have you read the \"<Color:255,255,0,255>Notebook<Color:Default>\" in the \"<Color:255,255,0,255>View Abilities<Color:Default>\" section?\nIt's an excellent guide, I must say.",
+      "pl": "Czy czytał pan \"<Color:255,255,0,255>Notatnik<Color:Default>\" w sekcji \"<Color:255,255,0,255>Umiejętności<Color:Default>\"?\nNaprawdę doskonały przewodnik, muszę przyznać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Then there's the \"<Color:255,255,0,255>Training Log<Color:Default>\" that's also too important to throw\naway. It allows you to keep a record of all your training.\nIt may even help you see areas where your training is lacking.",
+      "pl": "Jest też \"<Color:255,255,0,255>Dziennik Treningowy<Color:Default>\", którego nie warto wyrzucać.\nPozwala on na zapisywanie wszystkich treningów. Może nawet\npomoże panu dostrzec obszary, w których brakuje panu wprawy."
+    }
+  ]
+}

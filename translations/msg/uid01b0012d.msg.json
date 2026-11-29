@@ -1,0 +1,75 @@
+{
+  "file": "uid01b0012d.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 9,
+  "word_count": 64,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Magnificent sword, isn't it?\nIt was forged by the legendary Kamakura Period swordsmith\nIchimonji Norimune.",
+      "pl": "Wspaniały miecz, prawdaż?\nWykuł go legendarny rzemieślnik z okresu Kamakura,\nIchimonji Norimune."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Whoa, watch where you're pointing that thing!\nIt's razor-sharp!",
+      "pl": "Uważaj, gdzie nim machasz!\nJest ostry jak brzytwa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(Should I take it...?)",
+      "pl": "(Czy powinienem go wziąć...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Maybe I should take something else...)",
+      "pl": "(Może powinienem wziąć coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Take good care of it, all right?\nI'll buy it back once I've got some money again.",
+      "pl": "Dobrze o niego zadbaj, dobrze?\nKiedyś go od ciebie odkupię, jak tylko znów będę miał\npieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Tachi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tachi<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Reconsider",
+      "pl": "Przemyśl to jeszcze raz"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "cutscene": "c07_0090",
+  "par_file": "USRDIR/bin/auth/c07_0090/c07_0090.par",
+  "cmn_par": "C07_0090_cmn.par",
+  "line_count": 26,
+  "word_count": 151,
+  "entries": [
+    {
+      "track_offset": 22352,
+      "index": 0,
+      "start_frame": 35,
+      "end_frame": 89,
+      "en": "Huh? Why?",
+      "pl": "Hm? Dlaczego?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 1,
+      "start_frame": 90,
+      "end_frame": 201,
+      "en": "Why do ya need a room like that?",
+      "pl": "Po co ci taki pokój?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 2,
+      "start_frame": 202,
+      "end_frame": 280,
+      "en": "Well, it's just...",
+      "pl": "No cóż..."
+    },
+    {
+      "track_offset": 22352,
+      "index": 3,
+      "start_frame": 281,
+      "end_frame": 351,
+      "en": "I just want to have a drink...",
+      "pl": "Chcę tylko coś wypić..."
+    },
+    {
+      "track_offset": 22352,
+      "index": 4,
+      "start_frame": 352,
+      "end_frame": 490,
+      "en": "In that case, any room will do, won't it?",
+      "pl": "W takim razie każdy pokój będzie dobry, nie?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 5,
+      "start_frame": 522,
+      "end_frame": 600,
+      "en": "If there's one free, I'll have it ready for you.",
+      "pl": "Jeśli jakiś będzie wolny, przygotuję go dla ciebie."
+    },
+    {
+      "track_offset": 22352,
+      "index": 6,
+      "start_frame": 601,
+      "end_frame": 668,
+      "en": "No, that won't do.",
+      "pl": "Nie, to nie wystarczy."
+    },
+    {
+      "track_offset": 22352,
+      "index": 7,
+      "start_frame": 669,
+      "end_frame": 747,
+      "en": "It has to be close to the banquet hall...",
+      "pl": "Musi być blisko sali bankietowej..."
+    },
+    {
+      "track_offset": 22352,
+      "index": 8,
+      "start_frame": 749,
+      "end_frame": 814,
+      "en": "Why's that!?",
+      "pl": "Dlaczego?!"
+    },
+    {
+      "track_offset": 22352,
+      "index": 9,
+      "start_frame": 815,
+      "end_frame": 866,
+      "en": "Uh, well...",
+      "pl": "Ech, no..."
+    },
+    {
+      "track_offset": 22352,
+      "index": 10,
+      "start_frame": 867,
+      "end_frame": 914,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 22352,
+      "index": 11,
+      "start_frame": 924,
+      "end_frame": 1005,
+      "en": "Tonight's Haruka first big event, right?",
+      "pl": "Dziś pierwszy wielki występ Haruki, prawda?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 12,
+      "start_frame": 1009,
+      "end_frame": 1116,
+      "en": "I want to be there to see her shine.",
+      "pl": "Chcę być tam, by zobaczyć, jak jej pójdzie."
+    },
+    {
+      "track_offset": 22352,
+      "index": 13,
+      "start_frame": 1117,
+      "end_frame": 1164,
+      "en": "Oharu, huh?",
+      "pl": "Oharu, co?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 14,
+      "start_frame": 1165,
+      "end_frame": 1259,
+      "en": "Yes. I promise I won't cause any trouble.",
+      "pl": "Tak. Obiecuję, że nie sprawię problemów."
+    },
+    {
+      "track_offset": 22352,
+      "index": 15,
+      "start_frame": 1286,
+      "end_frame": 1498,
+      "en": "I just want a little peak at Haruka\nworking at the banquet, that's all.",
+      "pl": "Chcę tylko zerknąć na Harukę\npracującą na bankiecie, to wszystko."
+    },
+    {
+      "track_offset": 22352,
+      "index": 16,
+      "start_frame": 1544,
+      "end_frame": 1576,
+      "en": "Is that a no?",
+      "pl": "Czyli nie?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 17,
+      "start_frame": 1577,
+      "end_frame": 1624,
+      "en": "Fine.",
+      "pl": "Dobrze."
+    },
+    {
+      "track_offset": 22352,
+      "index": 18,
+      "start_frame": 1626,
+      "end_frame": 1708,
+      "en": "I'll free up the room next door for you.",
+      "pl": "Przygotuję pokój obok dla ciebie."
+    },
+    {
+      "track_offset": 22352,
+      "index": 19,
+      "start_frame": 1716,
+      "end_frame": 1774,
+      "en": "Use it as ya like.",
+      "pl": "Rób z nim, co chcesz."
+    },
+    {
+      "track_offset": 22352,
+      "index": 20,
+      "start_frame": 1777,
+      "end_frame": 1828,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "track_offset": 22352,
+      "index": 21,
+      "start_frame": 1863,
+      "end_frame": 2027,
+      "en": "...Well, you've done your part lookin' out for Oharu too.",
+      "pl": "...No cóż, wykonałeś swoje zadanie, troszcząc się o Oharu."
+    },
+    {
+      "track_offset": 22352,
+      "index": 22,
+      "start_frame": 2065,
+      "end_frame": 2127,
+      "en": "But this is just a once-off, got it?",
+      "pl": "Ale to tylko raz, jasne?"
+    },
+    {
+      "track_offset": 22352,
+      "index": 23,
+      "start_frame": 2133,
+      "end_frame": 2179,
+      "en": "I understand.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 22352,
+      "index": 24,
+      "start_frame": 2207,
+      "end_frame": 2276,
+      "en": "Well, I have to get back to work.",
+      "pl": "Muszę wracać do pracy."
+    },
+    {
+      "track_offset": 22352,
+      "index": 25,
+      "start_frame": 2285,
+      "end_frame": 2361,
+      "en": "Do whatever you need to do.",
+      "pl": "Rób, co trzeba."
+    }
+  ]
+}

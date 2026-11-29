@@ -1,0 +1,1206 @@
+{
+  "file": "tougijyo.bin",
+  "count": 150,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 0,
+      "flg": 0,
+      "en": "Kurokawa\nHannya",
+      "pl": "Kurokawa\nHannya"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 1,
+      "flg": 0,
+      "en": "Komaki\nSozaemon",
+      "pl": "Komaki\nSozaemon"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 2,
+      "flg": 0,
+      "en": "Kisaragi\nShigure",
+      "pl": "Kisaragi\nShigure"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 3,
+      "flg": 0,
+      "en": "Hozoin\nInshun",
+      "pl": "Hozoin\nInshun"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 4,
+      "flg": 0,
+      "en": "Hanakage",
+      "pl": "Hanakage"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 5,
+      "flg": 0,
+      "en": "Muso\nGonnosuke",
+      "pl": "Muso\nGonnosuke"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 6,
+      "flg": 0,
+      "en": "Raido\nthe Shugenja",
+      "pl": "Raido\nasceta"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 7,
+      "flg": 0,
+      "en": "Onigashima",
+      "pl": "Onigashima"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 8,
+      "flg": 0,
+      "en": "Gonjii",
+      "pl": "Gonjii"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 9,
+      "flg": 0,
+      "en": "Black\nYaksha",
+      "pl": "Czarny\nYaksha"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 10,
+      "flg": 0,
+      "en": "Tsujikaze",
+      "pl": "Tsujikaze"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 11,
+      "flg": 0,
+      "en": "Oseto\nHayato",
+      "pl": "Oseto\nHayato"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 12,
+      "flg": 0,
+      "en": "Tokage",
+      "pl": "Tokage"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 13,
+      "flg": 0,
+      "en": "High Priest\nRyuzen",
+      "pl": "Wielki Kapłan\nRyuzen"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 14,
+      "flg": 0,
+      "en": "Shadow\nTengu",
+      "pl": "Cienisty\nTengu"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 15,
+      "flg": 0,
+      "en": "Munemasa\nKanemaru",
+      "pl": "Munemasa\nKanemaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 16,
+      "flg": 0,
+      "en": "Matsushita\nTomonoshin",
+      "pl": "Matsushita\nTomonoshin"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 17,
+      "flg": 0,
+      "en": "Toraiwa\nOnryo",
+      "pl": "Toraiwa\nOnryo"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 18,
+      "flg": 0,
+      "en": "Sakura\nHanamaru",
+      "pl": "Sakura\nHanamaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 19,
+      "flg": 0,
+      "en": "Aoitsubaki",
+      "pl": "Aoitsubaki"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 20,
+      "flg": 0,
+      "en": "Benizakura",
+      "pl": "Benizakura"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 21,
+      "flg": 0,
+      "en": "Giami",
+      "pl": "Giami"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 22,
+      "flg": 0,
+      "en": "Utsusemi",
+      "pl": "Utsusemi"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 23,
+      "flg": 0,
+      "en": "Ujiie\nHironojo",
+      "pl": "Ujiie\nHironojo"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 24,
+      "flg": 0,
+      "en": "Hozoin\nIn'ei",
+      "pl": "Hozoin\nIn'ei"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 25,
+      "flg": 0,
+      "en": "Kumomaru",
+      "pl": "Kumomaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 26,
+      "flg": 0,
+      "en": "Genbu\nGanichi",
+      "pl": "Genbu\nGanichi"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 27,
+      "flg": 0,
+      "en": "Ikusa\nKiriemon",
+      "pl": "Ikusa\nKiriemon"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 28,
+      "flg": 0,
+      "en": "Jack\nGabriel",
+      "pl": "Jack\nGabriel"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 29,
+      "flg": 0,
+      "en": "Adanohana",
+      "pl": "Adanohana"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 30,
+      "flg": 0,
+      "en": "Taifumaru",
+      "pl": "Taifumaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 31,
+      "flg": 0,
+      "en": "Rekka",
+      "pl": "Rekka"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 32,
+      "flg": 0,
+      "en": "Yamatobo\nGonzen",
+      "pl": "Yamatobo\nGonzen"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 33,
+      "flg": 0,
+      "en": "Tachibana\nBenimaru",
+      "pl": "Tachibana\nBenimaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 34,
+      "flg": 0,
+      "en": "Kodo\nEizaburo",
+      "pl": "Kodo\nEizaburo"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 35,
+      "flg": 0,
+      "en": "Ryuma\nYotaro",
+      "pl": "Ryuma\nYotaro"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 36,
+      "flg": 0,
+      "en": "Gaian",
+      "pl": "Gaian"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 37,
+      "flg": 0,
+      "en": "Kamiya\nSotaro",
+      "pl": "Kamiya\nSotaro"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 38,
+      "flg": 0,
+      "en": "Urushibara\nMantayu",
+      "pl": "Urushibara\nMantayu"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 39,
+      "flg": 0,
+      "en": "Hagakure\nShinobu",
+      "pl": "Hagakure\nShinobu"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 40,
+      "flg": 0,
+      "en": "Tairen",
+      "pl": "Tairen"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 41,
+      "flg": 0,
+      "en": "Kotobuki\nFukukichi",
+      "pl": "Kotobuki\nFukukichi"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 42,
+      "flg": 0,
+      "en": "Kazekiri\nHayate",
+      "pl": "Kazekiri\nHayate"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 43,
+      "flg": 0,
+      "en": "Doctor\nYabuta",
+      "pl": "Doktor\nYabuta"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 44,
+      "flg": 0,
+      "en": "Yonemaru",
+      "pl": "Yonemaru"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 45,
+      "flg": 0,
+      "en": "Kawase\nRyubei",
+      "pl": "Kawase\nRyubei"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 46,
+      "flg": 0,
+      "en": "Strongarm\nKumagoro",
+      "pl": "Silnik\nKumagoro"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 47,
+      "flg": 0,
+      "en": "Wada\nYuzo",
+      "pl": "Wada\nYuzo"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 48,
+      "flg": 0,
+      "en": "Hase\nTakujiro",
+      "pl": "Hase Takujiro"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 49,
+      "flg": 0,
+      "en": "Palanquin Bearer\nSakichi",
+      "pl": "Nośny Palankinu Sakichi"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 0,
+      "flg": 0,
+      "en": "The Death God's Master",
+      "pl": "Pan Śmierci"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 1,
+      "flg": 0,
+      "en": "The Unrivaled Fist Saint",
+      "pl": "Niezrównany Mistrz Pięści"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 2,
+      "flg": 0,
+      "en": "Sorrowful Executioner",
+      "pl": "Smutny Kat"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 3,
+      "flg": 0,
+      "en": "Young Successor of Hozoin Sojutsu",
+      "pl": "Młody Następca Hozoin Sojutsu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 4,
+      "flg": 0,
+      "en": "Superstar Shinobi",
+      "pl": "Gwiazda Shinobi"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 5,
+      "flg": 0,
+      "en": "Japan's Peerless Instructor in the Art of War",
+      "pl": "Niezrównany Nauczyciel Sztuki Wojennej Japonii"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 6,
+      "flg": 0,
+      "en": "Deadly Jet-Black Shugenja ",
+      "pl": "Mroczny Shugenja w Czerni"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 7,
+      "flg": 0,
+      "en": "Sumo Wrestler Who Sold His Soul for Strength",
+      "pl": "Sumo, który sprzedał duszę za siłę"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 8,
+      "flg": 0,
+      "en": "Legend of the Underworld",
+      "pl": "Legenda Podziemia"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 9,
+      "flg": 0,
+      "en": "Masked Death God",
+      "pl": "Śmierć w Masce"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 10,
+      "flg": 0,
+      "en": "The Lightning Bolt of Yagyu",
+      "pl": "Błyskawica Yagyu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 11,
+      "flg": 0,
+      "en": "The Guard Dog of Yagyu",
+      "pl": "Stróż Yagyu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 12,
+      "flg": 0,
+      "en": "A Shinobi in Jester's Clothing",
+      "pl": "Shinobi w Szacie Błazna"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 13,
+      "flg": 0,
+      "en": "Blessed Killer",
+      "pl": "Błogosławiony Zabójca"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 14,
+      "flg": 0,
+      "en": "Pitch-black Assassin",
+      "pl": "Czarny jak noc zabójca"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 15,
+      "flg": 0,
+      "en": "Bloodthirsty Nouveau Riche",
+      "pl": "Żądny krwi nowobogacz"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 16,
+      "flg": 0,
+      "en": "Artist of Jujutsu",
+      "pl": "Artysta jujutsu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 17,
+      "flg": 0,
+      "en": "The Most Powerful Deserter Ever Known",
+      "pl": "Najpotężniejszy dezerter w historii"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 18,
+      "flg": 0,
+      "en": "Cold-Hearted Beauty",
+      "pl": "Zimnowłosa piękność"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 19,
+      "flg": 0,
+      "en": "Expelled Powerhouse",
+      "pl": "Wyrzucony z dojo siłacz"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 20,
+      "flg": 0,
+      "en": "The Onnagata of Yoshioka",
+      "pl": "Onnagata z Yoshioka"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 21,
+      "flg": 0,
+      "en": "Noh Mask Jujutsu Artist",
+      "pl": "Artysta jujutsu w masce noh"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 22,
+      "flg": 0,
+      "en": "Kusarigama of Hatred",
+      "pl": "Kusarigama nienawiści"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 23,
+      "flg": 0,
+      "en": "Official and Sword Enthusiast",
+      "pl": "Urzędnik i miłośnik miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 24,
+      "flg": 0,
+      "en": "Hozoin Sojutsu Founder",
+      "pl": "Założyciel Hozoin Sojutsu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 25,
+      "flg": 0,
+      "en": "The Unruly Bumpkin",
+      "pl": "Nieokiełznany prostak"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 26,
+      "flg": 0,
+      "en": "Ironclad Demon",
+      "pl": "Żelazny demon"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 27,
+      "flg": 0,
+      "en": "Quick-draw God",
+      "pl": "Bóg szybkiego chwytu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 28,
+      "flg": 0,
+      "en": "Envoy From a Foreign Land",
+      "pl": "Emisarz z dalekiej krainy"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 29,
+      "flg": 0,
+      "en": "Wizard of the Ring's Edge",
+      "pl": "Czarnoksiężnik Krawędzi Pierścienia"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 30,
+      "flg": 0,
+      "en": "Sumo of Rage",
+      "pl": "Sumo Gniewu"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 31,
+      "flg": 0,
+      "en": "The Red-Hot Boulder",
+      "pl": "Rozpalona Skała"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 32,
+      "flg": 0,
+      "en": "Nehan Mujin Style Shihan",
+      "pl": "Mistrz Stylu Nehan Mujin"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 33,
+      "flg": 0,
+      "en": "Successor of the Kyosui Style",
+      "pl": "Następca Stylu Kyosui"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 34,
+      "flg": 0,
+      "en": "The Swordsman Who Abandoned the Sword",
+      "pl": "Miecznik, Który Porzucił Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 35,
+      "flg": 0,
+      "en": "The Wild Horse of Gion",
+      "pl": "Dzikie Rumaki z Gion"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 36,
+      "flg": 0,
+      "en": "The Timeless Young Commander",
+      "pl": "Wiecznie Młody Dowódca"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 37,
+      "flg": 0,
+      "en": "Yoshioka's Rising Star",
+      "pl": "Wschodząca Gwiazda Yoshioki"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 38,
+      "flg": 0,
+      "en": "The Stomach of Gion",
+      "pl": "Żołądek Gion"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 39,
+      "flg": 0,
+      "en": "Top-Secret Operative",
+      "pl": "Tajny Agent"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 40,
+      "flg": 0,
+      "en": "Hozoin's Star Pupil",
+      "pl": "Gwiazda Ucznia Hozoin"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 41,
+      "flg": 0,
+      "en": "The Man Who Snatches Back Victory",
+      "pl": "Człowiek, Który Odzyskuje Zwycięstwo"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 42,
+      "flg": 0,
+      "en": "The Man Who Broke the Speed of Sound",
+      "pl": "Człowiek, Który Przekroczył Prędkość Dźwięku"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 43,
+      "flg": 0,
+      "en": "Heinous Back-Alley Doctor",
+      "pl": "Podły Lekarz z Zakątków"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 44,
+      "flg": 0,
+      "en": "Traveling Brawler",
+      "pl": "Wędrowny Bójkarz"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 45,
+      "flg": 0,
+      "en": "He Who Cannot Be Cut by a Blade",
+      "pl": "Ten, Którego Nie Przetnie Ostrze"
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 46,
+      "flg": 0,
+      "en": "Born in Hell, Raised in Gion",
+      "pl": "Narodziny w Piekle, wychowanie w Gion."
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 47,
+      "flg": 0,
+      "en": "Tea Server of Legend",
+      "pl": "Legendarny Ceremoniarz Herbaty."
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 48,
+      "flg": 0,
+      "en": "Bandit Brigadier",
+      "pl": "Brygadier Bandytów."
+    },
+    {
+      "col": 1,
+      "col_name": "キャッチフレーず",
+      "idx": 49,
+      "flg": 0,
+      "en": "Deliverer of Defeat",
+      "pl": "Zwiastun Klęski."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "A man shrouded in mystery. Nothing is known about him,\nnot even his past or how old he is.\nIt's said he's mastered every school of swordsmanship,\nmaking him a swordsman truly unrivaled under the heavens.",
+      "pl": "Człowiek spowity tajemnicą. Nic o nim nie wiadomo,\nani przeszłości, ani wieku.\nMówi się, że opanował wszystkie szkoły szermiercze,\nstając się szermierzem bezrównym pod niebem."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "He's said to be the founder of the Gion Martial Arts Style.\nIt's rumored he originally taught an unarmed style in Kawachi.\nDespite not making use of weapons, it was a style reportedly\npowerful enough to kill.",
+      "pl": "Uważany za założyciela stylu walki Gion. Pogłoski głoszą,\nże pierwotnie uczył walki bez użycia broni w Kawachi.\nChoć nie posługiwał się bronią, styl ten miał być\nna tyle potężny, że zdolny do zabijania."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "A swordsman whose skill is so refined, people consider it to\nbe fine art.\nThey say his hair turned white at a young age as a result of\nbrutal training and facing death in countless battles.\nHis white robes mark him as one already dead.",
+      "pl": "Szermierz, którego umiejętności są tak wyrafinowane,\nże postrzegane są jako sztuka.\nMówi się, że jego włosy zbieliły się w młodym wieku\nw wyniku brutalnych treningów i walk na śmierć i życie.\nBiałe szaty oznaczają, że jest już po drugiej stronie."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "Second-generation leader of the Hozoin.\nAfter his first ever defeat, he stepped back from sponsoring\nthe tournaments.\nHowever, his commitment to promoting the spirit of martial\narts hasn't wavered, so he still joins in as a participant from\ntime to time.",
+      "pl": "Drugi przywódca Hozoin. Po pierwszej porażce\nwycofał się z roli sponsora turniejów.\nJednak jego zaangażowanie w promowanie ducha\nbójki nie osłabło, dlatego od czasu do czasu bierze w nich\n udział jako uczestnik."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "A once-in-a-century prodigy who's mastered ninjutsu.\nHowever, he's not well-suited to being a shinobi, possibly\nbecause of his brilliance.\nHe has a burning desire to show off and demonstrate his\ntechniques to others.",
+      "pl": "Prodigium, które opanowało ninjutsu raz na sto lat.\nJednak nie nadaje się do roli shinobi, być może\nz powodu swojej genialności.\nPali go pragnienie popisywania się i demonstrowania\nswoich technik innym."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "A prodigious bugeisha who claims to be the best\nmilitary strategist in the world.\nWith his strong body and indomitable spirit, he laments the\nlack of men who can match him in a fight.\nIt seems he came to the Hozoin in search of worthy opponents.",
+      "pl": "Wybitny bugeisha, który twierdzi, że jest najlepszym\nstrategiem wojskowym na świecie.\nZ silnym ciałem i niezłomnym duchem, żałuje\nbrak mężczyzn, którzy mogliby mu dorównać w walce.\nWydaje się, że przybył do Hozoin w poszukiwaniu\nwartych przeciwników."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "A shugenja who descended into a life of murder.\nDespite his teachings, he was unable to let go of the\npleasure he felt after claiming his first life.\nThe reason he came to the Hozoin remains a mystery.",
+      "pl": "Shugenja, który zstąpił na ścieżkę morderstw.\nPomimo swoich nauk, nie potrafił uwolnić się od\nprzyjemności, jaką odczuwał po odebraniu pierwszego życia.\nPowód jego przybycia do Hozoin pozostaje tajemnicą."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "He was once a sumo wrestler who served in sacred Shinto\nrituals and ceremonies.\nAlthough he possessed unparalleled strength both in and\nout of the ring, he was banished from his hometown after\nhis misdeeds caught up with him.\nHe's so strong, a single slap from him could prove lethal.",
+      "pl": "Niegdysiejszy zapaśnik sumo, który służył w świętych\nceremoniach Shinto.\nChoć posiadał niezrównaną siłę zarówno w ringu,\njak i poza nim, został wygnany z rodzinnego miasta\npóźniej, gdy jego występki wyszły na jaw.\nJest tak silny, że jedno uderzenie od niego może\nzaprowadzić prosto do grobu."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "An old man who once served as the leader of a squad of\nassassins.\nDon't be fooled by his appearance.\nHe's a seasoned killer who's mastered the art of assassination.\nAny opponent who lets their guard down around him will be\nsent to the afterlife in the blink of an eye.",
+      "pl": "Starzec, który niegdyś dowodził oddziałem\nasasynów.\nNie daj się zwieść pozorom.\nJest doświadczonym zabójcą, który opanował sztukę\nasasynacji.\nKażdy przeciwnik, który obniży czujność w jego obecności,\nznajdzie się w zaświatach w mgnieniu oka."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "He may be wearing a Hyottoko mask, but this mysterious\nman is built like an ox and wields a deadly greatsword.\nThough he only recently began entering tournaments, he's\nalready earned the nickname, \"Death God\" from the audience.",
+      "pl": "Może i nosi maskę Hyottoko, ale ten tajemniczy\nmężczyzna jest zbudowany jak byk i włada śmiertelnym\nmieczem wielkim.\nChoć niedawno zaczął brać udział w turniejach,\nzdążył już zarobić sobie przydomek „Bóg Śmierci”\nwśród publiczności."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "A young swordsman rumored to be from the Yagyu Clan.\nHis stance and techniques are reminiscent of the Yagyu style,\nbut he keeps the truth to himself.",
+      "pl": "Młody szermierz, o którym plotkuje się, że pochodzi\nz klanu Yagyu.\nJego postawa i techniki przypominają styl Yagyu,\nale skrywa prawdę."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "A Yagyu bugeisha whose name is beginning to\nmake waves among swordsmen.\nIt's rumored that the scar on his face resulted from a duel\nwith Yagyu Hyogonosuke, but the truth remains elusive.",
+      "pl": "Bugeisha z klanu Yagyu, którego imię zaczyna\nbudzić szacunek wśród szermierzy.\nKrążą pogłoski, że blizna na jego twarzy powstała\nw wyniku pojedynku z Yagyu Hyogonosuke,\naleprawda pozostaje niejasna."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "A member of a group of guerilla ninja known as the \"Rappa.\"\nPlenty of opponents who wrote him off because of his gaudy\nattire have wound up dead.\nDefeating this man is the ultimate benchmark for any\nup-and-coming bugeisha.",
+      "pl": "Członek grupy partyzanckich ninja znanych jako \"Rappa\".\nWielu przeciwników lekceważyło go ze względu na krzykliwy\nstrój, co okazało się ich zgubą.\nPokonanie tego człowieka to ostateczny sprawdzian dla\nkażdego początkującego bugeishy."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 13,
+      "flg": 0,
+      "en": "A high priest from an unorthodox sect of Buddhism.\nDue to the sect's belief in the latter age of the dharma,\nkilling is seen as virtuous, as it's a means to hasten the\ncycle of reincarnation.\nIt's said that the higher a monk's rank within the sect, the\nmore skilled they are in martial arts.",
+      "pl": "Wysoki kapłan z nieortodoksyjnej sekty buddyjskiej.\nZgodnie z wierzeniami sekty o późnej epoce dharmy,\nzabijanie jest uważane za cnotę, ponieważ przyśpiesza\ncykl reinkarnacji.\nMówi się, że im wyższy stopień mnicha w sekcie, tym\nwiększy jest jego kunszt walki."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 14,
+      "flg": 0,
+      "en": "A man of unknown identity rumored to be either a shinobi or\na wanted killer.\nIn certain regions, folklore states that red tengu help people,\nwhile black tengu kill people.\nSome suspect he hails from one such region.",
+      "pl": "Człowiek o nieznanej tożsamości, plotkowany jako shinobi lub\nposzukiwany przestępca.\nW niektórych regionach folklor głosi, że czerwone tengu pomagają\nludziom, a czarne tengu ich zabijają.\nNiektórzy podejrzewają, że pochodzi z takiego regionu."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 15,
+      "flg": 0,
+      "en": "A warrior who wears armor made of gold for training purposes.\nHis armor, which really is made of solid gold, takes\nconsiderable strength just to wear.\nThat's why people say he's the epitome of both strength and\nwealth under all that armor.",
+      "pl": "Wojownik, który nosi zbroję ze złota do celów treningowych.\nJej zbroja, wykonana w całości ze złota, wymaga\nogromnej siły, by ją założyć.\nDlatego mówi się, że jest uosobieniem zarówno siły, jak i\nbogactwa pod tą zbroją."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 16,
+      "flg": 0,
+      "en": "A man wearing an unusual gi.\nHe's the inventor of a unique style of jujutsu, and it seems\nhe's come to the Hozoin to spread it to the world.",
+      "pl": "Człowiek ubrany w niezwykłe gi.\nJest wynalazcą unikalnego stylu jujutsu i wydaje się,\nże przybył do Hozoin, aby go upowszechnić."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 17,
+      "flg": 0,
+      "en": "A bugeisha who claims to be a descendant of a fallen warrior\nfrom the Taira Clan of old.\nIt's said he wears his outfit to instill fear in his opponents,\nor to curry favor, but he himself seems entirely earnest.",
+      "pl": "Bugeisha, który twierdzi, że jest potomkiem upadłego wojownika\nz rodu Taira.\nMówi się, że nosi strój, aby wzbudzić strach u\nprzeciwników lub zyskać ich przychylność, ale sam wydaje się\ncałkowicie szczery."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 18,
+      "flg": 0,
+      "en": "A swordsman from a family that traces its lineage back to the\nMinamoto Clan.\nDespite his appearance, he's known for his stoic demeanor\nand merciless pursuit of surrendering enemies, resulting in\nthe audience assigning him his nickname.",
+      "pl": "Miecznik z rodziny, która wywodzi swoje pochodzenie od\nrodu Minamoto.\nPomimo wyglądu, znany jest ze swojego stoickiego\nuspokojenia i bezlitosnego ścigania poddających się\nprzeciwników, co przysporzyło mu przydomek."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 19,
+      "flg": 0,
+      "en": "Once regarded as a distinguished swordsman of the Yoshioka\nDojo, he was expelled due to misconduct.\nSince then, he's been traveling the country alongside his\nsworn friend Benikazura, and is currently earning\nsome money for their travels at the Hozoin.",
+      "pl": "Niegdysiejszy szanowany miecznik Dojo Yoshioka, został\nwydalony z powodu przewinień.\nOd tego czasu podróżuje po kraju wraz ze swoim\nzaprzysiężonym przyjacielem Benikazurą i obecnie zarabia\nna swoje podróże w Hozoin."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 20,
+      "flg": 0,
+      "en": "Once regarded as a distinguished swordsman of the Yoshioka\nDojo, he left after Aotsubaki was expelled from the dojo.\nNow he roams the country and earns money for his journeys\nat the Hozoin.\nIt's said he was second only to Seijuro in skill.",
+      "pl": "Niegdysiejszy szanowany miecznik Dojo Yoshioka, który odszedł\npóźniej, gdy Aotsubaki został wydalony z dojo.\nTeraz wędruje po kraju i zarabia na swoje podróże\nw Hozoin.\nMówi się, że był drugim w umiejętnościach po Seijuro."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 21,
+      "flg": 0,
+      "en": "An unorthodox jujutsu practitioner who wears a noh mask.\nRumor has it he's a master of traditional swordsmanship in\ndisguise.\nThey also say his real face looks just like his noh mask,\nbut no one really knows for sure...",
+      "pl": "Nieortodoksyjny praktyk jujutsu, który nosi maskę noh.\nKrążą plotki, że jest mistrzem tradycyjnego fechtunku\nprzebranym za kogoś innego.\nTwierdzą również, że jego prawdziwa twarz wygląda jak\njego maska noh, ale nikt tak naprawdę nie wie..."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 22,
+      "flg": 0,
+      "en": "A bugeisha who mastered the use of farm implements\nas weapons.\nAlthough dressed as a ninja, he has no connection to ninjutsu\nand comes from a farm in Omi. Word is, when he was young,\ncorrupt officials bled his family dry with land taxes, so he\nhoned his weapon skills to take revenge.",
+      "pl": "Bugeisha, który opanował używanie narzędzi rolniczych\njak broni.\nChociaż ubrany jak ninja, nie ma nic wspólnego z\nninjutsu i pochodzi z farmy w Omi. Mówi się, że w\nmłodości skorumpowani urzędnicy wycisnęli jego rodzinę\npoprzez podatki gruntowe, więc szlifował swoje umiejętności\nbojowe, aby się zemścić."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 23,
+      "flg": 0,
+      "en": "A bugeisha who sincerely loves swords.\nHe originally served as a civil official under a regional warlord,\nbut in his middle age he discovered the beauty of the sword.\nEver since, he's left his hometown behind to travel the country\nand train as a warrior, eventually ending up at Hozoin.",
+      "pl": "Bugeisha, który szczerze kocha miecze.\nPierwotnie służył jako urzędnik cywilny pod panowaniem\nregionalnego daimyo, ale w średnim wieku odkrył piękno\nmiecza.\nOd tego czasu opuścił rodzinne miasto, aby podróżować po\nkraju i szkolić się jako wojownik, ostatecznie trafiając do\nHozoin."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 24,
+      "flg": 0,
+      "en": "First leader of the Hozoin.\nA retired monk well-known as the founder of\nHozoin-ryu sojutsu.",
+      "pl": "Pierwszy przywódca Hozoin.\nEmerytowany mnich, powszechnie znany jako założyciel\nryu sojutsu Hozoin."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 25,
+      "flg": 0,
+      "en": "A local ruffian who once wreaked havoc around the Hozoin\narea, at least until In'ei put a stop to him.\nHe has since reformed and devoted himself to the Hozoin,\nbut every now and again he has violent urges which he\nsatiates through the tournaments.",
+      "pl": "Lokalny łobuz, który niegdyś siał spustoszenie w okolicy\nHozoin, dopóki In'ei nie położył mu kresu.\nOd tego czasu się zreformował i poświęcił się Hozoin,\nalecz co jakiś czas dopada go gwałtowny impuls, który\nzaspokaja podczas turniejów."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 26,
+      "flg": 0,
+      "en": "A bugeisha clad in crimson armor.\nIt's said that a man with the same appearance destroyed\nhis hometown, but the local townspeople wouldn't believe him.\nDisguised as his enemy, he now gathers information in order\nto seek revenge.",
+      "pl": "Bugeisha ubrany w karmazynową zbroję.\nMówi się, że człowiek o tym samym wyglądzie zniszczył\njego rodzinne miasto, ale mieszkańcy mu nie uwierzyli.\nPrzebrany za swojego wroga, zbiera teraz informacje,\naby szukać zemsty."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 27,
+      "flg": 0,
+      "en": "A young bugeisha who has mastered the art of iaijutsu,\nor quick-drawing.\nHe's known far and wide for winning countless duels.\nIt seems he ran out of worthy opponents on his home turf,\nso he's traveled all the way to the Hozoin to challenge others.",
+      "pl": "Młody bugeisha, który opanował sztukę iaijutsu,\nczyli błyskawicznego dobywania miecza.\nSłynie w całej okolicy z wygrania niezliczonych\npojedynków.\nWygląda na to, że w rodzinnych stronach zabrakło mu\ngodnych przeciwników, więc przybył aż do Hozoin, by\nrzucić wyzwanie innym."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 28,
+      "flg": 0,
+      "en": "A man who yearned for the way of the sword, and traveled\nfrom overseas to train.\nAfter being rejected by many dojo for being a foreigner,\nhe was finally taken in by the Yagyu.\nHe's fiercely loyal to the Yagyu as a result.",
+      "pl": "Człowiek, który pałał żądzą sztuki miecza i przybył z zagranicy, by się szkolić.\nOdrzucany przez wiele szkół ze względu na swoje pochodzenie, został w końcu przyjęty przez Yagyu.\nJest im bezgranicznie wierny."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 29,
+      "flg": 0,
+      "en": "Once a popular undefeated sumo wrestler, Adanohana came\nto Hozoin in order to verify his strength.\nIt's said his manager back home wants him to lose and come\nto his senses as soon as possible.",
+      "pl": "Niepokonany zapaśnik sumo, Adanohana, przybył do Hozoin, aby sprawdzić swoją siłę.\nMówi się, że jego menedżer w ojczyźnie chce, by przegrał i jak najszybciej otrzeźwiał."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 30,
+      "flg": 0,
+      "en": "He was once a sumo wrestler, but his wrestling career never\ntook off, and instead he became popular through winning\nstrength competitions.\nOne day, he won a mighty kanabo as a prize, and he\nreinvented himself as a bugeisha with superhuman\nstrength. That's what he's been ever since.",
+      "pl": "Niegdysiejszy zapaśnik sumo, którego kariera nie potoczyła się jak należy, zyskał popularność wygrywając zawody siłowe.\nRaz wygrał potężny kanabo jako nagrodę i przeobraził się w bugeishę o nadludzkiej sile. Taki jest do dziś."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 31,
+      "flg": 0,
+      "en": "A bugeisha dressed in deep crimson attire.\nA flamboyant \"kabukimono\" samurai of sorts, he missed his\nchance to take part in the decisive Battle of Sekigahara.\nHe still agonizes over this mistake.\nHe was one of the first to arrive when the Hozoin opened\nits doors.",
+      "pl": "Bugeisha ubrany w głęboko karmazynowe szaty.\nEkscentryczny samuraj w stylu „kabukimono”, który przegapił kluczową Bitwę pod Sekigaharą.\nNadal cierpi z powodu tego błędu.\nBył jednym z pierwszych, którzy pojawili się, gdy Hozoin otwierało swoje bramy."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 32,
+      "flg": 0,
+      "en": "Shihan of an obscure school of martial arts called\n\"Nehan Mujin,\" or \"Endless Nirvana.\"\nIn order to spread his style to the world, he fights in\ntournaments at the Hozoin.\nEven though he was defeated by a previously unknown\nfighter named Kiryu, his ambition is unstoppable.",
+      "pl": "Shihan nieznanej szkoły sztuk walki zwanej „Nehan Mujin”, czyli „Nirwana Bez Końca”.\nAby rozpowszechnić swój styl na świecie, walczy w turniejach w Hozoin.\nPomimo porażki z nieznanym wojownikiem Kiryu, jego ambicje są nieposkromione."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 33,
+      "flg": 0,
+      "en": "A man who has mastered the legendary \"Kyosui,\" or\n\"Water's Reflection\" style of swordsmanship.\nAlthough the school traditionally avoids public exposure,\nit's obvious from his appearance that he likes to show off.\nHe came to the Hozoin to spread his name far and wide.",
+      "pl": "Człowiek, który opanował legendarny styl szermierki „Kyosui”, czyli „Odbicie w Wodzie”.\nChoć szkoła tradycyjnie unika pokazywania się publicznie, wyraźnie widać, że lubi się chwalić.\nPrzybył do Hozoin, aby rozgłosić swoje imię."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 34,
+      "flg": 0,
+      "en": "Formerly a skilled swordsman.\nFollowing the Battle of Sekigahara, he learned many swordless\ntechniques, but was unable to complete his training without\npracticing against sword-wielding opponents.\nHe now fights in the tournaments to remedy this.",
+      "pl": "Niegdysiejszy utalentowany szermierz.\nPo Bitwie pod Sekigaharą nauczył się wielu technik bez miecza, ale nie mógł ukończyć treningu bez ćwiczeń z przeciwnikami brojącymi miecze.\nTeraz walczy w turniejach, aby to naprawić."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 35,
+      "flg": 0,
+      "en": "A former kakemawari from Gion, he retired after a long\ncareer that began in Gion's earliest days.\nAs his nickname suggests, he has a rowdy temperament\nand participates in the tournaments to vent his restlessness.",
+      "pl": "Dawny kakemawari z Gion, przeszedł na emeryturę po długiej karierze, która rozpoczęła się w najwcześniejszych dniach Gion.\nJak sugeruje jego przydomek, ma porywczy temperament i bierze udział w turniejach, aby uwolnić swoje niespokojne myśli."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 36,
+      "flg": 0,
+      "en": "A veteran of the Battle of Sekigahara who displayed great\nvalor and retired at a young age.\nHe began living a tranquil life in a hermitage he named Gaian,\nbut found it didn't suit him at all.\nHe came to the Hozoin to seek the thrill of battle once more.",
+      "pl": "Weteran Bitwy pod Sekigaharą, który wykazał się wielką walecznością i przeszedł na emeryturę w młodym wieku.\nZaczął prowadzić spokojne życie w pustelni o nazwie Gaian, ale szybko okazało się, że to nie dla niego.\nPrzybył do Hozoin, aby raz jeszcze poczuć dreszcz bitwy."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 37,
+      "flg": 0,
+      "en": "A young swordsman at the very start of his career.\nSeijuro saved his life when he was very young, and ever\nsince that day he's devoted his life to studying the blade\nwith the hopes of becoming a great swordsman.\nHis skills are a bit rough at the moment, but he's a\nswordsman with much promise.",
+      "pl": "Młody szermierz na początku swojej kariery.\nSeijuro uratował mu życie, gdy był bardzo młody, i od tego dnia poświęcił swoje życie studiowaniu sztuki miecza z nadzieją zostania wielkim wojownikiem.\nJego umiejętności są jeszcze niedoskonałe, ale jest szermierzem pełnym obietnic."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 38,
+      "flg": 0,
+      "en": "A former kakemawari from Gion.\nThough he was highly skilled, his bottomless appetite led\nhim to constantly eat on credit and never take on any work.\nEventually, he was kicked out of Gion.",
+      "pl": "Dawny kakemawari z Gion.\nChoć był bardzo utalentowany, jego niepohamowany apetyt prowadził do tego, że ciągle jadł na kredyt i nie podejmował się żadnej pracy.\nOstatecznie został wyrzucony z Gion."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 39,
+      "flg": 0,
+      "en": "A mysterious shinobi for hire who specializes in top-secret\nmissions.\nApparently his participation in the tournaments is part of\none such mission, but no one knows for sure.\nIt's rumored he's an imposter.",
+      "pl": "Tajemniczy shinobi na wynajem, specjalizujący się w poufnych misjach.\nMówi się, że jego udział w turniejach jest częścią jednej takiej misji, ale nikt nie wie na pewno.\nPojawiają się plotki, że jest oszustem."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 40,
+      "flg": 0,
+      "en": "A master spearfighter said to be the third best in the Hozoin.\nAlthough he isn't in line to inherit the leadership of the\nschool, his prowess is still widely recognized.",
+      "pl": "Mistrz włóczni, uważany za trzeciego najlepszego w Hozoin.\nChoć nie jest następcą przywództwa szkoły, jego umiejętności są powszechnie uznawane."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 41,
+      "flg": 0,
+      "en": "Although not particularly skilled with a sword, it's said he\nnevertheless claimed many victories through sheer luck\nwhen the odds were otherwise stacked against him.",
+      "pl": "Choć nie jest szczególnie biegły w szermierce, mówi się, że zdołał odnieść wiele zwycięstw dzięki czystemu szczęściu, gdy szanse były przeciwko niemu."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 42,
+      "flg": 0,
+      "en": "Since childhood, he's been called the reincarnation of the\nswift deity Skanda, and his quick-draw won him many a duel.\nHowever, he's not immune to the effects of old age, and\nnowadays his quick-draw skills have become less pronounced.",
+      "pl": "Od dzieciństwa nazywany reinkarnacją szybkiego boga Skandy, jego błyskawiczny ruch zapewnił mu wiele zwycięstw na duelach.\nJednak nie jest odporny na skutki starości, i jego umiejętność błyskawicznego wyciągania miecza osłabła."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 43,
+      "flg": 0,
+      "en": "Although it's still unclear whether he did it for medical\npurposes or for pleasure, this \"doctor\" was said to routinely\ndissect and dismember his patients.\nIt's rumored he's imprisoned in the Hozoin's jail, and is\nmade to compete as some form of penance for his actions.",
+      "pl": "Nie jest jasne, czy robił to dla celów medycznych, czy dla zabawy, ale ten „lekarz” miał zwyczaj rutynowo rozcinać i rozczłonkować swoich pacjentów.\nMówi się, że jest uwięziony w więzieniu Hozoin i bierze udział w zawodach jako rodzaj pokuty za swoje czyny."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 44,
+      "flg": 0,
+      "en": "A man who tempered his mind and body through his work\nas a hikyaku.\nHikyaku can be a rough bunch in some regions, so it seems\nthat's how he got so tough.",
+      "pl": "Człowiek, który hartował umysł i ciało, pracując jako hikyaku.\nHikyaku bywają twardym zawodem w niektórych regionach, więc\nwygląda na to, że stąd czerpie swoją siłę."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 45,
+      "flg": 0,
+      "en": "A man whose martial arts skills are sharper than the edge\nof a sword.\nAlthough he might look like a feeble old man, he is very\nskilled at fighting swordsmen using his mysterious abilities.",
+      "pl": "Człowiek, którego umiejętności walki są ostrzejsze niż\nkrawędź miecza.\nChoć wygląda jak słaby starzec, jest niezwykle biegły\nw walce z szermierzami, posługując się tajemniczymi zdolnościami."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 46,
+      "flg": 0,
+      "en": "A kakemawari from Gion.\nAlthough the kanabo is his specialty, the job of a kakemawari\nleaves him with few opportunities to practice with it.\nHe comes to the Hozoin in order to keep his skills sharp.",
+      "pl": "Kakemawari z Gion.\nChoć specjalizuje się w kanabo, praca kakemawari\nnie daje mu zbyt wielu okazji do ćwiczeń.\nPrzybywa do Hozoin, aby utrzymać swoje umiejętności w formie."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 47,
+      "flg": 0,
+      "en": "A remarkable man seeking perfection in both the art of the\ntea ceremony and the art of the sword.\nHe believes there is a common thread between the two,\nand has adopted the motto \"Sword and Tea as One.\"",
+      "pl": "Wyjątkowy człowiek, dążący do perfekcji zarówno w sztuce\nceremonii parzenia herbaty, jak i w sztuce miecza.\nWierzy, że łączy je wspólny wątek i przyjął motto:\n\"Miecz i Herbata jako Jedno.\""
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 48,
+      "flg": 0,
+      "en": "A despicable serial bandit who commits robberies in and\naround Gion and Rakugai.\nHe's downright ruthless, and not above turning his blade\non women and children in order to make a living.",
+      "pl": "Podły seryjny bandyta, który napada w Gion\ni Rakugai.\nJest bezwzględny i nie waha się wymierzyć ostrza\nkobiety i dzieciom, aby zarobić na życie."
+    },
+    {
+      "col": 12,
+      "col_name": "説明",
+      "idx": 49,
+      "flg": 0,
+      "en": "An unusual swordsman who doubles as both a palanquin\nbearer and a bugeisha.\nHe boasts that he excels at judo-style shoulder throws due to\nhis line of work, but no one has ever actually seen him use one.",
+      "pl": "Nietypowy szermierz, który łączy zawód nosidła palankinu\nz bugeishą.\nChwali się, że dzięki swojej pracy doskonale opanował\nrzuty przez ramię w stylu judo, ale nikt nigdy nie widział,\naby to wykorzystał."
+    }
+  ]
+}

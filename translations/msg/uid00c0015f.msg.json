@@ -1,0 +1,46 @@
+{
+  "file": "uid00c0015f.msg",
+  "speakers_hint": [
+    "Samurai",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "My sword's pretty banged up.\nI should go get it resharpened......",
+      "pl": "Mój miecz jest mocno poturbowany.\nPowinienem go zanieść do ponownego naostrzenia......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You should take good care of your sword too.\nIt looks like it's seen a lot of use.",
+      "pl": "I ty powinieneś dobrze dbać o swoją katanę.\nWygląda na to, że sporo już przeszła."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yeah, it feels like I've done nothing but fight lately...",
+      "pl": "Tak, mam wrażenie, że ostatnio tylko walczę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "There's a blacksmith here in Rakugai.\nWhy don't you get your sword tempered there?\nIt'll be sharper and easier to wield.",
+      "pl": "W Rakugai jest kuźnia.\nMoże oddasz tam miecz do hartowania?\nBędzie ostrzejszy i łatwiej będzie się nim posługiwać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I might just do that......",
+      "pl": "Może tak zrobię......"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "file": "uid007c013c.msg",
+  "speakers_hint": [
+    "Fat Gatekeeper",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, Master Kiryu. What's the matter?\nDo you want to go outside?",
+      "pl": "Och, panie Kiryu. Co się stało?\nCzy chce pan wyjść na zewnątrz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, I suppose, but...",
+      "pl": "Tak, chyba tak, ale..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Rakugai's a bit rough compared to Gion, you know.\nI think it'd be best to carry a sword out there...",
+      "pl": "Rakugai jest nieco bardziej niebezpieczny niż Gion, wie\npan.\nMyślę, że lepiej byłoby zabrać ze sobą miecz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "But you're just a kakemawari, so you don't have a sword, right?",
+      "pl": "Ale pan jest tylko kakemawari, więc miecza nie ma, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "R-Right.",
+      "pl": "T-Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(...These guys don't know I used to be a swordsman...)",
+      "pl": "(...Nie wiedzą, że kiedyś władałem mieczem...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(I can't leave Gion without a sword...\n I'll head back to the shop and change first.)",
+      "pl": "(Nie mogę opuścić Gion bez miecza...\nNajpierw wrócę do sklepu i się przebrać.)"
+    }
+  ]
+}

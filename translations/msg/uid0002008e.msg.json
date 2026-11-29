@@ -1,0 +1,25 @@
+{
+  "file": "uid0002008e.msg",
+  "speakers_hint": [
+    "Round-Faced Wakashu",
+    "Joking Customer"
+  ],
+  "line_count": 2,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Master! You've gotta show your face in here once in a while.\nThe yujo are crying 'cause Master Tatsuya ain't around.",
+      "pl": "Panie! Dawno się pan nie pokazywał w tym miejscu.\nKobiety z dzielnicy czerwonych latarni płaczą, tęskniąc za\npanem Tatsuya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hahaha!\nI guess we just aren't enough for 'em!",
+      "pl": "Hahaha!\nWidać, nie starczamy im towarzystwa!"
+    }
+  ]
+}

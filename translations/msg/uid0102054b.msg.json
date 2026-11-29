@@ -1,0 +1,672 @@
+{
+  "file": "uid0102054b.msg",
+  "speakers_hint": [
+    "Wandering Arms Dealer",
+    "Kiryu",
+    "Mysterious Old Man",
+    "010205a5",
+    "dummy"
+  ],
+  "line_count": 94,
+  "word_count": 846,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, you there!\nI've got a sword that'd be perfect for a tough-lookin' fella like you!",
+      "pl": "Hej, ty tam!\nMam miecz, który idealnie pasowałby do takiego twardziela."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "How 'bout it? Wanna take a look?",
+      "pl": "Co powiesz? Chcesz na niego zerknąć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Let's see it.",
+      "pl": "Pokaż."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "All right! You've got good taste.\nYou don't come across a treasure like this every day.\nHere!",
+      "pl": "Świetnie! Masz dobry gust.\nNieczęsto można trafić na taki skarb.\nProszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Aw, c'mon, don't be like that!\nYou won't find a sword like this again anytime soon!\nLook, here!",
+      "pl": "No co ty! Nie bądź taki!\nNie znajdziesz takiego miecza tak szybko!\nPopatrz, proszę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "This sword is no ordinary piece of junk, y'know...\nIt's a genuine, certified enchanted sword with an incredible edge!",
+      "pl": "To nie byle jaki złom, wiesz...\nTo autentyczny, certyfikowany miecz zaczarowany\no niesamowitej ostrości!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Enchanted?",
+      "pl": "Zaczarowany?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "That's right! It's an enchanted sword!",
+      "pl": "Dokładnie! To miecz zaczarowany!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "It sealed away the power of the Wind God himself centuries ago!\nJust look at that pale blue shine!\nPretty mystical, right!?",
+      "pl": "Zapieczętował w sobie moc samego boga wiatru wieki temu!\nSpójrz na ten bladolasy odcień!\nPrawdziwie mistyczny, prawda?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "And it ain't just for show either, it cuts like a dream!\nSo? How 'bout it?\nSomethin' like this doesn't come around often.",
+      "pl": "I nie tylko dla ozdoby, kroi jak po maśle!\nNo więc? Co na to?\nTakie okazje nie zdarzają się często."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "For you, I'll make a steal of a deal.\nJust <Color:255,255,200,255>1,000文<Color:Default>!",
+      "pl": "Dla ciebie zrobię wyjątkową cenę.\nTylko <Color:255,255,200,255>1,000 mon<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "All right, I'll take it.",
+      "pl": "Dobrze, wezmę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "For real!? T-Thank ya kindly!",
+      "pl": "Naprawdę!? O-O dziękuję bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "I don't need it.",
+      "pl": "Nie potrzebuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Oh come on!\nA sword like this is one of a kind, I promise ya!",
+      "pl": "No proszę cię!\nMiecz taki jest jedyny w swoim rodzaju, obiecuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "A fine warrior like you deserves a sword like this!",
+      "pl": "Wojownik takiej klasy zasługuje na taki miecz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "But do enchanted swords really exist...?",
+      "pl": "Ale czy naprawdę istnieją miecze zaczarowane...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "What're ya talkin' about?\nJust look at that shine.\nHave you ever seen a sword like this before?",
+      "pl": "O czym ty bredzisz?\nSpójrz na ten blask.\nCzy kiedykolwiek widziałeś coś takiego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "...No, can't say I have.",
+      "pl": "...Nie, chyba nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "See?\nAn opportunity like this doesn't come around often!",
+      "pl": "Widzisz?\nTakie okazje się nie zdarzają!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "And besides, a respectable warrior like you shouldn't cheap\nout on a good sword.",
+      "pl": "Poza tym, szanowny wojowniku, jak ty, nie powinieneś\noszczędzać na dobrym mieczu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "You've got a point...",
+      "pl": "Masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Hey, you got a second?",
+      "pl": "Ej, masz chwilę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "What is it, old man?\nYa need somethin'?",
+      "pl": "Czego chcesz, starcze?\nPotrzebujesz czegoś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Can ya let me have a look at that sword too?",
+      "pl": "Mógłbym też rzucić okiem na ten miecz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Ohh, so you want this sword too, gramps?\nAah, figures. Everyone wants somethin' like this.",
+      "pl": "Oho, więc i ciebie interesuje ten miecz, dziadku?\nNo tak, jak się spodziewałem. Każdy czegoś chce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Yeah, somethin' like that.",
+      "pl": "Coś w tym stylu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "All right, all right.\n'Scuse us a moment.\nYou mind lettin' this old man take a peek?",
+      "pl": "Dobrze, dobrze.\nPrzepraszam, że przeszkadzam.\nMógłbyś pozwolić temu staruszkowi się przyjrzeć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "Here ya go!",
+      "pl": "Proszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "...Heh, just as I thought.\nHey, what part of this is \"enchanted,\" huh?\nThis thing's clearly a fake.",
+      "pl": "...Heh, dokładnie tak, jak myślałem.\nEj, gdzie tu niby jest to „czarowanie”, co?\nTo zwykła podróbka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "W-w-w-what're you sayin'!?\nYou old geezer!\nLook at this blue shine!",
+      "pl": "C-c-co ty mówisz!?\nTy stary dziadu!\nPopatrz na ten niebieski blask!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "Ain't it just some cheap trick?\nAnybody could pull off a gimmick like this.",
+      "pl": "To tylko tani chwyt?\nKażdy potrafi zrobić taki numer."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "N-n-no it's not!",
+      "pl": "N-n-nieprawda!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Hey, don't let this old fart fool ya.",
+      "pl": "Hej, nie daj się nabrać temu staruchowi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "This is just a piece of junk.\nIt's worth about as much as a stick you'd find on the road.",
+      "pl": "To zwykły złom.\nWartość ma jak patyk z drogi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "What did you say?\nHey, what's going on?",
+      "pl": "Co powiedziałeś?\nHej, co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Ah, well...\nUm...\nY'see...",
+      "pl": "Ach, no cóż...\nEee...\nWidzisz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "You know what'll happen depending on your answer, right?",
+      "pl": "Wiesz, co cię czeka w zależności od twojej odpowiedzi,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "N-No... It's just...\nDammit! You'll pay for this, old man!!",
+      "pl": "N-Nie... To tylko...\nDo diabła! Zapłacisz mi za to, starcze!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 53,
+      "en": "Thank you, old man.\nI was almost tricked into buying that junk.",
+      "pl": "Dziękuję, starcze.\nOmal nie dałem się naciągnąć na ten złom."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 54,
+      "en": "Don't mention it.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 55,
+      "en": "...That was really stupid of me.\nAs if real enchanted swords actually exist.",
+      "pl": "...To było naprawdę głupie z mojej strony.\nJakby naprawdę istniały zaczarowane miecze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 56,
+      "en": "Ya don't think so?",
+      "pl": "Naprawdę tak myślisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 57,
+      "en": "Hm? Oh, yeah. Of course.",
+      "pl": "Hm? O, tak. Jasne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 58,
+      "en": "Heh...\nHere, try pullin' this one out.",
+      "pl": "Heh...\nNo, spróbuj wyciągnąć ten."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 59,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 60,
+      "en": "It's fine. Just do it.",
+      "pl": "Wszystko w porządku. Po prostu to zrób."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 61,
+      "en": "...W-What is this!?\nM-My body won't listen...!",
+      "pl": "...C-Co to jest!?\nM-Nie mogę poruszyć ciałem...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 62,
+      "en": "Heh heh heh...\nThat's an actual enchanted sword.\nIt robs you of your freedom.",
+      "pl": "Heh heh heh...\nTo prawdziwy zaczarowany miecz.\nPozbawia cię wolności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 63,
+      "en": "T-This is a real enchanted sword...?",
+      "pl": "T-To naprawdę zaczarowany miecz...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 64,
+      "en": "Well? Startin' to believe me now?",
+      "pl": "No? Zaczynasz mi wierzyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 65,
+      "en": "...Y-Yeah.",
+      "pl": "...T-Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 66,
+      "en": "Heh.\nThis here... is the very first enchanted sword I ever made.",
+      "pl": "Heh.\nTo tutaj... jest moim pierwszym w życiu zaczarowanym\nmieczem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 67,
+      "en": "...What? You made it?",
+      "pl": "...Co? Ty go zrobiłeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 68,
+      "en": "That's right, I used to be a blacksmith in Obama.\nI specialized in enchanted swords.",
+      "pl": "Tak, kiedyś byłem kowalem w Obama.\nSpecjalizowałem się w zaczarowanych mieczach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 69,
+      "en": "But that was a long time ago...",
+      "pl": "Ale to było dawno temu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 70,
+      "en": "A long time ago...?\nYou don't make them anymore?\nEven though you can make something this incredible?",
+      "pl": "Dawno temu...?\nPrzestałeś je robić?\nPomimo że potrafisz stworzyć coś tak niesamowitego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 71,
+      "en": "That's because enchanted swords bring nothin' but misfortune.",
+      "pl": "Dlatego, że zaczarowane miecze przynoszą tylko\nnieszczęście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 72,
+      "en": "Misfortune? What do you mean?",
+      "pl": "Nieszczęście? Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 73,
+      "en": "I started makin' 'em to protect the weak.",
+      "pl": "Zacząłem je robić, żeby chronić słabych."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 74,
+      "en": "With an enchanted sword, even someone without skill can\nbe powerful.",
+      "pl": "Z zaczarowanym mieczem nawet ktoś bez umiejętności może\nbyć potężny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 75,
+      "en": "I wanted folks to use that power to defend themselves.\nThat's what I believed.",
+      "pl": "Chciałem, żeby ludzie używali tej mocy do obrony. W to\nwierzyłem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 76,
+      "en": "But reality was different.\nPeople started abusin' 'em... and many innocent lives were lost.",
+      "pl": "Ale rzeczywistość okazała się inna. Ludzie zaczęli\nwykorzystywać te miecze... i wiele niewinnych ludzi zginęło."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 77,
+      "en": "I brought terrible weapons into this world.",
+      "pl": "Wprowadziłem na świat straszne bronie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 78,
+      "en": "...I see.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 79,
+      "en": "That's why I quit making enchanted swords.\nI decided to track down every single one of them and\ndestroy them.",
+      "pl": "Dlatego przestałem je wytwarzać. Postanowiłem wytropić\nkażdy\nz nich i zniszczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 80,
+      "en": "Gotta clean up your own mess, y'know.",
+      "pl": "Trzeba posprzątać własny bałagan, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 81,
+      "en": "How many enchanted swords did you create?",
+      "pl": "Ile zaczarowanych mieczy stworzyłeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 82,
+      "en": "A hundred.\nAnd so far, I've found ninety-five.",
+      "pl": "Sto.\nI jak dotąd znalazłem dziewięćdziesiąt pięć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 83,
+      "en": "I came to Kyoto because I heard the last five are here.",
+      "pl": "Przybyłem do Kioto, bo słyszałem, że pozostałe pięć jest\ntu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 84,
+      "en": "Makes sense.",
+      "pl": "Ma to sens."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 85,
+      "en": "But those last five... they're hard to find.\nI don't know this area well...",
+      "pl": "Ale te ostatnie pięć... trudno je odnaleźć.\nNie znam tego terenu zbyt dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 86,
+      "en": "And I'm gettin' old. My body doesn't work like it used to.",
+      "pl": "I starzeję się. Moje ciało już nie jest takie, jak kiedyś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 87,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 88,
+      "en": "But no matter what, I'll finish this.\nI won't rest until every last one is found.",
+      "pl": "Ale niezależnie od wszystkiego, dokończę to.\nNie spocznę, dopóki nie znajdę każdego z nich."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 89,
+      "en": "...Want me to help?",
+      "pl": "...Chcesz, żebym ci pomógł?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 90,
+      "en": "What!? R-Really?",
+      "pl": "Co!? P-Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 91,
+      "en": "Yeah. I owe you one anyway.\nI know my way around here pretty well.\nI should be able to help.",
+      "pl": "Tak. Wciąż jestem ci coś dłużny.\nDobrze znam ten teren.\nPowinienem być w stanie pomóc."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 92,
+      "en": "...T-Thank you.\nI'm forever in your debt.",
+      "pl": "...D-Dziękuję.\nBędę ci dozgonnie wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 93,
+      "en": "So what should I do if I find one?",
+      "pl": "Więc co mam zrobić, jeśli znajdę taki miecz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 94,
+      "en": "Right...\nIf ya find a sword that looks suspicious, bring it to me.",
+      "pl": "W porządku...\nJeśli znajdziesz jakiś podejrzany miecz, przynieś go do\nmnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 95,
+      "en": "I'll be stayin' at the <Color:255,200,200,255>Blacksmith in Rakugai<Color:Default>.\nYou can bring it there.",
+      "pl": "Będę w <Color:255,200,200,255>kuźni w Rakugai<Color:Default>.\nMożesz go tam zanieść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 96,
+      "en": "The <Color:255,200,200,255>Blacksmith in Rakugai<Color:Default>?\nGot it.",
+      "pl": "Do <Color:255,200,200,255>kuźni w Rakugai<Color:Default>?\nRozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 97,
+      "en": "I'm countin' on ya.\nOh, that's right!\nIf you help me find those last five enchanted swords...",
+      "pl": "Polegam na tobie. Ach, tak! Jeśli pomożesz mi znaleźć te\nostatnie pięć zaczarowanych mieczy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 98,
+      "en": "I'll forge ya the strongest sword you've ever seen.",
+      "pl": "Wykuję ci najpotężniejszy miecz, jaki kiedykolwiek\nwidziałeś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 99,
+      "en": "Heh...\nI'm looking forward to it.",
+      "pl": "Heh...\nNie mogę się doczekać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 100,
+      "en": "All right then, I leave it to you.",
+      "pl": "Dobrze, liczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 102,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll take it.",
+      "pl": "Dobrze, wezmę to."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I don't need it.",
+      "pl": "Nie potrzebuję tego."
+    }
+  ]
+}

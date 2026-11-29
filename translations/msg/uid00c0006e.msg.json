@@ -1,0 +1,293 @@
+{
+  "file": "uid00c0006e.msg",
+  "speakers_hint": [
+    "Middle-Aged Man",
+    "dummy",
+    "Kiryu",
+    "Middle-Aged Woman"
+  ],
+  "line_count": 40,
+  "word_count": 377,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh! You're back!\nSounds like you got rid of that komuso!",
+      "pl": "Och! Wróciłeś!\nWygląda na to, że pozbyłeś się tego komuso!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "We haven't heard that horrific flute of his for a while now!",
+      "pl": "Dawno nie słyszeliśmy tej okropnej fletni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Here, take this as our way of sayin' thanks!",
+      "pl": "Proszę, przyjmij to jako wyraz naszej wdzięczności!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Wizard Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Mędrca<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Thanks a bunch, we really appreciate ya!",
+      "pl": "Bardzo dziękujemy, jesteśmy ci naprawdę wdzięczni!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You'll find that komuso and his flute on the cliffside just ahead.\nThank you very much!",
+      "pl": "Znajdziesz tego komuso i jego flet na zboczu klifu tuż\nprzed sobą.\nSerdecznie dziękujemy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "A-Are ya thinkin' of helping us get rid of the komuso?",
+      "pl": "Czy... Czy myślisz o tym, żeby nam pomóc pozbyć się tego\nkomuso?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zrobię to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Really!?",
+      "pl": "Naprawdę?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Oooh, thank ya so much~!",
+      "pl": "Och, dziękuję bardzo~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "You'll find that komuso and his flute on the cliffside just ahead.\nThank you very much!",
+      "pl": "Znajdziesz tego komuso i jego flet na zboczu klifu tuż\nprzed sobą.\nSerdecznie dziękujemy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Sorry, but... I just don't have the time to deal with this.",
+      "pl": "Przykro mi, ale... po prostu nie mam czasu się tym zająć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "I see. W-Well, if you ever change your mind and feel like helpin',\nplease let us know!",
+      "pl": "Rozumiem. Cóż, jeśli kiedykolwiek zmienisz zdanie\ni poczujesz chęć pomocy,\nproszę daj nam znać!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hey, that young guy over there looks pretty strong, doesn't he?",
+      "pl": "Hej, tamten młody chłopak wygląda całkiem silnie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Ya got that right. Why don't we ask him?",
+      "pl": "Masz rację. Może powinniśmy go o coś poprosić?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Excuse us for a moment.",
+      "pl": "Przepraszam na chwilę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "...Hm? What is it?",
+      "pl": "...Hm? O co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Well, ya see, this place has fallen under a curse lately...",
+      "pl": "No wiesz, ostatnio to miejsce nawiedziła klątwa..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "A curse?",
+      "pl": "Klątwa?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "That's right. If ya go past here to the cliffside just ahead, you'll\nwitness a komuso making horrifying sounds with his flute.",
+      "pl": "Dokładnie. Jeśli przejdziesz stąd dalej, na zbocze klifu,\nzobaczysz komuso, który wydaje przeraźliwe dźwięki na flecie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Horrifying sounds?",
+      "pl": "Przeraźliwe dźwięki?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "They say the sound of this komuso's flute drives people...\nInsane.",
+      "pl": "Mówią, że dźwięk fletu tego komuso doprowadza ludzi do\nszaleństwa."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Look. See that man on the ground over there?\nHe's been like that ever since he heard the cursed flute.\nSomething's not right with him.",
+      "pl": "Popatrz. Widzisz tego mężczyznę na ziemi? Jest w takim\nstanie odkąd usłyszał przeklęty flet. Coś tu nie gra."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Now all of us are scared to go that way.\nBut if we can't get across the cliff, it'll cause all kinds of trouble.",
+      "pl": "Teraz wszyscy boimy się tam przechodzić. Ale jeśli nie uda nam\nsię przejść przez klif, narobimy sobie mnóstwo problemów."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "At this rate, we won't be able to get our hands on the basic\nsupplies we need to survive...",
+      "pl": "W tym tempie nie zdobędziemy podstawowych zapasów potrzebnych\ndo przeżycia..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "But from the looks of ya, you're real strong.",
+      "pl": "Ale z ciebie widać, że jesteś naprawdę silny."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "Would ya see what ya can do about getting rid of that komuso\nand his awful cursed flute?",
+      "pl": "Czy mógłbyś pozbyć się tego komuso i jego okropnego\nprzeklętego fletu?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zajmę się tym."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "Really!?",
+      "pl": "Naprawdę?!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "Oooh, thank ya so much~!",
+      "pl": "Och, bardzo ci dziękuję~!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "You'll find that komuso and his flute on the cliffside just ahead.\nThank you very much!",
+      "pl": "Znajdziesz tego komuso i jego flet na zboczu klifu, tuż\nprzed sobą.\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 22,
+      "en": "Sorry, but... I just don't have the time to deal with this.",
+      "pl": "Przykro mi, ale... po prostu nie mam na to czasu."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 23,
+      "en": "I see. W-Well, if you ever change your mind and feel like helpin',\nplease let us know!",
+      "pl": "Rozumiem. W-W każdym razie, jeśli zmienisz zdanie\ni poczujesz\nchęć do pomocy, daj nam znać!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zajmę się tym."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Them Down",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, zajmę się tym."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Them Down",
+      "pl": "Odrzuć"
+    }
+  ]
+}

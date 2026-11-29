@@ -1,0 +1,165 @@
+{
+  "file": "uid008300b3.msg",
+  "speakers_hint": [
+    "Baiken's Underling",
+    "Kiryu"
+  ],
+  "line_count": 22,
+  "word_count": 188,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ah, you again...\nSo, are you ready to head inside?",
+      "pl": "A, znowu ty...\nNo więc, gotowy jesteś wejść?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hey, what's going on?",
+      "pl": "Hej, co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Oh, it's you...",
+      "pl": "O, to ty..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Why aren't you inside your hideout?",
+      "pl": "Czemu nie siedzisz w swojej kryjówce?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well... some strange guys broke into our cave...\nIt's embarrassing to say, but they kicked us out.",
+      "pl": "No cóż... do naszej jamy wdarli się jacyś dziwni\nludzie...\nWstyd to mówić, ale wyrzucili nas stamtąd."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...Who were they?",
+      "pl": "...Kim oni byli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "They called themselves the Kuroshima Family. Not really much\nof a \"family,\" there were only about five of 'em. But everyone,\nespecially the oyabun, was really tough...",
+      "pl": "Nazywali się Klan Kuroshimy. Nie tak bardzo \"klan\", bo\nbyło ich zaledwie pięciu. Ale każdy,\nzwłaszcza ich oyabun, był naprawdę twardy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "If Baiken-aniki were here, he'd wipe the floor with them.\nBut we're no match for them by ourselves... We're so pathetic...",
+      "pl": "Gdyby Baiken-aniki był tutaj, zmiażdżyłby ich bez trudu.\nAle sami im nie podołamy... Jesteśmy żałośni..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "So...\nYour cave has been completely taken over by these guys?",
+      "pl": "Więc...\nCi ludzie całkowicie przejęli waszą jamę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Yup. That's right.",
+      "pl": "Tak. Masz rację."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...Got it. Show me the way.",
+      "pl": "...Rozumiem. Prowadź mnie tam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Huh? What do you mean?",
+      "pl": "Hm? Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Take me to where they're hiding out in that cave of yours.\nYou probably know of a secret passage that can help get us\nthere, right?",
+      "pl": "Zawieź mnie do miejsca, gdzie ci ludzie się ukrywają w twojej\njamie. Prawdopodobnie znasz jakieś tajne przejście, które\npomoże nam dostać się tam, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Yeah, sure...\nWell, are you ready to head inside?",
+      "pl": "Tak, jasne...\nNo więc, gotowy jesteś wejść?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I'm still getting ready.\nGive me a moment.",
+      "pl": "Jeszcze się zbieram.\nPotrzebuję chwili."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Sure, I understand.\nJust let me know when you're ready.",
+      "pl": "Oczywiście, rozumiem.\nDaj znać, kiedy będziesz gotów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "All right, let's go.",
+      "pl": "Dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Sure thing.\nRight this way...",
+      "pl": "Jasne.\nProszę za mną..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Enter The Cave",
+      "pl": "Wejście do Jamy"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hold Off",
+      "pl": "Wstrzymać"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Enter The Cave",
+      "pl": "Wejdź do Jaskini"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Hold Off",
+      "pl": "Wstrzymaj się"
+    }
+  ]
+}

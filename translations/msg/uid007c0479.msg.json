@@ -1,0 +1,1668 @@
+{
+  "file": "uid007c0479.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Man in Tengu Mask",
+    "StandnightSamurai",
+    "Hidden Body - Tengu Step",
+    "Dual Sword - Tengu Drop",
+    "Dual Sword - Onmyo Reversal",
+    "Dual Sword - Cartwheel Slash"
+  ],
+  "line_count": 236,
+  "word_count": 2735,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Phew...... Is it finally over......?",
+      "pl": "Uff... Czy to już koniec...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The many techniques I have taught you... Do not forget them.\nYour dual sword technique has not yet reached its peak. The title\nof \"Unrivaled Under the Heavens\" remains a distant dream......",
+      "pl": "Wszystkie techniki, których cię nauczyłem... Nie zapominaj\nich.\nTwoja technika walki dwoma mieczami jeszcze nie osiągnęła\nszczytu. Tytuł\n„Nierównanego pod Niebem” wciąż pozostaje odległym\nmarzeniem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Great Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wspaniałą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Who was that man in the tengu mask...?\nI never did figure it out, even in the very end.",
+      "pl": "Kim był ten człowiek w masce tengu...?\nNigdy nie udało mi się tego rozgryźć, nawet na samym\nkońcu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh ho!\nYou tracked down the <Color:255,255,0,255>Great Tengu Mask<Color:Default>, didn't you?",
+      "pl": "Oho!\nNamierzyłeś <Color:255,255,0,255>Wspaniałą Maskę Tengu<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hm~?\nWhat's the matter?",
+      "pl": "Hm~?\nCoś cię trapi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You said it yourself before, right?\nThat this mask would be the last one.\nIf that's the case, I want to know your true identity.",
+      "pl": "Sam to powiedziałeś, prawda?\nŻe ta maska będzie ostatnia.\nJeśli tak, chcę poznać twoją prawdziwą tożsamość."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Who are you exactly?\nAnd why are you teaching me these techniques, only to give the\nmasks right back to me after we fight?",
+      "pl": "Kim właściwie jesteś?\nI dlaczego uczysz mnie tych technik, by po walce oddawać\nmaski z powrotem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "My true identity, you ask~?\nHm, that's a tough one...",
+      "pl": "Moja prawdziwa tożsamość, pytasz~?\nHm, to trudne pytanie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "But you see, there's a reason I give the masks back to you,\nMusashi-chan. And that reason is...",
+      "pl": "Ale widzisz, jest powód, dla którego oddaję ci maski,\nMusashichanie. A ten powód jest taki, że..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I harvest the \"souls\" inside these mysterious masks~...\nI crave these souls more than the masks themselves.",
+      "pl": "Zbieram „dusze” ukryte w tych tajemniczych maskach~...\nPragnę tych dusz bardziej niż samych masek."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "...What are you talking about?",
+      "pl": "...O czym ty mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I'm saying I consume the essence and discard the shell.\nIt's all right if you don't understand.\nNow then, are you going to give me the mask?",
+      "pl": "Pochłaniam esencję i odrzucam skorupę.\nNie martw się, jeśli tego nie rozumiesz.\nA teraz, czy oddasz mi maskę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I'm saying I consume the essence and discard the shell.\nIt's all right if you don't understand.\nNow then, are you going to give me the mask?",
+      "pl": "Pochłaniam esencję i odrzucam skorupę.\nNie martw się, jeśli tego nie rozumiesz.\nA teraz, czy oddasz mi maskę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "...No, I'm not giving it to you.",
+      "pl": "...Nie, nie oddam ci jej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Whoa~!\nDon't play hard to get now! It's almost over!",
+      "pl": "Ojejku~!\nNie bądź taki uparty! To już prawie koniec!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You know what's in store when you hand over my mask!!\nWouldn't you like a reward worthy of the Great Tengu himself?\nUahahahahahahaha!",
+      "pl": "Wiesz, co cię czeka, gdy przekażesz mi moją maskę!!\nCzy nie chciałbyś nagrody godnej samego Wielkiego Tengu?\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "...Here you go.",
+      "pl": "...Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "You handed over the <Color:255,255,0,255>Mysterious Great Tengu Mask<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,0,255>Tajemniczą Wspaniałą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Thaaaaaank you kindly~\nWahahahahahaha!",
+      "pl": "Dziękuję ci bardzo~\nWahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Now then, it's time I gave you your final amaaaazing reward~\nIt's something truly incredible~",
+      "pl": "No dobrze, czas wręczyć ci ostateczną, niesamowitą\nnagrodę~\nTo coś naprawdę niesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "As thanks for the Great Tengu mask, it's time I gave you your\nfinal amaaaazing reward~ It's something truly incredible~",
+      "pl": "Jako podziękowanie za Wielką Maskę Tengu, czas wręczyć ci\nostateczną, niesamowitą nagrodę~ To coś naprawdę\nniesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Just so you know, if things go wrong, you might be so terrified\nyou could <Color:200,50,50,255>die<Color:Default>.\nAre you okay with that?",
+      "pl": "Pamiętaj, jeśli coś pójdzie nie tak, możesz się tak\nprzestraszyć, że <Color:200,50,50,255>umrzesz<Color:Default>. Czy to ci odpowiada?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "That doesn't sound good... I'll pass.",
+      "pl": "To nie brzmi dobrze... Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Whaaaaat~? You don't like being scared?\nYou'll never become unrivaled under the heavens like that~!!",
+      "pl": "Co ty~? Nie lubisz się bać?\nNigdy nie zostaniesz niepokonanym pod niebem w ten\nsposób~!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Oh well, whatever.\nDo come back if you change your mind~\nUahahahahahahaha!",
+      "pl": "No cóż, jak chcesz.\nWpadaj, jeśli zmienisz zdanie~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Just get on with it... this is the last one, right?",
+      "pl": "Po prostu zacznij... to już ostatnia, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Yes, this is the last time~!\nBut you could really <Color:200,50,50,255>die<Color:Default>, you knooow...?",
+      "pl": "Tak, to już ostatni raz~! \nAle naprawdę możesz <Color:200,50,50,255>umrzeć<Color:Default>, wiesz...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "When you put it that way... I'll pass.",
+      "pl": "Kiedy to mówisz... Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Ohhhhh? Did your feet turn cold at the very last mooooment?\nI mean, this is the Great Tengu we're talking about, so I guess\nit's understaaaaaaaandable~!",
+      "pl": "Ochhh? Zrobiło ci się zimno w stopy w ostatniej chwili?\nNo wiesz, mówimy o Wielkim Tengu, więc rozumiem,\nże to zrozumiałe~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Oh well, whatever.\nDo come back if you change your mind~\nUahahahahahahaha!",
+      "pl": "No cóż, jak chcesz.\nWpadaj, jeśli zmienisz zdanie~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Yeah, bring it on.",
+      "pl": "No dawaj, niech będzie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Oooohh, I detected a hint of nervousness there~\nDon't be scaaaared, there's nothing to be afraaaaid of~\nUahahahahahahaha!",
+      "pl": "Oooohh, wyczuwam odrobinę nerwowości~\nNie bój się, nie ma się czego bać~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Anyway, I'd hate to keep you waiting any longer~\nLet's get right to it~!",
+      "pl": "W każdym razie, nie chcę cię dłużej trzymać\nw niepewności~\nZacznijmy już~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Gunu fe ho~ ho~ aru e oriya no~\nDagu i go~ ge~ nufa fara u ai e~\nGekya no kyo mo hyaru mishara rororo~",
+      "pl": "Gunu fe ho~ ho~ aru e oriya no~\nDagu i go~ ge~ nufa fara u ai e~\nGekya no kyo mo hyaru mishara rororo~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Ague mu~ o mu~ o hororie nama mumu kuo~\nKoroji da ga i o no~ a kori deyu sara nu~ shie i i i i~\nNadeyu rebyo kyo na ju hyakya ryu ga wo po pu po~",
+      "pl": "Ague mu~ o mu~ o hororie nama mumu kuo~\nKoroji da ga i o no~ a kori deyu sara nu~ shie i i i i~\nNadeyu rebyo kyo na ju hyakya ryu ga wo po pu po~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Ya i a ku~ o nu ma karu~ a koru~ mu~ ei do o~\nKaru i an n gu~ a ka~ a iro i tsu shi an e e e e!\nI ni ko to~ no ko o~ a wa u pa no ma sa gun ei te o~!",
+      "pl": "Ya i a ku~ o nu ma karu~ a koru~ mu~ ei do o~\nKaru i an n gu~ a ka~ a iro i tsu shi an e e e e!\nI ni ko to~ no ko o~ a wa u pa no ma sa gun ei te o~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "...Oru wa a a a a a a a a a a a a a!",
+      "pl": "...Oru wa a a a a a a a a a a a a a!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "You learned <Color:220,255,255,255>Hidden Body - Tengu Step<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ukrytego Kroku – Tengu<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "While attacking with <Sign:2>, hold <Sign:37> in any direction\nand press <Sign:3> to cancel the attack and dodge.\nBe wary that this technique consumes fighting spirit, so it's\nwise not to overuse it.",
+      "pl": "Podczas ataku przy użyciu <Sign:2>, przytrzymaj <Sign:37> w dowolnym\nkierunku\ni naciśnij <Sign:3>, aby przerwać atak i wykonać unik.\nPamiętaj, że ta technika zużywa siłę ducha, więc rozsądnie\nkorzystaj z niej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Now then, that was my final technique.\nFor our last bout, I shall go all out.",
+      "pl": "A zatem, to była moja ostatnia technika.\nNa naszą ostatnią potyczkę, oddam się całkowicie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "...!? W-What happened to you!?\nYou talk differently now!!",
+      "pl": "...!? C-Co się z tobą stało!?\nMówisz teraz zupełnie inaczej!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "...?\nWhat in the world are you talking about?\nHave you taken leave of your senses?",
+      "pl": "...?\nO czym ty właściwie mówisz?\nCzy straciłeś rozum?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "I have not changed one iota from before.\nDo not speak such nonsense, good sir.",
+      "pl": "Nie zmieniłem się ani na jotę.\nNie mów takich głupstw, szanowny panie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Y-You... Who are you...?",
+      "pl": "T-Ty... Kim jesteś...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "...Hmph, do not concern yourself with such trivialities.\nNow then, employ full use of the secret techniques I have\nimparted to you and conquer me!!",
+      "pl": "...Hmph, nie zawracaj sobie głowy takimi błahostkami.\nTeraz użyj w pełni sekretnych technik, których ci\nimpartowałem i zwycięż mnie!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Should you perish, I give you my word that I shall handle the\nfuneral arrangements and pray for your soul.\nBring it on, Miyamoto Musashi!!!",
+      "pl": "Jeśli zginiesz, zapewniam cię, zajmę się\nprzygotowaniami do pogrzebu i pomodlę się za twoją duszę.\nNo dalej, Miyamoto Musashi!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "...Phew.",
+      "pl": "...Uff."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hahahahahahaha~!\nThat was an excellent match~!\nI had a blast, so this is yours to keep!!",
+      "pl": "Hahahahahahaha~! \nTo była znakomita walka~! \nŚwietnie się bawiłem, więc to jest twoje!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "At last, we're down to just one mask remaining!!\nDo your best to track down another mask, okay~!?\nUahahahahahahaha~!",
+      "pl": "Wreszcie, została nam tylko jedna maska!!\nPostaraj się odnaleźć kolejną, dobrze~!?\nUahahahahahahaha~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Oh ho! Carrying a <Color:255,255,0,255>Mysterious Tengu Mask<Color:Default> this time, are you!?\nHm, you managed to track it down surprisingly quickly.",
+      "pl": "Oho! Nosisz tym razem <Color:255,255,0,255>Tajemniczą Maskę Tengu<Color:Default>, co!?\nHm, udało ci się ją odnaleźć zaskakująco szybko."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Well, aren't you gonna ask me in that deep voice of yours,\n\"How did you know I was carrying a tengu mask?\"",
+      "pl": "No, nie zamierzasz mnie zapytać tym swoim głębokim głosem,\n\"Jak wiedziałeś, że noszę maskę tengu?\""
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "I still don't know how you do it.\nBut it doesn't surprise me anymore.",
+      "pl": "Nadal nie wiem, jak to robisz.\nAle już mnie to nie dziwi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Pfft. Boooooring~ So, what's it gonna be?\nGive me that mask and I'll give you a \"little reward.\"\nJust like last time...",
+      "pl": "Pfft. Nudzi mnie to~ Więc, co wybierasz?\nOddaj mi tę maskę, a ja dam ci \"niewielką nagrodę\".\nTak jak poprzednio..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Give me the mask, and I'll give you a \"little reward.\"",
+      "pl": "Oddaj mi maskę, a ja dam ci \"niewielką nagrodę\"."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "No, I'm not giving it to you.",
+      "pl": "Nie, nie dam ci tego."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Wait a minute, what's this?\nYou came all the way out here, and now you tell me you don't\nwant my reward? Don't play hard to get!",
+      "pl": "Chwileczkę, co to? \nPrzeszedłeś aż tutaj, a teraz mówisz, że nie chcesz mojej\nnagrody? Nie bądź taki oporny!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Oh well, whatever.\nDo come back if you change your mind~\nUahahahahahahaha!",
+      "pl": "No cóż, jak chcesz... \nWracaj, jeśli zmienisz zdanie~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...Here you go.",
+      "pl": "...Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "You handed over the <Color:255,255,0,255>Mysterious Tengu Mask<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,0,255>Tajemniczą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "Thaaaaaank you kindly~\nWahahahahahaha!",
+      "pl": "Dzięęęęękuję uprzejmie~\nŁahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Very good~\nHow about I treat you to another reward?\nPrepare for something incredible~",
+      "pl": "Bardzo dobrze~\nMoże poczęstuję cię kolejną nagrodą?\nPrzygotuj się na coś niesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Thanks for the mask~\nNow then, how about I treat you to another reward?\nPrepare for something incredible~",
+      "pl": "Dziękuję za maskę~\nNo to, może poczęstuję cię kolejną nagrodą?\nPrzygotuj się na coś niesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "But, I'd better say this first...",
+      "pl": "Ale muszę to powiedzieć najpierw..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "If things go wrong, you might end up feeling so happy you\ncould <Color:200,50,50,255>die<Color:Default>.\nAre you okay with that?",
+      "pl": "Jeśli coś pójdzie nie tak, możesz być tak szczęśliwy,\nże aż <Color:200,50,50,255>umrzesz<Color:Default>.\nCzy to ci odpowiada?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "On second thought, I'll pass.",
+      "pl": "Nie, jednak zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "Yeah, yeah, of course. Scaredy-cat Musashi-chan's chickened\nout again!! Oh well, whatever.\nDo come back if you change your mind~ Uahahahahaha!",
+      "pl": "Tak, tak, oczywiście. Tchórzliwy Musashi-chan znowu\nsię wystraszył!! No cóż, jak chcesz... \nWracaj, jeśli zmienisz zdanie~ Uahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "Every single time, you're so annoying!!\nJust give it to me!",
+      "pl": "Za każdym razem jesteś taki irytujący!!\nPo prostu mi to daj!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "Are you reeeealy sure~?\nIt might be so horrible that you could <Color:200,50,50,255>die<Color:Default>, you know?",
+      "pl": "Jesteś tego naprawdę pewien~?\nMoże być tak strasznie, że możesz <Color:200,50,50,255>umrzeć<Color:Default>, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "When you put it that way... I'll pass.",
+      "pl": "Skoro to mówisz... zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "Oh~? Are you scared, perhaps~? This \"reward\" mightn't hurt\nas much as the last, you know...? Oh well, whatever.\nDo come back if you change your mind~ Uahahahahaha!",
+      "pl": "O~? Przestraszyłeś się, może~? Ta \"nagroda\" może nie bóleć aż\ntak bardzo jak poprzednia, wiesz...? No cóż, jak chcesz...\nWracaj, jeśli zmienisz zdanie~ Uahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "Shut up! Just get on with it!",
+      "pl": "Zamknij się! Po prostu to zrób!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "Geez... Such a short temper~!\nYou'll get yourself killed acting like that.\nWell then, without further ado.........",
+      "pl": "No proszę... Jaki krótki temperament~! \nMożesz przez to zginąć, zachowując się tak.\nNo dobrze, bez zbędnych ceregieli........."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 31,
+      "en": "Mmuuuuuuggggghhhhh...!!\n...\n......",
+      "pl": "Mmuuuuuuggggghhhhh...!!\n...\n......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": ".........\n............\n...............",
+      "pl": ".........\n............\n..............."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "..................\n.....................\n........................",
+      "pl": "..................\n.....................\n........................"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "...Dowaaaaaarrrrrrrgggggg!!",
+      "pl": "...Dowaaaaaarrrrrrrgggggg!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 37,
+      "en": "You learned <Color:220,255,255,255>Dual Sword - Tengu Drop<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Podwójny Miecz – Spadek Tengu<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 38,
+      "en": "Hold <Sign:4> to assume a fighting stance.\nPress <Sign:1> at the exact moment an enemy attacks to\nperform a powerful counterattack.",
+      "pl": "Przytrzymaj <Sign:4>, aby przyjąć bojową postawę.\nNaciśnij <Sign:1> w momencie ataku przeciwnika, aby\nwykonać potężny kontratak."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 39,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 40,
+      "en": "My, you're completely used to it now, aren't you~?\nI have to say, it's kinda boring now that you don't act surprised~\nUahahahahahahaha~!",
+      "pl": "Och, już całkiem się przyzwyczaiłeś, co~? Muszę przyznać,\ntrochę się nudzę, skoro nie okazujesz zdziwienia~\nUahahahahahahaha~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 41,
+      "en": "I can't wait to test this new technique out.\nLet's do this.",
+      "pl": "Nie mogę się doczekać, aż wypróbuję tę nową technikę.\nZaczynajmy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 42,
+      "en": "Geez! Everything's gotta be on your terms, doesn't it!?\nWhatever, I'm itching for a fight too~!",
+      "pl": "No proszę! Wszystko musi być po twojemu, prawda!?\nCokolwiek, ja też mam ochotę na walkę~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 43,
+      "en": "I'm not going eeeeeeasy this time~!\nDon't go dying on me, all right~?\nBut if you do, I'll handle the funeral arrangements!",
+      "pl": "Tym razem nie będę się hamował~!\nTylko nie umieraj, dobrze~?\nAle jeśli już, to ja zajmę się pogrzebem!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "...Phew.\nHuh? He's vanished again...",
+      "pl": "...Uff.\nHę? Znowu zniknął..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hahahahahahaha~!\nThat was an excellent match~!\nI had a blast, so this is yours to keep!!",
+      "pl": "Hahahahahahaha~!\nTo była znakomita walka~!\nŚwietnie się bawiłem, więc to jest dla ciebie!!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Raven Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Maska Kruka Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "If you want to see me again, bring me another \"mysterious mask.\"\nI'll be waaaitingggg~ See you soooon~",
+      "pl": "Jeśli chcesz mnie znowu spotkać, przynieś mi kolejną\n\"tajemniczą maskę\".\nBędę czekał~ Do zobaczenia~"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Ah, there you are!! I've been waiting for you, Musashi-chan!!\nAnd this time you've brought a \"<Color:255,255,0,255>Mysterious Raven Tengu Mask<Color:Default>,\"\nhaven't you?",
+      "pl": "A, proszę bardzo!! Czekałem na ciebie, Musashi-chan!!\nI tym razem przyniosłeś \"<Color:255,255,0,255>Tajemnicza Maska Kruka Tengu<Color:Default>\",\nnieprawdaż?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "...Ah, so you already know.",
+      "pl": "...Ach, to już wiesz."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Of course... I can hear it.\nIt's going \"Caw caw~\"...",
+      "pl": "Oczywiście... Słyszę to.\nKruczy \"Kra kra~\"..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "(...??? I don't hear anything...)\n...R-Right.",
+      "pl": "(...??? Nic nie słyszę...)\n...R-Raczej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "So, what's it gonna be?\nGive me that mask and I'll give you a \"little reward.\"\nJust like last time...",
+      "pl": "Więc, jak to będzie?\nOddaj mi tę maskę, a ja dam ci „niewielką nagrodę”.\nTak jak za ostatnim razem..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "What's it gonna be?\nGive me that mask and I'll give you a \"little reward.\"\nJust like last time...",
+      "pl": "No i co z tym?\nOddaj mi tę maskę, a ja ci dam „małą nagrodę”.\nTak jak za ostatnim razem..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "No, I'm not giving it to you.",
+      "pl": "Nie, ci jej nie dam."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "Ohhhhhhh~! Are you scaaaaared, Musashi-chan!?\nYou'll never become a legendary swordsman like that!",
+      "pl": "Och, no proszę~! Boisz się, Musashi-chan!?\nNigdy nie zostaniesz legendarnym mistrzem miecza, jeśli\ntak będziesz!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "Aw, come on!\nDon't act like you don't wanna know what my \"little reward\" is!",
+      "pl": "No dawaj!\nPrzecież chcesz wiedzieć, co to za „mała nagroda”, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Oh well, whatever.\nDo come back if you change your mind~\nUahahahahahahaha!",
+      "pl": "No cóż, jak chcesz.\nWracaj, jeśli zmienisz zdanie~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Fine, since you said you'll make it worth my while.\n...Here you go.",
+      "pl": "Dobrze, skoro obiecałeś, że się opłaci.\n...Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "You handed over the <Color:255,255,0,255>Mysterious Raven Tengu Mask<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,0,255>Tajemniczą Maskę Kruka Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "Thaaaaaank you kindly~\nWahahahahahaha!",
+      "pl": "Dzięęęęękuję uprzejmie~\nŁahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "All right, a deal's a deal.\nHere's your reward. Prepare for something incredible~",
+      "pl": "Dobrze, umowa jest umową.\nOto twoja nagroda. Przygotuj się na coś niesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "As thanks for the mask, I'll give you another reward~\nPrepare for something incredible~",
+      "pl": "Jako podziękowanie za maskę, dam ci jeszcze jedną\nnagrodę~\nPrzygotuj się na coś niesamowitego~"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 20,
+      "en": "Just a heads-up, you might find it so horrible you could <Color:200,50,50,255>die<Color:Default>~\nAre you okay with that?",
+      "pl": "Tylko ostrzegam, może okazać się tak okropna, że możesz\n<Color:200,50,50,255>umrzeć<Color:Default>~\nNie masz nic przeciwko?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 21,
+      "en": "Isn't a reward supposed to be something good?\nIf it's bad, I don't want it.",
+      "pl": "Przecież nagroda ma być czymś dobrym?\nJeśli jest zła, to jej nie chcę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 22,
+      "en": "Ugh! Haven't you heard the saying, \"Good medicine tastes bitter\"?\nIf you plan to become unrivaled under the heavens, you have\nto be able to endure horrible situations.",
+      "pl": "Ugh! Nie słyszałeś przysłowia: „Gorzki lek na zdrowie”?\nJeśli chcesz stać się niezrównanym pod niebem, musisz\nbyć w stanie znosić okropne sytuacje."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 23,
+      "en": "Do come back if you change your mind~\nUahahahahahahaha!",
+      "pl": "Do zobaczenia, jeśli zmienisz zdanie~\nUahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 25,
+      "en": "Yes, I'll take it.",
+      "pl": "Tak, wezmę ją."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 26,
+      "en": "Are you reeeeally sure~?\nIt could be so terrible that you might <Color:200,50,50,255>die<Color:Default>, you know?",
+      "pl": "Naprawdę jesteś pewien~?\nMoże okazać się tak straszna, że możesz <Color:200,50,50,255>umrzeć<Color:Default>, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 27,
+      "en": "On second thought, I'll pass.",
+      "pl": "Nie, jednak zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 28,
+      "en": "Oh~? Are you scared, perhaps~?\nThat last \"reward\" must've really hurt, huh?\nDo come back if you change your mind~ Uahahahahahaha!",
+      "pl": "Och~? Przypuszczam, że się boisz~?\nTa ostatnia „nagroda” chyba cię mocno zabolała, co?\nDo zobaczenia, jeśli zmienisz zdanie~ Uahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 30,
+      "en": "Enough! I already said I'd take it!!",
+      "pl": "Dosyć! Już powiedziałem, że ją wezmę!!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 31,
+      "en": "Geez... talk about a short fuse~!\nYou'll never get any girls acting like that~\nWell then, without further ado.........",
+      "pl": "No, no... to dopiero krótki lont!\nZ takim usposobieniem żadna kobieta cię nie zniesie~\nNo dobrze, bez zbędnych ceregieli..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 32,
+      "en": "Mmuuuuuuggggghhhhh...!!\n...\n......",
+      "pl": "Mmuuuuuuggggghhhhh...!!\n...\n......"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 33,
+      "en": ".........\n............\n...............",
+      "pl": ".........\n............\n..............."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 34,
+      "en": "..................\n.....................\n........................",
+      "pl": "..................\n.....................\n........................"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 35,
+      "en": "...Dowaaaaaarrrrrrrgggggg!!",
+      "pl": "...Dowaaaaaarrrrrrrgggggg!!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 36,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 38,
+      "en": "You learned <Color:220,255,255,255>Dual Sword - Onmyo Reversal<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Podwójny Miecz - Odwrócenie Onmyo<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 39,
+      "en": "In the exact moment you parry an enemy's attack with <Sign:6>,\npress <Sign:1> to perform a powerful counterattack.",
+      "pl": "W momencie odbicia ataku wroga przy pomocy <Sign:6>,\nwciśnij <Sign:1>, by wykonać potężny kontratak."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 40,
+      "en": "(Hmm... I just felt another new technique flash into my mind...)\n...Seriously, how are you doing this?",
+      "pl": "(Hmm... znów poczułem, jak nowa technika rozbłysła mi\nw umyśle...)\n...Naprawdę, jak ty to robisz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 41,
+      "en": "...I'm not telling~!\nUahahahahahahahaha!",
+      "pl": "...Nie powiem~!\nUahahahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 42,
+      "en": "...So, I guess we're going to fight again, right?\nI'm ready to go.",
+      "pl": "...Więc chyba znowu się pobijemy, co?\nJestem gotów."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 43,
+      "en": "Isn't that obvious~!?\nThat's the only reason I gave you my reward~!",
+      "pl": "Czy to nieoczywiste~!?\nTo dlatego dałem ci nagrodę~!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 44,
+      "en": "All right.\nLet's get this over with.",
+      "pl": "Dobrze.\nSkończmy z tym."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 45,
+      "en": "Give it your all, okay~?\nYou can use any techniques you want, but...",
+      "pl": "Daj z siebie wszystko, dobrze~?\nMożesz używać dowolnych technik, ale..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 46,
+      "en": "You're gonna have a bad time if you don't make good use\nof that technique I just gave you~",
+      "pl": "Źle się stanie, jeśli nie wykorzystasz porządnie\ntej techniki, którą ci właśnie dałem~"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 47,
+      "en": "And don't you worry about dying~\nIf you do, I'll handle the funeral arrangements! \nHere I come~! Uahahahahahaha!",
+      "pl": "I nie martw się o śmierć~\nJeśli ci się przydarzy, zajmę się pogrzebem! \nNadciągam~! Uahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Phew...\nHuh? Where did he go...?",
+      "pl": "Uff...\nHę? Gdzie on się podział...?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Hahahahahahaha~!\nThat was an excellent match~!\nSince I had so much fun, I'll give you this!!",
+      "pl": "Hahahahahahaha~!\nTo była znakomita walka~! \nSkoro tak się dobrze bawiłem, dam ci to!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Small Tengu Mask<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Małą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "If you want to see me again, bring me another \"mysterious mask.\"\nI'll be waaaitingggg~ See you soooon~",
+      "pl": "Jeśli chcesz mnie znowu spotkać, przynieś mi kolejną\n\"tajemniczą maskę\".\nBędę czekał~ Do zobaczenia~"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "(...What a strange man.\n Maybe he's hiding in the grass, waiting for me to leave...\n There's something strange about him, but he was really strong...)",
+      "pl": "(...Jaki dziwny człowiek.\nMoże czai się w trawie, czekając, aż odejdę...\nCoś z nim nie tak, ale był naprawdę silny...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Uh-hi-hi-hi-ha-ha~!\nThe pampas grass looks so beautiful today~!!\nHehehe... HA HA HA HA!!!",
+      "pl": "Uhihihiha-ha~!\nDzisiejsza trawa pampasowa jest taka piękna~!!\nHehehe... HA HA HA HA!!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "(He's wearing a tengu mask...\n What's wrong with him? Is he drunk?)",
+      "pl": "(Ma na sobie maskę tengu...\nCo mu się stało? Jest pijany?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "Oh!? You're~...\nYou're the one who fought Yoshioka Seijuro here the other day!\nAren't you~?",
+      "pl": "O!? Ty jesteś~...\nTy walczyłeś z Yoshioką Seijuro tutaj przed kilku dniami!\nCzy to prawda~?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "If I remember right, your name is...... Musashi!\nThat's right, I heard Seijuro say it!\n\"Draw your blade, Musashi!!\" Hehehehehe~!",
+      "pl": "Jeśli dobrze pamiętam, nazywasz się... Musashi!\nTak, słyszałem, jak Seijuro to mówił!\n\"Wyciągnij miecz, Musashi!!\" Hehehehehe~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "...Are you one of the remnants of Ueda's faction?",
+      "pl": "...Czy jesteś jednym z ostatnich zwolenników frakcji\nUedy?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "Hm? Ueda? Who's that?\nI don't know anyone by that name~!",
+      "pl": "Hm? Ueda? Kto to taki?\nNie znam nikogo o takim imieniu~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "But I know all about you!! You're the hero of Sekigahara!\nThe man known only to those in the know, Miyamoto Musashi!!\nUgh, you're so cool~!",
+      "pl": "Ale ja wiem o tobie wszystko!! Jesteś bohaterem Sekigahary!\nMężczyzną znanym tylko wtajemniczonym, Miyamoto Musashi!! Ugh,\njesteś taki fajny~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "Whoa~ You look so scary!!\nA handsome man like you shouldn't make faces like that!\nUahahahahahaha~!",
+      "pl": "Ojej~ Wyglądasz tak groźnie!!\nTak przystojny mężczyzna nie powinien robić takich min!\nUahahahahahaha~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "What are you playing at...?\nWhat do you want from me...?",
+      "pl": "Co ty wyprawiasz...?\nCzego chcesz...?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "No, no... I don't want anything from you.\nBut that mask you're carrying... It wants me~!",
+      "pl": "Nie, nie... Nic od ciebie nie chcę.\nAle ta maska, którą nosisz... Ona mnie wzywa~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 14,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "Hm? You know the one. The \"<Color:255,255,0,255>Mysterious Small Tengu Mask<Color:Default>\"!\nYou have it, don't you~?",
+      "pl": "Hm? Wiesz o którą chodzi. O \"<Color:255,255,0,255>Tajemnicza Mała Maska\nTengu<Color:Default>\"!\nMasz ją, prawda~?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "It's been calling out to me...\n\"Hurry! I want to go home! Take me home!\"",
+      "pl": "Woła do mnie...\n\"Pośpiesz się! Chcę do domu! Zabierz mnie do domu!\""
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "Home? What are you talking about?",
+      "pl": "Dom? O czym ty mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "That mask was mine from the very start! It's miiiiiiiiine!!\nGive it back~! Give it baaack~!\nWahh! Wahhhhh! Wahhhhhhhh!",
+      "pl": "Ta maska była moja od samego początku! To miiiiiija!!\nOddaj ją~! Oddaj baaaack~! \nWahh! Wahhhhh! Wahhhhhhhh!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 19,
+      "en": "(Is he crying!?)",
+      "pl": "(Czy on płacze!?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 20,
+      "en": "My mask... please... give it back...",
+      "pl": "Moja maska... proszę... oddaj ją..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 21,
+      "en": "(This guy's such a weirdo...\n Should I just give him the mask?)",
+      "pl": "(Ten gość to dziwak...\nMoże powinienem mu po prostu oddać tę maskę?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 22,
+      "en": "I don't know how you found out I have this mask, but I'm not\ngiving it to you.",
+      "pl": "Nie wiem, skąd się dowiedziałeś, że ją mam, ale ci jej nie\ndam."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 23,
+      "en": "Whoa~! Musashi-chan's just a big grumpy pants, huh!?\nYou'll never become unrivaled under the heavens with an\nattitude like that~!",
+      "pl": "Och, wow~! Musashi-chan to niezły gbur, co!?\nNigdy nie zostaniesz niepokonanym pod niebem z takim\nnastawieniem~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 24,
+      "en": "If you had just given my mask back to me, I'd have rewarded you\nsomething so much cooler in return~\nWhat a bummer...... Ugh...... Oh well...",
+      "pl": "Gdybyś tylko oddał mi maskę, nagrodziłabym cię\nczymś o wiele fajniejszym~\nSzkoda... Ech... No cóż..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 26,
+      "en": "Fine. Here you go.",
+      "pl": "Dobrze. Proszę."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 28,
+      "en": "You handed over the <Color:255,255,0,255>Mysterious Small Tengu Mask<Color:Default>.",
+      "pl": "Oddałeś <Color:255,255,0,255>Tajemniczą Małą Maskę Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 29,
+      "en": "Really!? Woo-hoo!!\nUah-ha-ha-ha-ha!!!",
+      "pl": "Naprawdę!? Woo-hoo!!\nUah-ha-ha-ha-ha!!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 30,
+      "en": "(Well, at least he's happy now...)",
+      "pl": "(Przynajmniej jest teraz szczęśliwy...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 31,
+      "en": "You're a really great guy, Musashi-chan!\nI ought to give you something good in return...\nYeah... something real good...",
+      "pl": "Jesteś naprawdę wspaniałym człowiekiem, Musashi-chan!\nPowinnam ci coś dobrego w zamian dać...\nTak... coś naprawdę dobrego..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 32,
+      "en": "You're a really great guy, Musashi-chan!\nI ought to give you something good in return...\nYeah... something real good...",
+      "pl": "Jesteś naprawdę wspaniałym człowiekiem, Musashi-chan!\nPowinnam ci coś dobrego w zamian dać...\nTak... coś naprawdę dobrego..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 33,
+      "en": "It's something really incredible.\nYou'll be so happy you might just <Color:200,50,50,255>die<Color:Default>...\n...Is that all right with you?",
+      "pl": "To coś naprawdę niesamowitego.\nBędziesz tak szczęśliwy, że możesz nawet <Color:200,50,50,255>umrzeć<Color:Default>...\n...Czy to w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 34,
+      "en": "Enough joking around.\nI don't want any of your weird trinkets, they're useless to me.",
+      "pl": "Dosyć żartów.\nNie chcę twoich dziwnych drobiazgów, są mi niepotrzebne."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 35,
+      "en": "Whoa, look at you! Refusing my reward, are you!? You're just\nso honorable, aren't you, Musashi-chan!? Well, if you want to\nbe unrivaled under the heavens, you gotta be more greedy!",
+      "pl": "Och, spójrz na ciebie! Odmawiasz mojej nagrody, co!? Jesteś\ntaki honorowy, prawda, Musashi-chan!? Cóż, jeśli chcesz być\nniepokonanym pod niebem, musisz być bardziej chciwy!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 36,
+      "en": "Come back to me if you change your mind!\nI'll give you something truly incredible...\nUahahahahahaha!",
+      "pl": "Wróć do mnie, jeśli zmienisz zdanie!\nDam ci coś naprawdę niesamowitego...\nUahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 38,
+      "en": "Yes, I'll take it.",
+      "pl": "Tak, wezmę ją."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 39,
+      "en": "Really!? B-But, I just said a few seconds ago you might like it so\nmuch you'll <Color:200,50,50,255>die<Color:Default>.\nAre you sure you want it?",
+      "pl": "Naprawdę!? A-Ale, przed chwilą powiedziałam, że możesz\nją tak polubić, że <Color:200,50,50,255>umrzesz<Color:Default>.\nCzy jesteś pewien, że chcesz ją?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 40,
+      "en": "Something's off about this...\nI'll pass.",
+      "pl": "Coś tu nie gra...\nZrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 41,
+      "en": "Huh!? Don't tell me you're scared, are you?\nYou'll never become unrivaled under the heavens like that~",
+      "pl": "Hu!? Nie mów, że się boisz, co!?\nNigdy nie zostaniesz niepokonanym pod niebem w ten sposób~"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 42,
+      "en": "Come back to me if you change your mind!\nI'll give you something truly incredible...\nUahahahahahaha!",
+      "pl": "Wróć, jeśli zmienisz zdanie!\nDam ci coś naprawdę niesamowitego...\nUahahahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 44,
+      "en": "Yes, I'm sure. Now let's see what you've got.",
+      "pl": "Tak, jestem pewien. No to pokaż, co masz."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 45,
+      "en": "All right, you asked for it. Let me just......\nHuayuahahahahahah!!",
+      "pl": "Dobrze, skoro tak nalegasz. Pozwól, że... \nHuayuahahahahahah!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 46,
+      "en": "But seriously though, it's so good you might just <Color:200,50,50,255>die<Color:Default>...\nYou sure you still want it?",
+      "pl": "Ale mówiąc poważnie, jest tak dobre, że możesz po prostu\n<Color:200,50,50,255>umrzeć<Color:Default>...\nNaprawdę tego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 47,
+      "en": "...Enough! Just give it to me already!",
+      "pl": "...Dość! Daj mi to już!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 48,
+      "en": "Mmmuuuuuuuuuh...!!\n...\n......",
+      "pl": "Mmmuuuuuuuuuh...!!\n...\n......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 49,
+      "en": ".........\n............\n...............",
+      "pl": ".........\n............\n..............."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 50,
+      "en": "..................\n.....................\n........................",
+      "pl": "..................\n.....................\n........................"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 51,
+      "en": "...Kaaaaaaaaaaaaaah!!",
+      "pl": "...Kaaaaaaaaaaaaaah!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 52,
+      "en": "W-What the...!?",
+      "pl": "C-Co się dzieje!?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 54,
+      "en": "You learned <Color:220,255,255,255>Dual Sword - Cartwheel Slash<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Podwójny Miecz - Cięcie Salto<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 55,
+      "en": "From a fighting stance with two swords, roll (<Sign:3>→<Sign:3>)\nleft or right and press <Sign:1> to unleash a powerful attack.",
+      "pl": "W pozycji bojowej z dwoma mieczami, przetocz się (<Sign:3>→<Sign:3>)\n w lewo lub w prawo i naciśnij <Sign:1>, aby wyprowadzić\n potężny atak."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 56,
+      "en": "(I just felt a new technique flash into my mind...)",
+      "pl": "(Właśnie poczułem, jak nowa technika rozbłysła w moim\numyśle...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 57,
+      "en": "Y-You... W-What did you just do?",
+      "pl": "T-Ty... C-Co ty zrobiłeś?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 58,
+      "en": "That's my little secret!\nPretty cool, don't you think!?\nUahahahahahahah!",
+      "pl": "To moja mała tajemnica!\nCałkiem fajne, nie uważasz!?\nUahahahahahahah!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 59,
+      "en": "Well, whatever.\nI don't know how, but I seem to have learned a new technique.\nIt really was a good \"item\" after all.",
+      "pl": "No cóż, nieważne.\nNie wiem jak, ale chyba nauczyłem się nowej techniki.\nTo naprawdę był dobry \"przedmiot\"."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 60,
+      "en": "Thanks. I'll be leaving now.",
+      "pl": "Dziękuję. Odchodzę."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 61,
+      "en": "Whoa, hold on a minute~!\nI'm not done giving you my \"thanks\" yet~!!",
+      "pl": "Ej, chwilę, chwilę~!\nJeszcze ci nie podziękowałem do końca~!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 62,
+      "en": "What? You've already given me enough.",
+      "pl": "Co? Już mi wystarczająco podziękowałeś."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 63,
+      "en": "I said we're not done yet!\nNow hurry up and draw that thing on your hip!!",
+      "pl": "Powiedziałem, że jeszcze nie skończyliśmy!\nTeraz pospiesz się i dobywaj tego, co masz u boku!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 64,
+      "en": "What, my sword?\n...You want me to hand over my sword?",
+      "pl": "Co, miecz?\n...Chcesz, żebym ci go oddał?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 65,
+      "en": "No, that's not it! I want you to strike a cool pose!\nAnd then, I want you to try out what I just gave you.",
+      "pl": "Nie, nie o to chodzi! Chcę, żebyś pozował!\nA potem wypróbuj to, co mi właśnie dałem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 66,
+      "en": "Try it out!? How am I supposed to do that?\nThere's no one around here to spar with.",
+      "pl": "Spróbować tego!? Jak niby mam to zrobić?\nNie ma tu nikogo, z kim mógłbym się zmierzyć."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 67,
+      "en": "Ugh. You're so silly!\nJust try it out on me!!",
+      "pl": "Och, ty wariat!\nSpróbuj na mnie!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 68,
+      "en": "...!!\n...Are you serious?",
+      "pl": "...!!\n...Mówisz poważnie?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 69,
+      "en": "Hahahahaha!!!\nYou didn't think I'd teach you my technique and let you just\nwalk away, did you? That'd be way too convenient~!",
+      "pl": "Hahahahaha!!!\nMyślałeś, że nauczę cię mojej techniki i tak po prostu\npuszczę cię wolno? To byłoby zbyt łatwe~!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 70,
+      "en": "Show me what you can do with what I just gave you!\nAnd don't you worry about dying~\nIf you do, I'll handle the funeral arrangements!",
+      "pl": "Pokaż, co potrafisz z tym, co ci dałem! I nie martw się\no śmierć~ Jeśli ci się przydarzy, zajmę się wszystkim po\ntwojej stronie!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 71,
+      "en": "Here I come~!\nUahahahahahaha!",
+      "pl": "Nadciągam~! \nUahahahahahaha!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "On second thought, I'll pass.",
+      "pl": "W gruncie rzeczy, zrezygnuję."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Just get on with it.",
+      "pl": "Po prostu zacznij."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "When you put it that way... I'll pass.",
+      "pl": "Skoro tak mówisz… zrezygnuję."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Bring it on.",
+      "pl": "No, dawaj!"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "On second thought, I'll pass.",
+      "pl": "W gruncie rzeczy, zrezygnuję."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Just give it to me!",
+      "pl": "Po prostu mi to daj!"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "When you put it that way... I'll pass.",
+      "pl": "Tak powiedziane… zrezygnuję."
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Shut up! Just get on with it!!",
+      "pl": "Zamknij się! No i dawaj już!"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego!"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to!"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Hand It Over",
+      "pl": "Nie oddawaj tego!"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Hand It Over",
+      "pl": "Oddaj to!"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Horrible? Hold on a second!",
+      "pl": "Okropne? Poczekaj chwilę!"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Yes, I'll take it.",
+      "pl": "Tak, wezmę."
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "On second thought, I'll pass.",
+      "pl": "W gruncie rzeczy, zrezygnuję."
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "I already said I'd take it!!",
+      "pl": "Przecież już mówiłem, że wezmę!!"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "I'm not handing over anything to this guy.",
+      "pl": "Nie oddam tego facetowi."
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "I'll hand it over and see what happens.",
+      "pl": "Oddam i zobaczymy, co z tego wyniknie."
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Enough joking around.",
+      "pl": "Dosyć tych żartów."
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Yes, hand it over.",
+      "pl": "Tak, oddaj to."
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "On second thought, I'll pass.",
+      "pl": "W gruncie rzeczy, zrezygnuję."
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "Yes, I'm sure.",
+      "pl": "Tak, jestem pewien."
+    }
+  ]
+}

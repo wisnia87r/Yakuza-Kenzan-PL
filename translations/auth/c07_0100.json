@@ -1,0 +1,25 @@
+{
+  "cutscene": "c07_0100",
+  "par_file": "USRDIR/bin/auth/c07_0100/c07_0100.par",
+  "cmn_par": "C07_0100_cmn.par",
+  "line_count": 2,
+  "word_count": 6,
+  "entries": [
+    {
+      "track_offset": 29064,
+      "index": 0,
+      "start_frame": 274,
+      "end_frame": 338,
+      "en": "All right, let's head inside.",
+      "pl": "Dobrze, wchodźmy."
+    },
+    {
+      "track_offset": 29064,
+      "index": 1,
+      "start_frame": 341,
+      "end_frame": 386,
+      "en": "Right.",
+      "pl": "Jasne."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "file": "uid0049006a.msg",
+  "speakers_hint": [
+    "Shinkichi",
+    "Kiryu",
+    "StandM",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "How about it!?\nWant to know what's happening in Kyoto?\nLook no further than my kawaraban!",
+      "pl": "No i co!?\nChcesz wiedzieć, co się dzieje w Kioto?\nNie szukaj dalej, mam kawaraban prosto z serca miasta!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Looks like he's doing well...\n Is that Shinkichi, the kawaraban seller that Fumizo was talking about?)",
+      "pl": "(Wygląda na to, że mu się wiedzie...\nCzy to Shinkichi, sprzedawca kawaraban, o którym wspominał\nFumizo?)"
+    }
+  ]
+}

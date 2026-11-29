@@ -1,0 +1,169 @@
+{
+  "cutscene": "c09_0070",
+  "par_file": "USRDIR/bin/auth/c09_0070/c09_0070.par",
+  "cmn_par": "C09_0070_cmn.par",
+  "line_count": 20,
+  "word_count": 112,
+  "entries": [
+    {
+      "track_offset": 36340,
+      "index": 0,
+      "start_frame": 449,
+      "end_frame": 498,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 1,
+      "start_frame": 561,
+      "end_frame": 659,
+      "en": "So you were Miyamoto Musashi all along.",
+      "pl": "Więc to ty jesteś Miyamoto Musashim."
+    },
+    {
+      "track_offset": 36340,
+      "index": 2,
+      "start_frame": 704,
+      "end_frame": 794,
+      "en": "You... What are you doing here...?",
+      "pl": "Ty... Co ty tu robisz...?"
+    },
+    {
+      "track_offset": 36340,
+      "index": 3,
+      "start_frame": 878,
+      "end_frame": 968,
+      "en": "That's what I should be asking you.",
+      "pl": "To ja powinienem zadać to pytanie."
+    },
+    {
+      "track_offset": 36340,
+      "index": 4,
+      "start_frame": 970,
+      "end_frame": 1013,
+      "en": "Musashi.",
+      "pl": "Musashi."
+    },
+    {
+      "track_offset": 36340,
+      "index": 5,
+      "start_frame": 1025,
+      "end_frame": 1169,
+      "en": "Wait! I came here because Toji\nasked me to stand in for you!",
+      "pl": "Poczekaj! Toji poprosił mnie, abym zastąpił cię w walce!"
+    },
+    {
+      "track_offset": 36340,
+      "index": 6,
+      "start_frame": 1333,
+      "end_frame": 1404,
+      "en": "No matter the reason...",
+      "pl": "Nieważne, co tobą kierowało..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 7,
+      "start_frame": 1437,
+      "end_frame": 1527,
+      "en": "You're the opponent standing before me.",
+      "pl": "Jesteś moim przeciwnikiem."
+    },
+    {
+      "track_offset": 36340,
+      "index": 8,
+      "start_frame": 1545,
+      "end_frame": 1612,
+      "en": "Seijuro...",
+      "pl": "Seijuro..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 9,
+      "start_frame": 1641,
+      "end_frame": 1767,
+      "en": "Deep down, I hoped you'd be the one to show up...",
+      "pl": "Głęboko w sercu liczyłem na ciebie..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 10,
+      "start_frame": 1795,
+      "end_frame": 1875,
+      "en": "I wanted to face you.",
+      "pl": "Chciałem się z tobą zmierzyć."
+    },
+    {
+      "track_offset": 36340,
+      "index": 11,
+      "start_frame": 1911,
+      "end_frame": 1999,
+      "en": "Draw your blade, Musashi!",
+      "pl": "Wyciągnij miecz, Musashi!"
+    },
+    {
+      "track_offset": 36340,
+      "index": 12,
+      "start_frame": 2152,
+      "end_frame": 2206,
+      "en": "Two swords...",
+      "pl": "Dwa miecze..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 13,
+      "start_frame": 2220,
+      "end_frame": 2313,
+      "en": "There's no talking your way out of it now...",
+      "pl": "Nie ma już możliwości uniknięcia walki..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 14,
+      "start_frame": 2328,
+      "end_frame": 2414,
+      "en": "You really are Miyamoto Musashi!",
+      "pl": "Naprawdę jesteś Miyamoto Musashim!"
+    },
+    {
+      "track_offset": 36340,
+      "index": 15,
+      "start_frame": 2639,
+      "end_frame": 2706,
+      "en": "I've no choice but to fight, do I...?",
+      "pl": "Wygląda na to, że nie mam wyboru i muszę walczyć, prawda...?"
+    },
+    {
+      "track_offset": 36340,
+      "index": 16,
+      "start_frame": 2707,
+      "end_frame": 2743,
+      "en": "Indeed...",
+      "pl": "Rzeczywiście..."
+    },
+    {
+      "track_offset": 36340,
+      "index": 17,
+      "start_frame": 2744,
+      "end_frame": 2884,
+      "en": "You're the only one who can quell my burning heart.",
+      "pl": "Tylko ty możesz ukoić mój płonący duch."
+    },
+    {
+      "track_offset": 36340,
+      "index": 18,
+      "start_frame": 3007,
+      "end_frame": 3073,
+      "en": "I won't hold back.",
+      "pl": "Nie będę się hamował."
+    },
+    {
+      "track_offset": 36340,
+      "index": 19,
+      "start_frame": 3085,
+      "end_frame": 3192,
+      "en": "That's exactly what I want, Musashi!",
+      "pl": "Właśnie tego chcę, Musashi!"
+    }
+  ]
+}

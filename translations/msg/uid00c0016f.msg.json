@@ -1,0 +1,176 @@
+{
+  "file": "uid00c0016f.msg",
+  "speakers_hint": [
+    "Dealer\n",
+    "Kiryu",
+    "Cho-han",
+    "Guessing the Number on One Die",
+    "Guessing the Numbers on Both Dice",
+    "Playing Against the House"
+  ],
+  "line_count": 23,
+  "word_count": 242,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "This here's cho-han! Wanna give it a try?\n...Wait, you ain't got no tags.\nGo buy some at the desk and come back.",
+      "pl": "To jest cho-han! Masz ochotę zagrać?\n...Czekaj, nie masz żetonów.\nKup je w okienku i wróć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "This here's cho-han! Wanna give it a try?",
+      "pl": "To jest cho-han! Masz ochotę zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "This here's cho-han! Wanna give it a try?",
+      "pl": "To jest cho-han! Masz ochotę zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sure, why not?",
+      "pl": "Jasne, czemu nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "All right!",
+      "pl": "Świetnie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Not right now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Well, all right. I hope you'll play next time!",
+      "pl": "No dobrze. Mam nadzieję, że zagramy następnym razem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Whaddya wanna know?",
+      "pl": "Co cię interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Cho-han is a gambling game where players predict whether\nthe sum of a pair of rolled dice will be odd or even.",
+      "pl": "Cho-han to gra hazardowa, w której gracze obstawiają,\nczy suma rzuconych kośćmi będzie parzysta, czy\nnieparzysta."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "The payout is based on how much you and the other players\nwagered.",
+      "pl": "Wygrana zależy od tego, ile ty i inni gracze postawili."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You can bet on what number will show on one of the two dice.\nIf you guess right, you can earn even more tags than by simply\nguessing odd or even.",
+      "pl": "Możesz obstawiać, jaka liczba wypadnie na jednej z kości.\nJeśli dobrze zgadniesz, możesz wygrać więcej żetonów niż\nobstawiając jedynie parzystość lub nieparzystość."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You can also bet on which numbers will show on both dice.\nIf you guess right, you get all of the money in the current pot.\n\nHowever, you must wager at least 20％ of the betting limit in\norder to make your bet.",
+      "pl": "Możesz również obstawiać, jakie liczby wypadną na obu\nkościach. Jeśli dobrze zgadniesz, zgarniasz całą pulę.\n\nMusisz jednak postawić co najmniej 20% limitu zakładu, aby\ndokonać obstawy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "After winning a bet, you can risk your current winnings in a\none-on-one game against the house.\n\nWhen playing the house, you will guess either odd or even.\nGuess right, and you win double the tags you wagered.\nUp to five rolls are possible.",
+      "pl": "Po wygranej możesz zaryzykować obecne wygrane w pojedynku\njeden na jeden z kasynem.\n\nGrając z kasynem, obstawiasz parzystość lub nieparzystość.\nJeśli dobrze zgadniesz, wygrywasz podwójną kwotę obstawy.\nMożliwe jest do pięciu rund."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Learn the Rules",
+      "pl": "Poznaj zasady"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Ask About Cho-han",
+      "pl": "Zapytaj o cho-han"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Ask About Guessing One Die",
+      "pl": "Zapytaj o obstawianie jednej kości"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Ask About Guessing Both Dice",
+      "pl": "Zapytaj o zgadywanie obu kości"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Ask About Playing Against the House",
+      "pl": "Zapytaj o grę przeciwko kasjerowi"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "Go Back",
+      "pl": "Wróć"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cutscene": "c08_0050",
+  "par_file": "USRDIR/bin/auth/c08_0050/c08_0050.par",
+  "cmn_par": "C08_0050_cmn.par",
+  "line_count": 7,
+  "word_count": 36,
+  "entries": [
+    {
+      "track_offset": 10628,
+      "index": 0,
+      "start_frame": 183,
+      "end_frame": 301,
+      "en": "You've got some skills, young man.",
+      "pl": "Masz talent, młody człowieku."
+    },
+    {
+      "track_offset": 10628,
+      "index": 1,
+      "start_frame": 304,
+      "end_frame": 353,
+      "en": "You too.",
+      "pl": "Ty też."
+    },
+    {
+      "track_offset": 10628,
+      "index": 2,
+      "start_frame": 354,
+      "end_frame": 407,
+      "en": "Of course!",
+      "pl": "Oczywiście!"
+    },
+    {
+      "track_offset": 10628,
+      "index": 3,
+      "start_frame": 408,
+      "end_frame": 495,
+      "en": "Who did you think I was?",
+      "pl": "Kogo innego byś się mnie spodziewał?"
+    },
+    {
+      "track_offset": 10628,
+      "index": 4,
+      "start_frame": 496,
+      "end_frame": 600,
+      "en": "I don't need to hear that from the likes of you...",
+      "pl": "Nie muszę tego słyszeć od takiego jak ty…"
+    },
+    {
+      "track_offset": 10628,
+      "index": 5,
+      "start_frame": 603,
+      "end_frame": 688,
+      "en": "Kiryu Kazumanosuke.",
+      "pl": "Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 10628,
+      "index": 6,
+      "start_frame": 689,
+      "end_frame": 798,
+      "en": "Eh? How do you know my name?",
+      "pl": "Hmm? Skąd znasz moje imię?"
+    }
+  ]
+}

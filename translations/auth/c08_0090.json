@@ -1,0 +1,49 @@
+{
+  "cutscene": "c08_0090",
+  "par_file": "USRDIR/bin/auth/c08_0090/c08_0090.par",
+  "cmn_par": "C08_0090_cmn.par",
+  "line_count": 5,
+  "word_count": 20,
+  "entries": [
+    {
+      "track_offset": 1936,
+      "index": 0,
+      "start_frame": 256,
+      "end_frame": 380,
+      "en": "T-The winner is... Kiryu Kazumanosuke!",
+      "pl": "Z-Zwycięzcą jest… Kiryu Kazumanosuke!"
+    },
+    {
+      "track_offset": 1936,
+      "index": 1,
+      "start_frame": 789,
+      "end_frame": 846,
+      "en": "You were a tough opponent...",
+      "pl": "Byłeś twardym przeciwnikiem…"
+    },
+    {
+      "track_offset": 1936,
+      "index": 2,
+      "start_frame": 1141,
+      "end_frame": 1275,
+      "en": "Damn it!",
+      "pl": "Do cholery!"
+    },
+    {
+      "track_offset": 1936,
+      "index": 3,
+      "start_frame": 1187,
+      "end_frame": 1290,
+      "en": "Shit! Why me!?",
+      "pl": "Cholera! Czemu ja?!"
+    },
+    {
+      "track_offset": 1936,
+      "index": 4,
+      "start_frame": 1318,
+      "end_frame": 1416,
+      "en": "Damn it! Damn it all!",
+      "pl": "Do diabła! Do wszystkich diabłów!"
+    }
+  ]
+}

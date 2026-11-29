@@ -1,0 +1,94 @@
+{
+  "file": "uid01830333.msg",
+  "speakers_hint": [
+    "Pinzoro Kazuichi"
+  ],
+  "line_count": 12,
+  "word_count": 51,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Let's see who's banker.",
+      "pl": "Sprawdźmy, kto tu jest bankierem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm the banker.",
+      "pl": "To ja zostanę bankierem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "How much will you bet?",
+      "pl": "Ile chcesz postawić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's do this.",
+      "pl": "Zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "My turn.",
+      "pl": "Moja kolej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I'll go again.",
+      "pl": "Jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Time to settle up.",
+      "pl": "Czas się rozliczyć."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You're the banker now.",
+      "pl": "Teraz ty jesteś bankierem."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Time to change bankers.",
+      "pl": "Czas zmienić bankiera."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Want to go again?",
+      "pl": "Chcesz zagrać jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Dammit... I'm cleaned out...\nThat's it for me.",
+      "pl": "Cholera... Zostałem bez grosza...\nTo wszystko na dziś."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Come back when you got the cash.",
+      "pl": "Wróć, kiedy będziesz miał pieniądze."
+    }
+  ]
+}

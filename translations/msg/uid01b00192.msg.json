@@ -1,0 +1,32 @@
+{
+  "file": "uid01b00192.msg",
+  "speakers_hint": [
+    "Chef",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 17,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome!\nWhat would ya like?",
+      "pl": "Witajcie!\nCo sobie życzycie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Thanks a bunch!\nCome back soon!",
+      "pl": "Dziękuję bardzo!\nZapraszamy ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Wait, I have to order something...)",
+      "pl": "(Poczekaj, muszę coś zamówić...)"
+    }
+  ]
+}

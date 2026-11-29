@@ -1,0 +1,38 @@
+{
+  "file": "gion00000011.msg",
+  "speakers_hint": [
+    "Destitute Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I went and blew all my money here, livin' it up. So...\nHow about ya hand over everything you've got, clothes and all!?",
+      "pl": "Wydałem tu wszystkie pieniądze, żyjąc po królewsku.\nWięc...\nOddaj mi wszystko, co masz, nawet ubrania!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Gah! Sorry for gettin' carried away...\nI know it's not much, but please take this...",
+      "pl": "Ała! Przepraszam, że poniosło mnie...\nWiem, że to niewiele, ale proszę, weź to..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Sorry for gettin' carried away...",
+      "pl": "Przepraszam, że poniosło mnie..."
+    }
+  ]
+}

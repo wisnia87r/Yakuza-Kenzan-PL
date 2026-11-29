@@ -1,0 +1,53 @@
+{
+  "file": "uid00020397.msg",
+  "speakers_hint": [
+    "Sasemon",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Damn...\nI think I'll call it quits here...\nIt's not worth scarring this lovely face of mine.",
+      "pl": "Cholera...\nMyślę, że to koniec...\nNie chcę niszczyć tej pięknej twarzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Don't expect any second chances if you fall for me later...\nTa-ta ⑮⑮",
+      "pl": "Nie licz na drugą szansę, jeśli się we mnie kiedyś\nzauroczysz...\nDo widzenia ⑮⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Nigi-Mitama Jewel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Klejnot Nigi-Mitama<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

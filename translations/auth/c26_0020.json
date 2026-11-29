@@ -1,0 +1,201 @@
+{
+  "cutscene": "c26_0020",
+  "par_file": "USRDIR/bin/auth/c26_0020/c26_0020.par",
+  "cmn_par": "C26_0020_cmn.par",
+  "line_count": 24,
+  "word_count": 151,
+  "entries": [
+    {
+      "track_offset": 31536,
+      "index": 0,
+      "start_frame": 108,
+      "end_frame": 252,
+      "en": "If someone like you were by my side...",
+      "pl": "Gdyby ktoś taki był u mojego boku…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 1,
+      "start_frame": 253,
+      "end_frame": 348,
+      "en": "I think I could sleep peacefully at night.",
+      "pl": "Myślę, że mógłbym wreszcie spokojnie spać."
+    },
+    {
+      "track_offset": 31536,
+      "index": 2,
+      "start_frame": 353,
+      "end_frame": 517,
+      "en": "Well, I wasn't planning on staying that long...",
+      "pl": "Szczerze mówiąc, nie planowałem tu długo zostać…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 3,
+      "start_frame": 522,
+      "end_frame": 638,
+      "en": "I want to thank you for saving me...",
+      "pl": "Chcę ci podziękować za ratunek…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 4,
+      "start_frame": 658,
+      "end_frame": 712,
+      "en": "What are you talking about?",
+      "pl": "O czym ty mówisz?"
+    },
+    {
+      "track_offset": 31536,
+      "index": 5,
+      "start_frame": 733,
+      "end_frame": 821,
+      "en": "I've been lonely for so long...",
+      "pl": "Tak długo czułem się samotny…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 6,
+      "start_frame": 857,
+      "end_frame": 987,
+      "en": "Please! I can't take it anymore.",
+      "pl": "Błagam! Nie mogę tego dłużej wytrzymać."
+    },
+    {
+      "track_offset": 31536,
+      "index": 7,
+      "start_frame": 1006,
+      "end_frame": 1045,
+      "en": "...No.",
+      "pl": "...Nie."
+    },
+    {
+      "track_offset": 31536,
+      "index": 8,
+      "start_frame": 1075,
+      "end_frame": 1244,
+      "en": "Am I really that unattractive to you?",
+      "pl": "Czy jestem aż tak nieatrakcyjny?"
+    },
+    {
+      "track_offset": 31536,
+      "index": 9,
+      "start_frame": 1245,
+      "end_frame": 1292,
+      "en": "It's not like that.",
+      "pl": "Nie o to chodzi."
+    },
+    {
+      "track_offset": 31536,
+      "index": 10,
+      "start_frame": 1293,
+      "end_frame": 1371,
+      "en": "Then please! I'm lonely and...",
+      "pl": "Więc błagam! Jestem samotna i…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 11,
+      "start_frame": 1372,
+      "end_frame": 1407,
+      "en": "Stop it.",
+      "pl": "Dosyć."
+    },
+    {
+      "track_offset": 31536,
+      "index": 12,
+      "start_frame": 1408,
+      "end_frame": 1435,
+      "en": "Hey?",
+      "pl": "Hej?"
+    },
+    {
+      "track_offset": 31536,
+      "index": 13,
+      "start_frame": 1436,
+      "end_frame": 1486,
+      "en": "Come on, why not...",
+      "pl": "No co ty…"
+    },
+    {
+      "track_offset": 31536,
+      "index": 14,
+      "start_frame": 1487,
+      "end_frame": 1532,
+      "en": "Stop it!",
+      "pl": "Dosyć!"
+    },
+    {
+      "track_offset": 31536,
+      "index": 15,
+      "start_frame": 1713,
+      "end_frame": 1905,
+      "en": "I'm not the type who takes advantage of\nvulnerable women to sleep with them.",
+      "pl": "Nie wykorzystuję bezbronnych kobiet."
+    },
+    {
+      "track_offset": 31536,
+      "index": 16,
+      "start_frame": 2026,
+      "end_frame": 2168,
+      "en": "You have something else going on, don't you?",
+      "pl": "Coś cię dręczy, prawda?"
+    },
+    {
+      "track_offset": 31536,
+      "index": 17,
+      "start_frame": 2233,
+      "end_frame": 2485,
+      "en": "I won't ask why.\nWomen's circumstances are always complicated.",
+      "pl": "Nie będę pytał, co się stało.\nSprawy kobiet są zawsze skomplikowane."
+    },
+    {
+      "track_offset": 31536,
+      "index": 18,
+      "start_frame": 2534,
+      "end_frame": 2613,
+      "en": "Men are more straightforward.",
+      "pl": "Mężczyźni są prostolinijni."
+    },
+    {
+      "track_offset": 31536,
+      "index": 19,
+      "start_frame": 2656,
+      "end_frame": 2747,
+      "en": "Our meeting today must be some kind of fate.",
+      "pl": "Nasze dzisiejsze spotkanie musi być przeznaczeniem."
+    },
+    {
+      "track_offset": 31536,
+      "index": 20,
+      "start_frame": 2752,
+      "end_frame": 2925,
+      "en": "If you want to live happily\nas a normal woman, I'll help you.",
+      "pl": "Jeśli chcesz żyć szczęśliwie\njak zwykła kobieta, ci pomogę."
+    },
+    {
+      "track_offset": 31536,
+      "index": 21,
+      "start_frame": 3120,
+      "end_frame": 3218,
+      "en": "Go to a place called Kamenoya in Gion.",
+      "pl": "Udaj się do miejsca zwanego Kamenoya w Gion."
+    },
+    {
+      "track_offset": 31536,
+      "index": 22,
+      "start_frame": 3222,
+      "end_frame": 3346,
+      "en": "I'll arrange it so you can work there safely.",
+      "pl": "Załatwię, żebyś mogła tam pracować bezpiecznie."
+    },
+    {
+      "track_offset": 31536,
+      "index": 23,
+      "start_frame": 3904,
+      "end_frame": 3963,
+      "en": "Good grief...",
+      "pl": "Boże uchowaj..."
+    }
+  ]
+}

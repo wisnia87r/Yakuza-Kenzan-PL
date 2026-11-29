@@ -1,0 +1,78 @@
+{
+  "file": "pac_ST_KAIDO_TANI.bin",
+  "count": 9,
+  "entries": [
+    {
+      "entry_idx": 27,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Don't move!",
+      "pl": "Stój!"
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Scree...\nScreeep...",
+      "pl": "Skrzek...\nSkrzek..."
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 1,
+      "en": "Tweee...\nFweee...",
+      "pl": "Pisk...\nFiu..."
+    },
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 2,
+      "en": "Pweeet...\nPwee...",
+      "pl": "Gwizd...\nGwizd..."
+    },
+    {
+      "entry_idx": 91,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Someone!",
+      "pl": "Ktoś!"
+    },
+    {
+      "entry_idx": 92,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "He can't hold on much longer!",
+      "pl": "Nie wytrzyma już długo!"
+    },
+    {
+      "entry_idx": 93,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "How can we get to him...",
+      "pl": "Jak do niego dotrzeć..."
+    },
+    {
+      "entry_idx": 161,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You damn Yamanba!",
+      "pl": "Ty przeklęta Yamanba!"
+    },
+    {
+      "entry_idx": 162,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You're the Yamanba!",
+      "pl": "To ty jesteś Yamanbą!"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "cutscene": "c05_0110",
+  "par_file": "USRDIR/bin/auth/c05_0110/c05_0110.par",
+  "cmn_par": "C05_0110_cmn.par",
+  "line_count": 5,
+  "word_count": 36,
+  "entries": [
+    {
+      "track_offset": 21332,
+      "index": 0,
+      "start_frame": 290,
+      "end_frame": 356,
+      "en": "Who the hell're you?",
+      "pl": "Kim, do cholery, jesteś?"
+    },
+    {
+      "track_offset": 21332,
+      "index": 1,
+      "start_frame": 368,
+      "end_frame": 504,
+      "en": "I've come to take back that\ntreasure you stole from Koetsu.",
+      "pl": "Przybyłem odebrać skarb, który ukradłeś Koetsu."
+    },
+    {
+      "track_offset": 21332,
+      "index": 2,
+      "start_frame": 535,
+      "end_frame": 574,
+      "en": "Dumbass!",
+      "pl": "Głupku!"
+    },
+    {
+      "track_offset": 21332,
+      "index": 3,
+      "start_frame": 576,
+      "end_frame": 718,
+      "en": "Ya shoulda saved yourself the trouble\ninstead of comin' all this way.",
+      "pl": "Powinieneś był sobie darować tę mękę."
+    },
+    {
+      "track_offset": 21332,
+      "index": 4,
+      "start_frame": 734,
+      "end_frame": 808,
+      "en": "We're gonna take ya for everything you've got!",
+      "pl": "Ograbimy cię z ostatniego ryo!"
+    }
+  ]
+}

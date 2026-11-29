@@ -1,0 +1,169 @@
+{
+  "file": "uid01020054.msg",
+  "speakers_hint": [
+    "Outlaw Oyabun",
+    "Outlaw Henchman",
+    "Kiryu",
+    "Togarashi Girl",
+    "dummy",
+    "Kid"
+  ],
+  "line_count": 22,
+  "word_count": 353,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ow, gyaaaaah~! Ouch, that hurt!\nWe were wrong! S-Sorry 'bout that~!",
+      "pl": "Ała, gjaaaaah~! Au, to bolało!\nMyliliśmy się! P-Przepraszamy za to~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Owowow...\nThe boss is right, we done screwed up!\nPlease forgive us!",
+      "pl": "Owowow...\nSzef ma rację, naprawdę się pogubiliśmy!\nProszę nas wybaczyć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "If you're that sorry, then buy some of this girl's togarashi.",
+      "pl": "Jeśli tak bardzo przepraszasz, to kup trochę togarashi od\ntej dziewczyny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Yeah, you bet we'll buy 'em! We'd be happy to!\nI can't get that wild taste from when I ate one earlier\noutta my mouth!",
+      "pl": "...Tak, oczywiście kupimy! Z przyjemnością!\nNie mogę się pozbyć tego dzikiego smaku, który poczułem,\nkiedy wcześniej zjadłem jeden!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hey, you!\nHurry up and pay this nice young lady for her togarashi!\nAnd then we can get outta here!",
+      "pl": "Hej, ty! Pośpiesz się i zapłać tej miłej młodej damie za jej\ntogarashi! A potem możemy stąd zwiewać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Y-Yes, Oyabun!\nMiss, we'll take as many togarashi as this money'll buy!\nWe wanna go home, so just hand 'em over, would ya!?",
+      "pl": "T-Tak, Oyabun! Panno, weźmiemy tyle togarashi, na ile nam\nwystarczy pieniędzy! Chcemy do domu, więc po prostu nam je\ndaj, proszę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Whoa! You're givin' me all this money?\nWell then, you can just take it all! Yay!\nThis is the first time I sold everythin'!",
+      "pl": "Ojej! Dajesz mi wszystkie te pieniądze?\nNo to możesz je wziąć wszystkie! Hurra!\nTo pierwszy raz, kiedy sprzedałam wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "O-Oh, is that so!?\nWell, that's just great!\nA-All right then!",
+      "pl": "O-Och, naprawdę!?\nNo to wspaniale!\nA-Dobrze, to dobrze!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "See ya!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Thank ya so much for beatin' up those scary men for me!",
+      "pl": "Bardzo dziękuję za pobicie tych strasznych mężczyzn dla\nmnie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "And ya helped me sell all my togarashi, I'm so happy!\nOkay then, bye-bye!",
+      "pl": "I pomogłeś mi sprzedać całe moje togarashi, jestem taka\nszczęśliwa!\nNo to pa-pa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You there, lil' missy in the red dress!\nWhat're ya sellin' in a place like this!?",
+      "pl": "Ty tam, mała w czerwonej sukience!\nCo sprzedajesz w takim miejscu?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Very delicious togarashi.\nWould you like to try one?",
+      "pl": "Bardzo smaczne togarashi.\nCzy chciałbyś spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Huh? Yer givin' me one for free?\nIf that's how it is, I'll take a bite!\nBut what the heck is this pathetic-lookin' thing?",
+      "pl": "Hmm? Dajesz mi jedno za darmo?\nJeśli tak jest, wezmę kęs!\nAle co to za żałosna rzecz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "*crunch*...",
+      "pl": "*chrup*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "A-Ahhhhhhhhh! Ouchhhhhh!\nW-What the hell is this!? Gah, my mouth is...\n...N-no, it's like my whole body's on fire!",
+      "pl": "A-Aaaaaaaaa! Auuuuuu!\nC-Co to jest!? Gah, moje usta...\n...N-nie, jakby całe moje ciało płonęło!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Y-You brat, what'd you just feed the oyabun!?\nHe's a glutton, so he'll eat anythin' ya give 'im!\nDon't go feedin' him random stuff!",
+      "pl": "Ty mały urwis, co ty właśnie nakarmiłeś Oyabuna!?\nJest łakomyszem, więc zje wszystko, co mu dasz!\nNie karm go przypadkowych rzeczy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Oooaah... My mouth still feels like it's on fire, hoo~ hoo~\nThis little monster is sellin' some hellish food!",
+      "pl": "Oooaah... Moje usta wciąż czują się, jakby płonęły, hoo~ hoo~\nTa mała potwora sprzedaje piekielne jedzenie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Also, if you go wanderin' around wearin' such a flashy bright\nred dress, you'll be an eyesore to everyone! What if our eyes\nall turn red like a rabbit's, huh? What're you gonna do then?",
+      "pl": "Poza tym, jeśli będziesz się błąkać w tak jaskrawej czerwonej\nsukience, będziesz razić wszystkich! Co, jeśli nasze oczy\nzaczerwienią się jak u królika, co wtedy zrobisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "For now, just pay us a 300 mon nuisance fee!\nIf ya can't pay, then leave all your crap here!\nGot it!?",
+      "pl": "Na razie zapłać nam 300 mon jako opłatę za przeszkadzanie!\nJeśli nie masz, zostaw tu wszystko, co masz! Jasne?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "...Waaaaah! Waah, waah!\nI don't have that kind of money!\nS-Somebody, help me~! I'm scared~!",
+      "pl": "...Waaaaah! Waah, waah!\nNie mam tylu pieniędzy!\nK-Ktoś, pomóżcie mi~! Boję się~!"
+    }
+  ]
+}

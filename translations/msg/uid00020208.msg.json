@@ -1,0 +1,54 @@
+{
+  "file": "uid00020208.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Surprised Commoner",
+    "Bewildered Commoner"
+  ],
+  "line_count": 6,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did you happen to see a samurai calling himself Gonnosuke\naround here?",
+      "pl": "Czy przypadkiem widziałeś tutaj samuraja o imieniu\nGonnosuke?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I don't know if his name was Gonnosuke, but... I did see a\nstrange-looking samurai just a minute ago.",
+      "pl": "Nie wiem, czy miał na imię Gonnosuke, ale... przed chwilą\nwidziałem dziwnie wyglądającego samuraja."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yeah... His face was completely pale...\nHe ran past us muttering to himself under his breath...\nSaying \"She's coming... Otae's coming\"...",
+      "pl": "Tak... Miał kompletnie bladą twarz...\nPrzebiegł obok nas mamrocząc coś pod nosem...\nMówiąc: \"Ona nadchodzi... Otae nadchodzi\"..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Do you know where he went?",
+      "pl": "Wiesz, gdzie poszedł?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Yeah.\nIt looked like he was runnin' toward the torii gate just ahead...",
+      "pl": "Tak.\nWyglądało na to, że biegł w stronę bramy torii, która\nznajduje się przed nami..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Got it, thanks.",
+      "pl": "Rozumiem, dziękuję."
+    }
+  ]
+}

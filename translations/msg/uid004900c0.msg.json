@@ -1,0 +1,296 @@
+{
+  "file": "uid004900c0.msg",
+  "speakers_hint": [
+    "Kakemawari",
+    "Kiryu",
+    "dummy",
+    "Gatekeeper",
+    "Man Who Said He Was Kiryu",
+    "018305a7",
+    "018305a6"
+  ],
+  "line_count": 40,
+  "word_count": 440,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, have you found the impostor yet?",
+      "pl": "Hej, udało ci się wytropić oszusta?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.\nI got him to pay up.",
+      "pl": "Tak.\nZmuszę go do zapłaty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You handed over the <Color:255,255,200,255>Impostor's Payment<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Zapłatę Oszusta<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You really do live up to your title as the \"Dragon of Gion.\"\n...Great. We're all settled, then.\nTo think an impostor was behind all this......",
+      "pl": "Rzeczywiście zasługujesz na miano \"Smoka z Gion\".\n...Świetnie. W takim razie wszystko się wyjaśniło.\nKto by pomyślał, że za tym wszystkim stoi oszust......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "A fake name, but a real pain in the ass.",
+      "pl": "Fałszywe imię, ale prawdziwa zmora."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Heh heh heh. Sorry for causing you so much trouble.\nWell, maybe this will help cheer you up. Just take it, okay?",
+      "pl": "He he he. Przepraszam za tyle kłopotów.\nNo, może to cię trochę rozweseli. Weź, proszę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got <Color:255,255,200,255>Excellent Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Doskonałą Stal<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Say...... since no one's gonna know the difference, do you mind\nif I tell people I collected this debt from the real Dragon of Gion?\nMaybe this way I can get a little famous too!",
+      "pl": "Słuchaj...... skoro nikt się nie zorientuje, to czy nie masz nic\nprzeciwko, żebym powiedział ludziom, że ściągnąłem ten dług\nz prawdziwego Smoka z Gion? Może w ten sposób i ja trochę zasłynę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, have you found the impostor yet?",
+      "pl": "Hej, udało ci się wytropić oszusta?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, he got away......",
+      "pl": "Nie, uciekł......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I see.\nWell, that means you'll have to pay up yourself.",
+      "pl": "Rozumiem.\nW takim razie sam będziesz musiał zapłacić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Guess I've got no other choice......",
+      "pl": "Wygląda na to, że nie mam wyboru......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Hey, Master Kiryu!",
+      "pl": "Hej, Mistrzu Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "What's the matter?\nI'm kind of busy right now......",
+      "pl": "Co się stało?\nJestem trochę zajęty......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I just ran into a guy posing under your name at the sakaya.\nI caught him and brought him over.",
+      "pl": "Natknąłem się na gościa, który podawał się za ciebie\nw sakeya.\nZłapałem go i przyprowadziłem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Really!?\nYou just saved my ass!",
+      "pl": "Naprawdę!?\nUratowałeś mi skórę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "P-Please forgive meeeee!!!",
+      "pl": "P-Proszę, wybacz miiii!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Ohhh, so you're the impostor I've been hearing about!\nI think it's about time you paid your debt in full, don't you!?",
+      "pl": "Och, więc to ty jesteś tym oszustem, o którym słyszałem!\nMyślę, że najwyższy czas, żebyś spłacił dług w całości,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Please, lemme gooooo!!!",
+      "pl": "Puść mnie, błagam!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Get back here!",
+      "pl": "Wracaj tu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Looks like that's the end of this for now......",
+      "pl": "Wygląda na to, że na razie to wszystko..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Have you found this impostor of yours yet?",
+      "pl": "Czy znalazłeś już tego samozwańca?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "No, not yet.",
+      "pl": "Nie, jeszcze nie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Come on, man.\nI'll be waiting here until then, so hurry it up.",
+      "pl": "No dalej, człowieku.\nBędę czekał, więc pospiesz się."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hey, are you Kiryu?",
+      "pl": "Hej, czy ty jesteś Kiryu?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "And you are?",
+      "pl": "A ty kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "A kakemawari.\nYou've amassed quite the debt, Kiryu. It's up to 2両 now.\nI'm going to make sure you pay back every last coin.",
+      "pl": "Jestem kakemawari.\nNalegałeś długów, Kiryu. Sięgają już 2 ryo.\nZapewnię, że spłacisz każdą monetę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Hold on a moment.\nI don't remember running up any debts.",
+      "pl": "Poczekaj chwilę.\nNie pamiętam, żeby zadłużał się."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Don't play dumb with me.\nYou've been running wild all over town, making sure to let\neveryone know that you're \"Kiryu Kazumanosuke of Tatsuya.\"",
+      "pl": "Nie udawaj głupiego.\nBiegałeś po całym mieście, wszędzie rozpowiadając, że\njesteś \"Kiryu Kazumanosuke z Tatsuya.\""
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "What......?",
+      "pl": "Co......?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "So what will it be?\nYou gonna pay up? Or not?",
+      "pl": "Więc jak? Zapłacisz, czy nie?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "That wasn't me.\nI think someone else is out there using my name......",
+      "pl": "To nie ja.\nMyślę, że ktoś inny podszywa się pod moje nazwisko......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Hmph. If that's the case, then it's on you to find this guy and\nmake him pay up. Not my problem.",
+      "pl": "Hmph. Jeśli tak, to sam go znajdź i\nkaż mu zapłacić. Nie mój problem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Either way, I'm not leaving until I get paid back in full.",
+      "pl": "Tak czy siak, nie odpuszczę, dopóki nie otrzymam pełnej\nspłaty."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Fine...... I'll go find this impostor.\nAnything else you can tell me about this guy?\nIt'll be hard to catch him without a lead of some sort.",
+      "pl": "Dobrze...... Znajdę tego samozwańca.\nCzy możesz mi powiedzieć coś więcej o tym typie?\nBędzie ciężko go złapać bez żadnych wskazówek."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Hmm... let's see here. Well, he's in a lot of debt to my shop...\nAnd... I think he's run up a huge tab at the sakaya as well.",
+      "pl": "Hmm... zobaczmy. Cóż, ma spore długi w moim sklepie...\nI... myślę, że narobił też ogromny rachunek w sakaya."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "The sakaya, huh...\nGot it.",
+      "pl": "W sakaya, powiadasz...\nRozumiem."
+    }
+  ]
+}

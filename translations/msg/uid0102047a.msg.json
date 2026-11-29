@@ -1,0 +1,69 @@
+{
+  "file": "uid0102047a.msg",
+  "speakers_hint": [
+    "Gonza's Mother",
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "My son is such a fool, hanging around scoundrels like those...",
+      "pl": "Mój syn to kompletny głupiec, zadaje się z kanaliami..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...As promised, I didn't so much as scratch him with my sword.",
+      "pl": "...Jak obiecałem, nie zadałem mu nawet najmniejszej rany."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Right, I'm sorry for the trouble I caused you.\n...Thank you, truly.",
+      "pl": "W porządku, przepraszam za kłopoty, które sprawiłam.\n...Dziękuję, naprawdę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Now get up, my idiot son!\nPut that rope around your neck and take your hundred lashes!",
+      "pl": "Wstawaj, ty mój nieszczęsny syn!\nZałóż linę na szyję i przyjmij sto batów!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Aha!\nThat's definitely \"Gonza the Fraudster\"!",
+      "pl": "Aha!\nTo na pewno \"Gonza oszust\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 EXP."
+    }
+  ]
+}

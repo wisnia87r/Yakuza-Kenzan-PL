@@ -1,0 +1,137 @@
+{
+  "file": "uid00490064.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Okiku's Father"
+  ],
+  "line_count": 18,
+  "word_count": 140,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Is something wrong?",
+      "pl": "Czy coś się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh, it's terrible!\nMy daughter's gone missin'!",
+      "pl": "Och, to straszne!\nMoja córka zaginęła!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "She musta been kidnapped by loan sharks!",
+      "pl": "Pewnie porwali ją windykatorzy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...Or maybe she got into an accident!",
+      "pl": "A może miała wypadek!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Look, I don't know what happened, but she's been missin' for\ntwo days!",
+      "pl": "Posłuchaj, nie wiem, co się stało, ale zaginęła już\ndwa dni temu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...All I can offer you is some onigiri, but...\nWould ya please help me look for my daughter?",
+      "pl": "...Wszystko, co mogę ci zaoferować, to kilka onigiri,\nale...\nCzy mógłbyś mi pomóc poszukać mojej córki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Sorry, I don't have time for this right now.",
+      "pl": "Przepraszam, nie mam na to teraz czasu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...I see. Guess I'll have to look for her on my own then.",
+      "pl": "...Rozumiem. Chyba będę musiał szukać jej sam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "...All I can offer you is some onigiri, but...\nWould ya please help me look for my daughter?",
+      "pl": "...Wszystko, co mogę ci zaoferować, to kilka onigiri,\nale...\nCzy mógłbyś mi pomóc poszukać mojej córki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "All right, I'll help you.",
+      "pl": "Dobrze, pomogę ci."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Oh, you will!?\nThen please take these onigiri. They're my pride and joy!",
+      "pl": "Naprawdę?! \nTo proszę, weź te onigiri. To moja duma i chluba!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "You got three <Color:255,255,200,255>Onigiri<Color:Default>.",
+      "pl": "Otrzymałeś trzy <Color:255,255,200,255>Onigiri<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "My daughter's name is Okiku.\nI've got no leads to offer... but I'm countin' on ya!",
+      "pl": "Moja córka nazywa się Okiku.\nNie mam żadnych wskazówek... ale liczę na ciebie!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Help",
+      "pl": "Pomóż"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Help",
+      "pl": "Nie pomagaj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Help",
+      "pl": "Pomóż"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Help",
+      "pl": "Nie pomagaj"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "uid0083003a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Old Man"
+  ],
+  "line_count": 4,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, it's time to pay back what you owe.",
+      "pl": "Hej, czas spłacić dług."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hmm, it seems this urchin still hasn't learned his lesson.\nDon't you know who I am!?",
+      "pl": "Hmm, widzę, że ten szczur jeszcze się nie nauczył.\nNie wiesz, kim ja jestem?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I don't know and I don't care.\nNobody gets to run out on their bills.",
+      "pl": "Nie wiem i nie obchodzi mnie to.\nNikogo nie wypuszczę bez zapłaty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ugh, I've had enough of this disrespect.\nYou two, let's teach him a lesson!",
+      "pl": "Ugh, dosyć już tego braku szacunku!\nWy dwaj, nauczmy go lekcji!"
+    }
+  ]
+}

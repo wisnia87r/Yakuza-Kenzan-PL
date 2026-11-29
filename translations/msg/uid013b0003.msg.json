@@ -1,0 +1,120 @@
+{
+  "file": "uid013b0003.msg",
+  "speakers_hint": [],
+  "line_count": 16,
+  "word_count": 158,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "The next roll will be even.",
+      "pl": "Następny rzut będzie parzysty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The next roll will be odd.",
+      "pl": "Następny rzut będzie nieparzysty."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "The previous result will not repeat.\n(Valid for 15 rounds)",
+      "pl": "Poprzedni wynik się nie powtórzy.\n(Ważne przez 15 rund)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "An item can not be used twice in one game.",
+      "pl": "Przedmiotu nie można użyć więcej niż raz w jednej grze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "You have won at least 5 games.\n\"Guess One Number\" has been unlocked.",
+      "pl": "Wygrałeś co najmniej 5 gier.\nOdblokowano \"Zgadnij Jedną Liczbę\"."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "You have won at least 15 games.\n\"Guess Both Numbers\" has been unlocked.",
+      "pl": "Wygrałeś co najmniej 15 gier.\nOdblokowano \"Zgadnij Obie Liczby\"."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "You have won at least 25 games.\nThe ability to play against the house has been unlocked.",
+      "pl": "Wygrałeś co najmniej 25 gier.\nOdblokowano możliwość gry przeciwko kasynu."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You need 200 points to guess both dice rolls.",
+      "pl": "Potrzebujesz 200 punktów, żeby zgadywać oba rzuty\nkostką."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "The next roll will be Snake Eyes.",
+      "pl": "Następny rzut to dublet jedynek."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Win rate increased by 30％ for the next three games.",
+      "pl": "Szansa na wygraną wzrosła o 30% w następnych trzech\ngrach."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Betting limit increased.\nThe maximum bet is now 1,500 points.",
+      "pl": "Zwiększono limit zakładu.\nMaksymalny zakład to teraz 1500 punktów."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Betting limit increased.\nThe maximum bet is now 2,000 points.",
+      "pl": "Zwiększono limit zakładu.\nMaksymalny zakład to teraz 2000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Betting limit increased.\nThe maximum bet is now 3,000 points.",
+      "pl": "Zwiększono limit zakładu.\nMaksymalny zakład to teraz 3000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "You need 300 points to guess both dice rolls.",
+      "pl": "Potrzebujesz 300 punktów, żeby zgadywać oba rzuty\nkostką."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "You need 400 points to guess both dice rolls.",
+      "pl": "Potrzebujesz 400 punktów, żeby zgadywać oba rzuty\nkostką."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "You need 600 points to guess both dice rolls.",
+      "pl": "Potrzebujesz 600 punktów, żeby zgadywać oba rzuty\nkostką."
+    }
+  ]
+}

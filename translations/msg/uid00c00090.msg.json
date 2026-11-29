@@ -1,0 +1,142 @@
+{
+  "file": "uid00c00090.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Kintaro",
+    "dummy",
+    "Brat Leader",
+    "Local Child",
+    "Brat",
+    "Brats"
+  ],
+  "line_count": 18,
+  "word_count": 85,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, what's wrong?\nAre you all right?",
+      "pl": "Hej, co się stało?\nCzy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "*sob*... *sniff*... *sniff*...",
+      "pl": "*szloch*... *wąchanie*... *wąchanie*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(Did those kids do that to him...?)",
+      "pl": "(Czy to ci dzieciaki mu to zrobili...?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hey! What's going on here?",
+      "pl": "Hej! Co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "What's the matter, gramps!?",
+      "pl": "Co się stało, dziadku?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "He's such a clumsy idiot!",
+      "pl": "Ależ on jest niezgrabnym głupkiem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "He sure is!\nThat's why we named him \"Bakataro\"!",
+      "pl": "Zgadza się!\nTo dlatego nazwaliśmy go \"Bakataro\"!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Hey, Ho, Bakataro~!\nBack to the mountains~\nYou should go~!",
+      "pl": "Hej, Ho, Bakataro~!\nWracaj w góry~\nPowinieneś iść~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Go back-a-taro, Bakataro~!",
+      "pl": "Wracaj-a-taro, Bakataro~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Www... WAAAAAHH!",
+      "pl": "Www... WAAAAAHH!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "(What should I do here...)",
+      "pl": "(Co tu powinienem zrobić...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Hey! That's enough, you three!\nKeep misbehaving and you're all getting spanked!",
+      "pl": "Hej! Dosyć tego, wy troje!\nBędziecie tak się zachowywać, a dostaniecie lanie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Ahh!",
+      "pl": "Aaa!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Eek!",
+      "pl": "Eek!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "(Hmm... Guess I'll leave them alone...)",
+      "pl": "(Hmm... Chyba zostawię ich w spokoju...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "W-WAAAHH!",
+      "pl": "W-WAAAAAHH!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Scold Them",
+      "pl": "Zganić ich"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Interfere",
+      "pl": "Nie wtrącać się"
+    }
+  ]
+}

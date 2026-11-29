@@ -1,0 +1,46 @@
+{
+  "file": "uid004901be.msg",
+  "speakers_hint": [
+    "Gatekeeper Monk",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I take it you'll be participating in the tournament?",
+      "pl": "Rozumiem, że zamierzasz wziąć udział w turnieju?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, that's right.",
+      "pl": "Tak, tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Once the tournament has begun, there's no backing out in the\nmiddle of it.",
+      "pl": "Gdy turniej się rozpocznie, nie będzie już możliwości\nwycofania się w\njego trakcie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You'll be fighting all the way through to the finals, so you'd better\nmake sure you're fully prepared.",
+      "pl": "Będziesz walczył aż do finałów, więc lepiej dobrze się\nprzygotuj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Got it.",
+      "pl": "Jasne."
+    }
+  ]
+}

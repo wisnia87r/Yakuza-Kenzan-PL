@@ -1,0 +1,89 @@
+{
+  "cutscene": "c05_0150",
+  "par_file": "USRDIR/bin/auth/c05_0150/c05_0150.par",
+  "cmn_par": "C05_0150_cmn.par",
+  "line_count": 10,
+  "word_count": 62,
+  "entries": [
+    {
+      "track_offset": 24716,
+      "index": 0,
+      "start_frame": 51,
+      "end_frame": 163,
+      "en": "Before we get to that, may I ask you something?",
+      "pl": "Zanim przejdziemy do tego, czy mogę cię o coś zapytać?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 1,
+      "start_frame": 167,
+      "end_frame": 211,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 2,
+      "start_frame": 233,
+      "end_frame": 364,
+      "en": "Why are you looking for Miyamoto Musashi?",
+      "pl": "Dlaczego szukasz Miyamoto Musashiego?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 3,
+      "start_frame": 385,
+      "end_frame": 466,
+      "en": "...Why are you asking me that?",
+      "pl": "...A niby dlaczego pytasz mnie o to?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 4,
+      "start_frame": 510,
+      "end_frame": 650,
+      "en": "Because Miyamoto Musashi is right here in front of me...",
+      "pl": "Bo Miyamoto Musashi stoi tu przede mną..."
+    },
+    {
+      "track_offset": 24716,
+      "index": 5,
+      "start_frame": 796,
+      "end_frame": 910,
+      "en": "Your reaction tells me I'm right.",
+      "pl": "Twoja reakcja zdradza, że mam rację."
+    },
+    {
+      "track_offset": 24716,
+      "index": 6,
+      "start_frame": 933,
+      "end_frame": 1035,
+      "en": "You already knew?",
+      "pl": "Już wiedziałeś?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 7,
+      "start_frame": 1036,
+      "end_frame": 1172,
+      "en": "Well, I had my suspicions.",
+      "pl": "Miałem pewne podejrzenia."
+    },
+    {
+      "track_offset": 24716,
+      "index": 8,
+      "start_frame": 1233,
+      "end_frame": 1324,
+      "en": "How did you realize I was Musashi?",
+      "pl": "Jak poznałeś, że to ja jestem Musashim?"
+    },
+    {
+      "track_offset": 24716,
+      "index": 9,
+      "start_frame": 1439,
+      "end_frame": 1566,
+      "en": "Because I'm the one who drew this.",
+      "pl": "Bo to ja to namalowałem."
+    }
+  ]
+}

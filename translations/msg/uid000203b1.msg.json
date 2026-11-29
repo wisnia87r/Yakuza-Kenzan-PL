@@ -1,0 +1,109 @@
+{
+  "file": "uid000203b1.msg",
+  "speakers_hint": [
+    "Togarashi Girl's Father",
+    "dummy"
+  ],
+  "line_count": 14,
+  "word_count": 262,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "This togarashi poultice really seems to be working!\nA deep, tingling heat is spreadin' through my body...\nFeels like it's drawing the pain straight out of my back.",
+      "pl": "Ten okład z togarashi naprawdę działa!\nCiepło rozchodzi się po całym moim ciele...\nCzuję, jakby wyciągał ból prosto z moich pleców."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "My back still isn't better... I don't know what to do.\nDo you know of any good ways to heal your back?",
+      "pl": "Moje plecy nadal nie są w lepszym stanie... Nie wiem już, co\nrobić. Czy znasz jakieś sposoby na leczenie bólu pleców?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Really!? An inventor friend of yours made something\nfrom togarashi to ease my back pain?",
+      "pl": "Naprawdę!? Twój przyjaciel-wynalazca stworzył coś\nz togarashi,\nby złagodzić mój ból pleców?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "You handed over the <Color:255,255,200,255>Togarashi Poultice<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Okład z Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "I'll try sticking this on my back right away...!",
+      "pl": "Spróbuję natychmiast przyłożyć to na plecy...!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...Oh, the spot where I put it is all warm and toasty... it seems\nlike it'll work! If this actually works, I'll be eternally grateful!",
+      "pl": "...Och, miejsce, gdzie to przyłożyłem, jest ciepłe\ni przyjemne... Wygląda na to, że to zadziała! Jeśli to\nnaprawdę pomoże, będę wdzięczny do końca życia!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "If ya know of any good way to heal my back, could you please\ntell me? I'm worried that if this goes on any longer, I'll end up\nbedridden forever.",
+      "pl": "Jeśli wiesz o jakimś dobrym sposobie na wyleczenie moich\npleców, proszę, powiedz mi. Martwię się, że jeśli to potrwa\ndłużej, skończę przykutym do łóżka na zawsze."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "I heard ya saved my daughter from those ruffians the other day.\nThank ya very, very much.",
+      "pl": "Słyszałem, że uratowałeś moją córkę przed tymi łotrami\nod kilku dni. Bardzo, bardzo ci dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "I know this isn't much, but...\nPlease take it.",
+      "pl": "Wiem, że to niewiele, ale...\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>Togarashi Set<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zestaw Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Forgive me, this is all I have to offer...\nEver since I hurt my back I've been bedridden, it's caused my\ndaughter a great deal of trouble.",
+      "pl": "Przepraszam, to wszystko, co mogę ci zaoferować...\nOdkąd zraniłem plecy, jestem przykutym do łóżka, co\nsprawia wiele kłopotów mojej córce."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "If only my back would get better soon...\nbut the darn thing just won't heal, and it's got me worried.",
+      "pl": "Gdyby tylko moje plecy szybko się wyleczyły...\nales to przeklęte coś w ogóle nie chce się goić i martwię\nsię."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "I wish I had more money, so I could buy some medicine for my\nback... But I can't be hopin' for that kind of income right now.",
+      "pl": "Chciałbym mieć więcej pieniędzy, żeby kupić jakieś\nlekarstwa\nna plecy... Ale nie mogę na to liczyć w obecnej sytuacji."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "That's why I'm tryin' not to move too much.\nI want to get better soon so I can help my daughter again.",
+      "pl": "Dlatego staram się za bardzo nie ruszać.\nChcę szybko wyzdrowieć, żeby móc znowu pomagać mojej\ncórce."
+    }
+  ]
+}

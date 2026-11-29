@@ -1,0 +1,95 @@
+{
+  "file": "uid00b001fb.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu"
+  ],
+  "line_count": 12,
+  "word_count": 125,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey man, would ya like to buy this drawing I've got?\nI purchased it from some foreign merchant.\nSupposedly it's a design plan for some kinda mechanism.",
+      "pl": "Hej, nie chciałbyś kupić tego szkicu?\nZakupiłem go od jakiegoś zagranicznego kupca.\nPonoć to plan jakiegoś mechanizmu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I thought it'd fetch a lot if I brought it here, but when I showed\nit to the clerk, he said it was worth almost nothing...",
+      "pl": "Myślałem, że tu sporo za niego dostanę, ale kiedy\npokazałem go urzędnikowi, powiedział, że jest prawie\nbezwartościowy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But what do you think?\nWould ya buy this <Color:255,255,200,255>Schematic of a Clock<Color:Default> for 2,000文?",
+      "pl": "Ale co pan o tym sądzi?\nCzy kupiłby pan ten <Color:255,255,200,255>Szkic Mechanizmu Zegarowego<Color:Default> za 2 000\nmon?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Okay, I'll buy it.",
+      "pl": "Dobrze, kupuję to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Really!?\nThanks a bunch!",
+      "pl": "Naprawdę!?\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Schematic of a Clock<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>Szkic Mechanizmu Zegarowego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "So there really are people interested in contraptions like this.\nSee ya!",
+      "pl": "Więc jednak są ludzie zainteresowani takimi wynalazkami.\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Man, you don't even have enough money...\nQuit teasin' me!",
+      "pl": "Panie, nie ma pan nawet wystarczająco pieniędzy...\nNie żartuj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Oh, I see...\nI wonder if there's anyone out there who's interested in\nmechanical contraptions...",
+      "pl": "Rozumiem...\nZastanawiam się, czy znajdzie się ktoś zainteresowany\nmechanicznymi urządzeniami..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

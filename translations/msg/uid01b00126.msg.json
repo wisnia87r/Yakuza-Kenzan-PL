@@ -1,0 +1,232 @@
+{
+  "file": "uid01b00126.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Dog",
+    "Man",
+    "Pochitaro",
+    "00b00127",
+    "Yosuke"
+  ],
+  "line_count": 31,
+  "word_count": 158,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(He doesn't seem vicious...\n Should I give him food like the man suggested?)",
+      "pl": "(Nie wygląda na groźnego...\n Może powinienem go nakarmić, jak radził ten człowiek?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "What should I feed him?",
+      "pl": "Czym go nakarmić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You fed the dog.",
+      "pl": "Nakarmiono psa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Grrr...",
+      "pl": "Grrr..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(He didn't want to eat it...\n What a waste of food...)",
+      "pl": "(Nie chciał tego jeść...\n Szkoda jedzenia...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(What should I do now...?)",
+      "pl": "(Co teraz ze sobą zrobić...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(Maybe I should try feeding him something else...)",
+      "pl": "(Może spróbuję go nakarmić czymś innym...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "(No, I'll leave it for now...)",
+      "pl": "(Nie, zostawię to na razie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Well, this is a pain...\n Should I try feeding him again?)",
+      "pl": "(No cóż za fatyga...\n Może powinienem spróbować go jeszcze raz nakarmić?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What should I feed him?",
+      "pl": "Czym go nakarmić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You fed the dog.",
+      "pl": "Nakarmiono psa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Grrrrrr...",
+      "pl": "Grrrrrr..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(He didn't want to eat it...\n Yet another waste of food...)",
+      "pl": "(Nie chciał tego jeść...\n Znowu zmarnowane jedzenie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(Hmm...\n What should I do now...?)",
+      "pl": "(Hmm...\n Co teraz mam robić...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "(Maybe I should give him something else to eat...)",
+      "pl": "(Może powinienem dać mu coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "(No, I'll leave it for now...)",
+      "pl": "(Nie, zostawię to na razie...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey!\nPochitaro!",
+      "pl": "Hej!\nPochitaro!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Woof! Woof!",
+      "pl": "Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "W-Well, it all worked out in the end...\nI never would've gotten it back without you.\nReally... thank you.",
+      "pl": "No cóż, wszystko dobrze się skończyło...\nNigdy bym tego nie odzyskał bez twojej pomocy.\nNaprawdę... dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Here's the reward I promised ya.",
+      "pl": "Oto nagroda, którą ci obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "See ya!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1,500 EXP."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Feed Him",
+      "pl": "Nakarm go"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Feed Him",
+      "pl": "Nie karm go"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Feed Him",
+      "pl": "Nakarm go"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Feed Him",
+      "pl": "Nie karm go"
+    }
+  ]
+}

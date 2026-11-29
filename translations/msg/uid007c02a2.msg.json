@@ -1,0 +1,25 @@
+{
+  "file": "uid007c02a2.msg",
+  "speakers_hint": [
+    "Yoshioka Student",
+    "0"
+  ],
+  "line_count": 2,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I knew there was something off about you from the day you joined.\nTo think you were Miyamoto Musashi all along......",
+      "pl": "Wiedziałem, że coś z tobą nie tak od dnia, w którym do nas\ndołączyłeś.\nŻebyś okazał się Miyamoto Musashim..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "If you intend to stand in our way, I'll show you no mercy!\nYour life ends here!",
+      "pl": "Jeśli chcesz stanąć nam na drodze, nie okażę ci litości!\nTwoje życie kończy się tutaj!"
+    }
+  ]
+}

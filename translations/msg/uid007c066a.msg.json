@@ -1,0 +1,24 @@
+{
+  "file": "uid007c066a.msg",
+  "speakers_hint": [
+    "Old Man"
+  ],
+  "line_count": 2,
+  "word_count": 14,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Looking for Koetsu's place?",
+      "pl": "Szukasz siedziby Koetsu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "See that alley across the street?\nIt's just down there.",
+      "pl": "Widzisz tamtą alejkę po drugiej stronie ulicy?\nJest na samym jej końcu."
+    }
+  ]
+}

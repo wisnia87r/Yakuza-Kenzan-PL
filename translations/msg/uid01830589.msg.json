@@ -1,0 +1,47 @@
+{
+  "file": "uid01830589.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Phew, I managed to take down Monnosuke and his gang.)",
+      "pl": "(...Uff, udało mi się rozprawić z Monnosukem i jego\nbandą.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Aha!\nThat's definitely \"Monnosuke of Rakugai\"!",
+      "pl": "Aha!\nTo na pewno \"Monnosuke z Rakugai\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

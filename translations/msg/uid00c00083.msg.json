@@ -1,0 +1,24 @@
+{
+  "file": "uid00c00083.msg",
+  "speakers_hint": [
+    "Samurai on Warrior's Pilgrimage"
+  ],
+  "line_count": 2,
+  "word_count": 48,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I knew my warrior's pilgrimage would be tough, but I never\nimagined hearing of an onryo right here in Kyo.\nThis could be the perfect chance to test my skills!",
+      "pl": "Wiedziałem, że pielgrzymka wojownika będzie trudna, ale nie\nspodziewałem się usłyszeć o onryo tutaj, w Kioto. Może to\nidealna okazja, by wystawić moje umiejętności na próbę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "They're saying this onryo's extremely strong...\nThis is my chance! I'll be the one to take it down!",
+      "pl": "Mówią, że to onryo jest niezwykle silne...\nTo moja szansa! Sam je pokonam!"
+    }
+  ]
+}

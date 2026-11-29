@@ -1,0 +1,25 @@
+{
+  "file": "uid00020147.msg",
+  "speakers_hint": [
+    "Well-Informed Man",
+    "Gion Regular"
+  ],
+  "line_count": 2,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Did you hear?\nThey're saying that girl died from some illness going around.",
+      "pl": "Słyszałeś?\nMówią, że ta dziewczyna zmarła na jakąś chorobę, która się\nroznosi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Really? And she was finally getting some good customers too...",
+      "pl": "Naprawdę? I akurat zaczynała mieć dobrych klientów..."
+    }
+  ]
+}

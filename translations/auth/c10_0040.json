@@ -1,0 +1,137 @@
+{
+  "cutscene": "c10_0040",
+  "par_file": "USRDIR/bin/auth/c10_0040/c10_0040.par",
+  "cmn_par": "C10_0040_cmn.par",
+  "line_count": 16,
+  "word_count": 94,
+  "entries": [
+    {
+      "track_offset": 28800,
+      "index": 0,
+      "start_frame": 821,
+      "end_frame": 920,
+      "en": "...That should do it.",
+      "pl": "To powinno wystarczyć."
+    },
+    {
+      "track_offset": 28800,
+      "index": 1,
+      "start_frame": 994,
+      "end_frame": 1094,
+      "en": "Hm? Is something wrong, Oharu?",
+      "pl": "Hm? Coś cię trapi, Oharu?"
+    },
+    {
+      "track_offset": 28800,
+      "index": 2,
+      "start_frame": 1109,
+      "end_frame": 1188,
+      "en": "No... it's nothing...",
+      "pl": "Nie... nic takiego..."
+    },
+    {
+      "track_offset": 28800,
+      "index": 3,
+      "start_frame": 1191,
+      "end_frame": 1391,
+      "en": "Still, it was quite a shock to\nfind out he's Miyamoto Musashi.",
+      "pl": "Mimo wszystko, to był niemały szok dowiedzieć się, że to Miyamoto\nMusashi."
+    },
+    {
+      "track_offset": 28800,
+      "index": 4,
+      "start_frame": 1399,
+      "end_frame": 1444,
+      "en": "Mm...",
+      "pl": "Mm..."
+    },
+    {
+      "track_offset": 28800,
+      "index": 5,
+      "start_frame": 1492,
+      "end_frame": 1677,
+      "en": "Well, whoever he is, it's got nothing to do with us.",
+      "pl": "Cokolwiek by to nie było, nas to nie obchodzi."
+    },
+    {
+      "track_offset": 28800,
+      "index": 6,
+      "start_frame": 1680,
+      "end_frame": 1726,
+      "en": "Right?",
+      "pl": "Prawda?"
+    },
+    {
+      "track_offset": 28800,
+      "index": 7,
+      "start_frame": 1862,
+      "end_frame": 1974,
+      "en": "Well, I better head back to the shop for a bit.",
+      "pl": "No to wrócę na chwilę do sklepu."
+    },
+    {
+      "track_offset": 28800,
+      "index": 8,
+      "start_frame": 1975,
+      "end_frame": 2128,
+      "en": "I'll get an earful from the Okami\nif I don't explain the situation.",
+      "pl": "Okami urządzi mi piekło, jeśli nie wytłumaczę sytuacji."
+    },
+    {
+      "track_offset": 28800,
+      "index": 9,
+      "start_frame": 2131,
+      "end_frame": 2171,
+      "en": "I'll go with you.",
+      "pl": "Pójdę z tobą."
+    },
+    {
+      "track_offset": 28800,
+      "index": 10,
+      "start_frame": 2172,
+      "end_frame": 2208,
+      "en": "No, no.",
+      "pl": "Nie, nie."
+    },
+    {
+      "track_offset": 28800,
+      "index": 11,
+      "start_frame": 2209,
+      "end_frame": 2300,
+      "en": "You stay here and keep an eye on him.",
+      "pl": "Zostań tutaj i go pilnuj."
+    },
+    {
+      "track_offset": 28800,
+      "index": 12,
+      "start_frame": 2297,
+      "end_frame": 2394,
+      "en": "If anything happens, give me a shout.",
+      "pl": "Jeśli coś się wydarzy, krzyknij."
+    },
+    {
+      "track_offset": 28800,
+      "index": 13,
+      "start_frame": 2392,
+      "end_frame": 2434,
+      "en": "Okay...",
+      "pl": "Dobrze..."
+    },
+    {
+      "track_offset": 28800,
+      "index": 14,
+      "start_frame": 2435,
+      "end_frame": 2529,
+      "en": "All right, I'll be back later.",
+      "pl": "Dobrze, wrócę później."
+    },
+    {
+      "track_offset": 28800,
+      "index": 15,
+      "start_frame": 2993,
+      "end_frame": 3152,
+      "en": "Kiryu-san is... Miyamoto Musashi...",
+      "pl": "Kiryu-san to... Miyamoto Musashi..."
+    }
+  ]
+}

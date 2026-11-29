@@ -1,0 +1,201 @@
+{
+  "cutscene": "c01_0120",
+  "par_file": "USRDIR/bin/auth/c01_0120/c01_0120.par",
+  "cmn_par": "C01_0120_cmn.par",
+  "line_count": 24,
+  "word_count": 134,
+  "entries": [
+    {
+      "track_offset": 35780,
+      "index": 0,
+      "start_frame": 61,
+      "end_frame": 121,
+      "en": "That's everything.",
+      "pl": "To wszystko."
+    },
+    {
+      "track_offset": 35780,
+      "index": 1,
+      "start_frame": 130,
+      "end_frame": 218,
+      "en": "The rest is up to you.",
+      "pl": "Reszta zależy od ciebie."
+    },
+    {
+      "track_offset": 35780,
+      "index": 2,
+      "start_frame": 241,
+      "end_frame": 279,
+      "en": "Understood.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 35780,
+      "index": 3,
+      "start_frame": 578,
+      "end_frame": 712,
+      "en": "Here's to a successful mission.",
+      "pl": "Życzę powodzenia w misji."
+    },
+    {
+      "track_offset": 35780,
+      "index": 4,
+      "start_frame": 1000,
+      "end_frame": 1116,
+      "en": "Miyamoto Musashi... Majima Gorohachi...",
+      "pl": "Miyamoto Musashi... Majima Gorohachi..."
+    },
+    {
+      "track_offset": 35780,
+      "index": 5,
+      "start_frame": 1132,
+      "end_frame": 1232,
+      "en": "The two of you are fine swordsmen.",
+      "pl": "Obydwoje jesteście znakomitymi miecznikami."
+    },
+    {
+      "track_offset": 35780,
+      "index": 6,
+      "start_frame": 1297,
+      "end_frame": 1468,
+      "en": "I regret having to send you on this mission.",
+      "pl": "Żałuję, że muszę was wysyłać na to zadanie."
+    },
+    {
+      "track_offset": 35780,
+      "index": 7,
+      "start_frame": 1478,
+      "end_frame": 1527,
+      "en": "Hey, hey!",
+      "pl": "Hej, hej!"
+    },
+    {
+      "track_offset": 35780,
+      "index": 8,
+      "start_frame": 1534,
+      "end_frame": 1648,
+      "en": "Why're ya talkin' like ya didn't\nrecruit us yourself, Commander Marume?",
+      "pl": "Czemu mówisz, jakbyś nas sam\nnie werbował, Komandorze Marume?"
+    },
+    {
+      "track_offset": 35780,
+      "index": 9,
+      "start_frame": 1665,
+      "end_frame": 1725,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "track_offset": 35780,
+      "index": 10,
+      "start_frame": 1735,
+      "end_frame": 1909,
+      "en": "Besides, you don't think we're going to get\nkilled before the fight's even begun, do you?",
+      "pl": "Bo nie sądzisz chyba, że zginiemy,\nzanim walka się rozpocznie, prawda?"
+    },
+    {
+      "track_offset": 35780,
+      "index": 11,
+      "start_frame": 1923,
+      "end_frame": 2013,
+      "en": "No, of course not...",
+      "pl": "Nie, oczywiście, że nie..."
+    },
+    {
+      "track_offset": 35780,
+      "index": 12,
+      "start_frame": 2279,
+      "end_frame": 2379,
+      "en": "Well then, it's about time for me to leave.",
+      "pl": "W takim razie czas, żebym się żegnał."
+    },
+    {
+      "track_offset": 35780,
+      "index": 13,
+      "start_frame": 2686,
+      "end_frame": 2736,
+      "en": "...Live on.",
+      "pl": "...Żyj."
+    },
+    {
+      "track_offset": 35780,
+      "index": 14,
+      "start_frame": 2742,
+      "end_frame": 2774,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 35780,
+      "index": 15,
+      "start_frame": 2854,
+      "end_frame": 2948,
+      "en": "If you die, it's all over.",
+      "pl": "Jeśli umrzecie, wszystko będzie stracone."
+    },
+    {
+      "track_offset": 35780,
+      "index": 16,
+      "start_frame": 2986,
+      "end_frame": 3119,
+      "en": "When you're left with no other option, run away.",
+      "pl": "Gdy nie pozostanie ci żadna inna opcja, uciekaj."
+    },
+    {
+      "track_offset": 35780,
+      "index": 17,
+      "start_frame": 3242,
+      "end_frame": 3305,
+      "en": "Is something funny?",
+      "pl": "Coś cię śmieszy?"
+    },
+    {
+      "track_offset": 35780,
+      "index": 18,
+      "start_frame": 3358,
+      "end_frame": 3434,
+      "en": "What's with you all of a sudden, Marume-san?",
+      "pl": "Co się z tobą dzieje, Marume-san?"
+    },
+    {
+      "track_offset": 35780,
+      "index": 19,
+      "start_frame": 3468,
+      "end_frame": 3612,
+      "en": "Really! Thinkin' we're gonna die, then\ntelling us to stay alive and run away...",
+      "pl": "Naprawdę! Najpierw myślisz, że zginiemy,\na potem każesz nam żyć i uciekać..."
+    },
+    {
+      "track_offset": 35780,
+      "index": 20,
+      "start_frame": 3618,
+      "end_frame": 3694,
+      "en": "You're actin' strange.",
+      "pl": "Dziwnie się zachowujesz."
+    },
+    {
+      "track_offset": 35780,
+      "index": 21,
+      "start_frame": 3772,
+      "end_frame": 3832,
+      "en": "Maybe so...",
+      "pl": "Może i tak..."
+    },
+    {
+      "track_offset": 35780,
+      "index": 22,
+      "start_frame": 3852,
+      "end_frame": 3939,
+      "en": "The sake must be getting to me.",
+      "pl": "Sake chyba już działa."
+    },
+    {
+      "track_offset": 35780,
+      "index": 23,
+      "start_frame": 3993,
+      "end_frame": 4052,
+      "en": "Goodbye.",
+      "pl": "Żegnam."
+    }
+  ]
+}

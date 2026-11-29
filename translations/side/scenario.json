@@ -1,0 +1,1304 @@
+{
+  "kind": "scenario",
+  "file": "USRDIR/bin/scenario/scenario.bin",
+  "count": 162,
+  "entries": [
+    {
+      "off": 175008,
+      "ptrs": [
+        44460
+      ],
+      "en": "The Pleasure District Gion",
+      "pl": "Dzielnica Rozkoszy Gion"
+    },
+    {
+      "off": 175035,
+      "ptrs": [
+        44540
+      ],
+      "en": "Kiryu and Yoshino",
+      "pl": "Kiryu i Yoshino"
+    },
+    {
+      "off": 175053,
+      "ptrs": [
+        45916
+      ],
+      "en": "Trouble at the Gate",
+      "pl": "Kłopoty przy Bramie"
+    },
+    {
+      "off": 175073,
+      "ptrs": [
+        46060
+      ],
+      "en": "Unusual Customer",
+      "pl": "Niezwykły Klient"
+    },
+    {
+      "off": 175090,
+      "ptrs": [
+        46140
+      ],
+      "en": "Startling Request",
+      "pl": "Zaskakująca Prośba"
+    },
+    {
+      "off": 175108,
+      "ptrs": [
+        46380
+      ],
+      "en": "A Young Girl's Resolve",
+      "pl": "Determinacja Młodej Dziewczyny"
+    },
+    {
+      "off": 175131,
+      "ptrs": [
+        46508
+      ],
+      "en": "Early Summer, 1600 AD",
+      "pl": "Początek Lata, 1600 Roku"
+    },
+    {
+      "off": 175153,
+      "ptrs": [
+        48476
+      ],
+      "en": "Test Complete",
+      "pl": "Test Zakończony"
+    },
+    {
+      "off": 175167,
+      "ptrs": [
+        48556
+      ],
+      "en": "Unresolved Frustration",
+      "pl": "Niezaspokojona Frustracja"
+    },
+    {
+      "off": 175190,
+      "ptrs": [
+        48812
+      ],
+      "en": "Heart Set",
+      "pl": "Ustalony Cel"
+    },
+    {
+      "off": 175200,
+      "ptrs": [
+        48892
+      ],
+      "en": "Explosive Situation",
+      "pl": "Wyjątkowo Niebezpieczna Sytuacja"
+    },
+    {
+      "off": 175220,
+      "ptrs": [
+        49148
+      ],
+      "en": "Nankobo Tenkai",
+      "pl": "Nankobo Tenkai"
+    },
+    {
+      "off": 175235,
+      "ptrs": [
+        49420
+      ],
+      "en": "A Toast",
+      "pl": "Toast"
+    },
+    {
+      "off": 175243,
+      "ptrs": [
+        49500
+      ],
+      "en": "Surprise Attack",
+      "pl": "Niespodziewany Atak"
+    },
+    {
+      "off": 175259,
+      "ptrs": [
+        49580
+      ],
+      "en": "Sensation of Killing",
+      "pl": "Poczucie Zabójstwa"
+    },
+    {
+      "off": 175280,
+      "ptrs": [
+        50476
+      ],
+      "en": "Assassination",
+      "pl": "Zamach"
+    },
+    {
+      "off": 175294,
+      "ptrs": [
+        50588
+      ],
+      "en": "Meeting Point",
+      "pl": "Miejsce Spotkania"
+    },
+    {
+      "off": 175308,
+      "ptrs": [
+        50908
+      ],
+      "en": "Emerging Desire",
+      "pl": "Narastające Pragnienie"
+    },
+    {
+      "off": 175324,
+      "ptrs": [
+        51148
+      ],
+      "en": "Marume's Betrayal",
+      "pl": "Zdrada Marume"
+    },
+    {
+      "off": 175342,
+      "ptrs": [
+        51420
+      ],
+      "en": "Dual Sword Awakening",
+      "pl": "Przebudzenie Podwójnego Miecza"
+    },
+    {
+      "off": 175363,
+      "ptrs": [
+        51820
+      ],
+      "en": "Destiny Begins",
+      "pl": "Początek Przeznaczenia"
+    },
+    {
+      "off": 175378,
+      "ptrs": [
+        51932
+      ],
+      "en": "Memento Sword",
+      "pl": "Miecz Wspomnień"
+    },
+    {
+      "off": 175392,
+      "ptrs": [
+        52012
+      ],
+      "en": "After the Escape",
+      "pl": "Po Ucieczce"
+    },
+    {
+      "off": 175409,
+      "ptrs": [
+        52236
+      ],
+      "en": "Parting of Friends",
+      "pl": "Rozstanie Przyjaciół"
+    },
+    {
+      "off": 175428,
+      "ptrs": [
+        52316
+      ],
+      "en": "Unrequited",
+      "pl": "Niespełnione Uczucie"
+    },
+    {
+      "off": 175439,
+      "ptrs": [
+        52588
+      ],
+      "en": "Feast",
+      "pl": "Uczta"
+    },
+    {
+      "off": 175445,
+      "ptrs": [
+        52828
+      ],
+      "en": "Longing",
+      "pl": "Tęsknota"
+    },
+    {
+      "off": 175453,
+      "ptrs": [
+        53052
+      ],
+      "en": "Fate of a Swordsman",
+      "pl": "Los Szermierza"
+    },
+    {
+      "off": 175473,
+      "ptrs": [
+        53132
+      ],
+      "en": "Abandoning the Sword",
+      "pl": "Porzucenie Miecza"
+    },
+    {
+      "off": 175494,
+      "ptrs": [
+        53212
+      ],
+      "en": "A Moment of Respite",
+      "pl": "Chwila Wytchnienia"
+    },
+    {
+      "off": 175514,
+      "ptrs": [
+        53292
+      ],
+      "en": "Bell Charms",
+      "pl": "Dzwoneczki Szczęścia"
+    },
+    {
+      "off": 175526,
+      "ptrs": [
+        53372
+      ],
+      "en": "Bad News",
+      "pl": "Zła Wiadomość"
+    },
+    {
+      "off": 175535,
+      "ptrs": [
+        53500
+      ],
+      "en": "Bounty",
+      "pl": "Nagroda za głowę"
+    },
+    {
+      "off": 175542,
+      "ptrs": [
+        53724
+      ],
+      "en": "Fleeting Life",
+      "pl": "Przemijające życie"
+    },
+    {
+      "off": 175556,
+      "ptrs": [
+        53868
+      ],
+      "en": "On the Run",
+      "pl": "W ucieczce"
+    },
+    {
+      "off": 175567,
+      "ptrs": [
+        54092
+      ],
+      "en": "Enter the Monk",
+      "pl": "Pojawia się mnich"
+    },
+    {
+      "off": 175582,
+      "ptrs": [
+        54172
+      ],
+      "en": "Inside the Shrine",
+      "pl": "Wewnątrz świątyni"
+    },
+    {
+      "off": 175600,
+      "ptrs": [
+        54380
+      ],
+      "en": "Directions to Gion",
+      "pl": "Wskazówki do Gion"
+    },
+    {
+      "off": 175619,
+      "ptrs": [
+        54636
+      ],
+      "en": "Where Money Talks",
+      "pl": "Gdzie pieniądz rządzi"
+    },
+    {
+      "off": 175637,
+      "ptrs": [
+        54844
+      ],
+      "en": "Gion's Entry Requirements",
+      "pl": "Warunki wstępu do Gion"
+    },
+    {
+      "off": 175663,
+      "ptrs": [
+        55228
+      ],
+      "en": "Like a Flower",
+      "pl": "Jak kwiat"
+    },
+    {
+      "off": 175677,
+      "ptrs": [
+        55308
+      ],
+      "en": "Evening Drinks",
+      "pl": "Wieczorne Drinki"
+    },
+    {
+      "off": 175692,
+      "ptrs": [
+        55548
+      ],
+      "en": "The 500 Ryo Woman",
+      "pl": "Kobieta za 500 ryo"
+    },
+    {
+      "off": 175710,
+      "ptrs": [
+        55724
+      ],
+      "en": "First Job",
+      "pl": "Pierwsza praca"
+    },
+    {
+      "off": 175720,
+      "ptrs": [
+        55948
+      ],
+      "en": "Musashi's Decision",
+      "pl": "Decyzja Musashiego"
+    },
+    {
+      "off": 175739,
+      "ptrs": [
+        56044
+      ],
+      "en": "Tatsuya's Grand Opening",
+      "pl": "Uroczyste otwarcie Tatsuya"
+    },
+    {
+      "off": 175763,
+      "ptrs": [
+        56268
+      ],
+      "en": "A Gift",
+      "pl": "Prezent"
+    },
+    {
+      "off": 175770,
+      "ptrs": [
+        56444
+      ],
+      "en": "Kiryu Kazumanosuke",
+      "pl": "Kiryu Kazumanosuke"
+    },
+    {
+      "off": 175789,
+      "ptrs": [
+        57020
+      ],
+      "en": "Back to 1605...",
+      "pl": "Powrót do Roku 1605..."
+    },
+    {
+      "off": 175805,
+      "ptrs": [
+        57196
+      ],
+      "en": "The One Ryo Girl",
+      "pl": "Dziewczyna za Jeden Ryo"
+    },
+    {
+      "off": 175822,
+      "ptrs": [
+        57372
+      ],
+      "en": "Ito's Support",
+      "pl": "Wsparcie Ito"
+    },
+    {
+      "off": 175836,
+      "ptrs": [
+        57516
+      ],
+      "en": "Wakizashi",
+      "pl": "Wakizashi"
+    },
+    {
+      "off": 175846,
+      "ptrs": [
+        57596
+      ],
+      "en": "Reminders of Another",
+      "pl": "Echa Przeszłości"
+    },
+    {
+      "off": 175867,
+      "ptrs": [
+        57676
+      ],
+      "en": "The Search Begins",
+      "pl": "Rozpoczyna się poszukiwanie"
+    },
+    {
+      "off": 175885,
+      "ptrs": [
+        58636
+      ],
+      "en": "Hon'ami Koetsu, Artist",
+      "pl": "Hon'ami Koetsu, Artysta"
+    },
+    {
+      "off": 175908,
+      "ptrs": [
+        58716
+      ],
+      "en": "Koetsu's Other Side",
+      "pl": "Inna strona Koetsua"
+    },
+    {
+      "off": 175928,
+      "ptrs": [
+        59404
+      ],
+      "en": "Den of Thieves",
+      "pl": "Lairo Złodziei"
+    },
+    {
+      "off": 175943,
+      "ptrs": [
+        60060
+      ],
+      "en": "Shishido Baiken's Kusarigama",
+      "pl": "Kusarigama Shishido Baikena"
+    },
+    {
+      "off": 175972,
+      "ptrs": [
+        60444
+      ],
+      "en": "Unreadable",
+      "pl": "Niezrozumiałe"
+    },
+    {
+      "off": 175983,
+      "ptrs": [
+        60620
+      ],
+      "en": "We'll Meet Again",
+      "pl": "Do zobaczenia jeszcze raz"
+    },
+    {
+      "off": 176000,
+      "ptrs": [
+        60988
+      ],
+      "en": "Unexpected Connection",
+      "pl": "Nieoczekiwane powiązanie"
+    },
+    {
+      "off": 176022,
+      "ptrs": [
+        61276
+      ],
+      "en": "Next Move",
+      "pl": "Następny ruch"
+    },
+    {
+      "off": 176032,
+      "ptrs": [
+        61404,
+        62156
+      ],
+      "en": "Yoshioka Entrance Exam",
+      "pl": "Egzamin wstępny do Yoshioka Dojo"
+    },
+    {
+      "off": 176055,
+      "ptrs": [
+        61548
+      ],
+      "en": "Yujo Behind the Scenes",
+      "pl": "Yujo zza kulis"
+    },
+    {
+      "off": 176078,
+      "ptrs": [
+        62444
+      ],
+      "en": "Prestigious Recognition",
+      "pl": "Prestiżowe Uznanie"
+    },
+    {
+      "off": 176102,
+      "ptrs": [
+        62652
+      ],
+      "en": "Real Swords",
+      "pl": "Prawdziwe Katany"
+    },
+    {
+      "off": 176114,
+      "ptrs": [
+        62908
+      ],
+      "en": "Seijuro's True Motives",
+      "pl": "Prawdziwe Motywy Seijuro"
+    },
+    {
+      "off": 176137,
+      "ptrs": [
+        63196
+      ],
+      "en": "Awakening Instincts",
+      "pl": "Przebudzające się Instynkty"
+    },
+    {
+      "off": 176157,
+      "ptrs": [
+        63372
+      ],
+      "en": "Ito's Visit",
+      "pl": "Wizytacja Ito"
+    },
+    {
+      "off": 176169,
+      "ptrs": [
+        63548
+      ],
+      "en": "Kiryu vs. Ito",
+      "pl": "Kiryu kontra Ito"
+    },
+    {
+      "off": 176183,
+      "ptrs": [
+        63788
+      ],
+      "en": "Outcome",
+      "pl": "Wynik"
+    },
+    {
+      "off": 176191,
+      "ptrs": [
+        63868
+      ],
+      "en": "A Man Named Ito Ittosai",
+      "pl": "Człowiek o Imieniu Ito Ittosai"
+    },
+    {
+      "off": 176215,
+      "ptrs": [
+        64028
+      ],
+      "en": "A Swordsman's True Feelings",
+      "pl": "Prawdziwe Uczucia Szermierza"
+    },
+    {
+      "off": 176243,
+      "ptrs": [
+        64460
+      ],
+      "en": "At Loggerheads",
+      "pl": "Na Ostrzu Noża"
+    },
+    {
+      "off": 176258,
+      "ptrs": [
+        64876
+      ],
+      "en": "Sekigahara Reunion",
+      "pl": "Spotkanie w Sekigaharze"
+    },
+    {
+      "off": 176277,
+      "ptrs": [
+        65292
+      ],
+      "en": "Plea to the Okami",
+      "pl": "Błaganie do Okami"
+    },
+    {
+      "off": 176295,
+      "ptrs": [
+        65564
+      ],
+      "en": "Infiltrating Tsuruya",
+      "pl": "Infiltracja Tsuruya"
+    },
+    {
+      "off": 176316,
+      "ptrs": [
+        65644
+      ],
+      "en": "Tsuruya Ablaze",
+      "pl": "Tsuruya w Płomieniach"
+    },
+    {
+      "off": 176331,
+      "ptrs": [
+        66620
+      ],
+      "en": "Kojiro's Shadows",
+      "pl": "Cienie Kojiro"
+    },
+    {
+      "off": 176348,
+      "ptrs": [
+        66988
+      ],
+      "en": "Sound of a Bell",
+      "pl": "Dźwięk Dzwonu"
+    },
+    {
+      "off": 176364,
+      "ptrs": [
+        67196
+      ],
+      "en": "Morning After",
+      "pl": "Poranek po bitwie"
+    },
+    {
+      "off": 176378,
+      "ptrs": [
+        67868
+      ],
+      "en": "Bell of Enmity",
+      "pl": "Dzwon Nienawiści"
+    },
+    {
+      "off": 176393,
+      "ptrs": [
+        68156
+      ],
+      "en": "The Hozoin",
+      "pl": "Hozoin"
+    },
+    {
+      "off": 176404,
+      "ptrs": [
+        68300
+      ],
+      "en": "Proof of Merit",
+      "pl": "Dowód Zasługi"
+    },
+    {
+      "off": 176419,
+      "ptrs": [
+        68556
+      ],
+      "en": "The Old Bugeisha's Pride",
+      "pl": "Duma Starego Bugeishy"
+    },
+    {
+      "off": 176444,
+      "ptrs": [
+        68876
+      ],
+      "en": "Entrance",
+      "pl": "Wejście"
+    },
+    {
+      "off": 176453,
+      "ptrs": [
+        69132
+      ],
+      "en": "Semifinals",
+      "pl": "Półfinały"
+    },
+    {
+      "off": 176464,
+      "ptrs": [
+        69388
+      ],
+      "en": "Nara's Brat",
+      "pl": "Brat z Nary"
+    },
+    {
+      "off": 176476,
+      "ptrs": [
+        69644
+      ],
+      "en": "Taste of Defeat",
+      "pl": "Smak Porażki"
+    },
+    {
+      "off": 176492,
+      "ptrs": [
+        69852
+      ],
+      "en": "Meeting in Secret",
+      "pl": "Spotkanie w Sekrecie"
+    },
+    {
+      "off": 176510,
+      "ptrs": [
+        70028
+      ],
+      "en": "Marume's Warning",
+      "pl": "Przestroga Marume"
+    },
+    {
+      "off": 176527,
+      "ptrs": [
+        70204
+      ],
+      "en": "Musashi's Letter of Challenge",
+      "pl": "List z Wyzwaniem od Musashiego"
+    },
+    {
+      "off": 176557,
+      "ptrs": [
+        70284
+      ],
+      "en": "Returning to Kyo",
+      "pl": "Powrót do Kioto"
+    },
+    {
+      "off": 176574,
+      "ptrs": [
+        70556
+      ],
+      "en": "Awkward Conversation",
+      "pl": "Niezręczna Rozmowa"
+    },
+    {
+      "off": 176595,
+      "ptrs": [
+        70732
+      ],
+      "en": "Promise to Visit",
+      "pl": "Obietnica Wizyty"
+    },
+    {
+      "off": 176612,
+      "ptrs": [
+        70860
+      ],
+      "en": "Siblings at Odds",
+      "pl": "Sprzeczka Rodzeństwa"
+    },
+    {
+      "off": 176629,
+      "ptrs": [
+        71244
+      ],
+      "en": "Unquashed Suspicions",
+      "pl": "Niezgaszone Podejrzenia"
+    },
+    {
+      "off": 176650,
+      "ptrs": [
+        71612
+      ],
+      "en": "Impasse",
+      "pl": "Patowa sytuacja"
+    },
+    {
+      "off": 176658,
+      "ptrs": [
+        71868
+      ],
+      "en": "Final Request",
+      "pl": "Ostatnie życzenie"
+    },
+    {
+      "off": 176672,
+      "ptrs": [
+        71948
+      ],
+      "en": "Yoshioka Mutiny",
+      "pl": "Bunt Yoshioki"
+    },
+    {
+      "off": 176688,
+      "ptrs": [
+        72124
+      ],
+      "en": "Surrounded",
+      "pl": "Otoczony"
+    },
+    {
+      "off": 176699,
+      "ptrs": [
+        72556
+      ],
+      "en": "The Traitor",
+      "pl": "Zdrajca"
+    },
+    {
+      "off": 176711,
+      "ptrs": [
+        72732
+      ],
+      "en": "Musashi's Way",
+      "pl": "Droga Musashiego"
+    },
+    {
+      "off": 176725,
+      "ptrs": [
+        72988
+      ],
+      "en": "The Future of Yoshioka",
+      "pl": "Przyszłość Yoshioki"
+    },
+    {
+      "off": 176748,
+      "ptrs": [
+        73116
+      ],
+      "en": "Wounded",
+      "pl": "Ranny"
+    },
+    {
+      "off": 176756,
+      "ptrs": [
+        73196
+      ],
+      "en": "Aftermath",
+      "pl": "Następstwa"
+    },
+    {
+      "off": 176766,
+      "ptrs": [
+        73404
+      ],
+      "en": "Kiryu's True Identity",
+      "pl": "Prawdziwa tożsamość Kiryu"
+    },
+    {
+      "off": 176788,
+      "ptrs": [
+        73484
+      ],
+      "en": "Inner Turmoil",
+      "pl": "Wewnętrzne rozterki"
+    },
+    {
+      "off": 176802,
+      "ptrs": [
+        73564
+      ],
+      "en": "Tragic Memories",
+      "pl": "Tragiczne wspomnienia"
+    },
+    {
+      "off": 176818,
+      "ptrs": [
+        73804
+      ],
+      "en": "A Complete Fool",
+      "pl": "Kompletny idiota"
+    },
+    {
+      "off": 176834,
+      "ptrs": [
+        73916
+      ],
+      "en": "Mysterious Guest",
+      "pl": "Tajemniczy gość"
+    },
+    {
+      "off": 176851,
+      "ptrs": [
+        75084
+      ],
+      "en": "Chance Reunion",
+      "pl": "Przypadkowe spotkanie"
+    },
+    {
+      "off": 176866,
+      "ptrs": [
+        75356
+      ],
+      "en": "Disturbance",
+      "pl": "Zamieszanie"
+    },
+    {
+      "off": 176878,
+      "ptrs": [
+        75436
+      ],
+      "en": "Shishido's Strange Turn",
+      "pl": "Dziwne zachowanie Shishido"
+    },
+    {
+      "off": 176902,
+      "ptrs": [
+        75676
+      ],
+      "en": "Impactful Remembrance",
+      "pl": "Silne wspomnienie"
+    },
+    {
+      "off": 176924,
+      "ptrs": [
+        76028
+      ],
+      "en": "Yoshino's Plea",
+      "pl": "Prośba Yoshino"
+    },
+    {
+      "off": 176939,
+      "ptrs": [
+        76444
+      ],
+      "en": "Remembering the Past",
+      "pl": "Wspominając przeszłość"
+    },
+    {
+      "off": 176960,
+      "ptrs": [
+        76732
+      ],
+      "en": "Unspoken Feelings",
+      "pl": "Niewypowiedziane uczucia"
+    },
+    {
+      "off": 176978,
+      "ptrs": [
+        76892
+      ],
+      "en": "Day of Clarity",
+      "pl": "Dzień jasności"
+    },
+    {
+      "off": 176993,
+      "ptrs": [
+        77068
+      ],
+      "en": "Setting Off",
+      "pl": "Wyruszamy"
+    },
+    {
+      "off": 177005,
+      "ptrs": [
+        77244
+      ],
+      "en": "The Former Shogun's Escort",
+      "pl": "Ochrona Byłego Sioguna"
+    },
+    {
+      "off": 177032,
+      "ptrs": [
+        77324
+      ],
+      "en": "Nijo Castle",
+      "pl": "Zamek Nijo"
+    },
+    {
+      "off": 177044,
+      "ptrs": [
+        77404
+      ],
+      "en": "Ruler of the Realm",
+      "pl": "Władca Krainy"
+    },
+    {
+      "off": 177063,
+      "ptrs": [
+        77644
+      ],
+      "en": "Haruka's Decision",
+      "pl": "Decyzja Haruki"
+    },
+    {
+      "off": 177081,
+      "ptrs": [
+        77948
+      ],
+      "en": "To Yagyu Village",
+      "pl": "Do Wsi Yagyu"
+    },
+    {
+      "off": 177098,
+      "ptrs": [
+        78124
+      ],
+      "en": "Absolute Orders",
+      "pl": "Bezwzględne rozkazy"
+    },
+    {
+      "off": 177114,
+      "ptrs": [
+        78364
+      ],
+      "en": "The Sword Saint's Grandson",
+      "pl": "Wnuk Świętego Miecza"
+    },
+    {
+      "off": 177141,
+      "ptrs": [
+        78476
+      ],
+      "en": "Father and Son",
+      "pl": "Ojciec i syn"
+    },
+    {
+      "off": 177156,
+      "ptrs": [
+        78684
+      ],
+      "en": "Musashi's Guardian",
+      "pl": "Strażnik Musashiego"
+    },
+    {
+      "off": 177175,
+      "ptrs": [
+        78860
+      ],
+      "en": "To Teach the Secret",
+      "pl": "Aby przekazać tajemnicę"
+    },
+    {
+      "off": 177195,
+      "ptrs": [
+        79116
+      ],
+      "en": "Five-Year Resolution",
+      "pl": "Pięcioletnia determinacja"
+    },
+    {
+      "off": 177216,
+      "ptrs": [
+        79196
+      ],
+      "en": "Heaven Only Knows",
+      "pl": "Niebo tylko wie"
+    },
+    {
+      "off": 177234,
+      "ptrs": [
+        79308
+      ],
+      "en": "Haruka's Disappearance",
+      "pl": "Zniknięcie Haruki"
+    },
+    {
+      "off": 177257,
+      "ptrs": [
+        79436
+      ],
+      "en": "Freedom Banquet",
+      "pl": "Uczta wolności"
+    },
+    {
+      "off": 177273,
+      "ptrs": [
+        79676
+      ],
+      "en": "A Woman's Heart",
+      "pl": "Serce kobiety"
+    },
+    {
+      "off": 177289,
+      "ptrs": [
+        79756
+      ],
+      "en": "Evening Breeze",
+      "pl": "Wieczorny wiatr"
+    },
+    {
+      "off": 177304,
+      "ptrs": [
+        79932
+      ],
+      "en": "Kojiro's Desire",
+      "pl": "Żądza Kojiro"
+    },
+    {
+      "off": 177320,
+      "ptrs": [
+        80108
+      ],
+      "en": "Battle for Destiny",
+      "pl": "Bitwa o los"
+    },
+    {
+      "off": 177339,
+      "ptrs": [
+        80284
+      ],
+      "en": "Parting",
+      "pl": "Rozstanie"
+    },
+    {
+      "off": 177347,
+      "ptrs": [
+        80364
+      ],
+      "en": "Town of Memories",
+      "pl": "Miasto wspomnień"
+    },
+    {
+      "off": 177364,
+      "ptrs": [
+        80732
+      ],
+      "en": "To Ganryujima",
+      "pl": "Do Ganryujimy"
+    },
+    {
+      "off": 177378,
+      "ptrs": [
+        80812
+      ],
+      "en": "Miyamoto Musashi vs. Sasaki Kojiro",
+      "pl": "Miyamoto Musashi kontra Sasaki Kojiro"
+    },
+    {
+      "off": 177413,
+      "ptrs": [
+        81068
+      ],
+      "en": "The Dual Sword Style",
+      "pl": "Styl podwójnego miecza"
+    },
+    {
+      "off": 177434,
+      "ptrs": [
+        81148
+      ],
+      "en": "Tenkai's Ambition",
+      "pl": "Ambice Tenkaia"
+    },
+    {
+      "off": 177452,
+      "ptrs": [
+        84588
+      ],
+      "en": "Conviction",
+      "pl": "Przekonanie"
+    },
+    {
+      "off": 177463,
+      "ptrs": [
+        84844
+      ],
+      "en": "The Life-Changing Coin",
+      "pl": "Moneta zmieniająca życie"
+    },
+    {
+      "off": 177486,
+      "ptrs": [
+        84924
+      ],
+      "en": "Successors of His Will",
+      "pl": "Następcy Jego Woli"
+    },
+    {
+      "off": 177509,
+      "ptrs": [
+        85772
+      ],
+      "en": "Makeup",
+      "pl": "Makijaż"
+    },
+    {
+      "off": 177516,
+      "ptrs": [
+        86012
+      ],
+      "en": "Star Actor",
+      "pl": "Gwiazda Sceny"
+    },
+    {
+      "off": 177544,
+      "ptrs": [
+        86572
+      ],
+      "en": "Precious Child",
+      "pl": "Cenny Potomek"
+    },
+    {
+      "off": 177559,
+      "ptrs": [
+        86700
+      ],
+      "en": "Happy Family",
+      "pl": "Szczęśliwa Rodzina"
+    },
+    {
+      "off": 177572,
+      "ptrs": [
+        86780
+      ],
+      "en": "Seppuku",
+      "pl": "Seppuku"
+    },
+    {
+      "off": 177580,
+      "ptrs": [
+        87100
+      ],
+      "en": "Unwelcome Judgment",
+      "pl": "Niechciany Wyrok"
+    },
+    {
+      "off": 177599,
+      "ptrs": [
+        87404
+      ],
+      "en": "The Scheme",
+      "pl": "Intryga"
+    },
+    {
+      "off": 177610,
+      "ptrs": [
+        87724
+      ],
+      "en": "Consequences",
+      "pl": "Konsekwencje"
+    },
+    {
+      "off": 177623,
+      "ptrs": [
+        87948
+      ],
+      "en": "Ufo-sama",
+      "pl": "Ufo-sama"
+    },
+    {
+      "off": 177632,
+      "ptrs": [
+        88444
+      ],
+      "en": "Enchanted Sword",
+      "pl": "Urokliwy Miecz"
+    },
+    {
+      "off": 177648,
+      "ptrs": [
+        88572
+      ],
+      "en": "The Duel",
+      "pl": "Pojedynek"
+    },
+    {
+      "off": 177657,
+      "ptrs": [
+        88828
+      ],
+      "en": "To The Skies",
+      "pl": "Ku Niebu"
+    },
+    {
+      "off": 177670,
+      "ptrs": [
+        89260
+      ],
+      "en": "Seductive Steam",
+      "pl": "Pobudzająca Para"
+    },
+    {
+      "off": 177686,
+      "ptrs": [
+        89468
+      ],
+      "en": "Femme Fatale",
+      "pl": "Kusząca Niewiasta"
+    },
+    {
+      "off": 177699,
+      "ptrs": [
+        89724
+      ],
+      "en": "Kunoichi",
+      "pl": "Kunoichi"
+    }
+  ]
+}

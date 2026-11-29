@@ -1,0 +1,88 @@
+{
+  "file": "uid00b0003a.msg",
+  "speakers_hint": [
+    "Cashier",
+    "Kiryu"
+  ],
+  "line_count": 11,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You'll need to buy wooden tags in order to play here, sir.\nHow many would you like?\nIt's 1文 per point.",
+      "pl": "Pan będzie musiał kupić drewniane żetony, żeby zagrać.\nIle panu potrzeba?\nKosztuje 1文 za punkt."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I'll buy 1萬0000 points.",
+      "pl": "Kupuję 1萬0000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Here you are!\nHave fun now.",
+      "pl": "Proszę bardzo!\nBaw się dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'll buy 1000 points.",
+      "pl": "Kupuję 1000 punktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Here you are!\nHave fun now.",
+      "pl": "Proszę bardzo!\nBaw się dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "No, I'm fine for now.",
+      "pl": "Nie, dziękuję, na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Understood.\nWell, feel free to come back anytime.",
+      "pl": "Rozumiem.\nŚmiało wracaj, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You're a little short on cash, sir!\nSave up some money first, then come back.",
+      "pl": "Panie, brakuje panu funduszy!\nNazbieraj trochę pieniędzy, a potem wróć."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "1萬0000 Points",
+      "pl": "1萬0000 Punktów"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "1000 Points",
+      "pl": "1000 Punktów"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz"
+    }
+  ]
+}

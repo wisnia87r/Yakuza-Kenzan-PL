@@ -1,0 +1,129 @@
+{
+  "cutscene": "c08_0100",
+  "par_file": "USRDIR/bin/auth/c08_0100/c08_0100.par",
+  "cmn_par": "C08_0100_cmn.par",
+  "line_count": 15,
+  "word_count": 83,
+  "entries": [
+    {
+      "track_offset": 25384,
+      "index": 0,
+      "start_frame": 159,
+      "end_frame": 212,
+      "en": "Right here.",
+      "pl": "Właśnie tutaj."
+    },
+    {
+      "track_offset": 25384,
+      "index": 1,
+      "start_frame": 422,
+      "end_frame": 486,
+      "en": "There's nobody here...",
+      "pl": "Tutaj nikogo nie ma..."
+    },
+    {
+      "track_offset": 25384,
+      "index": 2,
+      "start_frame": 551,
+      "end_frame": 662,
+      "en": "You just wait right there.",
+      "pl": "Poczekaj tutaj."
+    },
+    {
+      "track_offset": 25384,
+      "index": 3,
+      "start_frame": 663,
+      "end_frame": 751,
+      "en": "I'll go get him.",
+      "pl": "Pójdę po niego."
+    },
+    {
+      "track_offset": 25384,
+      "index": 4,
+      "start_frame": 1267,
+      "end_frame": 1314,
+      "en": "Marume-san...!?",
+      "pl": "Marume-san...!?"
+    },
+    {
+      "track_offset": 25384,
+      "index": 5,
+      "start_frame": 1338,
+      "end_frame": 1391,
+      "en": "What are you doing here!?",
+      "pl": "Co ty tu robisz?!"
+    },
+    {
+      "track_offset": 25384,
+      "index": 6,
+      "start_frame": 1417,
+      "end_frame": 1558,
+      "en": "This was the only way I could meet you.",
+      "pl": "To był jedyny sposób, by się z tobą spotkać."
+    },
+    {
+      "track_offset": 25384,
+      "index": 7,
+      "start_frame": 1559,
+      "end_frame": 1654,
+      "en": "There is something I need to tell you, Miyamoto-dono.",
+      "pl": "Mam coś do powiedzenia, Miyamoto-dono."
+    },
+    {
+      "track_offset": 25384,
+      "index": 8,
+      "start_frame": 1655,
+      "end_frame": 1715,
+      "en": "What do you want to tell me!?",
+      "pl": "Co chcesz mi powiedzieć?!"
+    },
+    {
+      "track_offset": 25384,
+      "index": 9,
+      "start_frame": 1716,
+      "end_frame": 1757,
+      "en": "Don't mess around!",
+      "pl": "Nie pajacuj!"
+    },
+    {
+      "track_offset": 25384,
+      "index": 10,
+      "start_frame": 1758,
+      "end_frame": 1860,
+      "en": "You've got a lot of explaining to do!",
+      "pl": "Będziesz mi wszystko wyjaśniał!"
+    },
+    {
+      "track_offset": 25384,
+      "index": 11,
+      "start_frame": 1861,
+      "end_frame": 1905,
+      "en": "Listen!",
+      "pl": "Posłuchaj!"
+    },
+    {
+      "track_offset": 25384,
+      "index": 12,
+      "start_frame": 1916,
+      "end_frame": 2095,
+      "en": "Miyamoto-dono...\nI went behind my master's back just to meet you here.",
+      "pl": "Miyamoto-dono...\nZdrada wobec mojego pana, by spotkać się z tobą."
+    },
+    {
+      "track_offset": 25384,
+      "index": 13,
+      "start_frame": 2105,
+      "end_frame": 2156,
+      "en": "Please, hear me out...",
+      "pl": "Proszę, wysłuchaj mnie..."
+    },
+    {
+      "track_offset": 25384,
+      "index": 14,
+      "start_frame": 2253,
+      "end_frame": 2328,
+      "en": "...All right, I'll listen to what you have to say.",
+      "pl": "...Dobrze, posłucham, co masz do powiedzenia."
+    }
+  ]
+}

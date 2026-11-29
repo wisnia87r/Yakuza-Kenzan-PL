@@ -1,0 +1,78 @@
+{
+  "file": "uid015e0000.msg",
+  "speakers_hint": [
+    "Yabusame: Introduction",
+    "Yabusame: Drawing and Firing Arrows",
+    "Yabusame: Aiming at Targets",
+    "Yabusame: Targets",
+    "Yabusame: Scoring",
+    "Yabusame: Obstacles"
+  ],
+  "line_count": 9,
+  "word_count": 263,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "In Yabusame, the objective is to score points by hitting targets\nwith arrows while riding a horse at full speed.\nThis practice trains both mind and body.",
+      "pl": "W Yabusame celem jest zdobywanie punktów poprzez trafianie\nstrzałami w tarcze podczas galopu na koniu. Ta praktyka\nćwiczy zarówno umysł, jak i ciało."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hold <Sign:4> to draw an arrow and enter a shooting stance.\n<Color:100,255,255,255>Releasing<Color:Default> <Sign:4> <Color:100,255,255,255>too early will cause you to drop the arrow<Color:Default>.\n\nOnce an arrow is drawn tightly, release <Sign:4> to fire it.",
+      "pl": "Przytrzymaj <Sign:4>, aby naciągnąć łuk i przejść w pozycję\nstrzelecką.\n<Color:100,255,255,255>Zwolnienie<Color:Default> <Sign:4> <Color:100,255,255,255>zbyt wcześnie spowoduje upuszczenie\nstrzały<Color:Default>.\n\nPo mocnym naciągnięciu łuku zwolnij <Sign:4>, aby wystrzelić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Furthermore, by holding down <Sign:4> longer than normal,\na powerful <Color:100,255,255,255>charged shot<Color:Default> can be executed.",
+      "pl": "Ponadto, przytrzymując <Sign:4> dłużej niż zwykle, można oddać\npotężny <Color:100,255,255,255>strzał naładowany<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Use <Sign:37> to aim.",
+      "pl": "Użyj <Sign:37>, aby wycelować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "There are two types of targets: <Color:255,75,75,255>red targets<Color:Default> and <Color:178,255,178,255>green targets<Color:Default>.\nThe amount of points scored when a target is hit depends on\nthe type of target.",
+      "pl": "Istnieją dwa rodzaje tarcz: <Color:255,75,75,255>czerwone tarcze<Color:Default> oraz <Color:178,255,178,255>zielone\ntarcze<Color:Default>. Ilość punktów przyznawanych za trafienie tarczy zależy\nod jej rodzaju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "The amount of points earned also depends on where a target is hit:\n\n　Edge of a <Color:255,75,75,255>red target<Color:Default>:　　　　　　　　  10 points\n　Center of a <Color:255,75,75,255>red target<Color:Default>:　                     　 20 points\n　Edge of a <Color:178,255,178,255>green target<Color:Default>: 　　　　              15 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, standard shot:      25 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, <Color:100,255,255,255>charged shot<Color:Default>:　  40 points",
+      "pl": "Liczba zdobytych punktów zależy również od miejsca\ntrafienia:\n\n　Brzeg <Color:255,75,75,255>czerwonej tarczy<Color:Default>:　　　　　　　　  10 punktów\n　Środek <Color:255,75,75,255>czerwonej tarczy<Color:Default>:                     　 20 punktów\n　Brzeg <Color:178,255,178,255>zielonej tarczy<Color:Default>: 　　　　              15 punktów\n　Środek <Color:178,255,178,255>zielonej tarczy<Color:Default>, strzał standardowy: 25 punktów\n　Środek <Color:178,255,178,255>zielonej tarczy<Color:Default>, <Color:100,255,255,255>strzał naładowany<Color:Default>:　  40 punktów"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Note: Even if you hit the same target more than once, you will\nonly receive points for the first hit.",
+      "pl": "Uwaga: Nawet jeśli trafisz tę samą tarczę więcej niż raz,\notrzymasz punkty tylko za pierwsze trafienie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You may encounter 3 <Color:255,75,75,255>red targets<Color:Default> lined up in a row.\nIt is possible to hit all 3 using a <Color:100,255,255,255>charged shot<Color:Default>.\nBe patient and wait for the targets to line up before firing.",
+      "pl": "Możesz napotkać 3 <Color:255,75,75,255>czerwone tarcze<Color:Default> ustawione w rzędzie.\nMożliwe jest trafienie wszystkich trzech za pomocą <Color:100,255,255,255>strzału\nnaładowanego<Color:Default>.\nBądź cierpliwy i poczekaj, aż tarcze ustawią się w linii\nprzed strzelaniem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Fallen trees may obstruct your path.\nA button prompt (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>) will\nappear as you approach one.\nPress the displayed button before it vanishes to dodge it.\n\nIf you press the wrong button or don't react in time, you will\ncollide with the fallen tree, leaving you temporarily stunned.",
+      "pl": "Powalone drzewa mogą zablokować drogę.\nPodczas zbliżania się do nich pojawi się komunikat\nz przyciskiem (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>).\nNaciśnij wyświetlony przycisk, zanim zniknie, aby go\nominąć.\n\nJeśli naciśniesz niewłaściwy przycisk lub nie zareagujesz\nna czas, zderzysz się z powalonym drzewem, co na chwilę\ncię ogłuszy."
+    }
+  ]
+}

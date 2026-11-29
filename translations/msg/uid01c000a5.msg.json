@@ -1,0 +1,67 @@
+{
+  "file": "uid01c000a5.msg",
+  "speakers_hint": [
+    "Tsubaki",
+    "Potter"
+  ],
+  "line_count": 8,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thank you so much for saving me.",
+      "pl": "Dziękuję bardzo za ratunek."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Looks like my teacups weren't cursed after all.\nPlease take good care of yours and use it with pride.",
+      "pl": "...Wygląda na to, że moje filiżanki wcale nie były\nprzeklęte.\nProszę, dobrze się o nią troszcz i używaj z dumą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Of course!",
+      "pl": "Oczywiście!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I'm really grateful I met you, Kiryu-san.\nFrom now on, I intend to continue making teacups with\nconfidence in my work.",
+      "pl": "Jestem naprawdę wdzięczny, że cię poznałem, Kiryu-san.\nOd teraz zamierzam kontynuować pracę nad filiżankami z\npoczuciem dumy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Here, please take this as thanks.\nIt's a new design I'm planning to reveal soon.",
+      "pl": "Proszę, przyjmij to jako podziękowanie.\nTo nowy wzór, który wkrótce zamierzam zaprezentować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got a <Color:255,255,200,255>Yamanoi Teacup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Filiżankę Yamanoi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Farewell.",
+      "pl": "Żegnaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

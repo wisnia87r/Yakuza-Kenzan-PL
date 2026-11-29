@@ -1,0 +1,1511 @@
+{
+  "file": "uid0102021c.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Kiryu",
+    "Wakashu",
+    "Tourist",
+    "Dashing Young Man",
+    "Nonchalant Old Man",
+    "Kyorokyoro",
+    "Nonchalant Old Man",
+    "Pale Young Man",
+    "Commoner",
+    "Rough-Voiced Man"
+  ],
+  "line_count": 213,
+  "word_count": 2347,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Wait, what the hell!?\nThis thing's saying we didn't make a single sale!!",
+      "pl": "...Chwila, co do diabła!?\nWygląda na to, że nie dokonaliśmy ani jednej sprzedaży!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Did ya even try to judge the customers properly?",
+      "pl": "Czy w ogóle starałeś się ocenić klientów?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...I'm sorry, sir...\nBut I can't give ya a reward for this kind of work...",
+      "pl": "...Przepraszam pana...\nAle nie mogę ci dać nagrody za taką pracę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...... I was expecting more from the \"Dragon of Gion,\" ya know...\nHow disappointing...",
+      "pl": "...Spodziewałem się więcej po „Smoku z Gion”, wiesz?\nJakże rozczarowujące..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...The sales were decent, but if the yujo have complaints,\nthen that's a big problem for the head clerk. It affects the girls'\nmorale going forward, ya see.",
+      "pl": "...Sprzedaż była znośna, ale jeśli yujo mają zastrzeżenia,\nto duży problem dla głównego urzędnika. Wpływa to na\nmorale dziewcząt w przyszłości, rozumiesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...I'm sorry, but this is about all the thanks I can give ya, Kiryu-han.",
+      "pl": "...Przepraszam, ale to wszystko, co mogę ci dać\nw podziękowaniu, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>1,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Thanks again for your hard work today.",
+      "pl": "Jeszcze raz dziękuję za dzisiejszą pracę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hmm...\nWell, being a head clerk isn't really your main job anyway,\nso I guess this is about what we'd expect.",
+      "pl": "Hmm... No cóż, bycie głównym urzędnikiem nie jest twoim\ngłównym zajęciem, więc przypuszczam, że to mniej więcej tego\nsię spodziewaliśmy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Here, please take this as thanks for today.",
+      "pl": "Proszę, przyjmij to jako podziękowanie za dzisiaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Thanks again for your hard work today.",
+      "pl": "Jeszcze raz dziękuję za dzisiejszą pracę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hmm...\nWell, being a head clerk isn't really your main job anyway,\nso I guess this is about what we'd expect.",
+      "pl": "Hmm... No cóż, bycie głównym urzędnikiem nie jest twoim\ngłównym zajęciem, więc przypuszczam, że to mniej więcej tego\nsię spodziewaliśmy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Here, please take this as thanks for today.",
+      "pl": "Proszę, przyjmij to jako podziękowanie za dzisiaj."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Thanks again for your hard work today.",
+      "pl": "Jeszcze raz dziękuję za dzisiejszą pracę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "...This isn't good at all...\nWe had a thief break in, and the yujo made complaints...",
+      "pl": "...To wcale nie wygląda dobrze...\nWłamał się do nas złodziej, a yujo zgłaszały skargi..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "You may be a fine kakemawari, sir, but it seems your skills as a\nhead clerk leave something to be desired...",
+      "pl": "Może jesteś niezłym kakemawari, panie, ale twoje\numiejętności kierownicze pozostawiają wiele do życzenia..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "...I'm sorry, sir...\nBut I can't give ya a reward for this kind of work...",
+      "pl": "...Przepraszam pana...\nAle nie mogę dać panu nagrody za taką robotę..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "...... I was expecting more from the \"Dragon of Gion,\" ya know...\nHow disappointing...",
+      "pl": "...Spodziewałem się więcej po \"Smoku z Gion\", wiesz?\nJakże rozczarowujące..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "...There were no complaints from our yujo, so I can tell ya did a\ngood job, sir...\nStill, having a thief break in is really bad for business...",
+      "pl": "...Nie było skarg od naszych yujo, więc mogę powiedzieć, że\nporadziłeś sobie dobrze, panie... Niemniej jednak, włamanie\nzłodzieja to zła wiadomość dla interesu..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "...I'm sorry, but this is about all the thanks I can give ya, Kiryu-han.",
+      "pl": "...Przepraszam, ale to wszystko, co mogę panu podziękować,\nKiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>1,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Thanks again for your hard work today.",
+      "pl": "Jeszcze raz dziękuję za ciężką pracę dzisiaj."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "K-Kiryu! Master Kiryu!!",
+      "pl": "K-Kiryu! Panie Kiryu!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Head clerk! What happened?\nAre you feeling better now?",
+      "pl": "Kierowniku! Co się stało?\nCzy czujesz się lepiej teraz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "H-Heh... Well, I've got you to thank for that...\nB-But never mind that!\nD-Did you let an old man through earlier?",
+      "pl": "H-Heh... Cóż, to dzięki panu...\nA-Ale to nieistotne!\nC-Czy wpuściłeś wcześniej jakiegoś staruszka?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Yes, I did. Is there a problem?",
+      "pl": "Tak, wpuściłem. Czy jest jakiś problem?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "W-Was he an old man with a beard who looked friendly at first?",
+      "pl": "C-Czy to był staruszek z brodą, który początkowo wydawał\nsię przyjazny?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Yeah. He seemed like a gentle old man.",
+      "pl": "Tak. Wyglądał na łagodnego staruszka."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Just as I thought! That bastard!\nDamn it!!",
+      "pl": "Tak jak myślałem! Ten drętwa!\nCholera!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Is there something up with him?",
+      "pl": "Czy coś się z nim stało?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 9,
+      "en": "Ya could say that... He's not a real customer!!",
+      "pl": "Można tak powiedzieć... To nie jest zwykły klient!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "Huh?",
+      "pl": "Hę?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "I'll tell ya about that geezer! He's a thief who specializes in\nrobbing yukaku establishments like ours!!",
+      "pl": "Opowiem wam o tym łajdaku! To złodziej, który specjalizuje\nsię w obrabowywaniu domów rozrywki, takich jak nasz!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "His tactic is to act like a big spender at first so the staff let their\nguard down!",
+      "pl": "Jego taktyka polega na tym, by udawać dużego spendorę,\nżeby personel puścił gardę!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 14,
+      "en": "As soon as he got into a tatami room, he snatched whatever\nhe wanted and slipped out without a trace!!",
+      "pl": "Gdy tylko dostał się do pokoju na tatami, chwycił, co\nchciał, i wyślizgnął się bez śladu!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "Since our trade brings in so much money, larger shops like ours\nuse only the finest and most expensive decorations.",
+      "pl": "Ponieważ nasz interes przynosi sporo pieniędzy, większe\nzakłady, takie jak nasz, używają tylko najpiękniejszych\ni najdroższych ozdób."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "We were trying to be wary of him here, but...\nUgh! Damn it! He pulled one over on us!",
+      "pl": "Staraliśmy się być ostrożni, ale…\nUgh! Dał nam się nabrać!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 17,
+      "en": "...How much did he take?",
+      "pl": "...Ile mu zabrał?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 18,
+      "en": "...He made off with around 30両 worth of goods...\nWhat a disaster...",
+      "pl": "...Zabrał dobra o wartości około 30両…\nCo za katastrofa…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 19,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 20,
+      "en": "...I'm terribly sorry, sir...\nBut this loss will have to come out of what we owe ya...",
+      "pl": "...Przepraszam pana…\nAle tę stratę będziemy musieli odliczyć od długu…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 22,
+      "en": "...And to make matters worse, the ledger reveals that our yujo\nmade complaints as well...",
+      "pl": "...Co gorsza, księgi rachunkowe pokazują, że nasze yujo\nzłożyły skargi…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 24,
+      "en": "Looks like the second customer, the one you let in, was an issue...",
+      "pl": "Wygląda na to, że drugi klient, tego którego wpuściliście,\nrobił problemy…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 25,
+      "en": "The yujo complained about him, saying things like \"He hit me\"\nand \"He gave me trouble.\"",
+      "pl": "Yujo skarżyły się na niego, mówiąc, że „poniósł mnie”\ni „dawał mi popalić”."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 26,
+      "en": "...To be honest, that customer's got a reputation for making\ntrouble and being rough. He's also no good when it comes to\npaying up...",
+      "pl": "...Szczerze mówiąc, ten klient ma opinię awanturnika\ni brutalnego\nczłowieka. Niechętnie też płaci…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 27,
+      "en": "But with how strong he is, not a single shop has been able to\nstand up to him.",
+      "pl": "Ale ze względu na jego siłę, żaden sklep nie był w stanie\nstanąć z nim do walki."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 28,
+      "en": "He's caused trouble here a few times before as well.\nWe've been struggling with how to deal with him...",
+      "pl": "Kilka razy już nam tu narobił problemów.\nMieliśmy kłopoty z tym, jak sobie z nim poradzić…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 29,
+      "en": "...Still, I thought that perhaps you of all people would be able to\ndo something about him...",
+      "pl": "...Mimo wszystko, myślałem, że tylko pan, panie, będzie\nw stanie\nz nim coś zrobić…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 30,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 33,
+      "en": "There are also complaints here from our yujo about a different\ncustomer...",
+      "pl": "Mamy też skargi od naszych yujo na innego klienta…"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 34,
+      "en": "Looks like the third customer, who you let in, was an issue...\n...Truth is, he's big trouble!!",
+      "pl": "Wygląda na to, że trzeci klient, którego wpuściliście,\nsprawiał problemy…\n…Prawdę mówiąc, to niezłe ziółko!!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 35,
+      "en": "The complaints from the yujo are all asking, \"Why did you let a\nguy like that in?\"...",
+      "pl": "Skargi od yujo sprowadzają się do jednego: „Dlaczego pan\npuszczał takiego typa do środka?”..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 36,
+      "en": "Huh? But isn't he a mabu of a yujo named Wakaume?",
+      "pl": "Huh? Ale czy on nie jest mabu jednej z yujo, Wakaume?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 37,
+      "en": "Well, the thing is...\nAll of that's a delusion he made up in his head!",
+      "pl": "No więc, sprawa wygląda tak...\nTo wszystko jest wytworem jego wyobraźni!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 38,
+      "en": "He's delusional!?",
+      "pl": "Wytwór wyobraźni?!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 39,
+      "en": "Yes... Though despite that...\nHe always makes sure to pay his bills...",
+      "pl": "Tak... Chociaż mimo to...\nZawsze terminowo reguluje swoje rachunki..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 40,
+      "en": "He's that weird customer who's always saying stuff like,\n\"Wakaume-chan and me have been lovers since a past life!\"\nWhat a whackjob!",
+      "pl": "To ten dziwak, który ciągle gada coś o tym, że „Wakaume-chan\ni ja jesteśmy kochankami od poprzedniego życia!”. Co za\nświr!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 41,
+      "en": "The other day, while Wakaume was with another customer, he\nsuddenly shouted, \"Don't ya lay a hand on my Wakaume-chan!\"\nand began attacking the other customer...",
+      "pl": "Ostatnio, kiedy Wakaume obsługiwała innego klienta, nagle\nwrzasnął: „Nie waż się jej dotykać, Wakaume-chan!”\ni zaczął go atakować..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 42,
+      "en": "We're really grateful for his repeat business, but...\nAt this point, both Wakaume and the rest of our staff have had\nenough of him.",
+      "pl": "Jesteśmy mu bardzo wdzięczni za częste wizyty, ale...\nZarówno Wakaume, jak i reszta naszego personelu mają już\ndostatek jego zachowania."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 43,
+      "en": "That's why we were planning to ask him to leave the next time\nhe came back...",
+      "pl": "Dlatego planowaliśmy poprosić go o opuszczenie lokalu przy\nkażdej kolejnej wizycie..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 44,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 45,
+      "en": "...According to the ledger, this is how today's sales turned out...",
+      "pl": "...Zgodnie z księgą rachunkową, tak wygląda dzisiejsza\nsprzedaż..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 46,
+      "en": "Hey there! Thanks so much for all your help, Master Kiryu!",
+      "pl": "Witaj! Bardzo dziękuję za pomoc, panie Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 47,
+      "en": "Are you feeling better now?",
+      "pl": "Czy czujesz się lepiej?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 48,
+      "en": "Yes, thanks to your help!\nI feel like a new man! Hahaha!",
+      "pl": "Tak, dzięki twojej pomocy!\nCzuję się jak nowo narodzony! Hahaha!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 49,
+      "en": "That's good to hear.",
+      "pl": "Cieszę się, że to słyszę."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 50,
+      "en": "We really appreciate all the hard work ya did for us...",
+      "pl": "Jesteśmy ci bardzo wdzięczni za całą ciężką pracę..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 53,
+      "en": "Here it is, sir...",
+      "pl": "Proszę bardzo..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 54,
+      "en": "Hm? Oh, right! Looks like today's ledger just came in.\nNow then, how did it turn out...?",
+      "pl": "Hm? O tak! Wygląda na to, że właśnie dotarła dzisiejsza\nksięga.\nZobaczymy, jak to wygląda...?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 59,
+      "en": "Hm...?\n...I'm sorry to say this, sir, but it looks like there are some\ncomplaints here from a few of our yujo...",
+      "pl": "Hm...? \n...Przykro mi to mówić, panie, ale wygląda na to, że mamy\nkilka skarg od naszych yujo..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 60,
+      "en": "...Wow! Today's sales were fantastic!\nI'm honestly amazed!",
+      "pl": "...Wow! Dzisiejsza sprzedaż była fantastyczna!\nSzczerze mówiąc, jestem pod wrażeniem!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 61,
+      "en": "There wasn't a single complaint from any yujo, and we didn't\nhave any troublesome customers!",
+      "pl": "Nie było ani jednej skargi od żadnej yujo i nie\nmało problemów z klientami!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 62,
+      "en": "With how well ya did, maybe ya should quit your job as a\nkakemawari and start working as a head clerk instead!!\n...Hahaha! Just messin' with ya!",
+      "pl": "Tak ci idzie, może rzuć robotę jako kakemawari i\nzacznij pracować jako główny urzędnik! \n...Hahaha! Żartuję!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 63,
+      "en": "Well then, here's your reward, as promised!\nHere it is, half of today's sales!",
+      "pl": "No dobrze, oto twoja nagroda, jak obiecałem!\nOto połowa dzisiejszych zarobków!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 64,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 65,
+      "en": "Just as I'd expect from the legendary \"Dragon of Gion\"!\nThanks a ton!",
+      "pl": "Tak jak się spodziewałem po legendarnym \"Smoku z Gion\"!\nOgromne dzięki!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 67,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Howdy there... Is it all right if I come in?",
+      "pl": "Cześć. Mogę wejść?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Witaj, panie. Czy ma pan na myśli jakąś yujo, którą\nchciałby pan poprosić?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Um...\nWell ya see, this is my first time in Gion.\nI haven't a clue how all this works.",
+      "pl": "Eee...\nNo widzisz, to mój pierwszy raz w Gion.\nNie mam pojęcia, jak to wszystko działa."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "Yeehaw! This place is so fancy! Feels like I've wandered into a\nreal-life version of the Dragon Palace!",
+      "pl": "Jeeej! To takie wystawne miejsce! Czuję się,\njakbym trafił do żywej wersji Pałacu Smoka!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "(Should I let him in?)",
+      "pl": "(Wpuścić go?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przykro mi, panie... \nObawiam się, że nie możemy pana ugościć..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "Hmm? What's the matter? Shouldn't ya let me in?\nI heard that in Gion, as long as ya have money, they'll let ya\nhave as much fun as ya want with beautiful girls... Right...?",
+      "pl": "Hmm? Co się stało? Nie powinienem zostać wpuszczony? Słyszałem,\nże w Gion, dopóki masz pieniądze, możesz oddawać się rozrywkom\nz pięknymi dziewczynami, jak tylko chcesz... Tak...?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "I'm very sorry, sir, but... I'm afraid I can't let you in right now.",
+      "pl": "Bardzo przepraszam, panie, ale... obawiam się, że nie mogę\npanu teraz pozwolić wejść."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "What the... That's really cold of ya, sir...\nIs it perhaps because I need better etiquette to be accepted by\nthe people of Gion?",
+      "pl": "Co to... To naprawdę niegrzeczne, panie...\nCzy to dlatego, że potrzebuję lepszej etykiety, żeby\nzostać zaakceptowanym przez ludzi z Gion?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "Yes. That's right, sir.",
+      "pl": "Tak. Ma pan rację, panie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "I see, I see. Well, I guess there's nothing I can do about it now.\nHahahaha... How embarrassin'.",
+      "pl": "Rozumiem, rozumiem. Cóż, chyba nic na to nie poradzę.\nHahahaha... Jak zawstydzające."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "I don't know the most about Gion. Guess I'll study the local\ncustoms a bit more and come back later.",
+      "pl": "Nie znam się za bardzo na Gion. Chyba przestudiuję lokalne\nzwyczaje i wrócę później."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "Thanks a lot. I've been wantin' to visit this place for a long time.",
+      "pl": "Dziękuję bardzo. Od dawna chciałem odwiedzić to miejsce."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "Hahaha! Well then, guess I'll go have some fun with your girls.",
+      "pl": "Hahaha! No to chyba zabawię się z waszymi pannami."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 20,
+      "en": "Hey there! Pardon the interruption!",
+      "pl": "Witaj! Przepraszam za zakłócenie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 21,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Dzień dobry, panie. Czy ma pan na myśli jakąś yujo, którą\nchciałby pan zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 22,
+      "en": "Yes! I'd like to see a yujo ya have named \"Misuzu\"!\nI've had my eye on her for a while!",
+      "pl": "Tak! Chciałbym zobaczyć yujo o imieniu „Misuzu”!\nOd dawna mam na nią oko!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 23,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 24,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 25,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przepraszam, panie...\nObawiam się, że nie możemy panu pomóc..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 26,
+      "en": "What!? Why!?\nIs there some sort of problem!?",
+      "pl": "Co!? Dlaczego!?\nCzy jest jakiś problem?!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 27,
+      "en": "No... It's nothing of the sort...",
+      "pl": "Nie... To nie o to chodzi..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 28,
+      "en": "Then why can't I come in!?",
+      "pl": "W takim razie dlaczego nie mogę wejść?!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 29,
+      "en": "I'm very sorry, sir. Truth is... Misuzu is fully booked for today.\nPlease accept our deepest apologies and come back another time.",
+      "pl": "Bardzo przepraszam, panie. Szczerze mówiąc... Misuzu jest dziś\nw pełni zajęta. Proszę przyjąć nasze najgłębsze przeprosiny\ni wróć innym razem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 30,
+      "en": "Huh!? You're telling me Misuzu isn't free at all today!?\n...Well, they do say she's quite the beauty...",
+      "pl": "Hu!? Mówisz, że Misuzu w ogóle dziś nie ma wolnego!?\n...No cóż, mówią, że jest niezwykle piękna..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 31,
+      "en": "Right... Sorry again, sir.",
+      "pl": "Tak... Jeszcze raz przepraszam, panie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 32,
+      "en": "Well then, I guess there's no helping it.\nIf I can't see Misuzu, then there's no point in sticking around...\nGuess I'll have a drink and head home for today.",
+      "pl": "No cóż, widocznie nic na to nie poradzę. Jeśli nie mogę\nzobaczyć Misuzu, to nie ma sensu tu dłużej stać... Porozmawiam\nprzy drinku i wrócę dziś do domu."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 35,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 36,
+      "en": "All right! I've been looking forward to this! Today's the day I\nfinally get to meet the lovely Misuzu I've been dreaming of!",
+      "pl": "Doskonale! Na to czekałem! Dziś wreszcie spotkam wspaniałą\nMisuzu, o której tak marzyłem!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 37,
+      "en": "Hee hee hee...\nJust how gorgeous could she be, I wonder...\nMisuzu-channnn...",
+      "pl": "Hihihi...\nCiekaw jestem, jak piękna ona właściwie jest...\nMisuzu-chan..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 40,
+      "en": "Heeheehoho...\nExcuse me, sir...",
+      "pl": "Hihihoho...\nPrzepraszam, panie..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 41,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Dzień dobry, panie. Czy ma pan na myśli jakąś yujo, którą\nchciałby pan zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 42,
+      "en": "Hmm... I guess so...\n(*looks around*)",
+      "pl": "Hmm... Chyba tak...\n(*rozgląda się*)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 43,
+      "en": "(What's up with this old man? He's been looking around in\n here more than he's been talking...)",
+      "pl": "(Co ten starzec kombinuje? Bardziej ogląda się dookoła,\nniż coś mówi...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 44,
+      "en": "Um...? Sir...?",
+      "pl": "Ehm...? Panie...?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 45,
+      "en": "Hmm... This is quite a nice place you've got here, mister.\nIt looks really impressive from the outside, too.\n...I bet ya get a whole lot of customers.",
+      "pl": "Hmm... To całkiem przyjemne miejsce, panie.\nWygląda naprawdę imponująco również z zewnątrz.\n...Pewnie ma pan tu mnóstwo klientów."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 46,
+      "en": "...Thank you very much.\n...So then, sir, is there a particular yujo you want to see?",
+      "pl": "...Dziękuję bardzo.\n...A więc, panie, czy ma pan na myśli jakąś konkretną\nyujo?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 47,
+      "en": "Eh!? ...Oh, right.\nHmm... Do ya have a yujo here named \"Watayuki\"?\nCould ya please ask for her?",
+      "pl": "Ej!? ...Och, racja.\nHmm... Czy macie tu yujo o imieniu „Watayuki”?\nCzy mógłby pan ją zawołać?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 48,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 49,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 50,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przepraszam, panie...\nObawiam się, że nie będziemy mogli pana ugościć..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 51,
+      "en": "Huh? Why's that?\nDo ya think just 'cause I'm old I don't have any money?",
+      "pl": "Co? Z jakiego powodu?\nMyślisz, że stary człowiek nie ma pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 52,
+      "en": "Hahaha... Don't worry about that.\nYa see, I've got plenty of money...",
+      "pl": "Hahaha... Nie martw się o to.\nMam ich pod dostatkiem..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 53,
+      "en": "In fact, I'll pay 20両 if ya let me in right now!\nSo whaddya say? Could ya let me through...?",
+      "pl": "Dam wam 20 ryo, jeśli mnie teraz wpuścicie!\nNo co wy na to? Pozwolicie mi przejść...?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 54,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 55,
+      "en": "I'm terribly sorry...\nBut just as before, I cannot allow you to enter.",
+      "pl": "Bardzo przepraszam...\nAle tak jak wcześniej, nie mogę panu pozwolić wejść."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 56,
+      "en": "...... You've got a cold, cold heart, my boy.\nIsn't treating a harmless old man like this a sure ticket to hell?",
+      "pl": "...... Masz serce z lodu, chłopcze.\nCzy znęcanie się nad bezbronnym starcem to pewna droga do\npiekła?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 57,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 58,
+      "en": "Well, fine then.\nGuess I'll just head home for today...",
+      "pl": "No dobrze, niech będzie.\nWygląda na to, że wrócę dziś do domu..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 61,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 62,
+      "en": "Heeheehoho... Very good.\nI'm glad ya chose to be kind to an old man like me.",
+      "pl": "Heeheehoho... Bardzo dobrze.\nCieszę się, że zdecydował się pan okazać życzliwość\nstaremu człowiekowi."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 63,
+      "en": "Oh... And also, I'm not fond of noise. I'll even pay extra, so I want\nya to make absolutely sure that no one except the yujo gets too\nclose to my room.",
+      "pl": "Och... I jeszcze jedno, nie lubię hałasu. Zapłacę dodatkowo,\nwięc proszę, by nikt oprócz yujo nie zbliżał się zbyt blisko\nmojego pokoju."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 64,
+      "en": "...? All right then.\n(He came to Gion, but he can't stand noise.\n What a strange customer...)",
+      "pl": "...? Dobrze, niech będzie.\n(Przybył do Gion, ale nie znosi hałasu.\nCo za dziwny klient...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 65,
+      "en": "Heeheehoho...\nWell then, I'll be coming in for a moment...",
+      "pl": "Hihihoho...\nNo dobrze, zajrzę na chwilę..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 67,
+      "en": "(Okay, looks like that's all of today's clients.\n I wonder if the head clerk is feeling better now...?)",
+      "pl": "(Wygląda na to, że to wszyscy klienci na dziś.\nZastanawiam się, czy starszy urzędnik już się poczuł\nlepiej...?)"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "U-Um... E-e-excuse m-me...",
+      "pl": "U-Um... P-przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Witaj, panie. Czy ma pan na myśli jakąś yujo, którą\nchciałby pan zobaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Y-Yes! I-I do. I-I'd like to s-see \"Wakaume\"-chan...\nAhahahaha...",
+      "pl": "T-Tak! M-mam. C-chciałbym zobaczyć \"Wakaume\"-chan...\nAhahahaha..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "Well, it's because I'm her mabu!\nAhahahaha!",
+      "pl": "No cóż, jestem jej mabu!\nAhahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy powinienem go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "Ahahaha, yes!! Wakaume-chan! Wakaume-chaaan!",
+      "pl": "Ahahaha, tak!! Wakaume-chan! Wakaume-chaaan!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "S-She's been waiting for me for a long time...\n...Of course, that's what she's been doing! Waiting for me!",
+      "pl": "Czekała na mnie bardzo długo...\n...Oczywiście, na mnie czekała! Na mnie!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 9,
+      "en": "Um, sir...",
+      "pl": "Um, panie..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 10,
+      "en": "I-I must fly off now!\nMy heavenly maiden awaits!",
+      "pl": "Muszę już lecieć! \nMoja niebiańska piękność na mnie czeka!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 14,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przepraszam, panie...\nObawiam się, że nie możemy pana przyjąć..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 15,
+      "en": "Eh? Eh? Eh? What? Why not?\nWhy not!? Why won't you let me through!?",
+      "pl": "Ech? Ech? Ech? Co? Dlaczego nie?\nDlaczego nie!? Dlaczego mnie nie wpuszczacie!?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 16,
+      "en": "I-Is it about money...? I've got plenty! L-Look here!",
+      "pl": "Czy chodzi o pieniądze...? Mam ich pod dostatkiem!\nProszę, popatrzcie tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 17,
+      "en": "We still aren't able to accept you right now.\nWe're deeply sorry, but please leave our establishment.",
+      "pl": "Niestety, nadal nie możemy pana przyjąć.\nPrzepraszamy, ale prosimy o opuszczenie naszego lokalu."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 18,
+      "en": "*mutter* *mutter* ...Why won't he...\n...grr... Wakaume-chan... *mutter*",
+      "pl": "*mruczy* *mruczy* ...Dlaczego on...\n...grr... Wakaume-chan... *mruczy*"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Hello, please excuse me...",
+      "pl": "Przepraszam, pozwólcie mi przejść..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Witaj, panie. Czy ma pan na myśli jakąś konkretną osobę,\nktórą\nlubiłby pan zaprosić?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "No, this is my first time visiting your establishment.",
+      "pl": "Nie, to mój pierwszy raz w tym przybytku."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przepraszam, panie...\nObawiam się, że nie będziemy mogli panu pomóc."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "What!? Why are ya rejecting me!?\nI was really looking forward to this...",
+      "pl": "Co!? Czemu mnie odrzucacie!?\nNaprawdę liczyłem na to..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 7,
+      "en": "Our apologies, sir...",
+      "pl": "Przepraszamy, panie..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 8,
+      "en": "... Guess there's no point arguing...\nI suppose I'll visit another ageya.",
+      "pl": "... Chyba nie ma sensu się kłócić...\nOdwiedzę inną ageyę."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 11,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 12,
+      "en": "Oh, okay. Don't mind if I do...",
+      "pl": "Och, dobrze. Niech panu nie będzie obca."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 13,
+      "en": "Hahaha... I've been curious about this place for a while now.\nLet's see if it lives up to its reputation.",
+      "pl": "Hahaha... Od dawna jestem ciekaw tego miejsca.\nSprawdźmy, czy zasługuje na swoją sławę."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 16,
+      "en": "Hey! I'm comin' in!!",
+      "pl": "Ej! Wchodzę!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 17,
+      "en": "Hello sir, do you have someone in mind you'd like to request?",
+      "pl": "Witaj, panie. Czy ma pan na myśli jakąś konkretną osobę,\nktórą\nlubiłby pan zaprosić?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 18,
+      "en": "Huh!? Like I give a rat's ass!",
+      "pl": "Hę!? Co mnie to obchodzi!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 19,
+      "en": "Anyone'll do, just get me a woman and some booze already!",
+      "pl": "Wszystko jedno, tylko przynieście mi kobietę i trochę\nsake!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 20,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 21,
+      "en": "(Should I let him in?)",
+      "pl": "(Czy go wpuścić?)"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 22,
+      "en": "I'm sorry, sir...\nI'm afraid we won't be able to accommodate you...",
+      "pl": "Przepraszam, panie...\nObawiam się, że nie możemy panu pomóc..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 23,
+      "en": "What the hell!? Hey, don't fuck with me!",
+      "pl": "Co do cholery!? Ej, nie zadzieraj ze mną!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 24,
+      "en": "We're very sorry, sir...",
+      "pl": "Bardzo przepraszamy, panie..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 25,
+      "en": "I'm here as a paying customer, and this is how ya treat me!?",
+      "pl": "Czyli tak witacie płacącego klienta?!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 26,
+      "en": "Our deepest apologies...\nBut I cannot allow you to enter.",
+      "pl": "Najgłębsze przeprosiny...\nLecz nie mogę panu pozwolić wejść."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 27,
+      "en": "Don't give me that shit! You son of a bitch!",
+      "pl": "Nie próbuj mnie wkręcać! Ty draniu!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 28,
+      "en": "To think you're getting all high and mighty with me...\nDon't ya know the customer is always right?",
+      "pl": "Żebyś jeszcze mi tu stroił! Czy nie wiesz, że klient\nzawsze ma rację?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 29,
+      "en": "Guess I'll be teachin' ya that lesson with my fists!!\nOutside, now!!",
+      "pl": "Wygląda na to, że nauczę cię manier pięściami!!\nWychodź, natychmiast!!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 31,
+      "en": "Right this way, sir.",
+      "pl": "Proszę za mną, panie."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 32,
+      "en": "Hmph, J-Just let me through already!",
+      "pl": "Hmph, p-po prostu mnie wpuść!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 33,
+      "en": "What a shabby place ya got here. I guess I'll let it slide...",
+      "pl": "Co za nędzne miejsce. Przymknę na to oko..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 34,
+      "en": "Gwahahahaha...!\nI'll be surrounded by women before long...",
+      "pl": "Gwahahahaha...!\nNiedługo otoczą mnie kobiety..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "All right, so what should I do?",
+      "pl": "Dobrze, więc co mam robić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "Don't worry about counting the money. The head clerk will take\ncare of that when he's feeling better... The main thing we need\nya to do is judge the customers.",
+      "pl": "Nie martw się liczeniem pieniędzy. Główny poborca zajmie się\ntym, jak tylko poczuje się lepiej... Najważniejsze, czego od\nciebie oczekujemy, to ocena klientów."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "Judge the customers?",
+      "pl": "Ocena klientów?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "Yes... We've been getting plenty of customers lately, thanks in\nno small part to your help, Kiryu-han.",
+      "pl": "Tak... Ostatnio mamy sporo klientów, w dużej mierze dzięki\npanu, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "However... not every person who comes here is an ideal guest.\nSome of them can be very bad for business...",
+      "pl": "Jednak... nie każdy, kto tu przychodzi, jest idealnym\ngościem. Niektórzy mogą nam narobić kłopotów..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "If troublesome customers are allowed to enter, they'll cause\nlots of problems for us, and the yujo will complain as well.",
+      "pl": "Jeśli pozwolimy wejść kłopotliwym klientom, narobią nam\nmnóstwo problemów, a yujo będą narzekać."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "No matter how much money they have, or what they say to get in,\nwe must not let such men inside.",
+      "pl": "Bez względu na to, ile pieniędzy mają, albo co mówią, żeby\nwejść, nie możemy wpuścić takich ludzi."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "So your main task this evening will be to decide who to allow\ninto our establishment, and who to turn away at the door.",
+      "pl": "Więc twoim głównym zadaniem dziś wieczorem będzie\ndecydowanie, kogo wpuścić do naszego lokalu, a kogo\nodrzucić przy drzwiach."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "Understood. I'll give it a try.",
+      "pl": "Rozumiem. Spróbuję."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 9,
+      "en": "Thank you very much. We're counting on ya.",
+      "pl": "Bardzo dziękujemy. Liczymy na pana."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczać go"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczaj go"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczaj go"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In After All",
+      "pl": "Ostatecznie wpuść go."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In After All",
+      "pl": "Ostatecznie wpuść go."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczaj go."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczaj go."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Let Him In",
+      "pl": "Nie wpuszczaj go."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Let Him In",
+      "pl": "Wpuść go."
+    }
+  ]
+}

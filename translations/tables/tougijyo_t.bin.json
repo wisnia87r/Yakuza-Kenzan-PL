@@ -1,0 +1,934 @@
+{
+  "file": "tougijyo_t.bin",
+  "count": 116,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 0,
+      "flg": 0,
+      "en": "Peerless Tournament",
+      "pl": "Turniej Bez Przeciwnika"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 1,
+      "flg": 0,
+      "en": "Sword Saint Ranking Tournament",
+      "pl": "Turniej Rankingowy Mistrzów Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 2,
+      "flg": 0,
+      "en": "Master Ranking Tournament",
+      "pl": "Turniej Rankingowy Mistrzów"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 3,
+      "flg": 0,
+      "en": "Great Phoenix Ranking Tournament",
+      "pl": "Turniej Rankingowy Wielkiego Feniksa"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 4,
+      "flg": 0,
+      "en": "Powerhouse Ranking Tournament",
+      "pl": "Turniej Rankingowy Potęg"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 5,
+      "flg": 0,
+      "en": "Fist God Ranking Tournament",
+      "pl": "Turniej Rankingowy Boga Pięści"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 6,
+      "flg": 0,
+      "en": "Sheer Cliff Tournament",
+      "pl": "Turniej Przepaści"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 7,
+      "flg": 0,
+      "en": "Scorching Flames Tournament",
+      "pl": "Turniej Płonących Płomieni"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 8,
+      "flg": 0,
+      "en": "Frigid Icicle Tournament",
+      "pl": "Turniej Mroźnego Soplodu"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 9,
+      "flg": 0,
+      "en": "Kenzan Hell Tournament",
+      "pl": "Turniej Piekła Kenzan"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 10,
+      "flg": 0,
+      "en": "Phoenix Ranking Tournament",
+      "pl": "Turniej Rankingowy Feniksa"
+    },
+    {
+      "col": 0,
+      "col_name": "名前",
+      "idx": 11,
+      "flg": 0,
+      "en": "Hozoin Training Tournament",
+      "pl": "Turniej Treningowy Hozoin"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 0,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Zapisani: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 1,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Zapisani: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 2,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Zapisani: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 3,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Zapisani: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 4,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 5,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 6,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 7,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 8,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 9,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 10,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 11,
+      "flg": 0,
+      "en": "Entries: %d",
+      "pl": "Wpisów: %d"
+    },
+    {
+      "col": 1,
+      "col_name": "参加回数",
+      "idx": 12,
+      "flg": 0,
+      "en": "Entries: 0",
+      "pl": "Wpisów: 0"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 0,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 1,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 2,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 3,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 4,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 5,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 6,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Wygranych: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 7,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Zwycięstwa: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 8,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Zwycięstwa: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 9,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Zwycięstwa: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 10,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Zwycięstwa: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 11,
+      "flg": 0,
+      "en": "Wins: %d",
+      "pl": "Zwycięstwa: %d"
+    },
+    {
+      "col": 2,
+      "col_name": "優勝回数",
+      "idx": 12,
+      "flg": 0,
+      "en": "Wins: 0",
+      "pl": "Zwycięstwa: 0"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 0,
+      "flg": 0,
+      "en": "Difficulty:★★★★★★",
+      "pl": "Trudność:★★★★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 1,
+      "flg": 0,
+      "en": "Difficulty:★★★★★",
+      "pl": "Trudność:★★★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 2,
+      "flg": 0,
+      "en": "Difficulty:★★★★",
+      "pl": "Trudność:★★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 3,
+      "flg": 0,
+      "en": "Difficulty:★★★★",
+      "pl": "Trudność:★★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 4,
+      "flg": 0,
+      "en": "Difficulty:★★★",
+      "pl": "Trudność:★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 5,
+      "flg": 0,
+      "en": "Difficulty:★★★",
+      "pl": "Trudność:★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 6,
+      "flg": 0,
+      "en": "Difficulty:★★★★",
+      "pl": "Trudność:★★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 7,
+      "flg": 0,
+      "en": "Difficulty:★★★",
+      "pl": "Trudność:★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 8,
+      "flg": 0,
+      "en": "Difficulty:★★★",
+      "pl": "Trudność:★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 9,
+      "flg": 0,
+      "en": "Difficulty:★★★",
+      "pl": "Trudność:★★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 10,
+      "flg": 0,
+      "en": "Difficulty:★★",
+      "pl": "Trudność:★★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 11,
+      "flg": 0,
+      "en": "Difficulty:★",
+      "pl": "Trudność:★"
+    },
+    {
+      "col": 3,
+      "col_name": "難易度",
+      "idx": 12,
+      "flg": 0,
+      "en": "Difficulty:?",
+      "pl": "Trudność:?"
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "A contest for only the greatest fighters in all the land.\nThe winner will go down in history as a legend.",
+      "pl": "Turniej dla najpotężniejszych wojowników w całym kraju.\nZwycięzca przejdzie do historii jako legenda."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "This contest is for those who wish to prove they deserve\nthe title of \"Sword Saint.\"\nThe best fighters of all schools and styles will participate.",
+      "pl": "Ten turniej jest dla tych, którzy pragną udowodnić, że\nzasługują na tytuł „Świętego Miecza”.\nW rywalizacji wezmą udział najlepsi mistrzowie ze wszystkich szkół i stylów."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "A contest where masters of all styles gather to\nrepresent themselves and their schools.\nOnly the strongest style will win.",
+      "pl": "Turniej, w którym mistrzowie wszystkich stylów\nwalczą o reprezentowanie siebie i swoich szkół.\nZwycięży tylko najsilniejszy styl."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "A contest for the strongest practitioners of the\nsingle sword style.\nMen from all schools and backgrounds have gathered\nto participate.",
+      "pl": "Turniej dla najsilniejszych adeptów stylu pojedynczego miecza.\nLudzie ze wszystkich szkół i środowisk zgromadzili się,\naby wziąć w nim udział."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "A contest only for men who are strong enough to\nwield heavy weapons.\nOnly the strongest will be able to win this tournament.",
+      "pl": "Turniej tylko dla tych, którzy są wystarczająco silni,\nby posługiwać się ciężką bronią.\nTylko najsilniejsi zdołają wygrać ten turniej."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "No weapons allowed.\nThis contest is for masters of hand-to-hand fighting.\nOnly the manliest combatants need participate.",
+      "pl": "Broń niedozwolona.\nTen turniej jest dla mistrzów walki wręcz.\nUczestniczyć mogą tylko najwięksi wojownicy."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "In this contest the guard rail has been removed, and a\nfall means defeat. Is it better to fight in the center,\nor to lure your opponent to the edge?",
+      "pl": "W tym turnieju usunięto barierkę, a upadek oznacza porażkę.\nCzy lepiej walczyć w centrum,\nczy zwabić przeciwnika na krawędź?"
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "A terrifying contest held amidst rising flames.\nIs the heat you feel the scorch of the fire?\nOr is it the rush of victory?",
+      "pl": "Przerażający turniej odbywający się pośród bujnych płomieni.\nCzy to ciepło, które czujesz, to żar ognia?\nCzy to przypływ zwycięstwa?"
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "In this famous arena, deadly icicles fall from above\nduring competition.\nVictory will not be possible without avoiding the\nfalling icicles.",
+      "pl": "Na tej słynnej arenie, podczas zmagań spadają śmiertelne\nsoplice lodu.\nZwycięstwo będzie niemożliwe bez unikania\nspadających sopli."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "This special tournament takes place on a platform from\nwhich spears shoot at regular intervals.\nDefeat your opponent quickly or face death by a\nthousand spears.",
+      "pl": "Ten specjalny turniej odbywa się na platformie,\nz której regularnie wystrzeliwują włócznie.\nPokonaj przeciwnika szybko albo zginiesz od\ntysiąca włóczni."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "A single sword tournament open to all comers.\nAll swordsmen are advised to enter at least once.",
+      "pl": "Turniej pojedynków pojedynczym mieczem, otwarty dla wszystkich.\nRadzimy wszystkim szermierzom wziąć w nim udział\nprzynajmniej raz."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "The introductory tournament at the Hozoin.\nMartial artists from all over the world are invited to come\ntest their skills. Winning this tournament is the\ngateway to success at the Hozoin.",
+      "pl": "Turniej wprowadzający w Hozoin.\nArtystów walki z całego świata zapraszamy do przetestowania\nswoich umiejętności. Wygrana w tym turnieju to\nbrama do sukcesu w Hozoin."
+    },
+    {
+      "col": 4,
+      "col_name": "説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "You are not yet eligible to participate in this tournament.",
+      "pl": "Nie spełniasz jeszcze wymogów, aby wziąć udział w tym turnieju."
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 0,
+      "flg": 0,
+      "en": "Great Tengu Fan",
+      "pl": "Wielki wachlarz Tengu"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 1,
+      "flg": 0,
+      "en": "Brittle Odachi",
+      "pl": "Kruchy Odachi"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 2,
+      "flg": 0,
+      "en": "Celestial Steel",
+      "pl": "Niebiańska Stal"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 3,
+      "flg": 0,
+      "en": "Nameless Kodachi",
+      "pl": "Bezimienne Kodachi"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 4,
+      "flg": 0,
+      "en": "Adamantine Crystal",
+      "pl": "Kryształ adamantowy"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 5,
+      "flg": 0,
+      "en": "Deluxe All-Purpose Medicine",
+      "pl": "Luksusowy środek na wszelkie dolegliwości"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 6,
+      "flg": 0,
+      "en": "Deluxe Passion Pill",
+      "pl": "Luksusowa Pigułka Namiętności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 7,
+      "flg": 0,
+      "en": "Deluxe Vitality Pill",
+      "pl": "Luksusowy Eliksir Witalności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 8,
+      "flg": 0,
+      "en": "Vitality Pill",
+      "pl": "Eliksir Witalności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 9,
+      "flg": 0,
+      "en": "Vitality Pill",
+      "pl": "Eliksir Witalności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 10,
+      "flg": 0,
+      "en": "Vitality Pill",
+      "pl": "Eliksir Witalności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 11,
+      "flg": 0,
+      "en": "Passion Pill",
+      "pl": "Pigułka Namiętności"
+    },
+    {
+      "col": 5,
+      "col_name": "景品1",
+      "idx": 12,
+      "flg": 0,
+      "en": "Apple Candy",
+      "pl": "Cukierki jabłkowe"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 0,
+      "flg": 0,
+      "en": "Ornate Blade",
+      "pl": "Bogato Zdobione Ostrze"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 1,
+      "flg": 0,
+      "en": "Suijin Kodachi",
+      "pl": "Suijin Kodachi"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 2,
+      "flg": 0,
+      "en": "Giant Clamshell",
+      "pl": "Ogromna Muszla"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 3,
+      "flg": 0,
+      "en": "Mummy Pedestal Fragment",
+      "pl": "Fragment Postumentu Mumii"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 4,
+      "flg": 0,
+      "en": "Excellent Steel",
+      "pl": "Doskonała Stal"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 5,
+      "flg": 0,
+      "en": "Mother of Pearl",
+      "pl": "Perłowiec"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 6,
+      "flg": 0,
+      "en": "Lapis Lazuli",
+      "pl": "Lapis Lazuli"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 7,
+      "flg": 0,
+      "en": "Anger Charm",
+      "pl": "Amulet Gniewu"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 8,
+      "flg": 0,
+      "en": "Thunder Stone",
+      "pl": "Kamień Grzmotu"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 9,
+      "flg": 0,
+      "en": "Buddha Statue Fragment",
+      "pl": "Fragment Posągu Buddy"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 10,
+      "flg": 0,
+      "en": "Iron Kiseru",
+      "pl": "Żelazna Fajka Kiseru"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 11,
+      "flg": 0,
+      "en": "Hariti's Amulet",
+      "pl": "Amulet Hariti"
+    },
+    {
+      "col": 6,
+      "col_name": "景品2",
+      "idx": 12,
+      "flg": 0,
+      "en": "Ohagi",
+      "pl": "Ohagi"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 0,
+      "flg": 0,
+      "en": "Dosojin Stone",
+      "pl": "Kamień Dosojin"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 1,
+      "flg": 0,
+      "en": "Rough Steel",
+      "pl": "Surowa Stal"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 2,
+      "flg": 0,
+      "en": "Ominous Steel",
+      "pl": "Złowieszcza Stal"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 3,
+      "flg": 0,
+      "en": "Oni Hair",
+      "pl": "Włos Oniego"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 4,
+      "flg": 0,
+      "en": "Fruitless Magatama",
+      "pl": "Bezowocne Magatama"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 5,
+      "flg": 0,
+      "en": "Temari Stone",
+      "pl": "Kamień Temari"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 6,
+      "flg": 0,
+      "en": "Suijin Stone",
+      "pl": "Kamień Suijin"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 7,
+      "flg": 0,
+      "en": "Futsumitama Spirit Pearl",
+      "pl": "Perła Ducha Futsumitama"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 8,
+      "flg": 0,
+      "en": "Chunk of Wood (Sacred)",
+      "pl": "Kawałek Świętego Drewna"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 9,
+      "flg": 0,
+      "en": "Nigi-Mitama Jewel",
+      "pl": "Klejnot Nigi-Mitama"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 10,
+      "flg": 0,
+      "en": "Ara-Mitama Jewel",
+      "pl": "Klejnot Ara-Mitama"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 11,
+      "flg": 0,
+      "en": "Red Lion Hair",
+      "pl": "Sierść czerwonego lwa"
+    },
+    {
+      "col": 7,
+      "col_name": "景品3",
+      "idx": 12,
+      "flg": 0,
+      "en": "Yamanoi Teacup",
+      "pl": "Filiżanka Yamanoi"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 0,
+      "flg": 0,
+      "en": "Dragon Mail",
+      "pl": "Smocza Kolczuga"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 1,
+      "flg": 0,
+      "en": "Soul-Stealing Beads",
+      "pl": "Koraliki Kradnące Dusze"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 2,
+      "flg": 0,
+      "en": "Bloody Binding",
+      "pl": "Krwawy Oplot"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 3,
+      "flg": 0,
+      "en": "Dragon Binding",
+      "pl": "Oplot Smoka"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 4,
+      "flg": 0,
+      "en": "Ninigi Spirit Pearl",
+      "pl": "Perła Ducha Ninigi"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 5,
+      "flg": 0,
+      "en": "Healthy Sandals",
+      "pl": "Sandały dla zdrowia"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 6,
+      "flg": 0,
+      "en": "White Lion Hair",
+      "pl": "Sierść białego lwa"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 7,
+      "flg": 0,
+      "en": "Yoichi Talisman",
+      "pl": "Talisman Yoichiego"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 8,
+      "flg": 0,
+      "en": "Millennium Ice Stone",
+      "pl": "Kamień Tysiącleciowego Lodu"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 9,
+      "flg": 0,
+      "en": "Mizuchi Stone",
+      "pl": "Kamień Mizuchi"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 10,
+      "flg": 0,
+      "en": "Rough Steel",
+      "pl": "Surowa Stal"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 11,
+      "flg": 0,
+      "en": "Red Lion Hair",
+      "pl": "Sierść czerwonego lwa"
+    },
+    {
+      "col": 8,
+      "col_name": "景品4",
+      "idx": 12,
+      "flg": 0,
+      "en": "Yamanoi Teacup",
+      "pl": "Filiżanka Yamanoi"
+    }
+  ]
+}

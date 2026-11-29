@@ -1,0 +1,185 @@
+{
+  "cutscene": "c12_0110",
+  "par_file": "USRDIR/bin/auth/c12_0110/c12_0110.par",
+  "cmn_par": "C12_0110_cmn.par",
+  "line_count": 22,
+  "word_count": 150,
+  "entries": [
+    {
+      "track_offset": 118556,
+      "index": 0,
+      "start_frame": 413,
+      "end_frame": 479,
+      "en": "What are you doing...?",
+      "pl": "Co robisz...?"
+    },
+    {
+      "track_offset": 118556,
+      "index": 1,
+      "start_frame": 541,
+      "end_frame": 657,
+      "en": "Kill me already.",
+      "pl": "Zabij mnie już."
+    },
+    {
+      "track_offset": 118556,
+      "index": 2,
+      "start_frame": 756,
+      "end_frame": 1006,
+      "en": "I have defeated Sasaki Kojiro... as Miyamoto Musashi.",
+      "pl": "Pokonałem Sasaki Kojiro... jako Miyamoto Musashi."
+    },
+    {
+      "track_offset": 118556,
+      "index": 3,
+      "start_frame": 1076,
+      "end_frame": 1180,
+      "en": "That's enough for me.",
+      "pl": "To mi wystarczy."
+    },
+    {
+      "track_offset": 118556,
+      "index": 4,
+      "start_frame": 1700,
+      "end_frame": 1754,
+      "en": "Hey...",
+      "pl": "Hej..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 5,
+      "start_frame": 1789,
+      "end_frame": 1907,
+      "en": "Can I ask you something?",
+      "pl": "Czy mogę cię o coś zapytać?"
+    },
+    {
+      "track_offset": 118556,
+      "index": 6,
+      "start_frame": 1929,
+      "end_frame": 1970,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 118556,
+      "index": 7,
+      "start_frame": 1971,
+      "end_frame": 2133,
+      "en": "Where did you learn my style?",
+      "pl": "Skąd poznałeś mój styl?"
+    },
+    {
+      "track_offset": 118556,
+      "index": 8,
+      "start_frame": 2135,
+      "end_frame": 2329,
+      "en": "From Marume-san. He taught me it the hard way.",
+      "pl": "Od Marume-san. Uczył mnie tego nie łatwo."
+    },
+    {
+      "track_offset": 118556,
+      "index": 9,
+      "start_frame": 2374,
+      "end_frame": 2444,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 10,
+      "start_frame": 2456,
+      "end_frame": 2551,
+      "en": "So that's how you saw through my attacks.",
+      "pl": "Tak więc dlatego rozszyfrowałeś moje ataki."
+    },
+    {
+      "track_offset": 118556,
+      "index": 11,
+      "start_frame": 3126,
+      "end_frame": 3189,
+      "en": "You defeated me...",
+      "pl": "Pokonałeś mnie..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 12,
+      "start_frame": 3243,
+      "end_frame": 3313,
+      "en": "Miyamoto Musashi.",
+      "pl": "Miyamoto Musashi."
+    },
+    {
+      "track_offset": 118556,
+      "index": 13,
+      "start_frame": 3675,
+      "end_frame": 3811,
+      "en": "Facing your style made me realize...",
+      "pl": "Stając naprzeciw twojego stylu, zdałem sobie sprawę..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 14,
+      "start_frame": 3906,
+      "end_frame": 4075,
+      "en": "There is still something left for me to do as a swordsman...",
+      "pl": "Wciąż mam coś do zrobienia jako miecznik..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 15,
+      "start_frame": 4105,
+      "end_frame": 4157,
+      "en": "Kojiro...",
+      "pl": "Kojiro..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 16,
+      "start_frame": 4163,
+      "end_frame": 4314,
+      "en": "I always believed the Shinkage style was the strongest.",
+      "pl": "Zawsze uważałem, że styl Shinkage jest najpotężniejszy."
+    },
+    {
+      "track_offset": 118556,
+      "index": 17,
+      "start_frame": 4332,
+      "end_frame": 4481,
+      "en": "But... your dual sword style managed to overcome it.",
+      "pl": "Ale... twój styl walki dwoma mieczami zdołał go pokonać."
+    },
+    {
+      "track_offset": 118556,
+      "index": 18,
+      "start_frame": 4491,
+      "end_frame": 4679,
+      "en": "Because of that, I have a duty to reform the school\nand make the Shinkage style the strongest once again.",
+      "pl": "Z tego powodu mam obowiązek zreformować szkołę\ni uczynić styl Shinkage ponownie najsilniejszym."
+    },
+    {
+      "track_offset": 118556,
+      "index": 19,
+      "start_frame": 4722,
+      "end_frame": 4930,
+      "en": "As Yagyu Munenori... I will pass the Shinkage style\ndown to future generations.",
+      "pl": "Jako Yagyu Munenori... przekażę styl Shinkage\nprzyszłym pokoleniom."
+    },
+    {
+      "track_offset": 118556,
+      "index": 20,
+      "start_frame": 5181,
+      "end_frame": 5351,
+      "en": "Two swords dancing in the heavens...\nGiving rise to a single great power...",
+      "pl": "Dwa miecze tańczące na niebie...\nRodzące jedną, potężną siłę..."
+    },
+    {
+      "track_offset": 118556,
+      "index": 21,
+      "start_frame": 5417,
+      "end_frame": 5500,
+      "en": "You could call it the style of \"Two Heavens as One\"...",
+      "pl": "Można by to nazwać stylem \"Dwa Nieba w Jedności\"..."
+    }
+  ]
+}

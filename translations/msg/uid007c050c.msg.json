@@ -1,0 +1,320 @@
+{
+  "file": "uid007c050c.msg",
+  "speakers_hint": [
+    "En no Ozuma",
+    "Kiryu",
+    "Iaigiri Spirit Tempering"
+  ],
+  "line_count": 44,
+  "word_count": 558,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hmm~ Hmm~ Hmm~ ♪\nLet's stick one up this nostril too~ ♪",
+      "pl": "Hmm~ Hmm~ Hmm~ ♪\nPozwól, że wsadzę to jeszcze do drugiej dziurki nosowej~\n♪"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "...Hey.",
+      "pl": "...Hej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Ah! W-W-W-What? It's you!\nW-W-W-What do you want!?",
+      "pl": "A-A-A-Co? To ty!\nC-C-C-Czego chcesz?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "I was hoping you could teach me more of those secret sword\ntechniques of yours.",
+      "pl": "Miałem nadzieję, że możesz mnie nauczyć jeszcze kilku\ntych twoich sekretnych technik szermierczych."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "But aside from that, what the hell are you doing...?\nWhat's that thing shoved up your nose?",
+      "pl": "Ale pomijając to, co ty właściwie robisz...?\nCo masz wsadzone w nos?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Th-This is... uh... just a hobby of mine...\nUgh... this is so embarrassing!! H-Hold on a moment!",
+      "pl": "T-To... uh... moje hobby...\nUgh... wstyd mi! Poczekaj chwilę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Phew, sorry about that.\nSeems I lost my composure a bit there. How unprofessional of me.\nPlease forget what you just saw. Please... I beg you...",
+      "pl": "Uff, przepraszam za to. Wygląda na to, że trochę straciłem\npanowanie nad sobą. Jakie nieprofesjonalne zachowanie. Proszę,\nzapomnij o tym, co właśnie widziałeś. Proszę... błagam cię..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "...All right. I'll forget about it.",
+      "pl": "...Dobrze. Zapomnę o tym."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Great! Let's get started!\nI've got these courses prepared, which one would you like?",
+      "pl": "Świetnie! Zaczynamy!\nPrzygotowałem kilka kursów, który wybierasz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "I've got these courses prepared, which one would you like?",
+      "pl": "Przygotowałem kilka kursów, który wybierasz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "Iaigiri Spirit Tempering is a specialized training exercise where\nyou cut through watermelons thrown at you by a shugenja.\n\nUsing <Sign:37> to control your view, time your swings\ncarefully to slice the watermelons flying at you from the\nfront, left, right, and above.",
+      "pl": "Hartowanie Ducha Iaigiri to specjalne ćwiczenie, w którym\ncinasz arbuzy rzucane przez shugenję.\n\nUżywając <Sign:37> do kontrolowania widoku, precyzyjnie\ntiminguj zamachy, aby przecinać arbuzy lecące z przodu,\nz lewej, prawej strony i z góry."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Each successful slice earns you points and fills the gauge on\nthe left side of the screen. Missed swings cause it to decrease.\n\nIf you have filled the gauge above a certain mark before the\nend of a stage, you will pass.\n\nThe extent to which the gauge is filled and points awarded\nvaries depending on how well-timed your swings are.",
+      "pl": "Każde udane cięcie zdobywa punkty i wypełnia wskaźnik\npo lewej stronie ekranu. Nieudane zamachy go zmniejszają.\n\nJeśli wypełnisz wskaźnik powyżej określonego poziomu przed\nkońcem etapu, zaliczysz go.\n\nWielkość wypełnienia wskaźnika i zdobytych punktów\nzależy od precyzji twoich zamachów."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Beware, the shugenja will sometimes throw other objects\nsuch as iron balls, tokkuri, and confetti balls at you.\n\nIron balls can only be cut with a perfectly timed slice.\nFailure to cut a confetti ball cause the gauge to decrease\nsignificantly.\nFailure to cut a tokkuri causes it to hit you and leave you\ntemporarily stunned.",
+      "pl": "Uważaj, shugenja czasami rzuca także innymi przedmiotami,\ntakimi jak żelazne kule, tokkuri i kulki konfetti.\n\nŻelazne kule można przeciąć tylko idealnie wymierzonym\ncieniem. Nieprzecięcie kulki konfetti spowoduje znaczny\nspadek wskaźnika. Nieprzecięcie tokkuri spowoduje, że cię\ntrafią i na chwilę cię ogłuszą."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "In tougher stages, iron balls and tokkuri will be thrown at you.\n\nGetting hit by one will stun you for an extended period of time.\nIf you get hit, you can shake your controller to shorten the\nstun duration.\n\nMaintain absolute focus and deal with the objects thrown\nat you to complete your training.",
+      "pl": "Na trudniejszych etapach rzucane będą żelazne kule i\ntokkuri.\n\nTrafienie spowoduje dłuższe ogłuszenie. Jeśli zostaniesz\ntrafiony, możesz potrząsnąć kontrolerem, aby skrócić czas\nogłuszenia.\n\nZachowaj absolutną koncentrację i radź sobie z rzucanymi\nprzedmiotami, aby ukończyć trening."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "Sorry, but I'll pass.",
+      "pl": "Przepraszam, ale zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "Huh? You don't want to train...?\nDon't get my hopes up like that! Good grief!!",
+      "pl": "Co? Nie chcesz trenować...\nNie napędzaj mnie fałszywymi nadziejami! Ech, no cóż!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "I'll do \"Foundational Training.\"",
+      "pl": "Zrobię „Trening Podstawowy”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Bardzo dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "I'll do \"Applied Training.\"",
+      "pl": "Zrobię „Trening Zaawansowany”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Bardzo dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "I'll do \"Advanced Training.\"",
+      "pl": "Zacznę „Trening Zaawansowany”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Doskonale.\nBędę cię mocno cisnął! Przygotuj się!\nPopracujmy razem, aż spłynie z nas pot, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": "I'll do \"Special Lecture - Boar Scroll.\"",
+      "pl": "Zacznę „Specjalny Wykład – Zwój Dzikiej Bestii”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Doskonale.\nBędę cię mocno cisnął! Przygotuj się!\nPopracujmy razem, aż spłynie z nas pot, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "I'll do \"Special Lecture - Snake Scroll.\"",
+      "pl": "Zacznę „Specjalny Wykład – Zwój Węża”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Doskonale.\nBędę cię mocno cisnął! Przygotuj się!\nPopracujmy razem, aż spłynie z nas pot, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 38,
+      "en": "I'll do \"Special Lecture - Asura Scroll.\"",
+      "pl": "Zacznę „Specjalny Wykład – Zwój Asury”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 39,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Doskonale.\nBędę cię mocno cisnął! Przygotuj się!\nPopracujmy razem, aż spłynie z nas pot, młody człowieku!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Foundational Training",
+      "pl": "Podstawowy Trening"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Applied Training",
+      "pl": "Zaawansowany Trening"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced Training",
+      "pl": "Zaawansowany Trening"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Special Lecture - Boar Scroll",
+      "pl": "Specjalny Wykład – Zwój Dzikiej Bestii"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Special Lecture - Snake Scroll",
+      "pl": "Specjalny Wykład - Zwój Węża"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "Special Lecture - Asura Scroll",
+      "pl": "Specjalny Wykład - Zwój Asury"
+    },
+    {
+      "g": 1,
+      "s": 6,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcje"
+    },
+    {
+      "g": 1,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Foundational Training",
+      "pl": "Podstawowy Trening"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Applied Training",
+      "pl": "Zaawansowany Trening"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced Training",
+      "pl": "Zaawansowany Trening"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Special Lecture - Boar Scroll",
+      "pl": "Specjalny Wykład - Zwój Dzikiej Bestii"
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Special Lecture - Snake Scroll",
+      "pl": "Specjalny wykład – Zwój Węża"
+    },
+    {
+      "g": 2,
+      "s": 5,
+      "m": 0,
+      "en": "Special Lecture - Asura Scroll",
+      "pl": "Specjalny wykład – Zwój Asury"
+    },
+    {
+      "g": 2,
+      "s": 6,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcje"
+    },
+    {
+      "g": 2,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    }
+  ]
+}

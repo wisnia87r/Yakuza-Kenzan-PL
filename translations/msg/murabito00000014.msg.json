@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000014.msg",
+  "speakers_hint": [
+    "Clothing Thief"
+  ],
+  "line_count": 6,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Say, that's a pretty nice outfit you're wearing.",
+      "pl": "Powiem ci, całkiem niezły strój masz na sobie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I think I'll be takin' it from ya.",
+      "pl": "Myślę, że sobie go wezmę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Eeeek!\nT-This guy's terrifying!",
+      "pl": "Eeeek!\nTen człowiek mnie przeraża!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Here, just take this and leave me alone!\nYou'll spare me now, right!?",
+      "pl": "Proszę, weź to i zostaw mnie w spokoju!\nOdpuścisz mi teraz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Just leave me alone!",
+      "pl": "Po prostu daj mi spokój!"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "cutscene": "c11_0140",
+  "par_file": "USRDIR/bin/auth/c11_0140/c11_0140.par",
+  "cmn_par": "C11_0140_cmn.par",
+  "line_count": 6,
+  "word_count": 30,
+  "entries": [
+    {
+      "track_offset": 15680,
+      "index": 0,
+      "start_frame": 51,
+      "end_frame": 137,
+      "en": "I'm heading back to Kyo.",
+      "pl": "Wracam do Kioto."
+    },
+    {
+      "track_offset": 15680,
+      "index": 1,
+      "start_frame": 157,
+      "end_frame": 266,
+      "en": "Take care, Miyamoto-dono.",
+      "pl": "Życzę powodzenia, Miyamoto-dono."
+    },
+    {
+      "track_offset": 15680,
+      "index": 2,
+      "start_frame": 273,
+      "end_frame": 413,
+      "en": "Don't forget what you learned about the Shinkage style.",
+      "pl": "Nie zapomnij o tym, czego się nauczyłeś o stylu Shinkage."
+    },
+    {
+      "track_offset": 15680,
+      "index": 3,
+      "start_frame": 426,
+      "end_frame": 468,
+      "en": "I won't... Goodbye.",
+      "pl": "Nie zapomnę... Do widzenia."
+    },
+    {
+      "track_offset": 15680,
+      "index": 4,
+      "start_frame": 839,
+      "end_frame": 1005,
+      "en": "Miyamoto Musashi... Sasaki Kojiro...",
+      "pl": "Miyamoto Musashi... Sasaki Kojiro..."
+    },
+    {
+      "track_offset": 15680,
+      "index": 5,
+      "start_frame": 1031,
+      "end_frame": 1133,
+      "en": "To whom will Heaven grant victory...?",
+      "pl": "Komuż niebo zsyła zwycięstwo?"
+    }
+  ]
+}

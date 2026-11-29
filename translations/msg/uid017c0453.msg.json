@@ -1,0 +1,200 @@
+{
+  "file": "uid017c0453.msg",
+  "speakers_hint": [
+    "Loan Shark",
+    "Kiryu"
+  ],
+  "line_count": 27,
+  "word_count": 304,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "O-Owwww!\nP-Please, have mercy!!!",
+      "pl": "O-Och!\nB-Błagam, okaż mi litość!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "U-uh, c-come to think of it, it seems she's already paid back\nmore than enough already. I-I guess there must have been some\nkind of mistake in my calculations...!",
+      "pl": "C-Czekaj... gdy się zastanowić, wydaje się, że spłaciła już\nwięcej niż wystarczy. M-Myślę, że musiał być jakiś błąd\nw moich obliczeniach...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Is that so?\nIf her debt's cleared, I'll need to get that in writing.",
+      "pl": "Naprawdę?\nJeśli dług jest spłacony, będę potrzebował pisemnego\npotwierdzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Y-Yes, of course! N-No problem at all!",
+      "pl": "T-Tak, oczywiście! N-Nie ma żadnego problemu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got the <Color:255,255,200,255>Voided Contract<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Unieważnioną Umowę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(I better bring this back to the mother and her baby...)",
+      "pl": "(Lepiej zanieść to matce i dziecku...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(This must be where that loan shark lives... the one the mother\n I pulled from the river told me about...)",
+      "pl": "(To musi być miejsce, gdzie mieszka ten lichwiarz... ten,\no którym\npowiedziała mi matka, którą wyciągnąłem z rzeki...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Welcome.\nWhat can I help ya with today?",
+      "pl": "Witaj.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You're that crooked moneylender, aren't you...",
+      "pl": "Jesteś tym przeklętym lichwiarzem, prawda..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Huh? The hell you think you are!?",
+      "pl": "Co!? Jak śmiesz do mnie mówić!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Did you lend money to a woman with a baby?",
+      "pl": "Pożyczyłeś pieniądze kobiecie z dzieckiem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Oh, her? Yeah, I lent her 1両, but she failed to pay it off in time.\nOne thing led to another, and once the interest kicked in, the debt\neventually grew to 1,000両.",
+      "pl": "O, ona? Tak, pożyczyłem jej 1 両, ale nie spłaciła w terminie.\nPotem sytuacja się skomplikowała, a wraz z odsetkami dług\nurosnął do 1,000 両."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Say, seeing as you two are close, would ya be kind enough to\npay the debt on her behalf?",
+      "pl": "Powiedz mi, skoro jesteście blisko, czy mógłbyś uprzejmie\nspłacić dług w jej imieniu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Cut the crap.\nWhat kind of calculation makes 1両 turn into 1,000両?",
+      "pl": "Dość tego.\nJakie obliczenia sprawiają, że 1 両 zamienia się w 1,000\n両?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Huh!?\nA filthy ronin like you has a lot of nerve to talk to me like that!",
+      "pl": "Co!?\nFiluterny ronin jak ty śmie do mnie tak mówić!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Seems I'll just have to beat this life lesson into you then.\nThe man with money is king!",
+      "pl": "Wygląda na to, że będę musiał cię tego nauczyć na siłę.\nKto ma pieniądze, ten ma rację!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "All right, I'll pay it off.",
+      "pl": "Dobrze, spłacę to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Oh, I knew you were a reasonable man~!",
+      "pl": "Och, wiedziałem, że jesteś rozsądnym człowiekiem~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You paid <Color:255,255,200,255>1,000両<Color:Default>.",
+      "pl": "Spłaciłeś <Color:255,255,200,255>1,000両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Can you tear the contract up to wipe away the debt?",
+      "pl": "Czy możesz potargać umowę, żeby anulować dług?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Yes, of course. No problem at all!",
+      "pl": "Tak, oczywiście. Żaden problem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "You got the <Color:255,255,200,255>Voided Contract<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Unieważnioną Umowę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "(I better bring this back to the mother and her baby...)",
+      "pl": "(Lepiej zanieść to matce i dziecku...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Hey, hold on a second!\nYou don't have a damn coin on you!",
+      "pl": "Ej, zaczekaj chwilę!\nNie masz przy sobie ani jednego mona!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "You've got a big mouth for a filthy ronin!\nI'll make sure you never open it again!",
+      "pl": "Masz zbyt śmiałe słowa dla takiego brudasa, roninie!\nPostaram się, żebyś już nigdy niczego nie powiedział!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nie płać"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Płać"
+    }
+  ]
+}

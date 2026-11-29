@@ -1,0 +1,33 @@
+{
+  "cutscene": "c11_0020",
+  "par_file": "USRDIR/bin/auth/c11_0020/c11_0020.par",
+  "cmn_par": "C11_0020_cmn.par",
+  "line_count": 3,
+  "word_count": 11,
+  "entries": [
+    {
+      "track_offset": 15732,
+      "index": 0,
+      "start_frame": 108,
+      "end_frame": 204,
+      "en": "Sorry to keep ya waitin', Master Tatsuya.",
+      "pl": "Przepraszam, że każe panu czekać, panie Tatsuya."
+    },
+    {
+      "track_offset": 15732,
+      "index": 1,
+      "start_frame": 485,
+      "end_frame": 534,
+      "en": "Haruka...",
+      "pl": "Haruka..."
+    },
+    {
+      "track_offset": 15732,
+      "index": 2,
+      "start_frame": 537,
+      "end_frame": 627,
+      "en": "Sorry I'm late.",
+      "pl": "Spóźniłem się. Przepraszam."
+    }
+  ]
+}

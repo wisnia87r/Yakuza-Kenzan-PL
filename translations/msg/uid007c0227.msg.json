@@ -1,0 +1,31 @@
+{
+  "file": "uid007c0227.msg",
+  "speakers_hint": [
+    "Sharp-Eyed Bugeisha"
+  ],
+  "line_count": 3,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You say you're looking for a place that teaches swordsmanship...?",
+      "pl": "Więc szukasz miejsca, gdzie uczą szermierki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Come to think of it, I did see an unusually majestic waterfall\ndeep in the mountains. There was a man standing beneath the\nfalling water. I think that's what they call \"waterfall training.\"",
+      "pl": "Zastanawiając się... widziałem niedawno niezwykle majestatyczny\nwodospad głęboko w górach. Stał tam mężczyzna pod kaskadą wody.\nChyba to nazywają \"treningiem pod wodospadem\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Enduring a waterfall to discipline one's mind could certainly be\nconsidered a respectable way to train. It's not exactly a way to\nlearn swordsmanship, but you should try it if you're interested.",
+      "pl": "Znoszenie wodospadu, by zdyscyplinować umysł, z pewnością\nmożna uznać za szacowny sposób treningu. To nie jest może\nnauka szermierki, alę jeśli jesteś zainteresowany, spróbuj."
+    }
+  ]
+}

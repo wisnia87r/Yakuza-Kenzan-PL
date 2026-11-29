@@ -1,0 +1,81 @@
+{
+  "cutscene": "c03_0050",
+  "par_file": "USRDIR/bin/auth/c03_0050/c03_0050.par",
+  "cmn_par": "C03_0050_cmn.par",
+  "line_count": 9,
+  "word_count": 41,
+  "entries": [
+    {
+      "track_offset": 34828,
+      "index": 0,
+      "start_frame": 1042,
+      "end_frame": 1105,
+      "en": "Oh, there you are.",
+      "pl": "A, widzę cię."
+    },
+    {
+      "track_offset": 34828,
+      "index": 1,
+      "start_frame": 1106,
+      "end_frame": 1171,
+      "en": "Supper's ready.",
+      "pl": "Kolacja jest gotowa."
+    },
+    {
+      "track_offset": 34828,
+      "index": 2,
+      "start_frame": 1183,
+      "end_frame": 1259,
+      "en": "Y-Yes...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 34828,
+      "index": 3,
+      "start_frame": 1780,
+      "end_frame": 1869,
+      "en": "Well then, shall we eat?",
+      "pl": "No dobrze, jemy?"
+    },
+    {
+      "track_offset": 34828,
+      "index": 4,
+      "start_frame": 1871,
+      "end_frame": 2003,
+      "en": "No, I want to talk about the sword first...",
+      "pl": "Nie, najpierw chcę porozmawiać o tym mieczu..."
+    },
+    {
+      "track_offset": 34828,
+      "index": 5,
+      "start_frame": 2005,
+      "end_frame": 2053,
+      "en": "Enough!",
+      "pl": "Dosyć!"
+    },
+    {
+      "track_offset": 34828,
+      "index": 6,
+      "start_frame": 2054,
+      "end_frame": 2162,
+      "en": "If you mention that sword again I'll throw you out!",
+      "pl": "Jeśli jeszcze raz o nim wspomnisz, wyproszę cię!"
+    },
+    {
+      "track_offset": 34828,
+      "index": 7,
+      "start_frame": 2197,
+      "end_frame": 2277,
+      "en": "Now, let's eat while it's still hot.",
+      "pl": "Chodźmy jeść, póki ciepłe."
+    },
+    {
+      "track_offset": 34828,
+      "index": 8,
+      "start_frame": 2284,
+      "end_frame": 2373,
+      "en": "A-All right.",
+      "pl": "A-Dobrze."
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "file": "uid00b00119.msg",
+  "speakers_hint": [
+    "Irate Samurai",
+    "Pawn Shop Owner",
+    "Kiryu",
+    "Emotional Samurai"
+  ],
+  "line_count": 60,
+  "word_count": 809,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to have a word with the owner of Ebisuya!!\nHe better give my precious sword back right now!!\nIf he doesn't, I'll tear this place down!!",
+      "pl": "Przybyłem, by porozmawiać z właścicielem Ebisuya!!\nLepszy będzie, jeśli od razu odda mi moją cenną katanę!!\nJeśli tego nie zrobi, rozszarpę to miejsce!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "That's him, all right!\nPlease chase him away!",
+      "pl": "To on, nie ma wątpliwości!\nProszę, przepędź go stąd!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Understood! I can see why he's scaring your customers away.\nWhat an obnoxious guy.",
+      "pl": "...Rozumiem! Widzę, dlaczego płoszy twoich klientów.\nJakiż to obrzydliwy typ."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Who the hell are you!?\nI've got business with the owner of Ebisuya!!\nGet out of my way or you'll regret it!!",
+      "pl": "Kim ty jesteś, do cholery!?\nMam interesy z właścicielem Ebisuya!!\nZejdź mi z drogi, albo pożałujesz!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'm not going anywhere.\nThe owner of Ebisuya has hired me to keep you out.",
+      "pl": "Nie pójdę nigdzie.\nWłaściciel Ebisuya zatrudnił mnie, by cię powstrzymać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Then I'll wreck you!! Even without my sword, I've got the\nstrength of a thousand men! Let's go!!",
+      "pl": "W takim razie cię zmiażdżę!! Nawet bez katany mam siłę\ntysiąca mężów! No, dawaj!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "W'ahhhh!! W'ahhhh!!\nIf I don't get my sword back, all that's left for me is death!!\nI can't go home like this!!!",
+      "pl": "W'ahhhh!! W'ahhhh!! Jeśli nie odzyskam katany, jedynym\nwyjściem dla mnie jest śmierć!! Nie mogę tak wrócić do domu!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Damn!\nI defeated him, but he's somehow become even louder...",
+      "pl": "...Cholera!\nPokonałem go, ale jakoś stał się jeszcze głośniejszy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If you want your sword back, all ya have to do is buy it from me.",
+      "pl": "Jeśli chcesz odzyskać katanę, po prostu ją ode mnie kup."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "W'ahhhh!! W'ahhhh!!\nI can't do that, that's why I asked you to give it back for free!!",
+      "pl": "W'ahhhh!! W'ahhhh!!\nNie mogę na to pozwolić, dlatego prosiłem, żebyś ją oddał\nza darmo!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...Didn't you pawn it in the first place because you didn't need it\nanymore?",
+      "pl": "...Czy nie zastawiłeś jej, bo już jej nie potrzebowałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...Well, my lord, the one who gave me the sword,  just told me he\nwants to see it, and he's coming to visit my house soon!!",
+      "pl": "...Wiesz, panie, ten, który mi ją dał, właśnie powiedział,\nże\nchce ją zobaczyć i wkrótce odwiedzi mój dom!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "If he discovers that I pawned his sword to cover my gambling\nlosses, I'll have to commit seppuku!!",
+      "pl": "Jeśli odkryje, że zastawiłem jego katanę, by pokryć straty\nz hazardu, będę musiał popełnić seppuku!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "My life is hanging by a thread!!\nW'ahhhh!! W'ahhhh!!",
+      "pl": "Moje życie wisi na włosku!!\nW'ahhhh!! W'ahhhh!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...How much money do you have right now?",
+      "pl": "...Ile masz teraz pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...I have 1両 and 3,528文!!\nBut that's not nearly enough!!",
+      "pl": "...Mam 1両 i 3528文!!\nAle to zdecydowanie za mało!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "He's right, that's not even close to what he needs to buy it back...\nWhat do ya think we should do?",
+      "pl": "Ma rację, to nawet nie zbliża się do kwoty, którą trzeba\nzapłacić...\nCo robimy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "All right, I suppose I'll buy the sword myself.",
+      "pl": "Dobrze, sam kupię tę katanę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Are ya really going to? The sword's worth 50両.\nAre ya actually willin' to pay that much?",
+      "pl": "Naprawdę? Ta katana jest warta 50 ryo.\nCzy naprawdę jesteś gotów tyle zapłacić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "W'ahhhh!! Y-You'd really spend that much to save me, even\nthough we just met... I don't know what to say!!",
+      "pl": "Aaaahhh!! P-Pan naprawdę wydałby tyle, by mnie uratować,\nmimo że się dopiero co poznaliśmy… Nie wiem, co\npowiedzieć!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "I've come to know what true kindness is, and now I have no\nmore regrets!! I'm so glad I got to meet you!!",
+      "pl": "Poznałem, co to prawdziwa dobroć, i teraz nie mam już\nżadnych\nżalów!! Jestem taki szczęśliwy, że mogłem pana poznać!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "This overwhelming feeling, it makes me want to commit\nseppuku right here and now!! Can you perform the beheading\nafter I stab myself!?",
+      "pl": "To przytłaczające uczucie… Chcę popełnić seppuku tutaj\ni teraz!!\nCzy mógłby pan wykonać egzekucję po tym, jak się dźgnę!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Hold up there. If someone commits seppuku in front of my shop,\nI'm going to lose even more of my customers.",
+      "pl": "Zaczekaj chwilę. Jeśli ktoś popełni seppuku przed moim\nsklepem,\nstracę jeszcze więcej klientów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...Look, let's do this instead.",
+      "pl": "...Posłuchaj, zróbmy to inaczej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "If this samurai gives me all the money he has now, I'll lend him\nhis sword back, but only while his lord is visiting his house.",
+      "pl": "Jeśli ten samuraj odda mi teraz wszystkie pieniądze, pożyczę\nmu jego miecz z powrotem, ale tylko podczas wizyty jego daimyo\nw jego domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "W'ahhhh!! W'ahhhh!!\nI'm so grateful!!\nI'll never forget your kindness as long as I live!!",
+      "pl": "Aaaahhh!! Aaaahhh!!\nJestem tak wdzięczny!!\nNigdy nie zapomnę pana dobroci, póki żyję!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...Good to hear.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "(...But even if he wanted to commit seppuku, it's not like he has\n a sword to do it with.)",
+      "pl": "(…Ale nawet jeśli chciałby popełnić seppuku, nie ma czym.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Well then, Tatsuya, let's settle your payment.",
+      "pl": "Dobrze, Tatsuya, załatwmy twoją zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "I was moved by your generosity when ya offered to buy the\nsword yourself to save a stranger in need.",
+      "pl": "Byłem poruszony pana hojnością, kiedy zaoferował pan\nwykupienie\nmiecza, by uratować nieznajomego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "I'll give ya 2両, double the written fee.",
+      "pl": "Dam panu 2 ryo, dwa razy więcej niż kwota na piśmie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymał pan 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "...Why don't you lend him the sword for a while?",
+      "pl": "...Może pan pożyczyć mu miecz na jakiś czas?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Hm, that's not a bad idea.\nIf this samurai were to commit seppuku because of me, I'd have\nnightmares about it.",
+      "pl": "Hm, to niezły pomysł.\nJeśli ten samuraj popełni seppuku z mojej winy, będę miał\nkoszmary."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "If he gives me all the money he has now, I'll lend him his\nsword back, but only while his lord is visiting his house.",
+      "pl": "Jeśli odda mi teraz wszystkie pieniądze, pożyczę mu miecz\nz powrotem, ale tylko gdy jego pan będzie go odwiedzał\nw domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "W'ahhhh!! W'ahhhh!!\nI'm so grateful!!\nI'll never forget your kindness as long as I live!!",
+      "pl": "Aaaahhh!! Aaaahhh!!\nJestem tak wdzięczny!!\nNigdy nie zapomnę pańskiej dobroci, póki żyję!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "...Good to hear.",
+      "pl": "...Dobrze to słyszeć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Well then, Tatsuya, let's settle your payment.",
+      "pl": "Dobrze, Tatsuya, załatwmy twoją zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Here's the written fee of 1両.",
+      "pl": "Oto pisemne potwierdzenie opłaty: 1 両."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Let's just let him commit seppuku.\nIt's his fault for pawning off the sword.\nNo use feeling sorry for him.",
+      "pl": "Niech po prostu popełni seppuku.\nTo jego wina, że zastawiał miecz.\nNie ma co go litować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "W'ahhhh!! W'ahhhh!!\nThen I'll commit seppuku right here and now!!\nCould you perform the beheading after I stab myself!?",
+      "pl": "W'ahhhh!! W'ahhhh!!\nTo popełnię seppuku tutaj i teraz!!\nMógłbyś mi odciąć głowę po tym, jak się dźgnę!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "W-Wait, please don't do that!! If someone commits seppuku in\nfront of my shop, I'm going to lose even more of my customers.",
+      "pl": "P-Poczekaj, proszę, tego nie rób!! Jeśli ktoś popełni\nseppuku\nprzed moim sklepem, stracę jeszcze więcej klientów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "...Look, let's do this instead.",
+      "pl": "...Posłuchaj, zróbmy to inaczej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "If this samurai gives me all the money he has now, I'll lend him\nhis sword back, but only while his lord is visiting his house.",
+      "pl": "Jeśli ten samuraj odda mi wszystkie pieniądze, które ma teraz,\npożyczę mu miecz z powrotem, ale tylko podczas wizyty jego\npana w jego domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "W'ahhhh!! W'ahhhh!!\nI'm so grateful!!\nI'll never forget your kindness as long as I live!!",
+      "pl": "W'ahhhh!! W'ahhhh!!\nJestem tak wdzięczny!!\nNigdy nie zapomnę twojej dobroci, póki żyję!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "...Good to hear.",
+      "pl": "...Dobrze to słyszeć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "(...But even if he wanted to commit seppuku, it's not like he has\n a sword to do it with.)",
+      "pl": "(...Ale nawet jeśli chciałby popełnić seppuku, nie ma\nczym.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Well then, Tatsuya, let's settle your payment.",
+      "pl": "Dobrze, Tatsuya, załatwmy twoją wypłatę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Sure, you were right that the samurai brought this upon himself,\nbut I can't believe ya coldly suggested he should commit\nseppuku. I have to say, I'm a little disappointed in ya.",
+      "pl": "Masz rację, że samuraj sam na to zapracował, al nie mogę\nuwierzyć, że tak bezdusznie zasugerowałeś mu seppuku. Muszę\nprzyznać, że jestem trochę rozczarowany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Therefore I'm only givin ya 5,000文... half the written amount.\nI expected better.",
+      "pl": "Dlatego dam ci tylko 5000 mon... połowę kwoty.\nSpodziewałem się czegoś lepszego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "You got 500 EXP.",
+      "pl": "Otrzymałeś 500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "(That samurai sure was a pain in the ass...)",
+      "pl": "(Ten samuraj był prawdziwą męką...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll buy the sword myself.",
+      "pl": "Kupię miecz sam."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Lend him the sword for a while.",
+      "pl": "Pożycz mu miecz na jakiś czas."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Just let him commit seppuku.",
+      "pl": "Niech po prostu popełni seppuku."
+    }
+  ]
+}

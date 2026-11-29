@@ -1,0 +1,52 @@
+{
+  "file": "uid067c061d.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Looks like he dropped something...)",
+      "pl": "(Wygląda na to, że coś mu wypadło...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take the <Color:255,255,200,255>White Oni's Key<Color:Default>?",
+      "pl": "Podnieść <Color:255,255,200,255>Klucz Białego Oniego<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I'll leave it...)",
+      "pl": "(Zostawię to...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>White Oni's Key<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Klucz Białego Oniego<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Podnieś"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie podnoś"
+    }
+  ]
+}

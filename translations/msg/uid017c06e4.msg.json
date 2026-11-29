@@ -1,0 +1,24 @@
+{
+  "file": "uid017c06e4.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hmm...\n I've nearly got it, but I just can't finish the thought.)",
+      "pl": "(Hmm...\n Prawie mi się to udaje, ale nie mogę doprowadzić myśli\ndo końca.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Perhaps taking a walk will help clear my mind...)",
+      "pl": "(Może spacer pomoże mi się uspokoić...)"
+    }
+  ]
+}

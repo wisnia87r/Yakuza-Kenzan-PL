@@ -1,0 +1,38 @@
+{
+  "file": "uid017c0487.msg",
+  "speakers_hint": [
+    "Blue Oni"
+  ],
+  "line_count": 4,
+  "word_count": 58,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "So you've made it this far...... Miyamoto Musashi.",
+      "pl": "Więc dotarłeś aż tutaj... Miyamoto Musashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yet you're no shinobi, just an ordinary man.\nI should commend you.",
+      "pl": "Jesteś jednak zwykłym człowiekiem, nie shinobi. \nPowinienem cię pochwalić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But I'm different from the Oni you've faced until now.\nNeither your sword nor your fists can reach me......",
+      "pl": "Lecz nie jestem jak demony, z którymi do tej pory\nwalczyłeś.\nAni twój miecz, ani pięści nie dosięgną mnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I've reached the peak of shinobi strength and sojutsu.\nYou will soon come to realize this all too well.",
+      "pl": "Osiągnąłem szczyt siły shinobi i sztuki włóczni. \nSzybko się o tym przekonasz."
+    }
+  ]
+}

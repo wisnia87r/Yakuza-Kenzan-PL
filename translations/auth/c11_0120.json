@@ -1,0 +1,225 @@
+{
+  "cutscene": "c11_0120",
+  "par_file": "USRDIR/bin/auth/c11_0120/c11_0120.par",
+  "cmn_par": "C11_0120_cmn.par",
+  "line_count": 27,
+  "word_count": 149,
+  "entries": [
+    {
+      "track_offset": 32216,
+      "index": 0,
+      "start_frame": 261,
+      "end_frame": 306,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 32216,
+      "index": 1,
+      "start_frame": 319,
+      "end_frame": 365,
+      "en": "Hey.",
+      "pl": "Hej."
+    },
+    {
+      "track_offset": 32216,
+      "index": 2,
+      "start_frame": 407,
+      "end_frame": 522,
+      "en": "If I faced Kojiro right now...",
+      "pl": "Gdybym teraz stanął do walki z Kojiro..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 3,
+      "start_frame": 578,
+      "end_frame": 643,
+      "en": "Who do you think would win?",
+      "pl": "Kto twoim zdaniem by wygrał?"
+    },
+    {
+      "track_offset": 32216,
+      "index": 4,
+      "start_frame": 777,
+      "end_frame": 876,
+      "en": "I see... Just as I thought...",
+      "pl": "Rozumiem... Tak jak myślałem..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 5,
+      "start_frame": 894,
+      "end_frame": 1017,
+      "en": "There's only one difference between you and Kojiro-sama.",
+      "pl": "Jest tylko jedna różnica między tobą a Kojiro-samą."
+    },
+    {
+      "track_offset": 32216,
+      "index": 6,
+      "start_frame": 1046,
+      "end_frame": 1218,
+      "en": "If you can overcome it, only Heaven will decide the victor.",
+      "pl": "Jeśli ją przezwyciężysz, o zwycięzcy zadecyduje jedynie Niebo."
+    },
+    {
+      "track_offset": 32216,
+      "index": 7,
+      "start_frame": 1221,
+      "end_frame": 1328,
+      "en": "What's the difference?",
+      "pl": "Jaka to różnica?"
+    },
+    {
+      "track_offset": 32216,
+      "index": 8,
+      "start_frame": 1332,
+      "end_frame": 1496,
+      "en": "You don't know the true strength of the Shinkage style.",
+      "pl": "Nie znasz prawdziwej siły stylu Shinkage."
+    },
+    {
+      "track_offset": 32216,
+      "index": 9,
+      "start_frame": 1568,
+      "end_frame": 1683,
+      "en": "It must be experienced firsthand.",
+      "pl": "Trzeba ją doświadczyć osobiście."
+    },
+    {
+      "track_offset": 32216,
+      "index": 10,
+      "start_frame": 1687,
+      "end_frame": 1734,
+      "en": "Wait a minute.",
+      "pl": "Poczekaj chwilę."
+    },
+    {
+      "track_offset": 32216,
+      "index": 11,
+      "start_frame": 1755,
+      "end_frame": 1816,
+      "en": "I have no intention of fighting you...",
+      "pl": "Nie mam zamiaru z tobą walczyć..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 12,
+      "start_frame": 1817,
+      "end_frame": 1862,
+      "en": "I know.",
+      "pl": "Wiem."
+    },
+    {
+      "track_offset": 32216,
+      "index": 13,
+      "start_frame": 1883,
+      "end_frame": 1928,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 14,
+      "start_frame": 1943,
+      "end_frame": 2003,
+      "en": "There is no other way to learn it.",
+      "pl": "Nie ma innego sposobu, by się tego nauczyć."
+    },
+    {
+      "track_offset": 32216,
+      "index": 15,
+      "start_frame": 2027,
+      "end_frame": 2183,
+      "en": "Are you saying fighting you will\nhelp me break Kojiro's advantage?",
+      "pl": "Czyli mówisz, że walka z tobą pomoże\nmi przełamać przewagę Kojiro?"
+    },
+    {
+      "track_offset": 32216,
+      "index": 16,
+      "start_frame": 2196,
+      "end_frame": 2321,
+      "en": "Indeed. And we can settle what began five years ago...",
+      "pl": "W rzeczy samej. I możemy rozliczyć się z tego, co zaczęło się pięć\nlat temu..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 17,
+      "start_frame": 2329,
+      "end_frame": 2415,
+      "en": "Wouldn't you also feel unsatisfied if we didn't?",
+      "pl": "Czy nie czułbyś się niespełniony, gdybyśmy tego nie zrobili?"
+    },
+    {
+      "track_offset": 32216,
+      "index": 18,
+      "start_frame": 2439,
+      "end_frame": 2485,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "track_offset": 32216,
+      "index": 19,
+      "start_frame": 2499,
+      "end_frame": 2681,
+      "en": "I want to see how much I've closed the\ngap between us over the last five years.",
+      "pl": "Chcę zobaczyć, jak bardzo zmniejszyłem\nlukę, która nas dzieliła przez ostatnie pięć lat."
+    },
+    {
+      "track_offset": 32216,
+      "index": 20,
+      "start_frame": 2761,
+      "end_frame": 2819,
+      "en": "I won't hold back.",
+      "pl": "Nie będę się powstrzymywał."
+    },
+    {
+      "track_offset": 32216,
+      "index": 21,
+      "start_frame": 2838,
+      "end_frame": 2908,
+      "en": "If you let your guard down...",
+      "pl": "Jeśli choć na moment opuścisz gardę..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 22,
+      "start_frame": 2911,
+      "end_frame": 2958,
+      "en": "You'll lose an arm.",
+      "pl": "Stracisz rękę."
+    },
+    {
+      "track_offset": 32216,
+      "index": 23,
+      "start_frame": 2962,
+      "end_frame": 3013,
+      "en": "I understand.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 32216,
+      "index": 24,
+      "start_frame": 3029,
+      "end_frame": 3082,
+      "en": "Bring it on.",
+      "pl": "No to zaczynajmy."
+    },
+    {
+      "track_offset": 32216,
+      "index": 25,
+      "start_frame": 3109,
+      "end_frame": 3164,
+      "en": "Very well...",
+      "pl": "Dobrze..."
+    },
+    {
+      "track_offset": 32216,
+      "index": 26,
+      "start_frame": 3211,
+      "end_frame": 3269,
+      "en": "Begin!",
+      "pl": "Zaczynamy!"
+    }
+  ]
+}

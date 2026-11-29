@@ -1,0 +1,270 @@
+{
+  "file": "pac_ST_KAIDO_KAWA.bin",
+  "count": 33,
+  "entries": [
+    {
+      "entry_idx": 5,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Heh heh...",
+      "pl": "Heh heh..."
+    },
+    {
+      "entry_idx": 6,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Perfect...",
+      "pl": "Doskonale..."
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Delicious grilled~\nDelicious boiled~",
+      "pl": "Pyszne grillowane~\nPyszne gotowane~"
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Meat~\nAnimal Meat~",
+      "pl": "Mięso~\nMięso zwierzęce~"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Somebody!",
+      "pl": "Ktoś tu jest!"
+    },
+    {
+      "entry_idx": 50,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Mmm-hmm♪",
+      "pl": "Mhm-hmm♪"
+    },
+    {
+      "entry_idx": 58,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "There you are...",
+      "pl": "Znalazłem cię..."
+    },
+    {
+      "entry_idx": 64,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Catch anything yet?",
+      "pl": "Udało ci się coś złowić?"
+    },
+    {
+      "entry_idx": 65,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "This spot ain't half bad...",
+      "pl": "To całkiem niezłe miejsce..."
+    },
+    {
+      "entry_idx": 67,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "No way!\nYou're always making things up~!",
+      "pl": "No way!\nZawsze wymyślasz~!"
+    },
+    {
+      "entry_idx": 68,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm serious~!",
+      "pl": "Mówię poważnie~!"
+    },
+    {
+      "entry_idx": 73,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I can't walk anymore~!",
+      "pl": "Nie dam rady już iść~!"
+    },
+    {
+      "entry_idx": 74,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Quit whinin'!",
+      "pl": "Przestań się skarżyć!"
+    },
+    {
+      "entry_idx": 75,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'd love to eat dango at the teahouse!",
+      "pl": "Chętnie zjadłbym dango w herbaciarni!"
+    },
+    {
+      "entry_idx": 76,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You already ate earlier, didn't you?",
+      "pl": "Przecież jadłeś już wcześniej, prawda?"
+    },
+    {
+      "entry_idx": 79,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ha~!\nNice weather, isn't it?",
+      "pl": "Ha~!\nŚwietna pogoda, co nie?"
+    },
+    {
+      "entry_idx": 80,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "It's a fine day for drying clothes!",
+      "pl": "Idealny dzień na suszenie prania!"
+    },
+    {
+      "entry_idx": 99,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You there!",
+      "pl": "Hej!"
+    },
+    {
+      "entry_idx": 100,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm so jealous~!",
+      "pl": "Jestem taki zazdrosny~!"
+    },
+    {
+      "entry_idx": 101,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Me too~!",
+      "pl": "Ja też~!"
+    },
+    {
+      "entry_idx": 103,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Heh heh heh heh!",
+      "pl": "Heh heh heh heh!"
+    },
+    {
+      "entry_idx": 104,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Give it up already!",
+      "pl": "Poddaj się już!"
+    },
+    {
+      "entry_idx": 105,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 0,
+      "en": "No! Somebody!",
+      "pl": "Nie! Ktoś, pomóżcie!"
+    },
+    {
+      "entry_idx": 107,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Shit..!\nMust've taken a wrong turn!",
+      "pl": "Cholera...\nMusiałem się zgubić!"
+    },
+    {
+      "entry_idx": 121,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Really!?",
+      "pl": "Naprawdę?!"
+    },
+    {
+      "entry_idx": 223,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You're gonnya make a fine one, nya...",
+      "pl": "Och, wyrośniesz na piękność, nja..."
+    },
+    {
+      "entry_idx": 231,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Maaaasteeeerrrr!",
+      "pl": "Maaaasteeeerrrr!"
+    },
+    {
+      "entry_idx": 232,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Master!",
+      "pl": "Panie!"
+    },
+    {
+      "entry_idx": 235,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Master!",
+      "pl": "Panie!"
+    },
+    {
+      "entry_idx": 236,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You bastard!",
+      "pl": "Ty łajdaku!"
+    },
+    {
+      "entry_idx": 239,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Keh heh heh...",
+      "pl": "Heh heh heh..."
+    },
+    {
+      "entry_idx": 240,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Waaaah!",
+      "pl": "Waaaah!"
+    },
+    {
+      "entry_idx": 353,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Oi~Oi!",
+      "pl": "Ejże! Ejże!"
+    }
+  ]
+}

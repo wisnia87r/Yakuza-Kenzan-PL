@@ -1,0 +1,78 @@
+{
+  "file": "uid017c0472.msg",
+  "speakers_hint": [],
+  "line_count": 10,
+  "word_count": 172,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Instructions for Tosenkyo",
+      "pl": "Instrukcja do Tosenkyo"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "In this game, players take turns throwing a fan at a target.",
+      "pl": "W tej grze gracze na zmianę rzucają wachlarzem w cel."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Pull back <Sign:37> to build up power.\nRelease it to throw the fan.",
+      "pl": "Przyciągnij <Sign:37>, aby naładować siłę.\nPuść, aby rzucić wachlarzem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The fan's trajectory will change depending on how far you\npull your arm back and how long you hold it there.",
+      "pl": "Trajektoria lotu wachlarza będzie się zmieniać\nw zależności od tego,\njak daleko cofniesz rękę i jak długo ją przytrzymasz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "If the fan misses the target, you score 0 points.",
+      "pl": "Jeśli wachlarz chybi celu, otrzymasz 0 punktów."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "If the fan hits the stand and the target falls over, you score 1 point.",
+      "pl": "Jeśli wachlarz trafi w podstawkę i przewróci cel,\notrzymasz 1 punkt."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "If the fan hits the target directly and knocks it over, but it doesn't\nfall off the stand, you score 2 points.",
+      "pl": "Jeśli wachlarz trafi bezpośrednio w cel i go przewróci,\nale nie\nspadnie z podstawki, otrzymasz 2 punkty."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "If the fan hits the target directly and knocks it off the stand,\nyou score 3 points.",
+      "pl": "Jeśli wachlarz trafi bezpośrednio w cel i strąci go\nz podstawki,\notrzymasz 3 punkty."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "The height of the stand and the size of the target will change\nthrough the game. You will need to aim carefully when the\nstand is low and the target is small.",
+      "pl": "Wysokość podstawki i rozmiar celu będą się zmieniać w trakcie\ngry. Będziesz musiał celować bardzo precyzyjnie, gdy podstawka\nbędzie niska, a cel mały."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Players take turns throwing the fan once per round, competing\nfor the highest score. \nIf the game ends in a tie, an extra round will be played.",
+      "pl": "Gracze rzucają wachlarzem na zmianę, raz w każdej rundzie,\nrywalizując o najwyższy wynik. W przypadku remisu rozegrana\nzostanie dodatkowa runda."
+    }
+  ]
+}

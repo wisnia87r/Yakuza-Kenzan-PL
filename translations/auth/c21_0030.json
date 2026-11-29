@@ -1,0 +1,169 @@
+{
+  "cutscene": "c21_0030",
+  "par_file": "USRDIR/bin/auth/c21_0030/c21_0030.par",
+  "cmn_par": "C21_0030_cmn.par",
+  "line_count": 20,
+  "word_count": 113,
+  "entries": [
+    {
+      "track_offset": 23920,
+      "index": 0,
+      "start_frame": 65,
+      "end_frame": 179,
+      "en": "Dad, from now on we'll always be together as a family!",
+      "pl": "Ojcze, od teraz zawsze będziemy razem jako rodzina!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 1,
+      "start_frame": 180,
+      "end_frame": 283,
+      "en": "Yes! I'll be by your side forever!",
+      "pl": "Tak! Będę przy tobie na zawsze!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 2,
+      "start_frame": 363,
+      "end_frame": 490,
+      "en": "Then be sure to come to the shop every single day!",
+      "pl": "W takim razie koniecznie odwiedzaj sklep każdego dnia!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 3,
+      "start_frame": 490,
+      "end_frame": 638,
+      "en": "Of course! I'll devote my whole life to you!",
+      "pl": "Oczywiście! Poświęcę ci całe życie!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 4,
+      "start_frame": 639,
+      "end_frame": 682,
+      "en": "No!",
+      "pl": "Nie!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 5,
+      "start_frame": 683,
+      "end_frame": 764,
+      "en": "I would be with you even if I were born again!",
+      "pl": "Byłbym z tobą nawet, gdybym miał się narodzić jeszcze raz!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 6,
+      "start_frame": 773,
+      "end_frame": 854,
+      "en": "Mm! Me too!",
+      "pl": "Mm! Ja też!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 7,
+      "start_frame": 1077,
+      "end_frame": 1143,
+      "en": "Hey, Dad.",
+      "pl": "Hej, ojcze."
+    },
+    {
+      "track_offset": 23920,
+      "index": 8,
+      "start_frame": 1176,
+      "end_frame": 1288,
+      "en": "I'd really like a hairpin...",
+      "pl": "Bardzo bym chciała spinkę do włosów..."
+    },
+    {
+      "track_offset": 23920,
+      "index": 9,
+      "start_frame": 1297,
+      "end_frame": 1347,
+      "en": "...Maybe.",
+      "pl": "...Może."
+    },
+    {
+      "track_offset": 23920,
+      "index": 10,
+      "start_frame": 1355,
+      "end_frame": 1491,
+      "en": "Got it! I'll go buy you one right now!",
+      "pl": "Jasne! Zaraz pójdę ci ją kupić!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 11,
+      "start_frame": 1525,
+      "end_frame": 1760,
+      "en": "Mi~zuki~chan♪ Mi~zuki~chan♪\nMi~zuki~chan♪ Mi~zuki~chan♪",
+      "pl": "Mi~zuki~chan♪ Mi~zuki~chan♪\nMi~zuki~chan♪ Mi~zuki~chan♪"
+    },
+    {
+      "track_offset": 23920,
+      "index": 12,
+      "start_frame": 2010,
+      "end_frame": 2141,
+      "en": "How was my acting, Mizuki-neesan?",
+      "pl": "Jak oceniłaś moje aktorstwo, Mizuki-neesan?"
+    },
+    {
+      "track_offset": 23920,
+      "index": 13,
+      "start_frame": 2147,
+      "end_frame": 2215,
+      "en": "Pretty good for a kamuro!",
+      "pl": "Całkiem nieźle jak na kamuro!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 14,
+      "start_frame": 2216,
+      "end_frame": 2311,
+      "en": "You're getting good at fooling men, aren't you?",
+      "pl": "Coraz lepiej ci idzie wodzić mężczyzn za nos, prawda?"
+    },
+    {
+      "track_offset": 23920,
+      "index": 15,
+      "start_frame": 2316,
+      "end_frame": 2357,
+      "en": "Mm!",
+      "pl": "Mm!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 16,
+      "start_frame": 2360,
+      "end_frame": 2416,
+      "en": "This is for you.",
+      "pl": "To dla ciebie."
+    },
+    {
+      "track_offset": 23920,
+      "index": 17,
+      "start_frame": 2417,
+      "end_frame": 2472,
+      "en": "Thank you, Mizuki-neesan!",
+      "pl": "Dziękuję, Mizuki-neesan!"
+    },
+    {
+      "track_offset": 23920,
+      "index": 18,
+      "start_frame": 2480,
+      "end_frame": 2553,
+      "en": "Keep up the good work.",
+      "pl": "Dalej tak dobrze."
+    },
+    {
+      "track_offset": 23920,
+      "index": 19,
+      "start_frame": 2661,
+      "end_frame": 2792,
+      "en": "I don't see him catching on anytime soon...",
+      "pl": "Wątpię, żeby wkrótce coś zrozumiał..."
+    }
+  ]
+}

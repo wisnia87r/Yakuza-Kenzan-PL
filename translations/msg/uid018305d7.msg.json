@@ -1,0 +1,148 @@
+{
+  "file": "uid018305d7.msg",
+  "speakers_hint": [
+    "Sightseer",
+    "Kiryu",
+    "018305d9",
+    "Noble Lady",
+    "Old Man",
+    "dummy"
+  ],
+  "line_count": 19,
+  "word_count": 173,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, hello there, Samurai-san.\nTake a look, the famous Kiyomizudera!\nMan... it really looks magnificent when you look at it from here...",
+      "pl": "Och, dzień dobry, Samurai-san.\nPopatrz, słynna Kiyomizudera!\nNo... naprawdę wspaniale się prezentuje z tego miejsca..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I came all the way from Edo just to see this.\nIt was definitely worth the trip!",
+      "pl": "Przybyłem aż z Edo, żeby to zobaczyć.\nZdecydowanie warto było!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(...Should I tell the girl about this place?)",
+      "pl": "(Czy powinienem powiedzieć tej dziewczynie o tym miejscu?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(...There might be a better spot than this.\n I'll look around some more.)",
+      "pl": "(Może znajdzie się lepszy punkt widokowy.\nRozejrzę się jeszcze.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(All right, I'll tell the girl about this spot.)",
+      "pl": "(Dobrze, powiem dziewczynie o tym miejscu.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Hm, I wonder where I should go next...\nSafe travels, Samurai-san!",
+      "pl": "Hm, zastanawiam się, gdzie pójść dalej...\nSzczęśliwej podróży, Samurai-san!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "So, what do you think of the view?",
+      "pl": "A więc, co pan sądzi o widoku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Wow... It's lovely, isn't it?",
+      "pl": "Wow... Jest przepiękny, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Mmm.",
+      "pl": "Mmm."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "But, I don't see why we would need you to show us this spot.\nThis is the entrance, after all.",
+      "pl": "Ale nie rozumiem, po co miałby nas pan tu prowadzić.\nPrzecież to samo wejście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "......",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Oh well, I appreciate your efforts nonetheless.\nSir, give this man his reward.",
+      "pl": "No cóż, doceniam pana starania mimo wszystko.\nPanie, daj temu człowiekowi jego nagrodę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Very well. This is a courtesy from the young lady.\nYou may accept it.",
+      "pl": "Dobrze. To uprzejmość od młodej damy.\nMoże pan ją przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got a <Color:255,255,200,255>Thief's Netsuke<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Netsuke Złodzieja<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Well, the time has come for us to depart.\nFarewell. May you be safe on your travels.",
+      "pl": "Nadszedł czas, byśmy się pożegnali.\nŻegnaj. Szerokiej drogi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell Her",
+      "pl": "Powiedz jej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Keep Looking",
+      "pl": "Kontynuuj poszukiwania"
+    }
+  ]
+}

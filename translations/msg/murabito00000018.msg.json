@@ -1,0 +1,38 @@
+{
+  "file": "murabito00000018.msg",
+  "speakers_hint": [
+    "Ambushing Farmer"
+  ],
+  "line_count": 4,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Give me back the daikon you stole from my field!",
+      "pl": "Oddaj rzepę, którą ukradłeś z mojej roli!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "H-Huh...? Did I mistake you for someone else?\nI'm sorry for what I did. Please forgive me.",
+      "pl": "C-Co...? Pomyliłem cię z kimś innym?\nPrzepraszam, wybacz mi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobądź <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm sorry for what I did. Please forgive me.",
+      "pl": "Przepraszam, wybacz mi."
+    }
+  ]
+}

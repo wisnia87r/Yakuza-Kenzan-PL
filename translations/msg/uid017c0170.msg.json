@@ -1,0 +1,61 @@
+{
+  "file": "uid017c0170.msg",
+  "speakers_hint": [
+    "Ito",
+    "007c016f",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 64,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Let's part ways here, Kiryu.\nYou can't go through the gates dressed like that, right?",
+      "pl": "Rozstaniemy się tutaj, Kiryu.\nNie przejdziesz przez bramy tak ubrany, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Right...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You should go visit Oharu now.\nShe seems rather lonely.",
+      "pl": "Powinieneś teraz odwiedzić Oharu.\nWygląda na samotną."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Don't worry, I'll go see her.",
+      "pl": "Nie martw się, zajrzę do niej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All right.\nAlso, stop by Koetsu's mansion when you have time tomorrow.",
+      "pl": "Dobrze.\nA jutro, kiedy będziesz miał czas, zajrzyj do rezydencji\nKoetsu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "There are some things we have to discuss before tomorrow night.",
+      "pl": "Musimy przed jutrzejszym wieczorem kilka spraw omówić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Things about the banquet Kojiro's attending, right?\nSure thing.",
+      "pl": "Chodzi o bankiet, na którym będzie Kojiro, prawda?\nJasne."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000003.msg",
+  "speakers_hint": [
+    "Rematch-Seeking Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ya got the better of me last time.\nBut today's gonna be different!!",
+      "pl": "Miałeś nade mną przewagę ostatnim razem.\nAle dziś będzie po mojemu!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Get ready!",
+      "pl": "Przygotuj się!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wait... are ya the same guy who beat me before...?\nDamn, I can't even remember, I've lost so many times...",
+      "pl": "Czekaj... czy to ten sam gość, co mnie wcześniej\nrozłożył...? Do cholery, nawet nie pamiętam, ile razy już\noberwałem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Did we even meet before...?",
+      "pl": "Czy w ogóle kiedyś się spotkaliśmy...?"
+    }
+  ]
+}

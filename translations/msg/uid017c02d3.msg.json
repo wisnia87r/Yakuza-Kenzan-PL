@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d3.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Heavy Sword - Fly Swatter<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ciężki Miecz - Zabijakę Much<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by a fly being quickly squished against a\nbuilding. It can be performed when an enemy is near a wall.",
+      "pl": "Technika inspirowana szybkim zmiażdżeniem muchy o ścianę.\nMożna ją wykonać, gdy wróg jest blisko muru."
+    }
+  ]
+}

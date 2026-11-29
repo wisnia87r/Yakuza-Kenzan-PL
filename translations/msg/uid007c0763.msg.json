@@ -1,0 +1,60 @@
+{
+  "file": "uid007c0763.msg",
+  "speakers_hint": [
+    "Ito",
+    "Clear Data Information"
+  ],
+  "line_count": 7,
+  "word_count": 105,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Yo! Kiryu!\nYou enjoying your tour of Kyoto?",
+      "pl": "Hej! Kiryu!\nPodoba ci się zwiedzanie Kioto?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "If you want to carry over what you've done and return to the\nmain story, I'll help you.",
+      "pl": "Jeśli chcesz zachować postępy i wrócić do głównej fabuły,\npomogę ci."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You can create a \"Clear Data\" which carries over your current level,\nitems, and money from \"Kyoto Adventure\" mode.",
+      "pl": "Możesz stworzyć \"Dane Zakończenia\", które przeniosą twój\nobecny poziom, przedmioty i pieniądze z trybu \"Kioto\nAdventure\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "　　　　　 　　　　 　Caution!\n　　　　This is NOT the same as a normal save.\nEven if you start \"Kyoto Adventure\" mode again with \"Clear Data,\"\n<Color:255,255,0,255>ONLY your level, items and money will be carried over<Color:Default>.\nFurthermore, once you select \"Yes,\" <Color:255,255,0,255>you can't return<Color:Default> to\n\"Kyoto Adventure\" mode.\nYou will be returned to the title menu.",
+      "pl": "Uwaga!\nTo nie jest to samo co zwykłe zapisanie.\nNawet jeśli ponownie uruchomisz tryb \"Kioto Adventure\"\nz \"Danymi Zakończenia\",\n<Color:255,255,0,255>przeniesione zostaną tylko twój poziom, przedmioty\ni pieniądze<Color:Default>.\nPonadto, po wybraniu \"Tak\", <Color:255,255,0,255>nie będziesz mógł wrócić<Color:Default> do\ntrybu \"Kioto Adventure\".\nZostaniesz przeniesiony do menu głównego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Do you want to create clear data?",
+      "pl": "Czy chcesz stworzyć dane zakończenia?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

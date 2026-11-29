@@ -1,0 +1,305 @@
+{
+  "cutscene": "c03_0110",
+  "par_file": "USRDIR/bin/auth/c03_0110/c03_0110.par",
+  "cmn_par": "C03_0110_cmn.par",
+  "line_count": 37,
+  "word_count": 236,
+  "entries": [
+    {
+      "track_offset": 92556,
+      "index": 0,
+      "start_frame": 393,
+      "end_frame": 537,
+      "en": "Huh...? What the hell!?\nThis guy don't look like Majima.",
+      "pl": "Co...? Do diabła!?\nTen gość nie wygląda jak Majima."
+    },
+    {
+      "track_offset": 92556,
+      "index": 1,
+      "start_frame": 570,
+      "end_frame": 737,
+      "en": "Hey! Ya know a guy called Majima?\nHe's meant to be livin' here.",
+      "pl": "Hej! Czy zna pan kogoś o imieniu Majima?\nMówią, że tu mieszka."
+    },
+    {
+      "track_offset": 92556,
+      "index": 2,
+      "start_frame": 745,
+      "end_frame": 807,
+      "en": "I don't...",
+      "pl": "Nie..."
+    },
+    {
+      "track_offset": 92556,
+      "index": 3,
+      "start_frame": 833,
+      "end_frame": 912,
+      "en": "Why are you looking for him?",
+      "pl": "Dlaczego go szukacie?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 4,
+      "start_frame": 913,
+      "end_frame": 1016,
+      "en": "Tokugawa put a price on his head.",
+      "pl": "Tokugawa wywiesił nagrodę za jego głowę."
+    },
+    {
+      "track_offset": 92556,
+      "index": 5,
+      "start_frame": 1017,
+      "end_frame": 1121,
+      "en": "Guess he must be a pretty serious criminal.",
+      "pl": "Wygląda na to, że to niezły przestępca."
+    },
+    {
+      "track_offset": 92556,
+      "index": 6,
+      "start_frame": 1129,
+      "end_frame": 1305,
+      "en": "They're offerin' a hundred ryo for his head! \nGood money, huh?",
+      "pl": "Oferują sto ryo za jego głowę! \nDobre pieniądze, prawda?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 7,
+      "start_frame": 1370,
+      "end_frame": 1444,
+      "en": "Gen-san, come with me!",
+      "pl": "Gen-san, chodź ze mną!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 8,
+      "start_frame": 1514,
+      "end_frame": 1650,
+      "en": "C'mon bro, ya really don't know this guy?",
+      "pl": "No co ty, bracie, naprawdę go nie znasz?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 9,
+      "start_frame": 1659,
+      "end_frame": 1765,
+      "en": "If yer lyin', yer in for some serious pain.",
+      "pl": "Jeśli kłamiesz, to pożałujesz."
+    },
+    {
+      "track_offset": 92556,
+      "index": 10,
+      "start_frame": 1780,
+      "end_frame": 1878,
+      "en": "All right, I'll tell you the truth.",
+      "pl": "Dobrze, powiem prawdę."
+    },
+    {
+      "track_offset": 92556,
+      "index": 11,
+      "start_frame": 1879,
+      "end_frame": 1910,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 12,
+      "start_frame": 1936,
+      "end_frame": 2046,
+      "en": "Majima is dead...\nHe has been since last winter.",
+      "pl": "Majima nie żyje...\nUmarł zeszłej zimy."
+    },
+    {
+      "track_offset": 92556,
+      "index": 13,
+      "start_frame": 2057,
+      "end_frame": 2177,
+      "en": "What!? Bullshit!",
+      "pl": "Co!? Bzdura!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 14,
+      "start_frame": 2195,
+      "end_frame": 2313,
+      "en": "If yer tryna trick us, it ain't gonna work!",
+      "pl": "Jeśli próbujecie nas oszukać, to się nie uda!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 15,
+      "start_frame": 2335,
+      "end_frame": 2495,
+      "en": "Boys! Check the house and see if\nhe's hidin' in there!",
+      "pl": "Chłopaki! Przeszukajcie dom, sprawdźcie, czy\nnie ukrywa się tam!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 16,
+      "start_frame": 2706,
+      "end_frame": 2757,
+      "en": "Hold it!",
+      "pl": "Stój!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 17,
+      "start_frame": 2766,
+      "end_frame": 2820,
+      "en": "What now!?",
+      "pl": "No i co teraz?!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 18,
+      "start_frame": 2827,
+      "end_frame": 2972,
+      "en": "You're looking for Majima because \nyou want the reward, right?",
+      "pl": "Szukacie Majimy dla nagrody, prawda?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 19,
+      "start_frame": 2991,
+      "end_frame": 3075,
+      "en": "Yeah. What's it to you?",
+      "pl": "Tak. Co z tego?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 20,
+      "start_frame": 3094,
+      "end_frame": 3222,
+      "en": "In that case, take a look at the\nother wanted poster.",
+      "pl": "W takim razie zobaczcie drugi list gończy."
+    },
+    {
+      "track_offset": 92556,
+      "index": 21,
+      "start_frame": 3223,
+      "end_frame": 3273,
+      "en": "Huh...?",
+      "pl": "Hu?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 22,
+      "start_frame": 3281,
+      "end_frame": 3478,
+      "en": "If the Tokugawa Clan put a price on Majima's head,\nthere should be a second bounty out as well...",
+      "pl": "Jeśli klan Tokugawa wywiesił nagrodę za głowę Majimy, powinien być\ndrugi list gończy..."
+    },
+    {
+      "track_offset": 92556,
+      "index": 23,
+      "start_frame": 3647,
+      "end_frame": 3715,
+      "en": "Ah!! It's him!",
+      "pl": "Aha! To on!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 24,
+      "start_frame": 3762,
+      "end_frame": 3859,
+      "en": "N-No way! Yer...",
+      "pl": "N-Niemożliwe! Ty..."
+    },
+    {
+      "track_offset": 92556,
+      "index": 25,
+      "start_frame": 3916,
+      "end_frame": 4018,
+      "en": "I am Miyamoto Musashi.",
+      "pl": "Jestem Miyamoto Musashi."
+    },
+    {
+      "track_offset": 92556,
+      "index": 26,
+      "start_frame": 4103,
+      "end_frame": 4209,
+      "en": "So Miyamoto Musashi's standin' right\nhere in front of us!?",
+      "pl": "Więc Miyamoto Musashi stoi przed nami?!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 27,
+      "start_frame": 4236,
+      "end_frame": 4336,
+      "en": "Lucky us to just run into our prey like that!",
+      "pl": "Szczęściarzami jesteśmy, że tak łatwo natrafiliśmy na zdobycz!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 28,
+      "start_frame": 4347,
+      "end_frame": 4418,
+      "en": "Here you are, darling!",
+      "pl": "Proszę, skarbie!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 29,
+      "start_frame": 4512,
+      "end_frame": 4560,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "track_offset": 92556,
+      "index": 30,
+      "start_frame": 4574,
+      "end_frame": 4607,
+      "en": "As I said before.",
+      "pl": "Jak już mówiłem…"
+    },
+    {
+      "track_offset": 92556,
+      "index": 31,
+      "start_frame": 4622,
+      "end_frame": 4691,
+      "en": "...I will never use a sword again.",
+      "pl": "...Nigdy więcej nie użyję miecza."
+    },
+    {
+      "track_offset": 92556,
+      "index": 32,
+      "start_frame": 4701,
+      "end_frame": 4735,
+      "en": "But...!",
+      "pl": "Ale…!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 33,
+      "start_frame": 4735,
+      "end_frame": 4842,
+      "en": "I don't need a sword to defeat these thugs.",
+      "pl": "Nie potrzebuję miecza, żeby pokonać tych łotrzyków."
+    },
+    {
+      "track_offset": 92556,
+      "index": 34,
+      "start_frame": 4893,
+      "end_frame": 4966,
+      "en": "...Don't worry, I'll keep you safe.",
+      "pl": "...Nie martw się, ja cię ochronię."
+    },
+    {
+      "track_offset": 92556,
+      "index": 35,
+      "start_frame": 5131,
+      "end_frame": 5202,
+      "en": "You'll regret that, bro!",
+      "pl": "Pożałujesz tego, brachu!"
+    },
+    {
+      "track_offset": 92556,
+      "index": 36,
+      "start_frame": 5204,
+      "end_frame": 5247,
+      "en": "Kill him!",
+      "pl": "Zabijcie go!"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "file": "uid017c021b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 6,
+  "word_count": 96,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Komaki has left to go traveling...\n He's making his way to Edo, apparently...\n ...As for this dojo, it'll never open its doors again.)",
+      "pl": "(Komaki wyruszył w podróż... Podobno zmierza do Edo...\n...Jeśli chodzi o tę dojo, to już nigdy nie otworzy swych\nbram.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Komaki went to get revenge on Shibusawa...\n Both of them are very strong... It'll be a fight with their lives on\n the line. I should go see what's happening at the <Color:255,200,200,255>Zanki Dojo<Color:Default>.)",
+      "pl": "(Komaki poszedł się zemścić na Shibusawie... Oboje są bardzo\nsilni... To będzie walka na śmierć i życie. Powinienem\nsprawdzić, co się dzieje w <Color:255,200,200,255>Dojo Zanki<Color:Default>.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Right now, I should be taking these two to Tsuruya...)",
+      "pl": "(Teraz powinienem zawieźć tych dwóch do Tsuruya...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę jak najszybciej dostać się do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(A dojo, huh...\n I don't need to stop by right now.)",
+      "pl": "(Dojo, co...? \nNie muszę teraz tam zaglądać.)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(A dojo, huh...\n I don't need to stop by right now.)",
+      "pl": "(Dojo, co...? \nNie muszę teraz tam zaglądać.)"
+    }
+  ]
+}

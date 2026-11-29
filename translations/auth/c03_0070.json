@@ -1,0 +1,89 @@
+{
+  "cutscene": "c03_0070",
+  "par_file": "USRDIR/bin/auth/c03_0070/c03_0070.par",
+  "cmn_par": "C03_0070_cmn.par",
+  "line_count": 10,
+  "word_count": 64,
+  "entries": [
+    {
+      "track_offset": 36072,
+      "index": 0,
+      "start_frame": 365,
+      "end_frame": 534,
+      "en": "G-Give us an honorable death...\nCut off our heads!",
+      "pl": "Dajcie nam zginąć godnie...\nŚcinajcie nam głowy!"
+    },
+    {
+      "track_offset": 36072,
+      "index": 1,
+      "start_frame": 669,
+      "end_frame": 813,
+      "en": "This sword belonged to my best friend...",
+      "pl": "Ta katana należała do mojego najlepszego przyjaciela..."
+    },
+    {
+      "track_offset": 36072,
+      "index": 2,
+      "start_frame": 845,
+      "end_frame": 1027,
+      "en": "He'd never forgive me if I used it to kill you.",
+      "pl": "Nigdy by mi tego nie wybaczył, gdybym użył jej do twojej\nlikwidacji."
+    },
+    {
+      "track_offset": 36072,
+      "index": 3,
+      "start_frame": 1028,
+      "end_frame": 1073,
+      "en": "What...!?",
+      "pl": "Co...?!"
+    },
+    {
+      "track_offset": 36072,
+      "index": 4,
+      "start_frame": 1095,
+      "end_frame": 1281,
+      "en": "Majima was going to stop killing and give up his sword.",
+      "pl": "Majima miał przestać zabijać i zrezygnować z miecza."
+    },
+    {
+      "track_offset": 36072,
+      "index": 5,
+      "start_frame": 1591,
+      "end_frame": 1705,
+      "en": "M-Miyamoto Musashi...",
+      "pl": "M-Miyamoto Musashi..."
+    },
+    {
+      "track_offset": 36072,
+      "index": 6,
+      "start_frame": 1706,
+      "end_frame": 1916,
+      "en": "Y-You can't run... forever...",
+      "pl": "N-Nie uciekniesz... wiecznie..."
+    },
+    {
+      "track_offset": 36072,
+      "index": 7,
+      "start_frame": 2226,
+      "end_frame": 2301,
+      "en": "It's just as Majima said...",
+      "pl": "Tak jak mówił Majima..."
+    },
+    {
+      "track_offset": 36072,
+      "index": 8,
+      "start_frame": 2302,
+      "end_frame": 2347,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 36072,
+      "index": 9,
+      "start_frame": 2389,
+      "end_frame": 2550,
+      "en": "A life devoted to the Way of the Sword \nbrings nothing but suffering.",
+      "pl": "Życie poświęcone Ścieżce Miecza\nprzynosi jedynie cierpienie."
+    }
+  ]
+}

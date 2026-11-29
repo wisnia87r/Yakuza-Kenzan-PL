@@ -1,0 +1,257 @@
+{
+  "cutscene": "c03_0020",
+  "par_file": "USRDIR/bin/auth/c03_0020/c03_0020.par",
+  "cmn_par": "C03_0020_cmn.par",
+  "line_count": 31,
+  "word_count": 175,
+  "entries": [
+    {
+      "track_offset": 48144,
+      "index": 0,
+      "start_frame": 259,
+      "end_frame": 360,
+      "en": "M-Musashi-chan...",
+      "pl": "M-Musashi-chan..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 1,
+      "start_frame": 369,
+      "end_frame": 502,
+      "en": "I don't think... I can go any farther...",
+      "pl": "Wątpię... czy dam radę pójść dalej..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 2,
+      "start_frame": 503,
+      "end_frame": 628,
+      "en": "We're almost there.\nHang in there just a little longer...",
+      "pl": "Jesteśmy już prawie na miejscu.\nJeszcze chwilę, wytrzymaj..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 3,
+      "start_frame": 710,
+      "end_frame": 798,
+      "en": "Finally, we've made it...",
+      "pl": "Wreszcie udało się..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 4,
+      "start_frame": 835,
+      "end_frame": 957,
+      "en": "This is the bridge you were telling me about, right?",
+      "pl": "Czy to ten most, o którym mi wspominałeś?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 5,
+      "start_frame": 958,
+      "end_frame": 1024,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 6,
+      "start_frame": 1031,
+      "end_frame": 1139,
+      "en": "Once we're across we'll be in Omi Province.",
+      "pl": "Po przejściu na drugą stronę znajdziemy się w prowincji Omi."
+    },
+    {
+      "track_offset": 48144,
+      "index": 7,
+      "start_frame": 1178,
+      "end_frame": 1232,
+      "en": "All right, let's go.",
+      "pl": "Dobrze, ruszajmy."
+    },
+    {
+      "track_offset": 48144,
+      "index": 8,
+      "start_frame": 1271,
+      "end_frame": 1396,
+      "en": "H-Hold on a minute...",
+      "pl": "P-Poczekaj chwilę..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 9,
+      "start_frame": 1397,
+      "end_frame": 1445,
+      "en": "What's the matter?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 10,
+      "start_frame": 1469,
+      "end_frame": 1589,
+      "en": "I want ya to take this...",
+      "pl": "Chcę, żebyś to zabrał..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 11,
+      "start_frame": 1666,
+      "end_frame": 1744,
+      "en": "Just in case.",
+      "pl": "Na wszelki wypadek."
+    },
+    {
+      "track_offset": 48144,
+      "index": 12,
+      "start_frame": 1765,
+      "end_frame": 1933,
+      "en": "If I die, promise me you'll\nbring this sword to my sister.",
+      "pl": "Jeśli umrę, obiecaj mi, że\nzaniesiesz ten miecz mojej siostrze."
+    },
+    {
+      "track_offset": 48144,
+      "index": 13,
+      "start_frame": 1953,
+      "end_frame": 1996,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 14,
+      "start_frame": 1998,
+      "end_frame": 2130,
+      "en": "She should be able to get a good price for it.",
+      "pl": "Powinna być w stanie za niego dostać dobrą cenę."
+    },
+    {
+      "track_offset": 48144,
+      "index": 15,
+      "start_frame": 2167,
+      "end_frame": 2283,
+      "en": "This is about all I can do for her now...",
+      "pl": "To wszystko, co mogę teraz dla niej zrobić..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 16,
+      "start_frame": 2284,
+      "end_frame": 2337,
+      "en": "What are you talking about?",
+      "pl": "O czym ty mówisz?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 17,
+      "start_frame": 2338,
+      "end_frame": 2395,
+      "en": "I'm serious.",
+      "pl": "Mówię poważnie."
+    },
+    {
+      "track_offset": 48144,
+      "index": 18,
+      "start_frame": 2430,
+      "end_frame": 2518,
+      "en": "...I'll never lift a sword again.",
+      "pl": "...Nigdy więcej nie podniosę miecza."
+    },
+    {
+      "track_offset": 48144,
+      "index": 19,
+      "start_frame": 2834,
+      "end_frame": 2928,
+      "en": "Hey, Musashi-chan.",
+      "pl": "Hej, Musashiego."
+    },
+    {
+      "track_offset": 48144,
+      "index": 20,
+      "start_frame": 2938,
+      "end_frame": 2983,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 21,
+      "start_frame": 2993,
+      "end_frame": 3106,
+      "en": "What are ya gonna do next?",
+      "pl": "I co teraz zamierzasz?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 22,
+      "start_frame": 3138,
+      "end_frame": 3262,
+      "en": "We fell into their trap...",
+      "pl": "Wpadliśmy w ich pułapkę..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 23,
+      "start_frame": 3304,
+      "end_frame": 3388,
+      "en": "There's nowhere left to run...",
+      "pl": "Nie ma już dokąd uciekać..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 24,
+      "start_frame": 3465,
+      "end_frame": 3622,
+      "en": "Are ya still planning to\nfollow the Way of the Sword?",
+      "pl": "Wciąż planujesz podążać\nŚcieżką Miecza?"
+    },
+    {
+      "track_offset": 48144,
+      "index": 25,
+      "start_frame": 3772,
+      "end_frame": 3873,
+      "en": "W-We're done for...",
+      "pl": "Jesteśmy zgubieni..."
+    },
+    {
+      "track_offset": 48144,
+      "index": 26,
+      "start_frame": 3897,
+      "end_frame": 4018,
+      "en": "We'll be fine.\nStay here and wait for me.",
+      "pl": "Poradzimy sobie.\nPoczekaj tutaj na mnie."
+    },
+    {
+      "track_offset": 48144,
+      "index": 27,
+      "start_frame": 4019,
+      "end_frame": 4082,
+      "en": "What are ya talkin' about!?",
+      "pl": "O czym ty mówisz?!"
+    },
+    {
+      "track_offset": 48144,
+      "index": 28,
+      "start_frame": 4083,
+      "end_frame": 4185,
+      "en": "We'll never be able to escape!",
+      "pl": "Nigdy nie uda nam się uciec!"
+    },
+    {
+      "track_offset": 48144,
+      "index": 29,
+      "start_frame": 4186,
+      "end_frame": 4246,
+      "en": "That's not true.",
+      "pl": "To nieprawda."
+    },
+    {
+      "track_offset": 48144,
+      "index": 30,
+      "start_frame": 4269,
+      "end_frame": 4380,
+      "en": "Everything will be all right.\nJust leave it to me!",
+      "pl": "Wszystko będzie dobrze.\nZostaw to mnie!"
+    }
+  ]
+}

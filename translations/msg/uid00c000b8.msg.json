@@ -1,0 +1,39 @@
+{
+  "file": "uid00c000b8.msg",
+  "speakers_hint": [
+    "Foreigner",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 18,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Kimoimimizuzura izzo bagniftysend...",
+      "pl": "Co za bezczelny, przeklęty język..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ayfink ayull pis itta golten pavillain necks.",
+      "pl": "Wygląda na to, że ktoś wpadł w ręce złoczyńców."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Trabell yen tis kuntreeiz ferryvun.",
+      "pl": "Podróżuj przez te kraje, aż do zmierzchu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Sea shoe, poobye!",
+      "pl": "Żegnaj, do widzenia!"
+    }
+  ]
+}

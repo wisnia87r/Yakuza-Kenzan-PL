@@ -1,0 +1,24 @@
+{
+  "file": "uid007c0761.msg",
+  "speakers_hint": [
+    "Girl"
+  ],
+  "line_count": 2,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey mister! I just saw a swallow fly past my house!",
+      "pl": "Hej, panie! Właśnie widziałam jaskółkę przelatywać obok\nmojego domu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I think it's still around near this bridge, so I'm gonna keep\nwatchin' this spot until I see it again!",
+      "pl": "Myślę, że jeszcze gdzieś krąży w pobliżu tego mostu, więc\npopatrzę tutaj, aż ją znowu zobaczę!"
+    }
+  ]
+}

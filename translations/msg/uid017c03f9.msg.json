@@ -1,0 +1,345 @@
+{
+  "file": "uid017c03f9.msg",
+  "speakers_hint": [
+    "Shibusawa",
+    "Kiryu",
+    "Zanki Style - Riposte",
+    "Zanki Style - Whirlwind Slash",
+    "Zanki Style - Chasing Slice",
+    "Zanki Style - Serene Soul",
+    "Zanki Style - Rock Cutter"
+  ],
+  "line_count": 47,
+  "word_count": 533,
+  "entries": [
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Now then, allow me to teach you the \"Riposte\"!",
+      "pl": "Dobrze, zatem nauczę cię techniki \"Kontra\"!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "This technique allows you to parry an enemy's attack and follow\nup with one of your own. It's a highly advanced skill!",
+      "pl": "Ta technika pozwala ci sparować atak wroga i natychmiast\nprzejść do kontrataku. To niezwykle zaawansowana\numiejętność!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "...Wow, that sounds like an unusual technique.",
+      "pl": "...Wow, brzmi to jak nietypowa technika."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "This advanced technique requires great skill to pull off, so I don't\nteach it very often. But I think you can handle it, so I'll teach you.\n...Now, take a look at these instructions.",
+      "pl": "Ta zaawansowana technika wymaga wielkiego kunsztu, dlatego\nnieczęsto komu ją przekazuję. Ale myślę, że ci się uda, więc\ncię nauczę. ...Zajrzyj teraz do tych instrukcji."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "Press <Sign:6> at the same time an enemy attacks to knock them back.\nThen, quickly press <Sign:1> to perform a counterattack.",
+      "pl": "Naciśnij <Sign:6> w momencie, gdy wróg atakuje, aby go\nodepchnąć.\nNastępnie szybko naciśnij <Sign:1>, aby wykonać kontratak."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Finished reading?",
+      "pl": "Skończyłeś czytać?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "...Very well. Let's do some practice.\nThis is a tough one, so experience is the only way to master it!",
+      "pl": "...Bardzo dobrze. Przejdźmy do ćwiczeń.\nTo trudna sprawa, więc tylko praktyka prowadzi do\nmistrzostwa!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Now then, allow me to teach you the \"Whirlwind Slash\"!",
+      "pl": "Dobrze, zatem nauczę cię techniki \"Wirujący Cios\"!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "This technique targets your opponent's legs!\nUse it to catch your opponent off guard by swinging at his legs.",
+      "pl": "Ta technika celuje w nogi przeciwnika!\nUżyj jej, aby zaskoczyć wroga ciosem w nogi."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "...Here, take a look at these instructions.",
+      "pl": "...Oto instrukcje, przejrzyj je."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "From a fighting stance, press <Sign:1> while holding <Sign:37>\naway from your opponent to perform a powerful sweep.",
+      "pl": "W pozycji bojowej naciśnij <Sign:1>, jednocześnie trzymając <Sign:37>\nod przeciwnika, aby wykonać potężny zamach."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "Finished reading?",
+      "pl": "Skończyłeś czytać?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "...Very well. Let's do some practice.\nThis one's all about repetition!\nCome and hit me!",
+      "pl": "...Bardzo dobrze. Przejdźmy do ćwiczeń.\nTa technika polega na powtarzaniu!\nNo, zaatakuj mnie!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Now then, allow me to teach you the \"Chasing Slice\"!",
+      "pl": "Dobrze, zatem nauczę cię techniki \"Pogoń Ciosem\"!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "As the name suggests, it's a powerful sword attack executed while\nrunning. It's a simple yet flashy technique that really encapsulates\nthe Zanki Style.",
+      "pl": "Jak sama nazwa wskazuje, to potężny atak mieczem wykonywany\nw biegu. Prosta, lecz efektowna technika, która doskonale\noddaje ducha stylu Zanki."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "...Here, take a look at these instructions.",
+      "pl": "...Proszę, przejrzyj te instrukcje."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "Press <Sign:1> while running to unleash an attack powered by\nyour forward momentum.",
+      "pl": "Naciśnij <Sign:1> podczas biegu, aby wyprowadzić atak\nnapędzany\nruchem."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "Finished reading?",
+      "pl": "Skończyłeś czytać?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 7,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 8,
+      "en": "...Very well. Let's do some practice.\nThis one's all about repetition!\nCome and hit me!",
+      "pl": "...Bardzo dobrze. Przejdźmy do ćwiczeń.\nChodzi o powtarzalność!\nZacznij mnie atakować!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Now then, allow me to teach you \"Serene Soul\"!",
+      "pl": "A teraz nauczę cię techniki \"Spokojna Dusza\"!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "While the name implies it's a mindset, I classify it as a technique.\nThis technique allows you to recover your defenses when they've\nbeen breached. It's useful in a variety of situations.",
+      "pl": "Choć nazwa sugeruje stan umysłu, uważam to za technikę.\nPozwala ona odzyskać obronę, gdy ta zostanie przełamana.\nPrzydatna w wielu sytuacjach."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "All right.\n...So, how do I perform it?",
+      "pl": "Dobrze.\n...A więc, jak się ją wykonuje?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "...Here, take a look at these instructions.",
+      "pl": "...Proszę, przejrzyj te instrukcje."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "If your defense is broken, quickly press <Sign:6> to re-guard.\nThis technique is particularly effective when faced with enemies\nwho use consecutive high force attacks.",
+      "pl": "Jeśli twoja obrona zostanie przełamana, szybko naciśnij <Sign:6>, aby\nponownie się zasłonić. Ta technika jest szczególnie skuteczna\nw walce z wrogami, którzy atakują seriami silnych ciosów."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "Finished reading?",
+      "pl": "Skończyłeś czytać?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "...Very well. Let's do some practice.\nI'm going to keep attacking you, so you'll have to defend yourself.\nIf you can block ten of my attacks, you'll pass! Ready?",
+      "pl": "...Dobrze. Przejdziemy do ćwiczeń.\nBędę cię atakował, więc musisz się bronić.\nJeśli zablokujesz dziesięć moich ataków, zaliczysz! Gotów?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Now then, allow me to teach you the \"Rock Cutter\"!",
+      "pl": "A teraz nauczę cię techniki \"Rozbijacz Skał\"!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "...Rock cutter?\nThat's a pretty ambitious name for a technique.\nDon't you do any basic training?",
+      "pl": "...Rozbijacz Skał?\nTo dość śmiała nazwa dla takiej techniki.\nNie zaczynasz od podstaw?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "You look like you already know how to use a sword.\nWe're skipping the basics and getting right to the good stuff.\nOr would you rather swing a bokuto a hundred times instead?",
+      "pl": "Wyglądasz na kogoś, kto już umie posługiwać się mieczem.\nPomijamy podstawy i przechodzimy od razu do sedna.\nCzy wolisz zamiast tego sto razy zamachać bokuto?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 3,
+      "en": "No, not at all...",
+      "pl": "Nie, wcale nie..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 4,
+      "en": "Besides, this is the quickest way of showing you the distinctive\ntechniques my dojo has to offer.\nThis simple yet flashy move is the perfect starting point.",
+      "pl": "Poza tym, to najszybszy sposób, by pokazać ci\ncharakterystyczne techniki, jakie oferuje moja szkoła.\nTen prosty, lecz efektowny ruch to idealny punkt wyjścia."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "All right.\n...So, how do I perform it?",
+      "pl": "Dobrze.\n...Więc, jak to wykonuję?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 6,
+      "en": "...Here, take a look at these instructions.",
+      "pl": "...Oto instrukcje, przejrzyj je uważnie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 7,
+      "en": "From a fighting stance, press <Sign:1> while holding <Sign:37>\nforwards to perform a powerful upward slash.",
+      "pl": "W pozycji bojowej naciśnij <Sign:1>, przytrzymując <Sign:37>\nprzed siebie, by wykonać potężne, wznoszące cięcie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 8,
+      "en": "Finished reading?",
+      "pl": "Skończyłeś czytać?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 9,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 10,
+      "en": "...Very well. Let's do some practice.\nCome and attack me. If you can land the \"Rock Cutter\" five times,\nyour training will be complete!",
+      "pl": "...Świetnie. Przejdźmy do ćwiczeń.\nZaatakuj mnie. Jeśli uda ci się pięć razy trafić\n\"Rozcinacz Skał\", twoje szkolenie zostanie zakończone!"
+    }
+  ]
+}

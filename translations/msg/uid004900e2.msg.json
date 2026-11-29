@@ -1,0 +1,60 @@
+{
+  "file": "uid004900e2.msg",
+  "speakers_hint": [
+    "Furious Man",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 99,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Those bandits stole my precious family heirloom!\nWhat the hell are the authorities doing!?",
+      "pl": "Ci bandyci ukradli moją cenną rodzinną pamiątkę!\nCo do diabła robią władze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Bandits?",
+      "pl": "Bandytów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "It has to be the work of that notorious gang of bandits everyone's\nbeen talkin' about lately!\nThey're already hit several other shops in Kawaramachi.",
+      "pl": "To na pewno robota tej niesławnej bandy, o której ostatnio\nwszyscy mówią!\nJuż napadli na kilka innych sklepów w Kawaramachi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Thieves are just cowards who sneak around stealin' stuff, so\nthey can't be that tough! Maybe I'll go and take it back myself!",
+      "pl": "Złodzieje to po prostu tchórze, którzy zakradają się\ni kradną, więc nie mogą być tacy groźni! Może pójdę\ni odbiorę to sam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Take it back? Do you know where their hideout is?",
+      "pl": "Odbierz to? Wiesz, gdzie jest ich kryjówka?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "A group of 'em were spotting walkin' along the Forest Path.\nI bet their hideout's somewhere around there.",
+      "pl": "Widziałem grupę ich kręcących się wzdłuż Leśnej Ścieżki.\nStawiam, że ich kryjówka jest gdzieś w tamtej okolicy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(A bandit hideout along the Forest Path, huh...)",
+      "pl": "(Kryjówka bandytów wzdłuż Leśnej Ścieżki, hmm...)"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "file": "uid00b001c2.msg",
+  "speakers_hint": [
+    "Asagiri"
+  ],
+  "line_count": 29,
+  "word_count": 154,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You came so soon, Kiryu-han ⑮\nI'm so happy to see ya ⑮",
+      "pl": "Tak szybko, Kiryu-han ⑮\nCieszę się, że cię widzę ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "So, where are we goin'?",
+      "pl": "Więc dokąd idziemy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "A ryotei?\nSure thing ⑮",
+      "pl": "Do ryotei?\nJasne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Hatsukaze Kitchen?\nHmm... That's not really my kinda place...",
+      "pl": "Kuchnia Hatsukaze?\nHmm... To nie do końca mój typ..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Sushi?\nHmm... I'm not really in the mood for sushi...",
+      "pl": "Sushi?\nHmm... Nie mam dziś ochoty na sushi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Arigataya?\nI've been wantin' to go there ⑮",
+      "pl": "Arigataya?\nOd dawna chciałam tam pójść ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "So you came, Kiryu-han ⑮",
+      "pl": "Więc przyszedłeś, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'll be in your care today.",
+      "pl": "Dziś będę cię prosić o pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So, where are we goin'?",
+      "pl": "Więc dokąd idziemy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "A ryotei?\nSure thing ⑮",
+      "pl": "Do ryotei?\nJasne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Hatsukaze Kitchen?\nHmm... That's not really my kinda place...",
+      "pl": "Kuchnia Hatsukaze?\nHmm... To raczej nie dla mnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Sushi?\nHmm... I'm not really in the mood for sushi...",
+      "pl": "Sushi?\nHmm... Nie mam dziś ochoty na sushi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well then, shall we go?",
+      "pl": "W takim razie, ruszajmy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Arigataya?\nI've been wantin' to go there ⑮",
+      "pl": "Arigataya?\nOd dawna chciałam tam zajrzeć ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszamy?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Koyoro Ryotei",
+      "pl": "Ryotei Koyoro"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hatsukaze Kitchen",
+      "pl": "Kuchnia Hatsukaze"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Sushi Ginya",
+      "pl": "Sushi Ginya"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Arigataya Market",
+      "pl": "Targ Arigataya"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Koyoro Ryotei",
+      "pl": "Ryotei Koyoro"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Hatsukaze Kitchen",
+      "pl": "Kuchnia Hatsukaze"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Sushi Ginya",
+      "pl": "Sushi Ginya"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Arigataya Market",
+      "pl": "Targ Arigataya"
+    }
+  ]
+}

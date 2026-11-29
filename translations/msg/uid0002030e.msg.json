@@ -1,0 +1,25 @@
+{
+  "file": "uid0002030e.msg",
+  "speakers_hint": [
+    "Dojo-Questioning Man",
+    "Enthusiastic Man"
+  ],
+  "line_count": 2,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I wonder who comes here?\nCan ya really make money running a dojo in a yukaku?",
+      "pl": "Zastanawiam się, kto tu zawita.\nCzy naprawdę można zarobić, prowadząc dojo w dzielnicy\nrozrywki?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Look, a dojo!\nIt's probably a good place to train.",
+      "pl": "Patrzcie, dojo!\nPrawdopodobnie dobre miejsce do treningu."
+    }
+  ]
+}

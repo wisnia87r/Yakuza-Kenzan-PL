@@ -1,0 +1,25 @@
+{
+  "file": "uid018302ba.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...! Is that...)",
+      "pl": "(...! Czy to...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...That's \"Kawatare Nonbei,\" the man who killed his own lord.\n He's got the look of a master swordsman... I should be careful.)",
+      "pl": "(...To \"Kawatare Nonbei\", człowiek, który zabił swojego\npana.\n Wygląda na mistrza miecza... Trzeba uważać.)"
+    }
+  ]
+}

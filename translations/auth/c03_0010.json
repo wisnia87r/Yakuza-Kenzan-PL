@@ -1,0 +1,65 @@
+{
+  "cutscene": "c03_0010",
+  "par_file": "USRDIR/bin/auth/c03_0010/c03_0010.par",
+  "cmn_par": "C03_0010_cmn.par",
+  "line_count": 7,
+  "word_count": 22,
+  "entries": [
+    {
+      "track_offset": 26796,
+      "index": 0,
+      "start_frame": 848,
+      "end_frame": 893,
+      "en": "Excuse me...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "track_offset": 26796,
+      "index": 1,
+      "start_frame": 941,
+      "end_frame": 988,
+      "en": "Yes...?",
+      "pl": "Tak...?"
+    },
+    {
+      "track_offset": 26796,
+      "index": 2,
+      "start_frame": 1221,
+      "end_frame": 1297,
+      "en": "Are you Ukiyo-san...?",
+      "pl": "Czy jesteś Ukiyo-san...?"
+    },
+    {
+      "track_offset": 26796,
+      "index": 3,
+      "start_frame": 1376,
+      "end_frame": 1432,
+      "en": "Y-Yes...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 26796,
+      "index": 4,
+      "start_frame": 1787,
+      "end_frame": 1849,
+      "en": "Here...",
+      "pl": "Proszę..."
+    },
+    {
+      "track_offset": 26796,
+      "index": 5,
+      "start_frame": 1978,
+      "end_frame": 2122,
+      "en": "This belonged to your brother, Majima Gorohachi.",
+      "pl": "To należało do twojego brata, Majimy Gorohachiego."
+    },
+    {
+      "track_offset": 26796,
+      "index": 6,
+      "start_frame": 2172,
+      "end_frame": 2244,
+      "en": "I promised to deliver it to you.",
+      "pl": "Obiecałem ci to doręczyć."
+    }
+  ]
+}

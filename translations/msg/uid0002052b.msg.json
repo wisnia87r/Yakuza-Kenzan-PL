@@ -1,0 +1,140 @@
+{
+  "file": "uid0002052b.msg",
+  "speakers_hint": [
+    "Samurai",
+    "Roshu",
+    "Kiryu",
+    "dummy",
+    "0"
+  ],
+  "line_count": 18,
+  "word_count": 170,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... How could we lose...",
+      "pl": "Ugh... Jak mogliśmy przegrać..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Wonderful work! My boys could've never pulled that off!\nHere's the payment as promised!\nDon't be shy, take it.",
+      "pl": "Świetna robota! Mój ludzie nie daliby rady tego zrobić!\nOto zapłata, jak obiecałem!\nNie krępuj się, weź."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...You old tanuki.",
+      "pl": "...Ty stary lisie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hahaha! Take care now!",
+      "pl": "Hahaha! Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ah, Master Tatsuya.\nYou've arrived.",
+      "pl": "Ach, Mistrzu Tatsuya.\nZaszczyciłeś mnie swoją obecnością."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Yeah...\nSo, what's the problem?",
+      "pl": "Tak...\nCo się stało?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I've been getting harassed by some nasty clientele of late.\nI want to hire your protection.",
+      "pl": "Ostatnio dokuczają mi jacyś nieprzyjemni klienci.\nChciałbym cię zatrudnić jako ochroniarza."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "The clientele in question practically lived in my shop, but he\nended up bleeding himself dry.",
+      "pl": "Ci klienci praktycznie mieszkali w moim sklepie, ale\nskończyli na dnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I had to bar them from the shop when they couldn't pay their\nway anymore. But they've held a grudge against me ever since.",
+      "pl": "Wyrzuciłem ich, kiedy nie mogli już płacić.\nOd tamtej pory mają do mnie żal."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Day after day, they come shouting abuse at me from outside.\nIt's really affecting my business.",
+      "pl": "Dzień po dniu przychodzą i wykrzykują mi obelgi\nz zewnątrz.\nTo naprawdę szkodzi mojemu interesowi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "I see...\nSo, you want me to drive them away the next time they come?",
+      "pl": "Rozumiem...\nChcesz, żebym ich przegonił, jak następnym razem się\npojawią?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "That's right.\nI need you to protect both me and my business.",
+      "pl": "Dokładnie.\nPotrzebuję, żebyś chronił mnie i mój sklep."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "As for the payment... how does <Color:255,255,200,255>2両<Color:Default> sound?",
+      "pl": "Co powiesz na <Color:255,255,200,255>2 ryo<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "All right, I'll do it.",
+      "pl": "Dobrze, podejmę się tego."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Excellent, I'm counting on you.\nI'll go wait inside.",
+      "pl": "Doskonale, liczę na ciebie.\nPoczekam w środku."
+    }
+  ]
+}

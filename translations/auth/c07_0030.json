@@ -1,0 +1,193 @@
+{
+  "cutscene": "c07_0030",
+  "par_file": "USRDIR/bin/auth/c07_0030/c07_0030.par",
+  "cmn_par": "C07_0030_cmn.par",
+  "line_count": 23,
+  "word_count": 114,
+  "entries": [
+    {
+      "track_offset": 33532,
+      "index": 0,
+      "start_frame": 198,
+      "end_frame": 307,
+      "en": "Is this where you wanted to bring me?",
+      "pl": "Czy to tutaj chciałeś mnie przyprowadzić?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 1,
+      "start_frame": 320,
+      "end_frame": 365,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "track_offset": 33532,
+      "index": 2,
+      "start_frame": 394,
+      "end_frame": 458,
+      "en": "What's wrong, Ito-san?",
+      "pl": "Co się stało, Ito-san?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 3,
+      "start_frame": 478,
+      "end_frame": 556,
+      "en": "Is there something you wanted to tell me?",
+      "pl": "Czy chciałeś mi coś powiedzieć?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 4,
+      "start_frame": 591,
+      "end_frame": 724,
+      "en": "Hey, did something happen?",
+      "pl": "Hej, coś się stało?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 5,
+      "start_frame": 889,
+      "end_frame": 939,
+      "en": "What are you doing!?",
+      "pl": "Co robisz?!"
+    },
+    {
+      "track_offset": 33532,
+      "index": 6,
+      "start_frame": 1114,
+      "end_frame": 1218,
+      "en": "Two swords... So it really is you...",
+      "pl": "Dwa miecze... Więc to naprawdę ty..."
+    },
+    {
+      "track_offset": 33532,
+      "index": 7,
+      "start_frame": 1345,
+      "end_frame": 1388,
+      "en": "Kiryu...",
+      "pl": "Kiryu..."
+    },
+    {
+      "track_offset": 33532,
+      "index": 8,
+      "start_frame": 1397,
+      "end_frame": 1494,
+      "en": "You were Miyamoto Musashi all along, weren't you?",
+      "pl": "Od samego początku byłeś Miyamoto Musashim, prawda?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 9,
+      "start_frame": 1525,
+      "end_frame": 1660,
+      "en": "If you are Musashi... I have no choice but to fight you.",
+      "pl": "Jeśli jesteś Musashim... nie mam innego wyboru, jak z tobą\nwalczyć."
+    },
+    {
+      "track_offset": 33532,
+      "index": 10,
+      "start_frame": 1675,
+      "end_frame": 1717,
+      "en": "Why?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 11,
+      "start_frame": 1726,
+      "end_frame": 1810,
+      "en": "There's no reason for us to fight!",
+      "pl": "Nie ma powodu, żebyśmy walczyli!"
+    },
+    {
+      "track_offset": 33532,
+      "index": 12,
+      "start_frame": 1811,
+      "end_frame": 1867,
+      "en": "That's not true.",
+      "pl": "To nieprawda."
+    },
+    {
+      "track_offset": 33532,
+      "index": 13,
+      "start_frame": 1875,
+      "end_frame": 1949,
+      "en": "I have a reason for us to fight.",
+      "pl": "Mam powód, żeby z tobą walczyć."
+    },
+    {
+      "track_offset": 33532,
+      "index": 14,
+      "start_frame": 1950,
+      "end_frame": 1995,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 15,
+      "start_frame": 2011,
+      "end_frame": 2068,
+      "en": "Sasaki Kojiro...",
+      "pl": "Sasaki Kojiro..."
+    },
+    {
+      "track_offset": 33532,
+      "index": 16,
+      "start_frame": 2075,
+      "end_frame": 2170,
+      "en": "I can't let you have him.",
+      "pl": "Nie mogę ci go oddać."
+    },
+    {
+      "track_offset": 33532,
+      "index": 17,
+      "start_frame": 2187,
+      "end_frame": 2240,
+      "en": "Kojiro...?",
+      "pl": "Kojiro...?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 18,
+      "start_frame": 2279,
+      "end_frame": 2336,
+      "en": "What are you talking about!?",
+      "pl": "O czym ty mówisz?!"
+    },
+    {
+      "track_offset": 33532,
+      "index": 19,
+      "start_frame": 2501,
+      "end_frame": 2595,
+      "en": "What's going on? Explain yourself!",
+      "pl": "Co się dzieje? Wyjaśnij się!"
+    },
+    {
+      "track_offset": 33532,
+      "index": 20,
+      "start_frame": 2615,
+      "end_frame": 2776,
+      "en": "You and I... We need to decide which\nof us is more worthy of killing Kojiro.",
+      "pl": "Ty i ja... Musimy ustalić, który z nas jest godniejszy, by zabić\nKojiro."
+    },
+    {
+      "track_offset": 33532,
+      "index": 21,
+      "start_frame": 2777,
+      "end_frame": 2837,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 33532,
+      "index": 22,
+      "start_frame": 2939,
+      "end_frame": 2992,
+      "en": "Let's go!",
+      "pl": "Ruszajmy!"
+    }
+  ]
+}

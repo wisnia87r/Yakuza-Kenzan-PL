@@ -1,0 +1,152 @@
+{
+  "file": "uid008305b3.msg",
+  "speakers_hint": [
+    "Shady Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 20,
+  "word_count": 137,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Found ya! Remember me?",
+      "pl": "Znalazłem cię! Pamiętasz mnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Who are you?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Come on! It's me, ya grump.\nThe one who declared he'd strike it rich with soy sauce.",
+      "pl": "No dalej! Pamiętasz mnie, marudzie?\nTego, co obiecał się wzbogacić na sosie sojowym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Daikoku-sama smiles on those who never quit!\nIt was a massive success this time!",
+      "pl": "Daikoku-sama sprzyja wytrwałym!\nTym razem to był ogromny sukces!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Of course I do. What happened?",
+      "pl": "Oczywiście, że pamiętam. Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I'm glad ya asked.\nDaikoku-sama smiles on those who never quit!\nIt was a massive success this time!",
+      "pl": "Cieszę się, że pytasz.\nDaikoku-sama sprzyja wytrwałym!\nI tym razem to był ogromny sukces!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Wow, that's amazing.",
+      "pl": "Wow, to wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "We made a killin'! Here's your cut!\nTake it!",
+      "pl": "Zarobiliśmy fortunę! Oto twój udział!\nWeź!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "You got <Color:255,255,200,255>200文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>200文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>2000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "And since you fronted serious cash, here's a bonus as thanks!",
+      "pl": "A ponieważ dałeś mi sporo pieniędzy na początku, oto bonus\nw podziękowaniu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "You got <Color:255,255,200,255>Excellent Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Doskonałą Stal<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "And since you fronted serious cash, here's a bonus as thanks!",
+      "pl": "A ponieważ dałeś mi sporo pieniędzy na początku, oto bonus\nw podziękowaniu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You got <Color:255,255,200,255>Celestial Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Niebiańską Stal<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "I'll come to ya next time a big score comes 'round!\nLater!",
+      "pl": "Wpadnę do ciebie, jak tylko nadarzy się dobra okazja!\nNa razie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Who are you?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Of course.",
+      "pl": "Oczywiście."
+    }
+  ]
+}

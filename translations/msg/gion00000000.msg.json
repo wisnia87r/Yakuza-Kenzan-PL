@@ -1,0 +1,45 @@
+{
+  "file": "gion00000000.msg",
+  "speakers_hint": [
+    "Scorned Playboy"
+  ],
+  "line_count": 5,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "*sob*...\nHey, what the hell are ya lookin' at!?\nYou think it's funny that I got dumped!?",
+      "pl": "*szloch*\nEj, na co patrzysz, do cholery!?\nMyślisz, że to zabawne, że mnie porzucono?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'll beat the crap outta ya!",
+      "pl": "Zaraz cię potłukę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Sorry for takin' my anger out on ya...\nThis ain't much, but please take it as my apology...",
+      "pl": "Przepraszam, że wyładowałem na tobie złość...\nTo niewiele, ale proszę, przyjmij to jako przeprosiny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Sorry for takin' my anger out on ya...",
+      "pl": "Przepraszam, że wyładowałem na tobie złość..."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "file": "uid00b00129.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Man"
+  ],
+  "line_count": 18,
+  "word_count": 208,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You got the money ready?",
+      "pl": "Masz pieniądze gotowe?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Well... I ended up spending it on new stuff again...\nN-No, I mean, work's hard to come by these days, you know!?",
+      "pl": "No cóż... znowu wydałem je na nowości...\nN-No, to znaczy, ciężko o pracę w tych czasach, wiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Who are you anyway?",
+      "pl": "Kim ty właściwie jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'm Tatsuya, the kakemawari.\nI'm here to collect your debt.",
+      "pl": "Jestem Tatsuya, *kakemawari*.\nPrzyszedłem po twój dług."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry to break it to you, but I'm flat broke.\nI couldn't even give you a single mon.",
+      "pl": "Przykro mi to mówić, ale jestem zupełnie spłukany.\nNie miałbym ci nawet jednego *mona* do oddania."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What was that? Don't mess around with me.",
+      "pl": "Co powiedziałeś? Nie zadzieraj ze mną!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Whoa, take it easy. Getting rough with me won't help.\nI can't give you what I don't have.",
+      "pl": "Spokojnie, proszę. Nic nie zdasz na siłowaniu się ze\nmną.\nNie mogę dać ci tego, czego nie mam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I'll pay you back when I get some money, I promise!\nJust come back another time, all right?",
+      "pl": "Obiecuję, że spłacę cię, gdy tylko coś zarobię!\nWróć za jakiś czas, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Fine, I'll be back.\nYou'd better have it ready by then.",
+      "pl": "Dobrze, wrócę.\nLepiej miej wtedy pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "No, I want the money now.",
+      "pl": "Nie, chcę pieniądze teraz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "A-All right! Hm... here's what we'll do.\nI'll let you take something from my collection.\nThen we can call it even! Sound good?",
+      "pl": "A-Dobrze! Hm... mam propozycję.\nPozwolę ci zabrać coś z mojej kolekcji.\nWtedy będzie po sprawie! Co ty na to?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Maybe you wouldn't be broke if you didn't buy all this crap.",
+      "pl": "Może nie byłbyś spłukany, gdybyś nie kupował tych\nbezużytecznych rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Now, now, let's not split hairs here.\nSo, do we have a deal?",
+      "pl": "No, no, nie doszukujmy się tu szczegółów.\nZawieramy umowę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "...Fine.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Great! It's a deal.\nGo ahead and pick whatever catches your eye.\nBut only one thing, got it?",
+      "pl": "Świetnie! Umowa stoi.\nWybierz sobie, co ci się spodoba.\nAle tylko jedną rzecz, jasne?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You're only allowed to take one thing!\nDon't come back later saying you want something else instead!",
+      "pl": "Możesz zabrać tylko jedną rzecz!\nNie wracaj później z pretensjami, że chcesz coś innego!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Leave Quietly",
+      "pl": "Odejdź po cichu"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Leave",
+      "pl": "Zostań"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cutscene": "c03_0100",
+  "par_file": "USRDIR/bin/auth/c03_0100/c03_0100.par",
+  "cmn_par": "C03_0100_cmn.par",
+  "line_count": 2,
+  "word_count": 7,
+  "entries": [
+    {
+      "track_offset": 8672,
+      "index": 0,
+      "start_frame": 345,
+      "end_frame": 403,
+      "en": "Hey, Ukiyo!",
+      "pl": "Hej, Ukiyo!"
+    },
+    {
+      "track_offset": 8672,
+      "index": 1,
+      "start_frame": 419,
+      "end_frame": 529,
+      "en": "We're in big trouble!\nUkiyo!",
+      "pl": "Mamy poważne problemy!\nUkiyo!"
+    }
+  ]
+}

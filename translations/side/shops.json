@@ -1,0 +1,1661 @@
+{
+  "kind": "shops",
+  "count": 331,
+  "entries": [
+    {
+      "id": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "id": 1,
+      "en": "(I'm short on cash.)",
+      "pl": "(Nie mam wystarczająco pieniędzy.)"
+    },
+    {
+      "id": 2,
+      "en": "You don't have any weapons that can be tempered.",
+      "pl": "Nie masz broni, którą można zahartować."
+    },
+    {
+      "id": 3,
+      "en": "(I don't have any weapons.)",
+      "pl": "(Nie mam żadnej broni.)"
+    },
+    {
+      "id": 4,
+      "en": "Okay. That'll be %s.",
+      "pl": "Dobrze. To będzie kosztować %s."
+    },
+    {
+      "id": 5,
+      "en": "(I don't have enough materials.)",
+      "pl": "(Brakuje mi materiałów.)"
+    },
+    {
+      "id": 6,
+      "en": "All inventions have been completed.",
+      "pl": "Wszystkie wynalazki zostały ukończone."
+    },
+    {
+      "id": 7,
+      "en": "There's nothing that can be invented right now.",
+      "pl": "Na razie nic nie da się wynaleźć."
+    },
+    {
+      "id": 8,
+      "en": "To make it, I'll need these ingredients.",
+      "pl": "Do jego wykonania potrzebuję tych składników."
+    },
+    {
+      "id": 9,
+      "en": "To make it, I'll need these ingredients.\nBut I'm still not sure about one thing.",
+      "pl": "Do jego wykonania potrzebuję tych składników.\nAle wciąż mam pewne wątpliwości."
+    },
+    {
+      "id": 10,
+      "en": "It seems we're missing an ingredient.",
+      "pl": "Wygląda na to, że brakuje nam jednego składnika."
+    },
+    {
+      "id": 11,
+      "en": "We're missing a known ingredient.\nI can't invent it.",
+      "pl": "Brakuje nam znanego składnika.\nNie mogę go wynaleźć."
+    },
+    {
+      "id": 12,
+      "en": "It looks like you have the correct ingredients.\nWait a moment.",
+      "pl": "Wygląda na to, że masz odpowiednie składniki.\nPoczekaj chwilę."
+    },
+    {
+      "id": 13,
+      "en": "Do you have any idea about %s?\nCan you show it to me?",
+      "pl": "Czy masz jakieś pojęcie o %s?\nCzy możesz mi to pokazać?"
+    },
+    {
+      "id": 14,
+      "en": "Why don't you try %s?",
+      "pl": "Może spróbuj %s?"
+    },
+    {
+      "id": 15,
+      "en": "It's done. Take this first prototype.",
+      "pl": "Gotowe. Proszę, weź ten pierwszy prototyp."
+    },
+    {
+      "id": 16,
+      "en": "I'm afraid it failed...\n%s",
+      "pl": "Obawiam się, że się nie udało...\n%s"
+    },
+    {
+      "id": 17,
+      "en": "It looks like your inventory is full.\nSort it out and come back again.",
+      "pl": "Wygląda na to, że twój ekwipunek jest pełny.\nPosortuj go i wróć."
+    },
+    {
+      "id": 18,
+      "en": "A Spiky Food",
+      "pl": "Jedzenie z Kolcami"
+    },
+    {
+      "id": 19,
+      "en": "I need a food with pointy, sharp edges... preferably\nsomething sweet.",
+      "pl": "Potrzebuję czegoś słodkiego z ostrymi, spiczastymi krawędziami."
+    },
+    {
+      "id": 20,
+      "en": "Sober Pill",
+      "pl": "Pigułka trzeźwości"
+    },
+    {
+      "id": 21,
+      "en": "These pills will sober you up instantly.\nI foresee them being surprisingly useful.",
+      "pl": "Te pigułki natychmiast cię otrzeźwią.\nPrzewiduję, że okażą się zaskakująco przydatne."
+    },
+    {
+      "id": 22,
+      "en": "Hunger Pill",
+      "pl": "Pigułka na głód"
+    },
+    {
+      "id": 23,
+      "en": "These pills are designed to induce hunger.\nI think they'll be pretty helpful.",
+      "pl": "Te pigułki mają wywoływać uczucie głodu.\nUważam, że będą całkiem pomocne."
+    },
+    {
+      "id": 24,
+      "en": "Super Worms",
+      "pl": "Wspaniałe dżdżownice"
+    },
+    {
+      "id": 25,
+      "en": "An invention sure to please turtle lovers.\nThese worms will be very effective turtle food.",
+      "pl": "Wynalazek, który z pewnością ucieszy miłośników żółwi.\nTe robaki będą bardzo skuteczną karmą."
+    },
+    {
+      "id": 26,
+      "en": "Something Adhesive",
+      "pl": "Coś Klejącego"
+    },
+    {
+      "id": 27,
+      "en": "I need an edible, seaweed-like ingredient that turns into a\nsticky goo when mixed with water.",
+      "pl": "Potrzebuję jadalnego składnika przypominającego wodorosty, który po zmieszaniu z wodą zamienia się w lepką maź."
+    },
+    {
+      "id": 28,
+      "en": "Back Pain Remedy",
+      "pl": "Maść na Bóle Kręgosłupa"
+    },
+    {
+      "id": 29,
+      "en": "I need togarashi, paper, and some sort of adhesive.",
+      "pl": "Potrzebuję togarashi, papieru i czegoś klejącego."
+    },
+    {
+      "id": 30,
+      "en": "Ultra All-Purpose Medicine",
+      "pl": "Ultra środek na wszelkie dolegliwości"
+    },
+    {
+      "id": 31,
+      "en": "I can invent this \"Ultra All-Purpose Medicine.\"\nIt will restore your health and Heat to their maximum levels.",
+      "pl": "Mogę stworzyć ten \"Ultra Uniwersalny Lek\".\nPrzywróci on twoje zdrowie i pasek Heat do maksimum."
+    },
+    {
+      "id": 32,
+      "en": "Silent Sandals",
+      "pl": "Ciche sandały"
+    },
+    {
+      "id": 33,
+      "en": "These highly useful sandals will silence your footsteps.",
+      "pl": "Te niezwykle przydatne sandały wytłumią twoje kroki."
+    },
+    {
+      "id": 34,
+      "en": "Ass Quills",
+      "pl": "Szpilki z piór strusia"
+    },
+    {
+      "id": 35,
+      "en": "A plate of sharp needles sometimes called a \"kenzan.\"\nIt seems like you could make good use of it in a fight.",
+      "pl": "Talerz ostrych igieł, zwany też \"kenzan\".\nWygląda na to, że mogą się przydać w walce."
+    },
+    {
+      "id": 36,
+      "en": "Bat",
+      "pl": "Kij"
+    },
+    {
+      "id": 37,
+      "en": "A battering club specialized for striking objects.\nEven just swinging it will be fun.",
+      "pl": "Kij uderzeniowy, stworzony do rozbijania przedmiotów.\nNawet samo nim zamachanie może być zabawne."
+    },
+    {
+      "id": 38,
+      "en": "Red Bat",
+      "pl": "Czerwony Kij"
+    },
+    {
+      "id": 39,
+      "en": "A \"battering club.\"\nThe vermilion finish really makes it look like a\nbloodstained club...",
+      "pl": "\"Kij uderzeniowy\".\nKarmazynowe wykończenie sprawia, że wygląda jak\nzakrwawiony..."
+    },
+    {
+      "id": 40,
+      "en": "Sturdy Bat",
+      "pl": "Wytrzymały Kij"
+    },
+    {
+      "id": 41,
+      "en": "A metal \"battering club.\"\nThe core is made of steel and some other materials.",
+      "pl": "Metaliczny \"maczugowiec\".\nRdzeń wykonano ze stali i innych materiałów."
+    },
+    {
+      "id": 42,
+      "en": "Hame Yumimaru",
+      "pl": "Hame Yumimaru"
+    },
+    {
+      "id": 43,
+      "en": "A revolutionary new type of weapon.\nThis might change combat forever.",
+      "pl": "Nowatorski rodzaj broni.\nMoże na zawsze zmienić taktykę walki."
+    },
+    {
+      "id": 44,
+      "en": "Raijin Hame Yumimaru",
+      "pl": "Hame Yumimaru Raijin"
+    },
+    {
+      "id": 45,
+      "en": "A revolutionary new type of weapon.\nIt uses the power of lightning to strike down opponents.",
+      "pl": "Nowatorski rodzaj broni.\nWykorzystuje moc błyskawic do pokonywania przeciwników."
+    },
+    {
+      "id": 46,
+      "en": "4-5-6 Die",
+      "pl": "Kostka do gry 4-5-6"
+    },
+    {
+      "id": 47,
+      "en": "This die causes you to roll 4-5-6 in cee-lo.",
+      "pl": "Ta kostka zapewnia wynik 4-5-6 w grze cee-lo."
+    },
+    {
+      "id": 48,
+      "en": "1-1-1 Die",
+      "pl": "Kostka do gry 1-1-1"
+    },
+    {
+      "id": 49,
+      "en": "This die causes you to roll 1-1-1 in cee-lo.",
+      "pl": "Ta kostka zapewnia wynik 1-1-1 w cee-lo."
+    },
+    {
+      "id": 50,
+      "en": "1-2-3 Kiseru",
+      "pl": "Kiseru 1-2-3"
+    },
+    {
+      "id": 51,
+      "en": "This pipe causes your opponents to roll 1-2-3 in cee-lo.",
+      "pl": "Ta fajka sprawia, że przeciwnicy w cee-lo wyrzucą 1-2-3."
+    },
+    {
+      "id": 52,
+      "en": "Trips Yokan",
+      "pl": "Yokan Trips"
+    },
+    {
+      "id": 53,
+      "en": "This sweet bean jelly causes you to roll triples in cee-lo.",
+      "pl": "Ta słodka galaretka z fasoli zapewnia wynik triples w grze cee-lo."
+    },
+    {
+      "id": 54,
+      "en": "Piss Mountain Stone",
+      "pl": "Kamień Płaczącej Góry"
+    },
+    {
+      "id": 55,
+      "en": "This handheld stone Jizo causes your opponents to miss the pot\nin cee-lo.",
+      "pl": "Ten przenośny kamień Jizo sprawia, że przeciwnicy w cee-lo chybią."
+    },
+    {
+      "id": 56,
+      "en": "Odd Jiro's Amulet",
+      "pl": "Amulet Dziwnego Jiro"
+    },
+    {
+      "id": 57,
+      "en": "This amulet guarantees the next roll will be odd in cho-han.",
+      "pl": "Ten amulet gwarantuje, że następny rzut w cho-han będzie nieparzysty."
+    },
+    {
+      "id": 58,
+      "en": "Even Goro's Beads",
+      "pl": "Różaniec Równego Goro"
+    },
+    {
+      "id": 59,
+      "en": "These beads guarantee the next roll will be even in cho-han.",
+      "pl": "Te paciorki gwarantują, że następny rzut w cho-han będzie parzysty."
+    },
+    {
+      "id": 60,
+      "en": "Snake Eyes Seal",
+      "pl": "Pieczęć Wężowych Oczu"
+    },
+    {
+      "id": 61,
+      "en": "This card guarantees the next roll will be 1-1 in cho-han.",
+      "pl": "Ta karta gwarantuje, że w grze cho-han następny rzut da wynik 1-1."
+    },
+    {
+      "id": 62,
+      "en": "Gambler's Kiseru",
+      "pl": "Kiseru Gracza"
+    },
+    {
+      "id": 63,
+      "en": "This pipe increases your odds of winning for a while in cho-han.",
+      "pl": "Ta fajka zwiększa twoje szanse na wygraną w cho-han przez jakiś czas."
+    },
+    {
+      "id": 64,
+      "en": "Give",
+      "pl": "Podaruj"
+    },
+    {
+      "id": 65,
+      "en": "(I don't have anything to give.)",
+      "pl": "(Nie mam nic do ofiarowania.)"
+    },
+    {
+      "id": 66,
+      "en": "(What should I give?)",
+      "pl": "(Co mam podarować?)"
+    },
+    {
+      "id": 67,
+      "en": "Are you sure you want to give this item?",
+      "pl": "Czy na pewno chcesz podarować ten przedmiot?"
+    },
+    {
+      "id": 68,
+      "en": "Sell",
+      "pl": "Sprzedaj"
+    },
+    {
+      "id": 69,
+      "en": "(I don't have anything to sell.)",
+      "pl": "(Nie mam nic do sprzedania.)"
+    },
+    {
+      "id": 70,
+      "en": "(I didn't choose anything.)",
+      "pl": "(Nie wybrałem nic.)"
+    },
+    {
+      "id": 71,
+      "en": "That'll be %s. Are you okay with that?",
+      "pl": "To będzie %s. Dobrze?"
+    },
+    {
+      "id": 72,
+      "en": "Send",
+      "pl": "Wyślij"
+    },
+    {
+      "id": 73,
+      "en": "(My inventory is full. I'll have to send an item to storage.)",
+      "pl": "(Mój ekwipunek jest pełny. Muszę wysłać przedmiot do magazynu.)"
+    },
+    {
+      "id": 74,
+      "en": "Are you sure you want to send this item to storage? ",
+      "pl": "Czy na pewno chcesz wysłać ten przedmiot do magazynu?"
+    },
+    {
+      "id": 75,
+      "en": "Don't Order Anything",
+      "pl": "Nic nie zamawiaj"
+    },
+    {
+      "id": 76,
+      "en": "Check Out",
+      "pl": "Kasa"
+    },
+    {
+      "id": 77,
+      "en": "Order",
+      "pl": "Zamów"
+    },
+    {
+      "id": 78,
+      "en": "(I can't carry any more stuff.)",
+      "pl": "(Nie mogę więcej niczego unieść.)"
+    },
+    {
+      "id": 79,
+      "en": "(I can't handle any more turtles.)",
+      "pl": "(Nie mogę więcej przyjąć żółwi.)"
+    },
+    {
+      "id": 80,
+      "en": "(I didn't choose anything.) ",
+      "pl": "(Nic nie wybrałem.)"
+    },
+    {
+      "id": 81,
+      "en": "Also known as doburoku, this cloudy sake has a unique sweetness\nand a different flavor than clear sake.",
+      "pl": "Znany również jako doburoku, ten mętny sake charakteryzuje się niepowtarzalną słodyczą i smakiem odmiennym od sake klarownego."
+    },
+    {
+      "id": 82,
+      "en": "A premium sake hailing from Settsu Province.\nIt was produced with the region's special water and traditional techniques.",
+      "pl": "Szlachetny sake pochodzący z prowincji Settsu. Wyprodukowany z wykorzystaniem lokalnej, wyjątkowej wody i tradycyjnych technik."
+    },
+    {
+      "id": 83,
+      "en": "A strong liquor distilled from sweet potatoes,\nmade in Satsuma Province.",
+      "pl": "Wytrzymały trunek destylowany ze słodkich ziemniaków, wytwarzany w prowincji Satsuma."
+    },
+    {
+      "id": 84,
+      "en": "A medicine that slightly restores health.",
+      "pl": "Lek, który nieznacznie poprawia zdrowie."
+    },
+    {
+      "id": 85,
+      "en": "A medicine that moderately restores health.",
+      "pl": "Lek, który umiarkowanie poprawia zdrowie."
+    },
+    {
+      "id": 86,
+      "en": "A medicine that dramatically restores health.",
+      "pl": "Lek, który znacząco poprawia zdrowie."
+    },
+    {
+      "id": 87,
+      "en": "A stimulant that slightly charges up Heat.",
+      "pl": "Środek pobudzający, który nieznacznie napełnia pasek Heat."
+    },
+    {
+      "id": 88,
+      "en": "A stimulant that moderately charges up Heat.",
+      "pl": "Środek pobudzający, który umiarkowanie napełnia pasek Heat."
+    },
+    {
+      "id": 89,
+      "en": "A stimulant that dramatically charges up Heat.",
+      "pl": "Środek pobudzający, który znacząco napełnia pasek Heat."
+    },
+    {
+      "id": 90,
+      "en": "A remedy that slightly replenishes health and Heat.",
+      "pl": "Lek, który nieznacznie poprawia zdrowie i napełnia pasek Heat."
+    },
+    {
+      "id": 91,
+      "en": "A remedy that moderately replenishes health and Heat.",
+      "pl": "Lek, który umiarkowanie poprawia zdrowie i napełnia pasek Heat."
+    },
+    {
+      "id": 92,
+      "en": "A remedy that dramatically replenishes health and Heat.",
+      "pl": "Lek, który znacząco poprawia zdrowie i napełnia pasek Heat."
+    },
+    {
+      "id": 93,
+      "en": "A remedy invented by Gyotensai.\nFully replenishes health and Heat.",
+      "pl": "Lek stworzony przez Gyotensai. Pełnie przywraca zdrowie i napełnia pasek Heat."
+    },
+    {
+      "id": 94,
+      "en": "A steamed bun from \"Kamoan,\" a long-standing shop in Kyoto.\nThe refined sweetness is irresistible.",
+      "pl": "Parowany bułeczek z \"Kamoan\", renomowanego sklepu w Kioto. Jego wyrafinowana słodycz jest nieodparta."
+    },
+    {
+      "id": 95,
+      "en": "These rice dumplings are coated with a soy sauce glaze and grilled.\nThey have a comforting taste and a savory smell you'll never tire of.",
+      "pl": "Te kluski ryżowe pokryte są glazurą sojową i grillowane. Mają kojący smak i aromatyczny zapach, który nigdy się nie znudzi."
+    },
+    {
+      "id": 96,
+      "en": "A mandarin orange.\nIt's a juicy, refreshingly sweet fruit that's easy to eat.",
+      "pl": "Mandarynka.\nSoczysty, orzeźwiająco słodki owoc, łatwy do jedzenia."
+    },
+    {
+      "id": 97,
+      "en": "It's red copper ore, with some gold mixed in.\nIt doesn't seem to be all that useful.",
+      "pl": "Ruda miedzi z domieszką złota.\nNie wydaje się zbyt przydatna."
+    },
+    {
+      "id": 98,
+      "en": "A transparent and extremely hard gemstone.\nIt's said to be solidified gold, but that can't be right.",
+      "pl": "Przezroczysty i niezwykle twardy kamień szlachetny.\nMówi się, że jest to zestalone złoto, ale to chyba niemożliwe."
+    },
+    {
+      "id": 99,
+      "en": "This hairpin is decorated with intricate gold detailing.\nIt's a work of art that can be appreciated by men and women alike,\nand makes for a great gift.",
+      "pl": "Ta spinka do włosów ozdobiona jest misternymi złotymi zdobieniami.\nTo dzieło sztuki, które docenią zarówno mężczyźni, jak i kobiety,\nidealnie nadaje się na prezent."
+    },
+    {
+      "id": 100,
+      "en": "This comb is made from the bamboo where Princess Kaguya was born.\nThat bamboo is precious, so we make very few of these combs.",
+      "pl": "Ten grzebień wykonano z bambusa, w którym narodziła się Księżniczka Kaguya.\nTen bambus jest niezwykle cenny, dlatego wytwarzamy z niego niewiele takich grzebieni."
+    },
+    {
+      "id": 101,
+      "en": "The firework designs adorning this kimono are reminiscent of\nthe fireworks that light up Gion at night.\nIt's the most expensive but also the most popular design in Gion right now.",
+      "pl": "Wzory fajerwerków zdobiące to kimono przypominają ogień, który rozświetla Gion nocą.\nTo najdroższy, ale i najpopularniejszy wzór w Gion."
+    },
+    {
+      "id": 102,
+      "en": "This kimono features a pattern of cherry blossom petals falling\nlike snow.\nAlmost like a storm of love, this pattern would be well-suited for a sultry woman.",
+      "pl": "To kimono zdobi wzór płatków wiśni opadających jak śnieg.\nWzór niczym burza namiętności, idealny dla zmysłowej kobiety."
+    },
+    {
+      "id": 103,
+      "en": "A high-end obi with a pattern so detailed you can almost smell\nthe chrysanthemums.\nThe design also emphasizes the cuteness of a woman.",
+      "pl": "Wysokiej klasy obi z tak szczegółowym wzorem, że niemal czuć zapach chryzantem.\nWzór podkreśla również urok kobiecości."
+    },
+    {
+      "id": 104,
+      "en": "An obi featuring a design of shimmering waves on a deep blue ocean.\nIts dignified appearance also evokes beauty, instilling composure in\nboth body and mind.",
+      "pl": "Obi z wzorem mieniących się fal na głębokim błękicie oceanu.\nJego dostojny wygląd emanuje pięknem, uspokajając ciało i umysł."
+    },
+    {
+      "id": 105,
+      "en": "A simple checker-pattern obi with a certain charm.\nThe modest design has a soothing effect.",
+      "pl": "Proste obi w kratkę, o subtelnym uroku.\nSkromny wzór działa kojąco."
+    },
+    {
+      "id": 106,
+      "en": "A hand mirror imported from Portugal.\nNot only is it said to make people look more beautiful, it's also an essential\nitem for women's makeup.",
+      "pl": "Lusterko sprowadzone z Portugalii.\nMówi się, że upiększa wygląd, a także jest niezbędne do kobiecego makijażu."
+    },
+    {
+      "id": 107,
+      "en": "A small box imported from the Netherlands.\nIt's useful for storing ornaments, cosmetics, or anything else that fits.",
+      "pl": "Małe pudełko sprowadzone z Holandii.\nPrzydatne do przechowywania ozdób, kosmetyków lub innych drobiazgów."
+    },
+    {
+      "id": 108,
+      "en": "A wrapping cloth sporting an exotic pattern.\nUseful for stowing one's kimono while taking a bath.\nIt's one of the cheapest foreign goods available.",
+      "pl": "Chusta z egzotycznym wzorem.\nPrzydatna do przechowywania kimona podczas kąpieli.\nTo jeden z najtańszych importowanych towarów."
+    },
+    {
+      "id": 109,
+      "en": "A scented sachet made in Kyoto, exuding an elegant fragrance\nwith a calming effect.\nIt's very popular among women on the street.",
+      "pl": "Pachnący woreczek wykonany w Kioto, wydzielający elegancki zapach o działaniu uspokajającym.\nBardzo popularny wśród kobiet na ulicach."
+    },
+    {
+      "id": 110,
+      "en": "A scented sachet made in Edo.\nIt exudes a sweet fragrance reminiscent of love and springtime, even in autumn.\nIt's not popular amongst the women of Kyo.",
+      "pl": "Pachnący woreczek wykonany w Edo.\nWydziela słodki zapach miłości i wiosny, nawet jesienią.\nNie cieszy się popularnością wśród kobiet w Kioto."
+    },
+    {
+      "id": 111,
+      "en": "A cloth binding that protects the stomach.\nLight attacks won't hurt you as much when you wear it.",
+      "pl": "Ochraniacz na brzuch.\nLekkie ataki nie będą tak bolesne, gdy go założysz."
+    },
+    {
+      "id": 112,
+      "en": "A demonic binding containing sewn-in steel plates.\nIt's effectively real armor.",
+      "pl": "Diabelski ochraniacz z wszytymi stalowymi płytkami.\nTo w zasadzie prawdziwa zbroja."
+    },
+    {
+      "id": 113,
+      "en": "A smoking pipe made of iron.\nA clean hit from this and you're a goner...",
+      "pl": "Żelazna fajka.\nJeden mocny buch i po wszystkim..."
+    },
+    {
+      "id": 114,
+      "en": "A stylish smoking pipe, although it's more weapon than pipe.\nKeeping this handy in Gion might prove useful.",
+      "pl": "Stylowa fajka, choć bardziej przypomina broń niż przyrząd do palenia.\nPosiadanie jej w Gion może się przydać."
+    },
+    {
+      "id": 115,
+      "en": "A folding umbrella with a trendy design.\nIt might even work pretty well as a weapon...\n",
+      "pl": "Składany parasol o modnym wyglądzie.\nMoże nawet sprawdzi się jako broń..."
+    },
+    {
+      "id": 116,
+      "en": "A pill invented by Gyotensai.\nApparently it sobers you up.",
+      "pl": "Pigułka wynaleziona przez Gyotensai.\nPodobno otrzeźwia."
+    },
+    {
+      "id": 117,
+      "en": "A pill invented by Gyotensai.\nApparently it stimulates appetite.",
+      "pl": "Pigułka wynaleziona przez Gyotensai.\nPodobno pobudza apetyt."
+    },
+    {
+      "id": 118,
+      "en": "A perilla leaf.\nUsed mainly as seasoning, but has medicinal properties as well.",
+      "pl": "Liść perilli japońskiej.\nUżywany głównie jako przyprawa, ale ma również właściwości lecznicze."
+    },
+    {
+      "id": 119,
+      "en": "Japanese pepper.\nGives dishes a mild spice, but has medicinal properties as well.",
+      "pl": "Pieprz japoński.\nNadaje potrawom łagodną ostrość, ale ma również właściwości lecznicze."
+    },
+    {
+      "id": 120,
+      "en": "Ginger is a popular spice.\nIt can also be used as a medicinal herb.",
+      "pl": "Imbir to popularna przyprawa.\nMożna go również używać jako zioło lecznicze."
+    },
+    {
+      "id": 121,
+      "en": "Sesame seeds have a unique aroma.\nThey have medicinal uses as well.",
+      "pl": "Nasiona sezamu mają niepowtarzalny aromat.\nSą również wykorzystywane w medycynie."
+    },
+    {
+      "id": 122,
+      "en": "This is said to be a mythical kind of tortoiseshell.\nThe gold glimmers when held up to light.",
+      "pl": "Mówi się, że to mityczny rodzaj skorupy żółwia.\nZłoto lśni, gdy przyłoży się ją do światła."
+    },
+    {
+      "id": 123,
+      "en": "Apparently this firm strand is a dragon's whisker.\nI'm not sure if it's real or not.",
+      "pl": "Wygląda na to, że to mocny włos smoka.\nNie jestem pewien, czy jest prawdziwy."
+    },
+    {
+      "id": 124,
+      "en": "This is raw horse meat.\nIt's mostly lean, and it tastes great.",
+      "pl": "To surowe mięso z konia.\nJest przeważnie chude i ma wspaniały smak."
+    },
+    {
+      "id": 125,
+      "en": "This is raw boar meat.\nSome people love the distinct taste.",
+      "pl": "To surowe mięso z dzika.\nNiektórzy uwielbiają jego wyrazisty smak."
+    },
+    {
+      "id": 126,
+      "en": "A beautiful hair ornament. It's extremely popular right now.\nThis is the last one left. First come, first served.",
+      "pl": "Piękna ozdoba do włosów. Jest teraz niezwykle popularna.\nTo ostatni egzemplarz. Kto pierwszy, ten lepszy."
+    },
+    {
+      "id": 127,
+      "en": "An ancient piece of body armor.\nIt seems to have been made using techniques now lost to time,\nas it's incomprehensibly light yet strong.",
+      "pl": "Starożytny element zbroi.\nWygląda na to, że został wykonany przy użyciu dawno zapomnianych technik,\nbo jest niewiarygodnie lekki, a jednocześnie wytrzymały."
+    },
+    {
+      "id": 128,
+      "en": "It's a greatsword from an unknown era.\nIn its current state, it's too rusty to be of much use.",
+      "pl": "To miecz wielki z nieznanej epoki.\nW obecnym stanie jest zbyt zardzewiały, by być przydatnym."
+    },
+    {
+      "id": 129,
+      "en": "It's a very old greatsword that's starting to rust.\nIt's useless in this state...",
+      "pl": "To bardzo stary miecz wielki, który zaczyna rdzewieć.\nJest bezużyteczny w takim stanie..."
+    },
+    {
+      "id": 130,
+      "en": "It's a rusted greatsword on its last legs.\nIt's not of much use in its current state.",
+      "pl": "To zardzewiały miecz wielki, który jest na wyczerpaniu.\nNie jest zbyt przydatny w obecnym stanie."
+    },
+    {
+      "id": 131,
+      "en": "A greatsword forged from a mysterious and questionable alloy.\nPerhaps it could become more useful if it's tempered.",
+      "pl": "Miecz wielki wykuty z tajemniczego i podejrzanego stopu.\nMoże stać się bardziej użyteczny, jeśli zostanie hartowany."
+    },
+    {
+      "id": 132,
+      "en": "An enchanted sword that binds the wielder to never defend or evade.\nAlthough extremely sharp, it's a burdensome sword nevertheless.",
+      "pl": "Zaklęty miecz, który zobowiązuje użytkownika do tego, by nigdy nie bronić się ani nie unikać ataków.\nChoć niezwykle ostry, to jednak ciężki miecz."
+    },
+    {
+      "id": 133,
+      "en": "A hairpin coated with vermilion lacquer that looks great against\nblack hair. It's a gift any woman would love.",
+      "pl": "Spinka do włosów pokryta laką w kolorze cynobrowym, która świetnie wygląda w\nczerwonych włosach. To prezent, który ucieszy każdą kobietę."
+    },
+    {
+      "id": 134,
+      "en": "A hairpin carefully carved out of tortoiseshell.\nIts luxurious appearance is sure to steal a girl's heart.",
+      "pl": "Spinka do włosów starannie wyrzeźbiona w skorupie żółwia.\nJej luksusowy wygląd z pewnością skradnie serce dziewczyny."
+    },
+    {
+      "id": 135,
+      "en": "A lacquered comb decorated with gold maki-e lacquer art.\nA glamorous accessory for a woman.",
+      "pl": "Lakierowany grzebień ozdobiony złotą techniką maki-e.\nElegancki dodatek dla kobiety."
+    },
+    {
+      "id": 136,
+      "en": "A fragment of a Buddha statue from an abandoned temple.\nThe craftsmanship is exquisite, so there's probably some use for this.",
+      "pl": "Fragment posągu Buddy z opuszczonego świątyni.\nJakość wykonania jest wyśmienita, więc prawdopodobnie można go w czymś wykorzystać."
+    },
+    {
+      "id": 137,
+      "en": "A gemstone with an azure luster.\nOne of the seven treasures of Buddhism.",
+      "pl": "Kamień szlachetny o lazurowym połysku.\nJeden z siedmiu skarbów buddyzmu."
+    },
+    {
+      "id": 138,
+      "en": "A crystal with a white sheen.\nOne of the seven treasures of Buddhism.",
+      "pl": "Kryształ o białym blasku.\nJeden z siedmiu skarbów buddyzmu."
+    },
+    {
+      "id": 139,
+      "en": "A hairpin said to have been lost by a celestial maiden.\nIt's oddly heavy, so it doesn't make for a great gift.",
+      "pl": "Spinka do włosów, która rzekomo została zgubiona przez niebiańską pannę.\nJest dziwnie ciężka, więc nie nadaje się na prezent."
+    },
+    {
+      "id": 140,
+      "en": "A feathery cloak said to have been left behind by a celestial maiden.\nIt falls slowly as if suspended in the air, even when there's no breeze.",
+      "pl": "Puszysty płaszcz, ponoć pozostawiony przez niebiańską istotę.\nOpada powoli, jakby zawieszony w powietrzu, nawet gdy nie ma wiatru."
+    },
+    {
+      "id": 141,
+      "en": "It's said this precious orb contains the spirit of the god Susanoo.\nIt shines with a powerful radiance.",
+      "pl": "Mówi się, że ta cenna kula zawiera ducha boga Susanoo.\nPromienieje potężnym blaskiem."
+    },
+    {
+      "id": 142,
+      "en": "A vengeful keepsake.\nIt's the hair of someone who died holding onto a hateful grudge.",
+      "pl": "Pamiątka nasycona żądzą zemsty.\nTo włosy osoby, która odeszła, pałając nienawiścią."
+    },
+    {
+      "id": 143,
+      "en": "A deep crimson fang, supposedly from a dragon.\nIt's so sharp, you can accidentally cut your finger just by touching it.",
+      "pl": "Głęboko karmazynowy kieł, rzekomo pochodzący od smoka.\nJest tak ostry, że można się przypadkowo skaleczyć, dotykając go."
+    },
+    {
+      "id": 144,
+      "en": "A scale from under a dragon's neck, said to greatly enrage\nthe dragon if ever touched.\nI'm not sure if it's real or not, but it's very hard to the touch.",
+      "pl": "Łuska spod szyi smoka, która ponoć ma doprowadzić bestię do wściekłości, gdy tylko zostanie dotknięta.\nNie jestem pewien, czy to prawda, ale jest niezwykle twarda."
+    },
+    {
+      "id": 145,
+      "en": "A stone said to have been brought back from Yomi, the land of the dead.\nI'm not sure if it's genuine.",
+      "pl": "Kamień, który ponoć został przywieziony z Yomi, krainy umarłych.\nNie jestem pewien, czy jest autentyczny."
+    },
+    {
+      "id": 146,
+      "en": "Thick sushi rolls wrapped with nori seaweed and filled with dried gourd,\ncucumber, and cooked shiitake mushrooms.\nThe generous size makes them quite satisfying.",
+      "pl": "Grube rolki sushi owinięte w wodorosty nori i wypełnione suszoną dynią, ogórkiem oraz gotowanymi grzybami shiitake.\nIch spory rozmiar zapewnia spore zaspokojenie głodu."
+    },
+    {
+      "id": 147,
+      "en": "Fresh mackerel from Echizen Province is marinated in vinegar and firmly\npressed onto rice. It's flavorful and delicious.",
+      "pl": "Świeża makrela z prowincji Echizen, marynowana w occie i mocno dociskana do ryżu. Jest aromatyczna i pyszna."
+    },
+    {
+      "id": 148,
+      "en": "Seafood, eggs, and vegetables are served on vinegared rice.\nAll the different toppings make this a fun dish to eat.",
+      "pl": "Owoce morza, jajka i warzywa podawane na ryżu skropionym octem.\nRóżnorodność dodatków sprawia, że to zabawne danie."
+    },
+    {
+      "id": 149,
+      "en": "A rice bowl topped with kabayaki-style grilled daggertooth pike conger.\nThe kabayaki sauce pairs nicely with the white meat.",
+      "pl": "Ryż w miseczce przykryty grillowaną rybą daggertooth pike conger w sosie kabayaki.\nSos kabayaki doskonale komponuje się z białym mięsem."
+    },
+    {
+      "id": 150,
+      "en": "This is horse mackerel that has been cured in vinegar and firmly pressed onto rice.",
+      "pl": "To makrela, która została zakonserwowana w occie i mocno dociskana do ryżu."
+    },
+    {
+      "id": 151,
+      "en": "This is gizzard shad that has been cured in vinegar and firmly pressed onto rice.",
+      "pl": "To gizzard shad, która została zakonserwowana w occie i mocno dociskana do ryżu."
+    },
+    {
+      "id": 152,
+      "en": "A dish where rice and various vegetables are steamed together.\nApparently the vinegar that makes it sushi is added last.",
+      "pl": "Danie, w którym ryż i różne warzywa są gotowane na parze razem.\nPonoć ocet, który sprawia, że to sushi, dodawany jest na końcu."
+    },
+    {
+      "id": 153,
+      "en": "A whole sweetfish from the region of Yoshino, washed in vinegar and made\ninto whole-fish sushi.",
+      "pl": "Cała słodkowodna ryba z regionu Yoshino, skropiona octem i przygotowana na sushi w całości."
+    },
+    {
+      "id": 154,
+      "en": "Thick sushi rolls wrapped with wakame seaweed instead of nori seaweed.",
+      "pl": "Grube rolki sushi owinięte w wodorosty wakame zamiast nori."
+    },
+    {
+      "id": 155,
+      "en": "A strong liquor distilled from sweet potatoes, made in Satsuma Province.",
+      "pl": "Wytrzymały alkohol destylowany ze słodkich ziemniaków, produkowany w prowincji Satsuma."
+    },
+    {
+      "id": 156,
+      "en": "This is a mixture of mashed boiled taro and refined clear sake.",
+      "pl": "To mieszanka zmiażdżonych gotowanych taro i wyrafinowanego sake."
+    },
+    {
+      "id": 157,
+      "en": "This is kneaded and boiled buckwheat flour.\nIt has a pleasant aroma that pairs well with drinks.",
+      "pl": "To zagniatana i gotowana mąka gryczana.\nMa przyjemny aromat, który dobrze komponuje się z napojami."
+    },
+    {
+      "id": 158,
+      "en": "When it comes to bar snacks, you can't go wrong with pickles.\nIt's interesting how each shop's pickles taste slightly different.",
+      "pl": "Jeśli chodzi o przekąski do picia, nie można się pomylić z ogórkami kiszonymi.\nCiekawe, jak ogórki kiszone w każdym sklepie smakują nieco inaczej."
+    },
+    {
+      "id": 159,
+      "en": "A porridge of rice and green tea, with pickles on top.\nIt's a perfect pick-me-up meal.",
+      "pl": "Zupa ryżowa z zieloną herbatą, z ogórkami kiszonymi na wierzchu.\nTo idealny posiłek, aby dodać sobie energii."
+    },
+    {
+      "id": 160,
+      "en": "This is daggertooth pike conger skewered and grilled.\nOnly salt is added to enhance the natural flavor.",
+      "pl": "To szaszłyk z grillowanej węgorzy z zębami rekina.\nPrzyprawiony samą solą, by podkreślić naturalny smak."
+    },
+    {
+      "id": 161,
+      "en": "This is seasoned tofu stir-fried in oil.\nThe unique cooking method produces cracking sounds just like thunder.",
+      "pl": "To tofu smażone na oleju z przyprawami.\nUnikalna metoda gotowania wydaje dźwięki niczym grzmot."
+    },
+    {
+      "id": 162,
+      "en": "A salad made with tofu, boiled octopus, white sesame seeds, and\nwhite miso paste.",
+      "pl": "Sałatka z tofu, gotowanego ośmiornicy, białych ziaren sezamu i białej pasty miso."
+    },
+    {
+      "id": 163,
+      "en": "dummy",
+      "pl": "dummy"
+    },
+    {
+      "id": 164,
+      "en": "A slightly sour apple-flavored candy.",
+      "pl": "Lekko kwaśne cukierki o smaku jabłek."
+    },
+    {
+      "id": 165,
+      "en": "A delicious candy made with plenty of apricots.",
+      "pl": "Pyszne cukierki z dużą ilością moreli."
+    },
+    {
+      "id": 166,
+      "en": "A very popular candy shaped like a lucky turtle.",
+      "pl": "Bardzo popularne cukierki w kształcie szczęśliwej żółwi."
+    },
+    {
+      "id": 167,
+      "en": "A candy with gold dust mixed in.\nThis might outdo the Golden Pavilion.",
+      "pl": "Cukierki z dodatkiem pyłu ze złota.\nZ pewnością dorównają Złotemu Pawilonowi."
+    },
+    {
+      "id": 168,
+      "en": "Star-shaped candies that came from a foreign land.",
+      "pl": "Cukierki w kształcie gwiazdek, przywiezione z dalekich krajów."
+    },
+    {
+      "id": 169,
+      "en": "This strong, sweet liquor is made by combining mirin and barley shochu.",
+      "pl": "Wytrwały, słodki likier powstający z połączenia mirinu i shochu jęczmiennego."
+    },
+    {
+      "id": 170,
+      "en": "This is the finest morohaku sake from Itami,\na region famous for sake production.",
+      "pl": "Najlepsze sake morohaku z Itami,\nokręgu słynącego z produkcji sake."
+    },
+    {
+      "id": 171,
+      "en": "A rich, flavorful sake from Itami, a region famous for\n sake production.",
+      "pl": "Bogate w smaku sake z Itami, regionu znanego z\nprodukcji sake."
+    },
+    {
+      "id": 172,
+      "en": "A premium morohaku sake, said to have originated\nfrom a certain temple.",
+      "pl": "Szlachetne sake morohaku, o którym mówi się, że pochodzi\nz pewnej świątyni."
+    },
+    {
+      "id": 173,
+      "en": "This is tofu that has been drained and soaked in miso.\nThe saltiness pairs well with drinks.",
+      "pl": "To tofu odsączone i marynowane w paście miso.\nJego słoność doskonale komponuje się z napojami."
+    },
+    {
+      "id": 174,
+      "en": "A salad made with tofu, boiled octopus, white sesame seeds, and white miso paste.",
+      "pl": "Sałatka z tofu, gotowanej ośmiornicy, białych ziaren sezamu i białej pasty miso."
+    },
+    {
+      "id": 175,
+      "en": "This is deep-fried tofu seasoned with a thick miso sauce.",
+      "pl": "To tofu smażone na głębokim tłuszczu i polane gęstym sosem miso."
+    },
+    {
+      "id": 176,
+      "en": "This is Kyoto's specialty Kamo eggplant coated with miso and grilled.",
+      "pl": "Specjalność Kioto – bakłażan Kamo, pokryty miso i grillowany."
+    },
+    {
+      "id": 177,
+      "en": "This strong, sweet liquor is made by combining mirin\nand barley shochu.",
+      "pl": "Wytrwały, słodki likier powstający z połączenia mirinu i shochu jęczmiennego."
+    },
+    {
+      "id": 178,
+      "en": "A rich, flavorful sake from Itami,\na region famous for sake production.",
+      "pl": "Bogate w smaku sake z Itami, regionu słynącego z produkcji sake."
+    },
+    {
+      "id": 179,
+      "en": "A premium morohaku sake,\nsaid to have originated from a certain temple.",
+      "pl": "Szlachetne sake morohaku, o którym mówi się, że pochodzi z pewnej świątyni."
+    },
+    {
+      "id": 180,
+      "en": "These rice dumplings are coated with soy sauce and grilled.\nThey have a comforting taste and a savory smell you'll never tire of.",
+      "pl": "Te kluski ryżowe są polane sosem sojowym i grillowane. Ich smak jest kojący, a aromat nie znudzi ci się nigdy."
+    },
+    {
+      "id": 181,
+      "en": "An old-fashioned kimono featuring a design of graceful dancing\ncranes. It never goes out of style and looks good on anyone.",
+      "pl": "Staromodne kimono z motywem wdzięcznie tańczących żurawi. Nigdy nie wychodzi z mody i dobrze wygląda na każdym."
+    },
+    {
+      "id": 182,
+      "en": "Star-shaped candies that came from a foreign land.\nTheir gentle sweetness is irresistible.",
+      "pl": "Cukierki w kształcie gwiazdek, przywiezione z dalekich krajów. Ich delikatna słodycz jest nieodparta."
+    },
+    {
+      "id": 183,
+      "en": "An emperor doll with a dignified expression and a sturdy body.\nIt's a little early for Hinamatsuri, but I'll still sell it to you.",
+      "pl": "Lalka cesarza o godnym wyrazie twarzy i solidnej budowie. Może trochę za wcześnie na Hinamatsuri, ale i tak ci ją sprzedam."
+    },
+    {
+      "id": 184,
+      "en": "A beautiful, noble, and gentle empress doll.\nShe's just as gorgeous as Tayu Yoshino of Gion.",
+      "pl": "Piękna, szlachetna i łagodna lalka cesarzowej. Jest równie wspaniała jak Tayu Yoshino z Gion."
+    },
+    {
+      "id": 185,
+      "en": "A mysterious doll that uses some sort of mechanism to come to life.\nIt was invented by an old man named Gyotensai.",
+      "pl": "Tajemnicza lalka, która dzięki pewnemu mechanizmowi ożywa. Została wynaleziona przez starego mistrza Gyotensaia."
+    },
+    {
+      "id": 186,
+      "en": "The silver in this ore is sometimes called \"white silver.\"\nIt's shiny and extremely tough.",
+      "pl": "Srebro w tej rudzie bywa nazywane „białym srebrem”. Jest błyszczące i niezwykle wytrzymałe."
+    },
+    {
+      "id": 187,
+      "en": "A stone shaped like a temari ball.\nAmazingly, it's also slightly squishy and soft to the touch.",
+      "pl": "Kamień ukształtowany jak piłeczka temari. Niesamowite, ale jest też lekko miękki i przyjemny w dotyku."
+    },
+    {
+      "id": 188,
+      "en": "It's whale baleen.\nIt's an easy item to get at a large market.",
+      "pl": "To wus baleenowy. Łatwo go dostać na dużym targu."
+    },
+    {
+      "id": 189,
+      "en": "This inro features a beautiful engraving of a dragon soaring upwards.\nIt makes you more stylish among the ladies, and it's also slightly protective.",
+      "pl": "To inro zdobi piękne grawerowanie smoka wzlatującego ku górze. Sprawi, że będziesz bardziej stylowy w oczach dam, a także zapewnia lekką ochronę."
+    },
+    {
+      "id": 190,
+      "en": "A scented sachet for men imported from a foreign country.\nWearing this may make you more popular with the ladies.",
+      "pl": "Zapachowy woreczek dla mężczyzn, importowany z dalekiego kraju. Noszenie go może zwiększyć twoją popularność wśród kobiet."
+    },
+    {
+      "id": 191,
+      "en": "A binding for fighters.\nIt's made from fairly durable fabric.",
+      "pl": "Owijka dla wojowników. Wykonana z dość wytrzymałej tkaniny."
+    },
+    {
+      "id": 192,
+      "en": "A manly binding.\nApparently gangsters wear it for when they get into fights, as it's quite strong.",
+      "pl": "Męska owijka.\nMówi się, że członkowie przestępczych grup noszą ją podczas bójki, bo jest bardzo wytrzymała."
+    },
+    {
+      "id": 193,
+      "en": "A folding umbrella with a trendy design.\nIt might even work pretty well as a weapon...",
+      "pl": "Składany parasol o modnym wyglądzie.\nMoże się nawet sprawdzić jako broń..."
+    },
+    {
+      "id": 194,
+      "en": "A gemstone with a red glow.\nOne of the seven treasures of Buddhism.",
+      "pl": "Kamień szlachetny o czerwonym blasku.\nJeden z siedmiu skarbów buddyzmu."
+    },
+    {
+      "id": 195,
+      "en": "This shell shines with the colors of the rainbow.\nOne of the seven treasures of Buddhism.",
+      "pl": "Muszla, która lśni wszystkimi kolorami tęczy.\nJeden z siedmiu skarbów buddyzmu."
+    },
+    {
+      "id": 196,
+      "en": "Firm udon noodles topped with a flavorful dashi broth.\nYou can enjoy the unaltered taste of udon.",
+      "pl": "Sprężyste kluski udon polane aromatycznym bulionem dashi.\nMożesz cieszyć się czystym smakiem udon."
+    },
+    {
+      "id": 197,
+      "en": "Udon served in broth without being rinsed after boiling.\nIt's best eaten while the noodles are still firm.",
+      "pl": "Udon podawane w bulionie bez płukania po ugotowaniu.\nNajlepiej smakuje, gdy kluski są jeszcze sprężyste."
+    },
+    {
+      "id": 198,
+      "en": "Udon topped with omelette, fish cake, shiitake mushrooms, and more.\nA plentiful dish bound to boost your energy.",
+      "pl": "Udon z dodatkiem omletu, ciasta rybnego, grzybów shiitake i wielu innych składników.\nSyte danie, które na pewno doda ci energii."
+    },
+    {
+      "id": 199,
+      "en": "Udon served in a thick soup. It has the same toppings as shippoku udon.",
+      "pl": "Udon podawane w gęstym bulionie. Mają takie same dodatki jak shippoku udon."
+    },
+    {
+      "id": 200,
+      "en": "This is kake udon with whisked eggs drizzled into the broth.\nEggs are nutritious and said to be good for the body.",
+      "pl": "To kake udon, czyli makaron udon z roztrzepanymi jajkami w bulionie.\nJajka są odżywcze i ponoć dobre dla zdrowia."
+    },
+    {
+      "id": 201,
+      "en": "Udon topped with fish cake, shiitake mushrooms, and vegetables,\nthen cooked in an egg custard. ",
+      "pl": "Udon z dodatkiem pasty rybnej, grzybów shiitake i warzyw,\nugotowany w kremie jajecznym."
+    },
+    {
+      "id": 202,
+      "en": "Udon cooked alongside lots of toppings. It's best enjoyed while piping hot.",
+      "pl": "Udon gotowany z dużą ilością dodatków. Najlepiej smakuje na gorąco."
+    },
+    {
+      "id": 203,
+      "en": "This is a specialty of Owari Province.\nThe flat noodles taste great with the dashi broth.",
+      "pl": "To specjalność prowincji Owari.\nPłaski makaron doskonale komponuje się z bulionem dashi."
+    },
+    {
+      "id": 204,
+      "en": "These noodles are especially thin. The light broth has a simple yet deep flavor.",
+      "pl": "Te nitki są wyjątkowo cienkie. Delikatny bulion ma prosty, lecz głęboki smak."
+    },
+    {
+      "id": 205,
+      "en": "This is our restaurant's signature dish, a single extra-thick noodle!\nEnjoy the perfect chewiness and the unique texture.",
+      "pl": "To nasza restauracyjna specjalność – pojedynczy, wyjątkowo gruby makaron!\nCiesz się idealną sprężystością i niepowtarzalną teksturą."
+    },
+    {
+      "id": 206,
+      "en": "Udon topped with battered and deep-fried shrimp, also known as shrimp tempura.",
+      "pl": "Udon z dodatkiem smażonych w cieście krewetek, znanych jako tempura."
+    },
+    {
+      "id": 207,
+      "en": "Udon and other ingredients are fried in oil, then seasoned with both\nfish-infused soy sauce and extra-spicy togarashi.\nThis style of dual-wielding two seasonings results in a single dish rich in flavor.",
+      "pl": "Udon i inne składniki smażone są w oleju, a następnie przyprawiane sosem z dodatkiem ryb i pikantnym togarashi.\nTen styl łączenia dwóch przypraw w jednym daniu daje bogaty smak."
+    },
+    {
+      "id": 208,
+      "en": "Are you sure this is what you want? Try it out!",
+      "pl": "Czy jesteś pewien, że tego chcesz? Spróbuj!"
+    },
+    {
+      "id": 209,
+      "en": "The generous amount of delicious sweet red bean paste in this udon\nis sure to make you hungry for more. Girls will love it!",
+      "pl": "Duża ilość pysznej, słodkiej pasty z czerwonej fasoli w tym udonie\nna pewno cię zachęci do kolejnej porcji. Dziewczęta będą zachwycone!"
+    },
+    {
+      "id": 210,
+      "en": "Enjoy the flavor of udon noodles marinated in rich tamari soy sauce.\nThe taste of high-quality ingredients never ceases to amaze.",
+      "pl": "Rozkoszuj się smakiem makaronu udon marynowanego w bogatym sosie tamari.\nSmak wysokiej jakości składników nigdy nie przestaje zachwycać."
+    },
+    {
+      "id": 211,
+      "en": "Udon noodles deep-fried until crispy.\nThe crunchy outside and the chewy inside make for a delightful texture.",
+      "pl": "Makaron udon smażony na głębokim oleju do uzyskania chrupkości.\nKruche z zewnątrz i sprężyste w środku – to wspaniała tekstura."
+    },
+    {
+      "id": 212,
+      "en": "Doesn't every drinker want some sake with their udon?\nExperience the exciting harmony of choice sake and udon.",
+      "pl": "Czy pijący sake nie chciałby go z udonem?\nPoznaj ekscytującą harmonię wybranego sake i udon."
+    },
+    {
+      "id": 213,
+      "en": "Mugwort is kneaded into the dough of this udon.\nA rustic dish that fully embraces the flavors of the rolling countryside.",
+      "pl": "Do ciasta tego udon dodaje się pędy arcydzięgla.\nWiejska potrawa, która w pełni oddaje smaki malowniczej wsi."
+    },
+    {
+      "id": 214,
+      "en": "The delicacy of konnyaku, or konjac jelly, is kneaded into the dough\nof this udon. The resulting noodles are both strong and chewy.\nThey are also quite filling.",
+      "pl": "Do ciasta tego udon dodaje się delikatne galaretki konnyaku.\nPowstały makaron jest mocny i sprężysty.\nJest również bardzo sycący."
+    },
+    {
+      "id": 215,
+      "en": "A sweet, flavorful drink made from sake lees sourced from a\nfamous sake-producing region.",
+      "pl": "Słodki, aromatyczny napój z osadów sake pochodzących z\nznanej dzielnicy produkcji sake."
+    },
+    {
+      "id": 216,
+      "en": "Rice dumplings with green tea powder, or matcha, kneaded in.\nA dish with an elegant aroma and bitterness.",
+      "pl": "Kluseczki ryżowe z dodatkiem proszku z zielonej herbaty, czyli matcha.\nPotrawa o eleganckim aromacie i gorzkim smaku."
+    },
+    {
+      "id": 217,
+      "en": "With plum, plain, and matcha dumplings, this lavish confection can be\nenjoyed three times over.",
+      "pl": "Z kluseczkami śliwkowymi, naturalnymi i matcha, ten wystawny deser\nmożna delektować się trzykrotnie."
+    },
+    {
+      "id": 218,
+      "en": "This confection is a work of art, made by carefully packing\nsweet red bean paste around steamed glutinous rice.",
+      "pl": "Ten deser to prawdziwe dzieło sztuki, stworzone poprzez staranne\npakowanie słodkiej pasty z czerwonej fasoli wokół gotowanego kleistego ryżu."
+    },
+    {
+      "id": 219,
+      "en": "With plum, plain, and matcha dumplings, this lavish confection\ncan be enjoyed three times over.",
+      "pl": "Z kluseczkami śliwkowymi, naturalnymi i matcha, ten wystawny deser\nmożna delektować się trzykrotnie."
+    },
+    {
+      "id": 220,
+      "en": "This is a porridge of rice boiled with roasted green tea leaves.\nIt's a standard dish in Kyo.",
+      "pl": "To kasza ryżowa gotowana z palonymi liśćmi herbaty.\nJest to standardowe danie w Kioto."
+    },
+    {
+      "id": 221,
+      "en": "A dessert consisting of sweet red bean porridge and mochi balls.\nIt warms the body and relieves fatigue.",
+      "pl": "Słodki deser z pasty z czerwonej fasoli i kluseczek mochi.\nRozgrzewa ciało i łagodzi zmęczenie."
+    },
+    {
+      "id": 222,
+      "en": "A sweet, flavorful drink made from sake lees sourced from\na famous sake-producing region.",
+      "pl": "Słodki, aromatyczny napój z osadów sake pochodzących z\nsłynnego regionu produkującego sake."
+    },
+    {
+      "id": 223,
+      "en": "Rice dumplings with plenty of mugwort leaves kneaded in.\nThey're a specialty of the Riverside Teahouse.",
+      "pl": "Kluseczki ryżowe z dużą ilością pędu arcydzięgla.\nSą one specjalnością herbaciarni nad rzeką."
+    },
+    {
+      "id": 224,
+      "en": "This variant of parsley is a local specialty of Kyo.",
+      "pl": "Ta odmiana pietruszki jest lokalną specjalnością Kioto."
+    },
+    {
+      "id": 225,
+      "en": "This variant of green onion is a local specialty of Kyo.",
+      "pl": "Ta odmiana szczypiorku jest lokalną specjalnością Kioto."
+    },
+    {
+      "id": 226,
+      "en": "This variant of burdock is a local specialty of Kyo.",
+      "pl": "Ta odmiana łopianu jest lokalną specjalnością Kioto."
+    },
+    {
+      "id": 227,
+      "en": "A kimono designed for fighting.\nIt looks ordinary at first glance, but it actually has iron mail sewn in.",
+      "pl": "Kimono przeznaczone do walki.\nNa pierwszy rzut oka wygląda zwyczajnie, ale w rzeczywistości posiada\nwszyte kolcze pancerze."
+    },
+    {
+      "id": 228,
+      "en": "This chain mail armor is an essential for protecting oneself\non the battlefield.\nIt's constructed to be light and comfortable to wear.",
+      "pl": "Ta kolcza zbroja jest niezbędna do ochrony na polu bitwy.\nZostała skonstruowana tak, aby była lekka i wygodna w noszeniu."
+    },
+    {
+      "id": 229,
+      "en": "This reinforced chain mail was made by weaving steel threads\ninto chain mail.\nIt's not clear how exactly they did it.",
+      "pl": "Ta wzmocniona kolcza została wykonana poprzez wplecenie stalowych\nnić w kolcze ogniwa.\nNie jest jasne, w jaki sposób to zrobiono."
+    },
+    {
+      "id": 230,
+      "en": "This is wooden body armor mainly used for training.\nIt's still strong enough to be useful in real combat.",
+      "pl": "To drewniana zbroja, głównie używana do treningu.\nNadal jest wystarczająco wytrzymała, aby być użyteczną w prawdziwym\nboju."
+    },
+    {
+      "id": 231,
+      "en": "This is iron body armor, the epitome of light battlefield armor.\nIt's highly durable, but if it were any heavier, long-distance travel\nwould become impractical.",
+      "pl": "To żelazna zbroja, kwintesencja lekkiej zbroi bitewnej.\nJest bardzo trwała, ale gdyby była cięższa, daleka podróż\nstałaby się niemożliwa."
+    },
+    {
+      "id": 232,
+      "en": "This is steel body armor, a high-quality armor rarely seen\non the battlefield.\nIt's both light and durable, making it a flawless piece of armor.",
+      "pl": "To stalowa zbroja, wysokiej jakości zbroja rzadko spotykana\nna polu bitwy.\nJest zarówno lekka, jak i wytrzymała, co czyni ją bezbłędnym\nelementem pancerza."
+    },
+    {
+      "id": 233,
+      "en": "Body armor said to have been carved from the wood of a\nsacred tree planted at a shrine.\nIt's miraculously strong armor.",
+      "pl": "Zbroja, o której mówi się, że została wyrzeźbiona z drewna\nświętego drzewa zasadzonego w świątyni.\nTo cudownie wytrzymała zbroja."
+    },
+    {
+      "id": 234,
+      "en": "A feathery cloak devoid of seams or stitching.\nIt seems as though some unfathomable power is imbued within.\nDon't come back with buyer's remorse if it doesn't meet your expectations.",
+      "pl": "Pierzasty płaszcz pozbawiony szwów i zszywek.\nWygląda, jakby zawierał jakąś niewyobrażalną moc.\nNie wracaj z żalem kupca, jeśli nie spełni twoich oczekiwań."
+    },
+    {
+      "id": 235,
+      "en": "A standard katana with no maker's mark.\nIt would be wise to have it tempered by a blacksmith.",
+      "pl": "Standardowa katana bez znaku twórcy.\nRadzę zlecić jej hartowanie kowalowi."
+    },
+    {
+      "id": 236,
+      "en": "A standard katana with no maker's mark.\nIt's already been tempered to perfection by a blacksmith.",
+      "pl": "Standardowa katana bez znaku twórcy.\nZostała już perfekcyjnie zahartowana przez kowala."
+    },
+    {
+      "id": 237,
+      "en": "A wooden sword carved from oak.\nIt's the most common wooden sword used for training.",
+      "pl": "Drewniany miecz wyrzeźbiony z dębu.\nJest to najczęściej używany drewniany miecz do treningu."
+    },
+    {
+      "id": 238,
+      "en": "A wooden sword carved from dark purple wood.\nIt's fairly heavy due to the density of the wood.",
+      "pl": "Drewniany miecz wyrzeźbiony z ciemnofioletowego drewna.\nJest dość ciężki ze względu na gęstość drewna."
+    },
+    {
+      "id": 239,
+      "en": "A katana made from low-quality steel.\nAlthough it's not in any danger of breaking, there's a lot of work that\ncan be done to improve this blade.",
+      "pl": "Katana wykonana ze stali niskiej jakości.\nChociaż nie grozi jej złamanie, jest wiele pracy, którą można\nwykonać, aby poprawić ostrze."
+    },
+    {
+      "id": 240,
+      "en": "A blunt weapon shaped like a wooden sword but made of iron instead.\nIs it used to practice swinging a metal sword...?",
+      "pl": "Tępobronie o kształcie drewnianego miecza, lecz wykonane z żelaza.\nCzyżby służyło do ćwiczeń z prawdziwą bronią...?"
+    },
+    {
+      "id": 241,
+      "en": "A standard shortsword with no maker's mark.\nIt would be wise to have it tempered by a blacksmith.",
+      "pl": "Standardowy, krótkich miecz bez znaku twórcy.\nRadziłbym go oddać do zahartowania u kowala."
+    },
+    {
+      "id": 242,
+      "en": "A standard shortsword with no maker's mark.\nIt's already been tempered to perfection by a blacksmith.",
+      "pl": "Standardowy, krótkich miecz bez znaku twórcy.\nZostał już perfekcyjnie zahartowany przez kowala."
+    },
+    {
+      "id": 243,
+      "en": "A shortsword carved from evergreen oak, used for training.\nHowever, it's still effective in real combat.",
+      "pl": "Krótkich miecz wyrzeźbiony z wiecznie zielonego dębu, używany do treningu.\nNiemniej jednak, jest wciąż skuteczny w prawdziwym starciu."
+    },
+    {
+      "id": 244,
+      "en": "A shortsword made from low-quality steel.\nAlthough it's not in any danger of breaking, there's a lot of work that\ncan be done to improve this blade.",
+      "pl": "Krótkich miecz wykonany ze stali niskiej jakości.\nChoć nie grozi mu złamanie, można go jeszcze sporo poprawić."
+    },
+    {
+      "id": 245,
+      "en": "An iron greatsword made by a local blacksmith.\nIt's extremely heavy, so only someone strong can benefit from its\nenormous power.",
+      "pl": "Dwuręczny miecz wykonany przez lokalnego kowala.\nJest niezwykle ciężki, więc tylko silny człowiek może skorzystać z jego ogromnej mocy."
+    },
+    {
+      "id": 246,
+      "en": "A greatsword made from low-quality steel.\nAlthough it's not in any danger of breaking, there's a lot of work that\ncan be done to improve this greatsword.",
+      "pl": "Dwuręczny miecz wykonany ze stali niskiej jakości.\nChoć nie grozi mu złamanie, można go jeszcze sporo poprawić."
+    },
+    {
+      "id": 247,
+      "en": "A cheaply made cast-iron club.\nIt was likely made as a decorative prop.",
+      "pl": "Tani, odlewany z żelaza maczugowiec.\nPrawdopodobnie służył jako rekwizyt."
+    },
+    {
+      "id": 248,
+      "en": "A self-defense tool designed to ensnare an opponent's sword.\nIt's not that useful as a fighting weapon.",
+      "pl": "Narzędzie obronne zaprojektowane do oplątywania miecza przeciwnika.\nNie jest zbyt przydatne w walce."
+    },
+    {
+      "id": 249,
+      "en": "A lump of high-quality steel, also known as tamahagane.\nIt's used for forging swords.",
+      "pl": "Bryła wysokiej jakości stali, znana również jako tamahagane.\nSłuży do wykuwania mieczy."
+    },
+    {
+      "id": 250,
+      "en": "A lump of premium tamahagane steel.\nIt's used for forging swords.",
+      "pl": "Bryła najwyższej jakości stali tamahagane.\nSłuży do wykuwania mieczy."
+    },
+    {
+      "id": 251,
+      "en": "A lump of the finest tamahagane steel.\nIt's used for forging swords.",
+      "pl": "Bryła najczystszej stali tamahagane.\nSłuży do wykuwania mieczy."
+    },
+    {
+      "id": 252,
+      "en": "An ore with a mysterious luster similar to mother of pearl.\nApparently it can be used as a material for forging swords.",
+      "pl": "Ruda o tajemniczym połysku przypominającym perłę.\nPodobno można ją użyć jako materiału do wykuwania mieczy."
+    },
+    {
+      "id": 253,
+      "en": "A soft, transparent stone resembling clear syrup, said to be made\nby Tengu. What could it be useful for...?",
+      "pl": "Miękki, przezroczysty kamień przypominający klarowny syrop, rzekomo stworzony\nprzez Tengu. Do czego mógłby się przydać...?"
+    },
+    {
+      "id": 254,
+      "en": "A stone that supposedly resided in a spring protected by Suijin,\nthe water god, for a long time.\nIts use is unknown, but it's pleasantly cool to the touch.",
+      "pl": "Kamień, który ponoć spoczywał w źródle strzeżonym przez Suijina,\nbóstwo wody, przez długi czas.\nJego zastosowanie jest nieznane, ale jest przyjemnie chłodny w dotyku."
+    },
+    {
+      "id": 255,
+      "en": "A tiger's fang, probably.\nAt the very least, it came from something larger than a dog.",
+      "pl": "Prawdopodobnie kły tygrysa.\nPrzynajmniej pochodzą od zwierzęcia większego niż pies."
+    },
+    {
+      "id": 256,
+      "en": "Eggs mixed with finely ground sesame seeds, sake, and soy sauce, then steamed.",
+      "pl": "Jajka zmieszane z drobno zmielonym sezamem, sake i sosem sojowym, a następnie gotowane na parze."
+    },
+    {
+      "id": 257,
+      "en": "A miso-flavored rice soup with chicken meatballs.",
+      "pl": "Zupa ryżowa z miso i klopsikami z kurczaka."
+    },
+    {
+      "id": 258,
+      "en": "Eggs fried in oil until the yolk is slightly runny, then finished with sake.",
+      "pl": "Jajka smażone na oleju, aż żółtko lekko się rozleje, a następnie skropione sake."
+    },
+    {
+      "id": 259,
+      "en": "Rice cooked with the broth of shijimi clams simmered in sake.\nIt's a dish full of rustic charm.",
+      "pl": "Ryż gotowany w bulionie z małży shijimi duszonych w sake. To danie pełne swojskiego uroku."
+    },
+    {
+      "id": 260,
+      "en": "Rice cooked with oysters and topped with a clear soup.",
+      "pl": "Ryż gotowany z ostrygami i polany klarownym wywarem."
+    },
+    {
+      "id": 261,
+      "en": "Rice cooked with red beans. It's also known as sekihan.",
+      "pl": "Ryż gotowany z czerwoną fasolą. Znany również jako sekihan."
+    },
+    {
+      "id": 262,
+      "en": "Kyo is famous for its boiled tofu. Apparently it's a local specialty.",
+      "pl": "Kyo słynie z gotowanego tofu. Podobno to lokalny przysmak."
+    },
+    {
+      "id": 263,
+      "en": "A savory dish made by splitting fatty eel down the back,\nthen grilling it kabayaki-style.",
+      "pl": "Wykwintne danie przygotowywane z tłustego węgorza, rozciętego wzdłuż grzbietu i grillowanego w stylu kabayaki."
+    },
+    {
+      "id": 264,
+      "en": "A hot pot made with fresh softshell turtle.\nNot only is it delicious, it also supposedly boosts your energy.",
+      "pl": "Rozgrzewająca zupa z mięsa świeżego żółwia. Smaczna i ponoć dodaje energii."
+    },
+    {
+      "id": 265,
+      "en": "This meal features an abundance of seasonal produce and game from\nthe mountain. You can enjoy the unique aroma of the current season.",
+      "pl": "Posiłek obfitujący w sezonowe warzywa i zwierzynę z gór. Można rozkoszować się unikalnym aromatem obecnej pory roku."
+    },
+    {
+      "id": 266,
+      "en": "This meal features an abundance of fresh seafood.\nYou can enjoy the rich flavors of freshly caught seafood.",
+      "pl": "Posiłek obfitujący w świeże owoce morza. Można delektować się bogatym smakiem prosto z połowu."
+    },
+    {
+      "id": 267,
+      "en": "A full-course meal carefully selected by our chef.\nYou can enjoy the simple flavors of ingredients from the rolling countryside.",
+      "pl": "Danie pełne, starannie wybrane przez naszego szefa kuchni. Można rozkoszować się prostotą smaków składników z wiejskich okolic."
+    },
+    {
+      "id": 268,
+      "en": "A full-course meal carefully selected by our chef.\nYou can enjoy a variety of rich flavors from Buddhist vegetarian cuisine.",
+      "pl": "Danie pełne, starannie wybrane przez naszego szefa kuchni. Można spróbować różnorodnych bogatych smaków kuchni wegetariańskiej buddyjskiej."
+    },
+    {
+      "id": 269,
+      "en": "A full-course meal carefully selected by our chef.\nIt features generous amounts of luxurious, high-quality ingredients.",
+      "pl": "Danie pełne, starannie wybrane przez naszego szefa kuchni. Zawiera obfite ilości luksusowych, wysokiej jakości składników."
+    },
+    {
+      "id": 270,
+      "en": "A masterpiece of a meal meticulously crafted by our head chef.\nA miraculous flavor is created using only the finest ingredients.",
+      "pl": "Arcydzieło kulinarne, starannie przygotowane przez naszego głównego kucharza. Cudowny smak powstaje z użycia wyłącznie najlepszych składników."
+    },
+    {
+      "id": 271,
+      "en": "This raw chicken meat isn't commonly available.\nEating it gives you a boost of energy.",
+      "pl": "Surowe mięso z kurczaka nie jest powszechnie dostępne. Spożycie go dodaje energii."
+    },
+    {
+      "id": 272,
+      "en": "Would you like to order?",
+      "pl": "Czy życzy sobie pan coś zamówić?"
+    },
+    {
+      "id": 273,
+      "en": "This tea is made by boiling Kyo's specialty tea leaves in hot water.\nIt tastes bitter, but it warms the body.",
+      "pl": "Ta herbata przygotowywana jest z parzenia specjalnych liści herbaty z Kioto w gorącej wodzie. Ma gorzki smak, ale rozgrzewa."
+    },
+    {
+      "id": 274,
+      "en": "This drink is made by mixing fresh mandarin juice with honey and hot water.\nThe pulpy texture is irresistible.",
+      "pl": "Ten napój przygotowuje się z mieszanki świeżego soku mandarynkowego z miodem i gorącą wodą. Pulpa jest nieodparcie kusząca."
+    },
+    {
+      "id": 275,
+      "en": "A fruit liqueur made by infusing blackcurrants and mandarin oranges.\nIt's sweet and tangy, making it easy to drink.",
+      "pl": "Likier owocowy, sporządzany z czarnej porzeczki i mandarynek. Jest słodki i kwaskowaty, przez co łatwo się go pije."
+    },
+    {
+      "id": 276,
+      "en": "This liquor is distilled from barley instead of rice.\nThe surface is slightly foamy and white.",
+      "pl": "Ten trunek destylowany jest z jęczmienia, a nie z ryżu. Powierzchnia jest lekko spieniona i biała."
+    },
+    {
+      "id": 277,
+      "en": "This shochu is distilled from sweet potatoes imported from a tropical climate.\nDon't drink too much and get drunk.",
+      "pl": "Ten shochu destylowany jest ze słodkich ziemniaków importowanych z tropików. Nie pij za dużo, żeby się nie upić."
+    },
+    {
+      "id": 278,
+      "en": "This amber-colored liquor was imported from abroad.\nIt has a unique flavor that's hard to describe.",
+      "pl": "Ten bursztynowy trunek został sprowadzony z zagranicy. Ma unikalny, trudny do opisania smak."
+    },
+    {
+      "id": 279,
+      "en": "This sweet sake is made by shrine maidens.\nIts gentle sweetness makes it popular among yujo.",
+      "pl": "Słodkie sake, warzone przez kapłanki świątynne. Jego delikatna słodycz sprawia, że jest popularne wśród yujo."
+    },
+    {
+      "id": 280,
+      "en": "It's a dry sake brewed in a freezing-cold region.\nEven when served chilled, it greatly warms the body.",
+      "pl": "To wytrawne sake warzone w mroźnym regionie.\nNawet podane schłodzone, doskonale rozgrzewa."
+    },
+    {
+      "id": 281,
+      "en": "A cloudy white sake that brings out the delicious natural flavor of rice.\nIts smooth, creamy texture is addictive.",
+      "pl": "Mętne, białe sake, które wydobywa pyszny, naturalny smak ryżu.\nJego gładka, kremowa konsystencja uzależnia."
+    },
+    {
+      "id": 282,
+      "en": "This is the kind of sake you want to drink for a celebratory occasion.\nBe careful though, it can get you drunk very quickly.",
+      "pl": "To sake idealne na uroczystą okazję.\nUważaj jednak, szybko może cię upić."
+    },
+    {
+      "id": 283,
+      "en": "Lightly pickled fresh vegetables.\nThese are a perfect snack alongside rice or alcohol.",
+      "pl": "Lekko kiszone, świeże warzywa.\nDoskonała przekąska do ryżu lub alkoholu."
+    },
+    {
+      "id": 284,
+      "en": "These moist manju buns are colored to promote good fortune.\nThey are filled with red and white bean paste.",
+      "pl": "Te wilgotne bułeczki manju są kolorowe, aby przynosić szczęście.\nWypełnione są czerwoną i białą pastą z fasoli."
+    },
+    {
+      "id": 285,
+      "en": "This is sun-dried top-quality squid.\nThe more you chew it, the more the squid flavor comes out.",
+      "pl": "To suszony na słońcu, wysokiej jakości kalmar.\nIm dłużej go żujesz, tym bardziej wyrazisty staje się jego smak."
+    },
+    {
+      "id": 286,
+      "en": "Enjoy the delicious flavor of freshly harvested vegetables.\nThey taste great with salt or soy sauce.",
+      "pl": "Ciesz się pysznym smakiem świeżo zebranych warzyw.\nŚwietnie smakują z solą lub sosem sojowym."
+    },
+    {
+      "id": 287,
+      "en": "A porridge of hot tea and rice topped with nori seaweed, wasabi,\nand pieces of sea bream.",
+      "pl": "Papka z gorącej herbaty i ryżu, posypana wodorostami nori, wasabi\ni kawałkami dorady."
+    },
+    {
+      "id": 288,
+      "en": "This dish uses plenty of Kyo-area vegetables like shrimp-shaped taro.\nIt has the comforting taste of home cooking.",
+      "pl": "To danie wykorzystuje mnóstwo warzyw z regionu Kyo, takich jak taro w kształcie krewetek.\nMa kojący smak domowego jedzenia."
+    },
+    {
+      "id": 289,
+      "en": "This is a grilled sparrow that was fed rice ears.\nThe meat has a crispy surface with a decadent aroma.",
+      "pl": "To grillowany wróbel, karmiony kłosami ryżu.\nMięso ma chrupiącą skórkę i dekadencki aromat."
+    },
+    {
+      "id": 290,
+      "en": "An arrangement of sweet and delicious fruits.\nIt might be nice to squeeze them and mix their juice with alcohol.",
+      "pl": "Kompozycja słodkich i pysznych owoców.\nWarto je wycisnąć i wymieszać sok z sake."
+    },
+    {
+      "id": 291,
+      "en": "A boat-shaped dish piled high with seafood.\nThis indulgent spread features daggertooth pike conger and pickled mackerel.",
+      "pl": "Danie w kształcie łódki, wypełnione owocami morza.\nTen rozkoszny przysmak zawiera wężowatego suma i marynowanego makrela."
+    },
+    {
+      "id": 292,
+      "en": "A filleted tuna head, cooked whole.\nThe meat around the eyes is delicious.",
+      "pl": "Filetowana głowa tuńczyka, gotowana w całości.\nMięso wokół oczu jest przepyszne."
+    },
+    {
+      "id": 293,
+      "en": "Exchange 1萬0000 points for exactly 1両.",
+      "pl": "Wymień 10 000 punktów na dokładnie 1 ryo."
+    },
+    {
+      "id": 294,
+      "en": "Exchange 10萬0000 points for exactly 10両.",
+      "pl": "Wymień 100 000 punktów na dokładnie 10 ryo."
+    },
+    {
+      "id": 295,
+      "en": "A gemstone with an azure glow.\nOne of the seven treasures of Buddhism.",
+      "pl": "Kamień szlachetny o lazurowym blasku.\nJeden z siedmiu skarbów buddyzmu."
+    },
+    {
+      "id": 296,
+      "en": "Water collected by melting winter icicles from the\nwaterfall of lustful temptations.\nWhat could this be useful for...?",
+      "pl": "Woda zebrana z roztopionych zimowych sopli z wodospadu zmysłowych pokus.\nDo czego to mogłoby się przydać...?"
+    },
+    {
+      "id": 297,
+      "en": "Exchange 1000 points for exactly 100文.",
+      "pl": "Wymień 1000 punktów na dokładnie 100 mon."
+    },
+    {
+      "id": 298,
+      "en": "Exchange 1萬0000 points for exactly 1,000文.",
+      "pl": "Wymień 10 000 punktów na dokładnie 1000 mon."
+    },
+    {
+      "id": 299,
+      "en": "A premium morohaku sake, said to have originated from a\ncertain temple.",
+      "pl": "Wysokiej jakości sake morohaku, które ponoć pochodzi z pewnej świątyni."
+    },
+    {
+      "id": 300,
+      "en": "A lump of scrap iron.\nIt might be useful for something.",
+      "pl": "Kawałek złomu.\nMoże się przydać."
+    },
+    {
+      "id": 301,
+      "en": "Seaweed from Edo.\nA great turtle food that can also be used to add flavor to dishes.",
+      "pl": "Wodorosty z Edo.\nŚwietna karma dla żółwi, a także dodatek do potraw."
+    },
+    {
+      "id": 302,
+      "en": "Dried seaweed that can be boiled to make jelly.\nIt can also be eaten as-is by turtles and humans alike.",
+      "pl": "Suszone wodorosty, z których można ugotować galaretkę.\nMożna je również jeść w surowej postaci, zarówno żółwie, jak i ludzie."
+    },
+    {
+      "id": 303,
+      "en": "A popular staple food for turtles.\nThere aren't many worms, so don't expect much turtle development.",
+      "pl": "Podstawowa karma dla żółwi.\nNie ma w niej zbyt wielu robaków, więc nie oczekuj dużego rozwoju żółwia."
+    },
+    {
+      "id": 304,
+      "en": "A staple food for turtles.\nThere's a good amount of worms, so expect some moderate turtle development.",
+      "pl": "Podstawowa karma dla żółwi.\nZawiera sporo robaków, więc spodziewaj się umiarkowanego rozwoju żółwia."
+    },
+    {
+      "id": 305,
+      "en": "A staple food for turtles.\nThere's a generous amount of worms, so expect some sizeable turtle\ndevelopment.",
+      "pl": "Podstawowa karma dla żółwi.\nZawiera mnóstwo robaków, więc spodziewaj się znacznego rozwoju żółwia."
+    },
+    {
+      "id": 306,
+      "en": "Food for turtles.\nA shellfish found in the sand.\nIt's not a lot of food, so don't expect much turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak znaleziony w piasku.\nNie jest to dużo jedzenia, więc nie oczekuj dużego rozwoju żółwia."
+    },
+    {
+      "id": 307,
+      "en": "Food for turtles.\nA shellfish found in the sand.\nIt's a decent amount of food, so expect some moderate turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak znaleziony w piasku.\nTo przyzwoita ilość jedzenia, więc spodziewaj się umiarkowanego rozwoju żółwia."
+    },
+    {
+      "id": 308,
+      "en": "Food for turtles.\nA shellfish found in the sand.\nIt's a substantial amount of food, so expect some sizeable turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak znaleziony w piasku.\nTo spora ilość jedzenia, więc spodziewaj się znacznego rozwoju żółwia."
+    },
+    {
+      "id": 309,
+      "en": "Food for turtles.\nA crustacean that lives on the muddy ocean floor.\nIt's not a lot of food, so don't expect much turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak żyjący na mulistym dnie oceanu.\nNie jest to dużo jedzenia, więc nie oczekuj dużego rozwoju żółwia."
+    },
+    {
+      "id": 310,
+      "en": "Food for turtles.\nA crustacean that lives on the muddy ocean floor.\nIt's a decent amount of food, so expect some moderate turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak żyjący na mulistym dnie oceanu.\nTo przyzwoita ilość jedzenia, więc spodziewaj się umiarkowanego rozwoju żółwia."
+    },
+    {
+      "id": 311,
+      "en": "Food for turtles.\nA crustacean that lives on the muddy ocean floor.\nIt's a substantial amount of food, so expect some sizeable turtle development.",
+      "pl": "Karma dla żółwi.\nSkorupiak żyjący na mulistym dnie oceanu.\nTo spora ilość jedzenia, więc spodziewaj się znacznego rozwoju żółwia."
+    },
+    {
+      "id": 312,
+      "en": "Food for turtles.\nA fish that only survives in water.\nIt's not a lot of food, so don't expect much turtle development.",
+      "pl": "Karma dla żółwi.\nRyba, która przeżywa tylko w wodzie.\nNie jest to dużo jedzenia, więc nie oczekuj dużego rozwoju żółwia."
+    },
+    {
+      "id": 313,
+      "en": "Food for turtles.\nA fish that only survives in water.\nIt's a decent amount of food, so expect some moderate turtle development.",
+      "pl": "Karma dla żółwi.\nRyba, która przeżywa tylko w wodzie.\nTo przyzwoita ilość jedzenia, więc spodziewaj się umiarkowanego rozwoju żółwia."
+    },
+    {
+      "id": 314,
+      "en": "Food for turtles.\nA fish that only survives in water.\nIt's a substantial amount of food, so expect some sizeable turtle development.",
+      "pl": "Karma dla żółwi.\nRyba, która przeżywa tylko w wodzie.\nTo spora ilość jedzenia, więc spodziewaj się znacznego rozwoju żółwia."
+    },
+    {
+      "id": 315,
+      "en": "Food for turtles.\nIt seems to recover turtles' stamina.\nIt's not a lot of food, so don't expect much recovery.",
+      "pl": "Karma dla żółwi.\nWygląda na to, że przywraca żółwiom wytrzymałość.\nNie jest to dużo jedzenia, więc nie oczekuj dużego przywrócenia."
+    },
+    {
+      "id": 316,
+      "en": "Food for turtles.\nIt seems to recover turtles' stamina.\nIt's a decent amount of food, so expect a moderate recovery.",
+      "pl": "Karma dla żółwi.\nWygląda na to, że przywraca żółwiom wytrzymałość.\nTo przyzwoita ilość jedzenia, więc spodziewaj się umiarkowanego przywrócenia."
+    },
+    {
+      "id": 317,
+      "en": "Food for turtles.\nIt seems to recover turtles' stamina.\nIt's a substantial amount of food, so expect a sizeable recovery.",
+      "pl": "Karma dla żółwi.\nWygląda na to, że przywraca żółwiom wytrzymałość.\nTo spora ilość jedzenia, więc spodziewaj się znacznego przywrócenia."
+    },
+    {
+      "id": 318,
+      "en": "Food for turtles.\nA mollusk known for its ability to firmly stick to walls.\nIt's not a lot of food.\n",
+      "pl": "Karma dla żółwi.\nMięczak znany ze zdolności do mocnego przylegania do ścian.\nNie jest to dużo jedzenia."
+    },
+    {
+      "id": 319,
+      "en": "Food for turtles.\nA fish known for its explosive muscle strength.\nIt's a decent amount of food.",
+      "pl": "Karma dla żółwi.\nRyba znana z wybuchowej siły mięśni.\nTo przyzwoita ilość jedzenia."
+    },
+    {
+      "id": 320,
+      "en": "Food for turtles.\nA crustacean with extreme claw strength on command.\nIt's a substantial amount of food.",
+      "pl": "Pokarm dla żółwi.\nSkorupiak o niezwykłej sile szponów, posłuszny rozkazom.\nTo spora ilość jedzenia."
+    },
+    {
+      "id": 321,
+      "en": "A staple food for turtles.\nWorms with a special formulation from Gyotensai that significantly boosts\nturtle development.",
+      "pl": "Podstawowy pokarm dla żółwi.\nRobaki ze specjalną formułą od Gyotensai, które znacząco\nprzyspieszają rozwój żółwia."
+    },
+    {
+      "id": 322,
+      "en": "This hairpin is decorated with intricate gold detailing.\nIt's a work of art that can be appreciated by men and women alike, and makes for a great gift.",
+      "pl": "Ta spinka do włosów zdobiona jest misternymi złotymi detalami.\nTo prawdziwe dzieło sztuki, które docenią zarówno mężczyźni, jak i kobiety,\nidealnie nadaje się na prezent."
+    },
+    {
+      "id": 323,
+      "en": "An obi featuring a design of shimmering waves on a deep blue ocean.\nIts dignified appearance also evokes beauty, instilling composure in both body and mind.",
+      "pl": "Obi z motywem mieniących się fal na głębokim błękicie oceanu.\nJego dostojny wygląd emanuje pięknem, wprowadzając równowagę ciała i umysłu."
+    },
+    {
+      "id": 324,
+      "en": "A hand mirror imported from Portugal.\nNot only is it said to make people look more beautiful, it's also an essential item for women's makeup.",
+      "pl": "Ręczne zwierciadełko sprowadzone z Portugalii.\nMówi się, że upiększa wygląd, a także jest niezbędne w kobiecej toaletce."
+    },
+    {
+      "id": 325,
+      "en": "Discard",
+      "pl": "Odrzuć"
+    },
+    {
+      "id": 326,
+      "en": "(My inventory is full. I'll have to discard an item.)",
+      "pl": "(Mój ekwipunek jest pełny. Muszę coś odrzucić.)"
+    },
+    {
+      "id": 327,
+      "en": "Are you sure you want to discard this item? ",
+      "pl": "Czy na pewno chcesz odrzucić ten przedmiot?"
+    },
+    {
+      "id": 328,
+      "en": "(I don't have any weapons that can be tempered.)",
+      "pl": "(Nie mam żadnej broni, którą można by poddać hartowaniu.)"
+    },
+    {
+      "id": 329,
+      "en": "That one's too difficult to temper.",
+      "pl": "Ten przedmiot jest zbyt trudny do hartowania."
+    },
+    {
+      "id": 330,
+      "en": "Yes, thank you. That'll be %s.",
+      "pl": "Tak, dziękuję. To będzie %s."
+    }
+  ]
+}

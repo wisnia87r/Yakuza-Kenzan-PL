@@ -1,0 +1,45 @@
+{
+  "file": "uid01fa0695.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I should use the bomb I have now first...)",
+      "pl": "(Może najpierw użyję bomby, którą mam...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "It's full of bombs. Take one?",
+      "pl": "Pełno tu bomb. Weź jedną?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(Now I can destroy those stones.)",
+      "pl": "(Teraz mogę zniszczyć te kamienie.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    }
+  ]
+}

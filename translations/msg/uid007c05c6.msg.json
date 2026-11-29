@@ -1,0 +1,47 @@
+{
+  "file": "uid007c05c6.msg",
+  "speakers_hint": [
+    "Oyo",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 5,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Is there anyone out there who can keep up with me...?",
+      "pl": "Czy jest ktoś, kto potrafi za mną nadążyć...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Found you...",
+      "pl": "Znalazłem cię..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Ah!\nYou're here to drag me back there, aren't you!?",
+      "pl": "Ach!\nPrzyszedłeś, żeby mnie z powrotem tam zaprowadzić, prawda?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Just be a good girl and come back to the shop with me.",
+      "pl": "Bądź grzeczna i wróć ze mną do sklepu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "No way!\nIf you think you can catch Oyo the Skanda, go ahead and try ♪",
+      "pl": "Niemożliwe!\nJeśli myślisz, że złapiesz Oyo Skandę, śmiało, spróbuj ♪"
+    }
+  ]
+}

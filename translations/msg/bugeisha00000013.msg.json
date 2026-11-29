@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000013.msg",
+  "speakers_hint": [
+    "Self-Important Martial Artist"
+  ],
+  "line_count": 6,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, don't you know who I am?\nHuh? You don't!?",
+      "pl": "Ej, nie wiesz, kim jestem?\nCo? Nie wiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You insolent bastard!!\nI'm a master of martial arts who's honed his skills to perfection.\nIt's time you learned of my expertise firsthand!",
+      "pl": "Ty bezczelny łajdaku!! Jestem mistrzem sztuk walki, który\ndoprowadził swoje umiejętności do perfekcji. Czas, żebyś\npoznał moją wprawę osobiście!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Damn it, you're pretty good...\nBut I won't go so easy on you next time!",
+      "pl": "Cholera, całkiem nieźle walczysz...\nAle następnym razem nie będę taki łagodny!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Now, if you'll excuse me!!",
+      "pl": "A teraz, przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I won't go so easy on you next time!",
+      "pl": "Następnym razem nie będę taki łagodny!"
+    }
+  ]
+}

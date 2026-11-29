@@ -1,0 +1,32 @@
+{
+  "file": "uid017c0157.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 3,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's no reason to go this way...)",
+      "pl": "(Nie ma powodu, by iść tą drogą...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I already have the treasure.\n No reason to go back there...)",
+      "pl": "(Już mam skarb.\nNie ma potrzeby tam wracać...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(There's no reason to go this way...\n I should head to the main gate and meet up with that monk.)",
+      "pl": "(Nie ma powodu, by iść tą drogą...\nPowinienem skierować się do głównej bramy i spotkać tego\nmnicha.)"
+    }
+  ]
+}

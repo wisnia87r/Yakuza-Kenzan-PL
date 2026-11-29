@@ -1,0 +1,109 @@
+{
+  "file": "uid00100008.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Shopkeeper"
+  ],
+  "line_count": 14,
+  "word_count": 96,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Do you want to play some shogi, sir?\nWhich type do ya wish to play?\nThe charge for either is 50文.",
+      "pl": "Czy pan sobie zagra w shogi?\nNa jaki rodzaj ma pan ochotę?\nZa każdą partię trzeba zapłacić 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I want to play a ranked match.",
+      "pl": "Chcę rozegrać partię rankingową."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Of course.\nWhich opponent will ya be playin' against?",
+      "pl": "Oczywiście.\nZ kim pan zagra?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Great! Do your best!",
+      "pl": "Świetnie! Daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I want to play a challenge match.",
+      "pl": "Chcę rozegrać partię wyzwanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Of course.\nWhich challenge will ya be attemptin'?",
+      "pl": "Oczywiście.\nJakie wyzwanie pan podejmuje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Great! Do your best!",
+      "pl": "Świetnie! Daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "No money",
+      "pl": "Brak pieniędzy"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, chyba zrezygnuję na razie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "I see.\nFeel free to come back later if you change your mind.",
+      "pl": "Rozumiem.\nZapraszam ponownie, jeśli zmieni pan zdanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "So, did ya have a good match?\nThanks a bunch.",
+      "pl": "No więc, jak panu poszło?\nBardzo dziękuję."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Ranked",
+      "pl": "Rankingowa"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Challenge",
+      "pl": "Wyzwanie"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Później"
+    }
+  ]
+}

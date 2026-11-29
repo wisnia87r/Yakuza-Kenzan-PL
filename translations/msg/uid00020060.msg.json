@@ -1,0 +1,53 @@
+{
+  "file": "uid00020060.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Doctor"
+  ],
+  "line_count": 6,
+  "word_count": 63,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Pardon the interruption but... are you a doctor?",
+      "pl": "Przepraszam za zakłócenie, ale... czy jest pan lekarzem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...W-What's this all of a sudden?\nYes, I am indeed a doctor, but...",
+      "pl": "...C-Co to nagle?\nTak, jestem lekarzem, ale..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I came across someone who suddenly fell ill.\nSorry to ask, but could you please follow me and examine him\nright away?",
+      "pl": "Natknąłem się na kogoś, kto nagle zachorował.\nPrzepraszam, że proszę, ale czy mógłby pan pójść za mną\ni zbadać go natychmiast?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Are you sure you want someone like me?",
+      "pl": "...Czy jest pan pewien, że chce pan pomocy takiego jak\nja?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yes. Please, we have to hurry.",
+      "pl": "Tak. Proszę, musimy się pospieszyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...All right then.\nLead the way.",
+      "pl": "...Dobrze zatem.\nProwadź."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "file": "uid00020218.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Head Clerk",
+    "Wakashu"
+  ],
+  "line_count": 25,
+  "word_count": 243,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "How are you feeling?",
+      "pl": "Jak się pan czuje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ugh...\nIt must have been that mackerel I ate for lunch...",
+      "pl": "Ugh...\nMusiała to być makrela, którą zjadłem na obiad..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...But with the medicine the doctor gave me and a little rest,\nI should be fine.",
+      "pl": "...Ale dzięki lekarstwom od doktora i odrobinie\nodpoczynku,\npowinienem być w porządku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "That's good to hear.",
+      "pl": "Cieszę się to słyszeć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "That being said...\nI'd like to ask a favor of ya, Master Kiryu...",
+      "pl": "Mówiąc o tym...\nChciałbym prosić pana o przysługę, panie Kiryu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Would ya mind filling in as head clerk until I'm back on my feet?",
+      "pl": "Czy nie zgodziłby się pan zastąpić mnie na stanowisku\ngłównego urzędnika,\npóki nie wrócę do zdrowia?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "The head clerk takes care of lots of tasks here, from counting\nthe money to evaluating potential customers. We won't be\nable to open for business without someone to replace me.",
+      "pl": "Główny urzędnik zajmuje się tu wieloma sprawami, od liczenia\npieniędzy po ocenę potencjalnych klientów. Nie będziemy mogli\notworzyć interesu bez kogoś, kto mnie zastąpi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "But I'm a kakemawari. I've never done the work of a\nhead clerk before.",
+      "pl": "Ale jestem kakemawari. Nigdy wcześniej nie zajmowałem\nsię\npracą głównego urzędnika."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You'll be fine! Trust me, it's not that difficult!\nIn fact, it should be easy for someone like yourself!",
+      "pl": "Poradzisz sobie! Zaufaj mi, to nie jest takie trudne!\nWręcz przeciwnie, powinno być łatwo dla kogoś takiego\njak ty!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Especially for someone as strong as the \"Dragon of Gion.\"\nI know I can count on ya.",
+      "pl": "Szczególnie dla kogoś tak silnego jak „Smok z Gion”.\nWiem, że mogę na ciebie liczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "I-I also think you should do it!\nPlease take over as our head clerk!",
+      "pl": "Ja... ja też uważam, że powinieneś to zrobić!\nProszę, zostań naszym głównym urzędnikiem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I'm sorry, but I can't do it.",
+      "pl": "Przykro mi, ale nie mogę tego zrobić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Oh come on! Don't be like that!",
+      "pl": "No proszę! Nie bądź taki!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Please help me out...\nAs one man of Gion to another!\nPlease, I know ya can do this, sir!",
+      "pl": "Proszę, pomóż mi...\nJako jeden z ludzi Gion do drugiego!\nProszę, wiem, że możesz to zrobić, panie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "All right. I'll do it.",
+      "pl": "Dobrze. Zgadzam się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Fantastic!\nI owe ya a debt of gratitude, sir! I'll thank ya properly later...\nBut for now, please ask the wakashu about how to get started!",
+      "pl": "Fantastycznie! Jestem panu ogromnie wdzięczny, panie!\nOdwdzięczę się później... Ale na razie proszę zapytać wakashu,\njak zacząć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Okay. Please follow me, sir.",
+      "pl": "Dobrze. Proszę za mną, panie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Take Over as Head Clerk",
+      "pl": "Zostań Głównym Urzędnikiem"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Take Over as Head Clerk",
+      "pl": "Zostań Głównym Urzędnikiem"
+    }
+  ]
+}

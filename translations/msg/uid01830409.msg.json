@@ -1,0 +1,155 @@
+{
+  "file": "uid01830409.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Shopkeeper",
+    "Sanshiro",
+    "dummy",
+    "01830408",
+    "Thief"
+  ],
+  "line_count": 20,
+  "word_count": 158,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Are you all right?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Y-Yes... I'm fine.\nBut... how did you know I was in trouble?",
+      "pl": "T-Tak... Już dobrze.\nAle... skąd wiedziałeś, że mam kłopoty?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This little guy led me here.",
+      "pl": "To ten mały mnie tu przyprowadził."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Woof! Woof!",
+      "pl": "Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "S-Sanshiro...? You did that...?",
+      "pl": "S-Sanshiro...? To ty to zrobiłeś...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Ohhhh...!\nI... I don't know what to say...",
+      "pl": "Ochhh...!\nJa... nie wiem, co powiedzieć..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Thank you from the bottom of my heart.\nYou saved my life.",
+      "pl": "Dziękuję ci z całego serca.\nUratowałeś mi życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "This is a small token of my appreciation.\nPlease, take it.",
+      "pl": "To mały znak mojej wdzięczności.\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got a <Color:255,255,200,255>Tigerskin Belt<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pas Tygrzej Skóry<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You should really be thanking Sanshiro.\nI was only able to get here thanks to his efforts.",
+      "pl": "Powinieneś podziękować Sanshiro.\nSam bym tu nie dotarł bez jego pomocy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You're right...\nHe protected me, even after all those awful things I said.",
+      "pl": "Masz rację...\nOn mnie chronił, mimo wszystko, co mu powiedziałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Still, you're a little rascal, aren't ya!? You could do all that,\nbut ya couldn't put up a fight when that thief was robbin' the\nshop! Well, let's head home. Wahaha!",
+      "pl": "Niemniej jednak jesteś niezłym urwisem, co!? Mógłbyś to\nwszystko zrobić, a nie umiałeś się bronić, kiedy ten złodziej\nokradał sklep! No, chodźmy do domu. Wahaha!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Uwaaaaaaaaa! Somebody! Help!",
+      "pl": "Uwaaaaaaaaa! Pomocy! Ktoś! Ratunku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That's...!",
+      "pl": "To...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hold it right there!",
+      "pl": "Stój!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Tch, yer gettin' in my way!\nScrew it, we'll just have to take you out too!",
+      "pl": "Tch, stajesz mi na drodze!\nNiech będzie, po prostu cię załatwimy!"
+    }
+  ]
+}

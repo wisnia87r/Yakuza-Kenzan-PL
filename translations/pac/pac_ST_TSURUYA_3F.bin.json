@@ -1,0 +1,70 @@
+{
+  "file": "pac_ST_TSURUYA_3F.bin",
+  "count": 8,
+  "entries": [
+    {
+      "entry_idx": 10,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "How did this happen...",
+      "pl": "Jak do tego doszło...?"
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Someone~!",
+      "pl": "Ktoś!"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I don't want to die...",
+      "pl": "Nie chcę umierać..."
+    },
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "My life...\nIt hasn't been so good...",
+      "pl": "Moje życie...\nNie było zbyt szczęśliwe..."
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Here~!\nI'm here~!",
+      "pl": "Tu jestem~!\nJestem tutaj~!"
+    },
+    {
+      "entry_idx": 52,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I don't want to die...",
+      "pl": "Nie chcę umierać..."
+    },
+    {
+      "entry_idx": 53,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Here~!\nI'm here~!",
+      "pl": "Tu jestem~!\nJestem tutaj~!"
+    },
+    {
+      "entry_idx": 54,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Someone~!",
+      "pl": "Ktoś!"
+    }
+  ]
+}

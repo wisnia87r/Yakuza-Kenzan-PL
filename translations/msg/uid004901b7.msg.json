@@ -1,0 +1,32 @@
+{
+  "file": "uid004901b7.msg",
+  "speakers_hint": [
+    "Suspicious Man",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Though I've heard some government big shots are holdin' a\nlarge banquet at Tsuruya, doesn't this all seem rather excessive?",
+      "pl": "Słyszałem, że niektórzy ważni urzędnicy urządzają rozmachnące\nprzyjęcie w Tsuruya, ale czy to wszystko nie wydaje się nieco\nprzesadne?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Certainly, given the unusual number of officials on patrol.",
+      "pl": "Z pewnością, biorąc pod uwagę nietypową liczbę strażników\npatrolujących ulice."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Do ya think it's 'cause the Shogun himself is comin'?\nNah, there's no way.",
+      "pl": "Myślisz, że to dlatego, że sam Siogun zawita?\nNie, to niemożliwe."
+    }
+  ]
+}

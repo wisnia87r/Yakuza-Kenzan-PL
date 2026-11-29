@@ -1,0 +1,130 @@
+{
+  "file": "uid007c0178.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 17,
+  "word_count": 159,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "So?\nAre you ready?",
+      "pl": "No więc?\nGotowy jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sorry, I'm not ready yet.",
+      "pl": "Przepraszam, jeszcze nie jestem gotów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I see.\nI'll be waiting here, so let me know when you're ready.",
+      "pl": "Rozumiem.\nPoczekam tutaj, więc daj znać, kiedy będziesz gotowy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Yes, I'm ready.",
+      "pl": "Tak, jestem gotów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Listen, Kiryu.\nThe area around Tsuruya will likely be crawling with guards.",
+      "pl": "Słuchaj, Kiryu.\nOkolice Tsuruya będą zapewne pełne strażników."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "And we'll be wearing our swords.\nIf they catch us, our plan will go up in smoke.",
+      "pl": "A my będziemy mieli przy sobie miecze.\nJeśli nas złapią, nasz plan legnie w gruzach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "We'll have to sneak in through the back entrance without being\nspotted by the guards.",
+      "pl": "Będziemy musieli zakraść się przez tylne wejście, nie\ndając się zauważyć strażnikom."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, you're back.\nHow'd it go, Kiryu?",
+      "pl": "O, wróciłeś.\nJak poszło, Kiryu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It took some convincing, but I got us a room.\nIt's right next to the banquet hall.",
+      "pl": "Trochę mnie to kosztowało, ale załatwiłem nam pokój.\nJest tuż obok sali bankietowej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "We should be able to keep an eye on Kojiro and the others\nattending the banquet from there.",
+      "pl": "Stamtąd powinniśmy mieć widok na Kojiro i pozostałych\ngości bankietu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Great! Then we're all set.",
+      "pl": "Świetnie! To wszystko gotowe."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "The sun's about to go down.\nLet's wait for it to get dark before sneaking in.",
+      "pl": "Słońce za chwilę zajdzie.\nPoczekajmy, aż całkiem zmroczy się, zanim się\nzakradniemy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "If you need to make preparations, now's the time, Kiryu.",
+      "pl": "Jeśli musisz coś przygotować, teraz jest czas, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'll be waiting here, so let me know when you're ready.",
+      "pl": "Poczekam tutaj, więc daj znać, kiedy będziesz gotowy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm ready.",
+      "pl": "Jestem gotów."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "file": "uid010200fb.msg",
+  "speakers_hint": [
+    "Man",
+    "Woman",
+    "Kiryu"
+  ],
+  "line_count": 13,
+  "word_count": 128,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "E-Eeeek!",
+      "pl": "E-Eeeek!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "W-Wait up, Yasu-kun!",
+      "pl": "P-Poczekaj, Yasu-kun!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Good grief... Now I can head back to the Waseya...)",
+      "pl": "(No nie, no... Teraz mogę wrócić do Waseya...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Time to head back to the Waseya...)",
+      "pl": "(Czas wracać do Waseya...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hey, hold on a sec, bro.",
+      "pl": "Hej, chwilę, stary."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You just bought the last <Color:255,200,200,255>Red Hairpiece<Color:Default>, right?\nHow about handin' it over to me instead?\nMy girl here's been begging me nonstop sayin' she wants it.",
+      "pl": "Właśnie kupiłeś ostatnią <Color:255,200,200,255>Czerwoną Ozdobę do Włosów<Color:Default>, prawda?\nMoże lepiej mi ją oddasz? Moja dziewczyna nie przestaje\nbłagać, że jej chce."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I want it, I want it! \nHurry up and take it from him already, Yasu-kun!",
+      "pl": "Chcę ją, chcę ją! \nPospiesz się i zabierz mu ją, Yasu-kun!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...All right, all right.\nSo, bro.\nYou see how it is, right? Just hand it over.",
+      "pl": "...No dobrze, no dobrze.\nPosłuchaj, stary.\nWidzisz, jak to jest, nie? Oddaj mi ją."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Sorry, I can't do that.",
+      "pl": "Przykro mi, nie mogę tego zrobić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Huh? You deaf or somethin'?",
+      "pl": "Co? Jesteś głuchy, czy co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Who does this guy think he is!?\nJust beat him up already, Yasu-kun!",
+      "pl": "Kim on w ogóle jest!?\nPobij go już, Yasu-kun!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "...All right, all right.\nSo, bro.\nYou see how it is, right? I'll just have to beat you up!",
+      "pl": "...No dobrze, no dobrze. Posłuchaj, stary. Widzisz, jak to\njest, nie? Chyba będę musiał cię zmusić do oddania!"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid000204fe.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Dine-and-Dasher"
+  ],
+  "line_count": 3,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "We're still not at your house yet?",
+      "pl": "Wciąż nie dojechaliśmy do twojego domu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sorry, it's a bit of a trek to get there, please bear with me just\na little longer.",
+      "pl": "Przepraszam, droga jest trochę długa, proszę o jeszcze\nchwilę cierpliwości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    }
+  ]
+}

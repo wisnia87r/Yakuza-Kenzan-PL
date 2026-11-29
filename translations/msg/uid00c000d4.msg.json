@@ -1,0 +1,53 @@
+{
+  "file": "uid00c000d4.msg",
+  "speakers_hint": [
+    "Foreigner",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 95,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm a troweler from a farawhey countree.\nI've lurned a lot of the land gauge here.\nWhat can I shelf you whiff?",
+      "pl": "Pochodzę z dalekiego kraju, zza morza.\nPoznałem sporo tej ziemi i jej miary.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Do you know of a food called \"kstayer\"? There's someone who\nwants to eat it one last time before they die.",
+      "pl": "Czy słyszeliście o potrawie zwanej „kstayer”? Jest ktoś,\nkto\nchce ją zjeść po raz ostatni przed śmiercią."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A food cauld \"kstayer\"?\nKstayer... Kuh... stay... er...\nKuh...stay...er... Ah!!",
+      "pl": "Jedzenie zwane „kstayer”?\nKstayer… Kuh… stay… er…\nKuh… stay… er… Ach!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Mayo bee that's whatchoo meen.\nIt hounds lyke a dessert frum my countree.\nYes, I nobout this \"kstayer\" you speak off.",
+      "pl": "...Może o to właśnie pytasz.\nWygląda to jak deser z mojego kraju.\nTak, znam to „kstayer”, o którym mówisz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You know about \"kstayer\"!? Then please, come with me!\nThere's someone I want you to meet!",
+      "pl": "Znasz „kstayer”!? W takim razie, proszę, chodź ze mną!\nChcę, żebyś kogoś poznał!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Okay, understooled!\nI'll hollow you!",
+      "pl": "Dobrze, rozumiem!\nPójdę za panem!"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "file": "touzoku00000018.msg",
+  "speakers_hint": [
+    "Underhanded Bandit"
+  ],
+  "line_count": 4,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Agh! I messed up big time!",
+      "pl": "Agh! Potwornie się pomyliłem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Take this and just get lost already!",
+      "pl": "Weź to i znikaj stąd jak najszybciej!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "C'mon, I said get lost!",
+      "pl": "No dalej, powiedziałem, żeby zniknąć!"
+    }
+  ]
+}

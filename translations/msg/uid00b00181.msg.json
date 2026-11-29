@@ -1,0 +1,187 @@
+{
+  "file": "uid00b00181.msg",
+  "speakers_hint": [
+    "Shop",
+    "Tanaka",
+    "Kiryu"
+  ],
+  "line_count": 25,
+  "word_count": 292,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hello, welcome, welcome!\nHere you'll find products sure to be adored by people of all walks\nof life, courtesy of <Color:255,50,50,255>Crazy Tanaka<Color:Default>, your friendly local street vendor!",
+      "pl": "Witaj, witaj, zapraszam! U mnie znajdziesz towary, które\nz pewnością przypadną do gustu ludziom wszelkich stanów, dzięki\nuprzejmości <Color:255,50,50,255>Wari Tanaka<Color:Default>, twojego przyjaznego lokalnego handlarza!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "As always, I'm featuring a spectacular one-of-a-kind item.\nStep right up and take a look!",
+      "pl": "Jak zwykle, prezentuję niezwykły, jedyny w swoim rodzaju\nprzedmiot.\nPopatrz na niego!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Autumn is the season of delicious food, and overeating is\ncausing more and more people to pack on weight!\nSay, aren't you also starting to worry about your waistline?",
+      "pl": "Jesień to czas pysznego jedzenia, a obżarstwo powoduje, że\ncoraz więcej osób przybiera na wadze! Czy ty też zaczynasz się\nmartwić o talię?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "But worry no longer! Behold!\nI present to you the <Color:255,255,200,255>Fullness Gourd<Color:Default>!\nThis isn't just some regular old gourd to drink from.",
+      "pl": "Lecz nie martw się dłużej! Oto i on!\nPrzedstawiam wam <Color:255,255,200,255>Cukinię Sytości<Color:Default>!\nTo nie jest zwykła dynia do picia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Whenever you're feeling hungry, just stare into this gourd,\nand your cravings will vanish in an instant! It's amazing!",
+      "pl": "Kiedy tylko poczujesz głód, po prostu wpatrz się w tę\ndynię,\na twoje pragnienia znikną w mgnieniu oka! To niesamowite!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "And today we're having a special sale on this miraculous gourd!\nIt can be yours for half price, only <Color:255,50,50,255>500文<Color:Default>!!\nYou're not going to find a deal like this anywhere else!",
+      "pl": "A dziś mamy specjalną ofertę na tę cudowną dynię!\nMożesz ją mieć za pół ceny, zaledwie <Color:255,50,50,255>500 mon<Color:Default>!!\nTakiej okazji nie znajdziesz nigdzie indziej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "But wait, there's more!\nI'll also throw in a bonus <Color:255,255,200,255>Trips Yokan<Color:Default> with your purchase!",
+      "pl": "Ale to jeszcze nie wszystko!\nDodatkowo dorzucę w prezencie <Color:255,255,200,255>Yokan Trips<Color:Default> do twojego\nzakupu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Get two <Color:255,50,50,255>limited-time<Color:Default>, <Color:255,50,50,255>high-quality products<Color:Default> for the price of one!\nYou won't want to miss out!",
+      "pl": "Dwa <Color:255,50,50,255>limitowane<Color:Default>, <Color:255,50,50,255>wyjątkowej jakości produkty<Color:Default> w cenie\njednego!\nNie możesz tego przegapić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Thank you very much!\nHere you are.",
+      "pl": "Dziękuję bardzo!\nProszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Fullness Gourd<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Cukinię Sytości<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got a <Color:255,255,200,255>Trips Yokan<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Yokan Trips<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Thanks again.\nPlease look forward to more one-of-a-kind products!\nSee you soon!",
+      "pl": "Jeszcze raz dziękuję.\nZapraszam po więcej unikatowych produktów!\nDo zobaczenia wkrótce!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "It seems you don't have enough money, sir...\nWhat a shame...",
+      "pl": "Wygląda na to, że nie masz wystarczająco pieniędzy,\nsir...\nSzkoda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "No, I'll pass.",
+      "pl": "Nie, zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "I see... How unfortunate!\nI'll be here until we run out of stock, so come back soon if you\nchange your mind!",
+      "pl": "Rozumiem... Jakże smutno! Będę tutaj, dopóki zapasy się nie\nwyczerpią, więc wróć, jeśli zmienisz zdanie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Hello, welcome, welcome!\nAre you interested in purchasing the <Color:255,255,200,255>Fullness Gourd<Color:Default>?\nOr would you like to hear about it again?",
+      "pl": "Witaj, witaj, zapraszam!\nCzy jesteś zainteresowany zakupem <Color:255,255,200,255>Cukinii Sytości<Color:Default>?\nCzy chcesz, żebym opowiedział o niej jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Could you please tell me about it again?",
+      "pl": "Mógłbyś mi o niej jeszcze raz opowiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Of course.\nAllow me to explain!",
+      "pl": "Oczywiście.\nPozwól, że wyjaśnię!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Hear The Pitch",
+      "pl": "Posłuchaj oferty"
+    }
+  ]
+}

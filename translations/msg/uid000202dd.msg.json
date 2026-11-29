@@ -1,0 +1,68 @@
+{
+  "file": "uid000202dd.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Troublemaker",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 48,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "So you're Ukichi?",
+      "pl": "Więc jesteś Ukichi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Huh? The hell you want?",
+      "pl": "Co? Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Are you the bastard spreading those rumors about peeping\nat women through shoji screens?",
+      "pl": "Czy to ty, łajdaku, rozpuszczasz plotki o podglądaniu\nkobiet przez shoji?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Huh! H-How'd you!!?\nShit...!",
+      "pl": "Hę! S-Skąd wiedziałeś?! \nCholera...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'm not letting you get away with this.",
+      "pl": "Nie pozwolę ci się z tym uwinąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Tch! Damn it!",
+      "pl": "Tch! Przeklęty!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(...Ah!)",
+      "pl": "(...A!)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(That guy... Is that Ukichi? The one spreading those rumors?)",
+      "pl": "(Ten facet... Czy to Ukichi? Ten, co rozpuszcza plotki?)"
+    }
+  ]
+}

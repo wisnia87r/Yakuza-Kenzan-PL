@@ -1,0 +1,89 @@
+{
+  "file": "uid004900c4.msg",
+  "speakers_hint": [
+    "Man Who Said He Was Kiryu",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 11,
+  "word_count": 109,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I-I'm sorryyyyy!!!\nI promise I'll never impersonate anyone again!",
+      "pl": "P-Przepraszam, przepraszam!!!\nObiecuję, że nigdy więcej nikogo nie podszyję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You're going to pay off all the debts you ran up in my name.",
+      "pl": "Spłacisz wszystkie długi, które narobiłeś na moje\nnazwisko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Umm......\nWhat's the total?",
+      "pl": "Eee......\nIle to wszystko wynosi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "2両.",
+      "pl": "2 ryo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Guh!\nT-That much!?",
+      "pl": "Guh!\nT-Tyle!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Don't even think about saying you can't pay up.\nOr did you forget you're dealing with the Dragon of Gion?",
+      "pl": "Nie waż się nawet mówić, że nie masz jak zapłacić.\nCzy zapomniałeś, z kim masz do czynienia – ze Smokiem\nz Gion?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I-I'm aware.\nI'll pay! I'll pay! Please forgive meeeee!!!",
+      "pl": "P-Pamiętam.\nSpłacę! Spłacę! Proszę, daruj mi!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got the <Color:255,255,200,255>Impostor's Payment<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zapłatę za Podszycie<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "W-Wow, now I see why the real deal's so famous...\nAll right then, I'll be on my way!",
+      "pl": "W-Wow, teraz rozumiem, dlaczego ten prawdziwy jest tak\nsławny...\nNo dobrze, ruszam w swoją stronę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You're not getting away with this any longer......\nCome on, it's time to pay up.",
+      "pl": "Nie uciekniesz od tego już dłużej......\nChodź, czas zapłacić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "We'll see who's gonna be paying!\nI'll knock your lights out!",
+      "pl": "Zobaczymy, kto komu zapłaci!\nZetrę cię na deski!"
+    }
+  ]
+}

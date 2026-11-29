@@ -1,0 +1,39 @@
+{
+  "file": "uid00020059.msg",
+  "speakers_hint": [
+    "Shopkeeper",
+    "Shopkeeper"
+  ],
+  "line_count": 4,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Excuse me.",
+      "pl": "Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The guy who just left asked me to give ya this.",
+      "pl": "Ten, co przed chwilą wyszedł, poprosił, żebym ci to dał."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>letter<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>list<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "\"I'm waiting at the Rakugai Shrine.\"",
+      "pl": "\"Czekam przy Rakugai Shrine.\""
+    }
+  ]
+}

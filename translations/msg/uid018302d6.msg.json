@@ -1,0 +1,24 @@
+{
+  "file": "uid018302d6.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(It seems the scent of the \"Strong Catnip\" has worn off.\n I should return to the man who hired me...)",
+      "pl": "(Wygląda na to, że zapach \"Silnej Kocimiętki\" już\nwywietrzał. Powinienem wrócić do tego, kto mnie\nzatrudnił...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(The scent of the \"Strong Catnip\" has worn off, and the cats\n have run away. I should return to the man who hired me...)",
+      "pl": "(Zapach \"Silnej Kocimiętki\" zniknął i koty uciekły.\nPowinienem wrócić do tego, kto mnie zatrudnił...)"
+    }
+  ]
+}

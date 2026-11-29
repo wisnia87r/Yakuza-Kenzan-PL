@@ -1,0 +1,68 @@
+{
+  "file": "uid008301c2.msg",
+  "speakers_hint": [
+    "Momochika",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Whew...\nThat was great, wasn't it? ⑮",
+      "pl": "Uff...\nTo było wspaniałe, prawda? ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You're bolder than I thought, Kiryu-han...\nI was surprised ⑮",
+      "pl": "Jesteś odważniejszy, niż się spodziewałam, Kiryu-han...\nByłam zaskoczona ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Please come visit me again ⑮",
+      "pl": "Proszę, odwiedź mnie ponownie ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Thanks for everything, Kiryu-han.",
+      "pl": "Dziękuję za wszystko, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I love you ⑮",
+      "pl": "Kocham cię ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You got 2,000 EXP.",
+      "pl": "Otrzymałeś 2000 punktów doświadczenia."
+    }
+  ]
+}

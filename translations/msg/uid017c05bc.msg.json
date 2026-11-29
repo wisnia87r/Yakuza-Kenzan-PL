@@ -1,0 +1,24 @@
+{
+  "file": "uid017c05bc.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Yoshino said she's coming over tonight, but tomorrow I have\n to leave for Yagyu village...)",
+      "pl": "(Yoshino powiedziała, że dziś wieczorem ją odwiedzi, ale\njutro muszę wyruszyć do wioski Yagyu...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(I think I should turn in early for the evening.)",
+      "pl": "(Myślę, że powinienem wcześnie się położyć.)"
+    }
+  ]
+}

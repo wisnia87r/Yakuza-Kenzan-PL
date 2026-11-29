@@ -1,0 +1,39 @@
+{
+  "file": "uid007c0192.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Food to build up a dog?\nWell, they're carnivores, so you should give 'em meat!",
+      "pl": "Jedzenie, żeby nakarmić psa?\nNo cóż, są mięsożercami, więc daj im mięso!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Meat, huh...",
+      "pl": "...Mięso, hmm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yeah. It's hard to come by, but every now and then peddlers\ncome around here selling it.",
+      "pl": "Tak. Trudno je zdobyć, ale od czasu do czasu pojawiają się\ntutaj\nprzedawcy, którzy je sprzedają."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Got it, thanks.",
+      "pl": "Rozumiem, dziękuję."
+    }
+  ]
+}

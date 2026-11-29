@@ -1,0 +1,137 @@
+{
+  "cutscene": "c02_0010",
+  "par_file": "USRDIR/bin/auth/c02_0010/c02_0010.par",
+  "cmn_par": "C02_0010_cmn.par",
+  "line_count": 16,
+  "word_count": 94,
+  "entries": [
+    {
+      "track_offset": 77980,
+      "index": 0,
+      "start_frame": 568,
+      "end_frame": 636,
+      "en": "Hey, take a look!",
+      "pl": "Hej, popatrz na to!"
+    },
+    {
+      "track_offset": 77980,
+      "index": 1,
+      "start_frame": 704,
+      "end_frame": 815,
+      "en": "That's the place Commander Marume was talking about.",
+      "pl": "To miejsce, o którym mówił komandor Marume."
+    },
+    {
+      "track_offset": 77980,
+      "index": 2,
+      "start_frame": 828,
+      "end_frame": 905,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 77980,
+      "index": 3,
+      "start_frame": 925,
+      "end_frame": 984,
+      "en": "Let's go inside and rest.",
+      "pl": "Chodźmy do środka i odpocznijmy."
+    },
+    {
+      "track_offset": 77980,
+      "index": 4,
+      "start_frame": 1239,
+      "end_frame": 1344,
+      "en": "Huh? Nobody's here yet.",
+      "pl": "Hę? Jeszcze nikogo tu nie ma."
+    },
+    {
+      "track_offset": 77980,
+      "index": 5,
+      "start_frame": 1578,
+      "end_frame": 1720,
+      "en": "Maybe we're the only ones who survived...",
+      "pl": "Może jesteśmy jedynymi, którzy przeżyli..."
+    },
+    {
+      "track_offset": 77980,
+      "index": 6,
+      "start_frame": 1739,
+      "end_frame": 1778,
+      "en": "Maybe...",
+      "pl": "Może..."
+    },
+    {
+      "track_offset": 77980,
+      "index": 7,
+      "start_frame": 1788,
+      "end_frame": 1964,
+      "en": "Damn ^ I can't believe it was\nYuki Hideyasu we were after!",
+      "pl": "Cholera ^ Nie mogę uwierzyć, że ścigaliśmy\nToyotomi Hideyashiego!"
+    },
+    {
+      "track_offset": 77980,
+      "index": 8,
+      "start_frame": 2015,
+      "end_frame": 2087,
+      "en": "Ya killed a real important guy back there.",
+      "pl": "Zabiłeś ważną osobę."
+    },
+    {
+      "track_offset": 77980,
+      "index": 9,
+      "start_frame": 2109,
+      "end_frame": 2169,
+      "en": "Yuki...?",
+      "pl": "Hideyashi...?"
+    },
+    {
+      "track_offset": 77980,
+      "index": 10,
+      "start_frame": 2195,
+      "end_frame": 2291,
+      "en": "W-What? Ya don't know who Yuki Hideyasu is!?",
+      "pl": "C-Co? Nie wiesz, kim jest Toyotomi Hideyashi?!"
+    },
+    {
+      "track_offset": 77980,
+      "index": 11,
+      "start_frame": 2306,
+      "end_frame": 2348,
+      "en": "I don't.",
+      "pl": "Nie wiem."
+    },
+    {
+      "track_offset": 77980,
+      "index": 12,
+      "start_frame": 2445,
+      "end_frame": 2626,
+      "en": "Man ^ ya just don't know what to fear, do ya?\nIn a way I've gotta respect it.",
+      "pl": "Człowieku ^ Po prostu nie wiesz, czego się bać, co?\nW pewnym sensie to budzi mój szacunek."
+    },
+    {
+      "track_offset": 77980,
+      "index": 13,
+      "start_frame": 2623,
+      "end_frame": 2667,
+      "en": "What are you talking about?",
+      "pl": "O czym ty mówisz?"
+    },
+    {
+      "track_offset": 77980,
+      "index": 14,
+      "start_frame": 2671,
+      "end_frame": 2748,
+      "en": "All right, I'll explain.",
+      "pl": "Dobrze, wytłumaczę ci."
+    },
+    {
+      "track_offset": 77980,
+      "index": 15,
+      "start_frame": 2770,
+      "end_frame": 2832,
+      "en": "Have a seat and we'll talk...",
+      "pl": "Usiądź, a porozmawiamy..."
+    }
+  ]
+}

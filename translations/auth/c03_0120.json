@@ -1,0 +1,313 @@
+{
+  "cutscene": "c03_0120",
+  "par_file": "USRDIR/bin/auth/c03_0120/c03_0120.par",
+  "cmn_par": "C03_0120_cmn.par",
+  "line_count": 38,
+  "word_count": 123,
+  "entries": [
+    {
+      "track_offset": 86164,
+      "index": 0,
+      "start_frame": 447,
+      "end_frame": 492,
+      "en": "Darling!",
+      "pl": "Kochanie!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 1,
+      "start_frame": 599,
+      "end_frame": 706,
+      "en": "...We're not done yet!",
+      "pl": "...To jeszcze nie koniec!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 2,
+      "start_frame": 707,
+      "end_frame": 796,
+      "en": "Die!",
+      "pl": "Umrzyj!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 3,
+      "start_frame": 903,
+      "end_frame": 945,
+      "en": "Ukiyo!",
+      "pl": "Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 4,
+      "start_frame": 948,
+      "end_frame": 992,
+      "en": "You...!",
+      "pl": "Ty...!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 5,
+      "start_frame": 993,
+      "end_frame": 1089,
+      "en": "Run, Ukiyo! Run away!",
+      "pl": "Uciekaj, Ukiyo! Spadaj!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 6,
+      "start_frame": 1316,
+      "end_frame": 1371,
+      "en": "Ukiyo!",
+      "pl": "Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 7,
+      "start_frame": 1483,
+      "end_frame": 1526,
+      "en": "Ukiyo!",
+      "pl": "Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 8,
+      "start_frame": 1585,
+      "end_frame": 1653,
+      "en": "Are you all right, Ukiyo!?\nUkiyo!",
+      "pl": "Czy wszystko w porządku, Ukiyo!?\nUkiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 9,
+      "start_frame": 1654,
+      "end_frame": 1744,
+      "en": "D-Darling...",
+      "pl": "P-Panie..."
+    },
+    {
+      "track_offset": 86164,
+      "index": 10,
+      "start_frame": 1763,
+      "end_frame": 1944,
+      "en": "T-This sword... belongs to you.",
+      "pl": "T-Ten miecz... jest pana."
+    },
+    {
+      "track_offset": 86164,
+      "index": 11,
+      "start_frame": 1971,
+      "end_frame": 2021,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 86164,
+      "index": 12,
+      "start_frame": 2073,
+      "end_frame": 2134,
+      "en": "P-Please...",
+      "pl": "P-Proszę..."
+    },
+    {
+      "track_offset": 86164,
+      "index": 13,
+      "start_frame": 2135,
+      "end_frame": 2171,
+      "en": "What...?",
+      "pl": "Co...?"
+    },
+    {
+      "track_offset": 86164,
+      "index": 14,
+      "start_frame": 2172,
+      "end_frame": 2243,
+      "en": "Don't...",
+      "pl": "Nie..."
+    },
+    {
+      "track_offset": 86164,
+      "index": 15,
+      "start_frame": 2275,
+      "end_frame": 2358,
+      "en": "Don't give up the sword...",
+      "pl": "Nie rezygnuj z miecza..."
+    },
+    {
+      "track_offset": 86164,
+      "index": 16,
+      "start_frame": 2359,
+      "end_frame": 2385,
+      "en": "Eh?",
+      "pl": "E?"
+    },
+    {
+      "track_offset": 86164,
+      "index": 17,
+      "start_frame": 2386,
+      "end_frame": 2552,
+      "en": "I'm sure... you can do it...",
+      "pl": "Jestem pewien… dasz radę…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 18,
+      "start_frame": 2553,
+      "end_frame": 2597,
+      "en": "Do what?",
+      "pl": "Co mam zrobić?"
+    },
+    {
+      "track_offset": 86164,
+      "index": 19,
+      "start_frame": 2598,
+      "end_frame": 2648,
+      "en": "You can...",
+      "pl": "Potrafisz…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 20,
+      "start_frame": 2684,
+      "end_frame": 2781,
+      "en": "You can use your sword to save people.",
+      "pl": "Możesz użyć katany, by ratować ludzi."
+    },
+    {
+      "track_offset": 86164,
+      "index": 21,
+      "start_frame": 2814,
+      "end_frame": 2896,
+      "en": "Save people?",
+      "pl": "Ratować ludzi?"
+    },
+    {
+      "track_offset": 86164,
+      "index": 22,
+      "start_frame": 2898,
+      "end_frame": 2945,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 86164,
+      "index": 23,
+      "start_frame": 2988,
+      "end_frame": 3086,
+      "en": "My father always said...",
+      "pl": "Mój ojciec zawsze mówił…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 24,
+      "start_frame": 3100,
+      "end_frame": 3208,
+      "en": "\"A truly great swordsman...\"",
+      "pl": "\"Prawdziwy mistrz miecza…\""
+    },
+    {
+      "track_offset": 86164,
+      "index": 25,
+      "start_frame": 3248,
+      "end_frame": 3371,
+      "en": "\"...Uses his sword to save others.\"",
+      "pl": "\"...używa swej broni, by chronić innych.\""
+    },
+    {
+      "track_offset": 86164,
+      "index": 26,
+      "start_frame": 3402,
+      "end_frame": 3565,
+      "en": "That's why you... must become strong again...",
+      "pl": "Dlatego ty… musisz znów się wzmocnić…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 27,
+      "start_frame": 3677,
+      "end_frame": 3770,
+      "en": "I understand... I will!",
+      "pl": "Rozumiem… Tak, zrobię to!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 28,
+      "start_frame": 3785,
+      "end_frame": 3873,
+      "en": "But don't die on me, Ukiyo!",
+      "pl": "Tylko nie gin', Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 29,
+      "start_frame": 3877,
+      "end_frame": 4078,
+      "en": "I'm so happy... that I could be with you...",
+      "pl": "Jestem taka szczęśliwa… że mogę być z tobą…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 30,
+      "start_frame": 4115,
+      "end_frame": 4167,
+      "en": "Ukiyo?",
+      "pl": "Ukiyo?"
+    },
+    {
+      "track_offset": 86164,
+      "index": 31,
+      "start_frame": 4240,
+      "end_frame": 4293,
+      "en": "Ukiyo!",
+      "pl": "Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 32,
+      "start_frame": 4722,
+      "end_frame": 4792,
+      "en": "N-No, it can't be!",
+      "pl": "N-Nie, to niemożliwe!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 33,
+      "start_frame": 4821,
+      "end_frame": 4898,
+      "en": "You! Ukiyo!",
+      "pl": "Ty! To ty zabiłeś Ukiyo!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 34,
+      "start_frame": 5106,
+      "end_frame": 5179,
+      "en": "You murdered her...",
+      "pl": "Zabiłeś ją…"
+    },
+    {
+      "track_offset": 86164,
+      "index": 35,
+      "start_frame": 5186,
+      "end_frame": 5268,
+      "en": "Murderer!",
+      "pl": "Morderco!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 36,
+      "start_frame": 5325,
+      "end_frame": 5425,
+      "en": "Ukiyo's been killed by a wanted man!",
+      "pl": "Ukiyo padła ofiarą poszukiwanego przestępcy!"
+    },
+    {
+      "track_offset": 86164,
+      "index": 37,
+      "start_frame": 5431,
+      "end_frame": 5597,
+      "en": "Ah! There's a murderer on the loose!",
+      "pl": "Och! Na wolności grasuje morderca!"
+    }
+  ]
+}

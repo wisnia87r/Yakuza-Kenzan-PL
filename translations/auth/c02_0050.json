@@ -1,0 +1,177 @@
+{
+  "cutscene": "c02_0050",
+  "par_file": "USRDIR/bin/auth/c02_0050/c02_0050.par",
+  "cmn_par": "C02_0050_cmn.par",
+  "line_count": 21,
+  "word_count": 86,
+  "entries": [
+    {
+      "track_offset": 118960,
+      "index": 0,
+      "start_frame": 289,
+      "end_frame": 462,
+      "en": "Oh... I've never seen a style like that before.",
+      "pl": "Och... Nigdy wcześniej nie widziałem takiego stylu."
+    },
+    {
+      "track_offset": 118960,
+      "index": 1,
+      "start_frame": 1141,
+      "end_frame": 1279,
+      "en": "Is it the real deal, I wonder?",
+      "pl": "Czy to na pewno autentyczne, zastanawiam się?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 2,
+      "start_frame": 1279,
+      "end_frame": 1339,
+      "en": "Let's find out!",
+      "pl": "Sprawdźmy to!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 3,
+      "start_frame": 1617,
+      "end_frame": 1704,
+      "en": "Two swords, huh?",
+      "pl": "Dwa miecze, co?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 4,
+      "start_frame": 1713,
+      "end_frame": 1876,
+      "en": "Do you really think cheap tricks\nlike that will work against me?",
+      "pl": "Naprawdę myślisz, że takie tanie sztuczki zadziałają na mnie?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 5,
+      "start_frame": 2479,
+      "end_frame": 2539,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 6,
+      "start_frame": 2549,
+      "end_frame": 2638,
+      "en": "You're mine!",
+      "pl": "Jesteś mój!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 7,
+      "start_frame": 2644,
+      "end_frame": 2741,
+      "en": "Stay out of this, fool!",
+      "pl": "Zostaw to, głupcze!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 8,
+      "start_frame": 2756,
+      "end_frame": 2816,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 9,
+      "start_frame": 2888,
+      "end_frame": 2953,
+      "en": "Just die, damn you!",
+      "pl": "Zgiń, przeklęty!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 10,
+      "start_frame": 3381,
+      "end_frame": 3463,
+      "en": "Tell me... your name.",
+      "pl": "Powiedz mi... jak się nazywasz."
+    },
+    {
+      "track_offset": 118960,
+      "index": 11,
+      "start_frame": 3486,
+      "end_frame": 3554,
+      "en": "Miyamoto Musashi.",
+      "pl": "Miyamoto Musashi."
+    },
+    {
+      "track_offset": 118960,
+      "index": 12,
+      "start_frame": 3563,
+      "end_frame": 3623,
+      "en": "And yours?",
+      "pl": "A ty?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 13,
+      "start_frame": 3669,
+      "end_frame": 3790,
+      "en": "Sasaki... Kojiro.",
+      "pl": "Sasaki... Kojiro."
+    },
+    {
+      "track_offset": 118960,
+      "index": 14,
+      "start_frame": 4002,
+      "end_frame": 4071,
+      "en": "What are you doing?",
+      "pl": "Co robisz?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 15,
+      "start_frame": 4071,
+      "end_frame": 4135,
+      "en": "Giving up already?",
+      "pl": "Już się poddajesz?"
+    },
+    {
+      "track_offset": 118960,
+      "index": 16,
+      "start_frame": 4201,
+      "end_frame": 4261,
+      "en": "Marume-san!",
+      "pl": "Marume-san!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 17,
+      "start_frame": 4293,
+      "end_frame": 4416,
+      "en": "I'm going to take your advice and run away!",
+      "pl": "Posłucham twojej rady i znikam!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 18,
+      "start_frame": 4419,
+      "end_frame": 4546,
+      "en": "I'll live on to fight this man another day!",
+      "pl": "Przeżyję, by jeszcze raz z nim się zmierzyć!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 19,
+      "start_frame": 4576,
+      "end_frame": 4636,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 118960,
+      "index": 20,
+      "start_frame": 5472,
+      "end_frame": 5593,
+      "en": "Miyamoto Musashi...",
+      "pl": "Miyamoto Musashi..."
+    }
+  ]
+}

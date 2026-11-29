@@ -1,0 +1,439 @@
+{
+  "file": "uid00c0008b.msg",
+  "speakers_hint": [
+    "Kintaro",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 61,
+  "word_count": 623,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... So hungry...",
+      "pl": "Ugh... Tak głodny..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, ya got somethin' to eat?",
+      "pl": "Hej, masz coś do jedzenia?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Here, you can have this.",
+      "pl": "Proszę, możesz to wziąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...!!\nWait, really? Fer me?\nYa really mean it!?",
+      "pl": "...!!\nCzekaj, naprawdę? Dla mnie?\nNaprawdę to mówisz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You're very hungry, aren't you?",
+      "pl": "Bardzo jesteś głodny, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "O-Ohhh......\nWhoaaaaaa!",
+      "pl": "O-Ochhh......\nOoooo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I-I'm so happy... This is the first time a fella's been nice to me\nsince my ma passed...",
+      "pl": "Jestem taki szczęśliwy... To pierwszy raz, kiedy ktoś jest\ndla mnie miły, odkąd odeszła moja matka..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "I-I really want to get along with folks. All I ever wanted was to\nbe able to play with the other kids...",
+      "pl": "Chciałbym się zaprzyjaźnić z ludźmi. Zawsze marzyłem\no tym, aby móc bawić się z innymi dziećmi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "B-But the grown-ups in town...\nThey made fun of me and called me a big dumb glutton...",
+      "pl": "L-Ale dorośli w mieście...\nWyśmiewali mnie i nazywali wielkim, głupim żarłokiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "N-No matter who took me in, I'd just eat too much and get\nkicked out straight away. That's why I ended up doin' this\nout here...",
+      "pl": "N-Niezależnie od tego, kto mnie przygarnął, jadłem za dużo\ni od razu mnie wyrzucali. Dlatego skończyłem tak tutaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "I see...\nBut you can't do this anymore. I'm sure there's something \nin this world you're good at. Something only you can do.",
+      "pl": "Rozumiem... Ale nie możesz tego robić dalej. Jestem pewien, że\nna tym świecie jest coś, w czym jesteś dobry. Coś, co\npotrafisz tylko ty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "R-Really?\nEven if I'm clumsy and not that smart?\nY-Ya think somebody like me could really help folks?",
+      "pl": "R-Naprawdę?\nNawet jeśli jestem niezdarny i niezbyt rozgarnięty?\nCzy ktoś taki jak ja naprawdę może komuś pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Yes, I'm sure of it.\nYou're incredibly strong.\nYou just need to put that strength to good use.",
+      "pl": "Tak, jestem tego pewien.\nJesteś niesamowicie silny.\nMusisz tylko wykorzystać tę siłę w dobrym celu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Y-Yeah...\nYer right, Samurai-san.\nI'll try my hardest from now on!",
+      "pl": "Y-Tak...\nMasz rację, Samurai-san.\nPostaram się jak najwięcej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Here, this is to thank ya. Some fella passin' through here earlier\ntossed this aside and ran off in a hurry.",
+      "pl": "Proszę, to na podziękowanie. Jakiś czas temu ktoś tutaj\nrzucił to i uciekł w pośpiechu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got a <Color:255,255,200,255>Red Lacquer Hairpin<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Czerwoną Szpilkę do Włosów z Laką<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Be seein' ya, Samurai-san.\nTime to show folks what I can do!",
+      "pl": "Do zobaczenia, Samurai-san.\nCzas pokazać, na co mnie stać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 EXP."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "(I think I'll pass on feeding him...)",
+      "pl": "(Wydaje mi się, że nie będę go karmił...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Ugh... So hungry...",
+      "pl": "Ugh... Jestem tak głodny..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "D-Drat...",
+      "pl": "D-Cholera..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "A promise is a promise.\nLet me pass.",
+      "pl": "Obietnica to obietnica.\nPozwól mi przejść."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I-I only lost 'cause I'm so hungry!\nAin't no way I'd lose a real contest of strength!",
+      "pl": "P-Przegrałem tylko dlatego, że jestem głodny!\nNie ma mowy, żeby przegrać prawdziwe starcie sił!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hey, ya got somethin' to eat?",
+      "pl": "Hej, masz coś do jedzenia?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Here, you can have this.",
+      "pl": "Proszę, możesz to wziąć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...!!\nWait, really? Fer me?\nYa really mean it!?",
+      "pl": "...!!\nCzekaj, naprawdę? Dla mnie?\nNaprawdę to mówisz?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You're very hungry, aren't you?",
+      "pl": "Jesteś bardzo głodny, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "O-Ohhh......\nWhoaaaaaa!",
+      "pl": "O-Ochhh......\nWhoaaaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I-I'm so happy... This is the first time a fella's been nice to me\nsince my ma passed...",
+      "pl": "Jestem tak szczęśliwy... To pierwszy raz, kiedy ktoś jest\ndla mnie miły, odkąd odeszła moja matka..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I-I really want to get along with folks. All I ever wanted was to\nbe able to play with the other kids...",
+      "pl": "Naprawdę chcę się zaprzyjaźnić z ludźmi. Zawsze marzyłem\ntylko o tym, żeby móc bawić się z innymi dziećmi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "B-But the grown-ups in town...\nThey made fun of me and called me a big dumb glutton...",
+      "pl": "L-Ale dorośli w mieście...\nWyśmiewali mnie i nazywali wielkim, żarłocznym\ngłupkiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "N-No matter who took me in, I'd just eat too much and get\nkicked out straight away. That's why I ended up doin' this\nout here...",
+      "pl": "N-Niezależnie od tego, kto mnie przygarnął, jadłem za dużo\ni od razu mnie wyrzucali. Dlatego skończyłem z tym\ntutaj..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "I see...\nBut you can't do this anymore. I'm sure there's something \nin this world you're good at. Something only you can do.",
+      "pl": "Rozumiem... Ale nie możesz tego robić dalej. Jestem pewien, że\nna tym świecie jest coś, w czym jesteś dobry. Coś, co tylko ty\npotrafisz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "R-Really?\nEven if I'm clumsy and not that smart?\nY-Ya think somebody like me could really help folks?",
+      "pl": "R-Naprawdę?\nNawet jeśli jestem niezdarny i niezbyt rozgarnięty?\nCzy ktoś taki jak ja naprawdę może komuś pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Yes, I'm sure of it.\nYou're incredibly strong.\nYou just need to put that strength to good use.",
+      "pl": "Tak, jestem tego pewien.\nJesteś niesamowicie silny.\nPo prostu musisz wykorzystać tę siłę w dobrym celu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Y-Yeah...\nYer right, Samurai-san.\nI'll try my hardest from now on!",
+      "pl": "T-Tak...\nMasz rację, Samurai-san.\nPostaram się jak najwięcej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Here, this is to thank ya. Some fella passin' through here earlier\ntossed this aside and ran off in a hurry.",
+      "pl": "Proszę, to na podziękowanie. Jakiś czas temu przechodził\ntędy pewien człowiek i rzucił to, uciekając w pośpiechu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "You got a <Color:255,255,200,255>Red Lacquer Hairpin<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Czerwoną Szpilkę do Włosów z Lakierem<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Be seein' ya, Samurai-san.\nTime to show folks what I can do!",
+      "pl": "Do zobaczenia, Samurai-san.\nCzas pokazać tym ludziom, na co mnie stać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "(I think I'll pass on feeding him...)",
+      "pl": "(Wątpię, żeby warto go karmić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Ugh... So hungry...",
+      "pl": "Ugh... Jestem taki głodny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hey, bub. Have I seen ya before...?\nAnyway, ya tryin' to cross my bridge?",
+      "pl": "Hej, chłopcze. Czy cię już kiedyś widziałem...? \nSłuchaj, próbujesz przejść przez mój most?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Hold it right there... This here bridge is closed!\nI, the great Kintaro-sama, ain't lettin' no one through.",
+      "pl": "Stój! Ten most jest zamknięty!\nJa, wielki Kintaro-sama, nikogo nie przepuszczę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hey, bub.\nYa tryin' to cross?",
+      "pl": "Hej, chłopcze.\nPróbujesz przejść?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "No, I'm just looking.",
+      "pl": "Nie, tylko się rozglądam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "What's wrong, ya ain't gonna cross...?\nYer not chickenin' out, are ya...?",
+      "pl": "Co się stało, nie przejdziesz...? \nNie boisz się, co...?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "You're in the way. Let me through.",
+      "pl": "Stajesz mi na drodze. Zejdź."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "H-Hey, hold it!\nDidn't ya hear me say nobody's allowed to cross?",
+      "pl": "Hej, stój!\nNie słyszałeś, że nikt nie może przechodzić?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "If ya wanna cross, ya gotta beat me first...\nBut it's bare hands only, ya hear!?\nDon't go pullin' out no swords!",
+      "pl": "Jeśli chcesz przejść, najpierw mnie pokonaj...\nAle walczymy bez broni, jasne!?\nNie wyciągaj miecza!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "...Hmph, fine by me.\nI'll fight you unarmed if that's what you want.",
+      "pl": "...Hmph, niech będzie.\nPobiję się z tobą gołymi rękami, jeśli chcesz."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Give Him Something",
+      "pl": "Daj Mu Coś"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Feed Him",
+      "pl": "Nie Karm Go"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Give Him Something",
+      "pl": "Daj Mu Coś"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Feed Him",
+      "pl": "Nie Karm Go"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Proceed",
+      "pl": "Idź Dalej"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Back",
+      "pl": "Wróć"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Proceed",
+      "pl": "Idź Dalej"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Back",
+      "pl": "Powrót"
+    }
+  ]
+}

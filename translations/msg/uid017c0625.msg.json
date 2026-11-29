@@ -1,0 +1,24 @@
+{
+  "file": "uid017c0625.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 19,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I have to lower this bridge!)",
+      "pl": "(Muszę opuścić tę kładkę!)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Maybe the bridge will fall if I cut the chain holding it up.)",
+      "pl": "(Może kładka runie, jeśli przetnę łańcuchy, które ją\npodtrzymują.)"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "cutscene": "c03_0090",
+  "par_file": "USRDIR/bin/auth/c03_0090/c03_0090.par",
+  "cmn_par": "C03_0090_cmn.par",
+  "line_count": 18,
+  "word_count": 115,
+  "entries": [
+    {
+      "track_offset": 30264,
+      "index": 0,
+      "start_frame": 360,
+      "end_frame": 454,
+      "en": "What are you doing with those?",
+      "pl": "Co robisz z tymi rzeczami?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 1,
+      "start_frame": 458,
+      "end_frame": 543,
+      "en": "Hm? Oh, these?",
+      "pl": "Hm? Ach, te?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 2,
+      "start_frame": 544,
+      "end_frame": 710,
+      "en": "They're a keepsake from your mother, right?",
+      "pl": "To pamiątki po twojej matce, prawda?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 3,
+      "start_frame": 711,
+      "end_frame": 792,
+      "en": "Yeah, that's right.",
+      "pl": "Tak, masz rację."
+    },
+    {
+      "track_offset": 30264,
+      "index": 4,
+      "start_frame": 793,
+      "end_frame": 888,
+      "en": "Why are you attaching them to my swords all of a sudden?",
+      "pl": "Dlaczego nagle przypinasz je do moich mieczy?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 5,
+      "start_frame": 905,
+      "end_frame": 993,
+      "en": "Well, I just thought it was about time.",
+      "pl": "Pomyślałem, że już najwyższy czas."
+    },
+    {
+      "track_offset": 30264,
+      "index": 6,
+      "start_frame": 994,
+      "end_frame": 1070,
+      "en": "Huh? What do you mean?",
+      "pl": "Huh? Co masz na myśli?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 7,
+      "start_frame": 1077,
+      "end_frame": 1205,
+      "en": "...I was just thinking about\nyou becoming a swordsman again.",
+      "pl": "...Właśnie myślałem o tym,\nże znów chwycisz za miecz."
+    },
+    {
+      "track_offset": 30264,
+      "index": 8,
+      "start_frame": 1493,
+      "end_frame": 1563,
+      "en": "What do you mean by that?",
+      "pl": "Co przez to rozumiesz?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 9,
+      "start_frame": 1605,
+      "end_frame": 1710,
+      "en": "Think of them as... an amulet.",
+      "pl": "Potraktuj je jak... talizman."
+    },
+    {
+      "track_offset": 30264,
+      "index": 10,
+      "start_frame": 1719,
+      "end_frame": 1756,
+      "en": "An amulet?",
+      "pl": "Talizman?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 11,
+      "start_frame": 1759,
+      "end_frame": 1803,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 30264,
+      "index": 12,
+      "start_frame": 1824,
+      "end_frame": 2006,
+      "en": "I thought they'd come in handy if you\never decide to take up your sword again.",
+      "pl": "Pomyślałem, że mogą się przydać, jeśli\nkiedyś znowu zdecydujesz się walczyć."
+    },
+    {
+      "track_offset": 30264,
+      "index": 13,
+      "start_frame": 2028,
+      "end_frame": 2091,
+      "en": "I don't need them.",
+      "pl": "Nie potrzebuję ich."
+    },
+    {
+      "track_offset": 30264,
+      "index": 14,
+      "start_frame": 2091,
+      "end_frame": 2133,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 30264,
+      "index": 15,
+      "start_frame": 2137,
+      "end_frame": 2305,
+      "en": "I won't be using a sword again.\nI have no need for amulets.",
+      "pl": "Już nigdy nie będę używał miecza.\nNie potrzebuję talizmanów."
+    },
+    {
+      "track_offset": 30264,
+      "index": 16,
+      "start_frame": 2697,
+      "end_frame": 2787,
+      "en": "I'm going back to work.",
+      "pl": "Wracam do roboty."
+    },
+    {
+      "track_offset": 30264,
+      "index": 17,
+      "start_frame": 2816,
+      "end_frame": 2940,
+      "en": "Put those away and finish your lunch.",
+      "pl": "Schowaj to i dokończ obiad."
+    }
+  ]
+}

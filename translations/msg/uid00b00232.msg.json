@@ -1,0 +1,59 @@
+{
+  "file": "uid00b00232.msg",
+  "speakers_hint": [
+    "Kamuro"
+  ],
+  "line_count": 7,
+  "word_count": 94,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA letter of invitation from Suzukaze-neesan!",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nList z zaproszeniem od Suzukaze-neesan!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The place is written in it, so please hurry.\nAnyway, I've delivered the letter.",
+      "pl": "Miejsce jest w nim wskazane, więc proszę się pospieszyć.\nTak czy inaczej, doręczyłem list."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA message from Suzukaze-neesan!\nShe'd like to take another walk through Gion with you!",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nWiadomość od Suzukaze-neesan!\nChciałaby z panem ponownie pospacerować po Gion!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "She's waiting at the same place as before.\nPlease hurry along to her.",
+      "pl": "Czeka w tym samym miejscu co poprzednio.\nProszę się tam pospieszyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If you've forgotten where it is, please read her last letter.\nAnyway, I've passed the message along.",
+      "pl": "Jeśli pan zapomniał, gdzie to jest, proszę przeczytać jej\nostatni list.\nTak czy inaczej, przekazałem wiadomość."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA love letter from Suzukaze-neesan ⑮\nYou've done it now, Kiryu-sensei!",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nList miłosny od Suzukaze-neesan ⑮\nNo, no, Kiryu-sensei, dała się panu we znaki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "She's head over heels for you, Kiryu-sensei.\nAnyway, I've delivered the love letter!",
+      "pl": "Całkiem straciła dla pana głowę, Kiryu-sensei.\nTak czy inaczej, doręczyłem list miłosny!"
+    }
+  ]
+}

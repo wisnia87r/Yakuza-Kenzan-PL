@@ -1,0 +1,45 @@
+{
+  "file": "uid017c0132.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 86,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I'd like to take my sword with me outside Gion.)",
+      "pl": "(Chciałbym zabrać ze sobą miecz poza Gion.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(But, I can't let the people here see me with a sword...)",
+      "pl": "(Ale nie mogę pozwolić, żeby ludzie stąd widzieli mnie\nz mieczem...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(If I use the secret door I built for just this sort of thing,\n I can exit Gion dressed as a swordsman.)",
+      "pl": "(Jeśli skorzystam z tajnego przejścia, które zbudowałem na\ntaką okazję, będę mógł opuścić Gion przebrany za ronina.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(It's a bit of a hassle, but it's better than letting strange rumors\n get started. I'll give it a try when I'm ready to go outside.)",
+      "pl": "(To trochę zachodu, ale lepiej zapobiec rozprzestrzenianiu\nsię dziwnych plotek. Spróbuję, gdy będę gotów wyjść.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I'm a little worried about that girl...\n I should go to Tsuruya and see what happened.)",
+      "pl": "(Trochę martwię się o tę dziewczynę...\nPowinienem udać się do Tsuruya i dowiedzieć się, co się\nstało.)"
+    }
+  ]
+}

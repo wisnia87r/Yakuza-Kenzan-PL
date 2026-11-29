@@ -1,0 +1,144 @@
+{
+  "file": "uid0083000b.msg",
+  "speakers_hint": [
+    "Young Man",
+    "Kiryu"
+  ],
+  "line_count": 19,
+  "word_count": 211,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oh no... Oh no...\nWhat am I going to do...!?",
+      "pl": "O nie... O nie...\nCo ja mam zrobić!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Is something wrong?",
+      "pl": "...Czy coś się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ah! T-This is perfect!\n...Are you hungry, by any chance?",
+      "pl": "Ach! T-To idealne!\n...Przypadkiem nie jesteś głodny?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Ah! It's you again!\n...So, how about it? ...Are you hungry?",
+      "pl": "Ach! Znowu ty!\n...No więc, jak leci? ...Jesteś głodny?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "I've been invited to dinner by one of the big landlords running\nthis place, would you mind going instead of me?",
+      "pl": "Zostałem zaproszony na ucztę przez jednego z ważnych\ndzierżawców zarządzających tym rejonem. Czy mógłbyś pójść\nzamiast mnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You'll get to eat a delicious feast, for free of course!\nCome on, please!",
+      "pl": "Będziesz mógł zjeść przepyszny posiłek, oczywiście za\ndarmo!\nNo proszę, pomóż!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...? Why won't you go yourself?",
+      "pl": "...? Dlaczego sam nie pójdziesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I-I've got... urgent business I can't get out of.\nIf someone doesn't go in my place, it won't be good for my\nreputation... I'm begging you! Please!",
+      "pl": "M-Mam... pilne sprawy, których nie mogę odłożyć.\nJeśli nikt nie pójdzie za mnie, źle to wpłynie na moją\nreputację... Błagam cię! Pomóż!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "I've got urgent business I can't get out of.\nIf someone doesn't go in my place, it won't be good for my\nreputation... I'm begging you! Please!",
+      "pl": "Mam pilne sprawy, których nie mogę odłożyć.\nJeśli nikt nie pójdzie za mnie, źle to wpłynie na moją\nreputację... Błagam cię! Pomóż!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "(Something's off here... What should I do?)",
+      "pl": "(Coś tu nie gra... Co powinienem zrobić?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Sorry, but I'm not hungry right now.\nI'll pass.",
+      "pl": "Przepraszam, ale nie jestem teraz głodny.\nPodziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "O-Oh, I see... Guess it can't be helped.\nI'll just have to find someone else... See ya...",
+      "pl": "O-Och, rozumiem... Chyba muszę poszukać kogoś innego...\nDo zobaczenia..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "All right, I'll go.",
+      "pl": "Dobrze, pójdę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "R-Really!? Thank you!\nYou're a lifesaver!",
+      "pl": "R-Naprawdę!? Dziękuję!\nRatujesz mi życie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "The landlord's estate is just up ahead.\nThere'll be a servant waiting outside to show you in.\nYou can't miss it.",
+      "pl": "Posiadłość dzierżawcy jest tuż przed tobą.\nBędzie tam czekał sługa, który cię wprowadzi.\nNie możesz jej przegapić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Well, I'll be off now!\nThanks again!",
+      "pl": "No to ja spadam!\nJeszcze raz dzięki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "(The landlord's mansion is just up ahead, huh...)",
+      "pl": "(Posiadłość dzierżawcy jest tuż przed nami, prawda?)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Go",
+      "pl": "Idź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Go",
+      "pl": "Nie idź"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cutscene": "c12_0050",
+  "par_file": "USRDIR/bin/auth/c12_0050/c12_0050.par",
+  "cmn_par": "C12_0050_cmn.par",
+  "line_count": 7,
+  "word_count": 31,
+  "entries": [
+    {
+      "track_offset": 13312,
+      "index": 0,
+      "start_frame": 167,
+      "end_frame": 212,
+      "en": "Wait.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "track_offset": 13312,
+      "index": 1,
+      "start_frame": 230,
+      "end_frame": 276,
+      "en": "Why...",
+      "pl": "Dlaczego..."
+    },
+    {
+      "track_offset": 13312,
+      "index": 2,
+      "start_frame": 284,
+      "end_frame": 375,
+      "en": "Why did you come to tell me this?",
+      "pl": "Dlaczego mi to mówisz?"
+    },
+    {
+      "track_offset": 13312,
+      "index": 3,
+      "start_frame": 460,
+      "end_frame": 500,
+      "en": "Well?",
+      "pl": "No?"
+    },
+    {
+      "track_offset": 13312,
+      "index": 4,
+      "start_frame": 507,
+      "end_frame": 577,
+      "en": "I want an answer.",
+      "pl": "Chcę odpowiedzi."
+    },
+    {
+      "track_offset": 13312,
+      "index": 5,
+      "start_frame": 658,
+      "end_frame": 799,
+      "en": "So I can live as Yagyu Munenori.",
+      "pl": "Aby żyć jako Yagyu Munenori."
+    },
+    {
+      "track_offset": 13312,
+      "index": 6,
+      "start_frame": 898,
+      "end_frame": 1065,
+      "en": "To do that, I must defeat you, Miyamoto Musashi.",
+      "pl": "Aby to zrobić, muszę pokonać ciebie, Miyamoto Musashiego."
+    }
+  ]
+}

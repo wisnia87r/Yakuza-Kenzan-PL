@@ -1,0 +1,60 @@
+{
+  "file": "uid00c001fe.msg",
+  "speakers_hint": [
+    "Worried Man",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 141,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "This road's the way to Nara.\nBugeisha know Nara for the Hozoin's school of sojutsu\nand the tournaments it hosts, but that's not all you'll find there.",
+      "pl": "Tą drogą trafisz do Nary. Bushi znają Narę ze szkoły sojutsu\nHozoin i turniejów, które tam się odbywają, ale to nie\nwszystko, co tam znajdziesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "This road also leads to Yagyu Village, home to Sekishusai and\nknown for its Yagyu Shinkage-ryu. Apparently, many people\nseeking to challenge Yagyu swordsmen also go down this road.",
+      "pl": "Ta droga prowadzi również do wioski Yagyu, siedziby Sekishusaja,\nznanej ze szkoły Yagyu Shinkage-ryu. Podobno wielu ludzi, chcących\nrzucić wyzwanie miecznikom Yagyu, również nią podróżuje."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Is that so...?\nI was planning to go to Yagyu Village myself.",
+      "pl": "Czyżby...?\nSam planowałem się tam udać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hmm...... But don't you know going to Yagyu Village might end\nup being a big waste of time?",
+      "pl": "Hmm... Ale czy nie wiesz, że wizyta w wiosce Yagyu może\nokazać\nsię stratą czasu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "What do you mean?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "He may still be a sword saint, but Sekishusai is quite old now.\nI hear the Yagyu swordsmen refuse matches with other schools\nand seclude themselves within the village, training in private.",
+      "pl": "Sekishusai może i wciąż jest mistrzem miecza, ale jest już\nw sędziwym wieku.\nSłyszałem, że miecznicy Yagyu odmawiają pojedynków\nz innymi szkołami\ni zamykają się w wiosce, ćwicząc w samotności."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Ever since Sekigahara and the start of the Tokugawa era,\nswordsmen have been gradually losing their place in society.",
+      "pl": "Odkąd Sekigahara i początek ery Tokugawa,\nmiecznicy stopniowo tracą swoje miejsce w społeczeństwie."
+    }
+  ]
+}

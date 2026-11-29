@@ -1,0 +1,84 @@
+{
+  "file": "uid00020052.msg",
+  "speakers_hint": [
+    "Outlaw Oyabun",
+    "Outlaw Underling",
+    "Togarashi Girl",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 10,
+  "word_count": 111,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Huh? The hell you want!?\nDon't get in our way, or else you're gonna get hurt!",
+      "pl": "Co? Czego chcesz, do diabła!?\nNie wtrącaj się, bo dostaniesz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, yeah! Get lost, ya punk!\nDon't stick your nose in other people's business!",
+      "pl": "Tak, tak! Spadaj, szczylu!\nNie wtykaj nosa w nie swoje!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Waaaaah~! Waah, waah!\nHelp me, Mister~!\nThese men are scary~!",
+      "pl": "Waaaaah~! Ojoj, ojoj!\nPanie, pomóż mi~! \nCi panowie mnie przerażają~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Sorry, but I can't help you right now.",
+      "pl": "...Przepraszam, ale teraz nie mogę ci pomóc."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You won't help me? That's so meaaan~!\nWaaaaah! Waah, waah!",
+      "pl": "Nie chcesz mi pomóc? Aleś ty okrutny~! \nWaaaaah! Ojoj, ojoj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...Shaking down a kid for money. You guys are pathetic.\nIf you want money, work for it like she does.",
+      "pl": "...Wyciągacie pieniądze od dziecka. Jesteście żałośni.\nJeśli chcesz zarobić, pracuj tak jak ona."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Shut your mouth!\nTalk to us like that, and we'll be takin' your money instead!",
+      "pl": "Zamknij się!\nBędziesz tak do nas mówił, a my ci pieniądze zabierzemy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Yeah, yeah! Just like the oyabun says!\nYou'll regret makin' us angry once you're dead!",
+      "pl": "Tak, tak! Jak mówi oyabun!\nPożałujesz, że nas zdenerwowałeś, kiedy już umrzesz!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Help",
+      "pl": "Pomóż"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Help",
+      "pl": "Nie pomagaj"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "uid00020131.msg",
+  "speakers_hint": [
+    "Intensely Gazing Man",
+    "Surprised Man"
+  ],
+  "line_count": 2,
+  "word_count": 11,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The Master of Tatsuya is so cool...",
+      "pl": "Władca Tatsuya jest naprawdę imponujący..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Y-You...! Don't tell me...!?",
+      "pl": "T-Ty...! Nie powiesz mi...?!"
+    }
+  ]
+}

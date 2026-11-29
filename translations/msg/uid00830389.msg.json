@@ -1,0 +1,319 @@
+{
+  "file": "uid00830389.msg",
+  "speakers_hint": [
+    "Shady Pharmacist",
+    "Kiryu"
+  ],
+  "line_count": 44,
+  "word_count": 279,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thanks a lot~",
+      "pl": "Dziękuję bardzo~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Oh my?\nBack again, are ya, dear customer?",
+      "pl": "Och, cóż?\nZnowu tu jesteś, panie klient?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "That pill...\nIt didn't work at all.",
+      "pl": "Ta pigułka...\nNie zadziałała w ogóle."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "How strange...\nPerhaps you should try something different?",
+      "pl": "Jakie to dziwne...\nMoże spróbuj czegoś innego?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Hello, welcome!\nWhat kind of medicine do ya need?",
+      "pl": "Witaj, witaj!\nJakiego lekarstwa potrzebujesz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "It's urgent.\nI need something to stop a heart attack.",
+      "pl": "To pilne.\nPotrzebuję czegoś na zawał."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Oh my.\nYou seem to be in quite a hurry.",
+      "pl": "Och, panie.\nWyglądasz na bardzo spiesznego."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Yeah.\nI need it now.",
+      "pl": "Tak.\nPotrzebuję tego teraz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "There's all sorts of medicine for that, ya know.\nThe price changes dependin' on how effective they are...",
+      "pl": "Jest wiele lekarstw na to, wiesz?\nCena zależy od ich skuteczności..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Which one will it be?",
+      "pl": "Które wybierasz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "I see~\nThat's a shame, really.",
+      "pl": "Rozumiem~\nSzkoda to naprawdę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Thank ya kindly, and please come again.",
+      "pl": "Dziękuję serdecznie i zapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Oho.\nThe blazing fire pill, eh?\nThat'll be <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Oho.\nPigułka płonącego ognia, co?\nTo będzie <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Here. I gotta tell ya though...\nIt's not very effective.\n...Do ya still wanna buy it?",
+      "pl": "Proszę bardzo. Muszę ci powiedzieć jednak...\nNie jest zbyt skuteczna.\n...Nadal chcesz ją kupić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "You got a <Color:255,255,200,255>Blazing Fire Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Płonącego Ognia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Thanks a lot~",
+      "pl": "Dziękuję bardzo~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "Oho.\nThe jet-black pill, eh?\nThat'll be <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Oho.\nPigułka smołowato-czarna, co?\nTo będzie <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "Sorry, but...\nIt's not very effective.\n...Do ya still wanna buy it?",
+      "pl": "Przykro mi, ale...\nNie jest zbyt skuteczna.\n...Nadal chcesz ją kupić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "You got a <Color:255,255,200,255>Jet-Black Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pigułkę Smołowato-Czarną<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "Thanks a lot~",
+      "pl": "Dziękuję bardzo~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "Oho.\nThe gold pill, eh?\nThat'll be <Color:255,255,200,255>10文<Color:Default>.",
+      "pl": "Oho.\nZłota pigułka, powiadasz?\nTo będzie <Color:255,255,200,255>10 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "It's cheap but works like a charm!\nSo, the golden pill then, yeah?",
+      "pl": "Tania, ale za to świetnie działa!\nZatem złotą pigułkę, tak?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "You got a <Color:255,255,200,255>Gold Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Złotą Pigułkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": "Thanks a lot~",
+      "pl": "Dziękuję bardzo~"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "A pill from a foreign land...\nIt's <Color:255,255,200,255>1両<Color:Default>, but honestly, I'd advise against it.",
+      "pl": "Pigułka z dalekich krajów...\nKosztuje <Color:255,255,200,255>1 ryo<Color:Default>, ale szczerze mówiąc, odradzałbym jej\nużycie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "Why's that?",
+      "pl": "Dlaczegoż to?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "I probably shouldn't say this, but...\nIt's made with foreign methods...",
+      "pl": "Prawdopodobnie nie powinienem tego mówić, ale...\nJest wytwarzana obcymi metodami..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "Not one person who took this ended up fine...\n...Still wanna buy it?",
+      "pl": "Żaden, kto ją zażył, nie skończył dobrze...\n...Nadal chcesz ją kupić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 38,
+      "en": "You got an <Color:255,255,200,255>Exotic Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Egzotyczną Pigułkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 41,
+      "en": "Thanks a lot~\n...Whatever happens ain't my fault, ya know.",
+      "pl": "Dziękuję bardzo~\n...Cokolwiek się stanie, nie ponoszę za to\nodpowiedzialności, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 42,
+      "en": "What's this, dear customer? Ya ain't got enough money?\n...Maybe look at somethin' else?",
+      "pl": "Co to, szanowny kliencie? Nie masz dość pieniędzy?\n...Może rozejrzyj się za czymś innym?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Blazing Fire Pill",
+      "pl": "Pigułka Ognistego Płomienia"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Jet-Black Pill",
+      "pl": "Pigułka Czerni Jak Sadzy"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Gold Pill",
+      "pl": "Złota Pigułka"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Exotic Pill",
+      "pl": "Egzotyczna Pigułka"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

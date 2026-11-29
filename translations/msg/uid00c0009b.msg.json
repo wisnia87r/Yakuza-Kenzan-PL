@@ -1,0 +1,74 @@
+{
+  "file": "uid00c0009b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Pharmacy Kakemawari"
+  ],
+  "line_count": 9,
+  "word_count": 109,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What happened here?",
+      "pl": "Co się tutaj stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ow... you're the Dragon of the Tatsuya, right?\nI think you're our last hope here...\nC-Could ya hear us out......?",
+      "pl": "Au... to ty jesteś Smokiem z Tatsuya, prawda?\nMyślę, że jesteś naszą ostatnią nadzieją...\nC-Czy mógłbyś nas wysłuchać...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "What is it?",
+      "pl": "W czym rzecz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "There's this burly guy named \"Kumanosuke\" who never pays his\nbills...",
+      "pl": "Jest taki krzepki facet, Kumanosuke, co nigdy nie płaci\nswych rachunków..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "So far, not a single person or business in Gion has managed to\ncollect a debt from him...",
+      "pl": "Jak dotąd nikomu w Gion – ani jednej osobie, ani jednemu\nzakładowi – nie udało się wyegzekwować od niego długu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "But if you can collect his debt, we'll let ya keep half of it.\nP-Please help us out...",
+      "pl": "Ale jeśli uda ci się odzyskać dług, pozwolimy ci zatrzymać\npół z niego.\nP-Prosimy, pomóż nam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Where is this guy?",
+      "pl": "Gdzie jest ten człowiek?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "At this time of day, he should be at the sushiya in Gion...\nP-Please help us...",
+      "pl": "O tej porze powinien być w sushiya w Gion...\nP-Prosimy, pomóż nam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Kumanosuke is usually at the sushiya in Gion at this time of day...\nP-Please help us...",
+      "pl": "Kumanosuke zwykle przebywa w sushiya w Gion o tej porze...\nP-Prosimy, pomóż nam..."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "file": "uid00020507.msg",
+  "speakers_hint": [
+    "Dine-and-Dasher",
+    "Violent Man",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 93,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Uuugggh...",
+      "pl": "Ugh..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I knew it... we're no match for him...",
+      "pl": "Wiedziałem... nie mamy na niego szans..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hey! Listen up!",
+      "pl": "Hej! Słuchajcie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Eeek! W-What is it?",
+      "pl": "Eeeek! C-Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Whatever your motives were, it doesn't change the fact that\nyou skipped out on a bill at Yukizasaya.\nNow pay me 2両. I won't settle for anything less.",
+      "pl": "Nieważne, co wam przyświecało, to nie zmienia faktu,\nże zniknęliście z rachunkiem w Yukizasaya.\nTeraz zapłaćcie 2両. Nie będę się targować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Ugh... Y-Yes, sir...",
+      "pl": "Ugh... T-Tak, panie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got <Color:255,255,200,255>Yukizasaya's Payment<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zapłatę z Yukizasaya<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Good... From now on, if you have any business with me, come\ndirectly to Tatsuya. I don't want to hear about you bothering\nany of the other shops, got it?",
+      "pl": "Dobrze... Od teraz, jeśli będziecie mieli ze mną interesy,\nzgłaszajcie się bezpośrednio do Tatsuya. Nie chcę słyszeć,\nże dokuczacie innym sklepom, rozumiecie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Eeek!\nW-We'll never do anything foolish like that again!\nPlease, forgive us!!",
+      "pl": "Eeeek!\nN-Nigdy więcej nie popełnimy takiego błędu!\nProszę, darujcie nam!!"
+    }
+  ]
+}

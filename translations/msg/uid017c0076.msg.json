@@ -1,0 +1,89 @@
+{
+  "file": "uid017c0076.msg",
+  "speakers_hint": [
+    "Ruffian",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 11,
+  "word_count": 91,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Dammit!\nHow are you so strong!?",
+      "pl": "Do cholery!\nJak ty możesz być tak silny?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I'll be ready any time you want to try again.",
+      "pl": "Jestem gotów, kiedy tylko zechcesz spróbować ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Fool!\nI'm not wastin' any more time fightin' a freak like you!",
+      "pl": "Głupcze!\nNie będę tracił czasu na walkę z takim dziwakiem jak ty!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "C'mon, boys!\nLet's get outta here!",
+      "pl": "No, chłopaki!\nSpadajmy stąd!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey! Dragon boy!",
+      "pl": "Hej! Smoczy chłopcze!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What the...\nAren't you the punks I taught a lesson to at the shrine?",
+      "pl": "Co to...?\nCzyż to nie wy, łotry, którym dałem lekcję przy\nświątyni?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ya really did a number on us earlier!\nWe came back to repay the favor!",
+      "pl": "Naprawdę nam dziś porządnie nadziałeś!\nPrzyszliśmy się za to odwdzięczyć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hmph.\nDo you think you can beat me now with your backup?",
+      "pl": "Hmph.\nMyślisz, że z waszą pomocą pokonacie mnie teraz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Shut up!",
+      "pl": "Zamknij się!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "C'mon, boys!!\nLet's kick the shit out of this bastard!!!",
+      "pl": "No, chłopaki!!\nRozszarpmy tego łajdaka!!!"
+    }
+  ]
+}

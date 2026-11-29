@@ -1,0 +1,57 @@
+{
+  "cutscene": "c10_0070",
+  "par_file": "USRDIR/bin/auth/c10_0070/c10_0070.par",
+  "cmn_par": "C10_0070_cmn.par",
+  "line_count": 6,
+  "word_count": 38,
+  "entries": [
+    {
+      "track_offset": 24352,
+      "index": 0,
+      "start_frame": 166,
+      "end_frame": 283,
+      "en": "Excuse me, I have something I'd like to ask...",
+      "pl": "Przepraszam, mam pytanie..."
+    },
+    {
+      "track_offset": 24352,
+      "index": 1,
+      "start_frame": 284,
+      "end_frame": 375,
+      "en": "Hm? Who are you?",
+      "pl": "Hm? A kim jesteś?"
+    },
+    {
+      "track_offset": 24352,
+      "index": 2,
+      "start_frame": 393,
+      "end_frame": 492,
+      "en": "You can't just barge in here like this...",
+      "pl": "Nie można tak wchodzić bez pozwolenia..."
+    },
+    {
+      "track_offset": 24352,
+      "index": 3,
+      "start_frame": 494,
+      "end_frame": 659,
+      "en": "Oh, I came here because I heard you \"sell information\"...",
+      "pl": "Słyszałem, że pan „handluje informacjami”... Dlatego tu\nprzyszedłem."
+    },
+    {
+      "track_offset": 24352,
+      "index": 4,
+      "start_frame": 768,
+      "end_frame": 816,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 24352,
+      "index": 5,
+      "start_frame": 819,
+      "end_frame": 909,
+      "en": "Step inside and we'll talk.",
+      "pl": "Wejdź, to pogadamy."
+    }
+  ]
+}

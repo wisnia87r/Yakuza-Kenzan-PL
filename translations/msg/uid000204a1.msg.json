@@ -1,0 +1,38 @@
+{
+  "file": "uid000204a1.msg",
+  "speakers_hint": [
+    "Ninja #13"
+  ],
+  "line_count": 4,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Koetsu-sama's always coming up with new scarecrow formations.\nEver since you began training here, he's been <Color:255,255,0,255>drawing up\nplans for new formations<Color:Default> whenever he gets the chance.",
+      "pl": "Koetsu-sama nieustannie wymyśla nowe ustawienia manekinów\ntreningowych. Odkąd pan tu trenuje, <Color:255,255,0,255>rysuje plany nowych\nformacji<Color:Default> przy każdej nadarzającej się okazji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "The top prizes for completing Jiraiya chambers are <Color:255,255,0,255>swords from\nKoetsu-sama's personal collection<Color:Default>.\nMust be his way of encouraging you to train, Kiryu-dono.",
+      "pl": "Najlepsze nagrody za ukończenie komnat Jiraiyi to <Color:255,255,0,255>miecze\nz osobistej kolekcji Koetsu-sama<Color:Default>. To chyba jego sposób, by\npanu dodać zapału do treningów, panie Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

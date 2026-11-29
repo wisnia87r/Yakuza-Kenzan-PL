@@ -1,0 +1,109 @@
+{
+  "file": "uid00490048.msg",
+  "speakers_hint": [
+    "Boy",
+    "Candyman"
+  ],
+  "line_count": 14,
+  "word_count": 188,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, did ya buy the candy that reminds me of my father?",
+      "pl": "Hej, kupiłeś te słodycze, które przypominają mi ojca?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Why won't ya give me any candy, mister!?\n...I-I'll wait here as long as it takes... *sniff*",
+      "pl": "...Dlaczego mi ich nie dasz, panie!?\n...Będę czekał tutaj, aż się zgodzisz... *szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "The last candy my dad ever bought for me...\nIt's a precious memory... Please... buy me some!",
+      "pl": "Ostatnie słodycze, jakie kupił mi tata...\nTo cenne wspomnienie... Proszę... kup mi je!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...What's that?\nI don't want this!",
+      "pl": "...Co to jest?\nNie chcę tego!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy my dad bought for meeeee!",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same słodycze, które kupił mi tataaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy my dad bought for meeeee!",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same słodycze, które kupił mi tataaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy my dad bought for meeeee!",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same słodycze, które kupił mi tataaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy my dad bought for meeeee!",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same słodycze, które kupił mi tataaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Whoa! Amazing! The color, the shape, it's the same!\nThe last candy my father ever bought me... this is it!\nThanks, mister! Well, see ya later!",
+      "pl": "Oho! Niesamowite! Kolor, kształt, wszystko pasuje!\nOstatnie słodycze, jakie kupił mi ojciec... to one!\nDziękuję, panie! No to do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Candy! Candy! Get your candy here!\nEnjoy tasty, tasty sweets brought all the way over from Edo!",
+      "pl": "Słodycze! Słodycze! Kup słodycze tutaj!\nRozkoszuj się pysznymi łakociami przywiezionymi prosto\nz Edo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That's him, mister.\nPlease buy me the same candy I remember my father buyin'.\nI wanna relive the sweet memories I have of him.",
+      "pl": "To on, panie. Proszę kup mi te same słodycze, jakie\npamiętam, że kupował mi ojciec. Chcę znów poczuć te słodkie\nwspomnienia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Give Candy",
+      "pl": "Nie dawaj słodyczy"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Give Candy",
+      "pl": "Daj słodycze"
+    }
+  ]
+}

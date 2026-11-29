@@ -1,0 +1,67 @@
+{
+  "file": "uid007c044e.msg",
+  "speakers_hint": [
+    "Young Girl",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "The woman was wearing a bright green kimono.\nI only saw her from behind, so I can't tell you anything else.",
+      "pl": "Kobieta była ubrana w jaskrawozielone kimono. Widziałam ją\ntylko od tyłu, więc nie mogę powiedzieć nic więcej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Um, could you look around for the baby's mother?",
+      "pl": "Czy mógłbyś poszukać matkę tego dziecka?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "All right.\n...Can't just leave it here, can we?",
+      "pl": "Dobrze.\n...Nie możemy go tak zostawić, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Thank you!\nThe woman was wearing a bright green kimono.\nPlease, go find her!",
+      "pl": "Dziękuję!\nKobieta była ubrana w jaskrawozielone kimono.\nProszę, znajdź ją!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Sorry, but this isn't my problem to solve.",
+      "pl": "Przepraszam, ale to nie moja sprawa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...I guess you're right.",
+      "pl": "...Raczej masz rację."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    }
+  ]
+}

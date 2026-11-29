@@ -1,0 +1,66 @@
+{
+  "file": "uid017c01bc.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(All right, I've collected all the bills.\n I'll head back to the Tatsuya and wait for Ito-san.)",
+      "pl": "(Dobrze, zebrałem wszystkie rachunki.\nWracam do Tatsuya i zaczekam na Ito-san.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Just the pharmacy left.)",
+      "pl": "(Została tylko apteka.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Just the pawn shop left.)",
+      "pl": "(Został tylko lombard.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(Just the general store left.)",
+      "pl": "(Został tylko sklep spożywczy.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(Just the pharmacy and the pawn shop left.)",
+      "pl": "(Została tylko apteka i lombard.)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(Just the general store and the pharmacy left.)",
+      "pl": "(Został tylko sklep spożywczy i apteka.)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "(Just the general store and the pawn shop left.)",
+      "pl": "(Został tylko sklep spożywczy i lombard.)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You got <Color:255,255,200,255>Collection Money (Ebisuya Pawn)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pieniądze z Inkasa (Lombard Ebisuya)<Color:Default>."
+    }
+  ]
+}

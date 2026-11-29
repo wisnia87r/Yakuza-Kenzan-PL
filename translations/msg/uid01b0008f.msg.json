@@ -1,0 +1,33 @@
+{
+  "file": "uid01b0008f.msg",
+  "speakers_hint": [
+    "Yujo",
+    "Seizo",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Come see us soon, Sensei!",
+      "pl": "Odwiedź nas wkrótce, Sensei!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sure, later!",
+      "pl": "Jasne, później!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(That guy...... Wasn't he one of the bandits who attacked me on\n the Forest Path earlier......?)",
+      "pl": "(Ten gość... Czyż to nie jeden z bandytów, którzy napadli\nna mnie wcześniej na Leśnej Ścieżce...?)"
+    }
+  ]
+}

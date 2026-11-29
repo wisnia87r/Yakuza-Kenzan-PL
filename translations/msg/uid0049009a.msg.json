@@ -1,0 +1,46 @@
+{
+  "file": "uid0049009a.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Master! Master Tatsuya~!",
+      "pl": "Panie! Panie Tatsuya~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "My boss has a request for you.\nWould you mind coming with me to speak with him?",
+      "pl": "Mój przełożony ma dla pana prośbę.\nCzy zechce pan pójść ze mną, by z nim porozmawiać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...\nA job, huh? All right.",
+      "pl": "...\nPraca, hmm? Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Come with me.",
+      "pl": "Chodź ze mną."
+    }
+  ]
+}

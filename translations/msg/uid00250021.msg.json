@@ -1,0 +1,36 @@
+{
+  "file": "uid00250021.msg",
+  "speakers_hint": [],
+  "line_count": 4,
+  "word_count": 4,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid00250021.msg結城屋敷の説明します。",
+      "pl": "Wyjaśnię, jak wygląda rezydencja Yukigura."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "uid00250021.msg次を表示します。",
+      "pl": "Pokaż następny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "uid00250021.msg最後を表示します。",
+      "pl": "Pokaż ostatni."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "uid00250021.msgおわた",
+      "pl": "Koniec."
+    }
+  ]
+}

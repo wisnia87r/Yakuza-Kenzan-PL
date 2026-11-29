@@ -1,0 +1,286 @@
+{
+  "file": "uid00c000d3.msg",
+  "speakers_hint": [
+    "Ailing Man's Daughter",
+    "Kiryu",
+    "Foreigner",
+    "dummy"
+  ],
+  "line_count": 39,
+  "word_count": 684,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Shoogar, seeryup, heg, and flawa...\nPlease bring me the four ingredients the nanbanjin mentioned.",
+      "pl": "Cukier, syrop, jaja i mąka...\nProszę, przynieś mi te cztery składniki, o których\nwspomniał ten zagraniczny kupiec."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "So \"shoogar\" turned out to be \"sugar.\"\nSince this nanbanjin isn't the best with our language, it's fair to\nassume he misspoke the names of the other ingredients as well.",
+      "pl": "Więc „cukier” okazał się po prostu cukrem. Skoro ten zagranicznik\nnie radzi sobie najlepiej z naszym językiem, można przypuszczać,\nże pomylił się również w nazwach pozostałych składników."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Shoogar, seeryup, heg, and flawa...\nPlease bring me the four ingredients the nanbanjin mentioned.",
+      "pl": "Cukier, syrop, jaja i mąka...\nProszę, przynieś mi te cztery składniki, o których\nwspomniał ten zagraniczny kupiec."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Castella is a dessert of some sort, so perhaps you can get some\nof the ingredients from a confectionery shop. \nI know there's one called \"Kanmido.\"",
+      "pl": "Castella to rodzaj deseru, więc być może uda się zdobyć\nniektóre składniki w cukierni. Wiem, że jest tam jedna\no nazwie „Kanmido”."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Sorry to keep you waiting. I found you this nanbanjin.\nHe seems to know about \"kstayer.\"",
+      "pl": "Przepraszam, że każe ci czekać. Znalazłem tego\nzagranicznego kupca.\nWygląda na to, że zna coś o „kstayer”."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Do ya really know about \"kstayer\"!?\nWhat kind of food is it, exactly? Please, I have to know!\nMy father's going to pass away soon!",
+      "pl": "Naprawdę wiesz coś o „kstayer”!?\nCo to właściwie za potrawa? Muszę wiedzieć!\nMój ojciec niedługo umrze!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Oh, of corks! It's a suite dessert!\nIt's cauld... um... Kstayer... Kuh...stay...er...\nCa...stay...er... Ca...ste...ra... Ca...ste...la...",
+      "pl": "O, chodzi o korki! To wykwintny deser!\nNazywa się... um... Kstayer... Ku...stay...er...\nKa...stay...er... Ka...ste...ra... Ka...ste...la..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "It's cauld \"castella\"!\nIt's a wary delischous cake frum my countree!",
+      "pl": "Nazywa się „castella”!\nTo niezwykle pyszne ciasto z mojego kraju!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Oh, so it's not \"kstayer,\" but \"castella.\"\nAnd it's a foreign dessert.",
+      "pl": "Ach, więc to nie „kstayer”, a „castella”.\nI jest to zagraniczny deser."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "So how do I make this cake? My father wants to eat it one last\ntime before he dies, so I want to make some for him.",
+      "pl": "Jak więc zrobić to ciasto? Mój ojciec chce je zjeść\njeszcze raz przed śmiercią, więc chcę je dla niego upiec."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "To make \"castella,\" you knead four ingreedygents...\nshoogar, seeryup, heg and flawa.",
+      "pl": "Do zrobienia „castelli” potrzeba czterech składników...\ncukru, syropu, jaj i mąki."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Shoogar, seeryup, heg, and flawa... What on earth are those?\nDo ya have any idea what he's talkin' about, Samurai-san?",
+      "pl": "Cukier, syrop, jaja i mąka... Co to w ogóle jest?\nCzy masz pojęcie, o czym on mówi, Samurai-san?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "...Yes, I understood him.",
+      "pl": "...Tak, rozumiem go."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Wow, really!?\nIn that case, I feel really bad for troublin' ya, but...\nCould ya perhaps gather those ingredients for me?",
+      "pl": "Wow, naprawdę!?\nW takim razie bardzo mi przykro, że cię fatyguję, ale...\nCzy mógłbyś zdobyć te składniki dla mnie?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "...No, I don't know either.",
+      "pl": "...Nie, ja też nie wiem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "I wish this nanbanjin spoke our language a little better...\nBut perhaps you can still gather the ingredients somehow?\nMaybe you could use what he told us as some kind of clue.",
+      "pl": "Szkoda, że ten zagraniczny kupiec nie mówi lepiej w naszym\njęzyku... Ale może uda ci się zdobyć składniki w jakiś sposób?\nMoże możesz wykorzystać to, co nam powiedział, jako wskazówkę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "He did say this is a dessert of some sort, so I wonder if you can\nget the ingredients from a confectioner. Once you've gathered\nthem all, I'll ask this man to teach us how to make castella.",
+      "pl": "Powiedział, że to deser, więc zastanawiam się, czy uda się\nzamówić składniki u cukiernika. Gdy je wszystkie zbierzesz,\npoproszę tego człowieka, żeby nas nauczył, jak zrobić castellę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I hope you'll be able to find that nanbanjin again, Samurai-san.\nPlease bring him back here if he knows about \"kstayer.\"",
+      "pl": "Mam nadzieję, że uda ci się odnaleźć tego nanbanjina,\nSamurai-san. Proszę, przyprowadź go tutaj, jeśli będzie\nwiedział coś o „kstayer”."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "*sob*... My poor father...\nI took him to see the doctor, but he told us there's nothing he\ncan do for him. He's got some sorta incurable disease.",
+      "pl": "*szloch*... Mój biedny ojciec... Zabrałem go do lekarza, ale\npowiedział, że nic nie może zrobić. Ma jakąś nieuleczalną\nchorobę."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "The doctor said my father is a lost cause and hasn't got much\ntime left. According to him, the best I can do is let my father live\nout his last wishes while he's still here with us... *sniff*...",
+      "pl": "Lekarz powiedział, że mój ojciec nie ma już szans\ni niedługo\nżyje. Według niego, najlepsze, co mogę zrobić, to pozwolić\nmojemu ojcu spełnić ostatnie życzenia, dopóki jeszcze jest\nz nami... *szloch*..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "So I asked my father what he wanted to do, and he told me he'd\nlike to eat a dish called \"kstayer\" he once had a long time ago.",
+      "pl": "Więc zapytałem ojca, na co ma ochotę, a on powiedział, że\nchciałby zjeść danie zwane \"kstayer\", które dawno temu\nkiedyś jadł."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "Have you ever heard of this \"kstayer,\" mister?",
+      "pl": "Czy pan słyszał kiedyś o tym \"kstayer\", panie?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "\"Kstayer,\" huh...? Can't say I have.\nThat'd look a bit like \"mulberry\" if you wrote it out with kanji.\nPerhaps it's some sort of mulberry dish?",
+      "pl": "\"Kstayer\", mówisz...? Nie mogę powiedzieć, żebym słyszał.\nGdyby to zapisać kanji, wyglądałoby trochę jak \"morwa\".\nMoże to jakieś danie z morw?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "I thought the same thing, so I gathered a bunch of mulberries\nand showed them to my father, but he said they weren't in the\ndish he ate.",
+      "pl": "Pomyślałem to samo, więc zebrałem garść morw i pokazałem je\nojcu, ale on powiedział, że to nie to danie, które jadł."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "My father was once an ashigaru servin' under Oda Nobunga,\nand apparently a visiting nanbanjin was the one who brought\nhim \"kstayer.\"",
+      "pl": "Mój ojciec niegdyś służył jako ashigaru pod dowództwem\nOdy Nobunagi, i ponoć to przybyły nanbanjin przywiózł mu\nto \"kstayer\"."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "So perhaps this \"kstayer\" is a foreign dish?",
+      "pl": "Więc może to \"kstayer\" jest daniem z zagranicy?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "...If so, I don't know a single nanbanjin I can ask about it.\nDo you know any nanbanjin, sir?",
+      "pl": "...Jeśli tak, to nie znam ani jednego nanbanjina,\nktórego mógłbym o to zapytać. Czy pan zna jakiegoś\nnanbanjina, sir?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "...Sorry, but I don't know any foreigners.",
+      "pl": "...Przykro mi, ale nie znam żadnych cudzoziemców."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "How unfortunate...\nLooks like my father's wish of gettin' to eat \"kstayer\" just one last\ntime is never gonna come true... *sniff*",
+      "pl": "Jakże smutno...\nWygląda na to, że życzenie ojca o zjedzeniu \"kstayer\"\njeszcze raz nigdy się nie spełni... *szloch*"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "...Yeah, I met a nanbanjin not too long ago. I'm not sure whether\nhe's still around, but I'll try my hardest to find him for the sake of\nyour father's wish.",
+      "pl": "...Tak, niedawno spotkałem nanbanjina. Nie jestem pewien,\nczy jeszcze tu jest, ale postaram się go znaleźć dla dobra\nżyczenia twojego ojca."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "(...I recall meeting him on the Forest Path.\n He may not be there anymore, but I might as well check.)",
+      "pl": "(...Przypominam sobie, że spotkałem go na Leśnej\nŚcieżce.\nMoże go tam już nie ma, ale warto sprawdzić.)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 14,
+      "en": "Thank ya so much, Samurai-san.\nPlease bring the nanbanjin here if he knows about \"kstayer.\"",
+      "pl": "Dziękuję bardzo, Samurai-san.\nProszę przyprowadzić nanbanjina, jeśli będzie wiedział coś\no \"kstayer\"."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "I'd like to ask a nanbanjin about the food called \"kstayer.\"\nHave ya met any foreigners since we last spoke, mister?",
+      "pl": "Chciałbym zapytać jakiegoś nanbanjina o potrawę zwaną\n\"kstayer\". Spotkał pan jakiegoś cudzoziemca, odkąd ostatnio\nrozmawialiśmy, panie?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yes, I met one.",
+      "pl": "Tak, spotkałem jednego."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No, none at all.",
+      "pl": "Nie, ani jednego."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Yes, I met one.",
+      "pl": "Tak, spotkałem jednego."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "No, none at all.",
+      "pl": "Nie, w ogóle."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "file": "uid000204c6.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Zenjiro",
+    "Strong Man",
+    "Bystander",
+    "010204d6",
+    "010204d7",
+    "010204d8",
+    "010204d9",
+    "010204da",
+    "StandM"
+  ],
+  "line_count": 39,
+  "word_count": 276,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(What's all the commotion about?)",
+      "pl": "(Co tu się dzieje?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Come on! Give it a try!",
+      "pl": "No dalej! Spróbuj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Hyaaa!",
+      "pl": "Hjaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...*huff*... *huff*...\nI-It's no use.",
+      "pl": "...*sapnięcie*... *sapnięcie*...\nN-Nie dam rady."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "That's too bad!\nOkay! Anyone else wanna give it a shot?",
+      "pl": "Szkoda! \nDobrze! Ktoś jeszcze chce spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "If you can pull out this enchanted sword, it'll grant you any wish!\nCome on! Give it a try and make your dream come true!",
+      "pl": "Jeśli uda ci się wyciągnąć ten zaczarowany miecz, spełni on\nkażde twoje życzenie! No dalej! Spróbuj i spełnij swoje\nmarzenie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "It'll cost ya 100文 to try pullin' it once!\nHow's that sound!? Wanna give it a go!?",
+      "pl": "Za jedno spróbowanie zapłacisz 100 mon!\nJak brzmi propozycja!? Chcesz spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(An enchanted sword...?)",
+      "pl": "(Zaczarowany miecz...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Ah! You there, Samurai-san!\nHow 'bout it? Wanna give it a try!?\nOnly 100文!",
+      "pl": "Hej! Ty tam, Samurai-san!\nCo powiesz? Chcesz spróbować!?\nTylko 100 mon!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "(What do I do...?)",
+      "pl": "(Co mam robić...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Nah, I'll pass.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "No worries!\nCome back if ya change your mind!",
+      "pl": "Żaden problem!\nWracaj, jeśli zmienisz zdanie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Sure. I'll give it a shot.",
+      "pl": "Dobrze. Spróbuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "All right! I'll take your fee of <Color:255,255,200,255>100文<Color:Default>.\nYes!",
+      "pl": "Dobrze! Przyjmuję twój wkład w wysokości <Color:255,255,200,255>100 mon<Color:Default>.\nTak!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Go ahead.\nIf you manage to pull this sword out, any wish'll come true.",
+      "pl": "Śmiało.\nJeśli uda ci się wyciągnąć ten miecz, każde życzenie się\nspełni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Hmph!",
+      "pl": "Hm!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Oh! This looks promising!",
+      "pl": "Oho! To wygląda interesująco!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Uaah!",
+      "pl": "Uaaah!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "*creeeak*...",
+      "pl": "*skrzypienie*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Ah...! This is bad...",
+      "pl": "Ach...! To źle wygląda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "......*SNAP*!",
+      "pl": "......*TRZASK*!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Huh? What was that!?",
+      "pl": "Co to było!? Co za hałas!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "It broke!",
+      "pl": "Pękło!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Dammit...",
+      "pl": "Cholera..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "...Hey. What's all this about? This is a fake sword, isn't it?\nAnd it looks like it was never meant to be pulled out in the\nfirst place.",
+      "pl": "...Hej. Co tu się dzieje? To fałszywa katana, co nie?\nWygląda na to, że w ogóle nie miała być wyciągana."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "N-No, well...",
+      "pl": "N-No..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "What the hell? It was a fake...!?\nThis is ridiculous...",
+      "pl": "Co?! To podróbka...!?\nTo niedorzeczne..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "What!? This was all a con!?\nI ain't got time for this.",
+      "pl": "Co!? To wszystko było ściemą!?\nNie mam na to czasu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "Ah... Wait, please!\nIt's... um...",
+      "pl": "A... Poczekaj, proszę!\nTo... no..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "...Whatever. Let's go! Let's go!",
+      "pl": "...Cóż. Chodźmy! Ruszajmy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "Ah...! Everyone's gone!\nDammit... What am I supposed to do now!?\nUgh... If this keeps up, those thugs'll come beat me up again...",
+      "pl": "Ach...! Wszyscy zniknęli! Cholera... Co teraz ze mną będzie!?\nUgh... Jeśli to się będzie powtarzać, znowu oberwę od tych\nłobuzów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "...Ah... Sorry, but I've got no choice!\nDon't take this personally!\nUaah!",
+      "pl": "...Ach... Przepraszam, ale nie mam wyboru!\nNie bierz tego do siebie!\nUaaah!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "Ah! You're that guy from before!\nYou wanna try it after all?",
+      "pl": "Ach! To ty, ten z tamtej strony!\nChcesz jednak spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "(What should I do...?)",
+      "pl": "(Co mam zrobić...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "What, you're broke...?\nCome back later.",
+      "pl": "Co, nie masz ani grosza...?\nWróć później."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Try It",
+      "pl": "Spróbuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Try It",
+      "pl": "Spróbuj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    }
+  ]
+}

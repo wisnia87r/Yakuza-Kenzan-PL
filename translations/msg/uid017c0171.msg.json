@@ -1,0 +1,24 @@
+{
+  "file": "uid017c0171.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 16,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I'm supposed to meet Ito-san at Koetsu's mansion today.)",
+      "pl": "(Mam się dziś spotkać z Ito-san w posiadłości Koetsu.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I should go see Haruka at Tsuruya.)",
+      "pl": "(Powinienem odwiedzić Harukę w Tsuruya.)"
+    }
+  ]
+}

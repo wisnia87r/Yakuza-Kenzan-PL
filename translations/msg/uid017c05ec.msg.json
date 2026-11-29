@@ -1,0 +1,33 @@
+{
+  "file": "uid017c05ec.msg",
+  "speakers_hint": [
+    "???",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 3,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Tatsuya... help\nYayoi... murder\nKadomachi... hurry",
+      "pl": "Tatsuya... pomóż\nYayoi... morderstwo\nKadomachi... śpiesz"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(Looks like this was written in a hurry.\n The words are all jumbled.)",
+      "pl": "(Wygląda na to, że to napisano w pośpiechu.\nSłowa są pomieszane.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(Yayoi... Isn't she one of the yujo at the Ofuneya?\n Could she be in danger from a ronin or something...!?\n I have to hurry!)",
+      "pl": "(Yayoi... Czyż to nie jedna z yujo z Ofuneyi? Czy mogła\nwpaść w niebezpieczeństwo przez ronina albo coś w tym\nstylu...!? Muszę się pospieszyć!)"
+    }
+  ]
+}

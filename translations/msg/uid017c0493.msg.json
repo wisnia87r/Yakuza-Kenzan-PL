@@ -1,0 +1,267 @@
+{
+  "file": "uid017c0493.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Palanquin Carrier Tetsutaro",
+    "Palanquin Carrier Yoshinosuke",
+    "Palanquin",
+    "Palanquin Carrier Tetsutaro",
+    "Customer"
+  ],
+  "line_count": 36,
+  "word_count": 400,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Did I find him in time?",
+      "pl": "Czy zdążyłem na czas?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hi there! Yes, Yoshinosuke came back just in time, thanks to you!\nAnd speakin' of...",
+      "pl": "Witaj! Tak, Yoshinosuke wrócił akurat w porę, dzięki\ntobie!\nA przy okazji..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...C'mon, drinkin' in the middle of a shift!?\nYou're such a slacker...",
+      "pl": "...Co ty, pijesz w środku zmiany!?\nAleż ty leniuchu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Ya got real lucky that the customer was willing to wait this time,\nbut why the hell did ya go out for udon too!? Think for a second\nnext time, man! It's not like carryin' a palanquin is a one-man job!",
+      "pl": "Miałeś sporo szczęścia, że klient zgodził się poczekać tym\nrazem,\nal po co ci jeszcze udon!? Pomyśl trochę następnym razem,\nczłowieku!\nPrzenoszenie palankinu to nie praca dla jednego człowieka!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "......\nSorry.",
+      "pl": "......\nPrzepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "This has never been an issue before.\nWhat's going on with ya!?",
+      "pl": "Nigdy wcześniej nie było z tym problemu.\nCo się z tobą dzieje?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Remember the other day when ya mentioned addin' a new stop\nto our service?",
+      "pl": "Pamiętasz, jak przedwczoraj wspominałeś o dodaniu nowego\nprzystanku\ndo naszej trasy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Well, I started wonderin' about the best place to add a new one...\nI thought I'd better do some research on the local area...",
+      "pl": "No więc zastanawiałem się, gdzie najlepiej dodać nowy\nprzystanek...\nPomyślałem, że warto zbadać okolicę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "So that's why you were visiting those different shops...",
+      "pl": "Więc dlatego odwiedzałeś te różne sklepy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I've narrowed it down to either <Color:255,200,200,255>Yasaka Shrine<Color:Default> east of here,\nor <Color:255,200,200,255>Nagayamachi<Color:Default> in the center of town. Both seem like great\nnew stops to add. But I still can't decide between those two.",
+      "pl": "Zawęziłem wybór do <Color:255,200,200,255>Świątyni Yasaka<Color:Default> na wschód odtąd, albo\n<Color:255,200,200,255>Nagayamachi<Color:Default> w centrum miasta. Oba wydają się świetnymi nowymi\nprzystankami. Ale nadal nie mogę się zdecydować między tymi dwoma."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "<Color:255,200,200,255>Yasaka Shrine<Color:Default> or <Color:255,200,200,255>Nagayamachi<Color:Default>, huh...",
+      "pl": "<Color:255,200,200,255>Świątynia Yasaka<Color:Default> albo <Color:255,200,200,255>Nagayamachi<Color:Default>, hmm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "<Color:255,200,200,255>Yasaka Shrine<Color:Default>'s a bit far, so plenty of customers would appreciate\na stop there. On the other hand, <Color:255,200,200,255>Nagayamachi<Color:Default>'s close to the shogi\nparlor and the general store... Both options sound great!",
+      "pl": "<Color:255,200,200,255>Świątynia Yasaka<Color:Default> jest trochę dalej, więc wielu klientów doceniłoby\nprzystanek tam. Z drugiej strony, <Color:255,200,200,255>Nagayamachi<Color:Default> jest blisko salonu\nshogi i sklepu ogólnego... Oba rozwiązania brzmią świetnie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Oh, I've got it!\nYou choose! Where should our new stop be?",
+      "pl": "O, mam! Ty wybierz! Gdzie powinien być nasz nowy\nprzystanek?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "How about Yasaka Shrine?",
+      "pl": "Jakbyś chciał, to Świątynia Yasaka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "...Yasaka Shrine, huh...",
+      "pl": "...Świątynia Yasaka, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "...All right! Yasaka Shrine it is, then!",
+      "pl": "...Dobrze! Świątynia Yasaka, niech tak będzie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "And if the two of us keep working hard together, we could even\nbuild the other stop in Nagayamachi someday! Yeah!?",
+      "pl": "A jeśli obaj będziemy ciężko pracować, to może kiedyś\nzbudujemy kolejny przystanek w Nagayamachi! Tak?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "...Ah, that's true!",
+      "pl": "...Ach, racja!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Then there's no time to lose!\nLet's take this fine gentleman over to Yasaka Shrine!",
+      "pl": "W takim razie nie ma czasu do stracenia!\nZabierzmy tego szanownego pana do Świątyni Yasaka!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Heh. Sure, go ahead.",
+      "pl": "Heh. Jasne, proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Heading to our new stop now!\nYasaka Shrine, here we come~!",
+      "pl": "Wyruszamy do nowego miejsca!\nŚwiątynia Yasaka, nadchodzimy~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "How about Nagayamachi?",
+      "pl": "A co z Nagayamachi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "...Nagayamachi, huh...",
+      "pl": "...Nagayamachi, hmm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "...All right! Nagayamachi it is, then!",
+      "pl": "...Dobrze! Zatem niech będzie Nagayamachi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "And if the two of us keep working hard together, we could even\nbuild the other stop at Yasaka Shrine someday! Yeah!?",
+      "pl": "A jeśli obaj będziemy ciężko pracować, to może kiedyś\nzbudujemy kolejny punkt właśnie przy Świątyni Yasaka! Tak?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "...Ah, that's true!",
+      "pl": "...Ach, racja!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Then there's no time to lose!\nLet's take this fine gentleman over to Nagayamachi!",
+      "pl": "W takim razie nie ma czasu do stracenia!\nZabierzmy tego szanownego pana do Nagayamachi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Heh. Sure, go ahead.",
+      "pl": "Heh. Jasne, proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Heading to our new stop now!\nNagayamachi, here we come~!",
+      "pl": "Wyruszamy do nowego miejsca!\nNagayamachi, nadchodzimy~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "He'll be back any minute now!\nPlease hang on just a bit longer...",
+      "pl": "Powinien wrócić za chwilę!\nProszę, jeszcze chwilę poczekać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You've been saying that for a while now, but your partner still\nhasn't shown up!",
+      "pl": "Mówisz to już od jakiegoś czasu, ale twój wspólnik wciąż\nnie przybył!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Forget it. I'm in a hurry, so I think I'll take a different palanquin.",
+      "pl": "Nie obchodzi mnie to. Śpieszę się, więc chyba wezmę inny\npalankin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "P-Please be patient, sir!",
+      "pl": "P-Proszę, panie, trochę cierpliwości!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yasaka Shrine",
+      "pl": "Świątynia Yasaka"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Nagayamachi",
+      "pl": "Nagayamachi"
+    }
+  ]
+}

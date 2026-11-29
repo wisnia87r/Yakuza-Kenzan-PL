@@ -1,0 +1,38 @@
+{
+  "file": "samurai00000011.msg",
+  "speakers_hint": [
+    "Bloodthirsty Ronin"
+  ],
+  "line_count": 4,
+  "word_count": 50,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I bear no grudge against you, but you will fall to my sword!\nI'll paint the road red with your blood and guts!!",
+      "pl": "Nie mam do ciebie żalu, lecz upadniesz pod moim mieczem!\nZbroję drogę twoją krwią i flakami!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh...\nWhen I die, no one will come to collect my corpse...",
+      "pl": "Ugh...\nKiedy umrę, nikt nie odbierze mojego ciała..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ugh...\nWhen I die, no one will come to collect my corpse...",
+      "pl": "Ugh...\nKiedy umrę, nikt nie odbierze mojego ciała..."
+    }
+  ]
+}

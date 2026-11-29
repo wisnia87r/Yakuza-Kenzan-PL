@@ -1,0 +1,25 @@
+{
+  "file": "uid01020450.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm, that guy...)",
+      "pl": "(Hm, ten gość...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...That's \"Monnosuke of Rakugai\" and his cronies...\n He's the guy who opened an illegal gambling den and\n ended up killing most of his customers.)",
+      "pl": "(...To \"Monnosuke z Rakugai\" i jego ludzie...\n To on otworzył nielegalny dom hazardowy i\n pozabijał większość klientów.)"
+    }
+  ]
+}

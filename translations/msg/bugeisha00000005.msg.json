@@ -1,0 +1,59 @@
+{
+  "file": "bugeisha00000005.msg",
+  "speakers_hint": [
+    "Keen-Nosed Duelist"
+  ],
+  "line_count": 7,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hold on for just a moment...",
+      "pl": "Zaczekaj chwilę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I recognize that scent of yours.\nIt's the scent of a true \"monster of the sword.\"",
+      "pl": "Czuję twój zapach.\nTo woń prawdziwego „demona miecza”."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Let's have a duel right here!! H'YAAAH!!",
+      "pl": "Zmierzmy się tutaj i teraz!! H'YAAAH!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Guh... What incredible skill...",
+      "pl": "Guh... Co za umiejętności..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Farewell...",
+      "pl": "Żegnaj..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "What incredible skill...",
+      "pl": "Co za umiejętności..."
+    }
+  ]
+}

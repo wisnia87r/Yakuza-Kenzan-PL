@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000004.msg",
+  "speakers_hint": [
+    "Lecturing Bushi"
+  ],
+  "line_count": 6,
+  "word_count": 50,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Aha! Caught you slacking!\nA real bushi must live as though he's always on the battlefield!",
+      "pl": "Aha! Zastaję cię na lenistwie!\nPrawdziwy bushi powinien żyć tak, jakby nieustannie\ntoczyły się walki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "All right... Time to teach you a lesson!\nAssume your stance!",
+      "pl": "Dobrze... Czas dać ci nauczkę!\nZajmij odpowiednią pozycję!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "*huff*... *huff*... That's it.\nDon't forget that feeling. Always stay ready.",
+      "pl": "*sapnięcie*... *sapnięcie*... Właśnie tak.\nNie zapomnij tego uczucia. Zawsze bądź gotowy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Until next time. Goodbye for now.",
+      "pl": "Do zobaczenia. Na razie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Until next time.",
+      "pl": "Do zobaczenia."
+    }
+  ]
+}

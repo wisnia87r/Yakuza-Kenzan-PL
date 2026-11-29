@@ -1,0 +1,38 @@
+{
+  "file": "touzoku00000017.msg",
+  "speakers_hint": [
+    "Dishonorable Bandit"
+  ],
+  "line_count": 4,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "It's impossible to make a livin' with strong guys like you 'round!",
+      "pl": "Nie da się zarobić na życie, mając w pobliżu takich\nsiłaczy jak ty!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Just take this and let me go, will ya?",
+      "pl": "Weź to i daruj mnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz tu <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Maybe it's time I got an honest job...",
+      "pl": "Może czas znaleźć uczciwą robotę..."
+    }
+  ]
+}

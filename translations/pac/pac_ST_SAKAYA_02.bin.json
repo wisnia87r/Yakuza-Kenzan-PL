@@ -1,0 +1,78 @@
+{
+  "file": "pac_ST_SAKAYA_02.bin",
+  "count": 9,
+  "entries": [
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Keep 'em coming!",
+      "pl": "Nalejaj dalej!"
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm startin' to get hungry...",
+      "pl": "Zaczyna mi się robić głodno..."
+    },
+    {
+      "entry_idx": 16,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "It's nice to have a drink in peace...",
+      "pl": "Miło popijać w spokoju…"
+    },
+    {
+      "entry_idx": 19,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hey!\nLet's get some more booze over here!",
+      "pl": "Hej!\nPrzynieście więcej alkoholu!"
+    },
+    {
+      "entry_idx": 23,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "All right, it's time to drink!!",
+      "pl": "No dobrze, czas na drinka!!"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Oh~ Who's a good boy?",
+      "pl": "Och~ Kto jest grzecznym pieskiem?"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 1,
+      "en": "I see!\nYou want some chicken, do ya!?",
+      "pl": "Rozumiem!\nChcesz trochę kurczaka, co?"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 2,
+      "en": "You're in high spirits today, aren't ya, little guy!",
+      "pl": "W dobrym dziś nastroju, co, maluchu!"
+    },
+    {
+      "entry_idx": 43,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 3,
+      "en": "Oh~\nYou're a cute little thing, aren't ya?",
+      "pl": "Och~\nJesteś uroczą istotką, prawda?"
+    }
+  ]
+}

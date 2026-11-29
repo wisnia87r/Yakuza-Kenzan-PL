@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000016.msg",
+  "speakers_hint": [
+    "Deranged Samurai"
+  ],
+  "line_count": 5,
+  "word_count": 57,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Here's my three steps...\nStep one... Choose someone to pick a fight with.\nStep two... Take out my anger on them.",
+      "pl": "Mam trzy kroki...\nPierwszy krok... Wybierz kogoś do walki.\nDrugi krok... Wylej na niego swój gniew."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Step three... Forget why I was even angry.\nJust stay quiet and let me cut you down, you bastard!",
+      "pl": "Trzeci krok... Zapomnij, co mnie w ogóle rozzłościło!\nMilcz i pozwól, że cię pokonam, ty łajdaku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "It was my fault...\nIt was all my fault...",
+      "pl": "To była moja wina...\nCała wina spoczywa na mnie..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "It was all my fault...",
+      "pl": "To była cała moja wina..."
+    }
+  ]
+}

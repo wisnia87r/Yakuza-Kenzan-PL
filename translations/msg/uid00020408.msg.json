@@ -1,0 +1,239 @@
+{
+  "file": "uid00020408.msg",
+  "speakers_hint": [
+    "Keisuke",
+    "Kiryu",
+    "Kyorokyoro",
+    "Mob",
+    "Man Passing By",
+    "01020433"
+  ],
+  "line_count": 32,
+  "word_count": 256,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah, it's you again. Hello.\nDo you need something?",
+      "pl": "Ach, znowu ty. Witam.\nCzego potrzebujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, I came across this sword.\nI thought I'd give it to you.",
+      "pl": "Nie, natknąłem się na ten miecz.\nChciałem ci go dać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hm? What is it?",
+      "pl": "Hm? Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "It's a sword that's said to attract people.\nThey say it'll make your business thrive if you own it.",
+      "pl": "To miecz, który ponoć przyciąga ludzi.\nMówią, że jeśli się go posiada, interesy rozkwitają."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You handed over the <Color:255,255,200,255>Beckoning Sword<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Kuszący Miecz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Ya sure about that?\nThank you so much.\nHuh... Let's see.",
+      "pl": "Naprawdę jesteś tego pewien?\nBardzo dziękuję.\nHuh... Sprawdźmy to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "*rumble rumble*...",
+      "pl": "*grzmot*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Huh?\nWhat was that...?",
+      "pl": "Huh?\nCo to było...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "*rumble rumble*...",
+      "pl": "*grzmot*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "C-Customers!\nThis sword really works!",
+      "pl": "K-Klienci!\nTen miecz naprawdę działa!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Hey! We'll kill you!",
+      "pl": "Hej! Zabijemy cię!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Wel... come...\nW-What can I... do for... you... all?",
+      "pl": "W-Witamy...\nC-Co mogę dla was... zrobić...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Huh!?",
+      "pl": "Huh!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "H-Hold on a second!\nW-What's going on here!?",
+      "pl": "P-Poczekajcie chwilę!\nC-Co się tutaj dzieje!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "(...So that's why that merchant was so desperate to sell it...)",
+      "pl": "(...Właśnie dlatego ten kupiec tak bardzo chciał go\nsprzedać...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Hey, don't just stand there! Do something!",
+      "pl": "Hej, nie stój tak! Zrób coś!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "R-Right.",
+      "pl": "T-Tak."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Go ahead, say it again!",
+      "pl": "No, powiedz to jeszcze raz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "A-Again?\nUm, w-with this salt... no matter how bad your wife's\ncooking is... it'll taste great...",
+      "pl": "J-Jeszcze raz?\nUm, z tą solą... nieważne jak źle gotuje twoja żona...\nbędzie smakować wybornie..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You sayin' my wife's cooking is bad!?\nHm!? What the hell's your problem!?",
+      "pl": "Mówisz, że moja żona źle gotuje!?\nHm!? Co masz do tego!?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "N-No, that's not what I meant...",
+      "pl": "N-Nie, nie o to mi chodziło..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I'm never coming back to this shop again!",
+      "pl": "Nigdy więcej tu nie wrócę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "*sigh*...",
+      "pl": "*wzdycha*..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Ah, it's nothing... I'm pretty clumsy with my words, is all...\nBecause of that, business isn't going so well.",
+      "pl": "Ach, nic takiego... Po prostu niezgrabnie się wyrażam,\nto wszystko...\nPrzez to interesy nie bardzo idą."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "I'm really confident in my products, though...\nHere, try this.",
+      "pl": "Ale naprawdę wierzę w jakość moich produktów...\nProszę, spróbuj tego."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Hm? Sure.\n...That's delicious!",
+      "pl": "Hm? Pewnie.\n...Pyszne!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Right? When it comes to choosing products, I'm second to none.\nBut unfortunately, I'm just not good at talking to customers...\nI can't get my sales pitches across properly.",
+      "pl": "No widzisz? Jeśli chodzi o wybór towarów, nie mam sobie\nrównych. Niestety, po prostu nie potrafię rozmawiać\nz klientami... Nie mogę przekonać ich do zakupu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "*sigh*... I'm jealous of Hanaoka.",
+      "pl": "*wzdycha*... Zazdroszczę Hanaoce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Hanaoka?",
+      "pl": "Hanaoka?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "The owner of the shop next door. He's a real smooth-talker.\nIf only I could be like that...",
+      "pl": "Właściciel sklepu obok. To prawdziwy mistrz perswazji.\nGdybym tylko mógł być taki jak on..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "(Hanaoka's a smooth-talker...?)",
+      "pl": "(Hanaoka to mistrz gaduły...?)"
+    }
+  ]
+}

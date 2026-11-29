@@ -1,0 +1,241 @@
+{
+  "cutscene": "c11_0100",
+  "par_file": "USRDIR/bin/auth/c11_0100/c11_0100.par",
+  "cmn_par": "C11_0100_cmn.par",
+  "line_count": 29,
+  "word_count": 178,
+  "entries": [
+    {
+      "track_offset": 34260,
+      "index": 0,
+      "start_frame": 379,
+      "end_frame": 484,
+      "en": "It's been a while, Kazumanosuke.",
+      "pl": "Dawno cię nie widziałem, Kazumanosuke."
+    },
+    {
+      "track_offset": 34260,
+      "index": 1,
+      "start_frame": 540,
+      "end_frame": 634,
+      "en": "I-It's you... from back then...",
+      "pl": "T-Ty... to ty... ten sam sprzed lat..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 2,
+      "start_frame": 643,
+      "end_frame": 784,
+      "en": "Much time has passed since we last met...",
+      "pl": "Minęło wiele czasu od ostatniego spotkania..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 3,
+      "start_frame": 789,
+      "end_frame": 912,
+      "en": "You're... Sekishusai...",
+      "pl": "To... Sekishusai..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 4,
+      "start_frame": 954,
+      "end_frame": 1049,
+      "en": "You haven't changed a bit.",
+      "pl": "W ogóle się nie zmieniłeś."
+    },
+    {
+      "track_offset": 34260,
+      "index": 5,
+      "start_frame": 1053,
+      "end_frame": 1158,
+      "en": "Still the same honest face.",
+      "pl": "Wciąż masz tę samą szczera twarz."
+    },
+    {
+      "track_offset": 34260,
+      "index": 6,
+      "start_frame": 1159,
+      "end_frame": 1210,
+      "en": "Forgive me...",
+      "pl": "Wybacz mi..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 7,
+      "start_frame": 1236,
+      "end_frame": 1389,
+      "en": "I'm too surprised to get carried away by our reunion.",
+      "pl": "Jestem zbyt zaskoczony, by dać się ponieść emocjom."
+    },
+    {
+      "track_offset": 34260,
+      "index": 8,
+      "start_frame": 1389,
+      "end_frame": 1463,
+      "en": "Well, that's understandable.",
+      "pl": "Rozumiem to."
+    },
+    {
+      "track_offset": 34260,
+      "index": 9,
+      "start_frame": 1470,
+      "end_frame": 1588,
+      "en": "You came here knowing nothing, after all.",
+      "pl": "Przecież przybyłeś tutaj, nie wiedząc o niczym."
+    },
+    {
+      "track_offset": 34260,
+      "index": 10,
+      "start_frame": 1600,
+      "end_frame": 1696,
+      "en": "Sorry, but could you explain what's going on?",
+      "pl": "Przepraszam, ale czy mógłbyś mi to wyjaśnić?"
+    },
+    {
+      "track_offset": 34260,
+      "index": 11,
+      "start_frame": 1697,
+      "end_frame": 1855,
+      "en": "If memory serves, it was four years ago...",
+      "pl": "Jeśli dobrze pamiętam, to było cztery lata temu..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 12,
+      "start_frame": 1863,
+      "end_frame": 1949,
+      "en": "When you and I first crossed paths.",
+      "pl": "Kiedy nasze drogi się po raz pierwszy skrzyżowały."
+    },
+    {
+      "track_offset": 34260,
+      "index": 13,
+      "start_frame": 1950,
+      "end_frame": 2013,
+      "en": "Yeah, that's right.",
+      "pl": "Tak, zgadza się."
+    },
+    {
+      "track_offset": 34260,
+      "index": 14,
+      "start_frame": 2037,
+      "end_frame": 2212,
+      "en": "You saved my life, and then guided me to Gion.",
+      "pl": "Uratowałeś mi życie i poprowadziłeś do Gion."
+    },
+    {
+      "track_offset": 34260,
+      "index": 15,
+      "start_frame": 2213,
+      "end_frame": 2363,
+      "en": "In truth, I was on a journey of my own back then.",
+      "pl": "Wprawdzie sam wtedy wyruszyłem w podróż."
+    },
+    {
+      "track_offset": 34260,
+      "index": 16,
+      "start_frame": 2410,
+      "end_frame": 2579,
+      "en": "A journey to thwart the plans of my son, Yagyu Munenori.",
+      "pl": "Wyruszam, by pokrzyżować plany mojego syna, Yagyu Munenoriego."
+    },
+    {
+      "track_offset": 34260,
+      "index": 17,
+      "start_frame": 2594,
+      "end_frame": 2664,
+      "en": "Yagyu Munenori...",
+      "pl": "Yagyu Munenori..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 18,
+      "start_frame": 2682,
+      "end_frame": 2776,
+      "en": "Yes, Yagyu Munenori...",
+      "pl": "Tak, Yagyu Munenori..."
+    },
+    {
+      "track_offset": 34260,
+      "index": 19,
+      "start_frame": 2781,
+      "end_frame": 2930,
+      "en": "He serves as the Tokugawa Clan's Chief Swordmaster.",
+      "pl": "Pełni funkcję głównego mistrza miecza klanu Tokugawa."
+    },
+    {
+      "track_offset": 34260,
+      "index": 20,
+      "start_frame": 3023,
+      "end_frame": 3111,
+      "en": "What, you don't know of him?",
+      "pl": "Co, nie wiesz o nim?"
+    },
+    {
+      "track_offset": 34260,
+      "index": 21,
+      "start_frame": 3123,
+      "end_frame": 3248,
+      "en": "No, I'm not the most informed on current affairs.",
+      "pl": "Nie, nie śledzę zbyt uważnie bieżących spraw."
+    },
+    {
+      "track_offset": 34260,
+      "index": 22,
+      "start_frame": 3280,
+      "end_frame": 3332,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 34260,
+      "index": 23,
+      "start_frame": 3333,
+      "end_frame": 3443,
+      "en": "Perhaps you'll understand if I put it this way.",
+      "pl": "Może wyjaśnię to prościej."
+    },
+    {
+      "track_offset": 34260,
+      "index": 24,
+      "start_frame": 3457,
+      "end_frame": 3648,
+      "en": "He is Marume Nagayoshi's master and your sworn enemy....",
+      "pl": "Jest mistrzem Marume Nagayoshiego i twoim zaprzysiężonym wrogiem…"
+    },
+    {
+      "track_offset": 34260,
+      "index": 25,
+      "start_frame": 3652,
+      "end_frame": 3712,
+      "en": "My sworn enemy?",
+      "pl": "Zaprzysiężonym wrogiem?"
+    },
+    {
+      "track_offset": 34260,
+      "index": 26,
+      "start_frame": 3775,
+      "end_frame": 3839,
+      "en": "You don't mean...!",
+      "pl": "Nie możesz tego mówić…!"
+    },
+    {
+      "track_offset": 34260,
+      "index": 27,
+      "start_frame": 3842,
+      "end_frame": 3933,
+      "en": "Yes, Sasaki Kojiro...",
+      "pl": "Tak, Sasaki Kojiro…"
+    },
+    {
+      "track_offset": 34260,
+      "index": 28,
+      "start_frame": 3982,
+      "end_frame": 4129,
+      "en": "He is the other face of my son, Yagyu Munenori.",
+      "pl": "On jest drugą stroną mojego syna, Yagyu Munenoriego."
+    }
+  ]
+}

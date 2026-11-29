@@ -1,0 +1,36 @@
+{
+  "file": "uid017c02ce.msg",
+  "speakers_hint": [],
+  "line_count": 4,
+  "word_count": 76,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Certain Death - Devastating Duo<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Pewną Śmierć - Niszczycielski Duet<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by a farmer pinned against a tree by a bull's\nhorns. It can be performed on an enemy with their back to a wall.",
+      "pl": "Technika zainspirowana rolnikiem przypartym do drzewa przez\nrogi wołu. Można ją wykonać na przeciwniku, który ma plecami\ndo ściany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Raging Bull<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Ostrz - Wściekły Byk<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A technique inspired by a bull building up and releasing all its\npower in a single charge. It can be performed when Heat is at\nits maximum level and an enemy is some distance away.",
+      "pl": "Technika zainspirowana wołem, który gromadzi całą swoją moc\ni uwalnia ją w jednym szarżowaniu. Można ją wykonać, gdy pasek\nHeat jest na maksimum, a wróg znajduje się w pewnej odległości."
+    }
+  ]
+}

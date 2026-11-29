@@ -1,0 +1,52 @@
+{
+  "file": "uid00b00062.msg",
+  "speakers_hint": [
+    "Exchanger"
+  ],
+  "line_count": 6,
+  "word_count": 60,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You can redeem your points for prizes here, sir.\nOf course, you can also exchange them for money.",
+      "pl": "Pan może wymienić swoje punkty na nagrody tutaj.\nOczywiście, może je również wymienić na pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "All right then.\nCome back anytime.",
+      "pl": "Dobrze zatem.\nZajrzyj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Certainly, sir.\nI'll exchange your 1000 points for 1両.",
+      "pl": "Oczywiście, panie.\nWymienię panu 1000 punktów na 1 両."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że wkrótce pana zobaczymy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Certainly, sir.\nI'll exchange your 1萬0000 points for 10両.",
+      "pl": "Oczywiście, panie.\nWymienię panu 1萬0000 punktów na 10 両."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że wkrótce pana zobaczymy."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "cutscene": "c03_0030",
+  "par_file": "USRDIR/bin/auth/c03_0030/c03_0030.par",
+  "cmn_par": "C03_0030_cmn.par",
+  "line_count": 6,
+  "word_count": 12,
+  "entries": [
+    {
+      "track_offset": 64064,
+      "index": 0,
+      "start_frame": 249,
+      "end_frame": 294,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 64064,
+      "index": 1,
+      "start_frame": 497,
+      "end_frame": 552,
+      "en": "Musashi-chan!",
+      "pl": "Musashi-chan!"
+    },
+    {
+      "track_offset": 64064,
+      "index": 2,
+      "start_frame": 564,
+      "end_frame": 683,
+      "en": "Take care of my sister for me!",
+      "pl": "Zadbaj o moją siostrę, proszę!"
+    },
+    {
+      "track_offset": 64064,
+      "index": 3,
+      "start_frame": 716,
+      "end_frame": 766,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 64064,
+      "index": 4,
+      "start_frame": 903,
+      "end_frame": 946,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 64064,
+      "index": 5,
+      "start_frame": 1023,
+      "end_frame": 1096,
+      "en": "Majimaaaaa!",
+      "pl": "Majimaaaaa!"
+    }
+  ]
+}

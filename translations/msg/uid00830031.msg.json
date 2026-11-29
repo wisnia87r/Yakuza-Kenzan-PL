@@ -1,0 +1,25 @@
+{
+  "file": "uid00830031.msg",
+  "speakers_hint": [
+    "Gossiping Playboy",
+    "Penniless Playboy"
+  ],
+  "line_count": 2,
+  "word_count": 42,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Have you heard?\nApparently Gion's hosting a very special guest right now.",
+      "pl": "Słyszałeś?\nPodobno w Gionie gości teraz bardzo ważny gość."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I heard he rented out an entire ageya and threw a wild party,\nwith all the drinking and singing you could imagine.\nUgh... Man, am I jealous of that guy.",
+      "pl": "Słyszałem, że wynajął całą ageyę i urządził tam szaloną\nimprezę, pełną pijaństwa i śpiewu. Ugh... Jak mi go\nzazdrościć!"
+    }
+  ]
+}

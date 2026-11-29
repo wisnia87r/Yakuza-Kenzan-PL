@@ -1,0 +1,6608 @@
+{
+  "file": "eboot_ui",
+  "count": 811,
+  "entries": [
+    {
+      "id": 0,
+      "ptrs": [
+        "0xe18700"
+      ],
+      "en": "Opponent",
+      "pl": "Przeciwnik"
+    },
+    {
+      "id": 1,
+      "ptrs": [
+        "0xe18704"
+      ],
+      "en": "%d-round match",
+      "pl": "Mecz %d-rundowy"
+    },
+    {
+      "id": 2,
+      "ptrs": [
+        "0xe18708"
+      ],
+      "en": "Result",
+      "pl": "Wynik"
+    },
+    {
+      "id": 3,
+      "ptrs": [
+        "0xe1870c"
+      ],
+      "en": "Four Pairs",
+      "pl": "Cztery Pary"
+    },
+    {
+      "id": 4,
+      "ptrs": [
+        "0xe18710"
+      ],
+      "en": "Four of a Kind",
+      "pl": "Poker Królewski"
+    },
+    {
+      "id": 5,
+      "ptrs": [
+        "0xe18714"
+      ],
+      "en": "Junk",
+      "pl": "Szrot"
+    },
+    {
+      "id": 6,
+      "ptrs": [
+        "0xe18718"
+      ],
+      "en": "Poetry Ribbons",
+      "pl": "Wstążki Poetyckie"
+    },
+    {
+      "id": 7,
+      "ptrs": [
+        "0xe1871c"
+      ],
+      "en": "Variety",
+      "pl": "Różnorodność"
+    },
+    {
+      "id": 8,
+      "ptrs": [
+        "0xe18720"
+      ],
+      "en": "Blue Poetry Ribbons",
+      "pl": "Niebieskie Wstążki Poetyckie"
+    },
+    {
+      "id": 9,
+      "ptrs": [
+        "0xe18724"
+      ],
+      "en": "Red Poetry Ribbons",
+      "pl": "Czerwone Wstążki Poetyckie"
+    },
+    {
+      "id": 10,
+      "ptrs": [
+        "0xe18728"
+      ],
+      "en": "Boar, Deer, Butterfly",
+      "pl": "Dzik, Jeleń, Motyl"
+    },
+    {
+      "id": 11,
+      "ptrs": [
+        "0xe1872c"
+      ],
+      "en": "Moon Viewing",
+      "pl": "Oglądanie Księżyca"
+    },
+    {
+      "id": 12,
+      "ptrs": [
+        "0xe18730"
+      ],
+      "en": "Cherry Blossom Viewing",
+      "pl": "Oglądanie Kwitnących Wiśni"
+    },
+    {
+      "id": 13,
+      "ptrs": [
+        "0xe18734"
+      ],
+      "en": "Three Lights",
+      "pl": "Trzy Światła"
+    },
+    {
+      "id": 14,
+      "ptrs": [
+        "0xe18738"
+      ],
+      "en": "Rainy Four Lights",
+      "pl": "Deszczowe Cztery Światła"
+    },
+    {
+      "id": 15,
+      "ptrs": [
+        "0xe1873c"
+      ],
+      "en": "Four Lights",
+      "pl": "Cztery Światła"
+    },
+    {
+      "id": 16,
+      "ptrs": [
+        "0xe18740"
+      ],
+      "en": "Five Lights",
+      "pl": "Pięć Świateł"
+    },
+    {
+      "id": 17,
+      "ptrs": [
+        "0xe18744"
+      ],
+      "en": "Total: %d point(s)",
+      "pl": "Razem: %d punktów"
+    },
+    {
+      "id": 18,
+      "ptrs": [
+        "0xe18748",
+        "0xe1874c"
+      ],
+      "en": "%d point(s)",
+      "pl": "%d punktów"
+    },
+    {
+      "id": 19,
+      "ptrs": [
+        "0xe18750"
+      ],
+      "en": "%2d pts",
+      "pl": "%2d pkt"
+    },
+    {
+      "id": 20,
+      "ptrs": [
+        "0xe18754",
+        "0xe18758"
+      ],
+      "en": "Month %d",
+      "pl": "Miesiąc %d"
+    },
+    {
+      "id": 21,
+      "ptrs": [
+        "0xe1875c"
+      ],
+      "en": "Rounds",
+      "pl": "Rundy"
+    },
+    {
+      "id": 22,
+      "ptrs": [
+        "0xe18760"
+      ],
+      "en": "Moon Viewing &\nCherry Blossom Viewing",
+      "pl": "Podziwianie Księżyca\n i Kwitnących Wiśni"
+    },
+    {
+      "id": 23,
+      "ptrs": [
+        "0xe18764"
+      ],
+      "en": "Foolish Yotaro",
+      "pl": "Głupi Yotaro"
+    },
+    {
+      "id": 24,
+      "ptrs": [
+        "0xe18768"
+      ],
+      "en": "Mediocre Heikichi",
+      "pl": "Przeciętny Heikichi"
+    },
+    {
+      "id": 25,
+      "ptrs": [
+        "0xe1876c"
+      ],
+      "en": "Master Genbei",
+      "pl": "Mistrz Genbei"
+    },
+    {
+      "id": 26,
+      "ptrs": [
+        "0xe18770"
+      ],
+      "en": "Gambler Masagoro",
+      "pl": "Hazardzista Masagoro"
+    },
+    {
+      "id": 27,
+      "ptrs": [
+        "0xe18774"
+      ],
+      "en": "Ham Actor",
+      "pl": "Przesadny aktor"
+    },
+    {
+      "id": 28,
+      "ptrs": [
+        "0xe18778"
+      ],
+      "en": "両 Actor",
+      "pl": "Aktor za ryo"
+    },
+    {
+      "id": 29,
+      "ptrs": [
+        "0xe1877c"
+      ],
+      "en": "This tracks your progress in eating and drinking at every restaurant\nin Kyoto. Eat or drink every item on this list to complete it.",
+      "pl": "Ten rejestr śledzi postępy w jedzeniu i piciu we wszystkich restauracjach\n w Kioto. Zjedz lub wypij każdy z elementów na liście, aby go ukończyć."
+    },
+    {
+      "id": 30,
+      "ptrs": [
+        "0xe18780"
+      ],
+      "en": "This tracks your progress in opening every storage locker in Gion.\nCollect the keys scattered over Kyoto and unlock their lockers to complete this.",
+      "pl": "Ten rejestr śledzi postępy w otwieraniu wszystkich skrytek w Gion.\nZbierz klucze rozrzucone po Kioto i odblokuj ich skrytki, aby go ukończyć."
+    },
+    {
+      "id": 31,
+      "ptrs": [
+        "0xe18784"
+      ],
+      "en": "This tracks which opponents you have defeated in tournaments at the Hozoin.\nDefeat all opponents at least once to complete this.",
+      "pl": "Ten rejestr śledzi przeciwników, których pokonałeś na turniejach w Hozoin.\nPokonaj każdego przeciwnika przynajmniej raz, aby go ukończyć."
+    },
+    {
+      "id": 32,
+      "ptrs": [
+        "0xe18788"
+      ],
+      "en": "This tracks which Heat Actions you have used.\nPerform all Heat Actions to complete this list.\nPlease keep in mind similar Heat Actions may be listed separately.",
+      "pl": "Ten rejestr śledzi, jakich ciosów specjalnych (Heat Action) użyłeś.\nWykonaj wszystkie ciosy specjalne, aby ukończyć tę listę.\nPamiętaj, że podobne ciosy specjalne mogą być wyszczególnione oddzielnie."
+    },
+    {
+      "id": 33,
+      "ptrs": [
+        "0xe1878c"
+      ],
+      "en": "This tracks all the techniques and Heat Actions you have learned through\nTraining and Revelations. Learn every ability to complete this list.",
+      "pl": "Ten rejestr śledzi wszystkie techniki i ciosy specjalne, których nauczyłeś się\npoprzez treningi i objawienia. Opanuj każdą umiejętność, aby ukończyć tę listę."
+    },
+    {
+      "id": 34,
+      "ptrs": [
+        "0xe18790"
+      ],
+      "en": "This tracks the weapons you have acquired. Collect every weapon viewable\nin the Equipment menu to complete this list.\nEven if you discard or sell a weapon, your progress here does not roll back.",
+      "pl": "Ten rejestr śledzi broń, którą zdobyłeś. Zbierz całą broń widoczną\nw menu wyposażenia, aby ukończyć tę listę.\nNawet jeśli odrzucisz lub sprzedasz broń, postępy tutaj nie zostaną cofnięte."
+    },
+    {
+      "id": 35,
+      "ptrs": [
+        "0xe18794"
+      ],
+      "en": "This tracks your progress in winning over the yujo of the Azamiya and\nthe Yumejiya in Gion.\nRaise each yujo's hearts to 20 and resolve their final events to complete this.",
+      "pl": "Ten rejestr śledzi postępy w zdobywaniu serc yujo z Azamiyi\ni Yumejiya w Gion.\nPodnieś serca każdej yujo do 20 i rozwiąż ich ostateczne wydarzenia, aby go ukończyć."
+    },
+    {
+      "id": 36,
+      "ptrs": [
+        "0xe18798"
+      ],
+      "en": "This tracks which inventions have been developed.\nBy assisting the inventor, you can develop new inventions.\nDevelop all possible inventions to complete this.",
+      "pl": "Ten rejestr śledzi, które wynalazki zostały opracowane.\nPomagając wynalazcy, możesz opracować nowe wynalazki.\nOpracuj wszystkie możliwe wynalazki, aby go ukończyć."
+    },
+    {
+      "id": 37,
+      "ptrs": [
+        "0xe1879c"
+      ],
+      "en": "This tracks your progress in various minigames offered at gambling spots,\nageya and trainers all across the capital of Kyo.\nFulfill the conditions listed for each minigame to complete this.",
+      "pl": "Ten rejestr śledzi postępy w różnych minigramach oferowanych w miejscach hazardowych, ageya i u trenerów w całej stolicy Kioto.\nSpełnij warunki wymienione dla każdej minigry, aby go ukończyć."
+    },
+    {
+      "id": 38,
+      "ptrs": [
+        "0xe187a0"
+      ],
+      "en": "Clear Data",
+      "pl": "Wymaż Dane"
+    },
+    {
+      "id": 39,
+      "ptrs": [
+        "0xe187b0"
+      ],
+      "en": "If they catch me and find out I'm Miyamoto Musashi, I'll definitely be beheaded.\nI have no choice but to shake off these government officials...",
+      "pl": "Jeśli mnie złapią i odkryją, że jestem Miyamoto Musashim, na pewno\nstracą mi głowę. Nie mam innego wyjścia, jak tylko zgubić tych urzędników..."
+    },
+    {
+      "id": 40,
+      "ptrs": [
+        "0xe187b4"
+      ],
+      "en": "I'm taking a leisurely stroll through the capital city of Kyo.\nI can go wherever I want to go, and do whatever I want to do.",
+      "pl": "Spaceruję po stolicy Kioto.\nMogę iść gdzie chcę i robić, co chcę."
+    },
+    {
+      "id": 41,
+      "ptrs": [
+        "0xe187b8"
+      ],
+      "en": "Kyoto Adventure",
+      "pl": "Przygoda w Kioto"
+    },
+    {
+      "id": 42,
+      "ptrs": [
+        "0xe187bc"
+      ],
+      "en": "Inventory Full",
+      "pl": "Ekwipunek Pełny"
+    },
+    {
+      "id": 43,
+      "ptrs": [
+        "0xe187cc",
+        "0xe18ebc"
+      ],
+      "en": "Hinagiku",
+      "pl": "Hinagiku"
+    },
+    {
+      "id": 44,
+      "ptrs": [
+        "0xe187d0",
+        "0xe18ec0"
+      ],
+      "en": "Hanamaru",
+      "pl": "Hanamaru"
+    },
+    {
+      "id": 45,
+      "ptrs": [
+        "0xe187d4",
+        "0xe18ec4"
+      ],
+      "en": "Shirayuki",
+      "pl": "Shirayuki"
+    },
+    {
+      "id": 46,
+      "ptrs": [
+        "0xe187d8",
+        "0xe18ec8"
+      ],
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "id": 47,
+      "ptrs": [
+        "0xe187dc",
+        "0xe18884",
+        "0xe18c54"
+      ],
+      "en": "Kiryu",
+      "pl": "Kiryu"
+    },
+    {
+      "id": 48,
+      "ptrs": [
+        "0xe18814"
+      ],
+      "en": "Throws Left",
+      "pl": "Rzut w lewo"
+    },
+    {
+      "id": 49,
+      "ptrs": [
+        "0xe18818",
+        "0xe18840",
+        "0xe1901c",
+        "0xe19684"
+      ],
+      "en": "Total",
+      "pl": "Razem"
+    },
+    {
+      "id": 50,
+      "ptrs": [
+        "0xe1881c"
+      ],
+      "en": " point(s)",
+      "pl": "punktów"
+    },
+    {
+      "id": 51,
+      "ptrs": [
+        "0xe18820"
+      ],
+      "en": "Throw ",
+      "pl": "Rzut"
+    },
+    {
+      "id": 52,
+      "ptrs": [
+        "0xe18828"
+      ],
+      "en": "Auto-playing",
+      "pl": "Odtwarzanie automatyczne"
+    },
+    {
+      "id": 53,
+      "ptrs": [
+        "0xe1882c"
+      ],
+      "en": "<Sign:40> Auto-play",
+      "pl": "<Sign:40> Odtwarzanie automatyczne"
+    },
+    {
+      "id": 54,
+      "ptrs": [
+        "0xe18830"
+      ],
+      "en": "Bill",
+      "pl": "Rachunek"
+    },
+    {
+      "id": 55,
+      "ptrs": [
+        "0xe18834"
+      ],
+      "en": "Session Fee",
+      "pl": "Opłata za sesję"
+    },
+    {
+      "id": 56,
+      "ptrs": [
+        "0xe18838"
+      ],
+      "en": "Drinks",
+      "pl": "Napoje"
+    },
+    {
+      "id": 57,
+      "ptrs": [
+        "0xe1883c"
+      ],
+      "en": "Food",
+      "pl": "Jedzenie"
+    },
+    {
+      "id": 58,
+      "ptrs": [
+        "0xe18848"
+      ],
+      "en": "Playing Style",
+      "pl": "Styl gry"
+    },
+    {
+      "id": 59,
+      "ptrs": [
+        "0xe1884c"
+      ],
+      "en": "Handicap",
+      "pl": "Handicap"
+    },
+    {
+      "id": 60,
+      "ptrs": [
+        "0xe18850"
+      ],
+      "en": "Take Back",
+      "pl": "Cofnij"
+    },
+    {
+      "id": 61,
+      "ptrs": [
+        "0xe18854"
+      ],
+      "en": "Who would you like to play against?",
+      "pl": "Z kim chcesz zagrać?"
+    },
+    {
+      "id": 62,
+      "ptrs": [
+        "0xe18858"
+      ],
+      "en": "Which challenge will you play?",
+      "pl": "W jakie wyzwanie chcesz zagrać?"
+    },
+    {
+      "id": 63,
+      "ptrs": [
+        "0xe1885c"
+      ],
+      "en": "Are you sure you want to play this opponent?",
+      "pl": "Czy na pewno chcesz zagrać z tym przeciwnikiem?"
+    },
+    {
+      "id": 64,
+      "ptrs": [
+        "0xe18860"
+      ],
+      "en": "Kiryu　　　     %s",
+      "pl": "Kiryu　　　     %s"
+    },
+    {
+      "id": 65,
+      "ptrs": [
+        "0xe18864"
+      ],
+      "en": "%s　　　%s",
+      "pl": "%s　　　%s"
+    },
+    {
+      "id": 66,
+      "ptrs": [
+        "0xe18868"
+      ],
+      "en": "Turn %3d",
+      "pl": "Tura %3d"
+    },
+    {
+      "id": 67,
+      "ptrs": [
+        "0xe1886c"
+      ],
+      "en": "Not Available",
+      "pl": "Niedostępne"
+    },
+    {
+      "id": 68,
+      "ptrs": [
+        "0xe18870"
+      ],
+      "en": "Throw 1",
+      "pl": "Rzut 1"
+    },
+    {
+      "id": 69,
+      "ptrs": [
+        "0xe18874"
+      ],
+      "en": "Throw 2",
+      "pl": "Rzut 2"
+    },
+    {
+      "id": 70,
+      "ptrs": [
+        "0xe18878"
+      ],
+      "en": "Throw 3",
+      "pl": "Rzut 3"
+    },
+    {
+      "id": 71,
+      "ptrs": [
+        "0xe1887c"
+      ],
+      "en": "No Point",
+      "pl": "Brak punktów"
+    },
+    {
+      "id": 72,
+      "ptrs": [
+        "0xe18880"
+      ],
+      "en": "Missed",
+      "pl": "Niecelne"
+    },
+    {
+      "id": 73,
+      "ptrs": [
+        "0xe18888"
+      ],
+      "en": "Nagaharu",
+      "pl": "Nagaharu"
+    },
+    {
+      "id": 74,
+      "ptrs": [
+        "0xe1888c"
+      ],
+      "en": "Sadakichi",
+      "pl": "Sadakichi"
+    },
+    {
+      "id": 75,
+      "ptrs": [
+        "0xe18890"
+      ],
+      "en": "Matsugoro",
+      "pl": "Matsugoro"
+    },
+    {
+      "id": 76,
+      "ptrs": [
+        "0xe18894"
+      ],
+      "en": "Gambler Morizo",
+      "pl": "Hazardzista Morizo"
+    },
+    {
+      "id": 77,
+      "ptrs": [
+        "0xe18898"
+      ],
+      "en": "Pinzoro Kazuichi",
+      "pl": "Pinzoro Kazuichi"
+    },
+    {
+      "id": 78,
+      "ptrs": [
+        "0xe1889c"
+      ],
+      "en": "Botefuri Kuma",
+      "pl": "Botefuri Kuma"
+    },
+    {
+      "id": 79,
+      "ptrs": [
+        "0xe188a0"
+      ],
+      "en": "Jester Sanpei",
+      "pl": "Żartowniś Sanpei"
+    },
+    {
+      "id": 80,
+      "ptrs": [
+        "0xe188a4"
+      ],
+      "en": "Cowardly Shokichi",
+      "pl": "Żałosny Shokichi"
+    },
+    {
+      "id": 81,
+      "ptrs": [
+        "0xe188a8"
+      ],
+      "en": "Old Man Matsu",
+      "pl": "Staruszek Matsu"
+    },
+    {
+      "id": 82,
+      "ptrs": [
+        "0xe188ac"
+      ],
+      "en": "Shigoro Shichiro",
+      "pl": "Shigoro Shichiro"
+    },
+    {
+      "id": 83,
+      "ptrs": [
+        "0xe188b0"
+      ],
+      "en": "Arashi Aizo",
+      "pl": "Arashi Aizo"
+    },
+    {
+      "id": 84,
+      "ptrs": [
+        "0xe188b4",
+        "0xe18934"
+      ],
+      "en": "Old Man",
+      "pl": "Starzec"
+    },
+    {
+      "id": 85,
+      "ptrs": [
+        "0xe188b8"
+      ],
+      "en": "Shady Gambler 1",
+      "pl": "Podejrzany Hazardzista 1"
+    },
+    {
+      "id": 86,
+      "ptrs": [
+        "0xe188bc"
+      ],
+      "en": "Shady Gambler 2",
+      "pl": "Podejrzany Hazardzista 2"
+    },
+    {
+      "id": 87,
+      "ptrs": [
+        "0xe188c0"
+      ],
+      "en": "Shady Gambler 3",
+      "pl": "Podejrzany Hazardzista 3"
+    },
+    {
+      "id": 88,
+      "ptrs": [
+        "0xe188c4",
+        "0xe18b10"
+      ],
+      "en": "I don't have anything I can use.",
+      "pl": "Nie mam nic, co mogę wykorzystać."
+    },
+    {
+      "id": 89,
+      "ptrs": [
+        "0xe188c8",
+        "0xe18b0c"
+      ],
+      "en": "What should I use?",
+      "pl": "Czego powinienem użyć?"
+    },
+    {
+      "id": 90,
+      "ptrs": [
+        "0xe188cc"
+      ],
+      "en": "Should I use it?",
+      "pl": "Czy powinienem tego użyć?"
+    },
+    {
+      "id": 91,
+      "ptrs": [
+        "0xe188d8"
+      ],
+      "en": "Level %d",
+      "pl": "Poziom %d"
+    },
+    {
+      "id": 92,
+      "ptrs": [
+        "0xe188e0"
+      ],
+      "en": "%d win(s)",
+      "pl": "%d wygranych"
+    },
+    {
+      "id": 93,
+      "ptrs": [
+        "0xe188e8"
+      ],
+      "en": "You got me...",
+      "pl": "Dostałeś mnie..."
+    },
+    {
+      "id": 94,
+      "ptrs": [
+        "0xe188ec"
+      ],
+      "en": "It's hopeless...",
+      "pl": "To beznadziejne..."
+    },
+    {
+      "id": 95,
+      "ptrs": [
+        "0xe188f0",
+        "0xe18ab4"
+      ],
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "id": 96,
+      "ptrs": [
+        "0xe188f4"
+      ],
+      "en": "So naive...",
+      "pl": "Jakże naiwny..."
+    },
+    {
+      "id": 97,
+      "ptrs": [
+        "0xe188f8"
+      ],
+      "en": "This ain't over yet...",
+      "pl": "To jeszcze nie koniec..."
+    },
+    {
+      "id": 98,
+      "ptrs": [
+        "0xe188fc"
+      ],
+      "en": "Stalemate",
+      "pl": "Patowa sytuacja"
+    },
+    {
+      "id": 99,
+      "ptrs": [
+        "0xe18900"
+      ],
+      "en": "Checkmate",
+      "pl": "Mat"
+    },
+    {
+      "id": 100,
+      "ptrs": [
+        "0xe18904"
+      ],
+      "en": "Throw pieces to determine who goes first.",
+      "pl": "Rzuć kośćmi, aby ustalić, kto zaczyna."
+    },
+    {
+      "id": 101,
+      "ptrs": [
+        "0xe18908"
+      ],
+      "en": "Press any button to stop the pieces.",
+      "pl": "Naciśnij dowolny przycisk, aby zatrzymać kości."
+    },
+    {
+      "id": 102,
+      "ptrs": [
+        "0xe1890c"
+      ],
+      "en": "Since there are more pawns, you go first.",
+      "pl": "Ponieważ masz więcej pionków, zaczynasz pierwszy."
+    },
+    {
+      "id": 103,
+      "ptrs": [
+        "0xe18910"
+      ],
+      "en": "Since there are more promoted pawns, your opponent goes first.",
+      "pl": "Ponieważ twój przeciwnik ma więcej bierek, zaczyna on pierwszy."
+    },
+    {
+      "id": 104,
+      "ptrs": [
+        "0xe18914"
+      ],
+      "en": "Since there is a handicap, you go first.",
+      "pl": "Ponieważ występuje handicap, zaczynasz pierwszy."
+    },
+    {
+      "id": 105,
+      "ptrs": [
+        "0xe18918"
+      ],
+      "en": "Since there is a handicap, your opponent goes first.",
+      "pl": "Ponieważ występuje handicap, twój przeciwnik zaczyna pierwszy."
+    },
+    {
+      "id": 106,
+      "ptrs": [
+        "0xe1891c"
+      ],
+      "en": "Use a take back?",
+      "pl": "Cofnąć ruch?"
+    },
+    {
+      "id": 107,
+      "ptrs": [
+        "0xe18928"
+      ],
+      "en": "Checkmate. Use a take back?",
+      "pl": "Mat. Cofnąć ruch?"
+    },
+    {
+      "id": 108,
+      "ptrs": [
+        "0xe1892c"
+      ],
+      "en": "Promote",
+      "pl": "Awansuj"
+    },
+    {
+      "id": 109,
+      "ptrs": [
+        "0xe18930"
+      ],
+      "en": "Don't Promote",
+      "pl": "Nie awansuj"
+    },
+    {
+      "id": 110,
+      "ptrs": [
+        "0xe18938"
+      ],
+      "en": "%3d people left",
+      "pl": "%3d osób odeszło"
+    },
+    {
+      "id": 111,
+      "ptrs": [
+        "0xe1893c"
+      ],
+      "en": "You can now choose %s %s",
+      "pl": "Możesz teraz wybrać %s %s"
+    },
+    {
+      "id": 112,
+      "ptrs": [
+        "0xe18944"
+      ],
+      "en": "%2d%1d％",
+      "pl": "%2d%1d％"
+    },
+    {
+      "id": 113,
+      "ptrs": [
+        "0xe18954"
+      ],
+      "en": "%d両",
+      "pl": "%d両"
+    },
+    {
+      "id": 114,
+      "ptrs": [
+        "0xe18958"
+      ],
+      "en": "Clear Time",
+      "pl": "Czas ukończenia"
+    },
+    {
+      "id": 115,
+      "ptrs": [
+        "0xe1895c"
+      ],
+      "en": "Remaining Health",
+      "pl": "Pozostałe życie"
+    },
+    {
+      "id": 116,
+      "ptrs": [
+        "0xe18964"
+      ],
+      "en": "Time Remaining",
+      "pl": "Pozostały czas"
+    },
+    {
+      "id": 117,
+      "ptrs": [
+        "0xe18968"
+      ],
+      "en": "Damage Taken",
+      "pl": "Otrzymane obrażenia"
+    },
+    {
+      "id": 118,
+      "ptrs": [
+        "0xe1896c",
+        "0xe19874"
+      ],
+      "en": "Money Earned",
+      "pl": "Zyskane pieniądze"
+    },
+    {
+      "id": 119,
+      "ptrs": [
+        "0xe18970"
+      ],
+      "en": "Match 1",
+      "pl": "Walka 1"
+    },
+    {
+      "id": 120,
+      "ptrs": [
+        "0xe18974"
+      ],
+      "en": "Match 2",
+      "pl": "Walka 2"
+    },
+    {
+      "id": 121,
+      "ptrs": [
+        "0xe18978"
+      ],
+      "en": "Match 3",
+      "pl": "Walka 3"
+    },
+    {
+      "id": 122,
+      "ptrs": [
+        "0xe1897c"
+      ],
+      "en": "Match 4",
+      "pl": "Walka 4"
+    },
+    {
+      "id": 123,
+      "ptrs": [
+        "0xe18980"
+      ],
+      "en": "Match 5",
+      "pl": "Walka 5"
+    },
+    {
+      "id": 124,
+      "ptrs": [
+        "0xe18984"
+      ],
+      "en": "Match 6",
+      "pl": "Walka 6"
+    },
+    {
+      "id": 125,
+      "ptrs": [
+        "0xe18988"
+      ],
+      "en": "Match 7",
+      "pl": "Walka 7"
+    },
+    {
+      "id": 126,
+      "ptrs": [
+        "0xe1898c"
+      ],
+      "en": "Match 8",
+      "pl": "Walka 8"
+    },
+    {
+      "id": 127,
+      "ptrs": [
+        "0xe18990"
+      ],
+      "en": "Match 9",
+      "pl": "Walka 9"
+    },
+    {
+      "id": 128,
+      "ptrs": [
+        "0xe18994"
+      ],
+      "en": "Match 10",
+      "pl": "Walka 10"
+    },
+    {
+      "id": 129,
+      "ptrs": [
+        "0xe189d8"
+      ],
+      "en": "Display",
+      "pl": "Wyświetl"
+    },
+    {
+      "id": 130,
+      "ptrs": [
+        "0xe18a00"
+      ],
+      "en": "Mincho",
+      "pl": "Mincho"
+    },
+    {
+      "id": 131,
+      "ptrs": [
+        "0xe18a04"
+      ],
+      "en": "Gothic",
+      "pl": "Gotyk"
+    },
+    {
+      "id": 132,
+      "ptrs": [
+        "0xe18a40"
+      ],
+      "en": "Investment",
+      "pl": "Inwestycja"
+    },
+    {
+      "id": 133,
+      "ptrs": [
+        "0xe18a44",
+        "0xe18c0c",
+        "0xe19870"
+      ],
+      "en": "Total Points",
+      "pl": "Suma Punktów"
+    },
+    {
+      "id": 134,
+      "ptrs": [
+        "0xe18a48"
+      ],
+      "en": "Wager",
+      "pl": "Stawka"
+    },
+    {
+      "id": 135,
+      "ptrs": [
+        "0xe18a4c",
+        "0xe1916c"
+      ],
+      "en": "Payout",
+      "pl": "Wypłata"
+    },
+    {
+      "id": 136,
+      "ptrs": [
+        "0xe18a50"
+      ],
+      "en": " people",
+      "pl": "osób"
+    },
+    {
+      "id": 137,
+      "ptrs": [
+        "0xe18a54"
+      ],
+      "en": " game(s)",
+      "pl": "gier"
+    },
+    {
+      "id": 138,
+      "ptrs": [
+        "0xe18a58"
+      ],
+      "en": "Told ya it was gonna be ",
+      "pl": "Mówiłem, że tak będzie"
+    },
+    {
+      "id": 139,
+      "ptrs": [
+        "0xe18a60"
+      ],
+      "en": "Should've gone for ",
+      "pl": "Powinieneś był wybrać"
+    },
+    {
+      "id": 140,
+      "ptrs": [
+        "0xe18a68"
+      ],
+      "en": "I wasn't expecting it to be ",
+      "pl": "Nie spodziewałem się, że to będzie"
+    },
+    {
+      "id": 141,
+      "ptrs": [
+        "0xe18a70"
+      ],
+      "en": "It was ",
+      "pl": "To było"
+    },
+    {
+      "id": 142,
+      "ptrs": [
+        "0xe18a74"
+      ],
+      "en": " after all...",
+      "pl": "ostatecznie..."
+    },
+    {
+      "id": 143,
+      "ptrs": [
+        "0xe18a78"
+      ],
+      "en": "I knew it was ",
+      "pl": "Wiedziałem, że to będzie"
+    },
+    {
+      "id": 144,
+      "ptrs": [
+        "0xe18a88",
+        "0xe18a90"
+      ],
+      "en": "It's ",
+      "pl": "To jest"
+    },
+    {
+      "id": 145,
+      "ptrs": [
+        "0xe18a98"
+      ],
+      "en": "Serves you right...",
+      "pl": "Dobrze ci tak..."
+    },
+    {
+      "id": 146,
+      "ptrs": [
+        "0xe18a9c"
+      ],
+      "en": "Hehehe...",
+      "pl": "Hehehe..."
+    },
+    {
+      "id": 147,
+      "ptrs": [
+        "0xe18aa0"
+      ],
+      "en": "Oh dear...",
+      "pl": "Och, nie..."
+    },
+    {
+      "id": 148,
+      "ptrs": [
+        "0xe18aa4"
+      ],
+      "en": "That's too bad...",
+      "pl": "Jak miło..."
+    },
+    {
+      "id": 149,
+      "ptrs": [
+        "0xe18aa8"
+      ],
+      "en": "Such a pity...",
+      "pl": "Jaka szkoda..."
+    },
+    {
+      "id": 150,
+      "ptrs": [
+        "0xe18aac"
+      ],
+      "en": "Don't give up...",
+      "pl": "Nie poddawaj się..."
+    },
+    {
+      "id": 151,
+      "ptrs": [
+        "0xe18ab0"
+      ],
+      "en": "That didn't go well...",
+      "pl": "Nie wyszło..."
+    },
+    {
+      "id": 152,
+      "ptrs": [
+        "0xe18ab8"
+      ],
+      "en": "That's just great...",
+      "pl": "Świetnie..."
+    },
+    {
+      "id": 153,
+      "ptrs": [
+        "0xe18abc"
+      ],
+      "en": "Impressive...",
+      "pl": "Imponujące..."
+    },
+    {
+      "id": 154,
+      "ptrs": [
+        "0xe18ac0"
+      ],
+      "en": "You're good!",
+      "pl": "Dobrze!"
+    },
+    {
+      "id": 155,
+      "ptrs": [
+        "0xe18ac4"
+      ],
+      "en": "I've been had...",
+      "pl": "Dałem się oszukać..."
+    },
+    {
+      "id": 156,
+      "ptrs": [
+        "0xe18ac8"
+      ],
+      "en": "Just as I expected of you...",
+      "pl": "Tak jak się spodziewałem..."
+    },
+    {
+      "id": 157,
+      "ptrs": [
+        "0xe18acc"
+      ],
+      "en": "Good job!",
+      "pl": "Świetna robota!"
+    },
+    {
+      "id": 158,
+      "ptrs": [
+        "0xe18ad0"
+      ],
+      "en": "You're pretty good...",
+      "pl": "Niezły jesteś..."
+    },
+    {
+      "id": 159,
+      "ptrs": [
+        "0xe18ad4"
+      ],
+      "en": "Amazing...",
+      "pl": "Niesamowite..."
+    },
+    {
+      "id": 160,
+      "ptrs": [
+        "0xe18ad8"
+      ],
+      "en": "It's odd!",
+      "pl": "Coś tu nie gra!"
+    },
+    {
+      "id": 161,
+      "ptrs": [
+        "0xe18adc"
+      ],
+      "en": "Odd!",
+      "pl": "Dziwne!"
+    },
+    {
+      "id": 162,
+      "ptrs": [
+        "0xe18ae0"
+      ],
+      "en": "Odd, right?",
+      "pl": "Dziwne, prawda?"
+    },
+    {
+      "id": 163,
+      "ptrs": [
+        "0xe18ae4"
+      ],
+      "en": "Odd...!",
+      "pl": "Dziwne...!"
+    },
+    {
+      "id": 164,
+      "ptrs": [
+        "0xe18ae8"
+      ],
+      "en": "It's even!",
+      "pl": "Remis!"
+    },
+    {
+      "id": 165,
+      "ptrs": [
+        "0xe18aec"
+      ],
+      "en": "Even!",
+      "pl": "Remis!"
+    },
+    {
+      "id": 166,
+      "ptrs": [
+        "0xe18af0"
+      ],
+      "en": "Even, right?",
+      "pl": "Remis, prawda?"
+    },
+    {
+      "id": 167,
+      "ptrs": [
+        "0xe18af4"
+      ],
+      "en": "Even...!",
+      "pl": "Remis...!"
+    },
+    {
+      "id": 168,
+      "ptrs": [
+        "0xe18af8"
+      ],
+      "en": "Continue",
+      "pl": "Kontynuuj"
+    },
+    {
+      "id": 169,
+      "ptrs": [
+        "0xe18afc",
+        "0xe19084",
+        "0xe19090",
+        "0xe19224",
+        "0xe19640"
+      ],
+      "en": "Quit",
+      "pl": "Wyjdź"
+    },
+    {
+      "id": 170,
+      "ptrs": [
+        "0xe18b00"
+      ],
+      "en": "Even",
+      "pl": "Remis"
+    },
+    {
+      "id": 171,
+      "ptrs": [
+        "0xe18b04"
+      ],
+      "en": "Odd",
+      "pl": "Dziwne"
+    },
+    {
+      "id": 172,
+      "ptrs": [
+        "0xe18b08"
+      ],
+      "en": "Am I sure I want to use this?",
+      "pl": "Czy na pewno chcesz tego użyć?"
+    },
+    {
+      "id": 173,
+      "ptrs": [
+        "0xe18b14"
+      ],
+      "en": "Challenge 1",
+      "pl": "Wyzywanie 1"
+    },
+    {
+      "id": 174,
+      "ptrs": [
+        "0xe18b18"
+      ],
+      "en": "Challenge 2",
+      "pl": "Wyzywanie 2"
+    },
+    {
+      "id": 175,
+      "ptrs": [
+        "0xe18b1c"
+      ],
+      "en": "Challenge 3",
+      "pl": "Wyzywanie 3"
+    },
+    {
+      "id": 176,
+      "ptrs": [
+        "0xe18b20"
+      ],
+      "en": "Challenge 4",
+      "pl": "Wyzywanie 4"
+    },
+    {
+      "id": 177,
+      "ptrs": [
+        "0xe18b24"
+      ],
+      "en": "Challenge 5",
+      "pl": "Wyzywanie 5"
+    },
+    {
+      "id": 178,
+      "ptrs": [
+        "0xe18b28"
+      ],
+      "en": "Challenge 6",
+      "pl": "Wyzywanie 6"
+    },
+    {
+      "id": 179,
+      "ptrs": [
+        "0xe18b2c"
+      ],
+      "en": "Challenge 7",
+      "pl": "Wyzywanie 7"
+    },
+    {
+      "id": 180,
+      "ptrs": [
+        "0xe18b30"
+      ],
+      "en": "Challenge 8",
+      "pl": "Wyzywanie 8"
+    },
+    {
+      "id": 181,
+      "ptrs": [
+        "0xe18b34"
+      ],
+      "en": "Challenge 9",
+      "pl": "Wyzywanie 9"
+    },
+    {
+      "id": 182,
+      "ptrs": [
+        "0xe18b38"
+      ],
+      "en": "Challenge 10",
+      "pl": "Wyzywanie 10"
+    },
+    {
+      "id": 183,
+      "ptrs": [
+        "0xe18b3c"
+      ],
+      "en": "Final Challenge",
+      "pl": "Ostatnie Wyzwanie"
+    },
+    {
+      "id": 184,
+      "ptrs": [
+        "0xe18b40",
+        "0xe18b44"
+      ],
+      "en": "10th Kyu",
+      "pl": "10. Kyu"
+    },
+    {
+      "id": 185,
+      "ptrs": [
+        "0xe18b48",
+        "0xe18b4c"
+      ],
+      "en": "9th Kyu",
+      "pl": "9. Kyu"
+    },
+    {
+      "id": 186,
+      "ptrs": [
+        "0xe18b50",
+        "0xe18b54"
+      ],
+      "en": "8th Kyu",
+      "pl": "8. Kyu"
+    },
+    {
+      "id": 187,
+      "ptrs": [
+        "0xe18b58",
+        "0xe18b5c"
+      ],
+      "en": "7th Kyu",
+      "pl": "7. Kyu"
+    },
+    {
+      "id": 188,
+      "ptrs": [
+        "0xe18b60",
+        "0xe18b64"
+      ],
+      "en": "6th Kyu",
+      "pl": "6. Kyu"
+    },
+    {
+      "id": 189,
+      "ptrs": [
+        "0xe18b68",
+        "0xe18b6c"
+      ],
+      "en": "5th Kyu",
+      "pl": "5. Kyu"
+    },
+    {
+      "id": 190,
+      "ptrs": [
+        "0xe18b70",
+        "0xe18b74"
+      ],
+      "en": "4th Kyu",
+      "pl": "4. Kyu"
+    },
+    {
+      "id": 191,
+      "ptrs": [
+        "0xe18b78",
+        "0xe18b7c"
+      ],
+      "en": "3rd Kyu",
+      "pl": "3. Kyu"
+    },
+    {
+      "id": 192,
+      "ptrs": [
+        "0xe18b80",
+        "0xe18b84"
+      ],
+      "en": "2nd Kyu",
+      "pl": "2. Kyu"
+    },
+    {
+      "id": 193,
+      "ptrs": [
+        "0xe18b88",
+        "0xe18b8c"
+      ],
+      "en": "1st Kyu",
+      "pl": "1. Kyu"
+    },
+    {
+      "id": 194,
+      "ptrs": [
+        "0xe18b90"
+      ],
+      "en": "1st Dan",
+      "pl": "1. Dan"
+    },
+    {
+      "id": 195,
+      "ptrs": [
+        "0xe18b94"
+      ],
+      "en": "2nd Dan",
+      "pl": "2. Dan"
+    },
+    {
+      "id": 196,
+      "ptrs": [
+        "0xe18b98"
+      ],
+      "en": "3rd Dan",
+      "pl": "3. Dan"
+    },
+    {
+      "id": 197,
+      "ptrs": [
+        "0xe18b9c"
+      ],
+      "en": "4th Dan",
+      "pl": "4. Dan"
+    },
+    {
+      "id": 198,
+      "ptrs": [
+        "0xe18ba0"
+      ],
+      "en": "5th Dan",
+      "pl": "5. Dan"
+    },
+    {
+      "id": 199,
+      "ptrs": [
+        "0xe18ba4"
+      ],
+      "en": "6th Dan",
+      "pl": "6. Dan"
+    },
+    {
+      "id": 200,
+      "ptrs": [
+        "0xe18ba8"
+      ],
+      "en": "7th Dan",
+      "pl": "7. Dan"
+    },
+    {
+      "id": 201,
+      "ptrs": [
+        "0xe18bac"
+      ],
+      "en": "8th Dan",
+      "pl": "8. Dan"
+    },
+    {
+      "id": 202,
+      "ptrs": [
+        "0xe18bb0"
+      ],
+      "en": "9th Dan",
+      "pl": "9. Dan"
+    },
+    {
+      "id": 203,
+      "ptrs": [
+        "0xe18bb4"
+      ],
+      "en": "10th Dan",
+      "pl": "10. Dan"
+    },
+    {
+      "id": 204,
+      "ptrs": [
+        "0xe18bb8"
+      ],
+      "en": "Shogi King",
+      "pl": "Król Shogi"
+    },
+    {
+      "id": 205,
+      "ptrs": [
+        "0xe18bbc",
+        "0xe18c40",
+        "0xe18cc8",
+        "0xe18d4c",
+        "0xe18d74",
+        "0xe18e08",
+        "0xe18ea8"
+      ],
+      "en": "Unattempted",
+      "pl": "Niespróbowane"
+    },
+    {
+      "id": 206,
+      "ptrs": [
+        "0xe18bc0",
+        "0xe18c10",
+        "0xe18cbc",
+        "0xe19034",
+        "0xe19184",
+        "0xe19234"
+      ],
+      "en": "Rank",
+      "pl": "Ranga"
+    },
+    {
+      "id": 207,
+      "ptrs": [
+        "0xe18bc4"
+      ],
+      "en": "Challenge",
+      "pl": "Wyzywanie"
+    },
+    {
+      "id": 208,
+      "ptrs": [
+        "0xe18bc8",
+        "0xe18f24"
+      ],
+      "en": "1st",
+      "pl": "1."
+    },
+    {
+      "id": 209,
+      "ptrs": [
+        "0xe18bcc",
+        "0xe18f28"
+      ],
+      "en": "2nd",
+      "pl": "2."
+    },
+    {
+      "id": 210,
+      "ptrs": [
+        "0xe18bd0",
+        "0xe18f2c"
+      ],
+      "en": "3rd",
+      "pl": "3."
+    },
+    {
+      "id": 211,
+      "ptrs": [
+        "0xe18bd4",
+        "0xe18f30"
+      ],
+      "en": "4th",
+      "pl": "4."
+    },
+    {
+      "id": 212,
+      "ptrs": [
+        "0xe18bd8",
+        "0xe18f34"
+      ],
+      "en": "5th",
+      "pl": "5."
+    },
+    {
+      "id": 213,
+      "ptrs": [
+        "0xe18bdc",
+        "0xe18f38"
+      ],
+      "en": "6th",
+      "pl": "6."
+    },
+    {
+      "id": 214,
+      "ptrs": [
+        "0xe18be0",
+        "0xe18f3c"
+      ],
+      "en": "7th",
+      "pl": "7."
+    },
+    {
+      "id": 215,
+      "ptrs": [
+        "0xe18be4",
+        "0xe18f40"
+      ],
+      "en": "8th",
+      "pl": "8."
+    },
+    {
+      "id": 216,
+      "ptrs": [
+        "0xe18be8",
+        "0xe18f44"
+      ],
+      "en": "9th",
+      "pl": "9."
+    },
+    {
+      "id": 217,
+      "ptrs": [
+        "0xe18bec",
+        "0xe18f48"
+      ],
+      "en": "10th",
+      "pl": "10."
+    },
+    {
+      "id": 218,
+      "ptrs": [
+        "0xe18bf0",
+        "0xe18f4c"
+      ],
+      "en": "Unranked",
+      "pl": "Bez rangi"
+    },
+    {
+      "id": 219,
+      "ptrs": [
+        "0xe18bf4",
+        "0xe18c9c",
+        "0xe18db8"
+      ],
+      "en": "Course:",
+      "pl": "Kurs:"
+    },
+    {
+      "id": 220,
+      "ptrs": [
+        "0xe18bfc"
+      ],
+      "en": "Quick Shot",
+      "pl": "Szybki Strzał"
+    },
+    {
+      "id": 221,
+      "ptrs": [
+        "0xe18c00"
+      ],
+      "en": "Double Shot",
+      "pl": "Podwójny Strzał"
+    },
+    {
+      "id": 222,
+      "ptrs": [
+        "0xe18c04",
+        "0xe19014"
+      ],
+      "en": "Time",
+      "pl": "Czas"
+    },
+    {
+      "id": 223,
+      "ptrs": [
+        "0xe18c08"
+      ],
+      "en": "Time Bonus",
+      "pl": "Premia czasowa"
+    },
+    {
+      "id": 224,
+      "ptrs": [
+        "0xe18c14"
+      ],
+      "en": "Pass Score: %5d",
+      "pl": "Wynik Minimalny: %5d"
+    },
+    {
+      "id": 225,
+      "ptrs": [
+        "0xe18c18"
+      ],
+      "en": "Targets",
+      "pl": "Cele"
+    },
+    {
+      "id": 226,
+      "ptrs": [
+        "0xe18c1c"
+      ],
+      "en": "Red Targets",
+      "pl": "Czerwone Cele"
+    },
+    {
+      "id": 227,
+      "ptrs": [
+        "0xe18c20"
+      ],
+      "en": "Bears",
+      "pl": "Niedźwiedzie"
+    },
+    {
+      "id": 228,
+      "ptrs": [
+        "0xe18c24"
+      ],
+      "en": "Hunters",
+      "pl": "Łowcy"
+    },
+    {
+      "id": 229,
+      "ptrs": [
+        "0xe18c28"
+      ],
+      "en": "Foxes",
+      "pl": "Lisy"
+    },
+    {
+      "id": 230,
+      "ptrs": [
+        "0xe18c2c"
+      ],
+      "en": "Girls",
+      "pl": "Dziewczęta"
+    },
+    {
+      "id": 231,
+      "ptrs": [
+        "0xe18c30"
+      ],
+      "en": "Boars",
+      "pl": "Dzikie Świnie"
+    },
+    {
+      "id": 232,
+      "ptrs": [
+        "0xe18c34"
+      ],
+      "en": "Crows",
+      "pl": "Kruki"
+    },
+    {
+      "id": 233,
+      "ptrs": [
+        "0xe18c38"
+      ],
+      "en": "White Crows",
+      "pl": "Białe Kruki"
+    },
+    {
+      "id": 234,
+      "ptrs": [
+        "0xe18c3c"
+      ],
+      "en": "Gold Targets",
+      "pl": "Złote Cele"
+    },
+    {
+      "id": 235,
+      "ptrs": [
+        "0xe18c44",
+        "0xe18d50",
+        "0xe18f50"
+      ],
+      "en": "Novice Ninja",
+      "pl": "Ninja Początkujący"
+    },
+    {
+      "id": 236,
+      "ptrs": [
+        "0xe18c48",
+        "0xe18d54",
+        "0xe18f54"
+      ],
+      "en": "Average Ninja",
+      "pl": "Ninja Średniozaawansowany"
+    },
+    {
+      "id": 237,
+      "ptrs": [
+        "0xe18c4c",
+        "0xe18d58",
+        "0xe18f58"
+      ],
+      "en": "Elite Ninja",
+      "pl": "Ninja Zaawansowany"
+    },
+    {
+      "id": 238,
+      "ptrs": [
+        "0xe18c50",
+        "0xe18d5c",
+        "0xe18f5c"
+      ],
+      "en": "Master Ninja",
+      "pl": "Ninja Mistrz"
+    },
+    {
+      "id": 239,
+      "ptrs": [
+        "0xe18c58"
+      ],
+      "en": "Onikubaru",
+      "pl": "Onikubaru"
+    },
+    {
+      "id": 240,
+      "ptrs": [
+        "0xe18c5c"
+      ],
+      "en": "Kogoro",
+      "pl": "Kogoro"
+    },
+    {
+      "id": 241,
+      "ptrs": [
+        "0xe18c60"
+      ],
+      "en": "Kakunosuke",
+      "pl": "Kakunosuke"
+    },
+    {
+      "id": 242,
+      "ptrs": [
+        "0xe18c64"
+      ],
+      "en": "Yojiro",
+      "pl": "Jojiro"
+    },
+    {
+      "id": 243,
+      "ptrs": [
+        "0xe18c68"
+      ],
+      "en": "Yamano",
+      "pl": "Yamano"
+    },
+    {
+      "id": 244,
+      "ptrs": [
+        "0xe18c6c"
+      ],
+      "en": "Dyinoshin",
+      "pl": "Dyinoshin"
+    },
+    {
+      "id": 245,
+      "ptrs": [
+        "0xe18c70"
+      ],
+      "en": "Shichibamaru",
+      "pl": "Shichibamaru"
+    },
+    {
+      "id": 246,
+      "ptrs": [
+        "0xe18c74"
+      ],
+      "en": "Shirakaimaru",
+      "pl": "Shirakaimaru"
+    },
+    {
+      "id": 247,
+      "ptrs": [
+        "0xe18c78"
+      ],
+      "en": "Kubo",
+      "pl": "Kubo"
+    },
+    {
+      "id": 248,
+      "ptrs": [
+        "0xe18c7c"
+      ],
+      "en": "Kenshiro",
+      "pl": "Kenshiro"
+    },
+    {
+      "id": 249,
+      "ptrs": [
+        "0xe18c80"
+      ],
+      "en": "First Chamber",
+      "pl": "Pierwsza Komnata"
+    },
+    {
+      "id": 250,
+      "ptrs": [
+        "0xe18c84"
+      ],
+      "en": "Earth Chamber",
+      "pl": "Komnata Ziemi"
+    },
+    {
+      "id": 251,
+      "ptrs": [
+        "0xe18c88"
+      ],
+      "en": "Water Chamber",
+      "pl": "Komnata Wody"
+    },
+    {
+      "id": 252,
+      "ptrs": [
+        "0xe18c8c"
+      ],
+      "en": "Fire Chamber",
+      "pl": "Komnata Ognia"
+    },
+    {
+      "id": 253,
+      "ptrs": [
+        "0xe18c90"
+      ],
+      "en": "Wind Chamber",
+      "pl": "Komnata Wiatru"
+    },
+    {
+      "id": 254,
+      "ptrs": [
+        "0xe18c94"
+      ],
+      "en": "Heavenly Chamber",
+      "pl": "Komnata Niebios"
+    },
+    {
+      "id": 255,
+      "ptrs": [
+        "0xe18c98"
+      ],
+      "en": "Ultimate Chamber",
+      "pl": "Ostateczna Komnata"
+    },
+    {
+      "id": 256,
+      "ptrs": [
+        "0xe18ca0"
+      ],
+      "en": "Hits",
+      "pl": "Trafienia"
+    },
+    {
+      "id": 257,
+      "ptrs": [
+        "0xe18ca4",
+        "0xe18cb4",
+        "0xe18db4"
+      ],
+      "en": "%d／%d",
+      "pl": "%d／%d"
+    },
+    {
+      "id": 258,
+      "ptrs": [
+        "0xe18ca8"
+      ],
+      "en": "Arrows Fired",
+      "pl": "Wystrzelone Strzały"
+    },
+    {
+      "id": 259,
+      "ptrs": [
+        "0xe18cb0",
+        "0xe18dcc"
+      ],
+      "en": "High Score",
+      "pl": "Najlepszy wynik"
+    },
+    {
+      "id": 260,
+      "ptrs": [
+        "0xe18cb8",
+        "0xe18da0",
+        "0xe18dd0"
+      ],
+      "en": "Score",
+      "pl": "Wynik"
+    },
+    {
+      "id": 261,
+      "ptrs": [
+        "0xe18cc0"
+      ],
+      "en": "A new course has been unlocked.",
+      "pl": "Odblokowano nową trasę."
+    },
+    {
+      "id": 262,
+      "ptrs": [
+        "0xe18cc4"
+      ],
+      "en": "Pass Score: %d",
+      "pl": "Wynik do przejścia: %d"
+    },
+    {
+      "id": 263,
+      "ptrs": [
+        "0xe18ccc"
+      ],
+      "en": "Amateur",
+      "pl": "Amator"
+    },
+    {
+      "id": 264,
+      "ptrs": [
+        "0xe18cd0"
+      ],
+      "en": "Apprentice",
+      "pl": "Uczeń"
+    },
+    {
+      "id": 265,
+      "ptrs": [
+        "0xe18cd4"
+      ],
+      "en": "Bugeisha",
+      "pl": "Bugeisha"
+    },
+    {
+      "id": 266,
+      "ptrs": [
+        "0xe18cd8"
+      ],
+      "en": "Master",
+      "pl": "Mistrz"
+    },
+    {
+      "id": 267,
+      "ptrs": [
+        "0xe18cdc",
+        "0xe18ce0"
+      ],
+      "en": "Bow Saint",
+      "pl": "Święty Łucznik"
+    },
+    {
+      "id": 268,
+      "ptrs": [
+        "0xe18ce4"
+      ],
+      "en": "Beginner",
+      "pl": "Początkujący"
+    },
+    {
+      "id": 269,
+      "ptrs": [
+        "0xe18ce8"
+      ],
+      "en": "Intermediate",
+      "pl": "Średniozaawansowany"
+    },
+    {
+      "id": 270,
+      "ptrs": [
+        "0xe18cec"
+      ],
+      "en": "Advanced",
+      "pl": "Zaawansowany"
+    },
+    {
+      "id": 271,
+      "ptrs": [
+        "0xe18cf0"
+      ],
+      "en": "Expert",
+      "pl": "Ekspert"
+    },
+    {
+      "id": 272,
+      "ptrs": [
+        "0xe18d1c"
+      ],
+      "en": "Single Formation",
+      "pl": "Pojedynczy Szyk"
+    },
+    {
+      "id": 273,
+      "ptrs": [
+        "0xe18d20"
+      ],
+      "en": "Twin Formation",
+      "pl": "Podwójny Szyk"
+    },
+    {
+      "id": 274,
+      "ptrs": [
+        "0xe18d24"
+      ],
+      "en": "Oni Formation",
+      "pl": "Szyk Oni"
+    },
+    {
+      "id": 275,
+      "ptrs": [
+        "0xe18d28"
+      ],
+      "en": "Shinobi Formation",
+      "pl": "Szyk Shinobi"
+    },
+    {
+      "id": 276,
+      "ptrs": [
+        "0xe18d2c"
+      ],
+      "en": "Single Strength Formation",
+      "pl": "Szyk Pojedynczej Siły"
+    },
+    {
+      "id": 277,
+      "ptrs": [
+        "0xe18d30"
+      ],
+      "en": "Twin Strength Formation",
+      "pl": "Szyk Podwójnej Siły"
+    },
+    {
+      "id": 278,
+      "ptrs": [
+        "0xe18d34"
+      ],
+      "en": "Great Strength Formation",
+      "pl": "Wielki Szyk Siły"
+    },
+    {
+      "id": 279,
+      "ptrs": [
+        "0xe18d38"
+      ],
+      "en": "Enduring Strength Formation",
+      "pl": "Wytrwały Szyk Siły"
+    },
+    {
+      "id": 280,
+      "ptrs": [
+        "0xe18d3c"
+      ],
+      "en": "Enlightenment Formation",
+      "pl": "Szyk Oświecenia"
+    },
+    {
+      "id": 281,
+      "ptrs": [
+        "0xe18d40"
+      ],
+      "en": "Two Heavens Formation",
+      "pl": "Szyk Dwu Niebios"
+    },
+    {
+      "id": 282,
+      "ptrs": [
+        "0xe18d44"
+      ],
+      "en": "Ultimate Formation",
+      "pl": "Ostateczny Szyk"
+    },
+    {
+      "id": 283,
+      "ptrs": [
+        "0xe18d48"
+      ],
+      "en": "Purgatory Formation",
+      "pl": "Szyk Czyścica"
+    },
+    {
+      "id": 284,
+      "ptrs": [
+        "0xe18d60"
+      ],
+      "en": "Pleasurable Blows",
+      "pl": "Rozkoszne Ciosy"
+    },
+    {
+      "id": 285,
+      "ptrs": [
+        "0xe18d64"
+      ],
+      "en": "Spiked Shiny Bondage",
+      "pl": "Kolczaste, Lśniące Więzy"
+    },
+    {
+      "id": 286,
+      "ptrs": [
+        "0xe18d68"
+      ],
+      "en": "Pure Romantic Kiss",
+      "pl": "Czysty pocałunek romantyczny"
+    },
+    {
+      "id": 287,
+      "ptrs": [
+        "0xe18d6c"
+      ],
+      "en": "Dreamland Between the Legs",
+      "pl": "Kraina marzeń pomiędzy nogami"
+    },
+    {
+      "id": 288,
+      "ptrs": [
+        "0xe18d70"
+      ],
+      "en": "Debauchery",
+      "pl": "Rozpusta"
+    },
+    {
+      "id": 289,
+      "ptrs": [
+        "0xe18d78",
+        "0xe18e10"
+      ],
+      "en": "Plum",
+      "pl": "Śliwa"
+    },
+    {
+      "id": 290,
+      "ptrs": [
+        "0xe18d7c",
+        "0xe18e14"
+      ],
+      "en": "Bamboo",
+      "pl": "Bambus"
+    },
+    {
+      "id": 291,
+      "ptrs": [
+        "0xe18d80",
+        "0xe18e18"
+      ],
+      "en": "Pine",
+      "pl": "Sosna"
+    },
+    {
+      "id": 292,
+      "ptrs": [
+        "0xe18d84"
+      ],
+      "en": "Nirvana",
+      "pl": "Nirwana"
+    },
+    {
+      "id": 293,
+      "ptrs": [
+        "0xe18d88"
+      ],
+      "en": "Worldly Desire:",
+      "pl": "Ziemskie pożądanie:"
+    },
+    {
+      "id": 294,
+      "ptrs": [
+        "0xe18d8c"
+      ],
+      "en": "Perfect",
+      "pl": "Doskonałe"
+    },
+    {
+      "id": 295,
+      "ptrs": [
+        "0xe18d90"
+      ],
+      "en": "Good",
+      "pl": "Dobre"
+    },
+    {
+      "id": 296,
+      "ptrs": [
+        "0xe18d98"
+      ],
+      "en": "Failure",
+      "pl": "Porażka"
+    },
+    {
+      "id": 297,
+      "ptrs": [
+        "0xe18d9c"
+      ],
+      "en": "Combo",
+      "pl": "Combo"
+    },
+    {
+      "id": 298,
+      "ptrs": [
+        "0xe18da4",
+        "0xe18dd4",
+        "0xe1927c"
+      ],
+      "en": "Rating",
+      "pl": "Ocena"
+    },
+    {
+      "id": 299,
+      "ptrs": [
+        "0xe18dbc"
+      ],
+      "en": "Melons Cut:",
+      "pl": "Przecięte melony:"
+    },
+    {
+      "id": 300,
+      "ptrs": [
+        "0xe18dc0"
+      ],
+      "en": "       Perfect",
+      "pl": "Doskonałe"
+    },
+    {
+      "id": 301,
+      "ptrs": [
+        "0xe18dc4"
+      ],
+      "en": "       Good",
+      "pl": "Dobre"
+    },
+    {
+      "id": 302,
+      "ptrs": [
+        "0xe18dd8",
+        "0xe18df0"
+      ],
+      "en": "Foundational Training",
+      "pl": "Szkolenie podstawowe"
+    },
+    {
+      "id": 303,
+      "ptrs": [
+        "0xe18ddc",
+        "0xe18df4"
+      ],
+      "en": "Applied Training",
+      "pl": "Szkolenie zaawansowane"
+    },
+    {
+      "id": 304,
+      "ptrs": [
+        "0xe18de0",
+        "0xe18df8"
+      ],
+      "en": "Advanced Training",
+      "pl": "Szkolenie mistrzowskie"
+    },
+    {
+      "id": 305,
+      "ptrs": [
+        "0xe18de4",
+        "0xe18dfc"
+      ],
+      "en": "Special Lecture: Boar Scroll",
+      "pl": "Specjalny wykład: Zwój Dzikiej Świni"
+    },
+    {
+      "id": 306,
+      "ptrs": [
+        "0xe18de8",
+        "0xe18e00"
+      ],
+      "en": "Special Lecture: Snake Scroll",
+      "pl": "Specjalny wykład: Zwój Węża"
+    },
+    {
+      "id": 307,
+      "ptrs": [
+        "0xe18dec",
+        "0xe18e04"
+      ],
+      "en": "Special Lecture: Asura Scroll",
+      "pl": "Specjalny wykład: Zwój Asury"
+    },
+    {
+      "id": 308,
+      "ptrs": [
+        "0xe18e0c"
+      ],
+      "en": "Cowardly",
+      "pl": "Ciamota"
+    },
+    {
+      "id": 309,
+      "ptrs": [
+        "0xe18e1c"
+      ],
+      "en": "Tough Guy",
+      "pl": "Twardziel"
+    },
+    {
+      "id": 310,
+      "ptrs": [
+        "0xe18e20"
+      ],
+      "en": "Alpha Male",
+      "pl": "Samiec alfa"
+    },
+    {
+      "id": 311,
+      "ptrs": [
+        "0xe18e24"
+      ],
+      "en": "Turtle Racing",
+      "pl": "Wyścigi żółwi"
+    },
+    {
+      "id": 312,
+      "ptrs": [
+        "0xe18e28"
+      ],
+      "en": "Shogi",
+      "pl": "Shogi"
+    },
+    {
+      "id": 313,
+      "ptrs": [
+        "0xe18e2c"
+      ],
+      "en": "Mahjong",
+      "pl": "Mahjong"
+    },
+    {
+      "id": 314,
+      "ptrs": [
+        "0xe18e30"
+      ],
+      "en": "Koi-koi",
+      "pl": "Koi-koi"
+    },
+    {
+      "id": 315,
+      "ptrs": [
+        "0xe18e34"
+      ],
+      "en": "Cho-han",
+      "pl": "Cho-han"
+    },
+    {
+      "id": 316,
+      "ptrs": [
+        "0xe18e38"
+      ],
+      "en": "Cee-lo",
+      "pl": "Cee-lo"
+    },
+    {
+      "id": 317,
+      "ptrs": [
+        "0xe18e3c"
+      ],
+      "en": "Tokkuri Toppling",
+      "pl": "Walenie w tokkuri"
+    },
+    {
+      "id": 318,
+      "ptrs": [
+        "0xe18e40"
+      ],
+      "en": "Konpira Fune Fune",
+      "pl": "Konpira Fune Fune"
+    },
+    {
+      "id": 319,
+      "ptrs": [
+        "0xe18e44"
+      ],
+      "en": "Iroha Karuta",
+      "pl": "Iroha Karuta"
+    },
+    {
+      "id": 320,
+      "ptrs": [
+        "0xe18e48"
+      ],
+      "en": "Tosenkyo",
+      "pl": "Tosenkyo"
+    },
+    {
+      "id": 321,
+      "ptrs": [
+        "0xe18e4c"
+      ],
+      "en": "Yabusame",
+      "pl": "Yabusame"
+    },
+    {
+      "id": 322,
+      "ptrs": [
+        "0xe18e50"
+      ],
+      "en": "Iaigiri Spirit Tempering",
+      "pl": "Hart ducha Iaigiri"
+    },
+    {
+      "id": 323,
+      "ptrs": [
+        "0xe18e54"
+      ],
+      "en": "Waterfall Meditation",
+      "pl": "Medytacja pod wodospadem"
+    },
+    {
+      "id": 324,
+      "ptrs": [
+        "0xe18e58"
+      ],
+      "en": "Scarecrow Formations",
+      "pl": "Formacje Przerażaków"
+    },
+    {
+      "id": 325,
+      "ptrs": [
+        "0xe18e5c"
+      ],
+      "en": "Jiraiya Chambers",
+      "pl": "Komnaty Jiraiyi"
+    },
+    {
+      "id": 326,
+      "ptrs": [
+        "0xe18e60"
+      ],
+      "en": "Kabuki Acting",
+      "pl": "Sztuka Kabuki"
+    },
+    {
+      "id": 327,
+      "ptrs": [
+        "0xe18e64"
+      ],
+      "en": "Completed",
+      "pl": "Ukończono"
+    },
+    {
+      "id": 328,
+      "ptrs": [
+        "0xe18e6c",
+        "0xe18e74",
+        "0xe18e7c",
+        "0xe18e9c"
+      ],
+      "en": "Yumejiya",
+      "pl": "Yumejiya"
+    },
+    {
+      "id": 329,
+      "ptrs": [
+        "0xe18e84",
+        "0xe18e8c",
+        "0xe18e94"
+      ],
+      "en": "Azamiya",
+      "pl": "Azamiya"
+    },
+    {
+      "id": 330,
+      "ptrs": [
+        "0xe18eac"
+      ],
+      "en": "Victory",
+      "pl": "Zwycięstwo"
+    },
+    {
+      "id": 331,
+      "ptrs": [
+        "0xe18eb0"
+      ],
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "id": 332,
+      "ptrs": [
+        "0xe18eb4"
+      ],
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "id": 333,
+      "ptrs": [
+        "0xe18eb8"
+      ],
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "id": 334,
+      "ptrs": [
+        "0xe18ed0"
+      ],
+      "en": "Food & Drink",
+      "pl": "Wyżywienie i Napoje"
+    },
+    {
+      "id": 335,
+      "ptrs": [
+        "0xe18ed4",
+        "0xe1954c"
+      ],
+      "en": "Storage Lockers",
+      "pl": "Szafki Przechowawcze"
+    },
+    {
+      "id": 336,
+      "ptrs": [
+        "0xe18ed8"
+      ],
+      "en": "Coliseum",
+      "pl": "Koloseum"
+    },
+    {
+      "id": 337,
+      "ptrs": [
+        "0xe18edc"
+      ],
+      "en": "Heat Actions",
+      "pl": "Ciosy Specjalne"
+    },
+    {
+      "id": 338,
+      "ptrs": [
+        "0xe18ee0"
+      ],
+      "en": "Abilities",
+      "pl": "Umiejętności"
+    },
+    {
+      "id": 339,
+      "ptrs": [
+        "0xe18ee4"
+      ],
+      "en": "Weapons",
+      "pl": "Broń"
+    },
+    {
+      "id": 340,
+      "ptrs": [
+        "0xe18ee8"
+      ],
+      "en": "Yujo",
+      "pl": "Yujo"
+    },
+    {
+      "id": 341,
+      "ptrs": [
+        "0xe18eec"
+      ],
+      "en": "Inventions",
+      "pl": "Wynalazki"
+    },
+    {
+      "id": 342,
+      "ptrs": [
+        "0xe18ef0"
+      ],
+      "en": "Minigames",
+      "pl": "Minigry"
+    },
+    {
+      "id": 343,
+      "ptrs": [
+        "0xe18ef4"
+      ],
+      "en": "Completion List",
+      "pl": "Lista Zadań"
+    },
+    {
+      "id": 344,
+      "ptrs": [
+        "0xe18f60"
+      ],
+      "en": "　　Kiryu",
+      "pl": "Kiryu"
+    },
+    {
+      "id": 345,
+      "ptrs": [
+        "0xe18f64"
+      ],
+      "en": "　　Yasubei",
+      "pl": "Yasubei"
+    },
+    {
+      "id": 346,
+      "ptrs": [
+        "0xe18f68"
+      ],
+      "en": "　　Ishin",
+      "pl": "Ishin"
+    },
+    {
+      "id": 347,
+      "ptrs": [
+        "0xe18f6c"
+      ],
+      "en": "　　Masayoshi",
+      "pl": "Masayoshi"
+    },
+    {
+      "id": 348,
+      "ptrs": [
+        "0xe18f70"
+      ],
+      "en": "　　Kaizufu",
+      "pl": "Kaizufu"
+    },
+    {
+      "id": 349,
+      "ptrs": [
+        "0xe18f74"
+      ],
+      "en": "　　Kansuke",
+      "pl": "Kansuke"
+    },
+    {
+      "id": 350,
+      "ptrs": [
+        "0xe18f78"
+      ],
+      "en": "　　Kanroku",
+      "pl": "Kanroku"
+    },
+    {
+      "id": 351,
+      "ptrs": [
+        "0xe18f7c"
+      ],
+      "en": "　　Takijiro",
+      "pl": "Takijiro"
+    },
+    {
+      "id": 352,
+      "ptrs": [
+        "0xe18f80"
+      ],
+      "en": "　　Kyoichiro",
+      "pl": "Kyoichiro"
+    },
+    {
+      "id": 353,
+      "ptrs": [
+        "0xe18f84"
+      ],
+      "en": "　　Gengoro",
+      "pl": "Gengoro"
+    },
+    {
+      "id": 354,
+      "ptrs": [
+        "0xe18f88"
+      ],
+      "en": "　　Mitsuki",
+      "pl": "Mitsuki"
+    },
+    {
+      "id": 355,
+      "ptrs": [
+        "0xe18f8c"
+      ],
+      "en": "　　Kofu",
+      "pl": "Kofu"
+    },
+    {
+      "id": 356,
+      "ptrs": [
+        "0xe18f90"
+      ],
+      "en": "　　Gozo",
+      "pl": "Gozo"
+    },
+    {
+      "id": 357,
+      "ptrs": [
+        "0xe18f94"
+      ],
+      "en": "　　Tokisada",
+      "pl": "Tokisada"
+    },
+    {
+      "id": 358,
+      "ptrs": [
+        "0xe18f98"
+      ],
+      "en": "　　Shichiromaru",
+      "pl": "Shichiromaru"
+    },
+    {
+      "id": 359,
+      "ptrs": [
+        "0xe18f9c"
+      ],
+      "en": "　　Morichika",
+      "pl": "Morichika"
+    },
+    {
+      "id": 360,
+      "ptrs": [
+        "0xe18fa0"
+      ],
+      "en": "　　Sohachiro",
+      "pl": "Sohachiro"
+    },
+    {
+      "id": 361,
+      "ptrs": [
+        "0xe18fa4"
+      ],
+      "en": "　　Munetoshi",
+      "pl": "Munetoshi"
+    },
+    {
+      "id": 362,
+      "ptrs": [
+        "0xe18fa8"
+      ],
+      "en": "　　Juheiji",
+      "pl": "Juheiji"
+    },
+    {
+      "id": 363,
+      "ptrs": [
+        "0xe18fac"
+      ],
+      "en": "　　Jujiro",
+      "pl": "Jujiro"
+    },
+    {
+      "id": 364,
+      "ptrs": [
+        "0xe18fb0"
+      ],
+      "en": "　　Shigemori",
+      "pl": "Shigemori"
+    },
+    {
+      "id": 365,
+      "ptrs": [
+        "0xe18fb4"
+      ],
+      "en": "　　Sukemon",
+      "pl": "Sukemon"
+    },
+    {
+      "id": 366,
+      "ptrs": [
+        "0xe18fb8"
+      ],
+      "en": "　　Shoshiro",
+      "pl": "Shoshiro"
+    },
+    {
+      "id": 367,
+      "ptrs": [
+        "0xe18fbc"
+      ],
+      "en": "　　Jin'Ichiro",
+      "pl": "Jin'Ichiro"
+    },
+    {
+      "id": 368,
+      "ptrs": [
+        "0xe18fc0"
+      ],
+      "en": "　　Takanosuke",
+      "pl": "Takanosuke"
+    },
+    {
+      "id": 369,
+      "ptrs": [
+        "0xe18fc4"
+      ],
+      "en": "　　Masatatsu",
+      "pl": "Masatatsu"
+    },
+    {
+      "id": 370,
+      "ptrs": [
+        "0xe18fc8"
+      ],
+      "en": "　　Seisuke",
+      "pl": "Seisuke"
+    },
+    {
+      "id": 371,
+      "ptrs": [
+        "0xe18fcc"
+      ],
+      "en": "　　Senma",
+      "pl": "Senma"
+    },
+    {
+      "id": 372,
+      "ptrs": [
+        "0xe18fd0"
+      ],
+      "en": "　　Magokuro",
+      "pl": "Magokuro"
+    },
+    {
+      "id": 373,
+      "ptrs": [
+        "0xe18fd4"
+      ],
+      "en": "　　Tomokage",
+      "pl": "Tomokage"
+    },
+    {
+      "id": 374,
+      "ptrs": [
+        "0xe18fd8"
+      ],
+      "en": "　　Tadashichi",
+      "pl": "Tadashichi"
+    },
+    {
+      "id": 375,
+      "ptrs": [
+        "0xe18fdc"
+      ],
+      "en": "　　Tadabe",
+      "pl": "Tadabe"
+    },
+    {
+      "id": 376,
+      "ptrs": [
+        "0xe18fe0"
+      ],
+      "en": "　　Tado",
+      "pl": "Tado"
+    },
+    {
+      "id": 377,
+      "ptrs": [
+        "0xe18fe4"
+      ],
+      "en": "　　Fujishiro",
+      "pl": "Fujishiro"
+    },
+    {
+      "id": 378,
+      "ptrs": [
+        "0xe18fe8"
+      ],
+      "en": "　　Fujiromaru",
+      "pl": "Fujiromaru"
+    },
+    {
+      "id": 379,
+      "ptrs": [
+        "0xe18fec"
+      ],
+      "en": "　　Shiranui",
+      "pl": "Shiranui"
+    },
+    {
+      "id": 380,
+      "ptrs": [
+        "0xe18ff0"
+      ],
+      "en": "　　Yasuharu",
+      "pl": "Yasuharu"
+    },
+    {
+      "id": 381,
+      "ptrs": [
+        "0xe18ff4"
+      ],
+      "en": "　　Matanojo",
+      "pl": "Matanojo"
+    },
+    {
+      "id": 382,
+      "ptrs": [
+        "0xe18ff8"
+      ],
+      "en": "　　Yoichi",
+      "pl": "Yoichi"
+    },
+    {
+      "id": 383,
+      "ptrs": [
+        "0xe18ffc"
+      ],
+      "en": "　　Yahe",
+      "pl": "Yahe"
+    },
+    {
+      "id": 384,
+      "ptrs": [
+        "0xe19000"
+      ],
+      "en": "　　Yasen",
+      "pl": "Yasen"
+    },
+    {
+      "id": 385,
+      "ptrs": [
+        "0xe19004"
+      ],
+      "en": "　　Suzuhei",
+      "pl": "Suzuhei"
+    },
+    {
+      "id": 386,
+      "ptrs": [
+        "0xe19008"
+      ],
+      "en": "Formation:",
+      "pl": "Formacja:"
+    },
+    {
+      "id": 387,
+      "ptrs": [
+        "0xe1900c"
+      ],
+      "en": "Level",
+      "pl": "Poziom"
+    },
+    {
+      "id": 388,
+      "ptrs": [
+        "0xe19010"
+      ],
+      "en": "Scarecrows",
+      "pl": "Strachy na wróble"
+    },
+    {
+      "id": 389,
+      "ptrs": [
+        "0xe19018"
+      ],
+      "en": "Clear Bonus",
+      "pl": "Premia za ukończenie"
+    },
+    {
+      "id": 390,
+      "ptrs": [
+        "0xe19020"
+      ],
+      "en": "Scarecrow",
+      "pl": "Strach na wróble"
+    },
+    {
+      "id": 391,
+      "ptrs": [
+        "0xe19024"
+      ],
+      "en": "Bow Scarecrow",
+      "pl": "Strach na wróble z łukiem"
+    },
+    {
+      "id": 392,
+      "ptrs": [
+        "0xe19028"
+      ],
+      "en": "Armored Scarecrow",
+      "pl": "Opancerzony strach na wróble"
+    },
+    {
+      "id": 393,
+      "ptrs": [
+        "0xe1902c"
+      ],
+      "en": "Armored Bow Scarecrow",
+      "pl": "Opancerzony strach na wróble z łukiem"
+    },
+    {
+      "id": 394,
+      "ptrs": [
+        "0xe19030"
+      ],
+      "en": "Ranking",
+      "pl": "Ranking"
+    },
+    {
+      "id": 395,
+      "ptrs": [
+        "0xe19038"
+      ],
+      "en": "Pass Time: ",
+      "pl": "Czas gry:"
+    },
+    {
+      "id": 396,
+      "ptrs": [
+        "0xe1903c"
+      ],
+      "en": "Single",
+      "pl": "Pojedynczy"
+    },
+    {
+      "id": 397,
+      "ptrs": [
+        "0xe19040"
+      ],
+      "en": "Twin",
+      "pl": "Podwójny"
+    },
+    {
+      "id": 398,
+      "ptrs": [
+        "0xe19044"
+      ],
+      "en": "Oni",
+      "pl": "Oni"
+    },
+    {
+      "id": 399,
+      "ptrs": [
+        "0xe19048"
+      ],
+      "en": "Shinobi",
+      "pl": "Shinobi"
+    },
+    {
+      "id": 400,
+      "ptrs": [
+        "0xe1904c"
+      ],
+      "en": "Single Strength",
+      "pl": "Siła Jednego"
+    },
+    {
+      "id": 401,
+      "ptrs": [
+        "0xe19050"
+      ],
+      "en": "Twin Strength",
+      "pl": "Siła Dwojga"
+    },
+    {
+      "id": 402,
+      "ptrs": [
+        "0xe19054"
+      ],
+      "en": "Great Strength",
+      "pl": "Wielka Siła"
+    },
+    {
+      "id": 403,
+      "ptrs": [
+        "0xe19058"
+      ],
+      "en": "Enduring Strength",
+      "pl": "Wytrwała Siła"
+    },
+    {
+      "id": 404,
+      "ptrs": [
+        "0xe1905c"
+      ],
+      "en": "Enlightenment",
+      "pl": "Oświecenie"
+    },
+    {
+      "id": 405,
+      "ptrs": [
+        "0xe19060"
+      ],
+      "en": "Two Heavens",
+      "pl": "Dwa Niebiosa"
+    },
+    {
+      "id": 406,
+      "ptrs": [
+        "0xe19064"
+      ],
+      "en": "Ultimate",
+      "pl": "Ostateczny"
+    },
+    {
+      "id": 407,
+      "ptrs": [
+        "0xe19068"
+      ],
+      "en": "Purgatory",
+      "pl": "Czyściec"
+    },
+    {
+      "id": 408,
+      "ptrs": [
+        "0xe1906c"
+      ],
+      "en": "Select an item to move.",
+      "pl": "Wybierz przedmiot do przeniesienia."
+    },
+    {
+      "id": 409,
+      "ptrs": [
+        "0xe19070"
+      ],
+      "en": "Select a destination for the item.",
+      "pl": "Wybierz miejsce, do którego chcesz go przenieść."
+    },
+    {
+      "id": 410,
+      "ptrs": [
+        "0xe19074"
+      ],
+      "en": "Move %s to your inventory?",
+      "pl": "Przenieść %s do ekwipunku?"
+    },
+    {
+      "id": 411,
+      "ptrs": [
+        "0xe19078"
+      ],
+      "en": "Move %s to the bucket?",
+      "pl": "Przenieść %s do wiadra?"
+    },
+    {
+      "id": 412,
+      "ptrs": [
+        "0xe1907c"
+      ],
+      "en": "Observe Turtle",
+      "pl": "Przyjrzyj się Żółwiowi"
+    },
+    {
+      "id": 413,
+      "ptrs": [
+        "0xe19080"
+      ],
+      "en": "Feed Turtle",
+      "pl": "Nakarm Żółwia"
+    },
+    {
+      "id": 414,
+      "ptrs": [
+        "0xe19088"
+      ],
+      "en": "Inspect Bucket",
+      "pl": "Sprawdź Wiadro"
+    },
+    {
+      "id": 415,
+      "ptrs": [
+        "0xe1908c"
+      ],
+      "en": "Manage Turtles",
+      "pl": "Zarządzaj Żółwiami"
+    },
+    {
+      "id": 416,
+      "ptrs": [
+        "0xe19094"
+      ],
+      "en": "(I don't have anything to feed it.)",
+      "pl": "(Nie mam nic, czym go nakarmić.)"
+    },
+    {
+      "id": 417,
+      "ptrs": [
+        "0xe19098"
+      ],
+      "en": "(What should I feed it?)",
+      "pl": "(Czym go nakarmić?)"
+    },
+    {
+      "id": 418,
+      "ptrs": [
+        "0xe1909c"
+      ],
+      "en": "Should I feed it this?",
+      "pl": "Czy powinienem go tym nakarmić?"
+    },
+    {
+      "id": 419,
+      "ptrs": [
+        "0xe190a0"
+      ],
+      "en": "The turtle is full.",
+      "pl": "Żółw jest najedzony."
+    },
+    {
+      "id": 420,
+      "ptrs": [
+        "0xe190a4"
+      ],
+      "en": "I don't see %s!\nIt's run away!",
+      "pl": "Nie widzę %s!\nUciekł!"
+    },
+    {
+      "id": 421,
+      "ptrs": [
+        "0xe190a8"
+      ],
+      "en": "%s is dead! ",
+      "pl": "%s nie żyje!"
+    },
+    {
+      "id": 422,
+      "ptrs": [
+        "0xe190ac"
+      ],
+      "en": "(I can't carry any more...)",
+      "pl": "(Nie mogę już niczego więcej znieść...)"
+    },
+    {
+      "id": 423,
+      "ptrs": [
+        "0xe190b0"
+      ],
+      "en": "Name your turtle.",
+      "pl": "Nadaj imię swojemu żółwiowi."
+    },
+    {
+      "id": 424,
+      "ptrs": [
+        "0xe190b4"
+      ],
+      "en": "That was a tough loss.\nWe look forward to seeing you at the next race.",
+      "pl": "To była ciężka porażka.\nCzekamy na ciebie na następnych wyścigach."
+    },
+    {
+      "id": 425,
+      "ptrs": [
+        "0xe190b8"
+      ],
+      "en": "We look forward to seeing you at the next race!",
+      "pl": "Czekamy na ciebie na następnych wyścigach!"
+    },
+    {
+      "id": 426,
+      "ptrs": [
+        "0xe190bc"
+      ],
+      "en": "Good luck at the next race!",
+      "pl": "Powodzenia na następnych wyścigach!"
+    },
+    {
+      "id": 427,
+      "ptrs": [
+        "0xe190c0"
+      ],
+      "en": "Once again, good luck at the next race!",
+      "pl": "Jeszcze raz, powodzenia na następnych wyścigach!"
+    },
+    {
+      "id": 428,
+      "ptrs": [
+        "0xe190c4"
+      ],
+      "en": "That was a great race!\nYou won %d%s!",
+      "pl": "To był wspaniały wyścig!\nWygraliście %d%s!"
+    },
+    {
+      "id": 429,
+      "ptrs": [
+        "0xe190c8"
+      ],
+      "en": "That was great! We can't wait to see you race again!\nYou won %d%s!",
+      "pl": "Świetnie! Nie możemy się doczekać, aż znowu wystartujesz!\nWygraliście %d%s!"
+    },
+    {
+      "id": 430,
+      "ptrs": [
+        "0xe190cc"
+      ],
+      "en": "Congratulations!\nYou won %d%s!",
+      "pl": "Gratulacje!\nWygraliście %d%s!"
+    },
+    {
+      "id": 431,
+      "ptrs": [
+        "0xe190d0"
+      ],
+      "en": "Keep up the good work!\nYou won %d%s!",
+      "pl": "Dalej, tak trzymaj!\nWygraliście %d%s!"
+    },
+    {
+      "id": 432,
+      "ptrs": [
+        "0xe190d4"
+      ],
+      "en": "That was a tough loss.\nWe look forward to seeing you at the next race.\nYour turtle has been demoted to %s.",
+      "pl": "To była ciężka porażka.\nCzekamy na ciebie na następnych wyścigach.\nTwój żółw został zdegradowany do %s."
+    },
+    {
+      "id": 433,
+      "ptrs": [
+        "0xe190d8"
+      ],
+      "en": "We look forward to seeing you at the next race!\nYour turtle has been demoted to %s.",
+      "pl": "Czekamy na ciebie na następnych wyścigach!\nTwój żółw został zdegradowany do %s."
+    },
+    {
+      "id": 434,
+      "ptrs": [
+        "0xe190dc",
+        "0xe190e0"
+      ],
+      "en": "Good luck at the next race!\nYour turtle has been demoted to %s.",
+      "pl": "Powodzenia na następnych wyścigach!\nTwój żółw został zdegradowany do %s."
+    },
+    {
+      "id": 435,
+      "ptrs": [
+        "0xe190e4"
+      ],
+      "en": "That was a great race!\nYou won %d%s!\nYour turtle has been promoted to %s!",
+      "pl": "To był wspaniały wyścig!\nWygraliście %d%s!\nTwój żółw został awansowany do rangi %s!"
+    },
+    {
+      "id": 436,
+      "ptrs": [
+        "0xe190e8"
+      ],
+      "en": "That was great! We can't wait to see you race again!\nYou won %d%s!\nYour turtle has been promoted to %s!",
+      "pl": "Świetnie! Nie możemy się doczekać, aż znowu wystartujesz!\nWygraliście %d%s!\nTwój żółw został awansowany do rangi %s!"
+    },
+    {
+      "id": 437,
+      "ptrs": [
+        "0xe190ec"
+      ],
+      "en": "Congratulations!\nYou won %d%s!\nYour turtle has been promoted to %s!",
+      "pl": "Gratulacje!\nWygraliście %d%s!\nTwój żółw został awansowany do rangi %s!"
+    },
+    {
+      "id": 438,
+      "ptrs": [
+        "0xe190f0"
+      ],
+      "en": "Keep up the good work!\nYou won %d%s!\nYour turtle has been promoted to %s!",
+      "pl": "Dalej, tak trzymaj!\nWygraliście %d%s!\nTwój żółw został awansowany do rangi %s!"
+    },
+    {
+      "id": 439,
+      "ptrs": [
+        "0xe190f4"
+      ],
+      "en": "This is the betting list.\n<Sign:22> marks where you have already bet.\nPress <Sign:D> to change the bet. Press <Sign:6>, <Sign:4> to toggle display.",
+      "pl": "To jest lista zakładów.\n<Sign:22> oznacza miejsca, na które już postawiłeś.\nNaciśnij <Sign:D>, aby zmienić zakład. Naciśnij <Sign:6>, <Sign:4>, aby przełączać wyświetlanie."
+    },
+    {
+      "id": 440,
+      "ptrs": [
+        "0xe190f8"
+      ],
+      "en": "This is the betting list.\nUse <Sign:32> to increase or decrease the bet.\nPress <Sign:D> to confirm the bet, press <Sign:C> to cancel.",
+      "pl": "To jest lista zakładów.\nUżyj <Sign:32>, aby zwiększyć lub zmniejszyć stawkę.\nNaciśnij <Sign:D>, aby potwierdzić zakład, a <Sign:C>, aby go anulować."
+    },
+    {
+      "id": 441,
+      "ptrs": [
+        "0xe190fc"
+      ],
+      "en": "Press <Sign:D> to select the turtle you predict will win the race.",
+      "pl": "Naciśnij <Sign:D>, aby wybrać żółwia, który Twoim zdaniem wygra wyścig."
+    },
+    {
+      "id": 442,
+      "ptrs": [
+        "0xe19100"
+      ],
+      "en": "Select the turtle you predict will finish second in the race.",
+      "pl": "Wybierz żółwia, który Twoim zdaniem zajmie drugie miejsce w wyścigu."
+    },
+    {
+      "id": 443,
+      "ptrs": [
+        "0xe19104"
+      ],
+      "en": "Select the turtle you predict will finish third in the race.",
+      "pl": "Wybierz żółwia, który Twoim zdaniem zajmie trzecie miejsce w wyścigu."
+    },
+    {
+      "id": 444,
+      "ptrs": [
+        "0xe19108"
+      ],
+      "en": "Select the turtle you predict will finish fourth in the race.",
+      "pl": "Wybierz żółwia, który Twoim zdaniem zajmie czwarte miejsce w wyścigu."
+    },
+    {
+      "id": 445,
+      "ptrs": [
+        "0xe1910c"
+      ],
+      "en": "Select the turtle you predict will finish fifth in the race.",
+      "pl": "Wybierz żółwia, który Twoim zdaniem zajmie piąte miejsce w wyścigu."
+    },
+    {
+      "id": 446,
+      "ptrs": [
+        "0xe19110"
+      ],
+      "en": "Select the first turtle you want to bet on with <Sign:D>.",
+      "pl": "Wybierz pierwszego żółwia, na którego chcesz postawić, używając <Sign:D>."
+    },
+    {
+      "id": 447,
+      "ptrs": [
+        "0xe19114"
+      ],
+      "en": "Select the first turtle you want to bet on. Press <Sign:C> to cancel.",
+      "pl": "Wybierz pierwszego żółwia, na którego chcesz postawić. Naciśnij <Sign:C>, aby anulować."
+    },
+    {
+      "id": 448,
+      "ptrs": [
+        "0xe19118"
+      ],
+      "en": "Select the turtle you want to bet on. Press <Sign:C> to cancel.",
+      "pl": "Wybierz żółwia, na którego chcesz postawić. Naciśnij <Sign:C>, aby anulować."
+    },
+    {
+      "id": 449,
+      "ptrs": [
+        "0xe19128"
+      ],
+      "en": "\nUp to 5 turtles can be bet on.",
+      "pl": "Można postawić na maksymalnie pięć żółwi."
+    },
+    {
+      "id": 450,
+      "ptrs": [
+        "0xe19138"
+      ],
+      "en": "Let the race begin!",
+      "pl": "Niech rozpocznie się wyścig!"
+    },
+    {
+      "id": 451,
+      "ptrs": [
+        "0xe1913c"
+      ],
+      "en": "Purchase a ticket to bet on one turtle to win the race.",
+      "pl": "Kup bilet, aby postawić na zwycięzcę wyścigu."
+    },
+    {
+      "id": 452,
+      "ptrs": [
+        "0xe19140"
+      ],
+      "en": "Purchase a ticket to bet on the two turtles placing 1st and 2nd,\nin any order.",
+      "pl": "Kup bilet, aby postawić na dwa żółwie, które zajmą pierwsze i drugie miejsce, w dowolnej kolejności."
+    },
+    {
+      "id": 453,
+      "ptrs": [
+        "0xe19144"
+      ],
+      "en": "Purchase a ticket to bet on the exact placing of each turtle, up to\na maximum of five.",
+      "pl": "Kup bilet, aby postawić na dokładną kolejność zajęcia miejsc przez żółwie, maksymalnie pięciu."
+    },
+    {
+      "id": 454,
+      "ptrs": [
+        "0xe19148"
+      ],
+      "en": "List of all possible bets and their payout rates.",
+      "pl": "Lista wszystkich możliwych zakładów i ich kursów."
+    },
+    {
+      "id": 455,
+      "ptrs": [
+        "0xe1914c"
+      ],
+      "en": "List of all races and which of your turtles has most recently won each.",
+      "pl": "Lista wszystkich wyścigów i żółwia, który w każdym z nich ostatnio wygrał."
+    },
+    {
+      "id": 456,
+      "ptrs": [
+        "0xe19150"
+      ],
+      "en": "Exit turtle racing.",
+      "pl": "Wyjdź z wyścigów żółwi."
+    },
+    {
+      "id": 457,
+      "ptrs": [
+        "0xe19154"
+      ],
+      "en": "You need %d%s to enter this competition.",
+      "pl": "Potrzebujesz %d%s, aby wziąć udział w tej konkurencji."
+    },
+    {
+      "id": 458,
+      "ptrs": [
+        "0xe19158"
+      ],
+      "en": "Select the competition you want to enter.",
+      "pl": "Wybierz konkurencję, w której chcesz wziąć udział."
+    },
+    {
+      "id": 459,
+      "ptrs": [
+        "0xe1915c"
+      ],
+      "en": "Name your turtle before it can run.",
+      "pl": "Nadaj imię swojemu żółwiowi, zanim ten wystartuje."
+    },
+    {
+      "id": 460,
+      "ptrs": [
+        "0xe19160"
+      ],
+      "en": "You don't have enough money to register your turtle\nfor this race.",
+      "pl": "Nie masz wystarczająco pieniędzy, aby zgłosić żółwia do tego wyścigu."
+    },
+    {
+      "id": 461,
+      "ptrs": [
+        "0xe19164"
+      ],
+      "en": "You need %d%s or more to enter.",
+      "pl": "Potrzebujesz %d%s lub więcej, aby się zgłosić."
+    },
+    {
+      "id": 462,
+      "ptrs": [
+        "0xe19168"
+      ],
+      "en": "Please select the turtle you want to race.",
+      "pl": "Wybierz żółwia, którym chcesz ścigać się."
+    },
+    {
+      "id": 463,
+      "ptrs": [
+        "0xe19188",
+        "0xe1921c"
+      ],
+      "en": "View Bet List",
+      "pl": "Wyświetl listę zakładów"
+    },
+    {
+      "id": 464,
+      "ptrs": [
+        "0xe1918c"
+      ],
+      "en": "Rally",
+      "pl": "Zgromadzenie"
+    },
+    {
+      "id": 465,
+      "ptrs": [
+        "0xe19190"
+      ],
+      "en": " shaku",
+      "pl": "shaku"
+    },
+    {
+      "id": 466,
+      "ptrs": [
+        "0xe19194"
+      ],
+      "en": "Distance - ",
+      "pl": "Dystans -"
+    },
+    {
+      "id": 467,
+      "ptrs": [
+        "0xe19198"
+      ],
+      "en": "Rank - ",
+      "pl": "Pozycja -"
+    },
+    {
+      "id": 468,
+      "ptrs": [
+        "0xe1919c"
+      ],
+      "en": "Champion",
+      "pl": "Mistrz"
+    },
+    {
+      "id": 469,
+      "ptrs": [
+        "0xe191a0",
+        "0xe19238"
+      ],
+      "en": "Event",
+      "pl": "Wydarzenie"
+    },
+    {
+      "id": 470,
+      "ptrs": [
+        "0xe191a4",
+        "0xe197a0"
+      ],
+      "en": "Completion",
+      "pl": "Ukończenie"
+    },
+    {
+      "id": 471,
+      "ptrs": [
+        "0xe191a8"
+      ],
+      "en": "Switch Display",
+      "pl": "Zmień wyświetlanie"
+    },
+    {
+      "id": 472,
+      "ptrs": [
+        "0xe191ac",
+        "0xe19204",
+        "0xe195f8"
+      ],
+      "en": "Turtle",
+      "pl": "Żółw"
+    },
+    {
+      "id": 473,
+      "ptrs": [
+        "0xe191b0"
+      ],
+      "en": "Exacta         ",
+      "pl": "Dokładna kolejność"
+    },
+    {
+      "id": 474,
+      "ptrs": [
+        "0xe191b4"
+      ],
+      "en": "Quinella        ",
+      "pl": "Kombinacja"
+    },
+    {
+      "id": 475,
+      "ptrs": [
+        "0xe191b8"
+      ],
+      "en": "Single ",
+      "pl": "Pojedynczy zakład"
+    },
+    {
+      "id": 476,
+      "ptrs": [
+        "0xe191bc"
+      ],
+      "en": "View Status",
+      "pl": "Wyświetl status"
+    },
+    {
+      "id": 477,
+      "ptrs": [
+        "0xe191e4"
+      ],
+      "en": "Confirm Bet(s)",
+      "pl": "Potwierdź zakłady"
+    },
+    {
+      "id": 478,
+      "ptrs": [
+        "0xe191e8"
+      ],
+      "en": "Bet",
+      "pl": "Zakład"
+    },
+    {
+      "id": 479,
+      "ptrs": [
+        "0xe191ec"
+      ],
+      "en": "Odds",
+      "pl": "Kurs"
+    },
+    {
+      "id": 480,
+      "ptrs": [
+        "0xe191f0"
+      ],
+      "en": "Prediction",
+      "pl": "Typowanie"
+    },
+    {
+      "id": 481,
+      "ptrs": [
+        "0xe191f4"
+      ],
+      "en": "Terrain",
+      "pl": "Teren"
+    },
+    {
+      "id": 482,
+      "ptrs": [
+        "0xe191f8"
+      ],
+      "en": "Power",
+      "pl": "Siła"
+    },
+    {
+      "id": 483,
+      "ptrs": [
+        "0xe191fc"
+      ],
+      "en": "Form",
+      "pl": "Forma"
+    },
+    {
+      "id": 484,
+      "ptrs": [
+        "0xe19200",
+        "0xe19288"
+      ],
+      "en": "Stamina",
+      "pl": "Wytrzymałość"
+    },
+    {
+      "id": 485,
+      "ptrs": [
+        "0xe19208"
+      ],
+      "en": "Track Conditions",
+      "pl": "Warunki na torze"
+    },
+    {
+      "id": 486,
+      "ptrs": [
+        "0xe1920c"
+      ],
+      "en": "Start Race",
+      "pl": "Rozpocznij wyścig"
+    },
+    {
+      "id": 487,
+      "ptrs": [
+        "0xe19210"
+      ],
+      "en": "Bet (Winner)",
+      "pl": "Zakład (Zwycięzca)"
+    },
+    {
+      "id": 488,
+      "ptrs": [
+        "0xe19214"
+      ],
+      "en": "Bet (Quinella)",
+      "pl": "Zakład (Dwójka)"
+    },
+    {
+      "id": 489,
+      "ptrs": [
+        "0xe19218"
+      ],
+      "en": "Bet (Exacta)",
+      "pl": "Zakład (Dokładna kolejność)"
+    },
+    {
+      "id": 490,
+      "ptrs": [
+        "0xe19220"
+      ],
+      "en": "View Event List",
+      "pl": "Lista wydarzeń"
+    },
+    {
+      "id": 491,
+      "ptrs": [
+        "0xe19228"
+      ],
+      "en": "Last Winner",
+      "pl": "Ostatni zwycięzca"
+    },
+    {
+      "id": 492,
+      "ptrs": [
+        "0xe1922c"
+      ],
+      "en": "First Prize",
+      "pl": "Pierwsza nagroda"
+    },
+    {
+      "id": 493,
+      "ptrs": [
+        "0xe19230"
+      ],
+      "en": "Track",
+      "pl": "Tor"
+    },
+    {
+      "id": 494,
+      "ptrs": [
+        "0xe1923c"
+      ],
+      "en": "Don't Enter",
+      "pl": "Zakaz wstępu"
+    },
+    {
+      "id": 495,
+      "ptrs": [
+        "0xe19240"
+      ],
+      "en": "Unknown",
+      "pl": "Nieznany"
+    },
+    {
+      "id": 496,
+      "ptrs": [
+        "0xe19244"
+      ],
+      "en": "Top Form",
+      "pl": "Wspaniała Forma"
+    },
+    {
+      "id": 497,
+      "ptrs": [
+        "0xe19248"
+      ],
+      "en": "Bad Form",
+      "pl": "Słaba Forma"
+    },
+    {
+      "id": 498,
+      "ptrs": [
+        "0xe1924c"
+      ],
+      "en": "Doing Well",
+      "pl": "Dobrze się miewa"
+    },
+    {
+      "id": 499,
+      "ptrs": [
+        "0xe19250"
+      ],
+      "en": "Having Problems",
+      "pl": "Ma problemy"
+    },
+    {
+      "id": 500,
+      "ptrs": [
+        "0xe19254"
+      ],
+      "en": "Fairly Good",
+      "pl": "Całkiem dobrze"
+    },
+    {
+      "id": 501,
+      "ptrs": [
+        "0xe19258"
+      ],
+      "en": "Fairly Bad",
+      "pl": "Całkiem źle"
+    },
+    {
+      "id": 502,
+      "ptrs": [
+        "0xe1925c"
+      ],
+      "en": "Mud Power",
+      "pl": "Siła Błotna"
+    },
+    {
+      "id": 503,
+      "ptrs": [
+        "0xe19260"
+      ],
+      "en": "Sand Power",
+      "pl": "Siła Piaszczysta"
+    },
+    {
+      "id": 504,
+      "ptrs": [
+        "0xe19264"
+      ],
+      "en": "Water Power",
+      "pl": "Siła Wodna"
+    },
+    {
+      "id": 505,
+      "ptrs": [
+        "0xe19268"
+      ],
+      "en": " (Max)",
+      "pl": "(Maks)"
+    },
+    {
+      "id": 506,
+      "ptrs": [
+        "0xe19274"
+      ],
+      "en": "Record",
+      "pl": "Rekord"
+    },
+    {
+      "id": 507,
+      "ptrs": [
+        "0xe19278"
+      ],
+      "en": "Unevaluated",
+      "pl": "Niewycenione"
+    },
+    {
+      "id": 508,
+      "ptrs": [
+        "0xe19280"
+      ],
+      "en": "Fullness",
+      "pl": "Sytość"
+    },
+    {
+      "id": 509,
+      "ptrs": [
+        "0xe19284"
+      ],
+      "en": "Leg Power",
+      "pl": "Siła nóg"
+    },
+    {
+      "id": 510,
+      "ptrs": [
+        "0xe1928c"
+      ],
+      "en": "Personality",
+      "pl": "Osobowość"
+    },
+    {
+      "id": 511,
+      "ptrs": [
+        "0xe19290",
+        "0xe192a0"
+      ],
+      "en": "Doesn't excel on any particular terrain.",
+      "pl": "Nie wyróżnia się w żadnym terenie."
+    },
+    {
+      "id": 512,
+      "ptrs": [
+        "0xe19294"
+      ],
+      "en": "Performs fairly well on all terrain.",
+      "pl": "Radzi sobie dość dobrze na każdym terenie."
+    },
+    {
+      "id": 513,
+      "ptrs": [
+        "0xe19298"
+      ],
+      "en": "Performs well on all terrain.",
+      "pl": "Radzi sobie dobrze na każdym terenie."
+    },
+    {
+      "id": 514,
+      "ptrs": [
+        "0xe1929c"
+      ],
+      "en": "Performs very well on all terrain.",
+      "pl": "Radzi sobie bardzo dobrze na każdym terenie."
+    },
+    {
+      "id": 515,
+      "ptrs": [
+        "0xe192a4"
+      ],
+      "en": "Performs fairly well on ",
+      "pl": "Radzi sobie dość dobrze na"
+    },
+    {
+      "id": 516,
+      "ptrs": [
+        "0xe192a8"
+      ],
+      "en": "Performs well on ",
+      "pl": "Radzi sobie dobrze na"
+    },
+    {
+      "id": 517,
+      "ptrs": [
+        "0xe192ac"
+      ],
+      "en": "Performs very well ",
+      "pl": "Radzi sobie bardzo dobrze na"
+    },
+    {
+      "id": 518,
+      "ptrs": [
+        "0xe192b0"
+      ],
+      "en": "Sand",
+      "pl": "Piasku"
+    },
+    {
+      "id": 519,
+      "ptrs": [
+        "0xe192b4"
+      ],
+      "en": "Water",
+      "pl": "Wodzie"
+    },
+    {
+      "id": 520,
+      "ptrs": [
+        "0xe192b8"
+      ],
+      "en": "Mud",
+      "pl": "Błocie"
+    },
+    {
+      "id": 521,
+      "ptrs": [
+        "0xe192bc"
+      ],
+      "en": "not very promising.",
+      "pl": "niewiele obiecujące."
+    },
+    {
+      "id": 522,
+      "ptrs": [
+        "0xe192c0"
+      ],
+      "en": "fairly promising.",
+      "pl": "dość obiecujące."
+    },
+    {
+      "id": 523,
+      "ptrs": [
+        "0xe192c4"
+      ],
+      "en": "promising.",
+      "pl": "obiecujące."
+    },
+    {
+      "id": 524,
+      "ptrs": [
+        "0xe192c8"
+      ],
+      "en": "very promising.",
+      "pl": "bardzo obiecujące."
+    },
+    {
+      "id": 525,
+      "ptrs": [
+        "0xe192cc"
+      ],
+      "en": "its leg power is ",
+      "pl": "jego siła nóg jest"
+    },
+    {
+      "id": 526,
+      "ptrs": [
+        "0xe192d0"
+      ],
+      "en": "its leg power is also ",
+      "pl": "jego siła nóg jest również"
+    },
+    {
+      "id": 527,
+      "ptrs": [
+        "0xe192d4"
+      ],
+      "en": ", but ",
+      "pl": ", lecz"
+    },
+    {
+      "id": 528,
+      "ptrs": [
+        "0xe192d8"
+      ],
+      "en": ", and ",
+      "pl": "i"
+    },
+    {
+      "id": 529,
+      "ptrs": [
+        "0xe192dc"
+      ],
+      "en": "Its stamina is low",
+      "pl": "Ma niską wytrzymałość"
+    },
+    {
+      "id": 530,
+      "ptrs": [
+        "0xe192e0"
+      ],
+      "en": "Its stamina is fairly high",
+      "pl": "Ma dość wysoką wytrzymałość"
+    },
+    {
+      "id": 531,
+      "ptrs": [
+        "0xe192e4"
+      ],
+      "en": "Its stamina is high",
+      "pl": "Ma wysoką wytrzymałość"
+    },
+    {
+      "id": 532,
+      "ptrs": [
+        "0xe192e8"
+      ],
+      "en": "Its stamina is very high",
+      "pl": "Ma bardzo wysoką wytrzymałość"
+    },
+    {
+      "id": 533,
+      "ptrs": [
+        "0xe192ec"
+      ],
+      "en": "Hiramaku rank turtle.",
+      "pl": "Żółw rangi Hiramaku"
+    },
+    {
+      "id": 534,
+      "ptrs": [
+        "0xe192f0"
+      ],
+      "en": "Koyuki rank turtle.",
+      "pl": "Żółw rangi Koyuki"
+    },
+    {
+      "id": 535,
+      "ptrs": [
+        "0xe192f4"
+      ],
+      "en": "Sekiwake rank turtle.",
+      "pl": "Żółw rangi Sekiwake"
+    },
+    {
+      "id": 536,
+      "ptrs": [
+        "0xe192f8"
+      ],
+      "en": "Ozeki rank turtle.",
+      "pl": "Żółw rangi Ozeki"
+    },
+    {
+      "id": 537,
+      "ptrs": [
+        "0xe192fc"
+      ],
+      "en": "Yokozuna rank turtle.",
+      "pl": "Żółw rangi Yokozuna"
+    },
+    {
+      "id": 538,
+      "ptrs": [
+        "0xe19300"
+      ],
+      "en": "Increased Significantly",
+      "pl": "Zwiększono znacznie"
+    },
+    {
+      "id": 539,
+      "ptrs": [
+        "0xe19304"
+      ],
+      "en": "Increased",
+      "pl": "Zwiększono"
+    },
+    {
+      "id": 540,
+      "ptrs": [
+        "0xe19308"
+      ],
+      "en": "Increased Slightly",
+      "pl": "Zwiększono nieznacznie"
+    },
+    {
+      "id": 541,
+      "ptrs": [
+        "0xe1930c"
+      ],
+      "en": "Decreased Slightly",
+      "pl": "Zmniejszono nieznacznie"
+    },
+    {
+      "id": 542,
+      "ptrs": [
+        "0xe19310"
+      ],
+      "en": "Decreased",
+      "pl": "Zmniejszono"
+    },
+    {
+      "id": 543,
+      "ptrs": [
+        "0xe19314"
+      ],
+      "en": "Decreased Significantly",
+      "pl": "Zmniejszono znacznie"
+    },
+    {
+      "id": 544,
+      "ptrs": [
+        "0xe19318"
+      ],
+      "en": "No Change",
+      "pl": "Bez zmian"
+    },
+    {
+      "id": 545,
+      "ptrs": [
+        "0xe1931c"
+      ],
+      "en": "Make sure to be nice to it!",
+      "pl": "Traktuj go dobrze!"
+    },
+    {
+      "id": 546,
+      "ptrs": [
+        "0xe19320"
+      ],
+      "en": "Make sure to take good care of it!",
+      "pl": "Zadbaj o niego!"
+    },
+    {
+      "id": 547,
+      "ptrs": [
+        "0xe19324"
+      ],
+      "en": "Remember, turtles have feelings too!",
+      "pl": "Pamiętaj, żółwie też mają uczucia!"
+    },
+    {
+      "id": 548,
+      "ptrs": [
+        "0xe19328"
+      ],
+      "en": "Its growth rate looks like it may worsen. %s",
+      "pl": "Jego tempo wzrostu może się pogorszyć. %s"
+    },
+    {
+      "id": 549,
+      "ptrs": [
+        "0xe1932c"
+      ],
+      "en": "Its growth rate doesn't show any signs of changing. %s",
+      "pl": "Jego tempo wzrostu nie wykazuje oznak zmiany. %s"
+    },
+    {
+      "id": 550,
+      "ptrs": [
+        "0xe19330"
+      ],
+      "en": "Its growth rate looks like it will improve! %s",
+      "pl": "Wygląda na to, że jego wzrost się poprawi! %s"
+    },
+    {
+      "id": 551,
+      "ptrs": [
+        "0xe1933c"
+      ],
+      "en": "Its condition might worsen a bit in the future.",
+      "pl": "Jego stan może się nieco pogorszyć w przyszłości."
+    },
+    {
+      "id": 552,
+      "ptrs": [
+        "0xe19340"
+      ],
+      "en": "Its condition seems likely to stay the same for a while.",
+      "pl": "Jego stan prawdopodobnie pozostanie taki sam przez jakiś czas."
+    },
+    {
+      "id": 553,
+      "ptrs": [
+        "0xe19344"
+      ],
+      "en": "Its condition seems likely to improve in the future!",
+      "pl": "Jego stan prawdopodobnie poprawi się w przyszłości!"
+    },
+    {
+      "id": 554,
+      "ptrs": [
+        "0xe19348"
+      ],
+      "en": "To be honest, it's only worth %d points.",
+      "pl": "Szczerze mówiąc, jest wart zaledwie %d punktów."
+    },
+    {
+      "id": 555,
+      "ptrs": [
+        "0xe1934c"
+      ],
+      "en": "I reckon this turtle is worth %d points.",
+      "pl": "Uważam, że ten żółw jest wart %d punktów."
+    },
+    {
+      "id": 556,
+      "ptrs": [
+        "0xe19350"
+      ],
+      "en": "For a turtle like this, I'd say it's worth %d points.",
+      "pl": "Za takiego żółwia powiedziałbym, że jest wart %d punktów."
+    },
+    {
+      "id": 557,
+      "ptrs": [
+        "0xe19354"
+      ],
+      "en": "It seems like it'll keep improving on ",
+      "pl": "Wygląda na to, że będzie się dalej poprawiał"
+    },
+    {
+      "id": 558,
+      "ptrs": [
+        "0xe19358"
+      ],
+      "en": "It seems to have reached its limit on all surfaces.",
+      "pl": "Wygląda na to, że osiągnął swój limit."
+    },
+    {
+      "id": 559,
+      "ptrs": [
+        "0xe1935c"
+      ],
+      "en": "It seems like it'll keep improving on all surfaces.",
+      "pl": "Wygląda na to, że będzie się dalej poprawiał pod każdym względem."
+    },
+    {
+      "id": 560,
+      "ptrs": [
+        "0xe19360"
+      ],
+      "en": " and ",
+      "pl": "i"
+    },
+    {
+      "id": 561,
+      "ptrs": [
+        "0xe19364"
+      ],
+      "en": "Another thing to consider is how it handles different terrain...",
+      "pl": "Warto też wziąć pod uwagę, jak radzi sobie w różnym terenie..."
+    },
+    {
+      "id": 562,
+      "ptrs": [
+        "0xe19368"
+      ],
+      "en": "its stamina doesn't seem likely to improve any more.",
+      "pl": "jego wytrzymałość prawdopodobnie już się nie poprawi."
+    },
+    {
+      "id": 563,
+      "ptrs": [
+        "0xe1936c"
+      ],
+      "en": "its stamina might reach its limit soon.",
+      "pl": "jego wytrzymałość może wkrótce osiągnąć granicę."
+    },
+    {
+      "id": 564,
+      "ptrs": [
+        "0xe19370"
+      ],
+      "en": "its stamina still seems likely to improve.",
+      "pl": "jego wytrzymałość nadal może się poprawiać."
+    },
+    {
+      "id": 565,
+      "ptrs": [
+        "0xe19374",
+        "0xe193a0"
+      ],
+      "en": "However, ",
+      "pl": "Jednakże,"
+    },
+    {
+      "id": 566,
+      "ptrs": [
+        "0xe19378",
+        "0xe193a4"
+      ],
+      "en": "Moreover, ",
+      "pl": "Ponadto,"
+    },
+    {
+      "id": 567,
+      "ptrs": [
+        "0xe1937c"
+      ],
+      "en": "Its legs show no signs they could get any stronger.",
+      "pl": "Jego nogi nie wykazują oznak dalszego wzmocnienia."
+    },
+    {
+      "id": 568,
+      "ptrs": [
+        "0xe19380"
+      ],
+      "en": "Its legs won't grow much stronger than this.",
+      "pl": "Jego nogi nie wzmocnią się już zbytnio."
+    },
+    {
+      "id": 569,
+      "ptrs": [
+        "0xe19384"
+      ],
+      "en": "Wow! Its legs show great potential for growth.",
+      "pl": "Och! Jego nogi mają spory potencjał wzrostu."
+    },
+    {
+      "id": 570,
+      "ptrs": [
+        "0xe19388"
+      ],
+      "en": "When it comes to racing, it's all about leg power...",
+      "pl": "W wyścigach liczy się przede wszystkim siła nóg..."
+    },
+    {
+      "id": 571,
+      "ptrs": [
+        "0xe1938c"
+      ],
+      "en": "Its appetite might not increase further... %s",
+      "pl": "Jego apetyt prawdopodobnie nie wzrośnie już... %s"
+    },
+    {
+      "id": 572,
+      "ptrs": [
+        "0xe19390"
+      ],
+      "en": "It seems to have a good appetite. %s",
+      "pl": "Wygląda na łakome. %s"
+    },
+    {
+      "id": 573,
+      "ptrs": [
+        "0xe19394"
+      ],
+      "en": "It seems to have a hearty appetite! It'll eat loads! %s",
+      "pl": "Ma niezły apetyt! Zje niemało! %s"
+    },
+    {
+      "id": 574,
+      "ptrs": [
+        "0xe193a8"
+      ],
+      "en": "It seems lively, but it might be nearing the end of its life.",
+      "pl": "Wygląda na żywą, ale chyba zbliża się jej koniec."
+    },
+    {
+      "id": 575,
+      "ptrs": [
+        "0xe193ac"
+      ],
+      "en": "It still seems full of energy.",
+      "pl": "Wciąż ma sporo energii."
+    },
+    {
+      "id": 576,
+      "ptrs": [
+        "0xe193b0"
+      ],
+      "en": "It's young and lively, isn't it? Just like I was in my youth.",
+      "pl": "Jest młoda i pełna życia, prawda? Jak ja kiedyś."
+    },
+    {
+      "id": 577,
+      "ptrs": [
+        "0xe193b4"
+      ],
+      "en": "According to legend, it might never die!",
+      "pl": "Według legendy, może być nieśmiertelny!"
+    },
+    {
+      "id": 578,
+      "ptrs": [
+        "0xe193b8"
+      ],
+      "en": "This turtle...",
+      "pl": "Ten żółw…"
+    },
+    {
+      "id": 579,
+      "ptrs": [
+        "0xe193bc"
+      ],
+      "en": "Lately... it's been in such a state. That turtle...",
+      "pl": "Ostatnio… jest w tak złym stanie. Ten żółw…"
+    },
+    {
+      "id": 580,
+      "ptrs": [
+        "0xe193c0"
+      ],
+      "en": "Hm, this turtle has unusual markings...",
+      "pl": "Hm, ten żółw ma nietypowe znaki…"
+    },
+    {
+      "id": 581,
+      "ptrs": [
+        "0xe193c4"
+      ],
+      "en": "...Hm, this turtle has interesting markings...",
+      "pl": "...Hm, ten żółw ma ciekawe znaki…"
+    },
+    {
+      "id": 582,
+      "ptrs": [
+        "0xe193c8"
+      ],
+      "en": "Goodness me! It's the Eternal Turtle...!!",
+      "pl": "O rany! To Wieczny Żółw…!!"
+    },
+    {
+      "id": 583,
+      "ptrs": [
+        "0xe193cc"
+      ],
+      "en": "...You! Is that the Eternal Turtle...!?",
+      "pl": "...Ty! Czy to Wieczny Żółw…?!"
+    },
+    {
+      "id": 584,
+      "ptrs": [
+        "0xe193d0"
+      ],
+      "en": "Early Bloomer",
+      "pl": "Wczesny rozkwit"
+    },
+    {
+      "id": 585,
+      "ptrs": [
+        "0xe193d4",
+        "0xe19510",
+        "0xe1977c"
+      ],
+      "en": "Normal",
+      "pl": "Normalny"
+    },
+    {
+      "id": 586,
+      "ptrs": [
+        "0xe193d8"
+      ],
+      "en": "Late Bloomer",
+      "pl": "Późny rozkwit"
+    },
+    {
+      "id": 587,
+      "ptrs": [
+        "0xe193dc",
+        "0xe19518"
+      ],
+      "en": "Unpredictable",
+      "pl": "Nieprzewidywalny"
+    },
+    {
+      "id": 588,
+      "ptrs": [
+        "0xe193e0"
+      ],
+      "en": "Adamantine Cup",
+      "pl": "Puchar Adamantowy"
+    },
+    {
+      "id": 589,
+      "ptrs": [
+        "0xe193e4"
+      ],
+      "en": "Shiranui Cup",
+      "pl": "Puchar Shiranui"
+    },
+    {
+      "id": 590,
+      "ptrs": [
+        "0xe193e8"
+      ],
+      "en": "Vaisravana Cup",
+      "pl": "Puchar Waisrawana"
+    },
+    {
+      "id": 591,
+      "ptrs": [
+        "0xe193ec"
+      ],
+      "en": "Meteor Cup",
+      "pl": "Puchar Meteora"
+    },
+    {
+      "id": 592,
+      "ptrs": [
+        "0xe193f0"
+      ],
+      "en": "Phoenix GP",
+      "pl": "GP Feniksa"
+    },
+    {
+      "id": 593,
+      "ptrs": [
+        "0xe193f4"
+      ],
+      "en": "Divine Wind Cup",
+      "pl": "Puchar Boskiego Wiatru"
+    },
+    {
+      "id": 594,
+      "ptrs": [
+        "0xe193f8"
+      ],
+      "en": "Mt. Fuji Cup",
+      "pl": "Puchar Góry Fuji"
+    },
+    {
+      "id": 595,
+      "ptrs": [
+        "0xe193fc"
+      ],
+      "en": "Dazzling GP",
+      "pl": "Błyskotliwe Grand Prix"
+    },
+    {
+      "id": 596,
+      "ptrs": [
+        "0xe19400"
+      ],
+      "en": "Hundred Flower Cup",
+      "pl": "Puchar Stu Kwiatów"
+    },
+    {
+      "id": 597,
+      "ptrs": [
+        "0xe19404"
+      ],
+      "en": "Senior's GP",
+      "pl": "Grand Prix Seniora"
+    },
+    {
+      "id": 598,
+      "ptrs": [
+        "0xe19408"
+      ],
+      "en": "Endurance King GP",
+      "pl": "Grand Prix Króla Wytrzymałości"
+    },
+    {
+      "id": 599,
+      "ptrs": [
+        "0xe1940c"
+      ],
+      "en": "Strongest Undefeated GP",
+      "pl": "Grand Prix Najsilniejszego Niepokonanego"
+    },
+    {
+      "id": 600,
+      "ptrs": [
+        "0xe19410"
+      ],
+      "en": "Biggest Loser Cup",
+      "pl": "Puchar Największego Przegranego"
+    },
+    {
+      "id": 601,
+      "ptrs": [
+        "0xe19414"
+      ],
+      "en": "Dawn GP",
+      "pl": "Grand Prix Świt"
+    },
+    {
+      "id": 602,
+      "ptrs": [
+        "0xe19418"
+      ],
+      "en": "Novice Turtle Cup",
+      "pl": "Puchar Początkującego Żółwia"
+    },
+    {
+      "id": 603,
+      "ptrs": [
+        "0xe1941c"
+      ],
+      "en": "Dragon Gate Award",
+      "pl": "Nagroda Bramy Smoka"
+    },
+    {
+      "id": 604,
+      "ptrs": [
+        "0xe19420"
+      ],
+      "en": "Crystal Cup",
+      "pl": "Kryształowy Puchar"
+    },
+    {
+      "id": 605,
+      "ptrs": [
+        "0xe19424"
+      ],
+      "en": "Iron Trophy GP",
+      "pl": "Grand Prix Żelaznego Trofeum"
+    },
+    {
+      "id": 606,
+      "ptrs": [
+        "0xe19428"
+      ],
+      "en": "White Chrysanthemum Cup",
+      "pl": "Puchar Białych Chryzantem"
+    },
+    {
+      "id": 607,
+      "ptrs": [
+        "0xe1942c"
+      ],
+      "en": "Autumn Leaf Cup",
+      "pl": "Puchar Jesiennych Liści"
+    },
+    {
+      "id": 608,
+      "ptrs": [
+        "0xe19430"
+      ],
+      "en": "Beginner's Spirit Cup",
+      "pl": "Puchar Duchowego Początkującego"
+    },
+    {
+      "id": 609,
+      "ptrs": [
+        "0xe19434"
+      ],
+      "en": "Hololeion Cup",
+      "pl": "Puchar Hololeionu"
+    },
+    {
+      "id": 610,
+      "ptrs": [
+        "0xe19438"
+      ],
+      "en": "Rising Turtle GP",
+      "pl": "Grand Prix Wznoszącego się Żółwia"
+    },
+    {
+      "id": 611,
+      "ptrs": [
+        "0xe1943c"
+      ],
+      "en": "Bronze Trophy GP",
+      "pl": "Grand Prix Brązowego Trofeum"
+    },
+    {
+      "id": 612,
+      "ptrs": [
+        "0xe19440"
+      ],
+      "en": "Tsukuyomi GP",
+      "pl": "Grand Prix Tsukuyomi"
+    },
+    {
+      "id": 613,
+      "ptrs": [
+        "0xe19444"
+      ],
+      "en": "Falcon GP",
+      "pl": "Grand Prix Sokoła"
+    },
+    {
+      "id": 614,
+      "ptrs": [
+        "0xe19448"
+      ],
+      "en": "Rosewood Cup",
+      "pl": "Puchar Palisandru"
+    },
+    {
+      "id": 615,
+      "ptrs": [
+        "0xe1944c"
+      ],
+      "en": "Big Dipper GP",
+      "pl": "Grand Prix Wielkiej Niedźwiedzicy"
+    },
+    {
+      "id": 616,
+      "ptrs": [
+        "0xe19450"
+      ],
+      "en": "Ruby Cup",
+      "pl": "Puchar Rubinowy"
+    },
+    {
+      "id": 617,
+      "ptrs": [
+        "0xe19454"
+      ],
+      "en": "Red Clover Cup",
+      "pl": "Puchar Czerwonej Koniczyny"
+    },
+    {
+      "id": 618,
+      "ptrs": [
+        "0xe19458"
+      ],
+      "en": "Grey Heron GP",
+      "pl": "Grand Prix Szarej Czapli"
+    },
+    {
+      "id": 619,
+      "ptrs": [
+        "0xe1945c"
+      ],
+      "en": "First Storm GP",
+      "pl": "Grand Prix Pierwszej Burzy"
+    },
+    {
+      "id": 620,
+      "ptrs": [
+        "0xe19460"
+      ],
+      "en": "Silver Dragon Cup",
+      "pl": "Puchar Srebrnego Smoka"
+    },
+    {
+      "id": 621,
+      "ptrs": [
+        "0xe19464"
+      ],
+      "en": "Green Jade Cup",
+      "pl": "Puchar Zielonego Jadeitu"
+    },
+    {
+      "id": 622,
+      "ptrs": [
+        "0xe19468"
+      ],
+      "en": "Silver Trophy GP",
+      "pl": "Grand Prix Srebrnego Pucharu"
+    },
+    {
+      "id": 623,
+      "ptrs": [
+        "0xe1946c"
+      ],
+      "en": "Great Fortune Cup",
+      "pl": "Puchar Wielkiego Szczęścia"
+    },
+    {
+      "id": 624,
+      "ptrs": [
+        "0xe19470"
+      ],
+      "en": "Genbu Cup",
+      "pl": "Puchar Genbu"
+    },
+    {
+      "id": 625,
+      "ptrs": [
+        "0xe19474"
+      ],
+      "en": "Byakko Cup",
+      "pl": "Puchar Byakko"
+    },
+    {
+      "id": 626,
+      "ptrs": [
+        "0xe19478"
+      ],
+      "en": "Suzaku Cup",
+      "pl": "Puchar Suzaku"
+    },
+    {
+      "id": 627,
+      "ptrs": [
+        "0xe1947c"
+      ],
+      "en": "Seiryu Cup",
+      "pl": "Puchar Seiryu"
+    },
+    {
+      "id": 628,
+      "ptrs": [
+        "0xe19480"
+      ],
+      "en": "Ultramarine Cup",
+      "pl": "Puchar Ultramarynowy"
+    },
+    {
+      "id": 629,
+      "ptrs": [
+        "0xe19484"
+      ],
+      "en": "Swift Wind GP",
+      "pl": "GP Szybkiego Wiatru"
+    },
+    {
+      "id": 630,
+      "ptrs": [
+        "0xe19488"
+      ],
+      "en": "November Rain Cup",
+      "pl": "Puchar Listopadowego Deszczu"
+    },
+    {
+      "id": 631,
+      "ptrs": [
+        "0xe1948c"
+      ],
+      "en": "Nirvana GP",
+      "pl": "GP Nirwany"
+    },
+    {
+      "id": 632,
+      "ptrs": [
+        "0xe19490"
+      ],
+      "en": "Silver Grass Special Cup",
+      "pl": "Specjalny Puchar Srebrnej Trawy"
+    },
+    {
+      "id": 633,
+      "ptrs": [
+        "0xe19494"
+      ],
+      "en": "Heian Special Cup",
+      "pl": "Specjalny Puchar Heian"
+    },
+    {
+      "id": 634,
+      "ptrs": [
+        "0xe19498"
+      ],
+      "en": "Gold Trophy GP",
+      "pl": "GP Złotego Pucharu"
+    },
+    {
+      "id": 635,
+      "ptrs": [
+        "0xe1949c"
+      ],
+      "en": "Water Turtle Special Cup",
+      "pl": "Specjalny Puchar Żółwia Wodnego"
+    },
+    {
+      "id": 636,
+      "ptrs": [
+        "0xe194a0"
+      ],
+      "en": "Sand Turtle Special Cup",
+      "pl": "Specjalny Puchar Żółwia Piaszczanego"
+    },
+    {
+      "id": 637,
+      "ptrs": [
+        "0xe194a4"
+      ],
+      "en": "Mud Turtle Special Cup",
+      "pl": "Specjalny Puchar Żółwia Błotnego"
+    },
+    {
+      "id": 638,
+      "ptrs": [
+        "0xe194a8"
+      ],
+      "en": "Indigo Cup",
+      "pl": "Puchar Indigowy"
+    },
+    {
+      "id": 639,
+      "ptrs": [
+        "0xe194ac"
+      ],
+      "en": "Hibiscus Cup",
+      "pl": "Puchar Hibiskusa"
+    },
+    {
+      "id": 640,
+      "ptrs": [
+        "0xe194b0"
+      ],
+      "en": "Golden Wind Cup",
+      "pl": "Puchar Złotego Wiatru"
+    },
+    {
+      "id": 641,
+      "ptrs": [
+        "0xe194b4"
+      ],
+      "en": "Japan Cup",
+      "pl": "Puchar Japonii"
+    },
+    {
+      "id": 642,
+      "ptrs": [
+        "0xe194b8"
+      ],
+      "en": "Gion Cup",
+      "pl": "Puchar Gion"
+    },
+    {
+      "id": 643,
+      "ptrs": [
+        "0xe194bc"
+      ],
+      "en": "Skanda GP",
+      "pl": "Skanda GP"
+    },
+    {
+      "id": 644,
+      "ptrs": [
+        "0xe194c0"
+      ],
+      "en": "Water King Special Cup",
+      "pl": "Specjalny Puchar Króla Wód"
+    },
+    {
+      "id": 645,
+      "ptrs": [
+        "0xe194c4"
+      ],
+      "en": "Sand King Special Cup",
+      "pl": "Specjalny Puchar Króla Piasków"
+    },
+    {
+      "id": 646,
+      "ptrs": [
+        "0xe194c8"
+      ],
+      "en": "Mud King Special Cup",
+      "pl": "Specjalny Puchar Króla Błota"
+    },
+    {
+      "id": 647,
+      "ptrs": [
+        "0xe194cc"
+      ],
+      "en": "Long-Distance King Cup",
+      "pl": "Puchar Króla Długodystansowca"
+    },
+    {
+      "id": 648,
+      "ptrs": [
+        "0xe194d0"
+      ],
+      "en": "Mid-Autumn GP",
+      "pl": "Mid-Autumn GP"
+    },
+    {
+      "id": 649,
+      "ptrs": [
+        "0xe194d4"
+      ],
+      "en": "Autumn Breeze Award",
+      "pl": "Nagroda Jesiennego Powiewu"
+    },
+    {
+      "id": 650,
+      "ptrs": [
+        "0xe194d8"
+      ],
+      "en": "Sunrise GP",
+      "pl": "Sunrise GP"
+    },
+    {
+      "id": 651,
+      "ptrs": [
+        "0xe194f4"
+      ],
+      "en": "Hiramaku",
+      "pl": "Hiramaku"
+    },
+    {
+      "id": 652,
+      "ptrs": [
+        "0xe194f8"
+      ],
+      "en": "Komusubi",
+      "pl": "Komusubi"
+    },
+    {
+      "id": 653,
+      "ptrs": [
+        "0xe194fc"
+      ],
+      "en": "Sekiwake",
+      "pl": "Sekiwake"
+    },
+    {
+      "id": 654,
+      "ptrs": [
+        "0xe19500"
+      ],
+      "en": "Ozeki",
+      "pl": "Ozeki"
+    },
+    {
+      "id": 655,
+      "ptrs": [
+        "0xe19504"
+      ],
+      "en": "Yokozuna",
+      "pl": "Yokozuna"
+    },
+    {
+      "id": 656,
+      "ptrs": [
+        "0xe19508"
+      ],
+      "en": "Musabetsu",
+      "pl": "Musabetsu"
+    },
+    {
+      "id": 657,
+      "ptrs": [
+        "0xe1950c"
+      ],
+      "en": "Timid",
+      "pl": "Nieśmiały"
+    },
+    {
+      "id": 658,
+      "ptrs": [
+        "0xe19514"
+      ],
+      "en": "Clumsy",
+      "pl": "Niezdarny"
+    },
+    {
+      "id": 659,
+      "ptrs": [
+        "0xe1951c"
+      ],
+      "en": "Awful",
+      "pl": "Okropny"
+    },
+    {
+      "id": 660,
+      "ptrs": [
+        "0xe19520"
+      ],
+      "en": "Form:\nTerrible",
+      "pl": "Wygląd:\nOkropny"
+    },
+    {
+      "id": 661,
+      "ptrs": [
+        "0xe19524"
+      ],
+      "en": "Form:\nBad",
+      "pl": "Wygląd:\nSłaby"
+    },
+    {
+      "id": 662,
+      "ptrs": [
+        "0xe19528"
+      ],
+      "en": "Form:\nOkay",
+      "pl": "Wygląd:\nPrzyzwoity"
+    },
+    {
+      "id": 663,
+      "ptrs": [
+        "0xe1952c"
+      ],
+      "en": "Form:\nGood",
+      "pl": "Wygląd:\nDobry"
+    },
+    {
+      "id": 664,
+      "ptrs": [
+        "0xe19530"
+      ],
+      "en": "Form:\nExcellent",
+      "pl": "Wygląd:\nDoskonały"
+    },
+    {
+      "id": 665,
+      "ptrs": [
+        "0xe19534"
+      ],
+      "en": "Press <Sign:1> to return to the map screen.",
+      "pl": "Naciśnij <Sign:1>, aby wrócić do ekranu mapy."
+    },
+    {
+      "id": 666,
+      "ptrs": [
+        "0xe1953c"
+      ],
+      "en": "Zoom in with <Sign:D>, <Sign:7>, or <Sign:5>.",
+      "pl": "Powiększ za pomocą <Sign:D>, <Sign:7> lub <Sign:5>."
+    },
+    {
+      "id": 667,
+      "ptrs": [
+        "0xe19540"
+      ],
+      "en": "Zoom out with <Sign:2>, <Sign:6>, or <Sign:4>.",
+      "pl": "Pomniejsz za pomocą <Sign:2>, <Sign:6> lub <Sign:4>."
+    },
+    {
+      "id": 668,
+      "ptrs": [
+        "0xe19544"
+      ],
+      "en": "Okappiki's Booth",
+      "pl": "Stoisko Okappikiego"
+    },
+    {
+      "id": 669,
+      "ptrs": [
+        "0xe19548"
+      ],
+      "en": "Koetsu's Mansion",
+      "pl": "Rezydencja Koetsu"
+    },
+    {
+      "id": 670,
+      "ptrs": [
+        "0xe19550"
+      ],
+      "en": "Tsuruya",
+      "pl": "Tsuruya"
+    },
+    {
+      "id": 671,
+      "ptrs": [
+        "0xe19554"
+      ],
+      "en": "Tsuruya 1F",
+      "pl": "Tsuruya - I Piętro"
+    },
+    {
+      "id": 672,
+      "ptrs": [
+        "0xe19558"
+      ],
+      "en": "Shrine",
+      "pl": "Świątynia"
+    },
+    {
+      "id": 673,
+      "ptrs": [
+        "0xe1955c"
+      ],
+      "en": "Palanquin",
+      "pl": "Nosze"
+    },
+    {
+      "id": 674,
+      "ptrs": [
+        "0xe19560"
+      ],
+      "en": "Restaurant",
+      "pl": "Restauracja"
+    },
+    {
+      "id": 675,
+      "ptrs": [
+        "0xe19564"
+      ],
+      "en": "Store",
+      "pl": "Sklep"
+    },
+    {
+      "id": 676,
+      "ptrs": [
+        "0xe19568"
+      ],
+      "en": "Entertainment",
+      "pl": "Rozrywka"
+    },
+    {
+      "id": 677,
+      "ptrs": [
+        "0xe1956c"
+      ],
+      "en": "Story",
+      "pl": "Fabuła"
+    },
+    {
+      "id": 678,
+      "ptrs": [
+        "0xe19570"
+      ],
+      "en": "Training",
+      "pl": "Trening"
+    },
+    {
+      "id": 679,
+      "ptrs": [
+        "0xe19574"
+      ],
+      "en": "Nightlife",
+      "pl": "Życie nocne"
+    },
+    {
+      "id": 680,
+      "ptrs": [
+        "0xe19578"
+      ],
+      "en": "%3d Matches\n%3d Wins%3d Losses",
+      "pl": "%3d Walk\n%3d Zwycięstw %3d Przegranych"
+    },
+    {
+      "id": 681,
+      "ptrs": [
+        "0xe1957c"
+      ],
+      "en": "Five Rules of the Tournaments",
+      "pl": "Pięć Zasad Turniejów"
+    },
+    {
+      "id": 682,
+      "ptrs": [
+        "0xe19584"
+      ],
+      "en": "1. Eight participants compete in a single-elimination tournament over 3 rounds.",
+      "pl": "1. W turnieju eliminacyjnym bierze udział osiem osób, rywalizując w trzech rundach."
+    },
+    {
+      "id": 683,
+      "ptrs": [
+        "0xe19588"
+      ],
+      "en": "2. There is no time limit. Combat continues until someone is defeated.",
+      "pl": "2. Nie ma ograniczenia czasowego. Walka trwa, dopóki jeden z zawodników nie zostanie pokonany."
+    },
+    {
+      "id": 684,
+      "ptrs": [
+        "0xe1958c"
+      ],
+      "en": "3. Most tournaments have weapon restrictions. Personal weapons are not permitted.",
+      "pl": "3. W większości turniejów obowiązują ograniczenia dotyczące broni. Użycie własnej broni jest zabronione."
+    },
+    {
+      "id": 685,
+      "ptrs": [
+        "0xe19590"
+      ],
+      "en": "4. 30％ of maximum health will be restored between rounds.",
+      "pl": "4. Pomiędzy rundami odzyskuje się 30% maksymalnego zdrowia."
+    },
+    {
+      "id": 686,
+      "ptrs": [
+        "0xe19594"
+      ],
+      "en": "5. The winner will receive money, experience points, and a prize.",
+      "pl": "5. Zwycięzca otrzyma nagrodę pieniężną, punkty doświadczenia oraz cenny przedmiot."
+    },
+    {
+      "id": 687,
+      "ptrs": [
+        "0xe19598"
+      ],
+      "en": "Participate",
+      "pl": "Weź udział"
+    },
+    {
+      "id": 688,
+      "ptrs": [
+        "0xe1959c"
+      ],
+      "en": "Exit",
+      "pl": "Wyjdź"
+    },
+    {
+      "id": 689,
+      "ptrs": [
+        "0xe195a0"
+      ],
+      "en": "Potential Opponents",
+      "pl": "Potencjalni przeciwnicy"
+    },
+    {
+      "id": 690,
+      "ptrs": [
+        "0xe195a4"
+      ],
+      "en": "This tournament is limited to %s fighters only.",
+      "pl": "W tym turnieju mogą wziąć udział tylko %s wojowników."
+    },
+    {
+      "id": 691,
+      "ptrs": [
+        "0xe195a8"
+      ],
+      "en": "Personal Weapons",
+      "pl": "Osobista broń"
+    },
+    {
+      "id": 692,
+      "ptrs": [
+        "0xe195ac"
+      ],
+      "en": "Dual Sword",
+      "pl": "Podwójny miecz"
+    },
+    {
+      "id": 693,
+      "ptrs": [
+        "0xe195b0"
+      ],
+      "en": "Single Sword",
+      "pl": "Pojedynczy miecz"
+    },
+    {
+      "id": 694,
+      "ptrs": [
+        "0xe195b4"
+      ],
+      "en": "Kodachi",
+      "pl": "Kodachi"
+    },
+    {
+      "id": 695,
+      "ptrs": [
+        "0xe195b8"
+      ],
+      "en": "Odachi",
+      "pl": "Odachi"
+    },
+    {
+      "id": 696,
+      "ptrs": [
+        "0xe195bc",
+        "0xe19798"
+      ],
+      "en": "Unarmed",
+      "pl": "Bez broni"
+    },
+    {
+      "id": 697,
+      "ptrs": [
+        "0xe195c0"
+      ],
+      "en": "Your inventory is full.\nChoose an item to send to storage.",
+      "pl": "Twój ekwipunek jest pełny.\nWybierz przedmiot do wysłania do magazynu."
+    },
+    {
+      "id": 698,
+      "ptrs": [
+        "0xe195c4"
+      ],
+      "en": "Select a locker to open.",
+      "pl": "Wybierz skrytkę, którą chcesz otworzyć."
+    },
+    {
+      "id": 699,
+      "ptrs": [
+        "0xe195c8",
+        "0xe195cc"
+      ],
+      "en": "Item has been sent to storage.",
+      "pl": "Przedmiot został wysłany do magazynu."
+    },
+    {
+      "id": 700,
+      "ptrs": [
+        "0xe195d0"
+      ],
+      "en": "Your inventory is full.\nItem has been sent to storage.",
+      "pl": "Twój ekwipunek jest pełny.\nPrzedmiot został wysłany do magazynu."
+    },
+    {
+      "id": 701,
+      "ptrs": [
+        "0xe195d4"
+      ],
+      "en": "Select the letter you want to read.",
+      "pl": "Wybierz list, który chcesz przeczytać."
+    },
+    {
+      "id": 702,
+      "ptrs": [
+        "0xe195dc"
+      ],
+      "en": "Unread",
+      "pl": "Nieprzeczytane"
+    },
+    {
+      "id": 703,
+      "ptrs": [
+        "0xe195e0"
+      ],
+      "en": "Read",
+      "pl": "Przeczytane"
+    },
+    {
+      "id": 704,
+      "ptrs": [
+        "0xe195e4"
+      ],
+      "en": "My inventory is full.",
+      "pl": "Mój ekwipunek jest pełen."
+    },
+    {
+      "id": 705,
+      "ptrs": [
+        "0xe195e8"
+      ],
+      "en": "I can't keep any more turtles.",
+      "pl": "Nie mogę już zabrać więcej żółwi."
+    },
+    {
+      "id": 706,
+      "ptrs": [
+        "0xe195ec"
+      ],
+      "en": "Your inventory is full.",
+      "pl": "Twój ekwipunek jest pełen."
+    },
+    {
+      "id": 707,
+      "ptrs": [
+        "0xe195f0"
+      ],
+      "en": "You have no unread letters.",
+      "pl": "Nie masz żadnych nowych listów."
+    },
+    {
+      "id": 708,
+      "ptrs": [
+        "0xe195f4"
+      ],
+      "en": "You have no letters.",
+      "pl": "Nie masz żadnych listów."
+    },
+    {
+      "id": 709,
+      "ptrs": [
+        "0xe195fc"
+      ],
+      "en": "Turtles can't be moved to storage.",
+      "pl": "Żółwi nie można przenieść do składu."
+    },
+    {
+      "id": 710,
+      "ptrs": [
+        "0xe19600"
+      ],
+      "en": "%d Experience Points",
+      "pl": "%d Punktów Doświadczenia"
+    },
+    {
+      "id": 711,
+      "ptrs": [
+        "0xe19604"
+      ],
+      "en": "Ancient Shichishito",
+      "pl": "Starożytny Shichishito"
+    },
+    {
+      "id": 712,
+      "ptrs": [
+        "0xe19610"
+      ],
+      "en": "Items Held",
+      "pl": "Przedmioty w Ekwipunku"
+    },
+    {
+      "id": 713,
+      "ptrs": [
+        "0xe19614"
+      ],
+      "en": "Owned",
+      "pl": "Posiadane"
+    },
+    {
+      "id": 714,
+      "ptrs": [
+        "0xe19618"
+      ],
+      "en": "Defense",
+      "pl": "Obrona"
+    },
+    {
+      "id": 715,
+      "ptrs": [
+        "0xe1961c"
+      ],
+      "en": "Speed",
+      "pl": "Szybkość"
+    },
+    {
+      "id": 716,
+      "ptrs": [
+        "0xe19620"
+      ],
+      "en": "Force",
+      "pl": "Siła"
+    },
+    {
+      "id": 717,
+      "ptrs": [
+        "0xe19624"
+      ],
+      "en": "Attack",
+      "pl": "Atak"
+    },
+    {
+      "id": 718,
+      "ptrs": [
+        "0xe19628"
+      ],
+      "en": "Armor",
+      "pl": "Pancerz"
+    },
+    {
+      "id": 719,
+      "ptrs": [
+        "0xe1962c"
+      ],
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "id": 720,
+      "ptrs": [
+        "0xe19630"
+      ],
+      "en": "Current Equipment",
+      "pl": "Wyposażenie"
+    },
+    {
+      "id": 721,
+      "ptrs": [
+        "0xe19634"
+      ],
+      "en": "Selected Armor Stats",
+      "pl": "Statystyki wybranego pancerza"
+    },
+    {
+      "id": 722,
+      "ptrs": [
+        "0xe19638"
+      ],
+      "en": "Selected Weapon Stats",
+      "pl": "Statystyki wybranej broni"
+    },
+    {
+      "id": 723,
+      "ptrs": [
+        "0xe1963c"
+      ],
+      "en": "(I don't have a crafting book.)",
+      "pl": "Nie mam księgi wytwarzania."
+    },
+    {
+      "id": 724,
+      "ptrs": [
+        "0xe19644"
+      ],
+      "en": "(Press <Sign:D> to read the book.)",
+      "pl": "Naciśnij <Sign:D>, aby przeczytać księgę."
+    },
+    {
+      "id": 725,
+      "ptrs": [
+        "0xe19648"
+      ],
+      "en": "Forging Options Available",
+      "pl": "Dostępne opcje kucia"
+    },
+    {
+      "id": 726,
+      "ptrs": [
+        "0xe1964c"
+      ],
+      "en": "Other Options",
+      "pl": "Inne opcje"
+    },
+    {
+      "id": 727,
+      "ptrs": [
+        "0xe19678",
+        "0xe1967c"
+      ],
+      "en": "(This weapon is too good to throw away...)",
+      "pl": "Nie mogę się jej pozbyć... zbyt dobra broń."
+    },
+    {
+      "id": 728,
+      "ptrs": [
+        "0xe19680"
+      ],
+      "en": "Free",
+      "pl": "Za darmo"
+    },
+    {
+      "id": 729,
+      "ptrs": [
+        "0xe19688"
+      ],
+      "en": "Cost",
+      "pl": "Koszt"
+    },
+    {
+      "id": 730,
+      "ptrs": [
+        "0xe1968c"
+      ],
+      "en": "Prologue - The Dragon of Gion",
+      "pl": "Prolog - Smok z Gion"
+    },
+    {
+      "id": 731,
+      "ptrs": [
+        "0xe19690"
+      ],
+      "en": "Chapter 1 - Miyamoto Musashi",
+      "pl": "Rozdział 1 - Miyamoto Musashi"
+    },
+    {
+      "id": 732,
+      "ptrs": [
+        "0xe19694"
+      ],
+      "en": "Chapter 2 - The Trap at Sekigahara",
+      "pl": "Rozdział 2 - Pułapka w Sekigaharze"
+    },
+    {
+      "id": 733,
+      "ptrs": [
+        "0xe19698"
+      ],
+      "en": "Chapter 3 - The Oath",
+      "pl": "Rozdział 3 - Przysięga"
+    },
+    {
+      "id": 734,
+      "ptrs": [
+        "0xe1969c"
+      ],
+      "en": "Chapter 4 - A New Life",
+      "pl": "Rozdział 4 - Nowe życie"
+    },
+    {
+      "id": 735,
+      "ptrs": [
+        "0xe196a0"
+      ],
+      "en": "Chapter 5 - The One Ryo Request",
+      "pl": "Rozdział 5 - Prośba za jednego ryo"
+    },
+    {
+      "id": 736,
+      "ptrs": [
+        "0xe196a4"
+      ],
+      "en": "Chapter 6 - Yoshioka Dojo",
+      "pl": "Rozdział 6 - Dojo Yoshioka"
+    },
+    {
+      "id": 737,
+      "ptrs": [
+        "0xe196a8"
+      ],
+      "en": "Chapter 7 - Inferno",
+      "pl": "Rozdział 7 - Inferno"
+    },
+    {
+      "id": 738,
+      "ptrs": [
+        "0xe196ac"
+      ],
+      "en": "Chapter 8 - Hozoin",
+      "pl": "Rozdział 8 - Hozoin"
+    },
+    {
+      "id": 739,
+      "ptrs": [
+        "0xe196b0"
+      ],
+      "en": "Chapter 9 - The Duel",
+      "pl": "Rozdział 9 - Pojedynek"
+    },
+    {
+      "id": 740,
+      "ptrs": [
+        "0xe196b4"
+      ],
+      "en": "Chapter 10 - The Old Tanuki",
+      "pl": "Rozdział 10 - Stary tanuki"
+    },
+    {
+      "id": 741,
+      "ptrs": [
+        "0xe196b8"
+      ],
+      "en": "Chapter 11 - Truth",
+      "pl": "Rozdział 11 - Prawda"
+    },
+    {
+      "id": 742,
+      "ptrs": [
+        "0xe196bc"
+      ],
+      "en": "Finale - Ganryujima",
+      "pl": "Finał - Ganryujima"
+    },
+    {
+      "id": 743,
+      "ptrs": [
+        "0xe196c0"
+      ],
+      "en": "Izumo No Okuni",
+      "pl": "Izumo No Okuni"
+    },
+    {
+      "id": 744,
+      "ptrs": [
+        "0xe196c4"
+      ],
+      "en": "Murder-Suicide",
+      "pl": "Śmierć własną ręką"
+    },
+    {
+      "id": 745,
+      "ptrs": [
+        "0xe196c8"
+      ],
+      "en": "How to Make Delicious Sweets",
+      "pl": "Jak przyrządzać pyszne słodkości"
+    },
+    {
+      "id": 746,
+      "ptrs": [
+        "0xe196cc"
+      ],
+      "en": "Offering to the Gods",
+      "pl": "Ofiara bogom"
+    },
+    {
+      "id": 747,
+      "ptrs": [
+        "0xe196d0"
+      ],
+      "en": "A Man's Pride",
+      "pl": "Duma mężczyzny"
+    },
+    {
+      "id": 748,
+      "ptrs": [
+        "0xe196d4"
+      ],
+      "en": "Flying Towards the Future",
+      "pl": "W stronę przyszłości"
+    },
+    {
+      "id": 749,
+      "ptrs": [
+        "0xe196d8"
+      ],
+      "en": "The Woman",
+      "pl": "Kobieta"
+    },
+    {
+      "id": 750,
+      "ptrs": [
+        "0xe196dc"
+      ],
+      "en": "Credits",
+      "pl": "Napisy końcowe"
+    },
+    {
+      "id": 751,
+      "ptrs": [
+        "0xe196e0"
+      ],
+      "en": "Memories",
+      "pl": "Wspomnienia"
+    },
+    {
+      "id": 752,
+      "ptrs": [
+        "0xe196f0"
+      ],
+      "en": "Stats",
+      "pl": "Statystyki"
+    },
+    {
+      "id": 753,
+      "ptrs": [
+        "0xe196f4",
+        "0xe196f8"
+      ],
+      "en": "Use <Sign:37> to select your destination.",
+      "pl": "Użyj <Sign:37>, aby wybrać cel podróży."
+    },
+    {
+      "id": 754,
+      "ptrs": [
+        "0xe19708"
+      ],
+      "en": "Obtained %3d両",
+      "pl": "Otrzymano %3d ryo"
+    },
+    {
+      "id": 755,
+      "ptrs": [
+        "0xe1970c",
+        "0xe19710",
+        "0xe19714"
+      ],
+      "en": "Obtained %s",
+      "pl": "Otrzymano %s"
+    },
+    {
+      "id": 756,
+      "ptrs": [
+        "0xe19718"
+      ],
+      "en": "Difficulty",
+      "pl": "Trudność"
+    },
+    {
+      "id": 757,
+      "ptrs": [
+        "0xe1971c"
+      ],
+      "en": "Difficulty Changes",
+      "pl": "Zmiana poziomu trudności"
+    },
+    {
+      "id": 758,
+      "ptrs": [
+        "0xe19720"
+      ],
+      "en": "Continues",
+      "pl": "Kontynuacje"
+    },
+    {
+      "id": 759,
+      "ptrs": [
+        "0xe19724"
+      ],
+      "en": "Completion Total",
+      "pl": "Ogólny postęp"
+    },
+    {
+      "id": 760,
+      "ptrs": [
+        "0xe19728"
+      ],
+      "en": "Play Time",
+      "pl": "Czas gry"
+    },
+    {
+      "id": 761,
+      "ptrs": [
+        "0xe1973c"
+      ],
+      "en": " time(s)",
+      "pl": "razy"
+    },
+    {
+      "id": 762,
+      "ptrs": [
+        "0xe1974c"
+      ],
+      "en": "Stats:",
+      "pl": "Statystyki:"
+    },
+    {
+      "id": 763,
+      "ptrs": [
+        "0xe19750"
+      ],
+      "en": "All Heat Actions",
+      "pl": "Wszystkie akcje Heat"
+    },
+    {
+      "id": 764,
+      "ptrs": [
+        "0xe19758"
+      ],
+      "en": "Training Records",
+      "pl": "Rekordy treningowe"
+    },
+    {
+      "id": 765,
+      "ptrs": [
+        "0xe1975c"
+      ],
+      "en": "Attack Speed",
+      "pl": "Szybkość ataku"
+    },
+    {
+      "id": 766,
+      "ptrs": [
+        "0xe19760"
+      ],
+      "en": "Strength",
+      "pl": "Siła"
+    },
+    {
+      "id": 767,
+      "ptrs": [
+        "0xe19764"
+      ],
+      "en": "Heat Gauge",
+      "pl": "Wskaźnik Heat"
+    },
+    {
+      "id": 768,
+      "ptrs": [
+        "0xe19768"
+      ],
+      "en": "Health",
+      "pl": "Zdrowie"
+    },
+    {
+      "id": 769,
+      "ptrs": [
+        "0xe19770"
+      ],
+      "en": "Total Experience",
+      "pl": "Łączne doświadczenie"
+    },
+    {
+      "id": 770,
+      "ptrs": [
+        "0xe19774"
+      ],
+      "en": "Current Level",
+      "pl": "Poziom"
+    },
+    {
+      "id": 771,
+      "ptrs": [
+        "0xe19778"
+      ],
+      "en": "Slow",
+      "pl": "Wolno"
+    },
+    {
+      "id": 772,
+      "ptrs": [
+        "0xe19780"
+      ],
+      "en": "Fast",
+      "pl": "Średnio"
+    },
+    {
+      "id": 773,
+      "ptrs": [
+        "0xe19784"
+      ],
+      "en": "Very Fast",
+      "pl": "Szybko"
+    },
+    {
+      "id": 774,
+      "ptrs": [
+        "0xe19788"
+      ],
+      "en": "Physical",
+      "pl": "Siła"
+    },
+    {
+      "id": 775,
+      "ptrs": [
+        "0xe1978c"
+      ],
+      "en": "Blade",
+      "pl": "Ostrze"
+    },
+    {
+      "id": 776,
+      "ptrs": [
+        "0xe19790"
+      ],
+      "en": "Gun",
+      "pl": "Broń palna"
+    },
+    {
+      "id": 777,
+      "ptrs": [
+        "0xe19794"
+      ],
+      "en": "Fire",
+      "pl": "Ogień"
+    },
+    {
+      "id": 778,
+      "ptrs": [
+        "0xe1979c"
+      ],
+      "en": "It's not possible to change this equipment.",
+      "pl": "Nie można zmienić tego wyposażenia."
+    },
+    {
+      "id": 779,
+      "ptrs": [
+        "0xe197a4"
+      ],
+      "en": "Reward",
+      "pl": "Nagroda"
+    },
+    {
+      "id": 780,
+      "ptrs": [
+        "0xe197a8"
+      ],
+      "en": "Requests",
+      "pl": "Zlecenia"
+    },
+    {
+      "id": 781,
+      "ptrs": [
+        "0xe197ac"
+      ],
+      "en": "Contracts",
+      "pl": "Kontrakty"
+    },
+    {
+      "id": 782,
+      "ptrs": [
+        "0xe197b0"
+      ],
+      "en": "Wanted Men",
+      "pl": "Poszukiwani"
+    },
+    {
+      "id": 783,
+      "ptrs": [
+        "0xe197b8"
+      ],
+      "en": "I don't need to use this now.",
+      "pl": "Nie potrzebuję tego teraz."
+    },
+    {
+      "id": 784,
+      "ptrs": [
+        "0xe197bc",
+        "0xe197c8"
+      ],
+      "en": "You can't use this item.",
+      "pl": "Nie możesz użyć tego przedmiotu."
+    },
+    {
+      "id": 785,
+      "ptrs": [
+        "0xe197c0",
+        "0xe197cc",
+        "0xe197dc"
+      ],
+      "en": "You can't discard this item.",
+      "pl": "Nie możesz wyrzucić tego przedmiotu."
+    },
+    {
+      "id": 786,
+      "ptrs": [
+        "0xe197c4"
+      ],
+      "en": "You can't discard this equipped item.",
+      "pl": "Nie możesz wyrzucić wyposażonego przedmiotu."
+    },
+    {
+      "id": 787,
+      "ptrs": [
+        "0xe197e0",
+        "0xe197f8"
+      ],
+      "en": "Do you want to use this item?",
+      "pl": "Czy chcesz użyć tego przedmiotu?"
+    },
+    {
+      "id": 788,
+      "ptrs": [
+        "0xe197e4"
+      ],
+      "en": "Do you want to let this turtle go?",
+      "pl": "Czy chcesz wypuścić tego żółwia?"
+    },
+    {
+      "id": 789,
+      "ptrs": [
+        "0xe197fc",
+        "0xe1980c"
+      ],
+      "en": "Do you want to discard this item?",
+      "pl": "Czy chcesz wyrzucić ten przedmiot?"
+    },
+    {
+      "id": 790,
+      "ptrs": [
+        "0xe19818"
+      ],
+      "en": "Items",
+      "pl": "Przedmioty"
+    },
+    {
+      "id": 791,
+      "ptrs": [
+        "0xe1981c"
+      ],
+      "en": "Valuables",
+      "pl": "Cenne rzeczy"
+    },
+    {
+      "id": 792,
+      "ptrs": [
+        "0xe19824"
+      ],
+      "en": "Kiryu Kazumanosuke",
+      "pl": "Kiryu Kazumanosuke"
+    },
+    {
+      "id": 793,
+      "ptrs": [
+        "0xe19828"
+      ],
+      "en": "Miyamoto Musashi",
+      "pl": "Miyamoto Musashi"
+    },
+    {
+      "id": 794,
+      "ptrs": [
+        "0xe19830"
+      ],
+      "en": "Are you sure? If you quit, your turtle will lose the race.",
+      "pl": "Czy jesteś pewien? Jeśli wycofasz się, twój żółw przegra wyścig."
+    },
+    {
+      "id": 795,
+      "ptrs": [
+        "0xe19834"
+      ],
+      "en": "Are you sure? Any bets you have placed will be lost.",
+      "pl": "Czy jesteś pewien? Wszystkie złożone zakłady przepadną."
+    },
+    {
+      "id": 796,
+      "ptrs": [
+        "0xe19860"
+      ],
+      "en": "Instructions",
+      "pl": "Instrukcja"
+    },
+    {
+      "id": 797,
+      "ptrs": [
+        "0xe19864"
+      ],
+      "en": "Durability: %d",
+      "pl": "Wytrzymałość: %d"
+    },
+    {
+      "id": 798,
+      "ptrs": [
+        "0xe19868"
+      ],
+      "en": "Durability: ∞",
+      "pl": "Wytrzymałość: ∞"
+    },
+    {
+      "id": 799,
+      "ptrs": [
+        "0xe1988c"
+      ],
+      "en": "Retry ",
+      "pl": "Spróbuj ponownie"
+    },
+    {
+      "id": 800,
+      "ptrs": [
+        "0xe198dc"
+      ],
+      "en": "Like a Dragon: Kenzan!",
+      "pl": "Like a Dragon: Kenzan!"
+    },
+    {
+      "id": 801,
+      "ptrs": [
+        "0xe198f0"
+      ],
+      "en": "-round match",
+      "pl": "- runda"
+    },
+    {
+      "id": 802,
+      "ptrs": [
+        "0xe198fc"
+      ],
+      "en": "Musashi",
+      "pl": "Musashi"
+    },
+    {
+      "id": 803,
+      "ptrs": [
+        "0xe1bb58"
+      ],
+      "en": "Eternal Turtle",
+      "pl": "Wieczny Żółw"
+    },
+    {
+      "id": 804,
+      "ptrs": [
+        "0xe1c774"
+      ],
+      "en": "Copper Plate",
+      "pl": "Miedziany Talerz"
+    },
+    {
+      "id": 805,
+      "ptrs": [
+        "0xe1c77c"
+      ],
+      "en": "Vitality Pill",
+      "pl": "Eliksir Witalności"
+    },
+    {
+      "id": 806,
+      "ptrs": [
+        "0xe1c780"
+      ],
+      "en": "Deluxe Vitality Pill",
+      "pl": "Luksusowy Eliksir Witalności"
+    },
+    {
+      "id": 807,
+      "ptrs": [
+        "0xe1c784"
+      ],
+      "en": "Passion Pill",
+      "pl": "Pigułka Namiętności"
+    },
+    {
+      "id": 808,
+      "ptrs": [
+        "0xe1c788"
+      ],
+      "en": "Deluxe Passion Pill",
+      "pl": "Luksusowa Pigułka Namiętności"
+    },
+    {
+      "id": 809,
+      "ptrs": [
+        "0xe1c78c"
+      ],
+      "en": "All-Purpose Medicine",
+      "pl": "Lek Uniwersalny"
+    },
+    {
+      "id": 810,
+      "ptrs": [
+        "0xe1c790"
+      ],
+      "en": "Gold Bowl",
+      "pl": "Złota misa"
+    }
+  ]
+}

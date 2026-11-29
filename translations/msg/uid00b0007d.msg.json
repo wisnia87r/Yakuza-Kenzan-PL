@@ -1,0 +1,110 @@
+{
+  "file": "uid00b0007d.msg",
+  "speakers_hint": [
+    "Recent Sakaya Customer",
+    "Kiryu",
+    "01b0007e"
+  ],
+  "line_count": 14,
+  "word_count": 111,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Whoa! Almost ran into ya there!",
+      "pl": "Uff! Omam prawie w ciebie wpadł!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...Oh!?\nThat's a mighty fine item ya got there, pal!\nHow about lettin' me have that gourd!?",
+      "pl": "...Co?!\nMasz całkiem niezłe cacko, kolego!\nMoże oddasz mi tę tykwę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I just bought some sake, but the bamboo tube I put it in musta\ncracked, 'cause now it's startin' to leak!",
+      "pl": "Właśnie kupiłem sake, ale chyba pękła bambusowa beczułka,\nbo zaczyna przeciekać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "So, would ya mind tradin' that gourd for this <Color:255,255,200,255>Copper Plate<Color:Default> I have?",
+      "pl": "Mógłbyś wymienić tę tykwę na tę <Color:255,255,200,255>Miedzianą Monetę<Color:Default>, którą\nmam?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sure, I'll trade you.",
+      "pl": "Jasne, wymienię się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Really!?\nThanks a bunch!",
+      "pl": "Naprawdę!?\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You exchanged your <Color:255,255,200,255>Fullness Gourd<Color:Default> for his <Color:255,255,200,255>Copper Plate<Color:Default>.",
+      "pl": "Wymieniłeś swoją <Color:255,255,200,255>Pełną Tykwę<Color:Default> na jego <Color:255,255,200,255>Miedzianą Monetę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Thanks again...\nWell, see ya!",
+      "pl": "Jeszcze raz dzięki...\nNo, do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "No, I don't want to trade.",
+      "pl": "Nie, nie chcę się wymieniać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I see. What a shame.\nAh, my sake's leakin' again!\nI'd better hurry home fast!",
+      "pl": "Rozumiem. Szkoda.\nAch, moje sake znowu przecieka!\nLepiej szybko wracam do domu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Trade",
+      "pl": "Wymień"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Trade",
+      "pl": "Nie Wymieniaj"
+    }
+  ]
+}

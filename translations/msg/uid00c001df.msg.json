@@ -1,0 +1,53 @@
+{
+  "file": "uid00c001df.msg",
+  "speakers_hint": [
+    "Wakashu",
+    "Other Wakashu"
+  ],
+  "line_count": 6,
+  "word_count": 65,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The Tsuruya Okami used to be a yujo herself, y'know.",
+      "pl": "Gospodyni Tsuruya sama kiedyś sama była yujo, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Huh? The tough old lady?",
+      "pl": "Huh? Ta stara, twarda babka?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "In fact, she used to be a tayu!",
+      "pl": "Właściwie to była tayu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Seriously!?\nI can't believe it.",
+      "pl": "Naprawdę!?\nNie mogę w to uwierzyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Apparently she took the job as a way to repay Tsuruya for lookin'\nafter her all those years. But I ain't sure if that's the real truth.",
+      "pl": "Podobno przyjęła tę pracę, żeby spłacić dług wdzięczności\nTsuruyi za opiekę nad nią przez te wszystkie lata. Ale nie\njestem pewien, czy to cała prawda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Wow... Talk about not judgin' a book by its cover...",
+      "pl": "Wow... No proszę... Nie oceniaj książki po okładce..."
+    }
+  ]
+}

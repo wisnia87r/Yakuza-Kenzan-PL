@@ -1,0 +1,60 @@
+{
+  "file": "uid00c00082.msg",
+  "speakers_hint": [
+    "Lewd Heisuke",
+    "Terrified Commoner"
+  ],
+  "line_count": 7,
+  "word_count": 126,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Make sure my payment gets back to the courier.\nI bought this stuff to occupy myself during those long autumn\nnights, I can't wait to get back home and enjoy them.",
+      "pl": "Upewnij się, że zapłata wróci do posłańca.\nKupiłem te rzeczy, żeby umilić sobie długie jesienne noce.\nNie mogę się doczekać powrotu do domu i ich użycia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm supposed to meet the pleasure shop's courier here tonight to\npick up my package...\nI wonder if he'll show up...",
+      "pl": "Mam się spotkać z posłańcem z domu rozrywki tutaj dziś\nwieczorem po odbiór przesyłki...\nZastanawiam się, czy w ogóle przyjdzie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Hm? You want my name?\nMy name is \"Lewd Heisuke.\"",
+      "pl": "...Hm? Chcesz znać moje imię?\nNazywam się Heisuke, zwany Rozpustnym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You're here to deliver my package?\nThank you so much! Here's the payment.",
+      "pl": "Przynosisz moją przesyłkę?\nBardzo dziękuję! Proszę, oto zapłata."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You traded <Color:255,255,200,255>Lewd Heisuke's Package<Color:Default> for <Color:255,255,200,255>Pleasure Shop's Payment<Color:Default>.",
+      "pl": "Wymieniłeś <Color:255,255,200,255>Przesyłkę Heisuke<Color:Default> na <Color:255,255,200,255>Zapłatę z Domu Rozrywki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "It's terrifying...\nThey say if you cross Shijo Bridge at night... an onryo will appear!\nAnd what's worse, they say it attacks people...!",
+      "pl": "Przerażające to... Mówią, że jeśli w nocy przejdziesz przez\nmost Shijo... zjawi się onryo! Co gorsza, ponoć atakuje\nludzi...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I'm supposed to receive a package from the toy seller in Gion\ntonight. I wonder if he'll make it...",
+      "pl": "Mam dziś wieczorem odebrać przesyłkę od zbywcy zabawek\nw Gion. Zastanawiam się, czy zdąży..."
+    }
+  ]
+}

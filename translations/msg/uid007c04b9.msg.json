@@ -1,0 +1,330 @@
+{
+  "file": "uid007c04b9.msg",
+  "speakers_hint": [
+    "Stuck South-Facing Man",
+    "Stuck North-Facing Man",
+    "Kiryu",
+    "South-Facing Man",
+    "North-Facing Man",
+    "dummy"
+  ],
+  "line_count": 45,
+  "word_count": 310,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Ugh...\n...Y-You're that kakemawari, right!?",
+      "pl": "Ugh...\n...Jesteś tym kakemawari, prawda?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Huh?\nY-You gotta help us out!",
+      "pl": "Co?\nProszę, ratunku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...?\nWhat are you guys doing in there?",
+      "pl": "...?\nCo wy tam robicie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "We're stuck in here!\nPush us out towards Main Street!",
+      "pl": "Zablokowaliśmy się tutaj!\nWepchnij nas na ulicę główną!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "We're not asking for a freebie.\nYou'll be paid for your trouble.\nWe're requesting this as an official job, please!",
+      "pl": "Nie prosimy o przysługę.\nZapłacimy ci za pomoc.\nProsimy o przyjęcie tego jako oficjalne zlecenie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Y-You gotta help us out!\nWe're stuck in here!\nPush us out towards Main Street!",
+      "pl": "Proszę, ratunku!\nZablokowaliśmy się tutaj!\nWepchnij nas na ulicę główną!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "We're not asking for a freebie!\nYou'll be paid for your trouble.\nWe're requesting this as an official job, please!",
+      "pl": "Nie prosimy o przysługę!\nZapłacimy ci za pomoc.\nProsimy o przyjęcie tego jako oficjalne zlecenie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "...Sorry, I'm not doing it.",
+      "pl": "...Przepraszam, nie wchodzę w to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "W-Wait...!",
+      "pl": "P-Poczekaj...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "T-Thanks!",
+      "pl": "T-Dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "We're counting on you!",
+      "pl": "Liczymy na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "So I just need to push you out, right?",
+      "pl": "Czyli mam was tylko wypchnąć, tak?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Yeah, that's right.\nYou'll have to push us from the other side!",
+      "pl": "Tak, dokładnie.\nBędziesz musiał nas popchnąć od drugiej strony!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "You'll have to push us from the other side!",
+      "pl": "Będziesz musiał nas popchnąć od drugiej strony!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Give it everything you've got!",
+      "pl": "Daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Press <Sign:D> !",
+      "pl": "Naciśnij <Sign:D> !"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Press <Sign:D> !!",
+      "pl": "Naciśnij <Sign:D> !!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Press <Sign:D> !!!",
+      "pl": "Naciśnij <Sign:D> !!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Ouch...\nThat's it! Push a bit harder!",
+      "pl": "Auć...\nTo wszystko! Jeszcze mocniej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Press <Sign:D> !",
+      "pl": "Naciśnij <Sign:D> !"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Press <Sign:D> !!",
+      "pl": "Naciśnij <Sign:D> !!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "Press <Sign:D> !!!",
+      "pl": "Naciśnij <Sign:D> !!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "Ah, we're almost there!",
+      "pl": "Och, już prawie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "Press <Sign:D> !",
+      "pl": "Naciśnij <Sign:D> !"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 91,
+      "en": "Press <Sign:D> !!",
+      "pl": "Naciśnij <Sign:D> !!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 102,
+      "en": "Press <Sign:D> one more time!!!",
+      "pl": "Naciśnij <Sign:D> jeszcze raz!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 111,
+      "en": "Phew...\nWe're free!",
+      "pl": "Uff...\nJesteśmy wolni!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 112,
+      "en": "*coughs*...\n...Thought I was going to die in there.",
+      "pl": "*kaszel*...\nMyślałem, że tam umrę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 113,
+      "en": "How did you two end up getting stuck in the alley, anyway?",
+      "pl": "Jak w ogóle utknęliście w tym zaułku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 114,
+      "en": "Well, I just happened to be coming through from one side...",
+      "pl": "Po prostu przechodziłem akurat z jednej strony..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 115,
+      "en": "That's right, and I was coming through from the other side...",
+      "pl": "Tak, a ja z drugiej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 116,
+      "en": "I saw someone heading my way and thought it might be a tight\nsqueeze, but... my pride wouldn't let me back down, so I kept going.",
+      "pl": "Zobaczyłem kogoś nadchodzącego i pomyślałem, że będzie\nciasno,\nale... nie mogłem się wycofać, więc poszedłem dalej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 117,
+      "en": "Yeah, I was thinking the same.\nI've lost a bit of weight recently, too.\nSo I thought we might be able to pass each other...",
+      "pl": "Ja też tak myślałem.\nOstatnio trochę schudłem.\nWięc pomyślałem, że może się przecisnąć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 118,
+      "en": "And then we got stuck!\nHa ha ha!",
+      "pl": "I utknęliśmy!\nHa ha ha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 119,
+      "en": "Ha ha ha!",
+      "pl": "Ha ha ha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 120,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 121,
+      "en": "...*ahem*.\nJokes aside, thanks for pushing us out.\nHere's your reward.",
+      "pl": "...*ahem*.\nŻarty na bok, dziękuję za pomoc.\nOto wasza nagroda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 122,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 123,
+      "en": "See you later!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 125,
+      "en": "You got 1,000 EXP.",
+      "pl": "Zyskałeś 1000 punktów doświadczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Take the Job",
+      "pl": "Przyjmij zlecenie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Take the Job",
+      "pl": "Przyjmij zlecenie"
+    }
+  ]
+}

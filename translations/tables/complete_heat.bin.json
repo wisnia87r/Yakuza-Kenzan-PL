@@ -1,0 +1,1350 @@
+{
+  "file": "complete_heat.bin",
+  "count": 168,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Brawling",
+      "pl": "Bójka"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Weapon",
+      "pl": "Broń"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Finisher",
+      "pl": "Ostateczny Cios"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Finisher",
+      "pl": "Ostateczny Cios"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Finisher",
+      "pl": "Ostateczny Cios"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Hidden Blade",
+      "pl": "Ukryty Sztylet"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Nieuchronna Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Niewątpliwa Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Niewątpliwa Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Niewątpliwa Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Certain Death",
+      "pl": "Niewątpliwa Śmierć"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Heavy Sword",
+      "pl": "Ciężki Miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kieł i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kieł i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Fang and Blade",
+      "pl": "Kieł i Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Ultimate Sword Secret",
+      "pl": "Ostateczna Tajemnica Miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "カテゴリ名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Essence of Wall Attack",
+      "pl": "Istota Ataku Murami"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Essence of Head Slamming",
+      "pl": "Istota Uderzenia w Głowę"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Essence of Pillar",
+      "pl": "Istota Filara"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Dance of the Kamogawa",
+      "pl": "Taniec Kamogawy"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Essence of Cliff Throw",
+      "pl": "Istota Rzutu z Urwiska"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Essence of Stairs",
+      "pl": "Istota Schodów"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Essence of Stone Lantern",
+      "pl": "Istota Kamiennej Latarni"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Essence of Bellows",
+      "pl": "Istota Powiewu Wiatru"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Essence of Jutte",
+      "pl": "Esencja Jutte"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Essence of Parasol",
+      "pl": "Esencja Parasola"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Essence of Kabuki",
+      "pl": "Esencja Kabuki"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Essence of Smoking",
+      "pl": "Esencja Palenia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Essence of Repeating Strikes",
+      "pl": "Esencja Powtarzających się Ciosów"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Essence of Sword Handle",
+      "pl": "Esencja Uchwytu Katany"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Essence of Karate Chops",
+      "pl": "Esencja Ciosów Karate"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Essence of Pummeling",
+      "pl": "Esencja Odrębnych Uderzeń"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Essence of Farm Implement",
+      "pl": "Esencja Narzędzia Rolniczego"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Essence of Spear Throwing",
+      "pl": "Esencja Rzutu Włócznią"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Essence of Herculean Drop",
+      "pl": "Esencja Herkulesowego Uderzenia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Essence of Finishing",
+      "pl": "Esencja Finiszu"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Essence of Finishing (Sword)",
+      "pl": "Esencja Finiszu (Katana)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Essence of Finishing (Greatsword)",
+      "pl": "Esencja Finiszu (Miecz Wielki)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Shadow Stab",
+      "pl": "Pchnięcie z Cienia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Oblivious Cat",
+      "pl": "Niewzruszony Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Spectacular Squirrel",
+      "pl": "Spektakularny Wiewiór"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Ascending Fish",
+      "pl": "Wznosząca się Ryba"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Soundless Serpent",
+      "pl": "Bezszelestny Wąż"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Diving Swallow",
+      "pl": "Nurzająca się Jaskółka"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Snatching Kite",
+      "pl": "Chwytny Jastrząb"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Raging Bull",
+      "pl": "Wściekły Byk"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Tatami Flip",
+      "pl": "Przewrót Tatami"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 31,
+      "flg": 0,
+      "en": "True Dual Sword Dance",
+      "pl": "Prawdziwy Taneczny Podwójny Miecz"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Devastating Duo",
+      "pl": "Niszczycielski Duet"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Dancing Cat",
+      "pl": "Tańczący Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Orochi Bladestorm",
+      "pl": "Sztorm Ostrzy Orochiego"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Enmei",
+      "pl": "Enmei"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Karakuri Spin",
+      "pl": "Karakuri Wir"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Fly Swatter",
+      "pl": "Łapacz Much"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Monkey Drop",
+      "pl": "Upadek Małpy"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Two Bones",
+      "pl": "Dwie Kości"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Dragon Catch",
+      "pl": "Smoczy Chwyt"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Illusory Wolf",
+      "pl": "Iluzoryczny Wilk"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Flowing Stream",
+      "pl": "Płynący Strumień"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Strong Judgment",
+      "pl": "Stanowczy Wyrok"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Heavens Converge",
+      "pl": "Zbieg Niebios"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Dry Leaf Smash",
+      "pl": "Niszczący Wir"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Unshackling Slash",
+      "pl": "Uwalniające Cięcie"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Swallow Drop",
+      "pl": "Lot Łąki"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Swordless Catch",
+      "pl": "Chwyt bez miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Bowl Crusher",
+      "pl": "Kruszący Kielich"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Fist Reversal (Tortoise)",
+      "pl": "Obrona Pięścią (Żółw)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Fist Reversal (Phoenix)",
+      "pl": "Obrona Pięścią (Feniks)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Fist Reversal (Dragon)",
+      "pl": "Obrona Pięścią (Smok)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Fist Reversal (Tiger)",
+      "pl": "Obrona Pięścią (Tygrys)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Shot Stopper",
+      "pl": "Blok Strzały"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒート名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Swordless Justice",
+      "pl": "Bezmieczna Sprawiedliwość"
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "Slams an enemy into a wall, then stomps on them.\nThe most basic of all unarmed brawling techniques.",
+      "pl": "Przytłacza wroga do ściany, po czym go depcze.\nNajprostsza z technik walki wręcz."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "Bashes an opponent against a knee-high platform.",
+      "pl": "Uderza przeciwnika o platformę na wysokości kolan."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "A savage technique that swings an enemy and slams their back into a\nnearby pillar or tree.",
+      "pl": "Bestialski chwyt, polegający na zamachnięciu wrogiem i uderzeniu go\nplecami o pobliski filar lub drzewo."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "Hurls an enemy off a bridge, combining a terrifying fall with an icy plunge\ninto the Kamo River.",
+      "pl": "Zrzuca wroga z mostu, łącząc przerażający upadek z lodowatą kąpielą\nw rzece Kamo."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "Hurls an enemy off a high ledge, forcibly ejecting them from the fight.\nCannot be used against strong opponents.",
+      "pl": "Zrzuca wroga z wysokiego urwiska, eliminując go z walki.\nNie można użyć przeciwko silnym przeciwnikom."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "Sends an opponent tumbling down a flight of stairs.",
+      "pl": "Zrzuca przeciwnika po schodach."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "Pulls an enemy to the ground and topples a heavy stone lantern onto them.\nTo add insult to injury, both are then crushed underfoot.",
+      "pl": "Powala wroga na ziemię i zrzuca na niego ciężką kamienną latarnię.\nBy dopełnić upokorzenia, oboje zostają zmiażdżeni pod stopami."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "Harnesses the intense heat of a bellows to relentlessly attack an enemy.",
+      "pl": "Wykorzystuje intensywne ciepło miecha, by nieustannie atakować wroga."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "Uses a one-handed weapon to disarm and strike an enemy's face.\nCan be performed using various long objects, not just a jutte.",
+      "pl": "Używa broni jednoręcznej, by rozbroić wroga i uderzyć go w twarz.\nMożna wykonać różnymi długimi przedmiotami, nie tylko jutte."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "Catches an opponent's sword with a parasol, then closes it around the\nblade and throws them to the ground.",
+      "pl": "Łapie miecz przeciwnika parasolem, zamyka go wokół ostrza, a następnie\nręcznie rzuca nim na ziemię."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "A theatrical version of Essence of Parasol.\nThis flashy technique is imbued with all the flair of a star actor.",
+      "pl": "Teatralna wersja Esencji Parasola.\nTa efektowna technika przesycona jest wdziękiem gwiazdy."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "Uses the lit end of a kiseru to break an enemy's focus, then delivers\nfinishing blows to their stomach and face.",
+      "pl": "Używa rozżarzonego końca kiseru, by wytrącić wroga z równowagi, a następnie\nzadaje ostateczne ciosy w brzuch i twarz."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "Repeatedly bashes an opponent over the head with a one-handed weapon.\nThis highly versatile technique makes use of whatever is on hand.",
+      "pl": "Powtarza uderzenia bronią jednoręczną w głowę przeciwnika.\nTa wszechstronna technika wykorzystuje wszystko, co znajduje się pod ręką."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 13,
+      "flg": 0,
+      "en": "Uses the hilt of a sword rather than the blade to deliver repeated blows,\nshowing the restraint expected of a kakemawari.\nCan also be performed when wielding a blunt sword.",
+      "pl": "Używa rękojeści miecza, a nie ostrza, by zadawać powtarzające się ciosy,\ndemonstrując powściągliwość oczekiwaną od kakemawari.\nMożna również wykonać z tępa mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 14,
+      "flg": 0,
+      "en": "A brutal yet ingenious technique.\nSticks a pot or similar object onto an enemy's head, spins it around with\nopen-hand strikes, then finally destroys it with a devastating chop.",
+      "pl": "Brutalna, lecz pomysłowa technika.\nNakłada na głowę wroga garnek lub podobny przedmiot, obraca nim za pomocą\nocień, a na koniec niszczy niszczycielskim ciosem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 15,
+      "flg": 0,
+      "en": "Slams an object onto an enemy's head, then unleashes a flurry of\npunches to the stomach before finishing with a hook to the face.",
+      "pl": "Uderza przedmiotem w głowę wroga, a następnie wyprowadza serię ciosów\nw brzuch, kończąc hakiem w twarz."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 16,
+      "flg": 0,
+      "en": "Staggers an opponent with a kick, then slides a long pole between their\nlegs, and swings it upward to launch them into the air.",
+      "pl": "Osłabia przeciwnika kopnięciem, po czym wsuwa długą tyczkę między jego nogi i podrzuca go w górę."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 17,
+      "flg": 0,
+      "en": "Drives a spear or staff into an enemy's torso and hurls them overhead.",
+      "pl": "Wbija wrogu włócznię lub laskę w tors i rzuca nim przez głowę."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 18,
+      "flg": 0,
+      "en": "Uses the weight of a heavy object to deliver a crushing blow.",
+      "pl": "Wykorzystuje ciężar przedmiotu, by zadać miażdżący cios."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 19,
+      "flg": 0,
+      "en": "A follow-up on a downed enemy with a heavy stomp or an upward kick.",
+      "pl": "Kontynuuje atak na powalonego wroga mocnym kopnięciem lub stąpnięciem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 20,
+      "flg": 0,
+      "en": "A follow-up on a downed enemy using single or dual swords.",
+      "pl": "Kontynuuje atak na powalonego wroga, posługując się pojedynczym lub podwójnym mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 21,
+      "flg": 0,
+      "en": "A follow-up on a downed enemy using a greatsword.",
+      "pl": "Kontynuuje atak na powalonego wroga, używając miecza odachi."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 22,
+      "flg": 0,
+      "en": "Impale an enemy through a shoji (paper-sliding door).\nA secret technique useful when enemies are approaching indoors.",
+      "pl": "Przebija wroga przez shoji (przesuwną ścianę z papieru). Ukryta technika przydatna, gdy wrogowie zbliżają się wewnątrz pomieszczeń."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 23,
+      "flg": 0,
+      "en": "Takes advantage of an opponent's reckless charge.\nPerformed when an enemy attacks from behind.",
+      "pl": "Wykorzystuje nieostrożny atak przeciwnika. Wykonane, gdy wróg atakuje od tyłu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 24,
+      "flg": 0,
+      "en": "Distracts opponents with something flying overhead, thereby creating\nan opening to attack.\nPerformed on an enemy keeping their distance.",
+      "pl": "Rozprasza przeciwników rzucając coś nad ich głowami, tworząc tym samym lukę do ataku. Wykonane na wroga trzymającego dystans."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 25,
+      "flg": 0,
+      "en": "Evokes the beauty of a fish leaping up to devour its prey.\nPerformed while rolling forward.",
+      "pl": "Naśladuje piękno ryby wyskakującej z wody, by pochwycić swą zdobycz. Wykonane podczas przewrotu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 26,
+      "flg": 0,
+      "en": "Seizes opponents in the blink of an eye.\nPerformed on an enemy who is about to stand up or otherwise\nincapacitated.",
+      "pl": "Chwyta przeciwników w mgnieniu oka. Wykonane na wroga, który zamierza wstać lub jest osłabiony."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 27,
+      "flg": 0,
+      "en": "Mimics a swallow's sudden powerful dives from great heights.\nPerformed while falling off raised or high ledges.",
+      "pl": "Naśladuje nagłe, potężne nurkowanie jaskółki z dużych wysokości. Wykonane podczas spadania z podwyższenia."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 28,
+      "flg": 0,
+      "en": "Recreates the way a kite ensnares its prey and carries it into the sky.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Odtwarza sposób, w jaki latawiec chwyta zdobycz i ponosi ją w górę. Wykonane, gdy wróg z mieczem atakuje z przodu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 29,
+      "flg": 0,
+      "en": "After building up power, release it in an explosive charge like a bull.\nPerformed with full Heat and an enemy some distance away.",
+      "pl": "Po zgromadzeniu energii, uwalnia ją w wybuchowym szturmie niczym rozwścieczony byk. Wykonane z pełnym paskiem Heat i wrogiem w pewnej odległości."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 30,
+      "flg": 0,
+      "en": "Obscures an enemy's vision by flipping up a tatami mat with a kodachi,\nthen stabs a tachi through both the mat and the enemy.\nA practical technique usable only when wielding dual swords.",
+      "pl": "Zasłania wzrok wroga podrzucając matę tatami z kodachi, a następnie przebija go mieczem tachi zarówno przez matę, jak i jego ciało. Praktyczna technika dostępna tylko przy użyciu dwóch mieczy."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 31,
+      "flg": 0,
+      "en": "Inspired by a yujo's graceful practice dance with dual fans.\nPerformed when two enemies are near.",
+      "pl": "Natchniona wdzięczną praktyką taneczną yujo z wachlarzami. Wykonane, gdy w pobliżu znajdują się dwaj wrogowie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 32,
+      "flg": 0,
+      "en": "Inspired by the sight of a farmer pinned against a tree by a bull's horns.\nPerformed on an enemy with their back to a wall.",
+      "pl": "Natchniony widokiem rolnika przygwożdżonego do drzewa przez rogi byka.\nWykonane na wrogu przyciśniętym do ściany."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 33,
+      "flg": 0,
+      "en": "Mimics a cat's skillful leaps and bounds.\nPerformed while running at an enemy from a distance.",
+      "pl": "Naśladuje zwinne skoki i podskoki kota.\nWykonane podczas biegu w kierunku wroga z dystansu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 34,
+      "flg": 0,
+      "en": "Ferociously attacks an enemy like Yamata no Orochi in the picture story.\nPerformed when an enemy is close by.",
+      "pl": "Wściekle atakuje wroga niczym Yamata no Orochi z opowieści obrazkowej.\nWykonane, gdy wróg jest blisko."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 35,
+      "flg": 0,
+      "en": "Born from Daruma's unshakeable spirit that was observed in a dog.\nPerformed with full Heat and an enemy some distance away.",
+      "pl": "Pochodzi z niezachwianego ducha Darumy, zaobserwowanego u psa.\nWykonane z pełnym paskiem Heat i wrogiem w pewnej odległości."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 36,
+      "flg": 0,
+      "en": "Inspired by a karakuri (mechanism) powered by the dropping, rolling,\nand launching of balls.\nPerformed with full Heat.",
+      "pl": "Natchnione działaniem karakuri – mechanizmu z wykorzystaniem spadających, toczących się\ni wystrzeliwanych kul.\nWykonane z pełnym paskiem Heat."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 37,
+      "flg": 0,
+      "en": "Channels the art of squishing a fly as soon as it lands.\nPerformed when an enemy is near a wall.",
+      "pl": "Odtwarza sztukę miażdżenia muchy zaraz po przylocie.\nWykonane, gdy wróg jest blisko ściany."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 38,
+      "flg": 0,
+      "en": "Adapted from the flashy performance of a pole vaulting monkey.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Adaptacja z efektownego występu małpy podczas skoków z tyczką.\nWykonane, gdy wróg z mieczem atakuje z przodu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 39,
+      "flg": 0,
+      "en": "Reinvents a dog's trick of catching two bones with his mouth.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Odtwarza sztuczkę psa, który łapie dwie kości w pysku.\nWykonane, gdy wróg z mieczem atakuje z przodu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 40,
+      "flg": 0,
+      "en": "Recreates a little girl's accidentally brilliant rolling throw.\nPerformed against a guarding enemy.",
+      "pl": "Odtwarza przypadkowo genialny rzut małej dziewczynki.\nWykonane na wroga, który się broni."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 41,
+      "flg": 0,
+      "en": "Move fluidly between opponents like a wolf scaling a cliff.\nPerformed while running towards a group of enemies.",
+      "pl": "Płynne przemieszczanie się między wrogami niczym wilk wspinający się po klifie.\nWykonane podczas biegu w kierunku grupy wrogów."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 42,
+      "flg": 0,
+      "en": "Used against a formidable foe while wielding one sword.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Używane przeciw potężnemu wrogowi, posługując się jednym mieczem.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 43,
+      "flg": 0,
+      "en": "Used against a formidable foe while wielding a greatsword.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Używane przeciw potężnemu wrogowi, posługując się mieczem dwuręcznym.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 44,
+      "flg": 0,
+      "en": "Used against a formidable foe while wielding dual swords.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Używane przeciw potężnemu wrogowi, posługując się dwoma mieczami.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 45,
+      "flg": 0,
+      "en": "An ultimate technique invented for the battle with Hozoin Inshun.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Ostateczna technika stworzona do walki z Hozoin Inshunem.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 46,
+      "flg": 0,
+      "en": "An ultimate technique invented for the battle with Shishido Baiken.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Ostateczna technika stworzona do walki z Shishido Baikenem.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 47,
+      "flg": 0,
+      "en": "An ultimate technique invented for the battle with Sasaki Kojiro.\nUnleashing it decisively shifted the odds in your favor.",
+      "pl": "Ostateczna technika stworzona do walki z Sasaki Kojiro.\nZdecydowane użycie odwróciło losy walki na twoją korzyść."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 48,
+      "flg": 0,
+      "en": "Disarms a sword-wielding opponent to turn the tide of battle.\nTimed with the moment a sword-wielding enemy lunges to attack.",
+      "pl": "Rozbraja przeciwnika posługującego się mieczem, odwracając losy potyczki.\nWykonaj w momencie, gdy przeciwnik z mieczem rusza do ataku."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 49,
+      "flg": 0,
+      "en": "Turns an attacker's momentum against them by grappling and redirecting\nthem headfirst into a rock or another low-lying object behind you.",
+      "pl": "Wykorzystuje impet atakującego, chwytając go i uderzając głową w skałę\nlub inne niskie przeszkody za swoimi plecami."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 50,
+      "flg": 0,
+      "en": "Strikes down enemies attacking from the front with a flowing counter.\nA quintessential secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Powala wrogów atakujących z przodu płynnym kontratakiem.\nKluczowa tajna technika Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 51,
+      "flg": 0,
+      "en": "Strikes down enemies attacking from the back with a flowing counter.\nA quintessential secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Powala wrogów atakujących z tyłu płynnym kontratakiem.\nKluczowa tajna technika Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 52,
+      "flg": 0,
+      "en": "Strikes down enemies attacking from the left with a flowing counter.\nA quintessential secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Powala wrogów atakujących z lewej strony płynnym kontratakiem.\nKluczowa tajna technika Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 53,
+      "flg": 0,
+      "en": "Strikes down enemies attacking from the right with a flowing counter.\nA quintessential secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Powala wrogów atakujących z prawej strony płynnym kontratakiem.\nKluczowa tajna technika Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 54,
+      "flg": 0,
+      "en": "Counters matchlock-wielding opponents before they can fire.\nA secret technique devised by Komaki Sozaemon.",
+      "pl": "Kontruje przeciwników posługujących się arkabuzami, zanim zdążą oddać strzał.\nTajną techniką opracowaną przez Komaki Sozaemona."
+    },
+    {
+      "col": 3,
+      "col_name": "説明",
+      "idx": 55,
+      "flg": 0,
+      "en": "The ultimate secret technique of the Gion Martial Arts Dojo.\nIt converts a disarmament into a deadly piercing strike.\nOnly when there is no other choice may this forbidden move be used.",
+      "pl": "Ostateczna tajna technika Dojo Sztuk Walki Gion.\nPrzekształca rozbrojenie w śmiertelny, przeszywający cios.\nUżywaj tej zakazanej techniki tylko w ostateczności."
+    }
+  ]
+}

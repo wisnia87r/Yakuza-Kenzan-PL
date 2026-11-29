@@ -1,0 +1,125 @@
+{
+  "file": "uid0083001f.msg",
+  "speakers_hint": [
+    "Yosaburo",
+    "Kiryu",
+    "0",
+    "dummy"
+  ],
+  "line_count": 16,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, it's you again, mister! How are ya?\nI'm doing great myself! Hahaha!",
+      "pl": "O, znowu ty, panie! Jak się masz?\nJa sam czuję się świetnie! Hahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(...Should I tell him about Beniume's other kisho...?)",
+      "pl": "(...Czy powinienem mu powiedzieć o innym kisho\nBeniume...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So actually...",
+      "pl": "Właściwie to..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": ".........",
+      "pl": "........."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...............",
+      "pl": "..............."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "..................",
+      "pl": ".................."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": ".....................",
+      "pl": "....................."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "WHAAAAT THE HELLLLLL!!?",
+      "pl": "CO DO DIABŁA!!???"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Calm down.",
+      "pl": "Uspokój się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Where's Manta!!?\nRAAAAAH!! MANTAAAAA!!!",
+      "pl": "Gdzie jest Manta!!?\nRAAAAAH!! MANTAAAAA!!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "(...I'll leave him alone.)",
+      "pl": "(...Zostawię go w spokoju.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Hm? Did ya say something?\nSo happy... Mmmmmm~",
+      "pl": "Hm? Coś powiedziałeś?\nTak szczęśliwy... Mmmmmm~"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell Him",
+      "pl": "Powiedz mu"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Leave Him Alone",
+      "pl": "Zostaw go"
+    }
+  ]
+}

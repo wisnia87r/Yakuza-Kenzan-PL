@@ -1,0 +1,24 @@
+{
+  "file": "uid017c062b.msg",
+  "speakers_hint": [
+    "Yoshioka Student"
+  ],
+  "line_count": 2,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "What the hell!?\nWe had him surrounded and he still broke through!",
+      "pl": "Do diabła!\nOkrążyliśmy go, a on i tak się wyrwał!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey! Every last one of you!\nWe're stopping him here!",
+      "pl": "Hej! Wszyscy do jednego!\nZatrzymujemy go tutaj!"
+    }
+  ]
+}

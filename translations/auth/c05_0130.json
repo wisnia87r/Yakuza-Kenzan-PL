@@ -1,0 +1,105 @@
+{
+  "cutscene": "c05_0130",
+  "par_file": "USRDIR/bin/auth/c05_0130/c05_0130.par",
+  "cmn_par": "C05_0130_cmn.par",
+  "line_count": 12,
+  "word_count": 80,
+  "entries": [
+    {
+      "track_offset": 21536,
+      "index": 0,
+      "start_frame": 118,
+      "end_frame": 162,
+      "en": "Shit!",
+      "pl": "Do cholery!"
+    },
+    {
+      "track_offset": 21536,
+      "index": 1,
+      "start_frame": 162,
+      "end_frame": 253,
+      "en": "I give up! Ya got me!",
+      "pl": "Poddaję się! Masz mnie!"
+    },
+    {
+      "track_offset": 21536,
+      "index": 2,
+      "start_frame": 376,
+      "end_frame": 477,
+      "en": "I'll give the treasure back. Take it.",
+      "pl": "Oddam skarb. Weź go."
+    },
+    {
+      "track_offset": 21536,
+      "index": 3,
+      "start_frame": 527,
+      "end_frame": 569,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 21536,
+      "index": 4,
+      "start_frame": 570,
+      "end_frame": 709,
+      "en": "Honestly, I don't care about treasure!",
+      "pl": "Szczerze mówiąc, nie obchodzi mnie żaden skarb!"
+    },
+    {
+      "track_offset": 21536,
+      "index": 5,
+      "start_frame": 711,
+      "end_frame": 753,
+      "en": "Huh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 21536,
+      "index": 6,
+      "start_frame": 754,
+      "end_frame": 889,
+      "en": "I get a kick outta fightin' tough guys.",
+      "pl": "Lubię walczyć z twardzielami."
+    },
+    {
+      "track_offset": 21536,
+      "index": 7,
+      "start_frame": 890,
+      "end_frame": 1026,
+      "en": "And yer tough as hell!\nSo, the treasure's yours.",
+      "pl": "A ty jesteś naprawdę twardy jak skała!\nWięc skarb jest twój."
+    },
+    {
+      "track_offset": 21536,
+      "index": 8,
+      "start_frame": 1041,
+      "end_frame": 1113,
+      "en": "What are you talking about?",
+      "pl": "O czym ty mówisz?"
+    },
+    {
+      "track_offset": 21536,
+      "index": 9,
+      "start_frame": 1131,
+      "end_frame": 1293,
+      "en": "Somehow, I wound up as oyabun of these bandits...",
+      "pl": "Jakoś to tak wyszło, że zostałem przywódcą tych bandytów..."
+    },
+    {
+      "track_offset": 21536,
+      "index": 10,
+      "start_frame": 1300,
+      "end_frame": 1439,
+      "en": "But really, I don't give a damn about gold and treasure.",
+      "pl": "Ale tak naprawdę nie zależy mi na złocie i skarbach."
+    },
+    {
+      "track_offset": 21536,
+      "index": 11,
+      "start_frame": 1451,
+      "end_frame": 1672,
+      "en": "Even so, I gotta make sure my boys are fed.\nThat's why we keep stealin' stuff.\n",
+      "pl": "Mimo wszystko muszę zadbać o to, żeby moi ludzie mieli co jeść.\n Dlatego kradniemy."
+    }
+  ]
+}

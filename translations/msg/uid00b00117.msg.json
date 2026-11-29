@@ -1,0 +1,1572 @@
+{
+  "file": "uid00b00117.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu"
+  ],
+  "line_count": 223,
+  "word_count": 1666,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right then......\nLooks like I've gathered most of the info I need on Gion.\nThanks to you, I've put together a great guidebook!",
+      "pl": "Dobrze zatem... Wygląda na to, że zebrałem większość\npotrzebnych informacji o Gion. Dzięki tobie udało mi się\nstworzyć świetny przewodnik!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I managed to earn some cash too, so I'm gonna go and have\nsome fun with this book in hand.\nI wonder which yujo I should visit first ♪",
+      "pl": "Udało mi się też zarobić trochę pieniędzy, więc wybiorę się\nna małe przyjemności z tym przewodnikiem w ręku. Zastanawiam\nsię, którą yujo odwiedzić jako pierwszą ♪"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got 15,000 EXP.",
+      "pl": "Otrzymałeś 15 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Yo.\nI sold the book based on what ya told me.",
+      "pl": "No co tam.\nSprzedałem książkę na podstawie tego, co mi\npowiedziałeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "No... this can't be happenin'.",
+      "pl": "Nie... to nie może się dziać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "It's incredible! It sold like hotcakes!\nAll thanks to your accurate info!\nAs expected from Gion's top playboy! You're amazing!",
+      "pl": "Niesamowite! Rozeszła się jak świeże bułki! Całkowicie\ndzięki twoim dokładnym informacjom! Jak zawsze, najlepszy\nbawidziarz w Gion! Jesteś niesamowity!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Keep up the good work!",
+      "pl": "Dalej w tym duchu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Seems like it sold fairly well.\nSome of your info might've been off, but oh well.",
+      "pl": "Wygląda na to, że sprzedała się całkiem nieźle.\nNiektóre z twoich informacji mogły być błędne, ale cóż."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5 000 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Investigate more thoroughly next time, all right?",
+      "pl": "Następnym razem dokładniej się postaraj, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "No good. It hardly sold at all...\nSeems like your info was full of mistakes...",
+      "pl": "Źle. Ledwo co się sprzedała...\nWygląda na to, że twoje informacje były pełne błędów..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Did ya really go there and spend time with any yujo?\nYa sure you weren't just makin' up things?",
+      "pl": "Naprawdę bywałeś z yujo?\nCzy tylko sobie to wymyślasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "You got <Color:255,255,200,255>500文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>500 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Next time, do it properly!",
+      "pl": "Następnym razem zrób to porządnie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Mind sharin' some more stories 'bout the yujo you've been with?\nLet's see...",
+      "pl": "Może podzielisz się jeszcze kilkoma opowieściami o yujo,\nz którymi byłeś? Zobaczymy..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You seem to have spent quite some time with yujo, huh?",
+      "pl": "Wygląda na to, że sporo czasu spędziłeś z yujo, co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Hm? Who are you?",
+      "pl": "Hm? Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I got a sweet deal going on.\nWanna give me a hand with it?",
+      "pl": "Mam niezłą propozycję.\nChcesz mi pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I'll hear you out.",
+      "pl": "Posłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Now that's what I'm talkin' about!",
+      "pl": "No, to mi się podoba!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Nah, sorry.",
+      "pl": "Nie, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Aw, c'mon, don't be like that. Just hear me out.",
+      "pl": "No proszę, nie bądź taki. Posłuchaj mnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Truth is, I came all the way to Gion to have some fun with yujo\ntoo, but there are so many shops and so many women...\nI've got no idea where to go.",
+      "pl": "Szczerze mówiąc, przyjechałem do Gion, żeby zabawić się\nz yujo, alenie jest tyle sklepów i kobiet... Nie mam pojęcia,\ngdzie się udać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "For a penniless country bumpkin, this is a once-in-a-lifetime\nsplurge!",
+      "pl": "Dla takiego biedaka z prowincji to jedyna w życiu okazja\ndo szaleństwa!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "I'm so scared of pickin' the wrong one, I've ended up not seein'\nanyone at all.",
+      "pl": "Tak boję się wybrać złą, że w końcu nie spotkałem się\nz nikim."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "That's when it hit me.\nWhat if there was a guidebook recommendin' places for new\npeople... like me?",
+      "pl": "Wtedy mnie to olśniło.\nCo, gdyby istniał przewodnik polecający miejsca dla\nnowych ludzi... takich jak ja?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "'Course, it ain't just for newcomers.\nEven the regulars who come every day probably don't know\nall the new yujo.",
+      "pl": "Oczywiście, nie tylko dla nowicjuszy.\nNawet stali bywalcy, którzy przychodzą tu codziennie,\npewnie nie znają wszystkich nowych yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Anyway, with a book full of info on yujo, no man visitin' Gion\nwould have to wonder who to choose.",
+      "pl": "W każdym razie, z książką pełną informacji o yujo żaden\nmężczyzna przybywający do Gion nie musiałby się\nzastanawiać, kogo wybrać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Whaddya think?\nA book like that'd be a hit, right?",
+      "pl": "Co o tym myślisz?\nTakie wydawnictwo miałoby powodzenie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "So what exactly do you need me to do?",
+      "pl": "Więc co dokładnie mam dla ciebie zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Oh, it's simple.\nJust tell me all about the yujo you've been with.",
+      "pl": "Och, to proste.\nPo prostu opowiedz mi o wszystkich yujo, z którymi się\nspotkałeś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "I'll take your stories and turn 'em into a book.\nWe'll split the profits right down the middle.",
+      "pl": "Przekształcę twoje opowieści w książkę.\nPodzielimy się zyskami po połowie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Make sure what you tell me is accurate, all right?\nNo one's going to buy a book full of mistakes.",
+      "pl": "Upewnij się, że to, co mi powiesz, jest zgodne z prawdą,\ndobrze?\nNikt nie kupi książki pełnej błędów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Let's see...",
+      "pl": "Zastanówmy się..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "All right then, start talkin'.",
+      "pl": "Dobrze, zacznij mówić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "What's this, ain't been seein' any yujo lately, huh?\nWell, when ya do meet someone, be sure to tell me about it!",
+      "pl": "Co to, nie widziałeś ostatnio żadnej yujo, co?\nNo cóż, jak już kogoś poznasz, koniecznie mi o tym\npowiedz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "If ya know much about \"Suzukaze\" of Yumejiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Suzukaze” z Yumejiya, chętnie\nposłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, oto pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "What's Suzukaze-chan good at?",
+      "pl": "W czym Suzukaze-chan jest dobra?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "Hmm, I see......",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "So then, what kinda compliments make her happy?",
+      "pl": "A jakie komplementy sprawiają jej radość?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "...I see. Feels like I've found a way to win her over.",
+      "pl": "...Rozumiem. Wygląda na to, że znalazłem sposób, by ją\nzdobyć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "By the way, does she have any worries or troubles?",
+      "pl": "Przy okazji, czy ma jakieś troski lub problemy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "Is that right?",
+      "pl": "Czy tak?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "Also, I heard she has a keepsake from her mother.\nAny idea what it is?",
+      "pl": "Słyszałem też, że ma pamiątkę po matce.\nMasz pojęcie, co to takiego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 51,
+      "en": "Huh, so that's what it is.\n...All right, that's all I need on Suzukaze for now.",
+      "pl": "Hm, więc o to chodzi.\n...Dobrze, to wszystko, czego potrzebuję na temat\nSuzukaze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nWróć do mnie za jakiś czas. Podzielimy się zyskami, kiedy się\nsprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 53,
+      "en": "If ya know much about \"Momochika\" of Yumejiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Momochice” z Yumejiya, chętnie\nposłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 54,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 55,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, oto pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 56,
+      "en": "What kind of yujo is Momochika?",
+      "pl": "Jakiego rodzaju yujo jest Momochika?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 58,
+      "en": "Hmm, I see......",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 59,
+      "en": "So then, what topics does she get excited about?",
+      "pl": "A o czym lubi rozmawiać, co ją interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 61,
+      "en": "Well, figures.",
+      "pl": "No cóż, jak się spodziewałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 62,
+      "en": "By the way, why did she become a yujo in the first place?",
+      "pl": "Przy okazji, dlaczego w ogóle została yujo?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 64,
+      "en": "Oho, well, well...",
+      "pl": "Oho, no proszę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 65,
+      "en": "I heard she's a surprisingly big eater.\nWhat kind of food does she like?",
+      "pl": "Słyszałem, że jest zaskakująco łasa.\nJakie jedzenie lubi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 67,
+      "en": "Wow, that's some fancy stuff.\n...All right, that's all my questions on Momochika.",
+      "pl": "Wow, wybredna gustem.\n...Dobrze, to wszystkie moje pytania o Momochikę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 68,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nWróć do mnie za jakiś czas. Podzielimy się zyskami, kiedy się\nsprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 69,
+      "en": "If ya know much about \"Kinuyo\" of Yumejiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Kinuyo” z Yumejiya, chętnie posłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 70,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, opowiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 71,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, mam pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 72,
+      "en": "...So first off, do ya know where her hometown is?",
+      "pl": "...Zacznijmy od tego, czy wiesz, skąd pochodzi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 74,
+      "en": "Huh, I see...",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 75,
+      "en": "Then, do ya know what she did before becoming a yujo?",
+      "pl": "A wiesz może, co robiła, zanim została yujo?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 77,
+      "en": "Is that so? That's surprisin'...",
+      "pl": "Naprawdę? To zaskakujące..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 78,
+      "en": "Come to think of it, does she have any hobbies she's had since\nshe was little?",
+      "pl": "Zastanawiając się nad tym, czy ma jakieś hobby, które ma\nod dzieciństwa?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 80,
+      "en": "And then, well...",
+      "pl": "A potem, cóż..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 81,
+      "en": "Do ya know what her favorite food is?",
+      "pl": "Wiesz może, jakie jest jej ulubione danie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 83,
+      "en": "She'd be happy if ya treated her to that, huh... hm...\n...Well, that's probably all I need on Kinuyo.",
+      "pl": "Byłaby szczęśliwa, gdybyś ją nim poczęstował, co...\nhm...\n...No, to chyba wszystko, co potrzebuję na temat Kinuyo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 84,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nZajrzyj do mnie za jakiś czas. Podzielimy się zyskami, kiedy\nsię sprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 85,
+      "en": "If ya know much about \"Hinagiku\" of Azamiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Hinagiku” z Azamiya, chętnie posłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 86,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, opowiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 87,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, mam pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 88,
+      "en": "Firstly, do ya know what kind of practice she does every morning?",
+      "pl": "Przede wszystkim, wiesz może, jaki trening wykonuje\nkażdego ranka?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 90,
+      "en": "Hmm, I see...",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 91,
+      "en": "So then, what should I tell her I find charming about her?",
+      "pl": "A więc, co powinienem jej powiedzieć, że w niej widzę?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 93,
+      "en": "...I see. Feels like I've found a way to win her over.",
+      "pl": "...Rozumiem. Wygląda na to, że znalazłem sposób, by\nzdobyć jej serce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 94,
+      "en": "Come to think of it, I heard Hinagiku-chan has an older sister\nat Yumejiya. Do ya know who it is?",
+      "pl": "Zastanawiam się, słyszałem, że Hinagiku-chan ma starszą\nsiostrę w Yumejiya. Wiesz może, kto to?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 96,
+      "en": "Oho, well, well...",
+      "pl": "Oho, no, no..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 97,
+      "en": "Also, I heard her late mother was a yujo too.\nDo ya know her name?",
+      "pl": "Słyszałem też, że jej zmarła matka była yujo. Znasz jej\nimię?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 99,
+      "en": "...I hope she becomes as famous as her mom.\n...Well, that's probably all I need on Hinagiku-chan.",
+      "pl": "...Mam nadzieję, że osiągnie taką sławę jak jej mama.\n...No cóż, to chyba wszystko, co chciałem wiedzieć\no Hinagiku-chan."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 100,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi\npowiedziałeś! Porozmawiaj ze mną jeszcze za jakiś czas.\nPodzielimy się zyskami, kiedy się sprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 101,
+      "en": "If ya know much about \"Hanamaru\" of Azamiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Hanamaru” z Azamiyi, chętnie posłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 102,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 103,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, oto pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 104,
+      "en": "I hear she's a pretty unusual yujo.\nDoes she have any embarrassing habits she doesn't want people\nto know about?",
+      "pl": "Słyszałem, że to dość niezwykła yujo. Czy ma jakieś\nwstydliwe nawyki, o których nie chce, żeby ludzie\nwiedzieli?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 106,
+      "en": "Hmm, I see...",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 107,
+      "en": "So then, what kind of guys do ya think she likes?",
+      "pl": "A więc, jakich mężczyzn twoim zdaniem lubi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 109,
+      "en": "I see.\nThat's key info for anyone who's going for her.",
+      "pl": "Rozumiem. To kluczowa informacja dla każdego, kto jej\nsię zaleca."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 110,
+      "en": "By the way, what's she good at?",
+      "pl": "Przy okazji, w czym jest dobra?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 112,
+      "en": "...Oh? So that's what she's good at.",
+      "pl": "...Och? Czyli w tym jest dobra."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 113,
+      "en": "And also, if ya know what she dislikes, tell me that too.",
+      "pl": "I jeśli wiesz, czego nie lubi, powiedz mi to również."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 115,
+      "en": "I didn't expect that to be something she doesn't like.\n...All right, that's probably all on Hanamaru.",
+      "pl": "Nie spodziewałem się, że to jej się nie podoba.\n...Dobrze, to chyba wszystko na temat Hanamaru."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 116,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nPorozmawiaj ze mną za jakiś czas. Podzielimy się zyskami,\nkiedy się sprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 117,
+      "en": "If ya know much about \"Shirayuki\" of Azamiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Shirayuki” z Azamiyi, chętnie\nposłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 118,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 119,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, oto pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 120,
+      "en": "I heard she doesn't really like foreigners. Any idea why?",
+      "pl": "Słyszałem, że nie przepada za obcokrajowcami. Masz\njakieś przypuszczenia, dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 122,
+      "en": "Hmm, I see.",
+      "pl": "Hmm, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 123,
+      "en": "So then, is there any part of her body that she thinks isn't\nattractive?",
+      "pl": "A więc, czy jest jakaś część jej ciała, którą uważa za\nnieatrakcyjną?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 125,
+      "en": "...I see. I'd better be careful not to bring that up, then.",
+      "pl": "...Rozumiem. Lepiej nie poruszać tego tematu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 126,
+      "en": "By the way, what's she good at?",
+      "pl": "Przy okazji, w czym jest dobra?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 128,
+      "en": "That feels very much like her.",
+      "pl": "To bardzo do niej pasuje."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 129,
+      "en": "Then, I heard she has a keepsake from her father that he\nbought her when she was little. Do ya know what it is?",
+      "pl": "Słyszałem też, że ma pamiątkę po ojcu, którą kupił jej,\ngdy była mała. Wiesz może, co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 131,
+      "en": "I see, so that's the keepsake...\n...All right, that's all my questions on Shirayuki.",
+      "pl": "Rozumiem, to ta pamiątka...\n...Dobrze, to wszystkie moje pytania o Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 132,
+      "en": "I'm gonna start makin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nZajrzyj do mnie za jakiś czas. Podzielimy się zyskami, kiedy\nsię sprzeda!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 133,
+      "en": "If ya know much about \"Asagiri\" of Yumejiya, I'd love to hear it.",
+      "pl": "Jeśli wiesz coś o „Asagiri” z Yumejiya, chętnie posłucham."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 134,
+      "en": "All right, I'll tell you.",
+      "pl": "Dobrze, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 135,
+      "en": "All right, here's the question.",
+      "pl": "Dobrze, oto pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 136,
+      "en": "Do ya know what she excels at in her everyday life?",
+      "pl": "Wiesz może, w czym się odznacza na co dzień?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 138,
+      "en": "Hmm, I see...",
+      "pl": "Hmm, rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 139,
+      "en": "So then, do ya know what kind of girl she was when she was little?",
+      "pl": "A więc, wiesz może, jaka była jako dziecko?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 141,
+      "en": "Whoa, really...",
+      "pl": "Och, naprawdę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 142,
+      "en": "By the way, I heard she has an interest in swords.\nWhat part is she interested in?",
+      "pl": "Przy okazji, słyszałem, że interesuje się mieczami.\nCo ją w tym interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 144,
+      "en": "That's a pretty unusual thing to be interested in...\nAll right, this'll be the last question.",
+      "pl": "To dość nietypowe zainteresowanie...\nDobrze, to ostatnie pytanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 145,
+      "en": "I heard if ya spent time with her, she gives ya a little reward.\nDo ya know what it is?",
+      "pl": "Słyszałem, że jeśli ktoś spędza z nią czas, ona daje\ndrobną nagrodę.\nWiesz może, co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 147,
+      "en": "That's what it is? I'm jealous...\n...The legends 'bout the legendary yujo Asagiri are fascinatin'.",
+      "pl": "To to? Jestem zazdrosny...\n...Legendy o legendarnej yujo Asagiri są fascynujące."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 148,
+      "en": "I'm gonna start writin' a book based on what ya just told me!\nCome talk to me again in a little while.\nWe'll split the profits when it sells!",
+      "pl": "Zacznę pisać książkę na podstawie tego, co mi powiedziałeś!\nSkontaktuj się ze mną ponownie za jakiś czas. Podzielimy się\nzyskami, gdy się uda sprzedać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 152,
+      "en": "Sorry, I got nothing to tell you right now.",
+      "pl": "Przepraszam, na razie nie mam ci nic do powiedzenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 153,
+      "en": "All right, no problem.\nCome talk to me again when ya feel like it.",
+      "pl": "Dobrze, nie ma problemu.\nSkontaktuj się ze mną ponownie, kiedy tylko będziesz\nmiał ochotę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Hear Out",
+      "pl": "Wysłuchaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Dancing",
+      "pl": "Taniec"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Shamisen",
+      "pl": "Shamisen"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Arithmetic",
+      "pl": "Arytmetyka"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "She likes being called sophisticated.",
+      "pl": "Lubi, gdy nazywa się ją wyrafinowaną."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "She likes being called seductive.",
+      "pl": "Lubi, gdy nazywa się ją uwodzicielską."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "She likes being told she's calculating.",
+      "pl": "Lubią, gdy mówi się, że jest przebiegła."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Her breasts are getting bigger.",
+      "pl": "Jej piersi się powiększają."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "She's being treated badly by the other yujo.",
+      "pl": "Inne yujo źle ją traktują."
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "She's been gaining weight lately.",
+      "pl": "Ostatnio przybiera na wadze."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "A Kimono",
+      "pl": "Kimono"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "An Obi",
+      "pl": "Obi"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "A Hair Ornament",
+      "pl": "Ozdoba do włosów"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów o tym."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Seductive",
+      "pl": "Pociągająca."
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Refined",
+      "pl": "Wyszukana."
+    },
+    {
+      "g": 8,
+      "s": 2,
+      "m": 0,
+      "en": "Relaxed",
+      "pl": "Spokojna."
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Intellectual Matters",
+      "pl": "Rozmowy o intelektualnych sprawach."
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Gambling",
+      "pl": "Hazard."
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "Her Hometown",
+      "pl": "Jej rodzinne miasto."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "She was forced into it because of debt.",
+      "pl": "Została do tego zmuszona przez długi."
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "She loves men.",
+      "pl": "Lubuje się w mężczyznach."
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "To make money.",
+      "pl": "Aby zarobić."
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Sea Bream",
+      "pl": "Okulary."
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Hamo",
+      "pl": "Hamo (ryba igliczka)."
+    },
+    {
+      "g": 11,
+      "s": 2,
+      "m": 0,
+      "en": "Eel",
+      "pl": "Węgorz."
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Mów."
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów o tym."
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "A Seaside Village in Osaka",
+      "pl": "Nadbrzeżna wioska w Osace."
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "A Mountain Village in Kyo",
+      "pl": "Górska wioska w Kioto."
+    },
+    {
+      "g": 13,
+      "s": 2,
+      "m": 0,
+      "en": "A Village in Iga Province",
+      "pl": "Wioska w prowincji Iga."
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Former Ninja, Worked in Secrecy",
+      "pl": "Dawna shinobi, działała w ukryciu."
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Former Princess, Lived in Castle",
+      "pl": "Dawna księżniczka, mieszkała na zamku."
+    },
+    {
+      "g": 14,
+      "s": 2,
+      "m": 0,
+      "en": "Former Housewife, Mistreated by Husband",
+      "pl": "Porzucona Żona, Znęcana przez Męża"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "Shogi",
+      "pl": "Shogi"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "Senryu",
+      "pl": "Senryu"
+    },
+    {
+      "g": 15,
+      "s": 2,
+      "m": 0,
+      "en": "Cooking",
+      "pl": "Gotowanie"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Mushrooms",
+      "pl": "Grzyby"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "Shiruko",
+      "pl": "Shiruko"
+    },
+    {
+      "g": 16,
+      "s": 2,
+      "m": 0,
+      "en": "Bamboo Shoots",
+      "pl": "Pędy Bambusa"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów"
+    },
+    {
+      "g": 18,
+      "s": 0,
+      "m": 0,
+      "en": "Shamisen",
+      "pl": "Shamisen"
+    },
+    {
+      "g": 18,
+      "s": 1,
+      "m": 0,
+      "en": "Jujutsu",
+      "pl": "Jujutsu"
+    },
+    {
+      "g": 18,
+      "s": 2,
+      "m": 0,
+      "en": "Dance",
+      "pl": "Taniec"
+    },
+    {
+      "g": 19,
+      "s": 0,
+      "m": 0,
+      "en": "Liken her charm to that of a mature woman.",
+      "pl": "Powiedz, że jej urok przypomina urok dojrzałej kobiety."
+    },
+    {
+      "g": 19,
+      "s": 1,
+      "m": 0,
+      "en": "Her youthful, child-like charm.",
+      "pl": "Jej młodzieńczy, dziewczęcy wdzięk."
+    },
+    {
+      "g": 19,
+      "s": 2,
+      "m": 0,
+      "en": "Tell her she has a simple face but is intelligent.",
+      "pl": "Powiedz jej, że ma zwyczajną twarz, ale jest\ninteligentna."
+    },
+    {
+      "g": 20,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 20,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 20,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 21,
+      "s": 0,
+      "m": 0,
+      "en": "Kotogiku",
+      "pl": "Kotogiku"
+    },
+    {
+      "g": 21,
+      "s": 1,
+      "m": 0,
+      "en": "Shungiku",
+      "pl": "Shungiku"
+    },
+    {
+      "g": 21,
+      "s": 2,
+      "m": 0,
+      "en": "Tamagiku",
+      "pl": "Tamagiku"
+    },
+    {
+      "g": 22,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 22,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów"
+    },
+    {
+      "g": 23,
+      "s": 0,
+      "m": 0,
+      "en": "Scratching Her Crotch",
+      "pl": "Drapanie się w krocz"
+    },
+    {
+      "g": 23,
+      "s": 1,
+      "m": 0,
+      "en": "Sucking Her Thumb",
+      "pl": "Ssanie kciuka"
+    },
+    {
+      "g": 23,
+      "s": 2,
+      "m": 0,
+      "en": "Plucking Her Nose Hair",
+      "pl": "Wyrywanie włosów z nosa"
+    },
+    {
+      "g": 24,
+      "s": 0,
+      "m": 0,
+      "en": "Rich and Pretty",
+      "pl": "Bogata i piękna"
+    },
+    {
+      "g": 24,
+      "s": 1,
+      "m": 0,
+      "en": "Rich and Funny",
+      "pl": "Bogata i zabawna"
+    },
+    {
+      "g": 24,
+      "s": 2,
+      "m": 0,
+      "en": "Poor But Kind",
+      "pl": "Biedna, ale dobra"
+    },
+    {
+      "g": 25,
+      "s": 0,
+      "m": 0,
+      "en": "Gambling",
+      "pl": "Hazard"
+    },
+    {
+      "g": 25,
+      "s": 1,
+      "m": 0,
+      "en": "Shogi",
+      "pl": "Shogi"
+    },
+    {
+      "g": 25,
+      "s": 2,
+      "m": 0,
+      "en": "Cleaning",
+      "pl": "Sprzątanie"
+    },
+    {
+      "g": 26,
+      "s": 0,
+      "m": 0,
+      "en": "Cats",
+      "pl": "Koty"
+    },
+    {
+      "g": 26,
+      "s": 1,
+      "m": 0,
+      "en": "Medicine",
+      "pl": "Medycyna"
+    },
+    {
+      "g": 26,
+      "s": 2,
+      "m": 0,
+      "en": "Alcohol",
+      "pl": "Alkohol"
+    },
+    {
+      "g": 27,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 27,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów"
+    },
+    {
+      "g": 28,
+      "s": 0,
+      "m": 0,
+      "en": "They're too big.",
+      "pl": "Bo są za duże."
+    },
+    {
+      "g": 28,
+      "s": 1,
+      "m": 0,
+      "en": "Because of their smell.",
+      "pl": "Przez ich zapach."
+    },
+    {
+      "g": 28,
+      "s": 2,
+      "m": 0,
+      "en": "Because of the language barrier.",
+      "pl": "Przez barierę językową."
+    },
+    {
+      "g": 29,
+      "s": 0,
+      "m": 0,
+      "en": "Her small butt.",
+      "pl": "Jej drobne pośladki."
+    },
+    {
+      "g": 29,
+      "s": 1,
+      "m": 0,
+      "en": "Her small breasts.",
+      "pl": "Jej mały biust."
+    },
+    {
+      "g": 29,
+      "s": 2,
+      "m": 0,
+      "en": "Her big eyes.",
+      "pl": "Jej duże oczy."
+    },
+    {
+      "g": 30,
+      "s": 0,
+      "m": 0,
+      "en": "Dancing",
+      "pl": "Taniec"
+    },
+    {
+      "g": 30,
+      "s": 1,
+      "m": 0,
+      "en": "The Tea Ceremony",
+      "pl": "Ceremonia parzenia herbaty"
+    },
+    {
+      "g": 30,
+      "s": 2,
+      "m": 0,
+      "en": "Shamisen",
+      "pl": "Shamisen"
+    },
+    {
+      "g": 31,
+      "s": 0,
+      "m": 0,
+      "en": "A Kokeshi Doll",
+      "pl": "Lalka Kokeshi"
+    },
+    {
+      "g": 31,
+      "s": 1,
+      "m": 0,
+      "en": "A Paper Doll",
+      "pl": "Lalka z papieru"
+    },
+    {
+      "g": 31,
+      "s": 2,
+      "m": 0,
+      "en": "A Hina Doll",
+      "pl": "Lalka Hina"
+    },
+    {
+      "g": 32,
+      "s": 0,
+      "m": 0,
+      "en": "Tell",
+      "pl": "Powiedz"
+    },
+    {
+      "g": 32,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów"
+    },
+    {
+      "g": 33,
+      "s": 0,
+      "m": 0,
+      "en": "Cleaning",
+      "pl": "Sprzątanie"
+    },
+    {
+      "g": 33,
+      "s": 1,
+      "m": 0,
+      "en": "Laundry",
+      "pl": "Pranie"
+    },
+    {
+      "g": 33,
+      "s": 2,
+      "m": 0,
+      "en": "Cooking",
+      "pl": "Gotowanie"
+    },
+    {
+      "g": 34,
+      "s": 0,
+      "m": 0,
+      "en": "She was precocious.",
+      "pl": "Była przedwcześnie dojrzała."
+    },
+    {
+      "g": 34,
+      "s": 1,
+      "m": 0,
+      "en": "She was a tomboy.",
+      "pl": "Była rozbrykaną dziewczynką."
+    },
+    {
+      "g": 34,
+      "s": 2,
+      "m": 0,
+      "en": "She was quiet.",
+      "pl": "Była cicha."
+    },
+    {
+      "g": 35,
+      "s": 0,
+      "m": 0,
+      "en": "Tsuba (Handguard)",
+      "pl": "Tsuba (Okładka rękojeści)"
+    },
+    {
+      "g": 35,
+      "s": 1,
+      "m": 0,
+      "en": "Tsuka (Handle)",
+      "pl": "Tsuka (Rękojeść)"
+    },
+    {
+      "g": 35,
+      "s": 2,
+      "m": 0,
+      "en": "Saya (Scabbard)",
+      "pl": "Saya (Kabura)"
+    },
+    {
+      "g": 36,
+      "s": 0,
+      "m": 0,
+      "en": "A lucky amulet.",
+      "pl": "Szczęśliwa amuletka."
+    },
+    {
+      "g": 36,
+      "s": 1,
+      "m": 0,
+      "en": "A folding fan.",
+      "pl": "Składany wachlarz."
+    },
+    {
+      "g": 36,
+      "s": 2,
+      "m": 0,
+      "en": "Mouth-chewed sake.",
+      "pl": "Sake przeżarte ustami."
+    }
+  ]
+}

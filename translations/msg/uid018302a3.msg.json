@@ -1,0 +1,74 @@
+{
+  "file": "uid018302a3.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden"
+  ],
+  "line_count": 9,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Finally. That was a lot of men...)",
+      "pl": "(...Wreszcie. Mnóstwo ich było...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Aha!\nThat's definitely \"Toyokichi of the Kuromon Family\"!",
+      "pl": "Aha!\nTo na pewno \"Toyokichi z Klanu Kuromon\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...And his whole gang? I can't believe you took them all down...\nAre you sure you're just an ordinary bugeisha...?",
+      "pl": "...I całą jego bandę? Nie mogę uwierzyć, że ich wszystkich\npokonałeś...\nCzy jesteś pewien, że jesteś tylko zwykłym bugeishą...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...If you say so.\nAnyway, thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "...Jak mówisz.\nW każdym razie, dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "And here's the item we promised you.\nPlease, take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got an <Color:255,255,200,255>Emperor Magatama<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Cesarski Magatama<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    }
+  ]
+}

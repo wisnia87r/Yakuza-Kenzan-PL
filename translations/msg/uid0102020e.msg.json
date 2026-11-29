@@ -1,0 +1,458 @@
+{
+  "file": "uid0102020e.msg",
+  "speakers_hint": [
+    "Gonnosuke",
+    "Rural Old Woman",
+    "Kiryu",
+    "Gonbei",
+    "0",
+    "Gonbei's Wife",
+    "dummy",
+    "Town Girl"
+  ],
+  "line_count": 63,
+  "word_count": 590,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ngh... Damn it...!!",
+      "pl": "Ngh... Cholera...!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Huh!? Aren't you Gonbei-don from next door!?\nWhat're ya doin' dressed up like that?",
+      "pl": "Co?! Przecież to Gonbei-don od sąsiadów!?\nCo ty wyprawiasz, tak wystrojony?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Gonbei?",
+      "pl": "Gonbei?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "H-How dare you!? ...T-That's not me!\nI know nothing of a man named Gonbei!!",
+      "pl": "H-Jak śmiesz!? ...T-To nie ja!\nNie mam pojęcia o żadnym Gonbeiu!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Hey, so you were a farmer and not a samurai this whole time?",
+      "pl": "...Czyli jesteś rolnikiem, a nie samurajem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Yahhhhh! I-I don't know what you're talking about!\nI'm not a farmer!",
+      "pl": "Yahhhhh! N-Nie wiem, o czym mówisz!\nNie jestem rolnikiem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What're ya talkin' about!?\nI'd recognize ya anywhere, you're Gonbei from the village!",
+      "pl": "O czym ty bredzisz!?\nRozpoznałbym cię wszędzie, jesteś Gonbeiem z wioski!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "But never mind that, why're ya here when ya should be tendin' to\nthe fields!? Otae-chan's been lookin' everywhere for ya!",
+      "pl": "Ale zostawmy to, co ty tu robisz, kiedy powinieneś\ndoglądać pól!? Otae-chan wszędzie cię szuka!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Eh!? ...Otae's lookin' for me?",
+      "pl": "Eh!? ...Otae mnie szuka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Damn right, she is!\nAnd she ain't happy, she's like a demon~!",
+      "pl": "Jasne, że szuka!\nI wcale nie jest zadowolona, jest jak wściekły demon~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "So stop yer time-wastin' and go home already!",
+      "pl": "Przestań marnować czas i wracaj już do domu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...I, uh... I've gotta go!",
+      "pl": "...Ja, uh... Muszę już iść!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Excuse me, Samurai-sama!\nWas my husband here just now?",
+      "pl": "Przepraszam, Samurai-sama!\nCzy mój mąż był tu przed chwilą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "So, you must be Gonbei's wife...",
+      "pl": "Zatem musi pani być żoną Gonbeia..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Yes, I'm his wife. My name's Otae.\n...I'm so sorry for whatever awful trouble that yadoroku's\ncaused this time.",
+      "pl": "Tak, jestem jego żoną. Mam na imię Otae.\n...Przepraszam za wszelkie kłopoty, które tym razem\nnarobił ten yadoroku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Y'see, my husband's never been happy with his lot in life.\nFor as long as we've been together he's been cryin' and moanin',\nsaying things like, \"I can't stand the peasant life anymore!\"",
+      "pl": "Wiesz, mój mąż nigdy nie był zadowolony ze swojego losu. Od\nkiedy jesteśmy razem, ciągle płacze i jęczy, mówiąc coś\nw rodzaju: \"Nie mogę już dłużej znosić życia chłopskiego!\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "But, I never could've imagined he'd dress up as a samurai and\ngo 'round causin' trouble for folks...",
+      "pl": "Ale nigdy bym nie przypuszczała, że przebierze się za\nsamuraja i\nbędzie ludziom psocił..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "...I'm truly sorry, Samurai-sama.\nCould you please help me look for my foolish husband?",
+      "pl": "...Przepraszam, Samurai-sama.\nCzy mógłby pan mi pomóc poszukać mojego głupiego męża?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "No, I have too much on my plate right now...",
+      "pl": "Nie, mam teraz zbyt wiele na głowie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "...Oh, I see...\nSorry for troublin' ya.",
+      "pl": "...Rozumiem...\nPrzepraszam, że pana zatrudniłam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Samurai-sama.\nI'm truly sorry about what happened today.",
+      "pl": "Samuraju-sama.\nNajmocniej przepraszam za dzisiejsze zajście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Don't you worry, I'll give that yadoroku a right scoldin' when\nhe comes home.",
+      "pl": "Nie martw się, jak wróci, to dam temu yadoroku niezłe\nlanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "...Well, I'll take my leave now. Goodbye.",
+      "pl": "...No dobrze, wybacz mi. Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "All right. Let's look for him together.",
+      "pl": "Dobrze. Poszukajmy go razem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Sorry about this... I can't thank ya enough...\nI doubt he could've gotten far...",
+      "pl": "Przepraszam za kłopoty... Jestem ci niezmiernie\nwdzięczna...\nWątpię, żeby daleko zaszedł..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hold it!",
+      "pl": "Stój!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hm~? Who are you!?",
+      "pl": "Hm~? Kim jesteś!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If you're asking for a man's name, shouldn't you introduce\nyourself first?",
+      "pl": "Jeśli chcesz znać moje imię, nie wypadałoby najpierw\nprzedstawić się samemu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ha! You've got a smart mouth!\nBut you're just some poor no-name samurai, aren't you?",
+      "pl": "Ha! Masz cięty język!\nAle jesteś tylko jakimś biednym, nieznanym samurajem,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Never mind who I am.\nGet your hands off the girl at once.",
+      "pl": "Nie ważne, kim jestem.\nPuść tę dziewczynę natychmiast."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...Hmph! They're just worthless chonin!\nWho cares how many I cut down!?",
+      "pl": "...Hmph! To tylko bezwartościowi chonin!\nCzy obchodzi mnie, ilu ich pokonam?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...And you call yourself a samurai?\nAren't you ashamed to act like this?",
+      "pl": "...I ty się nazywasz samurajem?\nCzy nie wstydzi cię to?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "What did you say!?",
+      "pl": "Co powiedziałeś?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I'll say it one more time. Let the girl go.",
+      "pl": "Powtórzę to jeszcze raz. Puść tę dziewczynę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...\nHmph! Fine.",
+      "pl": "...Hmph! Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Tell you what, pay me 3両 and I'll let this go.\nThat's assuming a poor samurai like you even has that kind of\nmoney! Hahaha!",
+      "pl": "Posłuchaj, zapłać mi 3両, a odpuszczę.\nO ile biedny samuraj jak ty w ogóle ma tyle pieniędzy!\nHahaha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "All right. 3両 it is.\n...Here you go.",
+      "pl": "Dobrze. 3両, niech będzie.\n...Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You paid <Color:255,255,200,255>3両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>3両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Huh!?\nYou're actually paying!?",
+      "pl": "Co!?\nNaprawdę płacisz?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "That's what you asked for, right?\nNow, take it and get out of here.",
+      "pl": "O to prosiłeś, prawda?\nWeź to i znikaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...H-Hahahaha! I like your obedience!\nWell, I'll be heading home now!",
+      "pl": "...H-Ha ha ha! Lubię twoje posłuszeństwo!\nNo cóż, ruszam do domu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "...T-Thank you so much!",
+      "pl": "...O-Ogromnie dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Are you all right?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Yes! You saved my life...\n...But, I wonder, who really was that \"Gonnosuke\" guy...?",
+      "pl": "Tak! Uratowałeś mi życie...\n...Ale zastanawiam się, kim tak naprawdę był ten\n\"Gonnosuke\"...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "(...Looks like I don't have enough money.)",
+      "pl": "(...Wygląda na to, że nie mam wystarczająco pieniędzy.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "What the!?\nYou bastard! You don't even have 3両, do you!?",
+      "pl": "Co to!?\nTy łajdaku! Przecież nie masz nawet 3 ryo, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...Y-You insolent bastard!!\nI have the right to kill you~!",
+      "pl": "...T-Ty bezczelny śmieciu!!\nMam prawo cię zabić~!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "I'm not giving anything to a man like you.",
+      "pl": "Nie dam nic takiego człowiekowi, jak ty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "W-What did you say!? You fool!\nYou're turning down an offer of just 3両 to spare her life!?",
+      "pl": "C-Co powiedziałeś!? Głupcze!\nOdrzucasz ofertę zaledwie 3 ryo, żeby ocalić jej życie?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Don't make me repeat myself.\nI'm not giving anything to a rotten samurai like you.",
+      "pl": "Nie będę tego powtarzał.\nNie dam nic zepsutemu samurajowi, takim jak ty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "...Y-You insolent bastard!!\nI have the right to kill you~!",
+      "pl": "...T-Ty bezczelny śmieciu!!\nMam prawo cię zabić~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Hm...? Is that...)",
+      "pl": "(Hm...? Czy to...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hey! You!\nYou were staring at me, weren't you!?",
+      "pl": "Hej! Ty!\nPrzecież na mnie patrzyłeś, prawda?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "N-No! Gonnosuke-sama!\nI would never do such a thing...!",
+      "pl": "N-Nie! Gonnosuke-sama!\nNigdy bym czegoś takiego nie zrobiła...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Shut up!\nI have the right to kill you!",
+      "pl": "Zamknij się!\nMam prawo cię zabić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Ahhhhh~!!",
+      "pl": "Ahhhhh~!!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Look for Gonbei",
+      "pl": "Poszukaj Gonbeia"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Pay 3両",
+      "pl": "Zapłać 3 ryo"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nie płać"
+    }
+  ]
+}

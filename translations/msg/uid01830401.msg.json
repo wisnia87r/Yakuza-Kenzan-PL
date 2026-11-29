@@ -1,0 +1,26 @@
+{
+  "file": "uid01830401.msg",
+  "speakers_hint": [
+    "Scream",
+    "018301dd",
+    "Ronin Fleeing from Onryo"
+  ],
+  "line_count": 2,
+  "word_count": 8,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Waaaahhhh! S-Somebody, help~!",
+      "pl": "Aaaaahhhh! Ktoś mi pomoże!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "T-The onryo! I-It really appeared~!",
+      "pl": "O-Onryo! Rzeczywiście się zjawiło!"
+    }
+  ]
+}

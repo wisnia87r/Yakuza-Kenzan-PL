@@ -1,0 +1,166 @@
+{
+  "file": "uid00b00004.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Shopkeeper",
+    "Kiryu"
+  ],
+  "line_count": 22,
+  "word_count": 185,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh!? They have a dish called Tempura Udon!\nI'd love to try that, Kiryu-dono!",
+      "pl": "Oho!? Mają danie zwane Tempura Udon!\nChętnie bym je spróbował, Kiryu-dono!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Welcome!\nWhat'll it be today?",
+      "pl": "Witajcie!\nCo dzisiaj zamówicie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "What's wrong? You don't have any money?",
+      "pl": "Co się stało? Nie masz pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well, it's all right, I was the one who wanted to come here.\nI'll cover it. We all have to eat.",
+      "pl": "No cóż, nie ma sprawy, to ja chciałem tu przyjść.\nJa to pokryję. Wszyscy muszą coś zjeść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Mmm. The broth is delicious.",
+      "pl": "Mmm. Bulion jest przepyszny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "*slurp*...",
+      "pl": "*cmoka*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Mmm, the stock they use is very high quality indeed.",
+      "pl": "Mmm, wywar, którego używają, jest naprawdę wysokiej\njakości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "What's this?\nDidn't I tell you I wanted tempura udon?",
+      "pl": "Co to jest?\nCzyżbym ci nie powiedział, że chcę tempura udon?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You have a poor memory, don't you...\nOh well...",
+      "pl": "Masz słabą pamięć, prawda...\nNo cóż..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "*slurp*...",
+      "pl": "*cmoka*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Oh! This is rather delicious in its own way!",
+      "pl": "Oho! To całkiem smaczne na swój sposób!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "I thought I told you I wanted udon...\nAre you doing this on purpose...?",
+      "pl": "Przecież mówiłem, że chcę udon...\nCzy robisz to specjalnie...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Good to see ya!\nCome back soon!",
+      "pl": "Miło cię widzieć!\nWpadaj częściej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Master, are you sure you don't want to order anything...?",
+      "pl": "Panie, czy jest pan pewien, że nie chce pan niczego\nzamówić...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "(No, I should order something...)",
+      "pl": "(Nie, powinienem coś zamówić...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome!\nWhat'll it be today?",
+      "pl": "Witajcie!\nCo dzisiaj zamówicie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie muszę teraz jeść...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Good to see ya!\nCome back soon!",
+      "pl": "Miło cię widzieć!\nWpadaj częściej!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Master, you didn't even order anything...\nNext time, stay for a bite!",
+      "pl": "Panie, pan w ogóle nic nie zamówił...\nNastępnym razem zostańmy na coś dobrego!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Thank you, as always.\nHere's a ticket to a misemono show.\nYou should go see it, it's down south.",
+      "pl": "Dziękuję, jak zawsze.\nOto bilet na przedstawienie misemono.\nPowinieneś je zobaczyć, odbywa się na południu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Leaping Monkey)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Skacząca Małpa)<Color:Default>."
+    }
+  ]
+}

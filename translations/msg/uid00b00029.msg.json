@@ -1,0 +1,137 @@
+{
+  "file": "uid00b00029.msg",
+  "speakers_hint": [
+    "Arms Dealer",
+    "Kiryu"
+  ],
+  "line_count": 18,
+  "word_count": 129,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey there, kid.\nLookin' to buy some gear?\nOr maybe sell some?",
+      "pl": "Hej, młody.\nSzukasz jakiegoś sprzętu?\nMoże chcesz coś sprzedać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, co masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Here's what we've got in stock.\nPlease keep in mind we only sell weapons one at a time.",
+      "pl": "Oto, co mamy w magazynie.\nPamiętaj, broń sprzedajemy tylko pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Appreciate it.\nCome back anytime.",
+      "pl": "Dziękuję.\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Show me what materials you've got for sale.",
+      "pl": "Pokaż, jakie masz materiały na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Here's what we've got in stock.",
+      "pl": "Oto, co mamy w magazynie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Appreciate it.\nCome back anytime.",
+      "pl": "Dziękuję.\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "A samurai shouldn't skimp out on his sword.\nCome back anytime.",
+      "pl": "Samuraj nie powinien oszczędzać na katanie.\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "I have something I'd like to sell...",
+      "pl": "Mam coś, co chciałbym sprzedać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I see. Let's have a look then.",
+      "pl": "Rozumiem. Popatrzmy, co tam masz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Appreciate it.\nCome back anytime.",
+      "pl": "Dziękuję.\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "A true samurai takes care of his sword.\nCome back anytime.",
+      "pl": "Prawdziwy samuraj dba o swoją broń.\nWpadaj w każdej chwili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "I'm fine for now.",
+      "pl": "Na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Przyszedłem kupić sprzęt."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy materials.",
+      "pl": "Przyszedłem kupić materiały."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "I'm here to sell.",
+      "pl": "Mam coś do sprzedania."
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    }
+  ]
+}

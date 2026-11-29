@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d2.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Fang and Blade - Illusory Wolf<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Kły i Ostrze – Iluzoryczny Wilk<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by the fluidity of a wolf climbing a cliff.\nIt can be performed while running towards a group of enemies.",
+      "pl": "Technika inspirowana płynnością wilka wspinającego się po\nskałach.\nMożna ją wykonywać podczas biegu w kierunku grupy wrogów."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "cutscene": "c05_0050",
+  "par_file": "USRDIR/bin/auth/c05_0050/c05_0050.par",
+  "cmn_par": "C05_0050_cmn.par",
+  "line_count": 40,
+  "word_count": 232,
+  "entries": [
+    {
+      "track_offset": 46328,
+      "index": 0,
+      "start_frame": 200,
+      "end_frame": 278,
+      "en": "Did you sneak out?",
+      "pl": "Wykradłeś się, prawda?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 1,
+      "start_frame": 291,
+      "end_frame": 392,
+      "en": "If they catch you, you'll be in serious trouble.",
+      "pl": "Jeśli cię złapią, czekają cię poważne kłopoty."
+    },
+    {
+      "track_offset": 46328,
+      "index": 2,
+      "start_frame": 408,
+      "end_frame": 514,
+      "en": "A woman named Yoshino said I could go...",
+      "pl": "Yoshino powiedziała, że mogę wyjść…"
+    },
+    {
+      "track_offset": 46328,
+      "index": 3,
+      "start_frame": 621,
+      "end_frame": 707,
+      "en": "I brought the money...",
+      "pl": "Przyniosłem pieniądze…"
+    },
+    {
+      "track_offset": 46328,
+      "index": 4,
+      "start_frame": 750,
+      "end_frame": 875,
+      "en": "Will you accept my request now?",
+      "pl": "Czy teraz przyjmie pan moją prośbę?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 5,
+      "start_frame": 1098,
+      "end_frame": 1150,
+      "en": "Is it not enough?",
+      "pl": "Czy to za mało?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 6,
+      "start_frame": 1169,
+      "end_frame": 1240,
+      "en": "Do you need more?",
+      "pl": "Potrzebuje pan więcej?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 7,
+      "start_frame": 1242,
+      "end_frame": 1334,
+      "en": "No... it's not about the money.",
+      "pl": "Nie… nie chodzi o pieniądze."
+    },
+    {
+      "track_offset": 46328,
+      "index": 8,
+      "start_frame": 1349,
+      "end_frame": 1544,
+      "en": "Killing someone... is a heavier\nburden than you could ever imagine.",
+      "pl": "Zabicie kogoś… to cięższe brzemię,\nniż możesz sobie wyobrazić."
+    },
+    {
+      "track_offset": 46328,
+      "index": 9,
+      "start_frame": 1560,
+      "end_frame": 1605,
+      "en": "Besides...",
+      "pl": "Poza tym…"
+    },
+    {
+      "track_offset": 46328,
+      "index": 10,
+      "start_frame": 1624,
+      "end_frame": 1766,
+      "en": "Revenge isn't worth throwing away your life.",
+      "pl": "Zemsta nie jest warta poświęcania życia."
+    },
+    {
+      "track_offset": 46328,
+      "index": 11,
+      "start_frame": 1772,
+      "end_frame": 1923,
+      "en": "Even if you succeed, it won't bring back the dead.",
+      "pl": "Nawet jeśli ci się uda, nie wskrzesi to zmarłych."
+    },
+    {
+      "track_offset": 46328,
+      "index": 12,
+      "start_frame": 1923,
+      "end_frame": 1990,
+      "en": "I know that!",
+      "pl": "Ja to wiem!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 13,
+      "start_frame": 1991,
+      "end_frame": 2109,
+      "en": "But... I can't forgive that man!",
+      "pl": "Ale… nie mogę mu tego wybaczyć!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 14,
+      "start_frame": 2110,
+      "end_frame": 2218,
+      "en": "My father, my mother, my brother...",
+      "pl": "Mój ojciec, moja matka, mój brat…"
+    },
+    {
+      "track_offset": 46328,
+      "index": 15,
+      "start_frame": 2241,
+      "end_frame": 2314,
+      "en": "They didn't do anything wrong...",
+      "pl": "Nie zrobili nic złego…"
+    },
+    {
+      "track_offset": 46328,
+      "index": 16,
+      "start_frame": 2314,
+      "end_frame": 2515,
+      "en": "I'll never forgive the man who\ntook my family away from me!",
+      "pl": "Nigdy nie przebaczę temu człowiekowi,\nktóry mi odebrał rodzinę!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 17,
+      "start_frame": 2517,
+      "end_frame": 2629,
+      "en": "Look, there's still time to turn back.",
+      "pl": "Posłuchaj, jeszcze jest czas się wycofać."
+    },
+    {
+      "track_offset": 46328,
+      "index": 18,
+      "start_frame": 2647,
+      "end_frame": 2757,
+      "en": "I'll give this money back to the Tsuruya Okami.",
+      "pl": "Oddam te pieniądze Okami z Tsuruya."
+    },
+    {
+      "track_offset": 46328,
+      "index": 19,
+      "start_frame": 2788,
+      "end_frame": 2901,
+      "en": "You should get out of Gion as quickly as you can.",
+      "pl": "Powinieneś jak najszybciej opuścić Gion."
+    },
+    {
+      "track_offset": 46328,
+      "index": 20,
+      "start_frame": 2992,
+      "end_frame": 3061,
+      "en": "I have nowhere else to go!",
+      "pl": "Nie mam już dokąd pójść!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 21,
+      "start_frame": 3062,
+      "end_frame": 3152,
+      "en": "I'm all alone...",
+      "pl": "Jestem całkiem sam..."
+    },
+    {
+      "track_offset": 46328,
+      "index": 22,
+      "start_frame": 3270,
+      "end_frame": 3441,
+      "en": "\"Now I really am all alone in this world.\"",
+      "pl": "\"Teraz naprawdę jestem sam na tym świecie.\""
+    },
+    {
+      "track_offset": 46328,
+      "index": 23,
+      "start_frame": 3461,
+      "end_frame": 3562,
+      "en": "\"I don't want you to feel alone anymore.\"",
+      "pl": "\"Nie chcę, żebyś dłużej czuł się samotny.\""
+    },
+    {
+      "track_offset": 46328,
+      "index": 24,
+      "start_frame": 3836,
+      "end_frame": 3882,
+      "en": "Ukiyo...",
+      "pl": "Ukiyo..."
+    },
+    {
+      "track_offset": 46328,
+      "index": 25,
+      "start_frame": 4168,
+      "end_frame": 4214,
+      "en": "Hey.",
+      "pl": "Hej."
+    },
+    {
+      "track_offset": 46328,
+      "index": 26,
+      "start_frame": 4233,
+      "end_frame": 4313,
+      "en": "Are you sure you won't regret this?",
+      "pl": "Czy jesteś pewien, że nie pożałujesz?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 27,
+      "start_frame": 4355,
+      "end_frame": 4629,
+      "en": "Even if I kill Miyamoto Musashi, you may be\ntrapped in this town for the rest of your life.",
+      "pl": "Nawet jeśli zabijesz Miyamoto Musashiego, możesz\nzostać uwięziony w tym mieście do końca życia."
+    },
+    {
+      "track_offset": 46328,
+      "index": 28,
+      "start_frame": 4651,
+      "end_frame": 4768,
+      "en": "Are you willing to pay that price?",
+      "pl": "Czy jesteś gotów to ponieść?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 29,
+      "start_frame": 4793,
+      "end_frame": 4837,
+      "en": "Yes!",
+      "pl": "Tak!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 30,
+      "start_frame": 4853,
+      "end_frame": 4894,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "track_offset": 46328,
+      "index": 31,
+      "start_frame": 4895,
+      "end_frame": 4938,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 32,
+      "start_frame": 4938,
+      "end_frame": 4997,
+      "en": "Miyamoto Musashi, or rather... your enemy.",
+      "pl": "Miyamoto Musashi, a raczej... twój wróg."
+    },
+    {
+      "track_offset": 46328,
+      "index": 33,
+      "start_frame": 4998,
+      "end_frame": 5134,
+      "en": "That's who you want revenge on, right?",
+      "pl": "To na niego chcesz się zemścić, prawda?"
+    },
+    {
+      "track_offset": 46328,
+      "index": 34,
+      "start_frame": 5161,
+      "end_frame": 5206,
+      "en": "Yes!",
+      "pl": "Tak!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 35,
+      "start_frame": 5214,
+      "end_frame": 5295,
+      "en": "I accept your request.",
+      "pl": "Przyjmuję twoje zlecenie."
+    },
+    {
+      "track_offset": 46328,
+      "index": 36,
+      "start_frame": 5416,
+      "end_frame": 5476,
+      "en": "Thank you very much!",
+      "pl": "Dziękuję bardzo!"
+    },
+    {
+      "track_offset": 46328,
+      "index": 37,
+      "start_frame": 5476,
+      "end_frame": 5564,
+      "en": "All right, we're done talking.",
+      "pl": "Dobrze, koniec rozmów."
+    },
+    {
+      "track_offset": 46328,
+      "index": 38,
+      "start_frame": 5565,
+      "end_frame": 5618,
+      "en": "Hurry on back to the Tsuruya.",
+      "pl": "Wracaj prędko do Tsuruya."
+    },
+    {
+      "track_offset": 46328,
+      "index": 39,
+      "start_frame": 5618,
+      "end_frame": 5678,
+      "en": "Yes.",
+      "pl": "Tak."
+    }
+  ]
+}

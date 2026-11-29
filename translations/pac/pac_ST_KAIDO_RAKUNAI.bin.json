@@ -1,0 +1,550 @@
+{
+  "file": "pac_ST_KAIDO_RAKUNAI.bin",
+  "count": 68,
+  "entries": [
+    {
+      "entry_idx": 3,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Woah!",
+      "pl": "Ojej!"
+    },
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Pray, please excuse me.",
+      "pl": "Przepraszam, wybacz mi."
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You there.",
+      "pl": "Hej ty."
+    },
+    {
+      "entry_idx": 17,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Damn them!",
+      "pl": "Niech ich diabli!"
+    },
+    {
+      "entry_idx": 128,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "* exhales *",
+      "pl": "*wydycha*"
+    },
+    {
+      "entry_idx": 133,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "A swallow!",
+      "pl": "Jaskółka!"
+    },
+    {
+      "entry_idx": 134,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Ah! You, sir!",
+      "pl": "Ach! Panie!"
+    },
+    {
+      "entry_idx": 134,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 1,
+      "en": "...May I have a moment?",
+      "pl": "...Czy mogę pana na chwilę?"
+    },
+    {
+      "entry_idx": 135,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "That was quite a rush, wasn't it?",
+      "pl": "To było naprawdę emocjonujące, prawda?"
+    },
+    {
+      "entry_idx": 135,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Not again...",
+      "pl": "Znowu..."
+    },
+    {
+      "entry_idx": 136,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What happened here?",
+      "pl": "Co tu się stało?"
+    },
+    {
+      "entry_idx": 136,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "We're in trouble...\nIs there nothing we can do...?",
+      "pl": "Mamy kłopoty...\nCzy nie ma nic, co możemy zrobić...?"
+    },
+    {
+      "entry_idx": 139,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "S-Someone, help~",
+      "pl": "P-Pomocy~"
+    },
+    {
+      "entry_idx": 151,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Kyahhhh!",
+      "pl": "Kyahhhh!"
+    },
+    {
+      "entry_idx": 156,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Once more!\nSay it once more!",
+      "pl": "Jeszcze raz!\nPowiedz to jeszcze raz!"
+    },
+    {
+      "entry_idx": 157,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Welcome!",
+      "pl": "Witajcie!"
+    },
+    {
+      "entry_idx": 158,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "This is amazing!",
+      "pl": "To wspaniałe!"
+    },
+    {
+      "entry_idx": 158,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Welcome!",
+      "pl": "Witajcie!"
+    },
+    {
+      "entry_idx": 159,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ah!\nWait a minute, bro!",
+      "pl": "Ach!\nPoczekaj chwilę, bracie!"
+    },
+    {
+      "entry_idx": 217,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Oh~!",
+      "pl": "Och~!"
+    },
+    {
+      "entry_idx": 219,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "A fight, huh?",
+      "pl": "Bójka, co?"
+    },
+    {
+      "entry_idx": 220,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What? What?",
+      "pl": "Co? Co?"
+    },
+    {
+      "entry_idx": 226,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Get out of here!",
+      "pl": "Wynocha stąd!"
+    },
+    {
+      "entry_idx": 227,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What? What?",
+      "pl": "Co? Co?"
+    },
+    {
+      "entry_idx": 228,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Go, go~!",
+      "pl": "No, no~!"
+    },
+    {
+      "entry_idx": 229,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Oh dear~!",
+      "pl": "Och, Boże~!"
+    },
+    {
+      "entry_idx": 230,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Get out of here!",
+      "pl": "Wynocha stąd!"
+    },
+    {
+      "entry_idx": 234,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Damn...",
+      "pl": "Cholera..."
+    },
+    {
+      "entry_idx": 237,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Hehehe...",
+      "pl": "Hehehe..."
+    },
+    {
+      "entry_idx": 258,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Let's settle this!",
+      "pl": "Rozwiążmy to!"
+    },
+    {
+      "entry_idx": 261,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "That was strange...",
+      "pl": "To było dziwne..."
+    },
+    {
+      "entry_idx": 261,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Unbelieveable...",
+      "pl": "Niewiarygodne..."
+    },
+    {
+      "entry_idx": 267,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Wait...\nLook at that man...",
+      "pl": "Poczekaj...\nPopatrz na tego człowieka..."
+    },
+    {
+      "entry_idx": 268,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Shh!\nDon't make eye contact!",
+      "pl": "Cicho!\nNie patrz mu w oczy!"
+    },
+    {
+      "entry_idx": 269,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "W-What the...!?",
+      "pl": "C-Co do diabła!?"
+    },
+    {
+      "entry_idx": 270,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Huh!?\nIs that blood!?",
+      "pl": "Co!?\nCzy to krew?!"
+    },
+    {
+      "entry_idx": 271,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Look...\nHe's covered in blood...!!",
+      "pl": "Spójrzcie...\nJest cały we krwi...!!"
+    },
+    {
+      "entry_idx": 273,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Better keep our distance...",
+      "pl": "Lepiej trzymać się na dystans..."
+    },
+    {
+      "entry_idx": 274,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Whoa!\nWhat's up with that samurai!?",
+      "pl": "Oho!\nCo to za samuraj?"
+    },
+    {
+      "entry_idx": 275,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Eek!",
+      "pl": "A!"
+    },
+    {
+      "entry_idx": 276,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "*sigh*...\nI must be cursed.",
+      "pl": "*westchnienie*...\nMuszę być przeklęty."
+    },
+    {
+      "entry_idx": 278,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I wanna fight someone strong!",
+      "pl": "Chcę zmierzyć się z kimś silnym!"
+    },
+    {
+      "entry_idx": 283,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ugh... I'm ashamed...",
+      "pl": "Ugh... wstyd mi..."
+    },
+    {
+      "entry_idx": 285,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "*sigh*...",
+      "pl": "*westchnienie*..."
+    },
+    {
+      "entry_idx": 293,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Weather's nice again today...\nFeels good, doesn't it?",
+      "pl": "Dziś znowu piękna pogoda...\nMiło, prawda?"
+    },
+    {
+      "entry_idx": 299,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Maybe I'll have soba for lunch...",
+      "pl": "Może zjem soba na obiad..."
+    },
+    {
+      "entry_idx": 310,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Wanna grab a bite to eat before we go?",
+      "pl": "Chcesz coś zjeść przed wyjściem?"
+    },
+    {
+      "entry_idx": 312,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Good luck, sweetie!",
+      "pl": "Powodzenia, kochanie!"
+    },
+    {
+      "entry_idx": 313,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'm goin' to the dojo!",
+      "pl": "Idę na dojo!"
+    },
+    {
+      "entry_idx": 315,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Let's go for a drink!",
+      "pl": "Może się napijemy!"
+    },
+    {
+      "entry_idx": 324,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Sure is a big river...",
+      "pl": "Ależ to spora rzeka..."
+    },
+    {
+      "entry_idx": 325,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Buildin' this bridge musta been tough...",
+      "pl": "Budowa tego mostu musiała być ciężka..."
+    },
+    {
+      "entry_idx": 361,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I lost...",
+      "pl": "Przegrałem..."
+    },
+    {
+      "entry_idx": 491,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "How mysterious...",
+      "pl": "Co za zagadka..."
+    },
+    {
+      "entry_idx": 504,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Fish~!\nGet your fresh fish here~!",
+      "pl": "Ryby~!\nŚwieże ryby tutaj~!"
+    },
+    {
+      "entry_idx": 550,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Ah, awawawa...",
+      "pl": "Ach, awawawa..."
+    },
+    {
+      "entry_idx": 663,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Collecting cats is tough, nya...",
+      "pl": "Zbieranie kotów to nie lada wyzwanie, nya..."
+    },
+    {
+      "entry_idx": 663,
+      "group": 0,
+      "subgroup": 5,
+      "msg": 0,
+      "en": "All this collecting has worn me out, nya...",
+      "pl": "Wszystkie te zbiory mnie wyczerpały, nya..."
+    },
+    {
+      "entry_idx": 667,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Cats are so cute.",
+      "pl": "Koty są takie słodkie."
+    },
+    {
+      "entry_idx": 672,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Tama-chan...\nWhere did she go...",
+      "pl": "Tama-chan...\nGdzie ona się podziała..."
+    },
+    {
+      "entry_idx": 673,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "This stupid dog...",
+      "pl": "Ten głupi pies..."
+    },
+    {
+      "entry_idx": 674,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "*whimper*...",
+      "pl": "*cichy płacz*..."
+    },
+    {
+      "entry_idx": 674,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "*whimper*...",
+      "pl": "*cichy płacz*..."
+    },
+    {
+      "entry_idx": 674,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 2,
+      "en": "*whimper*...",
+      "pl": "*cichy płacz*..."
+    },
+    {
+      "entry_idx": 674,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 3,
+      "en": "*whimper*...",
+      "pl": "*szloch*..."
+    },
+    {
+      "entry_idx": 674,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 4,
+      "en": "*whimper*...",
+      "pl": "*szloch*..."
+    },
+    {
+      "entry_idx": 678,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "*yawn*\nI'm sleepy...",
+      "pl": "*ziewnięcie*\nJestem zmęczony..."
+    },
+    {
+      "entry_idx": 701,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "That was real lucky...",
+      "pl": "Miałem szczęście..."
+    }
+  ]
+}

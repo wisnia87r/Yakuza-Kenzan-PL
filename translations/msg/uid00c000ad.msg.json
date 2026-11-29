@@ -1,0 +1,61 @@
+{
+  "file": "uid00c000ad.msg",
+  "speakers_hint": [
+    "Attractive Woman",
+    "Friend",
+    "01c001f7"
+  ],
+  "line_count": 7,
+  "word_count": 98,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, look! There's Osaki of Kunpudo!",
+      "pl": "Hej, spójrz! To Osaki z Kunpudo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ya don't say. That's a beautiful kimono she's wearin'.\nThat obi's a new design from Bentenya, isn't it?",
+      "pl": "No nie powiem, ma piękny kimono.\nTen obi to nowy wzór z Bentenyi, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Must be nice...\nRich folks sure live in a whole 'nother world from us...",
+      "pl": "To musi być miłe...\nBogaci żyją w zupełnie innym świecie niż my..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I wish I could wear a beautiful kimono like that and go see\na play, just once...",
+      "pl": "Chciałbym choć raz założyć takie piękne kimono i pójść na\nprzedstawienie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Come to think of it, what's this I hear of strange men followin'\nher around lately?",
+      "pl": "Zastanawiam się, słyszałam, że ostatnio ktoś ją śledzi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You don't think they're kidnappers plannin' to hold her for ransom,\ndo you?",
+      "pl": "Nie myślisz, że to porywacze, którzy planują ją porwać\nza okup?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Oh my goodness! How scary!\nI guess bein' rich has its own troubles too...",
+      "pl": "Ojejku! Jak straszne!\nWidać, bogactwo też przynosi kłopoty..."
+    }
+  ]
+}

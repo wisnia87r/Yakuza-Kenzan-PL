@@ -1,0 +1,24 @@
+{
+  "file": "uid01020463.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 11,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm... That guy... He's a wanted man.)",
+      "pl": "(Hm... Ten facet... Jest poszukiwany.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...He's \"Teppodama Ukimaru,\" right?)",
+      "pl": "(...To \"Teppodama Ukimaru\", prawda?)"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "cutscene": "c12_0020",
+  "par_file": "USRDIR/bin/auth/c12_0020/c12_0020.par",
+  "cmn_par": "C12_0020_cmn.par",
+  "line_count": 8,
+  "word_count": 61,
+  "entries": [
+    {
+      "track_offset": 61152,
+      "index": 0,
+      "start_frame": 1286,
+      "end_frame": 1345,
+      "en": "Here ya go, Master.",
+      "pl": "Proszę, panie."
+    },
+    {
+      "track_offset": 61152,
+      "index": 1,
+      "start_frame": 1350,
+      "end_frame": 1395,
+      "en": "Thanks.",
+      "pl": "Dziękuję."
+    },
+    {
+      "track_offset": 61152,
+      "index": 2,
+      "start_frame": 1455,
+      "end_frame": 1547,
+      "en": "Funny how things turn out, huh?",
+      "pl": "Ciekawe, jak to się potoczyło, co?"
+    },
+    {
+      "track_offset": 61152,
+      "index": 3,
+      "start_frame": 1548,
+      "end_frame": 1722,
+      "en": "Who would've thought a playboy like you\nwould be the one to buy Yoshino's freedom.",
+      "pl": "Kto by pomyślał, że taki kobieciarz jak ty\nwyda pięćset ryo na wykupienie Yoshino."
+    },
+    {
+      "track_offset": 61152,
+      "index": 4,
+      "start_frame": 1735,
+      "end_frame": 1855,
+      "en": "How did ya manage to save up five hundred ryo?",
+      "pl": "Jak udało ci się zaoszczędzić pięćset ryo?"
+    },
+    {
+      "track_offset": 61152,
+      "index": 5,
+      "start_frame": 1856,
+      "end_frame": 1960,
+      "en": "A little bit at a time.",
+      "pl": "Po trochu."
+    },
+    {
+      "track_offset": 61152,
+      "index": 6,
+      "start_frame": 1970,
+      "end_frame": 2084,
+      "en": "My, you're more sensible than I thought.",
+      "pl": "Mój, jesteś bardziej rozsądny, niż myślałem."
+    },
+    {
+      "track_offset": 61152,
+      "index": 7,
+      "start_frame": 2114,
+      "end_frame": 2334,
+      "en": "Still, this is the last time I'll get to see Yoshino dance...",
+      "pl": "Mimo wszystko, to ostatni raz, kiedy zobaczę Yoshino tańczącą..."
+    }
+  ]
+}

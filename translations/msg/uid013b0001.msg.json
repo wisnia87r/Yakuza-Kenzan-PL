@@ -1,0 +1,155 @@
+{
+  "file": "uid013b0001.msg",
+  "speakers_hint": [],
+  "line_count": 21,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Snake Eyes, even!",
+      "pl": "Oczy wytrzeszczone, nawet!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "1-2, odd!",
+      "pl": "1-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "3-1, even!",
+      "pl": "3-1, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "4-1, odd!",
+      "pl": "4-1, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "5-1, even!",
+      "pl": "5-1, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "1-6, odd!",
+      "pl": "1-6, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "2-2, even!",
+      "pl": "2-2, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "3-2, odd!",
+      "pl": "3-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "4-2, even!",
+      "pl": "4-2, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "5-2, odd!",
+      "pl": "5-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "2-6, even!",
+      "pl": "2-6, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "3-3, even!",
+      "pl": "3-3, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "4-3, odd!",
+      "pl": "4-3, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "5-3, even!",
+      "pl": "5-3, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "3-6, odd!",
+      "pl": "3-6, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "4-4, even!",
+      "pl": "4-4, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 0,
+      "en": "5-4, odd!",
+      "pl": "5-4, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 0,
+      "en": "4-6, even!",
+      "pl": "4-6, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 0,
+      "en": "5-5, even!",
+      "pl": "5-5, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 0,
+      "en": "5-6, odd!",
+      "pl": "5-6, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 0,
+      "en": "6-6, even!",
+      "pl": "Sześć na sześć, równo!"
+    }
+  ]
+}

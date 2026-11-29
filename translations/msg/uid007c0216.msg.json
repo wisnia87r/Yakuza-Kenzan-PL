@@ -1,0 +1,32 @@
+{
+  "file": "uid007c0216.msg",
+  "speakers_hint": [
+    "Musashi",
+    "Middle-Aged Man"
+  ],
+  "line_count": 3,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'm looking for an ageya where a yujo with a butterfly patterned\nkimono works. Do you know of one?",
+      "pl": "Szukam ageya, w którym pracuje yujo w kimonie w motylki.\nCzy wiesz może o takim miejscu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ahhh~ I couldn't tell ya...",
+      "pl": "Achhh~ Nie mogę ci powiedzieć..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "If you're lookin' for info about ageya, why don't ya try askin'\nat the Information Booth?",
+      "pl": "Jeśli szukasz informacji o ageya, może spróbuj zapytać\nw Punkcie Informacyjnym?"
+    }
+  ]
+}

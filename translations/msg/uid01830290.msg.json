@@ -1,0 +1,1193 @@
+{
+  "file": "uid01830290.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 169,
+  "word_count": 1540,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Isn't this the notice board?\n It seems like this is where the wanted posters of criminals from\n all across Kyo will be posted, but there's nothing here yet.)",
+      "pl": "(...Czy to nie tablica ogłoszeń?\nWygląda na to, że tutaj wieszane będą nagrody za\nprzestępców z całego Kioto, ale na razie nic tu nie ma.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(A...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kuroshima Raiden<Color:Default>......",
+      "pl": "Jego imię brzmi...\n<Color:255,200,200,255>Kuroshima Raiden<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He's murdered numerous government officials.<Color:Default>\nThey've branded him one of the nation's most wanted criminals.",
+      "pl": "Jeśli chodzi o jego zbrodnię... <Color:255,200,200,255>Zamordował wielu urzędników\npaństwowych.<Color:Default> Określono go jako jednego z najbardziej\nposzukiwanych przestępców w kraju."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "And as for where I can catch him......\n<Color:255,200,200,255>He has a hideout on the Forest Path, but he's not around during\nthe day or at night<Color:Default>...? Then when am I supposed to find him?",
+      "pl": "A jeśli chodzi o to, gdzie mogę go schwytać...\n<Color:255,200,200,255>Ma kryjówkę na Leśnej Ścieżce, ale nie pojawia się tam za\ndnia ani w nocy<Color:Default>...? W takim razie kiedy mam go szukać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(A...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Golden Gun Rikken<Color:Default>...\nHe probably got that name because he uses a golden matchlock.",
+      "pl": "Jego imię brzmi... <Color:255,200,200,255>Złoty Pistolet Rikken<Color:Default>... Prawdopodobnie\nzyskał to imię, ponieważ używa złotego arkebusa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "He's wanted for...\n<Color:255,200,200,255>Shooting and killing a famous wealthy merchant.<Color:Default>",
+      "pl": "Jest poszukiwany za...\n<Color:255,200,200,255>Postrzelenie i zabicie słynnego, zamożnego kupca.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "The only lead we have is...\n<Color:255,200,200,255>He's been spotted in the area of Rendaino at night.<Color:Default>",
+      "pl": "Jedyny trop, jaki mamy, to...\n<Color:255,200,200,255>Zauważono go w okolicy Rendaino w nocy.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(A...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kamaitachi Nobutaka<Color:Default>...",
+      "pl": "Jego imię brzmi...\n<Color:255,200,200,255>Kamaitachi Nobutaka<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "As for his crime......\nHe's a <Color:255,200,200,255>serial killer<Color:Default> who's been wreaking havoc in Edo.",
+      "pl": "Jeśli chodzi o jego zbrodnię...\nJest <Color:255,200,200,255>seryjnym mordercą<Color:Default>, który terroryzuje Edo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Does this mean he's coming over here...?\nIf that's the case, <Color:255,200,200,255>I'd be suspicious of the Cliffside Path<Color:Default>.\nSeems like he'll be a tough opponent, too. I'll keep my eyes open.",
+      "pl": "Czy to oznacza, że zmierza tutaj...?\nJeśli tak, <Color:255,200,200,255>uważałbym na Ścieżkę Klifową<Color:Default>.\nWygląda na groźnego przeciwnika. Będę go obserwował."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(A...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Toyokichi of the Kuromon Family<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Toyokichi z rodu Kuromon<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "The Kuromon Family...\nThat's a gang of criminals who've risen to infamy lately.\nApparently they're over 100 members strong.",
+      "pl": "Ród Kuromon...\nTo banda przestępców, która ostatnio zyskała złą sławę.\nPodobno liczy ponad stu członków."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "...So as for the crime Toyokichi committed...\nOh, he's wanted <Color:255,200,200,255>for being the boss of the Kuromon Family<Color:Default>.",
+      "pl": "...A jeśli chodzi o przestępstwo, którego dopuścił się\nToyokichi...\nOch, jest poszukiwany <Color:255,200,200,255>jako boss rodu Kuromon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "And as for where I can catch him......\nSeems like <Color:255,200,200,255>the family's base is near Sanjusangendo<Color:Default>.\nIt'd be best to avoid their attention. I'll try going there at night.",
+      "pl": "A co do miejsca, gdzie mogę go schwytać... Wygląda na to, że\n<Color:255,200,200,255>siedziba rodu znajduje się w pobliżu Sanjusangendo<Color:Default>. Najlepiej\nunikać ich uwagi. Spróbuję tam się dostać nocą."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Arashiyama Matasaburo<Color:Default>, huh......\nHe's a well-known yakuza oyabun in the area.",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Arashiyama Matasaburo<Color:Default>, prawda?...\nTo znany yakuza oyabun w okolicy."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "As for his crime......\nIt says he got drunk at a sakaya in Rakugai and <Color:255,200,200,255>killed someone<Color:Default>\n<Color:255,200,200,255>in a violent rampage<Color:Default>.",
+      "pl": "Jeśli chodzi o jego przestępstwo... Stwierdza, że upił się\nw sakaya w Rakugai i <Color:255,200,200,255>zabił człowieka<Color:Default> <Color:255,200,200,255>w napadzie furii<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "And as for where I can catch him......\nHe's most likely <Color:255,200,200,255>hiding somewhere in Gion<Color:Default>.\nI'll try looking for him <Color:255,200,200,255>at night<Color:Default>.",
+      "pl": "A co do miejsca, gdzie mogę go schwytać...\nPrawdopodobnie <Color:255,200,200,255>ukrywa się gdzieś w Gion<Color:Default>.\nSpróbuję go szukać <Color:255,200,200,255>nocą<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Heinosuke of Karasuya<Color:Default>...\nWas he a kakemawari?",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Heinosuke z Karasuyi<Color:Default>...\nCzy był kakemawari?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "As for his crime......\nHe's a <Color:255,200,200,255>serial tsujigiri<Color:Default> who's been on a killing spree as of late.\nI guess they deduced his identity from eyewitness reports...",
+      "pl": "Jeśli chodzi o jego przestępstwo... To <Color:255,200,200,255>seryjny tsujigiri<Color:Default>,\nktóry ostatnio urządza sobie krwawą jatkę. Wygląda na to, że\nustalili jego tożsamość na podstawie zeznań świadków..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "The only lead we have is...\n<Color:255,200,200,255>He was seen fleeing towards the Cliffside Path<Color:Default>...\nI'll try going there during the <Color:255,200,200,255>night<Color:Default>.",
+      "pl": "Jedyny trop, jaki mamy, to...\n<Color:255,200,200,255>Widziano go uciekającego w kierunku Ścieżki Klifowej<Color:Default>...\nSpróbuję tam się dostać w <Color:255,200,200,255>nocy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Two-Faced Tatsu<Color:Default>...",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Dwułicowy Tatsu<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "He's wanted for...\n<Color:255,200,200,255>Robbery while pretending to be a masseur<Color:Default>, huh...\nSounds like a real scoundrel.",
+      "pl": "Jest poszukiwany za...\n<Color:255,200,200,255>Napady, udając masażystę<Color:Default>, co?\nWygląda na prawdziwego łajdak."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Hmm......\nIt says <Color:255,200,200,255>I'll get double the reward if I recover all the money he stole<Color:Default>.",
+      "pl": "Hmm......\nStoi tu napisane, że <Color:255,200,200,255>dostanę podwójną nagrodę, jeśli\nodzyskam wszystkie skradzione przez niego pieniądze<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "It also says......\n<Color:255,200,200,255>Tatsu divides the stolen money among his subordinates.<Color:Default>\nThat could be key to recovering all the money they stole.",
+      "pl": "Mówi się też, że... <Color:255,200,200,255>Tatsu dzieli skradzione pieniądze między\nswoich podwładnych.<Color:Default> To może być klucz do odzyskania całego\nłupu."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "And as for where I might find him......\n<Color:255,200,200,255>He's been seen in the Nagayamachi area of Rakugai at night.<Color:Default>",
+      "pl": "A jeśli chodzi o to, gdzie go szukać......\n<Color:255,200,200,255>Widziano go w dzielnicy Nagayamachi w Rakugai nocą.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kawatare Nonbei<Color:Default>...\n\"Twilight Drunkard\"? Weird name, but whatever...",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Kawatare Nonbei<Color:Default>...\n\"Pijak o zmierzchu\"? Dziwne imię, ale niech będzie..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "As for his crime......\nIt says here he <Color:255,200,200,255>killed his own lord<Color:Default>...",
+      "pl": "Jeśli chodzi o jego zbrodnię...\nStoi tu, że <Color:255,200,200,255>zamordował swojego pana<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "Hmm......\nIt also says <Color:255,200,200,255>I'll get double the reward for capturing him alive<Color:Default>.",
+      "pl": "Hmm...\nMówi się też, że <Color:255,200,200,255>dostanę podwójną nagrodę za schwytanie go\nżywego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "And as for where I can catch him......\nHe was recently seen on the <Color:255,200,200,255>Mountain Path during the daytime<Color:Default>.\nGuess I'll look for him there.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go złapać...\nOstatnio widziano go na <Color:255,200,200,255>Ścieżce Górskiej w dzień<Color:Default>.\nWydaję się, że tam go poszukam."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kaien the Sinful Monk<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Kaien, Grzeszny Mnich<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He robs and murders people as a monk<Color:Default>...",
+      "pl": "Jeśli chodzi o jego zbrodnię...\n<Color:255,200,200,255>Okrada i morduje ludzi, udając mnicha<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "And as for where I can catch him......\nHe's been chanting sutras on the <Color:255,200,200,255>Countryside Path at night<Color:Default>...\nHe can't be a real monk. I won't feel bad about punishing him.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go złapać... Odmawiał sutr na\n<Color:255,200,200,255>Wiejskiej Ścieżce w nocy<Color:Default>... Na pewno nie jest prawdziwym\nmnichem. Nie będę miał wyrzutów sumienia, karząc go."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć ogłoszenie?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Matsu the Connoisseur<Color:Default>......",
+      "pl": "Nazywa się... \n<Color:255,200,200,255>Matsu, znawca rzeczy pięknych<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He killed a high-ranking samurai and took his sword.<Color:Default>\nDoes he have a penchant for fine swords?",
+      "pl": "Jego zbrodnia polegała na...\n<Color:255,200,200,255>Zabiciu wysokiego rangą samuraja i zabraniu mu miecza.<Color:Default>\nCzy ma słabość do dobrych katan?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "Hmm......\nIt says there's an <Color:255,200,200,255>extra reward for capturing him alive<Color:Default>.",
+      "pl": "Hmm...\nPodobno jest <Color:255,200,200,255>dodatkowa nagroda za schwytanie go żywego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "And as for where I might find him......\n<Color:255,200,200,255>Eyewitness reports place him in Kawaramachi at night.<Color:Default>\nI'll keep an eye out.",
+      "pl": "A jeśli chodzi o to, gdzie go szukać... <Color:255,200,200,255>Świadkowie twierdzą,\nże nocami można go spotkać w Kawaramachi.<Color:Default> Będę go śledził."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Monnosuke of Rakugai<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Monnosuke z Rakugai<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "He's wanted for <Color:255,200,200,255>running an illegal gambling den and rigging\nthe games<Color:Default>. Not only that, <Color:255,200,200,255>upon being found out, he killed all\nthe gamblers present on the spot<Color:Default>. Sounds like a real bastard.",
+      "pl": "Jest poszukiwany za <Color:255,200,200,255>prowadzenie nielegalnego domu\nhazardowego i oszukiwanie graczy<Color:Default>. Co więcej, <Color:255,200,200,255>zdemaskowany,\nzabił wszystkich graczy na miejscu<Color:Default>. Prawdziwy drań."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 6,
+      "en": "And as for where I can find him......\nIt seems he <Color:255,200,200,255>fled into Gion<Color:Default>.\nIf it's Gion, I might want to try looking during the <Color:255,200,200,255>daytime<Color:Default>.",
+      "pl": "A jeśli chodzi o to, gdzie go szukać...\nWygląda na to, że <Color:255,200,200,255>udał się do Gion<Color:Default>.\nJeśli do Gion, może powinienem poszukać go w <Color:255,200,200,255>dniu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "The name here is......\n<Color:255,200,200,255>Oni-Killer Tetsuto<Color:Default>......\nA woman... or rather a cross-dressing man.",
+      "pl": "Imię na tym ogłoszeniu to... <Color:255,200,200,255>Oni-Killer Tetsuto<Color:Default>...\nKobieta... a raczej mężczyzna przebierający się za kobietę."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "As for his crime......\nLooks like he doesn't just stop at theft...\n<Color:255,200,200,255>He murders his victims<Color:Default> as well, huh?",
+      "pl": "Jego zbrodnia polega na...\nWygląda na to, że nie ogranicza się do kradzieży...\n<Color:255,200,200,255>Morduje swoje ofiary<Color:Default> również, co?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "And as for where I can catch him......\nHe waits for men along the <Color:255,200,200,255>Riverside Path at night<Color:Default>...\nI guess I should start looking there.",
+      "pl": "A jeśli chodzi o to, gdzie go schwytać...\nCzeka na mężczyzn wzdłuż <Color:255,200,200,255>Ścieżki Nadbrzeżnej w nocy<Color:Default>...\nMyślę, że powinienem zacząć tam szukać."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawiło się nowe ogłoszenie.)"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się ogłoszeniu?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Palanquin-Killer Seitakichi<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Palanquin-Killer Seitakichi<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 5,
+      "en": "As for his crime......\nIt says here he <Color:255,200,200,255>ambushed a palanquin stand<Color:Default>...\nSeems he was out to rob them.",
+      "pl": "Jego zbrodnia... Z tego wynika, że <Color:255,200,200,255>napadał na punkty wynajmu\npalankinów<Color:Default>... Wygląda na to, że chciał ich okraść."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 6,
+      "en": "And as for where I can catch him......\nHe was reportedly spotted in <Color:255,200,200,255>Gion during the day<Color:Default>...\nPerhaps I should try searching the less busy parts of town.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go schwytać... Podobno\nwidziano go w <Color:255,200,200,255>Gion w ciągu dnia<Color:Default>... Może powinienem przeszukać\nmniej uczęszczane części miasta."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kodachi Hikozaemon<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Kodachi Hikozaemon<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He's a thief who wields a kodachi<Color:Default>.\nSeems like he might come from a bushi family.",
+      "pl": "Jego zbrodnia...\n<Color:255,200,200,255>Jest złodziejem posługującym się kodachi<Color:Default>.\nWygląda na to, że może pochodzić z rodziny bushi."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 6,
+      "en": "And as for where I might find him......\n<Color:255,200,200,255>He's reportedly been spotted on the Forest Path.<Color:Default>\nI should try looking for him <Color:255,200,200,255>during the daytime<Color:Default>.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go znaleźć...\n<Color:255,200,200,255>Podobno widziano go na Leśnej Ścieżce.<Color:Default>\nPowinienem go szukać <Color:255,200,200,255>w ciągu dnia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Kinta the Brawler<Color:Default>......",
+      "pl": "Nazywa się...\n<Color:255,200,200,255>Kinta Brawler<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 5,
+      "en": "As for his crime......\nIt says <Color:255,200,200,255>he beat an official to death with his bare hands<Color:Default>...\nHe's got a very strong build, too. Kind of looks like an oyabun.",
+      "pl": "Jego zbrodnia... Z tego wynika, że <Color:255,200,200,255>pobił urzędnika na śmierć\ngołymi rękami<Color:Default>... Jest bardzo silnie zbudowany. Trochę\nprzypomina oyabuna."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 6,
+      "en": "Hmm......\nIt says there's an <Color:255,200,200,255>extra reward for capturing him alive<Color:Default>.",
+      "pl": "Hmm......\nPodobno jest <Color:255,200,200,255>dodatkowa nagroda za schwytanie go żywego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 7,
+      "en": "The only lead we have is...\n<Color:255,200,200,255>He's lying low somewhere in Rakugai<Color:Default>.\nGuess I'll look around.",
+      "pl": "Jedyna wskazówka, jaką mamy, to...\n<Color:255,200,200,255>ukrywa się gdzieś w Rakugai<Color:Default>.\nPospaceruję po okolicy."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Teppodama Ukimaru<Color:Default>......\nIsn't a \"teppodama\" a dumb thug sent on a one-way mission...?",
+      "pl": "Nazywa się...... <Color:255,200,200,255>Teppodama Ukimaru<Color:Default>...... Czy \"teppodama\" to\nnie jakiś bezmyślny zbir, posłany na pewną zgubę...?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He stabbed the owner of a prominent store to death<Color:Default>...",
+      "pl": "Jeśli chodzi o jego zbrodnię......\n<Color:255,200,200,255>Zabił właściciela znanego sklepu<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 6,
+      "en": "Hmm......\n<Color:255,200,200,255>I'll get twice the bounty if I bring him in alive<Color:Default>...\nI should take him down with my fists.",
+      "pl": "Hmm...... <Color:255,200,200,255>Dostanę podwójną nagrodę, jeśli przyprowadzę go\nżywego<Color:Default>... Powinienem go pokonać pięściami."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 7,
+      "en": "And as for where I can catch him......\n<Color:255,200,200,255>He was spotted on the Riverside Path at night<Color:Default>...\nI guess I'll search for him there.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go złapać......\n<Color:255,200,200,255>Widziano go w nocy na Ścieżce Nadbrzeżnej<Color:Default>...\nPrawdopodobnie tam go poszukam."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Gonza the Fraudster<Color:Default>......",
+      "pl": "Nazywa się......\n<Color:255,200,200,255>Gonza, oszust<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He leads a criminal group dealing in forged documents and the like<Color:Default>...\nSeems like it's going to be hard to find, let alone catch this guy.",
+      "pl": "Jeśli chodzi o jego zbrodnię...... <Color:255,200,200,255>Przewodzi bandą przestępczą\nzajmującą się fałszerstwami i tego typu sprawami<Color:Default>... Wygląda na\nto, że będzie ciężko go znaleźć, a co dopiero złapać."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 6,
+      "en": "As for where I might find him......\n<Color:255,200,200,255>His group is apparently headquartered near the Mountain Path<Color:Default>...\nGuess I should look for him there.",
+      "pl": "A jeśli chodzi o to, gdzie mogę go znaleźć......\n<Color:255,200,200,255>Jego grupa ma ponoć siedzibę w pobliżu Ścieżki Górskiej<Color:Default>...\nMuszę go tam poszukać."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Baian the Coward<Color:Default>......",
+      "pl": "Nazywa się......\n<Color:255,200,200,255>Baian, tchórz<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 5,
+      "en": "He's wanted for <Color:255,200,200,255>assaulting a government official<Color:Default>. \nDespite the name, what he did was pretty bold.",
+      "pl": "Jest poszukiwany za <Color:255,200,200,255>napastowanie na urzędnika\npaństwowego<Color:Default>.\nPomimo imienia, to, co zrobił, było całkiem śmiałe."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 6,
+      "en": "And as for where I can catch him......\n<Color:255,200,200,255>He's by the riverside during the day.<Color:Default>\n...Why haven't they caught him already?",
+      "pl": "A jeśli chodzi o to, gdzie mogę go złapać......\n<Color:255,200,200,255>Przebywa nad rzeką w ciągu dnia.<Color:Default>\n...Dlaczego jeszcze go nie złapali?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Ach...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przejrzeć list gończy?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Yata the Fake Ninja<Color:Default>......",
+      "pl": "Nazywa się......\n<Color:255,200,200,255>Yata, fałszywy ninja<Color:Default>......"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He's a thief who poses as a shinobi<Color:Default>...\nIf he goes out of his way to say it, he's obviously lying.",
+      "pl": "Jeśli chodzi o jego zbrodnię...\n<Color:255,200,200,255>To złodziej, który udaje shinobi<Color:Default>...\nJeśli tak się stara to podkreślić, to ewidentnie kłamie."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 6,
+      "en": "And as for where I might find him......\n<Color:255,200,200,255>He was seen fleeing down the Forest Path<Color:Default>...\nMaybe I'll go there at <Color:255,200,200,255>night<Color:Default> so I won't be noticed...",
+      "pl": "A co do miejsca, gdzie można go znaleźć...\n<Color:255,200,200,255>Widziano go uciekającego Ścieżką Leśną<Color:Default>...\nMoże pójdę tam <Color:255,200,200,255>nocą<Color:Default>, żeby mnie nie zauważyli..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 1,
+      "en": "(Ah...! There's a new wanted poster.)",
+      "pl": "(Aha...! Pojawił się nowy list gończy.)"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 2,
+      "en": "Do you want to examine the poster?",
+      "pl": "Czy chcesz przyjrzeć się listowi gończemu?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 3,
+      "en": "(...Maybe later.)",
+      "pl": "(...Może później.)"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 4,
+      "en": "His name is......\n<Color:255,200,200,255>Muso Gonzaemon<Color:Default>......\nThat's quite an excessive name...",
+      "pl": "Jego imię brzmi...\n<Color:255,200,200,255>Muso Gonzaemon<Color:Default>...\nTo dość przesadzone imię..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 5,
+      "en": "As for his crime......\n<Color:255,200,200,255>He killed someone in what he thought was a revenge duel, but he\nmistook them for the wrong person.<Color:Default> What an idiot...",
+      "pl": "Jeśli chodzi o jego zbrodnię...\n<Color:255,200,200,255>Zabił kogoś na tym, co uważał za pojedynek zemsty, ale\npomył się w osobie.<Color:Default> Jakiż głupiec..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 6,
+      "en": "And as for where I might find him......\n<Color:255,200,200,255>He's been seen in Rakugai<Color:Default>.\nGuess I'll go look for him.",
+      "pl": "A co do miejsca, gdzie można go znaleźć...\n<Color:255,200,200,255>Widziano go w Rakugai<Color:Default>.\nPora go poszukać."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 0,
+      "en": "(...It doesn't look like anything new has been posted.)",
+      "pl": "(...Wygląda na to, że nic nowego nie zostało ogłoszone.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 18,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 18,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 19,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 19,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 20,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 20,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    }
+  ]
+}

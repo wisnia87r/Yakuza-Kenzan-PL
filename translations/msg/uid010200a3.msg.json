@@ -1,0 +1,67 @@
+{
+  "file": "uid010200a3.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 8,
+  "word_count": 103,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>teahouse<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>herbaciarni<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I have to go <Color:255,200,200,255>gambling<Color:Default> with the old man now...)",
+      "pl": "(Muszę zabrać starca na <Color:255,200,200,255>zakłady<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(I have to take the old man to see a <Color:255,200,200,255>misemono<Color:Default> show now...)",
+      "pl": "(Muszę zabrać starca na przedstawienie <Color:255,200,200,255>misemono<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(I have to take the old man to an <Color:255,200,200,255>udon shop<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>sklepu z udonem<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(I have to take the old man to a <Color:255,200,200,255>shogi parlor<Color:Default> now...)",
+      "pl": "(Muszę zabrać starca do <Color:255,200,200,255>salonu shogi<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(The sun's about to set...\n I have to take the old man to Gion's <Color:255,200,200,255>main gate<Color:Default>...)",
+      "pl": "(Słońce już niedługo zajdzie...\n Muszę zabrać starca do głównej bramy <Color:255,200,200,255>Gion<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Now's not the time for detours.\n I have to hurry to Sanjusangendo...)",
+      "pl": "(Teraz nie czas na objazdy.\n Muszę się pospieszyć do Sanjusangendo...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Looks like this is a general store, but now's no time for detours.\n I should keep moving.)",
+      "pl": "(Wygląda na sklep ogólny, ale teraz nie ma czasu na\nodchylenia. Powinienem się pospieszyć.)"
+    }
+  ]
+}

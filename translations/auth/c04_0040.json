@@ -1,0 +1,33 @@
+{
+  "cutscene": "c04_0040",
+  "par_file": "USRDIR/bin/auth/c04_0040/c04_0040.par",
+  "cmn_par": "C04_0040_cmn.par",
+  "line_count": 3,
+  "word_count": 47,
+  "entries": [
+    {
+      "track_offset": 11184,
+      "index": 0,
+      "start_frame": 680,
+      "end_frame": 879,
+      "en": "Miyamoto-dono. Even for a swordsman,\na life on the run is no life at all.",
+      "pl": "Miyamoto-dono. Nawet dla szermierza,\nżycie w ciągłej ucieczce nie jest życiem."
+    },
+    {
+      "track_offset": 11184,
+      "index": 1,
+      "start_frame": 917,
+      "end_frame": 1147,
+      "en": "If you wish to start a new life, make your way\nto the main gate of Gion, in the outskirts of Kyo.",
+      "pl": "Jeśli pragniesz zacząć wszystko od nowa, udaj się\ndo głównej bramy Gion, na obrzeżach Kioto."
+    },
+    {
+      "track_offset": 11184,
+      "index": 2,
+      "start_frame": 1158,
+      "end_frame": 1308,
+      "en": "I will go on ahead and wait for you there.",
+      "pl": "Poczekam tam na ciebie, ruszę naprzód."
+    }
+  ]
+}

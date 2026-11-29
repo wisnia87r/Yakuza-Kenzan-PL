@@ -1,0 +1,94 @@
+{
+  "file": "uid0183029f.msg",
+  "speakers_hint": [
+    "Koi-koi: Introduction",
+    "Koi-koi: Deciding the Dealer",
+    "Koi-koi: Dealing the Cards",
+    "Koi-koi: Revealing and Collecting Cards",
+    "Koi-koi: Acquired Cards",
+    "Koi-koi: Forming Yaku",
+    "Koi-koi: Calling Koi",
+    "Koi-koi: Final Tally"
+  ],
+  "line_count": 11,
+  "word_count": 399,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Koi-koi is a game played with a hanafuda deck where two players\ncompete for points by forming sets called \"yaku.\"\n\n*There are twelve card types (January to December)\n*Each type consists of four cards",
+      "pl": "Koi-koi to gra rozgrywana talią hanafuda, w której dwóch\ngraczy\nrywalizuje o punkty, tworząc zestawy zwane „yaku”.\n\n*Wyróżnia się dwanaście rodzajów kart (od stycznia do\ngrudnia)\n*Każdy rodzaj składa się z czterech kart"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "To begin with, a dealer is decided.\nTwo cards are placed face down, the player who chooses the card\nwith the earlier month will become the dealer.\n\nNote: The dealer takes the first turn of the game.",
+      "pl": "Na początku wyłania się rozdający.\nNa stół wykładane są dwie karty zakryte, a gracz, który\nwybierze kartę\nz wcześniejszym miesiącem, zostaje rozdającym.\n\nUwaga: Rozdający wykonuje pierwszy ruch w grze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Next, eight cards are dealt to each player, and eight cards are\nplaced face up on the table. The remaining cards are placed in a pile.",
+      "pl": "Następnie każdemu z graczy rozdaje się osiem kart, a osiem\nkart ląduje na stole zakrytych. Pozostałe karty tworzą talię\nrezerwową."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "On your turn, pick one card from your hand to reveal on\nthe table.\n\nIf there is another card of the same type on the table:\nYou collect the pair.\nIf there is no other card of the same type on the table:\nYour card remains on the table.",
+      "pl": "W swojej turze wybierz jedną kartę z ręki i odkryj ją na\nstole.\n\nJeśli na stole znajduje się inna karta tego samego\nrodzaju:\nZbierasz parę.\nJeśli na stole nie ma innej karty tego samego rodzaju:\nTwoja karta pozostaje na stole."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "If there are two cards of the same type on the table:\nYou choose which pair to collect.\nIf there are three cards of the same type on the table:\nYou collect all four cards.\n\nAfter revealing a card, you immediately draw a card and\nplay that on the table, collecting a pair if possible.",
+      "pl": "Jeśli na stole znajdują się dwie karty tego samego\nrodzaju:\nSam wybierasz, którą parę zbierzesz.\nJeśli na stole znajdują się trzy karty tego samego\nrodzaju:\nZbierasz wszystkie cztery karty.\n\nPo odkryciu karty natychmiast dobierz kartę i\nwyrzuć ją na stół, zbierając parę, jeśli to możliwe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "The cards you collect during a round are kept in your scoring\npile. You cannot play these cards to collect more from the table.\nThese are the cards used to form yaku.",
+      "pl": "Zebrane w rundzie karty przechowujesz w stercie punktowej.\nNie możesz ich użyć do zebrania kolejnych kart ze stołu.\nTo z nich tworzone są yaku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Yaku are formed by making sets from acquired cards.\nEach yaku has its own predetermined point value.\n\nYou can <Color:0,255,255,255>check the yaku list<Color:Default> at any time during a game by\npressing <Sign:1> .",
+      "pl": "Yaku powstają poprzez tworzenie zestawów z zebranych\nkart.\nKażde yaku ma przypisaną określoną wartość punktową.\n\nMożesz w dowolnym momencie gry, naciskając <Sign:1>, sprawdzić\n<Color:0,255,255,255>listę yaku<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "On forming a yaku, you can decide whether to continue\nthe round by calling \"<Color:0,255,255,255>koi<Color:Default>,\" or to end it.",
+      "pl": "Po uformowaniu yaku możesz zdecydować, czy kontynuować\nrundę, wołając „<Color:0,255,255,255>koi<Color:Default>”, czy ją zakończyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Calling Koi:\nThe round continues, and you seek other sets.\nPassing on Koi:\nThe round ends, and you calculate the points for the sets\nyou hold.\n\n*Koi can be called multiple times",
+      "pl": "Wołając Koi:\nRunda trwa dalej, a ty szukasz innych zestawów.\nRezygnując z Koi:\nRunda się kończy i obliczasz punkty za zebrane zestawy.\n\n*Koi można wołać wielokrotnie"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Be aware that after calling koi, <Color:0,255,255,255>the yaku you have\nformed up to that point will become invalid<Color:Default> if:\n\n1. Your opponent forms a yaku and ends the round.\n2. You or your opponent form no further yaku.",
+      "pl": "Pamiętaj, że po zawołaniu koi, <Color:0,255,255,255>yaku, które do tego\nmomentu\nukształtowałeś, staje się nieważne<Color:Default>, jeśli:\n\n1. Twój przeciwnik uformuje yaku i zakończy rundę.\n2. Ty lub twój przeciwnik nie uformujecie żadnych\ndalszych yaku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Games are played out over 3, 6, 9, or 12 rounds.\nAt the end of a game, the player with the highest points total\nis the winner.\n\nThe winners' payout is calculated according to the points difference\nbetween both players and the initial stake.",
+      "pl": "Partie rozgrywa się w rundach po 3, 6, 9 lub 12.\nNa koniec gry gracz z najwyższą sumą punktów jest\nzwycięzcą.\n\nWypłata dla zwycięzcy obliczana jest na podstawie różnicy\npunktów\nmiędzy oboma graczami oraz początkowej stawki."
+    }
+  ]
+}

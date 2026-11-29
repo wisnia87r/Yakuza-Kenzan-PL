@@ -1,0 +1,207 @@
+{
+  "file": "uid0002039b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Blacksmith's Apprentice"
+  ],
+  "line_count": 28,
+  "word_count": 233,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Something wrong?",
+      "pl": "Coś nie tak?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Ah...\nYou're the one who wielded that great odachi, aren't you?",
+      "pl": "Ach...\nTo ty władałeś tym potężnym odachi, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "You remember that?",
+      "pl": "Pamiętasz to?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Of course!\nOnly my master could ever forge such a magnificent blade!",
+      "pl": "Oczywiście!\nTylko mój mistrz potrafiłby wykonać tak wspaniałą\nklingę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I remember you well for being able to handle it so skillfully!",
+      "pl": "Dobrze pamiętam, jak zręcznie się nim posługiwałeś!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "My master is so incredibly talented...\nUnlike me...",
+      "pl": "Mój mistrz jest niewiarygodnie utalentowany...\nA ja... jestem nikim..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Something bothering you?\nYou've been sighing nonstop.",
+      "pl": "Coś cię trapi?\nNie przestajesz wzdychać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Yes... Ever since seeing that odachi, I got fired up...\n\"I'll forge an amazing blade just like my master!\"",
+      "pl": "Tak... Od kiedy zobaczyłem to odachi, zapłonął we mnie\nogień...\n\"Wykuję równie wspaniałą klingę, co mój mistrz!\""
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "But... I hammered the metal too hard, and the edge crumbled\ninto pieces...",
+      "pl": "Ale... uderzyłem w metal zbyt mocno i ostrze rozsypało się\nw drobny pył..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "That's too bad.",
+      "pl": "To przykre."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Yes...\nThis dull thing couldn't even cut through paper.",
+      "pl": "Tak...\nTą tępa żelazna rzecz nawet przez papier nie przetnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "I'm too ashamed to show it to my master...\nBut I can't bring myself to throw it away either...\n...I don't know what to do.",
+      "pl": "Wstyd mi pokazać to mojemu mistrzowi...\nAle nie mogę się też zmusić, by się go pozbyć...\n...Nie wiem, co robić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Take the <Color:255,255,200,255>Dull Iron Sword<Color:Default>?",
+      "pl": "Przyjąć <Color:255,255,200,255>Tępą Żelazną Klingę<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Hey, mind giving that sword to me?",
+      "pl": "Ej, mógłbyś mi ją dać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Huh!? But it's completely worthless!",
+      "pl": "Hu!? Ale to jest kompletnie bezużyteczne!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "You can't just throw it away, right?",
+      "pl": "Nie możesz tego po prostu wyrzucić, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "...I guess so.\nThen please, take it.",
+      "pl": "...Raczej nie.\nTo proszę, weź ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "You got a <Color:255,255,200,255>Dull Iron Sword<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Tępą Żelazną Klingę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "That you'd even want this sword...\nEven if it's just out of pity. Thank you!",
+      "pl": "Że w ogóle chcesz tego miecza...\nNawet jeśli z litości. Dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "I'm sure you'll be able to forge a proper sword next time.",
+      "pl": "Jestem pewien, że następnym razem uda ci się wykuć\nporządny miecz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Yes! I'll do my best!",
+      "pl": "Tak! Dam z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Ahh... what am I supposed to do with this sword now?",
+      "pl": "Ach... co mam teraz zrobić z tą klingą?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Ugh... What am I going to do with this dull sword?\nI can't bring myself to just throw it away...",
+      "pl": "Ugh... Co począć z tą tępią klingą?\nNie mogę go po prostu wyrzucić..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Take it",
+      "pl": "Nie bierz"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Take it",
+      "pl": "Weź"
+    }
+  ]
+}

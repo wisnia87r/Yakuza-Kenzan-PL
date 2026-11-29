@@ -1,0 +1,66 @@
+{
+  "file": "uid000204a6.msg",
+  "speakers_hint": [
+    "Ninja #18"
+  ],
+  "line_count": 8,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Actually, I'm afraid I don't have anything useful to tell you...",
+      "pl": "...Właściwie, obawiam się, że nie mam nic, co mogłoby panu\nsię przydać..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": ".........",
+      "pl": "........."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Forgive me.\nPlease, take this.",
+      "pl": "Przepraszam. Proszę, przyjąć to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Jet-Black Magic Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Czarny Magiczny Kamień<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

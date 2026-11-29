@@ -1,0 +1,57 @@
+{
+  "cutscene": "c12_0090",
+  "par_file": "USRDIR/bin/auth/c12_0090/c12_0090.par",
+  "cmn_par": "C12_0090_cmn.par",
+  "line_count": 6,
+  "word_count": 39,
+  "entries": [
+    {
+      "track_offset": 2960,
+      "index": 1,
+      "start_frame": 230,
+      "end_frame": 341,
+      "en": "Sir... are ya sure about this?",
+      "pl": "Panie... czy jest pan pewien tej wyprawy?"
+    },
+    {
+      "track_offset": 2960,
+      "index": 2,
+      "start_frame": 377,
+      "end_frame": 423,
+      "en": "About what?",
+      "pl": "Czego?"
+    },
+    {
+      "track_offset": 2960,
+      "index": 3,
+      "start_frame": 426,
+      "end_frame": 601,
+      "en": "The government's ordered everyone to\nstay away from that island.",
+      "pl": "Rząd nakazał wszystkim trzymać się z dala od tej wyspy."
+    },
+    {
+      "track_offset": 2960,
+      "index": 4,
+      "start_frame": 786,
+      "end_frame": 873,
+      "en": "I agreed to this 'cause it paid well, but...",
+      "pl": "Zgodziłem się na to, bo dobrze płacili, ale..."
+    },
+    {
+      "track_offset": 2960,
+      "index": 5,
+      "start_frame": 876,
+      "end_frame": 977,
+      "en": "I've got a bad feelin' about this...",
+      "pl": "Mam złe przeczucia co do tego..."
+    },
+    {
+      "track_offset": 2960,
+      "index": 6,
+      "start_frame": 1023,
+      "end_frame": 1098,
+      "en": "...You'll be fine. Keep going.",
+      "pl": "...Poradzisz sobie. Idź dalej."
+    }
+  ]
+}

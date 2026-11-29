@@ -1,0 +1,97 @@
+{
+  "cutscene": "c09_0060",
+  "par_file": "USRDIR/bin/auth/c09_0060/c09_0060.par",
+  "cmn_par": "C09_0060_cmn.par",
+  "line_count": 11,
+  "word_count": 60,
+  "entries": [
+    {
+      "track_offset": 33356,
+      "index": 0,
+      "start_frame": 196,
+      "end_frame": 252,
+      "en": "Excuse me...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "track_offset": 33356,
+      "index": 1,
+      "start_frame": 280,
+      "end_frame": 382,
+      "en": "Ah, it's Oharu. Come in!",
+      "pl": "Ach, to Oharu. Wejdź!"
+    },
+    {
+      "track_offset": 33356,
+      "index": 2,
+      "start_frame": 1042,
+      "end_frame": 1158,
+      "en": "Well, I have other guests to attend to....",
+      "pl": "Mam jeszcze innych gości do przyjęcia..."
+    },
+    {
+      "track_offset": 33356,
+      "index": 3,
+      "start_frame": 1159,
+      "end_frame": 1212,
+      "en": "Enjoy your stay.",
+      "pl": "Życzę miłego pobytu."
+    },
+    {
+      "track_offset": 33356,
+      "index": 4,
+      "start_frame": 1226,
+      "end_frame": 1271,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "track_offset": 33356,
+      "index": 5,
+      "start_frame": 2162,
+      "end_frame": 2303,
+      "en": "So, was there something you wanted to discuss?",
+      "pl": "Więc, czy coś chciałeś omówić?"
+    },
+    {
+      "track_offset": 33356,
+      "index": 6,
+      "start_frame": 2325,
+      "end_frame": 2370,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 33356,
+      "index": 7,
+      "start_frame": 2446,
+      "end_frame": 2564,
+      "en": "I know we're in a tatami room,\nbut there's no need to be so formal.",
+      "pl": "Wiemy, że jesteśmy w pokoju z tatami, więc nie ma potrzeby aż tak\nsię panować."
+    },
+    {
+      "track_offset": 33356,
+      "index": 8,
+      "start_frame": 2572,
+      "end_frame": 2651,
+      "en": "...Well, what's on your mind?",
+      "pl": "...No więc, co cię trapi?"
+    },
+    {
+      "track_offset": 33356,
+      "index": 9,
+      "start_frame": 2747,
+      "end_frame": 2792,
+      "en": "Tomorrow...",
+      "pl": "Jutro..."
+    },
+    {
+      "track_offset": 33356,
+      "index": 10,
+      "start_frame": 2928,
+      "end_frame": 3092,
+      "en": "I was wondering if you were going to the duel tomorrow...",
+      "pl": "Zastanawiałem się, czy wybierasz się jutro na pojedynek..."
+    }
+  ]
+}

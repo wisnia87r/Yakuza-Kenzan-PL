@@ -1,0 +1,417 @@
+{
+  "file": "uid007c00d6.msg",
+  "speakers_hint": [
+    "Mysterious Monk",
+    "Musashi"
+  ],
+  "line_count": 58,
+  "word_count": 508,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "It's time for me to bid farewell to you and this town.",
+      "pl": "Nadszedł czas, bym pożegnał się z tobą i tym miastem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Why......?",
+      "pl": "Dlaczego...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "What do you mean?\nI'm a monk who wanders the provinces.\nI can't stay here forever.",
+      "pl": "Co masz na myśli?\nJestem wędrownym mnichem.\nNie mogę tu zostać na zawsze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "But, why so suddenly......?",
+      "pl": "Ale dlaczego tak nagle...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "When you travel, it's best not to linger over goodbyes.\nEspecially for a wanderer like me.",
+      "pl": "Kiedy podróżujesz, najlepiej nie przedłużać pożegnań.\nSzczególnie dla takiego wędrowca jak ja."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Ah, that reminds me.\nThere's one last thing I want to ask you.",
+      "pl": "Ach, przypomniało mi się.\nJest jeszcze jedna rzecz, o którą chcę cię zapytać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Why did you decide to stay in this town?",
+      "pl": "Dlaczego zdecydowałeś się zostać w tym mieście?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "It's like you said before.\nI thought I might be able to start a new life here.",
+      "pl": "Tak jak mówiłem wcześniej.\nMyślałem, że mogę zacząć tu nowe życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "A new life, huh......?\nBut is that really the only reason?",
+      "pl": "Nowe życie, powiadasz...?\nAle czy to jedyny powód?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "No... it's not.",
+      "pl": "Nie... nie tylko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "I'm staying here to wait for a certain man to arrive.",
+      "pl": "Zostałem tu, by czekać na pewnego mężczyznę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "A certain man?",
+      "pl": "Pewnego mężczyznę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "The man who killed my best friend and ruined my life.",
+      "pl": "Człowieka, który zabił mojego najlepszego przyjaciela\ni zrujnował mi życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "So you're staying here to await your chance for revenge.",
+      "pl": "Więc zostałeś tu, by czekać na okazję do zemsty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "...No, it's not about revenge.",
+      "pl": "...Nie, nie chodzi o zemstę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Hm? Then what is it?",
+      "pl": "Hm? O co więc chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "I want to fight that man one more time.\nI wish to meet him again and settle the score......\nAs swordsmen.",
+      "pl": "Chcę walczyć z tym człowiekiem jeszcze raz.\nPragnę go ponownie spotkać i rozliczyć się z nim......\nJako szermierze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "As swordsmen, huh......",
+      "pl": "Jako szermierze, mówisz......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "I'm no swordsman, but let me give you some advice.",
+      "pl": "Nie jestem mistrzem miecza, ale pozwolę sobie doradzić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "What is it?",
+      "pl": "Co chcesz powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Every person is born with some kind of talent.",
+      "pl": "Każdy człowiek rodzi się z jakimś talentem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You are strong, and when it comes to swordsmanship you certainly\nhave exceptional talent.\nBut......",
+      "pl": "Jesteś silny i w sztuce miecza z pewnością masz\nwyjątkowe zdolności.\nAle..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "But?",
+      "pl": "Ale?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Talent must be honed, or it will never become genuine.",
+      "pl": "Talent trzeba hartować, inaczej nigdy nie rozwinie się\nw pełni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "That's true.",
+      "pl": "To prawda."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "But, listen, endless training and rigorous drills aren't the only\nways to hone your talent.",
+      "pl": "Lecz posłuchaj, nie tylko nieustanne treningi\ni rygorystyczne ćwiczenia\npozwalają doskonalić talent."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "If you're going to stay in this town, and if you're going to\nfight that man, then you must broaden your perspective.",
+      "pl": "Jeśli chcesz pozostać w tym mieście i jeśli zamierzasz\nwalczyć z tamtym człowiekiem, musisz poszerzyć swoje\nspojrzenie na świat."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "My perspective?",
+      "pl": "Moje spojrzenie na świat?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Keep an open mind, don't be bound by the sword.\nIf you do that, you'll develop your imagination.",
+      "pl": "Zachowaj otwarty umysł, nie pozwól, by miecz cię\nograniczał.\nJeśli to zrobisz, rozwiniesz swoją wyobraźnię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Imagination?",
+      "pl": "Wyobraźnię?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "That's right. Your own imagination. If you want to become the\nbest swordsman you can be, you have to reach that state of mind.",
+      "pl": "Właśnie. Swoją własną wyobraźnię. Jeśli chcesz zostać\nnajlepszym szermierzem, musisz osiągnąć ten stan umysłu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Perspective...... Imagination......",
+      "pl": "Horyzonty... Wyobraźnia..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "That's right. Live in this town as a kakemawari and experience\neverything it has to offer.\nWhen you do, then your talent will surely bloom.",
+      "pl": "Tak. Żyj w tym mieście jako kakemawari i doświadcz\nwszystkiego, co ma do zaoferowania.\nWtedy twój talent na pewno rozkwitnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "You'll understand in time. You will become much stronger.\nGo wild in this town! Enjoy yourself!",
+      "pl": "Zrozumiesz to z czasem. Staniesz się o wiele silniejszy.\nDaj się ponieść temu miastu! Baw się dobrze!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "That is what you must do now.\n......Miyamoto Musashi.",
+      "pl": "To właśnie powinieneś teraz zrobić.\n......Miyamoto Musashi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Huh!? How did you know......?",
+      "pl": "Co!? Skąd wiedziałeś...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "Don't tell me you thought I hadn't figured it out?",
+      "pl": "Nie mów mi, że myślałeś, że nie rozszyfrowałem tego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "No......",
+      "pl": "Nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "I pretended not to know because I was curious to find out what\nkind of man such a notorious villain really was.",
+      "pl": "Udawałem, że nie wiem, by zobaczyć, jakim człowiekiem jest\nprawdziwy tak notoryczny przestępca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "You......",
+      "pl": "Ty..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "Ah, don't worry. I won't tell anyone.",
+      "pl": "Ach, nie martw się. Nikomu o tym nie powiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "...Anyway, more importantly, don't you think you need a new\nname?",
+      "pl": "...Ale ważniejsze jest to, czy nie uważasz, że\npotrzebujesz\nnowego imienia?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Yeah, I guess......",
+      "pl": "Tak, chyba masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "Well then, let's stick with \"Kiryu\" for the surname, and I'll\npick your given name, all right?",
+      "pl": "W takim razie zostaniemy przy \"Kiryu\" jako nazwisku, a ja\nwybiorę ci imię, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "Hm? Wait a second!",
+      "pl": "Hm? Zaczekaj chwilę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 50,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "How do you know I've been using the name \"Kiryu\"?",
+      "pl": "Skąd wiesz, że używam nazwiska \"Kiryu\"?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 52,
+      "en": "Ah, well... about that...",
+      "pl": "Ach, no cóż... w tej sprawie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 53,
+      "en": "When we were drinking at the Tsuruya, you pretended to go to\nthe bathroom just so you could eavesdrop on my conversation\nwith that yujo, didn't you?",
+      "pl": "Kiedy piliśmy w Tsuruya, udawałeś, że idziesz do toalety,\nżeby podsłuchać moją rozmowę z tamtą yujo, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 54,
+      "en": "Well, yes.",
+      "pl": "Tak, to prawda."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 55,
+      "en": "You're something else...",
+      "pl": "Jesteś nie lada człowiekiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 56,
+      "en": "But hey, never mind all that. It doesn't matter!\nNow, about your given name...",
+      "pl": "Ale hej, nie przejmujmy się tym. To nieważne!\nTeraz o twoim imieniu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 57,
+      "en": "Don't try to change the subject.",
+      "pl": "Nie próbuj zmieniać tematu."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "file": "uid01b00070.msg",
+  "speakers_hint": [
+    "Suzukaze",
+    "Disheveled Man",
+    "00b0006f"
+  ],
+  "line_count": 9,
+  "word_count": 102,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I think that's all for today...",
+      "pl": "Myślę, że na dziś to wszystko..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey!\nThe money you gave me today isn't nearly enough!",
+      "pl": "Hej!\nKwota, którą mi dzisiaj dałeś, jest za mała!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But I just gave you some the other day...\nWhy do you need more already...?",
+      "pl": "Ale niedawno ci już coś dałem...\nDlaczego znowu potrzebujesz pieniędzy...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I've got debts with all sorts of people, I don't have a choice!\nBesides, the guy I gotta pay back today is an oyabun with a\nwhole mountain of thugs under his command!",
+      "pl": "Mam długi u różnych ludzi, nie mam wyboru!\nPoza tym, komu muszę dzisiaj zapłacić, to oyabun z\ncałą górą opryszków pod swoim dowództwem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "If I don't scrape together 100両 by the end of the day,\nI'm done for! He's going to kill me!",
+      "pl": "Jeśli do końca dnia nie uzbieram 100 ryo,\nskończy się dla mnie źle! Zabije mnie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Huh?\nT-That's...",
+      "pl": "Hę?\nT-To..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You're the only one I can turn to!\nC'mon!",
+      "pl": "Jesteś jedyną osobą, do której mogę się zwrócić!\nNo dalej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "No...",
+      "pl": "Nie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Tch!\nFine, have it your way!",
+      "pl": "Tch!\nDobrze, niech będzie po twojemu!"
+    }
+  ]
+}

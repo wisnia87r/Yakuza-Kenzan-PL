@@ -1,0 +1,64 @@
+{
+  "file": "uid017c0476.msg",
+  "speakers_hint": [],
+  "line_count": 8,
+  "word_count": 163,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Instructions for Tokkuri Toppling",
+      "pl": "Instrukcja gry w zbijanie tokkuri"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "In this game, players take turns throwing a ball down a \"lane\" to\nknock over ten tokkuri lined up at the end.",
+      "pl": "W tej grze gracze na zmianę rzucają kulą w \"alei\", aby\nzbijać dziesięć ustawionych na końcu tokkuri."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Use <Sign:32> to adjust your position. Press <Sign:D> to confirm.\nDuring this set-up phase, you can press <Sign:1> to change which\ntype of ball you use.",
+      "pl": "Użyj <Sign:32>, aby dostosować swoją pozycję. Naciśnij <Sign:D>, aby\nzatwierdzić. Podczas tej fazy ustawiania możesz nacisnąć\n<Sign:1>, aby zmienić rodzaj używanej kuli."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Press <Sign:D> to set the throwing power.\nThe lower end of the gauge indicates the throw will be weak,\nwhile the higher end indicates a powerful throw.",
+      "pl": "Naciśnij <Sign:D>, aby ustawić siłę rzutu.\nNiższa część wskaźnika oznacza słaby rzut, a wyższa –\nmocny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Press <Sign:D> to set the throwing direction.",
+      "pl": "Naciśnij <Sign:D>, aby ustawić kierunek rzutu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "After confirming aim and power, press <Sign:6> and <Sign:4>\nto apply left and right spin to the ball.\n*Spin cannot be applied when the ball has left your hands.",
+      "pl": "Po potwierdzeniu celowania i siły naciśnij <Sign:6> i <Sign:4>, aby\nnadać kuli rotację w lewo lub w prawo.\n*Rotacji nie można zastosować po wypuszczeniu kuli."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "If any tokkuri remain standing after your first throw,\nyou will get another chance to knock them down.",
+      "pl": "Jeśli po pierwszym rzucie pozostaną jeszcze tokkuri,\nmasz kolejną szansę, aby je zbijać."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Players take turns throwing the ball and compete to see\nwho can knock the most tokkuri down.\nIf the game ends in a tie, an extra round will be played.",
+      "pl": "Gracze rzucają kulą na zmianę i rywalizują, aby\nsprawdzić, kto zbije najwięcej tokkuri.\nW przypadku remisu rozegrana zostanie dodatkowa runda."
+    }
+  ]
+}

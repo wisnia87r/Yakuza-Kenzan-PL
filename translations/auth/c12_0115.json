@@ -1,0 +1,345 @@
+{
+  "cutscene": "c12_0115",
+  "par_file": "USRDIR/bin/auth/c12_0115/c12_0115.par",
+  "cmn_par": "C12_0115_cmn.par",
+  "line_count": 42,
+  "word_count": 301,
+  "entries": [
+    {
+      "track_offset": 13760,
+      "index": 0,
+      "start_frame": 136,
+      "end_frame": 200,
+      "en": "Go, Musashi.",
+      "pl": "No, Musashiego!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 1,
+      "start_frame": 258,
+      "end_frame": 346,
+      "en": "Hurry up and save Haruka.",
+      "pl": "Pośpiesz się i uratuj Harukę!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 2,
+      "start_frame": 355,
+      "end_frame": 400,
+      "en": "Right.",
+      "pl": "Tak jest."
+    },
+    {
+      "track_offset": 13760,
+      "index": 3,
+      "start_frame": 521,
+      "end_frame": 564,
+      "en": "Kojiro!",
+      "pl": "Kojiro!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 4,
+      "start_frame": 578,
+      "end_frame": 657,
+      "en": "Are you all right!? Kojiro!",
+      "pl": "Czy wszystko w porządku, Kojiro?"
+    },
+    {
+      "track_offset": 13760,
+      "index": 5,
+      "start_frame": 764,
+      "end_frame": 892,
+      "en": "What a touching friendship you have there! Kojiro!",
+      "pl": "Jaka wzruszająca przyjaźń! Kojiro!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 6,
+      "start_frame": 895,
+      "end_frame": 929,
+      "en": "Haruka!",
+      "pl": "Haruka!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 7,
+      "start_frame": 931,
+      "end_frame": 976,
+      "en": "Uncle Kaz!",
+      "pl": "Wujku Kaz!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 8,
+      "start_frame": 1004,
+      "end_frame": 1125,
+      "en": "Isn't it a little late to be losing your way now, Kojiro!?",
+      "pl": "Czy nie za późno, żeby się zgubić, Kojiro?"
+    },
+    {
+      "track_offset": 13760,
+      "index": 9,
+      "start_frame": 1493,
+      "end_frame": 1652,
+      "en": "If you refuse to fight for me, I have no more use for you!",
+      "pl": "Jeśli odmówisz walczyć po mojej stronie, nie będę cię\npotrzebował!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 10,
+      "start_frame": 1699,
+      "end_frame": 1761,
+      "en": "Damn it...!",
+      "pl": "Cholera!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 11,
+      "start_frame": 1763,
+      "end_frame": 1929,
+      "en": "If only you were content with remaining in my shadow...",
+      "pl": "Gdybyś zadowolił się pozostaniem w moim cieniu..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 12,
+      "start_frame": 1932,
+      "end_frame": 2084,
+      "en": "Instead, you let your obsession with something as\ntrivial as \"The Way of the Sword\" bring you to this!",
+      "pl": "Zamiast tego pozwoliłeś obsesji na punkcie tak\nbanalnej rzeczy jak „Droga Miecza” doprowadzić się do tego!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 13,
+      "start_frame": 2084,
+      "end_frame": 2214,
+      "en": "Now repent! Repent your pathetic life!",
+      "pl": "Pokutuj! Pokutuj za swoje nędzne życie!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 14,
+      "start_frame": 2250,
+      "end_frame": 2314,
+      "en": "Tenkai...!",
+      "pl": "Tenkai...!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 15,
+      "start_frame": 2380,
+      "end_frame": 2458,
+      "en": "What are you doing...!?",
+      "pl": "Co ty robisz?!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 16,
+      "start_frame": 2472,
+      "end_frame": 2615,
+      "en": "Do you really think you can stand against me alone!?",
+      "pl": "Naprawdę myślisz, że dasz radę stanąć przeciwko mnie samemu?"
+    },
+    {
+      "track_offset": 13760,
+      "index": 17,
+      "start_frame": 2617,
+      "end_frame": 2817,
+      "en": "I'll make you pay... for mocking my friend's way of life!",
+      "pl": "Zapłacisz za to, że drwisz z drogi życia mojego przyjaciela!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 18,
+      "start_frame": 2838,
+      "end_frame": 2940,
+      "en": "Idiot! You call him a friend!?",
+      "pl": "Idioto! Mówisz o nim jak o przyjacielu?!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 19,
+      "start_frame": 2943,
+      "end_frame": 3121,
+      "en": "A friendship made in battle is nothing more than a facade!",
+      "pl": "Przyjaźń zrodzona w bitwie to tylko pozory!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 20,
+      "start_frame": 3170,
+      "end_frame": 3286,
+      "en": "D-Don't do it... Musashi...",
+      "pl": "N-Nie rób tego... Musashi..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 21,
+      "start_frame": 3379,
+      "end_frame": 3437,
+      "en": "It's impossible...",
+      "pl": "To niemożliwe..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 22,
+      "start_frame": 3494,
+      "end_frame": 3556,
+      "en": "There's no way you can win.",
+      "pl": "Nie masz żadnych szans na zwycięstwo."
+    },
+    {
+      "track_offset": 13760,
+      "index": 23,
+      "start_frame": 3591,
+      "end_frame": 3723,
+      "en": "...Run away! Musashi!",
+      "pl": "...Uciekaj! Musashi!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 24,
+      "start_frame": 3730,
+      "end_frame": 3925,
+      "en": "If I run away now... our fight will have been for nothing.",
+      "pl": "Jeśli teraz ucieknę... cała nasza walka pójdzie na marne."
+    },
+    {
+      "track_offset": 13760,
+      "index": 25,
+      "start_frame": 3941,
+      "end_frame": 4016,
+      "en": "But, it's^!",
+      "pl": "Ale to^!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 26,
+      "start_frame": 4017,
+      "end_frame": 4204,
+      "en": "Today, on this island, I will put an end to the life of Miyamoto Musashi...",
+      "pl": "Dziś, na tej wyspie, po zakończę życie Miyamoto Musashiego..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 27,
+      "start_frame": 4233,
+      "end_frame": 4354,
+      "en": "I've chosen to live the rest of my life as Kiryu Kazumanosuke.",
+      "pl": "Wybrałem życie jako Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 13760,
+      "index": 28,
+      "start_frame": 4448,
+      "end_frame": 4554,
+      "en": "...I won't abandon Haruka here.",
+      "pl": "...Nie zostawię Haruki."
+    },
+    {
+      "track_offset": 13760,
+      "index": 29,
+      "start_frame": 4564,
+      "end_frame": 4949,
+      "en": "If I did, all our time together, all the time I lived\nas Kiryu Kazumanosuke, would be nothing but a lie.",
+      "pl": "Gdybym to zrobił, cały nasz wspólnie spędzony czas i całe moje\nżycie jako Kiryu Kazumanosuke byłoby kłamstwem."
+    },
+    {
+      "track_offset": 13760,
+      "index": 30,
+      "start_frame": 4973,
+      "end_frame": 5124,
+      "en": "...I want Haruka to remember who I was.",
+      "pl": "...Chcę, żeby Haruka pamiętała, kim byłem."
+    },
+    {
+      "track_offset": 13760,
+      "index": 31,
+      "start_frame": 5181,
+      "end_frame": 5313,
+      "en": "To remember the life of Miyamoto Musashi...",
+      "pl": "Żeby pamiętała życie Miyamoto Musashiego..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 32,
+      "start_frame": 5418,
+      "end_frame": 5747,
+      "en": "A man who believed only in the sword, who stayed true to\nhis own spirit to the very end, and never gave up.",
+      "pl": "Człowieka, który wierzył tylko w miecz, który pozostał wierny\nduchem aż do końca i nigdy się nie poddawał."
+    },
+    {
+      "track_offset": 13760,
+      "index": 33,
+      "start_frame": 5771,
+      "end_frame": 5860,
+      "en": "If I don't see this through...",
+      "pl": "Jeśli tego nie dokończę..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 34,
+      "start_frame": 5863,
+      "end_frame": 5988,
+      "en": "I have no right to live as Kiryu Kazumanosuke.",
+      "pl": "Nie mam prawa żyć jako Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 13760,
+      "index": 35,
+      "start_frame": 5997,
+      "end_frame": 6161,
+      "en": "So what's it going to be!?\nNow's your chance to run away!",
+      "pl": "Więc jak się zdecydujesz!?\nTeraz masz szansę uciec!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 36,
+      "start_frame": 6172,
+      "end_frame": 6253,
+      "en": "Nankobo Tenkai...",
+      "pl": "Nankobo Tenkai..."
+    },
+    {
+      "track_offset": 13760,
+      "index": 37,
+      "start_frame": 6259,
+      "end_frame": 6327,
+      "en": "I will kill you!",
+      "pl": "Zabiję cię!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 38,
+      "start_frame": 6328,
+      "end_frame": 6426,
+      "en": "Kill you, and take Haruka back!",
+      "pl": "Zabiję cię i odbiorę Harukę!"
+    },
+    {
+      "track_offset": 13760,
+      "index": 39,
+      "start_frame": 6470,
+      "end_frame": 6539,
+      "en": "W-What!?",
+      "pl": "C-Co!?"
+    },
+    {
+      "track_offset": 13760,
+      "index": 40,
+      "start_frame": 6542,
+      "end_frame": 6642,
+      "en": "Miyamoto Musashi ^ \"Two Heavens as One\"!",
+      "pl": "Miyamoto Musashi ^ „Dwa Nieba w Jedności!”"
+    },
+    {
+      "track_offset": 13760,
+      "index": 41,
+      "start_frame": 6664,
+      "end_frame": 6733,
+      "en": "Prepare yourself, Tenkai!",
+      "pl": "Przygotuj się, Tenkai!"
+    }
+  ]
+}

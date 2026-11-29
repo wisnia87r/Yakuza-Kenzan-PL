@@ -1,0 +1,185 @@
+{
+  "file": "uid004c0011.msg",
+  "speakers_hint": [
+    "Receptionist"
+  ],
+  "line_count": 25,
+  "word_count": 168,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That's too bad.\nPlease come back and try again.",
+      "pl": "Szkoda to słyszeć.\nProszę wróć i spróbuj jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Congratulations!\nHere's your prize money and your reward.",
+      "pl": "Gratulacje!\nOto twoja nagroda pieniężna i zarobek."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Congratulations, Musashi-sama.\nYou've defeated all the other contestants.",
+      "pl": "Gratulacje, Musashi-sama.\nPokonałeś wszystkich pozostałych zawodników."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "We'd like to give you this in celebration of your achievements.",
+      "pl": "Chcielibyśmy ci to podarować z okazji twoich osiągnięć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>Ganryu Bokuto<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bokuto Ganryu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Welcome.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "This is your first time visiting here, right?",
+      "pl": "Czy to twoja pierwsza wizyta?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "These are the rules for the arena.\nPlease read over them carefully.",
+      "pl": "Oto zasady areny.\nProszę je uważnie przeczytać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Your registration is now complete.",
+      "pl": "Twoja rejestracja została zakończona."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "The effects of any equipped armor will be disabled.\nPlease be aware of that.",
+      "pl": "Efekty założonej zbroi zostaną wyłączone.\nProszę o tym pamiętać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Now then, please select a tournament.",
+      "pl": "Teraz wybierz turniej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Good luck.",
+      "pl": "Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Please come back again.",
+      "pl": "Proszę wróć."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Welcome back.",
+      "pl": "Witaj ponownie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "What would you like to do?",
+      "pl": "Co chcesz zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "The effects of any equipped armor will be disabled.\nPlease be aware of that.",
+      "pl": "Efekty założonej zbroi zostaną wyłączone.\nProszę o tym pamiętać."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Now then, please select a tournament.",
+      "pl": "Teraz wybierz turniej."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Good luck.",
+      "pl": "Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Please come back again.",
+      "pl": "Proszę wróć."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "These are the rules of the Hozoin.",
+      "pl": "Oto zasady szkoły Hozoin."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "These are the general rules of the Hozoin, there are also special\nrules for each tournament.",
+      "pl": "To ogólne zasady szkoły Hozoin. Każdy turniej ma też swoje\nindywidualne reguły."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "These are the character profiles of all the other participants.",
+      "pl": "Tutaj znajdziesz profile wszystkich pozostałych\nuczestników."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Select A Tournament",
+      "pl": "Wybierz Turniej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "View Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "View Opponent Information",
+      "pl": "Zobacz informacje o przeciwnikach"
+    }
+  ]
+}

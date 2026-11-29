@@ -1,0 +1,33 @@
+{
+  "file": "uid0002014e.msg",
+  "speakers_hint": [
+    "Pale Man",
+    "Healthy Looking Man",
+    "Pharmacy Regular"
+  ],
+  "line_count": 3,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I don't feel so good today.",
+      "pl": "Dziś jakoś mi nie po drodze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Why don't ya try going to the pharmacy over there?",
+      "pl": "Może spróbuj zajrzeć do apteki na rogu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "They've got lots of effective medicine!",
+      "pl": "Mają tam sporo skutecznych lekarstw!"
+    }
+  ]
+}

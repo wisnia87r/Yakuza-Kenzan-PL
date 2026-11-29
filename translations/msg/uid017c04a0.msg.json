@@ -1,0 +1,40 @@
+{
+  "file": "uid017c04a0.msg",
+  "speakers_hint": [
+    "Palanquin Carrier Tetsutaro",
+    "Palanquin Carrier Yoshinosuke",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 13,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Here we are...",
+      "pl": "Dotarliśmy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Nagayamachi!!",
+      "pl": "...do Nagayamachi!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Thanks for ridin' with us!",
+      "pl": "Dzięki, że z nami podróżujesz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

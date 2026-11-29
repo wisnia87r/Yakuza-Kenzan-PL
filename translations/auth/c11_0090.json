@@ -1,0 +1,57 @@
+{
+  "cutscene": "c11_0090",
+  "par_file": "USRDIR/bin/auth/c11_0090/c11_0090.par",
+  "cmn_par": "C11_0090_cmn.par",
+  "line_count": 6,
+  "word_count": 30,
+  "entries": [
+    {
+      "track_offset": 34328,
+      "index": 0,
+      "start_frame": 267,
+      "end_frame": 325,
+      "en": "Marvellous dual sword technique...",
+      "pl": "Wspaniała technika walki dwoma mieczami..."
+    },
+    {
+      "track_offset": 34328,
+      "index": 1,
+      "start_frame": 336,
+      "end_frame": 433,
+      "en": "Looks like you really are Miyamoto Musashi-dono.",
+      "pl": "Wygląda na to, że naprawdę jesteś Miyamoto Musashi-dono."
+    },
+    {
+      "track_offset": 34328,
+      "index": 2,
+      "start_frame": 503,
+      "end_frame": 555,
+      "en": "Ah, pardon me.",
+      "pl": "Przepraszam."
+    },
+    {
+      "track_offset": 34328,
+      "index": 3,
+      "start_frame": 558,
+      "end_frame": 711,
+      "en": "I am Yagyu Hyogonosuke, grandson of Yagyu Sekishusai.",
+      "pl": "Jestem Yagyu Hyogonosuke, wnuk Yagyu Sekishusai."
+    },
+    {
+      "track_offset": 34328,
+      "index": 4,
+      "start_frame": 717,
+      "end_frame": 797,
+      "en": "Sekishusai wishes to speak with you.",
+      "pl": "Sekishusai pragnie z tobą porozmawiać."
+    },
+    {
+      "track_offset": 34328,
+      "index": 5,
+      "start_frame": 1025,
+      "end_frame": 1077,
+      "en": "Follow me.",
+      "pl": "Chodź za mną."
+    }
+  ]
+}

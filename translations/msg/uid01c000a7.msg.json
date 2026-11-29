@@ -1,0 +1,25 @@
+{
+  "file": "uid01c000a7.msg",
+  "speakers_hint": [
+    "Glory-Seeking Ronin",
+    "018301dd"
+  ],
+  "line_count": 2,
+  "word_count": 9,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ahhhhhhhhhhh! S-Someone save me~!",
+      "pl": "Aaaaaaaaaaa! P-Pomocy, ratunku~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "T-The onryo... I-It's really here!",
+      "pl": "T-Ten onryo... Ona naprawdę tu jest!"
+    }
+  ]
+}

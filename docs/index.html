@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yakuza: Kenzan! PL — Edytor Spolszczenia Społeczności</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="crest">龍</span>
+        <div>
+          <h1>Yakuza: Kenzan! <span class="badge-pl">PL</span></h1>
+          <p class="subtitle">Społecznościowy edytor spolszczenia — poprawiaj dialogi i wysyłaj do akceptacji</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="btn btn-ghost" href="https://github.com/wisnia87r/Yakuza-Kenzan-PL#instrukcja-instalacji-krok-po-kroku" target="_blank" rel="noopener">
+          📖 Jak zainstalować w grze?
+        </a>
+        <button id="btnOpenQueue" class="btn btn-primary" type="button">
+          📤 Wyślij poprawki (<span id="queueCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Status / stats bar -->
+    <section class="status-bar">
+      <div id="loadStatus" class="status-pill">⏳ Ładowanie bazy tłumaczenia…</div>
+      <div id="statsInfo" class="stats-text"></div>
+    </section>
+
+    <!-- Search & filters -->
+    <section class="controls-card">
+      <div class="search-row">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Szukaj po tekście polskim, angielskim, imieniu postaci (np. Kiryu, Haruka, Gion) lub nazwie pliku…"
+          autocomplete="off"
+        />
+        <select id="searchField" title="Zakres wyszukiwania">
+          <option value="all">Szukaj wszędzie</option>
+          <option value="pl">Tylko polski tekst</option>
+          <option value="en">Tylko angielski oryginał</option>
+          <option value="ctx">Postać / plik</option>
+        </select>
+      </div>
+
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-cat="all">Wszystkie</button>
+        <button class="tab" data-cat="msg">Dialogi i zadania</button>
+        <button class="tab" data-cat="auth">Przerywniki (Cutscenki)</button>
+        <button class="tab" data-cat="tables">Przedmioty, skille, słownik</button>
+        <button class="tab" data-cat="misc">Menu, listy, sklepy, minigry</button>
+        <button class="tab tab-edited" data-cat="edited">Moje poprawki (<span id="tabEditedCount">0</span>)</button>
+      </div>
+    </section>
+
+    <!-- Results list -->
+    <section class="results-header">
+      <div id="resultsCount">Wpisz frazę powyżej lub wybierz kategorię, aby przeglądać teksty.</div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+
+    <section id="resultsList" class="results-list"></section>
+
+    <section class="results-footer">
+      <div class="pagination" id="paginationBottom"></div>
+    </section>
+  </main>
+
+  <!-- Edit modal -->
+  <div id="editModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="editModal"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <h2 id="editTitle">Edytuj kwestię</h2>
+          <div id="editMeta" class="meta-line"></div>
+        </div>
+        <button class="icon-btn" data-close="editModal" title="Zamknij">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="field-group">
+          <label>Oryginał angielski (EN):</label>
+          <pre id="editEn" class="readonly-box"></pre>
+        </div>
+
+        <div class="field-group">
+          <div class="label-row">
+            <label for="editPl">Twoja poprawiona wersja polska (PL):</label>
+            <div class="quick-tools">
+              <button id="btnWrapText" class="btn-mini" type="button" title="Automatycznie zawiń długi tekst do maks. 3 linii po 62 znaki">↩ Zawiń do 3 linii</button>
+              <button id="btnRestoreOrig" class="btn-mini" type="button" title="Przywróć wersję z repozytorium">↺ Przywróć oryginał</button>
+            </div>
+          </div>
+          <textarea id="editPl" rows="4" spellcheck="true"></textarea>
+          <div id="editMetrics" class="metrics-bar"></div>
+          <div id="editValidation" class="validation-box"></div>
+        </div>
+
+        <!-- Live in-game Kenzan dialogue box preview -->
+        <div class="field-group">
+          <label>Podgląd w ramce dialogowej z gry:</label>
+          <div class="kenzan-preview">
+            <div class="kenzan-speaker" id="previewSpeaker">Kiryu</div>
+            <div class="kenzan-divider"></div>
+            <div class="kenzan-text" id="previewText"></div>
+          </div>
+        </div>
+
+        <!-- Context lines -->
+        <div class="field-group">
+          <button id="btnToggleContext" class="btn-mini" type="button">👁 Pokaż sąsiednie kwestie w tej scenie (kontekst)</button>
+          <div id="contextBox" class="context-box hidden"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button class="btn btn-ghost" data-close="editModal" type="button">Anuluj</button>
+        <button id="btnSaveEdit" class="btn btn-primary" type="button">💾 Zapisz do listy poprawek</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Submit Queue Modal -->
+  <div id="queueModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close="queueModal"></div>
+    <div class="modal-panel modal-wide">
+      <div class="modal-head">
+        <div>
+          <h2>📤 Wyślij poprawki do akceptacji</h2>
+          <p class="meta-line">Po kliknięciu przycisku otworzy się gotowe zgłoszenie na GitHubie (<code>wisnia87r/Yakuza-Kenzan-PL</code>). Gdy opiekun projektu je zaakceptuje, zmiany automatycznie trafią do głównego spolszczenia!</p>
+        </div>
+        <button class="icon-btn" data-close="queueModal" title="Zamknij">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="author-row">
+          <div class="field-group">
+            <label for="authorNick">Twój nick (opcjonalnie — do podziękowań w historii zmian):</label>
+            <input id="authorNick" type="text" placeholder="np. JanKowalski" />
+          </div>
+          <div class="field-group">
+            <label for="authorNote">Krótki opis poprawek (opcjonalnie):</label>
+            <input id="authorNote" type="text" placeholder="np. Poprawki literówek w 1. rozdziale w Gion" />
+          </div>
+        </div>
+
+        <div id="queueList" class="queue-list"></div>
+
+        <div id="copyFallback" class="copy-fallback hidden">
+          <div class="alert-info">
+            Masz dużo poprawek — treść zgłoszenia została automatycznie <strong>skopiowana do schowka</strong>!
+            W oknie GitHuba, które się otworzy, wystarczy nacisnąć <kbd>Ctrl</kbd>+<kbd>V</kbd> w polu opisu i kliknąć <strong>Submit new issue</strong>.
+          </div>
+          <textarea id="issueBodyPreview" rows="6" readonly></textarea>
+        </div>
+      </div>
+
+      <div class="modal-foot space-between">
+        <div class="foot-left">
+          <button id="btnClearQueue" class="btn btn-danger-ghost" type="button">🗑 Wyczyść listę</button>
+          <button id="btnCopyIssue" class="btn btn-ghost" type="button">📋 Kopiuj treść zgłoszenia</button>
+          <button id="btnDownloadJson" class="btn btn-ghost" type="button">⬇ Pobierz JSON</button>
+        </div>
+        <div class="foot-right">
+          <button class="btn btn-ghost" data-close="queueModal" type="button">Zamknij</button>
+          <button id="btnSubmitGithub" class="btn btn-primary" type="button">🚀 Wyślij do akceptacji na GitHub</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    Spolszczenie społecznościowe <strong>Like a Dragon: Kenzan! (Yakuza: Kenzan!)</strong> ·
+    <a href="https://github.com/wisnia87r/Yakuza-Kenzan-PL" target="_blank" rel="noopener">Repozytorium GitHub</a> ·
+    Projekt nie zawiera oryginalnych plików gry firmy SEGA.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

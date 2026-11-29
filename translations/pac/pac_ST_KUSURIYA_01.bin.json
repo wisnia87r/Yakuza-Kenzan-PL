@@ -1,0 +1,70 @@
+{
+  "file": "pac_ST_KUSURIYA_01.bin",
+  "count": 8,
+  "entries": [
+    {
+      "entry_idx": 10,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "How are ya feelin'?",
+      "pl": "Jak się pan miewa?"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Do you have anything for back pain?",
+      "pl": "Czy macie coś na ból pleców?"
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "My daughter has an awful fever...",
+      "pl": "Moja córka ma okropną gorączkę..."
+    },
+    {
+      "entry_idx": 16,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I need medicine, but I don't have any money...",
+      "pl": "Potrzebuję lekarstwa, ale nie mam pieniędzy..."
+    },
+    {
+      "entry_idx": 18,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I haven't been feeling well lately...",
+      "pl": "Ostatnio źle się czuję..."
+    },
+    {
+      "entry_idx": 19,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "The pharmacist here really knows his stuff...",
+      "pl": "Ten farmaceuta naprawdę się na tym zna..."
+    },
+    {
+      "entry_idx": 21,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What can I help you with?",
+      "pl": "W czym mogę pomóc?"
+    },
+    {
+      "entry_idx": 22,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I understand, please take a seat\nwhile I get the medicine...",
+      "pl": "Rozumiem, proszę usiąść,\npóki nie znajdę lekarstwa..."
+    }
+  ]
+}

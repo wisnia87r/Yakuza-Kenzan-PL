@@ -1,0 +1,2870 @@
+{
+  "file": "item_s.bin",
+  "count": 358,
+  "entries": [
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Locker Key",
+      "pl": "Klucz do szafki"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Travel Permit",
+      "pl": "Pozwolenie na podróż"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Work Request Form",
+      "pl": "Formularz zlecenia"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Koetsu's Treasure",
+      "pl": "Skarb Koetsu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Kasumi Fan",
+      "pl": "Wachlarz Kasumi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Collection Money (Arigataya Market)",
+      "pl": "Zebrane pieniądze (Targ Arigataya)"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Collection Money (Tenguya Drugs)",
+      "pl": "Zebrane pieniądze (Tenguya - narkotyki)"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Collection Money (Ebisuya Pawn)",
+      "pl": "Zebrane pieniądze (Lombard Ebisuya)"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Letter of Recommendation",
+      "pl": "List rekomendacyjny"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Watchtower Key",
+      "pl": "Klucz do wieży strażniczej"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Shokichi's Payment",
+      "pl": "Zapłata od Shokichiego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Monk's Bag",
+      "pl": "Torba mnicha"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Boiled Egg",
+      "pl": "Jajko na twardo"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Magic Coin Purse",
+      "pl": "Magiczna sakiewka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Fullness Gourd",
+      "pl": "Dynia sytości"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Telepathy Box",
+      "pl": "Pudełko telepatyczne"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Washi",
+      "pl": "Papier japoński"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Rake",
+      "pl": "Grabie"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Bamboo Sticks",
+      "pl": "Bambusowe kije"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Scrap of Paper",
+      "pl": "Strzęp papieru"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Paintbrush",
+      "pl": "Pędzel do malowania"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Inkwell",
+      "pl": "Kałamarz"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Painting of Swimming Fish",
+      "pl": "Obraz pływających ryb"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Painting of a Snake",
+      "pl": "Obraz węża"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Painting of a Swallow",
+      "pl": "Obraz jaskółki"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Painting of a Flying Squirrel",
+      "pl": "Obraz wiewiórki"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Painting of a Playful Cat",
+      "pl": "Obraz figlarnego kota"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Painting of a Kite",
+      "pl": "Obraz latawca"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Painting of a Rampaging Bull",
+      "pl": "Obraz szalejącego byka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Diagram of a Fly's Anatomy",
+      "pl": "Schemat anatomii muchy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Schematic of a Clock",
+      "pl": "Schemat zegara"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Painting of a Monkey",
+      "pl": "Obraz małpy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Portrait of a Beauty",
+      "pl": "Portret Ukochanej"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Painting of a Running Bull",
+      "pl": "Obraz Pędzącego Byka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Painting of a Sleeping Cat",
+      "pl": "Obraz Śpiącego Kota"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Painting of a Meditating Monk",
+      "pl": "Obraz Medytującego Mnicha"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Crude Painting of Yamata no Orochi",
+      "pl": "Niedbały Obraz Yamata no Orochi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Painting of a Coiled Dragon",
+      "pl": "Obraz Skręconego Smoka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Painting of a Wolf",
+      "pl": "Obraz Wilka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Painting of a Dog",
+      "pl": "Obraz Psa"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Ascending Fish",
+      "pl": "Sztuka Ukrytego Ostrza - Wznosząca się Ryba"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Soundless Serpent",
+      "pl": "Sztuka Ukrytego Ostrza - Bezgłośny Wąż"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Diving Swallow",
+      "pl": "Sztuka Ukrytego Ostrza - Nurzająca się Jaskółka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Spectacular Squirrel",
+      "pl": "Sztuka Ukrytego Ostrza - Wspaniała Wiewiórka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Oblivious Cat",
+      "pl": "Sztuka Ukrytego Ostrza - Nieświadomy Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Snatching Kite",
+      "pl": "Sztuka Ukrytego Ostrza - Chwytający Jastrząb"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Hidden Blade Artwork - Raging Bull",
+      "pl": "Sztuka Ukrytego Ostrza - Wściekły Byk"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Heavy Sword Artwork - Fly Swatter",
+      "pl": "Sztuka Ciężkiego Miecza - Łapacz Much"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Heavy Sword Artwork - Karakuri Spin",
+      "pl": "Sztuka Ciężkiego Miecza - Karakuri Wir"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Heavy Sword Artwork - Monkey Drop",
+      "pl": "Sztuka Ciężkiego Miecza - Upadek Małpy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Certain Death Artwork - True Dual Sword Dance",
+      "pl": "Sztuka Pewnej Śmierci - Prawdziwy Taniec Podwójnego Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Certain Death Artwork - Devastating Duo",
+      "pl": "Sztuka Pewnej Śmierci - Niszczycielski Duet"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Certain Death Artwork - Dancing Cat",
+      "pl": "Sztuka Pewnej Śmierci - Tańczący Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 53,
+      "flg": 0,
+      "en": "Certain Death Artwork - Enmei",
+      "pl": "Sztuka Pewnej Śmierci - Enmei"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 54,
+      "flg": 0,
+      "en": "Certain Death Artwork - Orochi Bladestorm",
+      "pl": "Sztuka Pewnej Śmierci - Wichura Oroczy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 55,
+      "flg": 0,
+      "en": "Fang and Blade Artwork - Dragon Catch",
+      "pl": "Sztuka Kła i Ostrza - Chwyt Smoka"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 56,
+      "flg": 0,
+      "en": "Fang and Blade Artwork - Illusory Wolf",
+      "pl": "Sztuka Kła i Ostrza - Iluzoryczny Wilk"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 57,
+      "flg": 0,
+      "en": "Fang and Blade Artwork - Two Bones",
+      "pl": "Sztuka Kła i Ostrza - Dwie Kości"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 58,
+      "flg": 0,
+      "en": "Gion Martial Arts Training Manual - Fist Reversal",
+      "pl": "Podręcznik Sztuk Walki Gion - Odwrócenie Ciosu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 59,
+      "flg": 0,
+      "en": "Gion Martial Arts Training Manual - Swordless Catch",
+      "pl": "Podręcznik Sztuk Walki Gion - Chwyt Bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 60,
+      "flg": 0,
+      "en": "Gion Martial Arts Training Manual - Bowl Crusher",
+      "pl": "Podręcznik Sztuk Walki Gion - Kruszyciel Miski"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 61,
+      "flg": 0,
+      "en": "Gion Martial Arts Training Manual - Shot Stopper",
+      "pl": "Podręcznik Sztuk Walki Gion - Zatrzymać Strzał"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 62,
+      "flg": 0,
+      "en": "Gion Martial Arts Training Manual - Swordless Justice",
+      "pl": "Podręcznik Sztuk Walki Gion - Sprawiedliwość Bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 63,
+      "flg": 0,
+      "en": "Red Book",
+      "pl": "Czerwona Księga"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 64,
+      "flg": 0,
+      "en": "Lewd Heisuke's Package",
+      "pl": "Pakiet Lewd Heisuke"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 65,
+      "flg": 0,
+      "en": "Pleasure Shop's Payment",
+      "pl": "Zapłata z Domu Rozkoszy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 66,
+      "flg": 0,
+      "en": "Udon Flour",
+      "pl": "Mąka do Udon"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 67,
+      "flg": 0,
+      "en": "Syrup",
+      "pl": "Syrop"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 68,
+      "flg": 0,
+      "en": "Egg",
+      "pl": "Jajko"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 69,
+      "flg": 0,
+      "en": "Sugar",
+      "pl": "Cukier"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 70,
+      "flg": 0,
+      "en": "Dull Iron Sword",
+      "pl": "Zardzewiały Miecz"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 71,
+      "flg": 0,
+      "en": "Sasemon's Letter",
+      "pl": "List od Sasemona"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 72,
+      "flg": 0,
+      "en": "Togarashi Set",
+      "pl": "Zestaw Togarashi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 73,
+      "flg": 0,
+      "en": "Voided Contract",
+      "pl": "Unieważniona Umowa"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 74,
+      "flg": 0,
+      "en": "Mysterious Small Tengu Mask",
+      "pl": "Tajemnicza Mała Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 75,
+      "flg": 0,
+      "en": "Mysterious Raven Tengu Mask",
+      "pl": "Tajemnicza Maska Kruka Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 76,
+      "flg": 0,
+      "en": "Mysterious Tengu Mask",
+      "pl": "Tajemnicza Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 77,
+      "flg": 0,
+      "en": "Mysterious Great Tengu Mask",
+      "pl": "Tajemnicza Wielka Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 78,
+      "flg": 0,
+      "en": "Small Tengu Mask",
+      "pl": "Mała Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 79,
+      "flg": 0,
+      "en": "Raven Tengu Mask",
+      "pl": "Maska Kruka Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 80,
+      "flg": 0,
+      "en": "Tengu Mask",
+      "pl": "Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 81,
+      "flg": 0,
+      "en": "Great Tengu Mask",
+      "pl": "Wielka Maska Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 82,
+      "flg": 0,
+      "en": "Wooden Tags",
+      "pl": "Drewniane Tabliczki"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 83,
+      "flg": 0,
+      "en": "Mahjong Sticks",
+      "pl": "Kostki do Mahjonga"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 84,
+      "flg": 0,
+      "en": "Majima's Sword",
+      "pl": "Miecz Majimy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 85,
+      "flg": 0,
+      "en": "Yellow Oni's Key",
+      "pl": "Klucz Żółtego Oniego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 86,
+      "flg": 0,
+      "en": "Black Oni's Key",
+      "pl": "Klucz Czarnego Oniego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 87,
+      "flg": 0,
+      "en": "White Oni's Key",
+      "pl": "Klucz Białego Oniego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 88,
+      "flg": 0,
+      "en": "Blue Oni's Key",
+      "pl": "Klucz Niebieskiego Oniego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 89,
+      "flg": 0,
+      "en": "Red Oni's Key",
+      "pl": "Klucz Czerwonego Oniego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 90,
+      "flg": 0,
+      "en": "Red Hairpiece",
+      "pl": "Czerwona Ozdoba do Włosów"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 91,
+      "flg": 0,
+      "en": "Ticket (Nude Dance)",
+      "pl": "Bilet na Taniec Nago"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 92,
+      "flg": 0,
+      "en": "Ticket (Erotic Dance)",
+      "pl": "Bilet na Taniec Erotyczny"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 93,
+      "flg": 0,
+      "en": "Ticket (Snake-Eating Woman)",
+      "pl": "Bilet na Pokaz Kobiety Połykającej Węża"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 94,
+      "flg": 0,
+      "en": "Ticket (Flaming Man)",
+      "pl": "Bilet na Pokaz Człowieka w Płomieniach"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 95,
+      "flg": 0,
+      "en": "Ticket (Naked Couple)",
+      "pl": "Bilet na Pokaz Nagiej Pary"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 96,
+      "flg": 0,
+      "en": "Ticket (Sword Dance)",
+      "pl": "Bilet na Taniec Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 97,
+      "flg": 0,
+      "en": "Ticket (Leaping Monkey)",
+      "pl": "Bilet na Skaczącą Małpę"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 98,
+      "flg": 0,
+      "en": "Ticket (Talking Dog)",
+      "pl": "Bilet na Gadającego Psa"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 99,
+      "flg": 0,
+      "en": "Turtle Bucket",
+      "pl": "Wiaderko z Żółwiem"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 100,
+      "flg": 0,
+      "en": "Treasure Sword Manual",
+      "pl": "Podręcznik o Mieczach Skarbów"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 101,
+      "flg": 0,
+      "en": "Beautiful Sword Appraisal Guide",
+      "pl": "Przewodnik po Ocenianiu Pięknych Mieczy"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 102,
+      "flg": 0,
+      "en": "Lost Document - Blood-Storm Insanity",
+      "pl": "Zaginiony Dokument – Szaleństwo Krwawych Burz"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 103,
+      "flg": 0,
+      "en": "Book of Lion Swordfighting",
+      "pl": "Księga Lwiej Szkoły Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 104,
+      "flg": 0,
+      "en": "Tetsumarusai's Last Will",
+      "pl": "Ostatnia Wola Tetsumarusai"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 105,
+      "flg": 0,
+      "en": "Book of 100 Nights and 1,000 Darknesses",
+      "pl": "Księga Stu Nocy i Tysiąca Mroków"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 106,
+      "flg": 0,
+      "en": "Book of Offerings to Suijin",
+      "pl": "Księga Ofiar dla Suijin"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 107,
+      "flg": 0,
+      "en": "Legend of the Defeat of the Nue and Mizuchi",
+      "pl": "Legenda o Pokonaniu Nue i Mizuchi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 108,
+      "flg": 0,
+      "en": "Scroll of the Holy Spirit",
+      "pl": "Zwój Ducha Świętego"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 109,
+      "flg": 0,
+      "en": "Oni Blade Forging Guide",
+      "pl": "Przewodnik po Wykuwaniu Ostrza Oni"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 110,
+      "flg": 0,
+      "en": "Twin Dragon Conquest Book",
+      "pl": "Księga Podboju Dwu Smoków"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 111,
+      "flg": 0,
+      "en": "Legend of the Mighty Steel Odachi",
+      "pl": "Legenda o Potężnym Odachi ze Stali"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 112,
+      "flg": 0,
+      "en": "Ancient Scroll",
+      "pl": "Dawny Zwój"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 113,
+      "flg": 0,
+      "en": "Ancient Scroll of the Divine Age",
+      "pl": "Dawny Zwój Boskiej Ery"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 114,
+      "flg": 0,
+      "en": "Book of the Yatsuka",
+      "pl": "Księga Yatsuki"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 115,
+      "flg": 0,
+      "en": "Story of the Celestial Steel",
+      "pl": "Opowieść o Niebiańskim Stali"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 116,
+      "flg": 0,
+      "en": "Archive of Yamimaro - Volume 1",
+      "pl": "Archiwum Yamimaro - Tom 1"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 117,
+      "flg": 0,
+      "en": "Archive of Yamimaro - Volume 2",
+      "pl": "Archiwum Yamimaro - Tom 2"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 118,
+      "flg": 0,
+      "en": "Archive of Yamimaro - Volume 3",
+      "pl": "Archiwum Yamimaro - Tom 3"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 119,
+      "flg": 0,
+      "en": "Book of Resurrection",
+      "pl": "Księga Zmartwychwstania"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 120,
+      "flg": 0,
+      "en": "Strange Tale of the Tengu",
+      "pl": "Dziwna Opowieść o Tengu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 121,
+      "flg": 0,
+      "en": "The Dazzling World of Rare Swords",
+      "pl": "Olśniewający Świat Rzadkich Katana"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 122,
+      "flg": 0,
+      "en": "Ancient Scroll of the Onigami",
+      "pl": "Dawny Zwój Onigami"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 123,
+      "flg": 0,
+      "en": "Hanging Scroll",
+      "pl": "Zwój Dekoracyjny"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 124,
+      "flg": 0,
+      "en": "Vase",
+      "pl": "Waza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 125,
+      "flg": 0,
+      "en": "Baking Dish",
+      "pl": "Naczynie do Pieczenia"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 126,
+      "flg": 0,
+      "en": "Tachi",
+      "pl": "Tachi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 127,
+      "flg": 0,
+      "en": "Ultimate Certificate",
+      "pl": "Najwyższy Certyfikat"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 128,
+      "flg": 0,
+      "en": "Gion Martial Arts Certificate - Fist Reversal",
+      "pl": "Świadectwo Sztuk Walki Gion - Odwrócenie Ciosu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 129,
+      "flg": 0,
+      "en": "Gion Martial Arts Certificate - Swordless Catch",
+      "pl": "Świadectwo Sztuk Walki Gion - Chwyt bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 130,
+      "flg": 0,
+      "en": "Gion Martial Arts Certificate - Bowl Crusher",
+      "pl": "Świadectwo Sztuk Walki Gion - Kruszenie Miski"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 131,
+      "flg": 0,
+      "en": "Gion Martial Arts Certificate - Shot Stopper",
+      "pl": "Świadectwo Sztuk Walki Gion - Blok Strzały"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 132,
+      "flg": 0,
+      "en": "Gion Martial Arts Certificate - Swordless Justice",
+      "pl": "Świadectwo Sztuk Walki Gion - Sprawiedliwość bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 133,
+      "flg": 0,
+      "en": "Dual Sword Tome - Slash Combo Extension",
+      "pl": "Księga Podwójnego Miecza - Rozszerzenie Kombinacji Cięć"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 134,
+      "flg": 0,
+      "en": "Single Sword Tome - Dodge Strike",
+      "pl": "Księga Pojedynczego Miecza - Uderzenie z Unikiem"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 135,
+      "flg": 0,
+      "en": "Odachi Tome - Haymaker",
+      "pl": "Księga Odachi - Potężny Cios"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 136,
+      "flg": 0,
+      "en": "Kodachi Tome - Running Stab",
+      "pl": "Księga Kodachi - Pchnięcie w Biegu"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 137,
+      "flg": 0,
+      "en": "Single Sword Tome - Slash Combo Extension",
+      "pl": "Księga Pojedynczego Miecza - Rozszerzenie Kombinacji Cięć"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 138,
+      "flg": 0,
+      "en": "Dual Sword Tome - Slash Combo Extension 2",
+      "pl": "Księga Podwójnego Miecza - Rozszerzenie Kombinacji Cięć 2"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 139,
+      "flg": 0,
+      "en": "Spirit Tome - Iron Body Discipline",
+      "pl": "Księga Ducha - Dyscyplina Żelaznego Ciała"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 140,
+      "flg": 0,
+      "en": "Spirit Tome - True Iron Body Discipline",
+      "pl": "Księga Ducha - Prawdziwa Dyscyplina Żelaznego Ciała"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 141,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 1",
+      "pl": "Najwyższa Księga Ducha Walki - Rozdział 1"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 142,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 2",
+      "pl": "Najwyższa Księga Ducha Walki - Rozdział 2"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 143,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 3",
+      "pl": "Najwyższa Księga Ducha Walki - Rozdział 3"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 144,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 4",
+      "pl": "Najwyższej Sztuki Walki Tom - Rozdział 4"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 145,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 5",
+      "pl": "Najwyższej Sztuki Walki Tom - Rozdział 5"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 146,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 6",
+      "pl": "Najwyższej Sztuki Walki Tom - Rozdział 6"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 147,
+      "flg": 0,
+      "en": "Greatest Fighting Spirit Tome - Chapter 7",
+      "pl": "Najwyższej Sztuki Walki Tom - Rozdział 7"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 148,
+      "flg": 0,
+      "en": "Kumanosuke's Payment",
+      "pl": "Zapłata od Kumanosuke"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 149,
+      "flg": 0,
+      "en": "Yukizasaya's Payment",
+      "pl": "Zapłata od Yukizasayi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 150,
+      "flg": 0,
+      "en": "Incomprehensible Scroll",
+      "pl": "Niezrozumiały Zwój"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 151,
+      "flg": 0,
+      "en": "Impostor's Payment",
+      "pl": "Zapłata od Samozwańca"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 152,
+      "flg": 0,
+      "en": "Washi",
+      "pl": "Papier Washi"
+    },
+    {
+      "col": 1,
+      "col_name": "表示名",
+      "idx": 153,
+      "flg": 0,
+      "en": "Old Man's Payment",
+      "pl": "Zapłata od Staruszka"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "A wooden key used to access the contents of a storage locker.",
+      "pl": "Drewniany klucz do otwierania skrytek."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "A forged permit created by a man in the shogi parlor.\nI can use it to pass through the guard checkpoint on Shijo Avenue West.",
+      "pl": "Podrobione pozwolenie stworzone przez człowieka z salonu shogi.\nPozwala mi przejść przez posterunek na zachodniej alei Shijo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "This is a request form for a forged permit.",
+      "pl": "Wniosek o podrobione pozwolenie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "An ornate gold sculpture of a Buddha.\nRumored to be of great value.",
+      "pl": "Bogato zdobiona złota figurka Buddy.\nMówi się, że jest bardzo cenna."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "This fan was given to me as a thank you for the buns.",
+      "pl": "Ten wachlarz otrzymałem w podziękowaniu za bułeczki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "Money collected from Arigataya Market on behalf of Ito-san.",
+      "pl": "Pieniądze zebrane dla Ito-san z Arigataya Market."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "Money collected from Tenguya Drugs on behalf of Ito-san.",
+      "pl": "Pieniądze zebrane w Tenguya Drugs na zlecenie Ito-san."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "Money collected from Ebisuya Pawn on behalf of Ito-san.",
+      "pl": "Pieniądze zebrane w Ebisuya Pawn na zlecenie Ito-san."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "A letter required to enter martial arts competitions at the Hozoin.",
+      "pl": "List wymagany do udziału w turniejach sztuk walki w Hozoin."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "Key to the watchtower in Hideyasu Yuki's mansion.",
+      "pl": "Klucz do wieży strażniczej w posiadłości Hideyasu Yukiego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "Money collected from Shokichi.",
+      "pl": "Pieniądze zebrane od Shokichiego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "This bag was stolen from a monk by a pickpocket.",
+      "pl": "Torba skradziona mnichowi przez kieszonkowca."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "A boiled chicken egg.",
+      "pl": "Ugotowane jajko."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 13,
+      "flg": 0,
+      "en": "I bought this from a street vendor named Tanaka.\nHe said it would multiply the money I put into it tenfold.",
+      "pl": "Kupiłem to od ulicznego handlarza o imieniu Tanaka.\nTwierdził, że pomnoży włożone w nie pieniądze dziesięciokrotnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 14,
+      "flg": 0,
+      "en": "I bought this gourd from a man named Tanaka.\nRumored to satisfy one's hunger by just looking at it.",
+      "pl": "Kupiłem tę dynię od człowieka o imieniu Tanaka.\nMówi się, że wystarczy na nią spojrzeć, by zaspokoić głód."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 15,
+      "flg": 0,
+      "en": "I bought this mysterious box from a man named Tanaka.\nRumored to allow you to communicate with people not through words, but through the mind...",
+      "pl": "Kupiłem to tajemnicze pudełko od człowieka o imieniu Tanaka.\nMówi się, że pozwala komunikować się z ludźmi nie słowami, lecz myślami..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 16,
+      "flg": 0,
+      "en": "A bundle of durable paper given to me by Kamotaro.\nIt's one of the two bundles he gave me.",
+      "pl": "Paczka wytrzymałego papieru, którą dał mi Kamotaro.\nTo jedna z dwóch paczek, które mi podarował."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 17,
+      "flg": 0,
+      "en": "A rake required as a material for the flying machine that Gyotensai is making.",
+      "pl": "Grabie wymagane jako materiał do latającej maszyny, którą buduje Gyotensai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 18,
+      "flg": 0,
+      "en": "Bamboo sticks required as a material for the flying machine that Gyotensai is making.",
+      "pl": "Patyki bambusowe wymagane jako materiał do latającej maszyny, którą buduje Gyotensai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 19,
+      "flg": 0,
+      "en": "A piece of paper I picked up in a field with crop circles in it.\nIt seems to have a message from \"Ufo-sama\" written on it.",
+      "pl": "Kawałek papieru, który znalazłem na polu z kręgami na zbożu.\nWydaje się, że zawiera wiadomość od „Ufo-sama”."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 20,
+      "flg": 0,
+      "en": "It's a paintbrush given to me by the animal painter Shichigoro.\nWith this, I can paint calligraphy anywhere.",
+      "pl": "Pędzel podarowany mi przez malarza zwierząt, Shichigoro.\nZ jego pomocą mogę pisać kaligrafię gdziekolwiek."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 21,
+      "flg": 0,
+      "en": "It's an inkwell given to me by the animal painter Shichigoro.\nWith this, I can paint calligraphy anywhere.",
+      "pl": "Kałamarz podarowany mi przez malarza zwierząt, Shichigoro.\nZ jego pomocą mogę pisać kaligrafię gdziekolwiek."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 22,
+      "flg": 0,
+      "en": "A study for \"Painting of Swimming Fish.\"\nFish, huh... I should look for a spot where I'm close to a river.",
+      "pl": "Szkic do obrazu \"Pływające Ryby\".\nRyby, co? Powinien poszukać w pobliżu rzeki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 23,
+      "flg": 0,
+      "en": "A study for \"Painting of a Snake.\"\nShichigoro said to search in forested areas...",
+      "pl": "Szkic do obrazu \"Wąż\".\nShichigoro kazał szukać w zalesionych okolicach..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 24,
+      "flg": 0,
+      "en": "A study for \"Painting of a Swallow.\"\nShichigoro said they can be found flying near bridges.",
+      "pl": "Szkic do obrazu \"Jaskółka\".\nShichigoro powiedział, że można je spotkać latające w pobliżu mostów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 25,
+      "flg": 0,
+      "en": "A study for \"Painting of a Flying Squirrel.\"\nShichigoro said he saw one in a forest.",
+      "pl": "Szkic do obrazu \"Latająca Wiewiórka\".\nShichigoro widział ją w lesie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 26,
+      "flg": 0,
+      "en": "A study for \"Painting of a Playful Cat.\"\nWhat am I supposed to write? I'll just do as Shichigoro said and observe this cat.",
+      "pl": "Szkic do obrazu \"Bawiący się Kot\".\nCo mam napisać? Po prostu zrobię, jak powiedział Shichigoro i poobserwuję tego kota."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 27,
+      "flg": 0,
+      "en": "A study for \"Painting of a Kite.\"\nA high vantage point... I remember there was one on the Mountain Path.",
+      "pl": "Szkic do obrazu \"Latający Smok\".\nWysokie miejsce... Pamiętam, że było takie na Ścieżce Górskiej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 28,
+      "flg": 0,
+      "en": "A study for \"Painting of a Rampaging Bull.\"\nI should try looking in the countryside...",
+      "pl": "Szkic do obrazu \"Rozwścieczony Byk\".\nPowinien poszukać na wsi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 29,
+      "flg": 0,
+      "en": "A diagram of a fly's anatomy given to me by a doctor named Ken-san.\nIt's a bit strange, but it could inspire a Revelation...",
+      "pl": "Diagram anatomii muchy, podarowany mi przez lekarza o imieniu Ken-san.\nTo trochę dziwne, ale może zainspirować mnie do Oświecenia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 30,
+      "flg": 0,
+      "en": "A design plan of something called a \"clock.\"\nCan I really get a Revelation from this...? Let's find out.",
+      "pl": "Plan jakiegoś urządzenia zwanego \"zegarem\".\nCzy naprawdę mogę znaleźć Oświecenie dzięki temu...? Sprawdźmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 31,
+      "flg": 0,
+      "en": "A study for \"Painting of a Monkey.\"\nShichigoro said he saw a monkey act at the circus.",
+      "pl": "Szkic do obrazu \"Małpa\".\nShichigoro powiedział, że widział małpę występującą w cyrku."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 32,
+      "flg": 0,
+      "en": "A portrait of a beautiful woman. There are beautiful women everywhere in Gion...\nI've got to find one that inspires a Revelation.",
+      "pl": "Portret pięknej kobiety. Piękne kobiety są wszędzie w Gion...\nMuszę znaleźć taką, która zainspiruje mnie do Oświecenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 33,
+      "flg": 0,
+      "en": "A study for \"Painting of a Running Bull.\"\nI can find a bull in the countryside.",
+      "pl": "Szkic do obrazu \"Biegający Byk\".\nByka znajdę na wsi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 34,
+      "flg": 0,
+      "en": "A study for \"Painting of a Sleeping Cat.\"\nA cat that resonates with me... Guess I'll have to search a bit further afield.",
+      "pl": "Szkic do obrazu \"Śpiący Kot\".\nKot, który do mnie przemawia... Chyba będę musiał poszukać dalej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 35,
+      "flg": 0,
+      "en": "A painting of a meditating monk.\nCould finding someone with an unshakeable spirit lead me to a Revelation...?",
+      "pl": "Obraz medytującego mnicha.\nCzy znalezienie kogoś o niezachwianym duchu doprowadzi mnie do Oświecenia...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 36,
+      "flg": 0,
+      "en": "A crude painting of Yamata no Orochi.\nCan an imaginary creature really inspire a Revelation?",
+      "pl": "Niedbały obraz Yamata no Orochi.\nCzy wyimaginowane stworzenie naprawdę może zainspirować Oświecenie?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 37,
+      "flg": 0,
+      "en": "A painting of a coiled dragon.\nThis could inspire a Revelation...",
+      "pl": "Obraz zwiniętego smoka.\nTo może zainspirować mnie do Oświecenia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 38,
+      "flg": 0,
+      "en": "A study for \"Painting of a Wolf.\"\nApparently they can be found in remote areas.",
+      "pl": "Szkic do obrazu \"Wilk\".\nPodobno można je znaleźć w odległych rejonach."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 39,
+      "flg": 0,
+      "en": "A study for \"Painting of a Dog.\"\nThere are dogs everywhere... I've got to find one that inspires a Revelation.",
+      "pl": "Szkic do obrazu \"Pies\".\nPsów jest wszędzie... Muszę znaleźć takiego, który mnie natchnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 40,
+      "flg": 0,
+      "en": "A study for \"Painting of Swimming Fish\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Ascending Fish<Color:Default>.",
+      "pl": "Szkic do obrazu \"Pływające Ryby\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Wznosząca się Ryba<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 41,
+      "flg": 0,
+      "en": "A study for \"Painting of a Snake\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Soundless Serpent<Color:Default>.",
+      "pl": "Szkic do obrazu \"Wąż\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Bezszelestny Wąż<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 42,
+      "flg": 0,
+      "en": "A study for \"Painting of a Swallow\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Diving Swallow<Color:Default>.",
+      "pl": "Szkic do obrazu \"Jaskółka\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Nurkująca Jaskółka<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 43,
+      "flg": 0,
+      "en": "A study for \"Painting of a Flying Squirrel\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Spectacular Squirrel<Color:Default>.",
+      "pl": "Szkic do obrazu \"Latająca Wiewiórka\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Spektakularna Wiewiórka<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 44,
+      "flg": 0,
+      "en": "A study for \"Painting of a Playful Cat\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Oblivious Cat<Color:Default>.",
+      "pl": "Szkic do obrazu \"Bawiący się Kot\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Beztroski Kot<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 45,
+      "flg": 0,
+      "en": "A study for \"Painting of a Kite\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Snatching Kite<Color:Default>.",
+      "pl": "Szkic do obrazu \"Latający Orzeł\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Chwytający Orzeł<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 46,
+      "flg": 0,
+      "en": "A study for \"Painting of a Rampaging Bull\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Hidden Blade - Raging Bull<Color:Default>.",
+      "pl": "Szkic do obrazu \"Szalejący Byk\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ukryty Ostrz - Wściekły Byk<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 47,
+      "flg": 0,
+      "en": "A diagram of a fly's anatomy bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Heavy Sword - Fly Swatter<Color:Default>.",
+      "pl": "Schemat anatomii muchy, noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ciężki Miecz - Zabójca Much<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 48,
+      "flg": 0,
+      "en": "A design plan of a clock bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Heavy Sword - Karakuri Spin<Color:Default>.",
+      "pl": "Plan konstrukcyjny zegara, noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ciężki Miecz - Karakuri Wir<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 49,
+      "flg": 0,
+      "en": "A study for \"Painting of a Monkey\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Heavy Sword - Monkey Drop<Color:Default>.",
+      "pl": "Szkic do obrazu \"Małpa\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Ciężki Miecz - Upadek Małpy<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 50,
+      "flg": 0,
+      "en": "A portrait of a beautiful woman bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Certain Death - True Dual Sword Dance<Color:Default>.",
+      "pl": "Portret pięknej kobiety, noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Pewna Śmierć - Podwójny Taniec Ostrzy<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 51,
+      "flg": 0,
+      "en": "A study for \"Painting of a Running Bull\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Certain Death - Devastating Duo<Color:Default>.",
+      "pl": "Szkic do obrazu \"Pędzący Byk\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Pewna Śmierć - Niszczycielski Duet<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 52,
+      "flg": 0,
+      "en": "A study for \"Painting of a Sleeping Cat\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Certain Death - Dancing Cat<Color:Default>.",
+      "pl": "Szkic do obrazu \"Śpiący Kot\", noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Pewna Śmierć - Tańczący Kot<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 53,
+      "flg": 0,
+      "en": "A painting of a meditating monk bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Certain Death - Enmei<Color:Default>.",
+      "pl": "Obraz medytującego mnicha, noszący nazwę sekretnej techniki.\nUkończone po opanowaniu <Color:220,255,255,255>Pewna Śmierć - Enmei<Color:Default>"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 54,
+      "flg": 0,
+      "en": "A crude painting of Yamata no Orochi bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Certain Death - Orochi Bladestorm<Color:Default>.",
+      "pl": "Szkic przedstawiający Yamata no Orochi, opatrzony nazwą sekretnej techniki.\nUkończony po opanowaniu <Color:220,255,255,255>Pewnej Śmierci - Wichru Ostrzy Orochiego<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 55,
+      "flg": 0,
+      "en": "A painting of a coiled dragon bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Fang and Blade - Dragon Catch<Color:Default>.",
+      "pl": "Obraz przedstawiający zwiniętego smoka, opatrzony nazwą sekretnej techniki.\nUkończony po opanowaniu <Color:220,255,255,255>Kła i Ostrze - Chwyt Smoka<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 56,
+      "flg": 0,
+      "en": "A study for \"Painting of a Wolf\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Fang and Blade - Illusory Wolf<Color:Default>.",
+      "pl": "Szkic do obrazu \"Wilk\", opatrzony nazwą sekretnej techniki.\nUkończony po opanowaniu <Color:220,255,255,255>Kła i Ostrze - Iluzoryczny Wilk<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 57,
+      "flg": 0,
+      "en": "A study for \"Painting of a Dog\" bearing the name of a secret technique.\nCompleted upon inventing <Color:220,255,255,255>Fang and Blade - Two Bones<Color:Default>.",
+      "pl": "Szkic do obrazu \"Pies\", opatrzony nazwą sekretnej techniki.\nUkończony po opanowaniu <Color:220,255,255,255>Kła i Ostrze - Dwie Kości<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 58,
+      "flg": 0,
+      "en": "A technical manual written in accordance with the Gion Martial Arts Style.",
+      "pl": "Instrukcja techniczna sporządzona zgodnie ze stylem walki Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 59,
+      "flg": 0,
+      "en": "A technical manual written in accordance with the Gion Martial Arts Style.",
+      "pl": "Instrukcja techniczna sporządzona zgodnie ze stylem walki Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 60,
+      "flg": 0,
+      "en": "A technical manual written in accordance with the Gion Martial Arts Style.",
+      "pl": "Instrukcja techniczna sporządzona zgodnie ze stylem walki Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 61,
+      "flg": 0,
+      "en": "A technical manual written in accordance with the Gion Martial Arts Style.",
+      "pl": "Instrukcja techniczna sporządzona zgodnie ze stylem walki Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 62,
+      "flg": 0,
+      "en": "A certificate with nothing written on it.",
+      "pl": "Certyfikat bez żadnych wpisów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 63,
+      "flg": 0,
+      "en": "I found this red book in town.\nIt seems to be someone's diary.",
+      "pl": "Znalazłem tę czerwoną księgę w mieście.\nWygląda na czyjś pamiętnik."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 64,
+      "flg": 0,
+      "en": "This package was entrusted to me by a courier.\nI must deliver it to a man named \"Heisuke.\"",
+      "pl": "Ten pakunek powierzono mi przez posłańca.\nMam go dostarczyć mężczyźnie o imieniu \"Heisuke\"."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 65,
+      "flg": 0,
+      "en": "Money collected from Heisuke when I delivered a package to him.",
+      "pl": "Pieniądze otrzymane od Heisuke po dostarczeniu mu pakunku."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 66,
+      "flg": 0,
+      "en": "It's wheat ground into flour.",
+      "pl": "To pszenica zmielona na mąkę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 67,
+      "flg": 0,
+      "en": "A kind of transparent, sweet confectionery.",
+      "pl": "Rodzaj przezroczystych, słodkich cukierków."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 68,
+      "flg": 0,
+      "en": "A chicken egg.",
+      "pl": "Jajko kurze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 69,
+      "flg": 0,
+      "en": "It's a seasoning derived from something called \"sugarcane.\"",
+      "pl": "Przyprawa pozyskiwana z czegoś zwanego \"trzciną cukrową\"."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 70,
+      "flg": 0,
+      "en": "A sword given to me by a blacksmith's apprentice.\nIt's useless.",
+      "pl": "Miecz podarowany mi przez czeladnika kowala.\nJest bezużyteczny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 71,
+      "flg": 0,
+      "en": "This is a letter I got from a man at the liquor store.",
+      "pl": "To list, który dostałem od człowieka z wytwórni sake."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 72,
+      "flg": 0,
+      "en": "I got these togarashi from a street vendor who had a back injury.",
+      "pl": "Kupiłem togarashi od ulicznego handlarza, który miał problemy z kręgosłupem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 73,
+      "flg": 0,
+      "en": "It's a destroyed contract.\nThey won't have to worry about the debt now.",
+      "pl": "Zniszczona umowa.\nNie będą się już martwić długami."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 74,
+      "flg": 0,
+      "en": "A small tengu mask.\nIt radiates a mysterious aura...",
+      "pl": "Mała maska tengu.\nEmituje tajemniczą aurę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 75,
+      "flg": 0,
+      "en": "A raven tengu mask.\nIt radiates a mysterious aura...",
+      "pl": "Maska kruka-tengu.\nEmituje tajemniczą aurę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 76,
+      "flg": 0,
+      "en": "A tengu mask.\nIt radiates a mysterious aura....",
+      "pl": "Maska tengu.\nEmituje tajemniczą aurę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 77,
+      "flg": 0,
+      "en": "A great tengu mask.\nIt radiates a mysterious aura...",
+      "pl": "Wspaniała maska tengu.\nEmituje tajemniczą aurę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 78,
+      "flg": 0,
+      "en": "A small tengu mask.\nNo longer has a mysterious aura.",
+      "pl": "Mała maska tengu.\nNie emituje już tajemniczej aury."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 79,
+      "flg": 0,
+      "en": "A raven tengu mask.\nNo longer has a mysterious aura.",
+      "pl": "Maska kruka-tengu.\nNie emituje już tajemniczej aury."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 80,
+      "flg": 0,
+      "en": "A tengu mask.\nNo longer has a mysterious aura.",
+      "pl": "Maska tengu.\nNie emituje już tajemniczej aury."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 81,
+      "flg": 0,
+      "en": "A great tengu mask.\nNo longer has a mysterious aura.",
+      "pl": "Wspaniała maska tengu.\nNie emituje już tajemniczej aury."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 82,
+      "flg": 0,
+      "en": "Wooden tags used for gambling.\nI've got %d at the moment.",
+      "pl": "Drewniane żetony używane do hazardu.\nMam ich obecnie %d."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 83,
+      "flg": 0,
+      "en": "Wooden sticks used for mahjong.\nI've got %d at the moment.",
+      "pl": "Drewniane pałeczki do mahjonga.\nMam ich obecnie %d."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 84,
+      "flg": 0,
+      "en": "A sword that belongs to Majima.",
+      "pl": "Miecz należący do Majimy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 85,
+      "flg": 0,
+      "en": "A key the Yellow Oni had on him.",
+      "pl": "Klucz, który miał przy sobie Żółty Oni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 86,
+      "flg": 0,
+      "en": "A key the Black Oni had on him.",
+      "pl": "Klucz należący do Czarnego Oniego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 87,
+      "flg": 0,
+      "en": "A key the White Oni had on him.",
+      "pl": "Klucz należący do Białego Oniego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 88,
+      "flg": 0,
+      "en": "A key the Blue Oni had on him.",
+      "pl": "Klucz należący do Niebieskiego Oniego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 89,
+      "flg": 0,
+      "en": "A key the Red Oni had on him.",
+      "pl": "Klucz należący do Czerwonego Oniego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 90,
+      "flg": 0,
+      "en": "A red hairpiece.",
+      "pl": "Czerwona ozdoba do włosów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 91,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a captivating nude dance.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na fascynujący taniec nago.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 92,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a seductive nude dance.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na zmysłowy taniec nago.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 93,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a snake-eating woman.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz kobiety połykającej węże.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 94,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a fire-breathing man.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz człowieka ziejącego ogniem.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 95,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a couple embracing naked.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz splecionej nagością pary.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 96,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a gallant swordsman.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz walecznego szermierza.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 97,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a bizarre monkey.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz niezwykłej małpy.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 98,
+      "flg": 0,
+      "en": "A ticket for a circus show.\nIt reads, \"You are invited to see a talking dog.\"",
+      "pl": "Bilet na przedstawienie w cyrku.\nNa bilecie widnieje: \"Zapraszamy na pokaz gadającego psa.\""
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 99,
+      "flg": 0,
+      "en": "A wooden bucket suitable for housing turtles.",
+      "pl": "Drewniane wiadro, idealne do trzymania żółwi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 100,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 101,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 102,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 103,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 104,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 105,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 106,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 107,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 108,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 109,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 110,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 111,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 112,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 113,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 114,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 115,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 116,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 117,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kucia broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 118,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kowalska dotycząca wykuwania broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 119,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kowalska dotycząca wykuwania broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 120,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kowalska dotycząca wykuwania broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 121,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kowalska dotycząca wykuwania broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 122,
+      "flg": 0,
+      "en": "Instruction manual for forging weapons.\n(Press <Sign:D> to read.)",
+      "pl": "Instrukcja kowalska dotycząca wykuwania broni.\n(Naciśnij <Sign:D>, aby przeczytać.)"
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 123,
+      "flg": 0,
+      "en": "A hanging scroll I got as payment for a debt.",
+      "pl": "Zwój, który otrzymałem w rozliczenie długu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 124,
+      "flg": 0,
+      "en": "A vase I got as payment for a debt.",
+      "pl": "Waza, którą otrzymałem w rozliczenie długu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 125,
+      "flg": 0,
+      "en": "A baking dish I got as payment for a debt.",
+      "pl": "Naczynie do pieczenia, które otrzymałem w rozliczenie długu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 126,
+      "flg": 0,
+      "en": "A sword I got as payment for a debt.",
+      "pl": "Miecz, który otrzymałem w rozliczenie długu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 127,
+      "flg": 0,
+      "en": "A scroll proving that I am a true master of martial arts.\nOn receiving it, I learned a secret technique called <Color:220,255,255,255>Mumyo Wasteland<Color:Default>.",
+      "pl": "Zwój potwierdzający, że jestem prawdziwym mistrzem sztuk walki.\nPo otrzymaniu go poznałem sekretną technikę zwaną <Color:220,255,255,255>Pustkowiem Mumyo<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 128,
+      "flg": 0,
+      "en": "A scroll proving that I mastered an aspect of the Gion Martial Arts Style.\nKomaki didn't give it a name, so I named it <Color:220,255,255,255>Fist Reversal<Color:Default> myself.",
+      "pl": "Zwój potwierdzający, że opanowałem aspekt stylu walki Gion.\nKomaki nie nadał mu nazwy, więc nazwałem go <Color:220,255,255,255>Odwróceniem Ciosu<Color:Default> sam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 129,
+      "flg": 0,
+      "en": "A scroll proving that I mastered an aspect of the Gion Martial Arts Style.\nKomaki didn't give it a name, so I named it <Color:220,255,255,255>Swordless Catch<Color:Default> myself.",
+      "pl": "Zwój potwierdzający, że opanowałem aspekt stylu walki Gion.\nKomaki nie nadał mu nazwy, więc nazwałem go <Color:220,255,255,255>Bezmieczowym Chwytem<Color:Default> sam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 130,
+      "flg": 0,
+      "en": "A scroll proving that I mastered an aspect of the Gion Martial Arts Style.\nKomaki didn't give it a name, so I named it <Color:220,255,255,255>Bowl Crusher<Color:Default> myself.",
+      "pl": "Zwój potwierdzający, że opanowałem aspekt stylu walki Gion.\nKomaki nie nadał mu nazwy, więc nazwałem go <Color:220,255,255,255>Kruszycielem Miski<Color:Default> sam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 131,
+      "flg": 0,
+      "en": "A scroll proving that I mastered an aspect of the Gion Martial Arts Style.\nKomaki didn't give it a name, so I named it <Color:220,255,255,255>Shot Stopper<Color:Default> myself.",
+      "pl": "Zwój potwierdzający, że opanowałem aspekt stylu walki Gion.\nKomaki nie nadał mu nazwy, więc nazwałem go <Color:220,255,255,255>Blokerem Strzałów<Color:Default> sam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 132,
+      "flg": 0,
+      "en": "A scroll bearing the name of an ultimate forbidden technique.\nAfter witnessing Komaki use it, I named it <Color:220,255,255,255>Swordless Justice<Color:Default>.",
+      "pl": "Zwój zawierający nazwę ostatecznej, zakazanej techniki.\nPo zobaczeniu, jak używa jej Komaki, nazwałem ją <Color:220,255,255,255>Bezmieczną Sprawiedliwością<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 133,
+      "flg": 0,
+      "en": "A manual with instructions on increasing the number of consecutive slashes\nwith two swords. I've already read and learned the ability.",
+      "pl": "Instrukcja dotycząca zwiększania liczby kolejnych cięć przy użyciu dwóch mieczy.\nJuż ją przeczytałem i opanowałem tę umiejętność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 134,
+      "flg": 0,
+      "en": "A manual with instructions on how to slash while evading with a single sword.\nI've already read it and learned the move.",
+      "pl": "Instrukcja opisująca, jak wykonywać cięcia, unikając jednocześnie ataków\nz użyciem pojedynczej katany.\nPrzeczytałem ją już i opanowałem tę technikę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 135,
+      "flg": 0,
+      "en": "A manual with instructions on how to perform a powerful attack with an odachi.\nI've already read it and learned the move.",
+      "pl": "Instrukcja opisująca, jak wykonywać potężny atak odachi.\nPrzeczytałem ją już i opanowałem tę technikę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 136,
+      "flg": 0,
+      "en": "A manual with instructions on how to perform a running attack with a kodachi.\nI've already read it and learned the move.",
+      "pl": "Instrukcja opisująca, jak wykonywać atak z rozbiegu kodachi.\nPrzeczytałem ją już i opanowałem tę technikę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 137,
+      "flg": 0,
+      "en": "A manual with instructions on increasing the number of consecutive slashes\nwith a single sword. I've already read it and learned the ability.",
+      "pl": "Instrukcja opisująca, jak zwiększyć liczbę kolejnych cięć\nza pomocą pojedynczej katany. Przeczytałem ją już i opanowałem tę umiejętność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 138,
+      "flg": 0,
+      "en": "A manual with instructions on increasing the number of consecutive slashes\nwith two swords. I've already read it and learned the ability.",
+      "pl": "Instrukcja opisująca, jak zwiększyć liczbę kolejnych cięć\nza pomocą dwóch mieczy. Przeczytałem ją już i opanowałem tę umiejętność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 139,
+      "flg": 0,
+      "en": "A secret manual detailing how to become harder to knock down in Heat Mode.\nI've already read it and learned the ability.",
+      "pl": "Tajemny podręcznik opisujący, jak stać się trudniejszym do powalenia\nw trybie Nagrzewu. Przeczytałem go już i opanowałem tę umiejętność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 140,
+      "flg": 0,
+      "en": "A secret manual detailing how to become even harder to knock down in Heat Mode.\nI've already read it and learned the ability.",
+      "pl": "Tajemny podręcznik opisujący, jak stać się jeszcze trudniejszym do powalenia\nw trybie Nagrzewu. Przeczytałem go już i opanowałem tę umiejętność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 141,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it from Koetsu. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go od Koetsu. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 142,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it from Koetsu. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go od Koetsu. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 143,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it from Koetsu. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go od Koetsu. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 144,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it through Yabusame. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go przez Yabusame. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 145,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it through Yabusame. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go przez Yabusame. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 146,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it through Yabusame. There are apparently seven chapters in total.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go przez Yabusame. Podobno składa się z siedmiu rozdziałów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 147,
+      "flg": 0,
+      "en": "A handbook detailing how to increase the limits of the Heat Gauge.\nI got it through Yabusame. This is the final chapter.",
+      "pl": "Podręcznik opisujący, jak zwiększyć limity wskaźnika Nagrzewu.\nDostałem go przez Yabusame. To ostatni rozdział."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 148,
+      "flg": 0,
+      "en": "Money collected from Kumanosuke, a man who refused to pay his debts to the\nother kakemawari.",
+      "pl": "Pieniądze zebrane od Kumanosuke, który odmawiał spłaty długów\ninnych kakemawari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 149,
+      "flg": 0,
+      "en": "Money collected from the man who wanted revenge against me.",
+      "pl": "Pieniądze zebrane od człowieka, który pragnął zemsty na mnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 150,
+      "flg": 0,
+      "en": "A scroll given to me by an old calligrapher.\nI don't know it was says.",
+      "pl": "Zwój podarowany mi przez starego kaligrafa.\nNie wiem, co on zawiera."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 151,
+      "flg": 0,
+      "en": "Money collected from a man who was claiming to be me.",
+      "pl": "Pieniądze odebrane od mężczyzny, który podawał się za mnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 152,
+      "flg": 0,
+      "en": "A bundle of durable paper given to me by Kamotaro.\nIt's one of the two bundles he gave me.",
+      "pl": "Paczka wytrzymałego papieru, którą dał mi Kamotaro.\nTo jedna z dwóch paczek, które mi podarował."
+    },
+    {
+      "col": 2,
+      "col_name": "説明",
+      "idx": 153,
+      "flg": 0,
+      "en": "Money collected from a mysterious group of old men.",
+      "pl": "Pieniądze odebrane od tajemniczej grupy starców."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 54,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>The Slaying of Yamata no Orochi<Color:Default>\n\nOrochi downed all the sake in one gulp, feelin' on top of the world.\n\nAt that moment Susanoo appeared, wielding the legendary\nTotsuka-no-Tsurugi.\n\nSusanoo stood poised with his blade held high, with the\ndrunken Orochi glaring back at him.\nA magnificent tactic using the power of sake...!\n\nSusanoo's overwhelming presence was plain to see.",
+      "pl": "<Color:255,255,0,255>Pokonanie Yamata no Orochi<Color:Default>\n\nOrochi wypił całe sake jednym haustem, czując się na szczycie świata.\n\nW tym momencie pojawił się Susanoo, dzierżąc legendarny\nTsukuyomi-no-Tsurugi.\n\nSusanoo stanął w gotowości z uniesionym ostrzem, a pijany Orochi wpatrywał się w niego.\nDoskonała taktyka wykorzystująca moc sake...!\n\nPrzytłaczająca obecność Susanoo była widoczna gołym okiem."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 100,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Treasure Sword Manual<Color:Default>\n\nThis book details how to forge the following eight swords:\n  <Color:109,193,240,255>Treasured Katana<Color:Default>\n  <Color:109,193,240,255>Fine Treasured Katana<Color:Default>\n  <Color:109,193,240,255>Excellent Treasured Katana<Color:Default>\n  <Color:109,193,240,255>Nature Blade<Color:Default>\n  <Color:109,193,240,255>Wakizashi<Color:Default>\n  <Color:109,193,240,255>Fine Wakizashi<Color:Default>\n  <Color:109,193,240,255>Excellent Wakizashi<Color:Default>\n  <Color:109,193,240,255>Botanic Kodachi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Księga Skarbów Mieczy<Color:Default>\n\nTa książka opisuje, jak wykuć następujące osiem mieczy:\n  <Color:109,193,240,255>Skarbny Katana<Color:Default>\n  <Color:109,193,240,255>Wyśmienity Skarbny Katana<Color:Default>\n  <Color:109,193,240,255>Doskonały Skarbny Katana<Color:Default>\n  <Color:109,193,240,255>Ostrze Natury<Color:Default>\n  <Color:109,193,240,255>Wakizashi<Color:Default>\n  <Color:109,193,240,255>Wyśmienity Wakizashi<Color:Default>\n  <Color:109,193,240,255>Doskonały Wakizashi<Color:Default>\n  <Color:109,193,240,255>Botaniczny Kodachi<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 101,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Beautiful Sword Appraisal Guide<Color:Default>\n\nThis book describes how to forge three kinds of tachi and one kind\nof wakizashi, all of which are considered to have a beautiful cutting\nform.\n\nContents:\n  <Color:109,193,240,255>Ornate Blade<Color:Default>\n  <Color:109,193,240,255>Shadow Blade<Color:Default>\n  <Color:109,193,240,255>Sakura Storm<Color:Default>\n  <Color:109,193,240,255>Ume Storm<Color:Default>",
+      "pl": "<Color:255,255,0,255>Przewodnik po Pięknych Mieczach<Color:Default>\n\nTa książka opisuje, jak wykuć trzy rodzaje tachi i jeden rodzaj\nwakizashi, które uważa się za posiadające piękną formę ostrza.\n\nZawartość:\n  <Color:109,193,240,255>Bogato zdobione Ostrze<Color:Default>\n  <Color:109,193,240,255>Cieniste Ostrze<Color:Default>\n  <Color:109,193,240,255>Sakura Burza<Color:Default>\n  <Color:109,193,240,255>Ume Burza<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 103,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Book of Lion Swordfighting<Color:Default>\n\nThis book contains recipes for a legendary tachi and kodachi pair\nfavored by the flamboyant \"kabukimono\" samurai of old.\n\nContents:\n  <Color:109,193,240,255>White Lion Tachi<Color:Default>\n  <Color:109,193,240,255>Red Lion Kodachi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Księga Walki na Miecze Lwa<Color:Default>\n\nTa książka zawiera przepisy na legendarny tachi i parę kodachi,\nktóre były ulubione przez ekscentrycznych samurajów „kabukimono” z dawnych czasów.\n\nZawartość:\n  <Color:109,193,240,255>Biały Tachi Lwa<Color:Default>\n  <Color:109,193,240,255>Czerwony Kodachi Lwa<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 104,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Tetsumarusai's Last Will<Color:Default>\n\nThis book contains the final teachings of swordmaster\n\"Tetsumarusai Chikamune,\" whose name can be read as\n\"The Patron Saint of Iron Swords.\"\n\nBranded a heretic for the four strange swords he created and\nwielded with devotion, he left behind these instructions for forging\nthree of them before departing this world:\n  <Color:109,193,240,255>Kosaimaru<Color:Default>\n  <Color:109,193,240,255>Hakuginmaru<Color:Default>\n  <Color:109,193,240,255>Kongomaru<Color:Default>",
+      "pl": "<Color:255,255,0,255>Ostatnia Wola Tetsumarusaia<Color:Default>\n\nTa książka zawiera ostateczne nauki mistrza miecza\n„Tetsumarusai Chikamune”, którego imię można odczytać jako\n„Patron Świętych Żelaznych Mieczy”.\n\nOkreślony jako heretyk za cztery dziwne miecze, które stworzył i\nwzmacniał z oddaniem, pozostawił te instrukcje dotyczące wykucia\ntrzezech przed odejściem z tego świata:\n  <Color:109,193,240,255>Kosaimaru<Color:Default>\n  <Color:109,193,240,255>Hakuginmaru<Color:Default>\n  <Color:109,193,240,255>Kongomaru<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 105,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Book of 100 Nights and 1,000 Darknesses<Color:Default>\n\nAt first glance, it seems like this book tells a story about a sword\nthat illuminates even the darkest of places.\nHowever, upon closer reading, it actually reveals how to forge\nthe following swords.\n\nContents:\n  <Color:109,193,240,255>Brilliant Tachi<Color:Default>\n  <Color:109,193,240,255>Dark Void Kodachi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Księga Stu Nocy i Tysiąca Ciemności<Color:Default>\n\nNa pierwszy rzut oka wydaje się, że ta książka opowiada historię miecza,\nktóry rozświetla nawet najmroczniejsze miejsca.\nJednak po bliższym przeczytaniu okazuje się, że w rzeczywistości ujawnia,\njak wykuć następujące miecze.\n\nZawartość:\n  <Color:109,193,240,255>Błyszczący Tachi<Color:Default>\n  <Color:109,193,240,255>Kodachi Pustki<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 106,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Book of Offerings to Suijin<Color:Default>\n\nThis book tells a tragic love story orchestrated by\nEnmusubi no Suijin, the Matchmaking Water God who is popular\namong yujo these days.\nIt also describes how to forge a pair of tachi, as well as one\nkodachi, to be used as offerings to this Water God.\n\nContents:\n  <Color:109,193,240,255>Vitreous Tachi<Color:Default>\n  <Color:109,193,240,255>Suijin Tachi<Color:Default>\n  <Color:109,193,240,255>Suijin Kodachi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Księga Ofiar dla Suijina<Color:Default>\n\nTa książka opowiada tragiczną historię miłosną zaaranżowaną przez\nEnmusubi no Suijina, bóstwo wody dopasowujące pary, które jest popularne\nwsród yujo w tych czasach.\nOpisuje również, jak wykuć parę tachi, a także jeden kodachi,\nktóre mają być używane jako ofiary dla tego bóstwa wody.\n\nZawartość:\n  <Color:109,193,240,255>Szklany Tachi<Color:Default>\n  <Color:109,193,240,255>Tachi Suijina<Color:Default>\n  <Color:109,193,240,255>Kodachi Suijina<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 107,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Legend of the Defeat of the Nue and Mizuchi<Color:Default>\n\nThis book contains instructions for making the swords once wielded\nby a swordsman to subdue two fearsome yokai, the Nue and the\nMizuchi.\n\nContents:\n  <Color:109,193,240,255>Nue Slayer<Color:Default>\n  <Color:109,193,240,255>Mizuchi Slayer<Color:Default>",
+      "pl": "<Color:255,255,0,255>Legenda o Pokonaniu Nue i Mizuchi<Color:Default>\n\nTa książka zawiera instrukcje dotyczące tworzenia mieczy, które niegdyś\ndzierżył mistrz miecza, aby pokonać dwa straszliwe yokai, Nue i Mizuchi.\n\nZawartość:\n  <Color:109,193,240,255>Pogromca Nue<Color:Default>\n  <Color:109,193,240,255>Pogromca Mizuchi<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 108,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Scroll of the Holy Spirit<Color:Default>\n\nThough much of this ancient scroll is missing, the few legible\nfragments reveal the recipe used to forge a spirit sword.\n\n<Color:109,193,240,255>Holy Spirit Tachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Katana<Color:Default>,\nusing one <Color:255,255,0,255>Ara-Mitama Jewel<Color:Default> and one <Color:255,255,0,255>Nigi-Mitama Jewel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Zwój Świętego Ducha<Color:Default>\n\nChociaż większość tego starożytnego zwoju jest zaginiona, kilka czytelnych\nfragmentów ujawnia przepis na wykuwanie miecza ducha.\n\n<Color:109,193,240,255>Tachi Świętego Ducha<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Kruchego Katany<Color:Default>, \nprzy użyciu jednego <Color:255,255,0,255>Ara-Mitama Kamienia<Color:Default> i jednego <Color:255,255,0,255>Nigi-Mitama Kamienia<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 109,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Oni Blade Forging Guide<Color:Default>\n\nThis book explains how to forge a pair of legendary swords said\nto be the most powerful in the world.\n\nContents:\n  <Color:109,193,240,255>Oni Fang<Color:Default>\n  <Color:109,193,240,255>Oni Claw<Color:Default>",
+      "pl": "<Color:255,255,0,255>Przewodnik po Wykuwaniu Ostrza Oniego<Color:Default>\n\nTa książka wyjaśnia, jak wykuć parę legendarnych mieczy, o których mawia się,\nże są najpotężniejsze na świecie.\n\nZawartość:\n  <Color:109,193,240,255>Kieł Oniego<Color:Default>\n  <Color:109,193,240,255>Pazur Oniego<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 110,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Twin Dragon Conquest Book<Color:Default>\n\nThis book recounts a forgotten myth about a man who transformed\ntwo dragons into a pair of swords, which he used to make a stand\nagainst heaven.\nIt also reveals the technique he used to seal the dragons' power\nwithin each blade.\n\nContents:\n  <Color:109,193,240,255>Twin Dragon Tachi<Color:Default>\n  <Color:109,193,240,255>Twin Dragon Kodachi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Księga Podboju Bliźniego Smoka<Color:Default>\n\nTa książka opowiada zapomnianą legendę o człowieku, który przemienił\ndwa smoki w parę mieczy, których użył, aby przeciwstawić się niebu.\nUjawnia również technikę, której użył, aby zapieczętować moc smoków\nwe wnętrzu każdego ostrza.\n\nZawartość:\n  <Color:109,193,240,255>Tachi Bliźniego Smoka<Color:Default>\n  <Color:109,193,240,255>Kodachi Bliźniego Smoka<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 111,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Legend of the Mighty Steel Odachi<Color:Default>\n\nThis book details how to forge the legendary greatsword\n\"Akki Rasetsu,\" a weapon of unmatched power.\n\nIt's forged incrementally in the following stages:\n  <Color:109,193,240,255>Odachi<Color:Default>\n  <Color:109,193,240,255>Fine Odachi<Color:Default>\n  <Color:109,193,240,255>Excellent Odachi<Color:Default>\n  <Color:109,193,240,255>Akki Rasetsu<Color:Default>",
+      "pl": "<Color:255,255,0,255>Legenda o Potężnym Odachi ze Stali<Color:Default>\n\nTa książka opisuje, jak wykuć legendarny wielki miecz\n„Akki Rasetsu”, broń o niezrównanej mocy.\n\nJest on kuty stopniowo w następujących etapach:\n  <Color:109,193,240,255>Odachi<Color:Default>\n  <Color:109,193,240,255>Wyśmienity Odachi<Color:Default>\n  <Color:109,193,240,255>Doskonały Odachi<Color:Default>\n  <Color:109,193,240,255>Akki Rasetsu<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 112,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Ancient Scroll<Color:Default>\n\nThis ancient document contains detailed research on the original\nform of the Ancient Shichishito.\n\nThe research suggests that the <Color:109,193,240,255>Ancient Shichishito<Color:Default> can be forged\ninto the <Color:109,193,240,255>Divine Shichishito<Color:Default>, and then ultimately forged into the\n<Color:109,193,240,255>Yatsuka no Tsurugi<Color:Default>.\n\nIt also states that the <Color:255,255,0,255>Ancient Scroll of the Divine Age<Color:Default> and the\n<Color:255,255,0,255>Book of the Yatsuka<Color:Default> are required.",
+      "pl": "<Color:255,255,0,255>Stary Zwój<Color:Default>\n\nTen starodawny dokument zawiera szczegółowe badania nad pierwotną\nformą Starożytnego Shichishito.\n\nBadania sugerują, że <Color:109,193,240,255>Starożytnego Shichishito<Color:Default> można wykować\nw <Color:109,193,240,255>Boskie Shichishito<Color:Default>, a następnie ostatecznie w\n<Color:109,193,240,255>Yatsuka no Tsurugi<Color:Default>.\n\nZawiera również informację, że do tego celu potrzebne są\n<Color:255,255,0,255>Stary Zwój Boskiej Ery<Color:Default> oraz\n<Color:255,255,0,255>Księga Yatsuka<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 113,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Ancient Scroll of the Divine Age<Color:Default>\n\nThis ancient document describes how to forge the\n\"Ancient Shichishito\" into the \"Divine Shichishito.\"\n\n<Color:109,193,240,255>Divine Shichishito<Color:Default>\n\nMade from the <Color:255,255,0,255>Ancient Shichishito<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Rough Steel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Stary Zwój Boskiej Ery<Color:Default>\n\nTen starodawny dokument opisuje, jak wykować \"Starożytne Shichishito\"\nw \"Boskie Shichishito.\"\n\n<Color:109,193,240,255>Boskie Shichishito<Color:Default>\n\nWykute ze <Color:255,255,0,255>Starożytnego Shichishito<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Dobrej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Surowej Stali<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 114,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Book of the Yatsuka<Color:Default>\n\nThis book describes how to forge the \"Divine Shichishito\" to\nresurrect the legendary sword \"Yatsuka no Tsurugi.\"\n\n<Color:109,193,240,255>Yatsuka no Tsurugi<Color:Default>\n\nMade from the <Color:255,255,0,255>Divine Shichishito<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Ominous Steel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Księga Yatsuka<Color:Default>\n\nTa księga opisuje, jak wykować \"Boskie Shichishito\", aby\nprzywrócić do życia legendarny miecz \"Yatsuka no Tsurugi.\"\n\n<Color:109,193,240,255>Yatsuka no Tsurugi<Color:Default>\n\nWykute z <Color:255,255,0,255>Boskiego Shichishito<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default> oraz jednej <Color:255,255,0,255>Złowieszczej Stali<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 115,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Story of the Celestial Steel<Color:Default>\n\nThis book recounts a story about a celestial maiden who descended\nto the mortal world to reclaim celestial steel, described as\n\"tough steel that fell from the heavens.\"\nIt also includes recipes for blades forged from this celestial steel.\n\nContents:\n  <Color:109,193,240,255>Adamantine Odachi<Color:Default>\n  <Color:109,193,240,255>Celestial Odachi<Color:Default>\n  <Color:109,193,240,255>Thick Owakizashi<Color:Default>",
+      "pl": "<Color:255,255,0,255>Opowieść o Niebiańskiej Stali<Color:Default>\n\nTa księga opowiada historię o niebiańskiej dziewicy, która zstąpiła\ndo świata śmiertelników, aby odzyskać niebiańską stal, opisaną jako\n\"wytrzymała stal, która spadła z nieba.\"\nZawiera również przepisy na ostrza wykute z tej niebiańskiej stali.\n\nZawartość:\n  <Color:109,193,240,255>Adamantynowy Odachi<Color:Default>\n  <Color:109,193,240,255>Niebiański Odachi<Color:Default>\n  <Color:109,193,240,255>Gruby Owakizashi<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 116,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Archive of Yamimaro - Volume 1<Color:Default>\n\nA scroll seemingly written by an omnyoji named Yamimaro,\ndescribing how to resurrect the ancient sword\n\"Futsumitama no Tsurugi.\"\n\n<Color:109,193,240,255>Futsumitama no Tsurugi<Color:Default>\n\nMade from an <Color:255,255,0,255>Old Taiken<Color:Default>,\nusing one <Color:255,255,0,255>Futsumitama Spirit Pearl<Color:Default> and one <Color:255,255,0,255>Excellent Steel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Archiwum Yamimaro - Tom 1<Color:Default>\n\nZwój, jak się zdaje, spisany przez onmyoji o imieniu Yamimaro,\nopisujący o tym, jak przywrócić do życia starożytny miecz\n\"Futsumitama no Tsurugi.\"\n\n<Color:109,193,240,255>Futsumitama no Tsurugi<Color:Default>\n\nWykute ze <Color:255,255,0,255>Starego Taikena<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Perły Ducha Futsumitama<Color:Default> oraz jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 117,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Archive of Yamimaro - Volume 2<Color:Default>\n\nA scroll seemingly written by an omnyoji named Yamimaro,\ndescribing how to resurrect the ancient sword \"Ame no Habakiri.\"\n\n<Color:109,193,240,255>Ame no Habakiri<Color:Default>\n\nMade from an <Color:255,255,0,255>Antique Taiken<Color:Default>,\nusing one <Color:255,255,0,255>Susanoo Spirit Pearl<Color:Default> and one <Color:255,255,0,255>Excellent Steel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Archiwum Yamimaro - Tom 2<Color:Default>\n\nZwój, jak się zdaje, spisany przez onmyoji o imieniu Yamimaro,\nopisujący o tym, jak przywrócić do życia starożytny miecz \"Ame no Habakiri.\"\n\n<Color:109,193,240,255>Ame no Habakiri<Color:Default>\n\nWykute ze <Color:255,255,0,255>Antycznego Taikena<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Perły Ducha Susanoo<Color:Default> oraz jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 118,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Archive of Yamimaro - Volume 3<Color:Default>\n\nA scroll seemingly written by an omnyoji named Yamimaro,\ndescribing how to resurrect the ancient sword \"Kusanagi no Tsurugi.\"\n\n<Color:109,193,240,255>Kusanagi no Tsurugi<Color:Default>\n\nMade from a <Color:255,255,0,255>Rusty Old Taiken<Color:Default>,\nusing one <Color:255,255,0,255>Ninigi Spirit Pearl<Color:Default> and one <Color:255,255,0,255>Excellent Steel<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Archiwum Yamimaro - Tom 3<Color:Default>\n\nZwój, jak się zdaje, spisany przez onmyoji o imieniu Yamimaro,\nopisujący o tym, jak przywrócić do życia starożytny miecz \"Kusanagi no Tsurugi.\"\n\n<Color:109,193,240,255>Kusanagi no Tsurugi<Color:Default>\n\nWykute z <Color:255,255,0,255>Zardzewiałego Starego Taikena<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Perły Ducha Ninigi<Color:Default> oraz jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 119,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Book of Resurrection<Color:Default>\n\nThe last will and testament left by an omnyoji named Yamimaro.\nAfter studying the three swords of the divine age, he created this\nrecipe for a vicious kanabo.\n\n<Color:109,193,240,255>Yomigaeshi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Cast-Iron Kanabo<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Yomi Stone<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Księga Zmartwychwstania<Color:Default>\n\nOstatnia wola i testament spisany przez onmyoji o imieniu Yamimaro.\nPo przestudiowaniu trzech mieczy Boskiej Ery, stworzył ten\nprzepis na potężny kanabo.\n\n<Color:109,193,240,255>Yomigaeshi<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Żelaznego Kanabo<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Dobrej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Kamienia Yomi<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 120,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Strange Tale of the Tengu<Color:Default>\n\nThis book tells a tale about a Tengu who falls in love with a human.\nIt contains a description of how the Tengu constructed a miraculous\nstaff to protect his lover from evil.\n\n<Color:109,193,240,255>Tengu Staff<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Cast-Iron Kanabo<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Tengu Stone<Color:Default>.",
+      "pl": "<Color:255,255,0,255>Dziwna Opowieść o Tengu<Color:Default>\n\nTa księga opowiada historię o Tengu, który zakochuje się w człowieku.\nZawiera opis tego, jak Tengu skonstruował cudowną\nlaskę, aby chronić swoją ukochaną przed złem.\n\n<Color:109,193,240,255>Laska Tengu<Color:Default>\n\nWykuta z w pełni hartowanego <Color:255,255,0,255>Żelaznego Kanabo<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Kamienia Tengu<Color:Default>."
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 121,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>The Dazzling World of Rare Swords<Color:Default>\n\nThis book describes many so-called \"rare swords\" from around the\nworld, though the author includes forging instructions for only a\nselect few.\n\nContents:\n  <Color:109,193,240,255>Dragonslayer Taiken<Color:Default>\n  <Color:109,193,240,255>Non-Lethal Taiken<Color:Default>\n  <Color:109,193,240,255>Firedrinker Tenjiro<Color:Default>",
+      "pl": "<Color:255,255,0,255>Olśniewający Świat Rzadkich Mieczy<Color:Default>\n\nTa księga opisuje wiele tak zwanych \"rzadkich mieczy\" z całego\nświata, choć autor zawarł instrukcje kucia tylko dla\nwybranych.\n\nZawartość:\n  <Color:109,193,240,255>Taiken Zabójcy Smoków<Color:Default>\n  <Color:109,193,240,255>Taiken Niezabójczy<Color:Default>\n  <Color:109,193,240,255>Firedrinker Tenjiro<Color:Default>"
+    },
+    {
+      "col": 5,
+      "col_name": "詳細説明1ページ",
+      "idx": 122,
+      "flg": 0,
+      "en": "<Color:255,255,0,255>Ancient Scroll of the Onigami<Color:Default>\n\nThis scroll tells the legends of Rasetsuten, a demon god from the\ndistant land of India.\nIt describes the kanabo he is said to always wield, along with the\nmethod of its creation.\nThere's also a footnote describing how to forge a weapon used as\na prerequisite ingredient.",
+      "pl": "<Color:255,255,0,255>Starożytny Zwój Onigami<Color:Default>\n\nTen zwój opowiada legendy o Rasetsuten, demonie bogu z\nodległej krainy Indii.\nOpisuje kanabo, które rzekomo zawsze dzierży, wraz z\nmetodą jego stworzenia.\nZawiera również przypis opisujący, jak wykować broń używaną jako\nwarunek wstępny."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 54,
+      "flg": 0,
+      "en": "\nBut wait! It wasn't over!\nHis opponent was the battle-hardened Yamata no Orochi.\nThis wasn't going to be easy.\n\nOrochi lashed out with all eight heads in a flurry of strikes.\nIt was an overwhelming assault!\n\nSusanoo was in trouble...!\nOr so it seemed, but this was all part of his plan.\nSusanoo had perfectly positioned himself to deliver the killing blow.",
+      "pl": "Lecz poczekaj! To jeszcze nie koniec!\nJego przeciwnikiem był doświadczony w boju Yamata no Orochi.\nTo nie będzie łatwe.\n\nOrochi zaatakował wszystkimi ośmioma głowami w gradzie ciosów.\nTo był przytłaczający atak!\n\nSusanoo był w tarapatach...!\nPrzynajmniej tak się wydawało, ale to wszystko było częścią jego planu.\nSusanoo doskonale się ustawił, aby zadać decydujący cios."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 100,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Treasured Katana<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Katana<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default> and one <Color:255,255,0,255>Lapis Lazuli<Color:Default>.\n\n<Color:109,193,240,255>Fine Treasured Katana<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Treasured Katana<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Quartz<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Cenny Katana<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Kruchego Katany<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Stali<Color:Default> oraz jednej <Color:255,255,0,255>Lapis Lazuli<Color:Default>.\n\n<Color:109,193,240,255>Wyśmienity Cenny Katana<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Cennego Katany<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Dobrej Stali<Color:Default> oraz jednej <Color:255,255,0,255>Kwarcu<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 101,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Ornate Blade<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Katana<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default> and one <Color:255,255,0,255>Buddha Statue Fragment<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Ozdobne Ostrze<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Bezimiennego Katany<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Stali<Color:Default> oraz jednego <Color:255,255,0,255>Fragmentu Posągu Buddy<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 103,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>White Lion Tachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Katana<Color:Default>,\nusing one <Color:255,255,0,255>Mother of Pearl<Color:Default> and one <Color:255,255,0,255>White Lion Hair<Color:Default>.\n\n<Color:109,193,240,255>Red Lion Kodachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Wakizashi<Color:Default>,\nusing one <Color:255,255,0,255>Mother of Pearl<Color:Default> and one <Color:255,255,0,255>Red Lion Hair<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Biały Lew Tachi<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Kruchego Katany<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Perły<Color:Default> oraz jednej <Color:255,255,0,255>Włosów Białego Lwa<Color:Default>.\n\n<Color:109,193,240,255>Czerwony Lew Kodachi<Color:Default>\n\nWykute z w pełni hartowanego <Color:255,255,0,255>Kruchego Wakizashi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Perły<Color:Default> oraz jednej <Color:255,255,0,255>Włosów Czerwonego Lwa<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 104,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Kosaimaru<Color:Default>\n\nMade from Tetsumarusai's <Color:255,255,0,255>Tessaimaru<Color:Default>,\nusing <Color:255,255,0,255>two<Color:Default> <Color:255,255,0,255>Steel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Kosaimaru<Color:Default>\n\nWykonany z <Color:255,255,0,255>Tessaimaru<Color:Default> od Tetsumarusai,\nz użyciem <Color:255,255,0,255>dwóch<Color:Default> sztuk <Color:255,255,0,255>Stali<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 105,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Brilliant Tachi<Color:Default>\n\nMade from a <Color:255,255,0,255>Golden Tachi<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Mother of Pearl<Color:Default>.\n\n<Color:109,193,240,255>Dark Void Kodachi<Color:Default>\n\nMade from a <Color:255,255,0,255>Silver Tachi<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Mother of Pearl<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Błyszczący Tachi<Color:Default>\n\nWykonany z <Color:255,255,0,255>Złotego Tachi<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Doskonałego Stali<Color:Default> i jednej <Color:255,255,0,255>Perły Matki<Color:Default>.\n\n<Color:109,193,240,255>Mroczny Kodachi<Color:Default>\n\nWykonany z <Color:255,255,0,255>Srebrnego Tachi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Dobrej Stali<Color:Default> i jednej <Color:255,255,0,255>Perły Matki<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 106,
+      "flg": 0,
+      "en": "A passage states that before the \"Suijin Tachi\" can be forged as an\noffering, the following tachi must be forged first as a prerequisite.\n\n<Color:109,193,240,255>Vitreous Tachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Katana<Color:Default>,\nusing one <Color:255,255,0,255>Tengu Stone<Color:Default> and one <Color:255,255,0,255>Gold Tortoiseshell<Color:Default>.",
+      "pl": "Według zapisków, zanim wykucie \"Suijin Tachi\" jako ofiary\nbędzie możliwe, należy najpierw stworzyć następującą tachi:\n\n<Color:109,193,240,255>Szklana Tachi<Color:Default>\n\nWyrabiana z w pełni hartowanej <Color:255,255,0,255>Katany Bezimiennej<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Kamienia Tengu<Color:Default> i jednej <Color:255,255,0,255>Żółwiej Skorupy<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 107,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Nue Slayer<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Katana<Color:Default>,\nusing one <Color:255,255,0,255>Mummy Pedestal Fragment<Color:Default> and one <Color:255,255,0,255>Onryo Hair<Color:Default>.\n\n<Color:109,193,240,255>Mizuchi Slayer<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Mizuchi Stone<Color:Default> and one <Color:255,255,0,255>Chunk of Wood (Sacred)<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Pogromca Nue<Color:Default>\n\nWykonany z w pełni hartowanej <Color:255,255,0,255>Katany Bezimiennej<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Odłamka Płytki Mumi<Color:Default> i jednego <Color:255,255,0,255>Włosia Onryo<Color:Default>.\n\n<Color:109,193,240,255>Pogromca Mizuchi<Color:Default>\n\nWykonany z w pełni hartowanej <Color:255,255,0,255>Kodachi Bezimiennej<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Kamienia Mizuchi<Color:Default> i jednego <Color:255,255,0,255>Fragmentu Świętego Drewna<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 109,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Oni Fang<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Katana<Color:Default>,\nusing one <Color:255,255,0,255>Tiger Fang<Color:Default> and one <Color:255,255,0,255>Oni Hair<Color:Default>.\n\n<Color:109,193,240,255>Oni Claw<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Tiger Fang<Color:Default> and one <Color:255,255,0,255>Oni Bone<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Kieł Oniego<Color:Default>\n\nWykonany z w pełni hartowanej <Color:255,255,0,255>Katany Bezimiennej<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Kła Tygrysa<Color:Default> i jednego <Color:255,255,0,255>Włosa Oniego<Color:Default>.\n\n<Color:109,193,240,255>Szpon Oniego<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Kodachi Bezimiennego<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Kła Tygrysa<Color:Default> i jednej <Color:255,255,0,255>Kości Oniego<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 110,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Twin Dragon Tachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Katana<Color:Default>,\nusing one <Color:255,255,0,255>Dragon Fang<Color:Default> and one <Color:255,255,0,255>Dragon Scale<Color:Default>.\n\n<Color:109,193,240,255>Twin Dragon Kodachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Dragon Entrails<Color:Default> and one <Color:255,255,0,255>Dragon Whisker<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Podwójny Smoczy Tachi<Color:Default>\n\nWykonany z w pełni hartowanej <Color:255,255,0,255>Bezimiennej Katany<Color:Default>,\nz wykorzystaniem jednego <Color:255,255,0,255>Kła Smoka<Color:Default> i jednej <Color:255,255,0,255>Łuski Smoka<Color:Default>.\n\n<Color:109,193,240,255>Podwójny Smoczy Kodachi<Color:Default>\n\nWykonany z w pełni hartowanej <Color:255,255,0,255>Bezimiennej Kodachi<Color:Default>,\nz wykorzystaniem jednego <Color:255,255,0,255>Wnętrza Smoka<Color:Default> i jednego <Color:255,255,0,255>Wąsa Smoka<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 111,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Odachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default> and one <Color:255,255,0,255>Buddha Statue Fragment<Color:Default>.\n\n<Color:109,193,240,255>Fine Odachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Tiger Fang<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Odachi<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Odachi Kruchego<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Stali<Color:Default> i jednego <Color:255,255,0,255>Odłamka Buddy<Color:Default>.\n\n<Color:109,193,240,255>Odachi Doskonałe<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Odachi<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Stali Szlachetnej<Color:Default> i jednego <Color:255,255,0,255>Kła Tygrisa<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 115,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Adamantine Odachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Iron Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Adamantine Crystal<Color:Default> and one <Color:255,255,0,255>Celestial Hagoromo<Color:Default>.\n\n<Color:109,193,240,255>Celestial Odachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Adamantine Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Celestial Steel<Color:Default> and one <Color:255,255,0,255>Tengu Stone<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Diamentowe Odachi<Color:Default>\n\nWykute z w pełni zahartowanego <Color:255,255,0,255>Żelaznego Odachi<Color:Default>,\nz użyciem jednego <Color:255,255,0,255>Diamentowego Kryształu<Color:Default> i <Color:255,255,0,255>Niebiańskiego Hagoromo<Color:Default>.\n\n<Color:109,193,240,255>Niebiańskie Odachi<Color:Default>\n\nWykute z w pełni zahartowanego <Color:255,255,0,255>Diamentowego Odachi<Color:Default>,\nz użyciem <Color:255,255,0,255>Niebiańskiej Stali<Color:Default> oraz <Color:255,255,0,255>Kamienia Tengu<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 121,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Dragonslayer Taiken<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Crude Taiken<Color:Default>,\nusing one <Color:255,255,0,255>Wizard Stone<Color:Default> and one <Color:255,255,0,255>Dragon Scale<Color:Default>.\n\n<Color:109,193,240,255>Non-Lethal Taiken<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Iron Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Celestial Hairpin<Color:Default> and one <Color:255,255,0,255>Nigi-Mitama Jewel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Smokobójczy Taiken<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Surowego Taikena<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Kamienia Mędrca<Color:Default> i jednej <Color:255,255,0,255>Łuski Smoka<Color:Default>.\n\n<Color:109,193,240,255>Nietrujący Taiken<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Żelaznego Odachi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Niezwykłej Spinki<Color:Default> i jednego <Color:255,255,0,255>Jewelu Nigi-Mitama<Color:Default>."
+    },
+    {
+      "col": 6,
+      "col_name": "詳細説明2ページ",
+      "idx": 122,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Onigami Kanabo<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Spiked Kanabo<Color:Default>,\nusing one <Color:255,255,0,255>Dosojin Stone<Color:Default> and one <Color:255,255,0,255>Oni Bone<Color:Default>.\n\nFootnote about forging the <Color:109,193,240,255>Spiked Kanabo<Color:Default>:\n\nMade from a fully tempered <Color:255,255,0,255>Cast-Iron Kanabo<Color:Default>,\nusing two <Color:255,255,0,255>Fine Steel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Onigami Kanabo<Color:Default>\n\nWzmocniony <Color:255,255,0,255>Kolczasty Kanabo<Color:Default>,\nwykonany z <Color:255,255,0,255>Kamienia Dosojin<Color:Default> i <Color:255,255,0,255>Kości Oniego<Color:Default>.\n\nInformacja o kowaniu <Color:109,193,240,255>Kolczastego Kanabo<Color:Default>:\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Żelaznego Kanabo<Color:Default>,\nz użyciem dwóch <Color:255,255,0,255>Dobrej Stali<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 100,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Excellent Treasured Katana<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Fine Treasured Katana<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Agate<Color:Default>.\n\n<Color:109,193,240,255>Nature Blade<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Excellent Treasured Katana<Color:Default>,\nusing one <Color:255,255,0,255>Mother of Pearl<Color:Default> and one <Color:255,255,0,255>Giant Clamshell<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Wspaniała Katana Skarb<Color:Default>\n\nWykonana z w pełni hartowanej <Color:255,255,0,255>Dobrej Katany Skarb<Color:Default>,\nz użyciem jednego <Color:255,255,0,255>Doskonałego Stali<Color:Default> i jednego <Color:255,255,0,255>Ahatu<Color:Default>.\n\n<Color:109,193,240,255>Ostrze Natury<Color:Default>\n\nWykonane z w pełni hartowanej <Color:255,255,0,255>Wspaniałej Katany Skarb<Color:Default>,\nz użyciem jednej <Color:255,255,0,255>Perły<Color:Default> i jednego <Color:255,255,0,255>Olbrzymiego Muszla<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 101,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Shadow Blade<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Ornate Blade<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default> and one <Color:255,255,0,255>Ara-Mitama Jewel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Cień Ostrza<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Ozdobnego Ostrza<Color:Default>,\nprzy użyciu <Color:255,255,0,255>Stali<Color:Default> i jednego <Color:255,255,0,255>Kamienia Ara-Mitama<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 104,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Hakuginmaru<Color:Default>\n\nMade from Tetsumarusai's <Color:255,255,0,255>Kosaimaru<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>White Silver<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Hakuginmaru<Color:Default>\n\nWykonane z <Color:255,255,0,255>Kosaimaru<Color:Default> Tetsumarusaia,\nprzy użyciu jednego <Color:255,255,0,255>Dobrego Stali<Color:Default> i <Color:255,255,0,255>Białego Srebra<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 106,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Suijin Tachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Vitreous Tachi<Color:Default>,\nusing one <Color:255,255,0,255>Suijin Stone<Color:Default> and one <Color:255,255,0,255>Dragon Whisker<Color:Default>.\n\n<Color:109,193,240,255>Suijin Kodachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Tengu Stone<Color:Default> and one <Color:255,255,0,255>Sacred Waterfall Water<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Suijin Tachi<Color:Default>\n\nWzmocniony <Color:255,255,0,255>Vitreous Tachi<Color:Default>,\nz wykorzystaniem <Color:255,255,0,255>Kamienia Suijin<Color:Default> i <Color:255,255,0,255>Wąsa Smoka<Color:Default>.\n\n<Color:109,193,240,255>Suijin Kodachi<Color:Default>\n\nWzmocniony <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nz wykorzystaniem <Color:255,255,0,255>Kamienia Tengu<Color:Default> i <Color:255,255,0,255>Świętej Wody z Wodospadu<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 107,
+      "flg": 0,
+      "en": "                  Appendix:\nWhen both swords are drawn together\nNue Slayer's cursed aura is negated\nby Mizuchi Slayer's protective aura",
+      "pl": "Dodatek:\nKiedy obie katany są razem wyciągnięte,\nKlątwa Pogromcy Nue zostaje zniesiona\nprzez ochronną aurę Pogromcy Mizuchi"
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 111,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Excellent Odachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Fine Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Oni Bone<Color:Default>.\n\n<Color:109,193,240,255>Akki Rasetsu<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Excellent Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Thunder Stone<Color:Default> and one <Color:255,255,0,255>Jet-Black Magic Stone<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Wspaniały Odachi<Color:Default>\n\nWzmocniony <Color:255,255,0,255>Odachi wysokiej jakości<Color:Default>,\nwytworzony z <Color:255,255,0,255>Doskonałej Stali<Color:Default> i <Color:255,255,0,255>Kości Oniego<Color:Default>.\n\n<Color:109,193,240,255>Akki Rasetsu<Color:Default>\n\nWzmocniony <Color:255,255,0,255>Odachi wysokiej jakości<Color:Default>,\nwytworzony z <Color:255,255,0,255>Kamienia Grzmotu<Color:Default> i <Color:255,255,0,255>Czarny Magiczny Kamień<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 115,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Thick Owakizashi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Celestial Steel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Gruby Owakizashi<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Bezimiennego Kodachi<Color:Default>,\nz użyciem jednego <Color:255,255,0,255>Niebiańskiego Stali<Color:Default>."
+    },
+    {
+      "col": 7,
+      "col_name": "詳細説明3ページ",
+      "idx": 121,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Firedrinker Tenjiro<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Iron Odachi<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Millennium Ice Stone<Color:Default>.\n\nThere's a note here claiming that the rare sword \"Firedrinker Tenjiro\"\nis also somehow \"enchanted.\"",
+      "pl": "<Color:109,193,240,255>Płonny Oddech Tenjiro<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Żelaznego Odachi<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Wysokogatunkowej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Kryształu Milenijnego Lodu<Color:Default>.\n\nDołączona notatka wspomina, że rzadki miecz \"Płonny Oddech Tenjiro\"\njest również w jakiś sposób \"oczyszczony.\""
+    },
+    {
+      "col": 8,
+      "col_name": "詳細説明4ページ",
+      "idx": 100,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Wakizashi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Brittle Wakizashi<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default>.\n\n<Color:109,193,240,255>Fine Wakizashi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Wakizashi<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Wakizashi<Color:Default>\n\nWykonany z w pełni hartowanego <Color:255,255,0,255>Kruchego Wakizashi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Stali<Color:Default>.\n\n<Color:109,193,240,255>Wysokogatunkowe Wakizashi<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Wakizashi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Wysokogatunkowej Stali<Color:Default>."
+    },
+    {
+      "col": 8,
+      "col_name": "詳細説明4ページ",
+      "idx": 101,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Sakura Storm<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Shadow Blade<Color:Default>,\nusing one <Color:255,255,0,255>Steel<Color:Default> and one <Color:255,255,0,255>Nigi-Mitama Jewel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Sakura Burza<Color:Default>\n\nWykonana z w pełni hartowanego <Color:255,255,0,255>Cienistego Ostrza<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Stali<Color:Default> oraz jednego <Color:255,255,0,255>Kamienia Nigi-Mitama<Color:Default>."
+    },
+    {
+      "col": 8,
+      "col_name": "詳細説明4ページ",
+      "idx": 104,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Kongomaru<Color:Default>\n\nMade from Tetsumarusai's <Color:255,255,0,255>Hakuginmaru<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default> and one <Color:255,255,0,255>Adamantine Crystal<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Kongomaru<Color:Default>\n\nWykonana z <Color:255,255,0,255>Hakuginmaru<Color:Default> Tetsumarusaia,\nprzy użyciu jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Adamantowego Kryształu<Color:Default>."
+    },
+    {
+      "col": 9,
+      "col_name": "詳細説明5ページ",
+      "idx": 100,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Excellent Wakizashi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Fine Wakizashi<Color:Default>,\nusing one <Color:255,255,0,255>Excellent Steel<Color:Default>.\n\n<Color:109,193,240,255>Botanic Kodachi<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Excellent Wakizashi<Color:Default>,\nusing one <Color:255,255,0,255>Adamantine Crystal<Color:Default> and one <Color:255,255,0,255>Rainbow Stone<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Doskonałe Wakizashi<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Wysokogatunkowego Wakizashi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Doskonałej Stali<Color:Default>.\n\n<Color:109,193,240,255>Botaniczne Kodachi<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Doskonałego Wakizashi<Color:Default>,\nprzy użyciu jednego <Color:255,255,0,255>Adamantowego Kryształu<Color:Default> oraz jednego <Color:255,255,0,255>Kamienia Tęczy<Color:Default>."
+    },
+    {
+      "col": 9,
+      "col_name": "詳細説明5ページ",
+      "idx": 101,
+      "flg": 0,
+      "en": "<Color:109,193,240,255>Ume Storm<Color:Default>\n\nMade from a fully tempered <Color:255,255,0,255>Nameless Kodachi<Color:Default>,\nusing one <Color:255,255,0,255>Fine Steel<Color:Default> and one <Color:255,255,0,255>Ara-Mitama Jewel<Color:Default>.",
+      "pl": "<Color:109,193,240,255>Ume Burza<Color:Default>\n\nWykonane z w pełni hartowanego <Color:255,255,0,255>Bezimiennego Kodachi<Color:Default>,\nprzy użyciu jednej <Color:255,255,0,255>Wysokogatunkowej Stali<Color:Default> oraz jednego <Color:255,255,0,255>Kamienia Ara-Mitama<Color:Default>"
+    }
+  ]
+}

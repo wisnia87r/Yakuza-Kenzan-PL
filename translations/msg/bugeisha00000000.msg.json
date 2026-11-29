@@ -1,0 +1,45 @@
+{
+  "file": "bugeisha00000000.msg",
+  "speakers_hint": [
+    "Insistent Bugeisha"
+  ],
+  "line_count": 5,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, mister.\nBeen training at all recently?",
+      "pl": "Hej, panie.\nTrenował pan ostatnio?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Let's spar, right here and now!\nC'mon, now, now, now!!",
+      "pl": "Pojedynkujmy się od razu tutaj!\nNo dalej, no, no, no!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You're so strong... That wasn't even close.\nLet's go another round sometime!",
+      "pl": "Jest pan silny... Nawet w pobliżu nie byłem.\nPojedynkujmy się kiedyś jeszcze!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobył pan <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's go another round sometime!",
+      "pl": "Pojedynkujmy się kiedyś jeszcze!"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "file": "uid01e90004.msg",
+  "speakers_hint": [
+    "Matsugoro"
+  ],
+  "line_count": 12,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Let's pick a banker, shall we?",
+      "pl": "Wybierzmy krupiera, co ty na to?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm the banker, then.",
+      "pl": "W takim razie ja będę krupierem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "How much will you bet?",
+      "pl": "Ile chcesz postawić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's start...",
+      "pl": "Zaczynamy…"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "It's my turn.",
+      "pl": "Moja kolej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I'll go again.",
+      "pl": "Zagram jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Let's settle up.",
+      "pl": "Porachujmy się."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You're the banker.",
+      "pl": "Ty jesteś krupierem."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Time to change the banker.",
+      "pl": "Czas zmienić krupiera."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Play again?",
+      "pl": "Zagramy jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "I'm tapped out.\nIt's time I went home.",
+      "pl": "Nie mam już pieniędzy.\nCzas wracać do domu."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "That it for you?\nBetter luck next time.",
+      "pl": "To już wszystko?\nPowodzenia następnym razem."
+    }
+  ]
+}

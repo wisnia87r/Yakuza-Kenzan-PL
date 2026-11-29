@@ -1,0 +1,25 @@
+{
+  "file": "uid0083000c.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Servant"
+  ],
+  "line_count": 2,
+  "word_count": 13,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Is this the landlord's residence?",
+      "pl": "Czy to siedziba właściciela?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yes, we've been expecting you.\nPlease, come in...",
+      "pl": "Tak, czekaliśmy na pana.\nProszę wejść..."
+    }
+  ]
+}

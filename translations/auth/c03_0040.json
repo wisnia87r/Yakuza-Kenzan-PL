@@ -1,0 +1,49 @@
+{
+  "cutscene": "c03_0040",
+  "par_file": "USRDIR/bin/auth/c03_0040/c03_0040.par",
+  "cmn_par": "C03_0040_cmn.par",
+  "line_count": 5,
+  "word_count": 27,
+  "entries": [
+    {
+      "track_offset": 13084,
+      "index": 0,
+      "start_frame": 102,
+      "end_frame": 296,
+      "en": "Your brother was brave to the very end...",
+      "pl": "Twój brat okazał się dzielny aż do samego końca..."
+    },
+    {
+      "track_offset": 13084,
+      "index": 1,
+      "start_frame": 356,
+      "end_frame": 431,
+      "en": "Is that all you came here to say?",
+      "pl": "Czy to wszystko, co chciałeś mi powiedzieć?"
+    },
+    {
+      "track_offset": 13084,
+      "index": 2,
+      "start_frame": 492,
+      "end_frame": 522,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 13084,
+      "index": 3,
+      "start_frame": 543,
+      "end_frame": 623,
+      "en": "I won't accept that sword.",
+      "pl": "Nie wezmę tego miecza."
+    },
+    {
+      "track_offset": 13084,
+      "index": 4,
+      "start_frame": 629,
+      "end_frame": 719,
+      "en": "...It means nothing to me.",
+      "pl": "...Nie ma dla mnie żadnej wartości."
+    }
+  ]
+}

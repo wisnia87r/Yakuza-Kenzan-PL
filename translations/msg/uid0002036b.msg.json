@@ -1,0 +1,25 @@
+{
+  "file": "uid0002036b.msg",
+  "speakers_hint": [
+    "Surprised Man",
+    "Man Familiar with Kakemawari"
+  ],
+  "line_count": 2,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wow bro, you've got a really strong build!",
+      "pl": "Oho, brachu, masz niezłą sylwetkę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hey, wait a minute!\nThat's Kiryu-san from Tatsuya!\nHe's pretty famous in Gion!",
+      "pl": "Hej, zaczekaj chwilę!\nTo Kiryu-san z Tatsuya!\nJest znany w całym Gion!"
+    }
+  ]
+}

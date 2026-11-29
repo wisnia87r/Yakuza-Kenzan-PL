@@ -1,0 +1,404 @@
+{
+  "file": "uid007c0442.msg",
+  "speakers_hint": [
+    "En no Ozuma",
+    "Kiryu",
+    "Iaigiri Spirit Tempering"
+  ],
+  "line_count": 56,
+  "word_count": 736,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You fool!\nThat's what happens when you lack passion and determination!\nFocus harder next time!",
+      "pl": "Hę! Głupcze!\nTak się dzieje, gdy brakuje ci pasji i determinacji!\nSkup się bardziej następnym razem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "If you ever want to try again, come back to me.\nThe only thing that erases failure is success, young man!",
+      "pl": "Jeśli kiedykolwiek zechcesz spróbować ponownie, wróć do\nmnie. Jedyną rzeczą, która zmaże porażkę, jest sukces, młody\nczłowieku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Flowing Stream<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Płynący\nStrumień<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "A single sword technique, that can only be unleashed against\npowerful foes and possesses enough power to decide victory.",
+      "pl": "Pojedyncza technika miecza, którą można uwolnić tylko\nprzeciwko potężnym wrogom i która posiada wystarczającą moc,\nby przesądzić o zwycięstwie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Strong Judgment<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Stanowczy\nOsąd<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "A greatsword technique, that can only be unleashed against\npowerful foes and possesses enough power to decide victory.",
+      "pl": "Wspaniała technika wielkiego miecza, którą można uwolnić tylko\nprzeciwko potężnym wrogom i która posiada wystarczającą moc,\nby przesądzić o zwycięstwie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Heavens Converge<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Zbieg\nNiebios<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "A dual-sword technique, that can only be unleashed against\npowerful foes and possesses enough power to decide victory.",
+      "pl": "Technika walki dwoma mieczami, którą można uwolnić tylko\nprzeciwko potężnym wrogom i która posiada wystarczającą moc,\nby przesądzić o zwycięstwie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Dry Leaf Smash<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Uderzenie\nSuchego Liścia<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "A secret technique, that can only be unleashed during the battle\nagainst Hozoin Inshun, possessing enough power to secure victory.",
+      "pl": "Tajemna technika, którą można uwolnić tylko podczas walki\nz Hozoin Inshunem, posiadająca wystarczającą moc, by\nzapewnić zwycięstwo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Unshackling Slash<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Wyzwalający\nCięcie<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "A secret technique, that possesses enough power to secure victory.\nIt seems it will surely be useful in future battles...",
+      "pl": "Tajemna technika, która posiada wystarczającą moc, by zapewnić\nzwycięstwo. Wygląda na to, że z pewnością przyda się\nw przyszłych bitwach…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "You learned <Color:220,255,255,255>Ultimate Sword Secret - Swallow Drop<Color:Default>!",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznej Tajemnicy Miecza - Spadający\nJaskółka<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "A secret technique, that can only be unleashed during the battle\nagainst Sasaki Kojiro, possessing enough power to secure victory.",
+      "pl": "Tajemna technika, którą można uwolnić tylko podczas walki\nz Sasaki Kojiro, posiadająca wystarczającą moc, by\nzapewnić zwycięstwo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "Excellent! There's the man I knew you to be.\nThe technique you've just learned will surely come in handy\nwhen you face a powerful foe.",
+      "pl": "Doskonale! To ten człowiek, którego znałem. Technika, której\nsię właśnie nauczyłeś, z pewnością przyda się, kiedy staniesz\ndo walki z potężnym wrogiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "If you ever want to sweat it out again, come back to me.\nThe road to strength is paved with sweat and shame!\nGot it, young man!?",
+      "pl": "Jeśli kiedykolwiek zechcesz się ponownie zmęczyć, wróć do\nmnie. Droga do siły wybrukowana jest potem i wstydem!\nZrozumiano, młody człowieku?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Oh. Have you come for more training, young man?\nWorking up a sweat with you again doesn't sound too bad...\nHehehe.",
+      "pl": "Och. Wróciłeś po więcej treningów, młody człowieku?\nPonownie się z tobą spocić nie brzmi źle...\nHehehe."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Yeah, let's do it.",
+      "pl": "Tak, zróbmy to."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Great! Let's get started!\nI've got these courses prepared, which one would you like?",
+      "pl": "Świetnie! Zaczynamy!\nPrzygotowałem te kursy, który cię interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "I've got these courses prepared, which one would you like?",
+      "pl": "Przygotowałem te kursy, który cię interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Iaigiri Spirit Tempering is a specialized training exercise where\nyou cut through watermelons thrown at you by a shugenja.\n\nUsing <Sign:37> to control your view, time your swings\ncarefully to slice the watermelons flying at you from the\nfront, left, right, and above.",
+      "pl": "Hartowanie ducha Iaigiri to specjalne ćwiczenie, w którym\nprzecinasz arbuzy rzucane przez shugenję.\n\nKorzystając z <Sign:37> do kontrolowania widoku, precyzyjnie\ntiminguj zamachy, aby przeciąć arbuzy lecące z przodu,\nlewej, prawej strony i z góry."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Each successful slice earns you points and fills the gauge on\nthe left side of the screen. Missed swings cause it to decrease.\n\nIf you have filled the gauge above a certain mark before the\nend of a stage, you will pass.\n\nThe extent to which the gauge is filled and points awarded\nvaries depending on how well-timed your swings are.",
+      "pl": "Każde udane przecięcie nagradza cię punktami i wypełnia\nwskaźnik po lewej stronie ekranu. Nietrafione zamachy\npowodują\njej spadek.\n\nJeśli wypełnisz wskaźnik powyżej określonego poziomu przed\nkońcem etapu, zaliczysz trening.\n\nWielkość wypełnienia wskaźnika i liczba przyznanych\npunktów\nzależą od precyzji twoich zamachów."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Beware, the shugenja will sometimes throw other objects\nsuch as iron balls, tokkuri, and confetti balls at you.\n\nIron balls can only be cut with a perfectly timed slice.\nFailure to cut a confetti ball causes the gauge to decrease\nsignificantly.\nFailure to cut a tokkuri causes it to hit you and leave you\ntemporarily stunned.",
+      "pl": "Uważaj, shugenja czasami rzuca innymi przedmiotami,\ntakimi jak żelazne kule, tokkuri i kulki konfetti.\n\nŻelazne kule można przeciąć tylko idealnie wymierzonym\nzamachem. Nietrafienie kulki konfetti powoduje znaczny\nspadek wskaźnika.\nNietrafienie tokkuri skutkuje uderzeniem i chwilowym\nogniskiem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "In tougher stages, iron balls and tokkuri will be thrown at you.\n\nGetting hit by one will stun you for an extended period of time.\nIf you get hit, you can shake your controller to shorten the\nstun duration.\n\nMaintain absolute focus and deal with the objects thrown\nat you to complete your training.",
+      "pl": "Na trudniejszych etapach rzucane będą żelazne kule\ni tokkuri.\n\nUderzenie spowoduje dłuższe ogłuszenie. Jeśli zostaniesz\ntrafiony, możesz potrząsnąć kontrolerem, aby skrócić czas\nogłuszenia.\n\nUtrzymuj absolutną koncentrację i radź sobie z rzucanymi\nprzedmiotami, aby ukończyć trening."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Sorry, but I'll pass.",
+      "pl": "Przepraszam, ale zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Huh? You don't want to train...?\nDon't get my hopes up like that! Good grief!!",
+      "pl": "Co? Nie chcesz trenować...?\nNie napędzaj mnie fałszywymi nadziejami! Ech, no cóż!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "I'll do \"Foundational Training.\"",
+      "pl": "Zacznę od „Treningu Podstawowego”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "I'll do \"Applied Training.\"",
+      "pl": "Zacznę od „Treningu Zaawansowanego”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "I'll do \"Advanced Training.\"",
+      "pl": "Zacznę od „Treningu Mistrzowskiego”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "I'll do \"Special Lecture - Boar Scroll.\"",
+      "pl": "Zacznę od „Specjalnego Wykładu – Zwój Dzikiej Świni”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "I'll do \"Special Lecture - Snake Scroll.\"",
+      "pl": "Zacznę od „Specjalnego Wykładu – Zwój Węża”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "I'll do \"Special Lecture - Asura Scroll.\"",
+      "pl": "Zacznę od „Specjalnego Wykładu – Zwój Asury”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 28,
+      "en": "Very well.\nI'm going to push you hard! Brace yourself!\nLet's work up a good sweat together, young man!",
+      "pl": "Dobrze.\nPostaram się cię zmęczyć! Przygotuj się!\nPopracujmy razem, młody człowieku!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Train",
+      "pl": "Nie trenuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Train",
+      "pl": "Trenuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Foundational Training",
+      "pl": "Szkolenie podstawowe"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Applied Training",
+      "pl": "Szkolenie zaawansowane"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced Training",
+      "pl": "Szkolenie mistrzowskie"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Special Lecture - Boar Scroll",
+      "pl": "Specjalny Wykład – Zwój Dzikiej Świni"
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Special Lecture - Snake Scroll",
+      "pl": "Specjalny Wykład – Zwój Węża"
+    },
+    {
+      "g": 2,
+      "s": 5,
+      "m": 0,
+      "en": "Special Lecture - Asura Scroll",
+      "pl": "Specjalny Wykład – Zwój Asury"
+    },
+    {
+      "g": 2,
+      "s": 6,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź instrukcje"
+    },
+    {
+      "g": 2,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Foundational Training",
+      "pl": "Szkolenie Podstawowe"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Applied Training",
+      "pl": "Szkolenie Zaawansowane"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced Training",
+      "pl": "Szkolenie Mistrzowskie"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Special Lecture - Boar Scroll",
+      "pl": "Specjalny Wykład – Zwoje Dzika"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "Special Lecture - Snake Scroll",
+      "pl": "Specjalny Wykład – Zwoje Węża"
+    },
+    {
+      "g": 3,
+      "s": 5,
+      "m": 0,
+      "en": "Special Lecture - Asura Scroll",
+      "pl": "Specjalny Wykład – Zwoje Asury"
+    },
+    {
+      "g": 3,
+      "s": 6,
+      "m": 0,
+      "en": "Check the Instructions",
+      "pl": "Sprawdź Instrukcje"
+    },
+    {
+      "g": 3,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nie przejmuj się."
+    }
+  ]
+}

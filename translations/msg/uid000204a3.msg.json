@@ -1,0 +1,52 @@
+{
+  "file": "uid000204a3.msg",
+  "speakers_hint": [
+    "Ninja #15"
+  ],
+  "line_count": 6,
+  "word_count": 131,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy wiedziałeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Apparently a mysterious group known as the <Color:255,255,0,255>Golden Clan<Color:Default> has been\nspotted recently, they've been mingling with the local ruffians.\nTheir members are <Color:255,255,0,255>dressed in golden, noble garments<Color:Default>.",
+      "pl": "Podobno ostatnio widziano tajemniczą grupę znaną jako <Color:255,255,0,255>Złoty\nKlan<Color:Default>. Mieszają się z lokalnymi rzezimieszkami. Jej członkowie\nsą <Color:255,255,0,255>odzieni w złote, szlacheckie szaty<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Their true objective remains a mystery. We have information suggesting\nthey're nobles who are offering thugs bounties to defeat bugeisha.\nEven if that is the case, the reason for this remains unclear.",
+      "pl": "Ich prawdziwy cel pozostaje tajemnicą. Mamy informacje, że to\nszlachcice, którzy oferują opryszkom nagrody za pokonanie bushi.\nNawet jeśli tak jest, przyczyna tego pozostaje niejasna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "If I had to guess, I'd say they're nobles bored of their daily lives.\nThey may be the kind of people who'd pay money to witness the\nthrill of a life-or-death struggle.",
+      "pl": "Gdybym miał zgadywać, powiedziałbym, że to szlachcice znudzeni\ncodziennym życiem. Mogą być ludźmi, którzy zapłacą, by\nzobaczyć dreszcz emocji w walce na śmierć i życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Anyway, it's impossible to know what these nobles are thinking...\nIt's only a matter of time until they're caught in the crossfire.\nPerhaps they'll learn the meaning of a real fight sooner or later.",
+      "pl": "Tak czy inaczej, nie da się zgadnąć, co myślą ci szlachcice...\nTo tylko kwestia czasu, aż wpadną w krzyżowy ogień. Może\nprędzej czy później nauczą się, co to znaczy prawdziwa walka."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

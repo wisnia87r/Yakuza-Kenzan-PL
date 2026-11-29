@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000000.msg",
+  "speakers_hint": [
+    "Conceited Samurai"
+  ],
+  "line_count": 6,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey asshole!\nTrying to pass me by without so much as a greeting!?",
+      "pl": "Hej, łajzo!\nMyślisz, że przejdziesz obok mnie bez słowa powitania?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You will pay for your insolence! I'll cut you down!",
+      "pl": "Zapłacisz za bezczelność! Położę cię mieczem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "W-What the-!?",
+      "pl": "C-Co do diabła?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...V-Very well. I'll let your misconduct slide this time.\nBut you should be more careful in the future......",
+      "pl": "...Dobrze, dobrze. Przymknę oko na twoje zachowanie tym\nrazem.\nAle następnym razem bądź ostrożniejszy......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "...V-Very well. I'll let your misconduct slide this time.",
+      "pl": "...Dobrze, dobrze. Przymknę oko na twoje zachowanie tym\nrazem."
+    }
+  ]
+}

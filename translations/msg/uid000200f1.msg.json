@@ -1,0 +1,53 @@
+{
+  "file": "uid000200f1.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Peeping Tom"
+  ],
+  "line_count": 6,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Enough. Give it up already.",
+      "pl": "Dosyć tego. Odpuść sobie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I-I'm sorry...",
+      "pl": "P-Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Why would you go and do something like that?",
+      "pl": "Co cię skłoniło do tego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "W-Well... You see...",
+      "pl": "C-Cóż... Widzisz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Anyway, you're coming with me.\nYou're going to apologize to the old man.",
+      "pl": "...Nieważne. Idziesz ze mną.\nPrzeprosisz starca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "O-Of course...",
+      "pl": "O-Oczywiście..."
+    }
+  ]
+}

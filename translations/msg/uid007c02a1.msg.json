@@ -1,0 +1,25 @@
+{
+  "file": "uid007c02a1.msg",
+  "speakers_hint": [
+    "Yoshioka Student",
+    "0"
+  ],
+  "line_count": 2,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "It seems Ueda-dono has failed us......",
+      "pl": "Wygląda na to, że Ueda-dono nas zawiódł..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "But, that suits me perfectly fine...\nI'll bring you down and take my place as Toji-dono's\nright-hand man!",
+      "pl": "Ale to mi odpowiada.\nZniszczę cię i zostanę prawą ręką Toji-dono!"
+    }
+  ]
+}

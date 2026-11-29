@@ -1,0 +1,53 @@
+{
+  "file": "uid004901bf.msg",
+  "speakers_hint": [
+    "Defeated Man",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Don't tell me you're planning to enter the tournament too?",
+      "pl": "Żebyś nie mówił, że i ty zamierzasz wystartować\nw turnieju?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yeah, that's right.\nIs there a problem with that?",
+      "pl": "Tak, zgadza się.\nCzy to stanowi jakiś problem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Don't do it. Inshun's a freak of nature.\nIf your skills are anything less than exceptional, you'll only end\nup being humiliated.",
+      "pl": "Nie rób tego. Inshun to prawdziwy wirtuoz. Jeśli twoje\numiejętności nie są nadzwyczajne, skończysz tylko pokonywany\ni upokorzony."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "We'll see about that.",
+      "pl": "Zobaczymy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Ho... you seem quite confident.\nBut I hear that even Miyamoto Musashi is entering this time.\nThere's not even a one in ten thousand chance you'll win.",
+      "pl": "Ho... wydajesz się być całkiem pewny siebie. Ale słyszałem, że\nnawet Miyamoto Musashi bierze udział w tym turnieju. Szans na\nwygraną nie masz nawet jednej na dziesięć tysięcy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "............",
+      "pl": "............"
+    }
+  ]
+}

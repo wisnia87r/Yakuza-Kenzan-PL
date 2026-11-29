@@ -1,0 +1,81 @@
+{
+  "file": "uid007c00cc.msg",
+  "speakers_hint": [
+    "Mysterious Monk",
+    "Musashi"
+  ],
+  "line_count": 10,
+  "word_count": 90,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well?\nDid you find out where that yujo's working?",
+      "pl": "No więc?\nDowiedziałeś się, gdzie pracuje ta yujo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah. A man who works there said he'll show us the way.",
+      "pl": "Tak. Mężczyzna stamtąd powiedział, że nas zaprowadzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Follow me.",
+      "pl": "Chodź za mną."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "All right then, let's get going.\nI'm looking forward to this!",
+      "pl": "Dobrze zatem, ruszajmy.\nCiekaw jestem, co nas czeka!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Well?\nDid you find out where that yujo's working?",
+      "pl": "No więc?\nDowiedziałeś się, gdzie pracuje ta yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Not yet......",
+      "pl": "Jeszcze nie......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A place like this is bound to have an <Color:255,200,200,255>Information Booth<Color:Default>.\nYou need to go find it.",
+      "pl": "W takim miejscu na pewno znajdzie się <Color:255,200,200,255>Stanowisko\nInformacji<Color:Default>.\nMusisz je znaleźć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "An <Color:255,200,200,255>Information Booth<Color:Default>, huh? All right.",
+      "pl": "<Color:255,200,200,255>Stanowisko Informacji<Color:Default>, mówisz? Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Anyway, let's go to the shop that yujo's working at.\nCould you go find the place? I'll be waiting here.",
+      "pl": "Tak czy inaczej, chodźmy do lokalu, w którym pracuje ta\nyujo.\nMógłbyś znaleźć to miejsce? Poczekam tutaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    }
+  ]
+}

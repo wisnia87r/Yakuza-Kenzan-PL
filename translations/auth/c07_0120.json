@@ -1,0 +1,41 @@
+{
+  "cutscene": "c07_0120",
+  "par_file": "USRDIR/bin/auth/c07_0120/c07_0120.par",
+  "cmn_par": "C07_0120_cmn.par",
+  "line_count": 4,
+  "word_count": 15,
+  "entries": [
+    {
+      "track_offset": 16744,
+      "index": 0,
+      "start_frame": 316,
+      "end_frame": 365,
+      "en": "Who are you!?",
+      "pl": "Kim jesteś?!"
+    },
+    {
+      "track_offset": 16744,
+      "index": 1,
+      "start_frame": 391,
+      "end_frame": 462,
+      "en": "We are Kojiro-sama's shadows.",
+      "pl": "Jesteśmy cieniami Kojiro-sama."
+    },
+    {
+      "track_offset": 16744,
+      "index": 2,
+      "start_frame": 463,
+      "end_frame": 558,
+      "en": "This is as far as you go.",
+      "pl": "Tak daleko ci nie zajdziesz."
+    },
+    {
+      "track_offset": 16744,
+      "index": 3,
+      "start_frame": 562,
+      "end_frame": 607,
+      "en": "Attack!",
+      "pl": "Atakuj!"
+    }
+  ]
+}

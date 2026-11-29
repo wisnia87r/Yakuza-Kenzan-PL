@@ -1,0 +1,347 @@
+{
+  "file": "uid017c00eb.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Koetsu"
+  ],
+  "line_count": 48,
+  "word_count": 559,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "What is this place...!?",
+      "pl": "Co to za miejsce...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This is where I ply my other trade.",
+      "pl": "To tutaj zajmuję się innym fochem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Other trade?",
+      "pl": "Innym fochem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Publicly, I am an artist.\n...But behind the scenes I am also an information broker.",
+      "pl": "Publicznie jestem artystą.\n...Lecz potajemnie działam jako pośrednik informacji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "An information broker? It all makes sense now...\nThat's why Ito-san told me to come see you.",
+      "pl": "Pośrednik informacji? Teraz wszystko się zgadza...\nTo dlatego Ito-san kazał mi przyjść do ciebie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Ito is among the very few who know my other trade.",
+      "pl": "Ito to jeden z niewielu, którzy znają moje drugie\noblicze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I have subordinates collecting information from all over Kyo,\nand I in turn sell that information to my clients.",
+      "pl": "Mam podwładnych, którzy zbierają informacje z całego\nKioto,\na ja z kolei sprzedaję je moim klientom."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Why do such a thing?",
+      "pl": "Dlaczego to robisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Well, it's partly just a hobby, but information can also be\nextremely powerful, surpassing even the strongest armies.",
+      "pl": "Częściowo to po prostu hobby, ale informacje mogą być\nniezwykle potężne, przewyższając nawet najsilniejsze\narmie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Information is... powerful...?",
+      "pl": "Informacje są... potężne...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Indeed. Throughout history, it has never been military force which\nhas determined the outcome of war. It has always been information.\nThe side that controls the enemy's intelligence emerges the victor.",
+      "pl": "Rzeczywiście. Przez całą historię to nie siła militarna\ndecydowała o wyniku wojny. Zawsze były to informacje. Strona,\nktóra kontroluje wywiad wroga, wychodzi zwycięsko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "So, does that mean the true purpose of your frequent visits to\nGion is to gather information?",
+      "pl": "Czyli częste wizyty w Gion mają na celu zbieranie\ninformacji?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Exactly. You're surprisingly sharp.",
+      "pl": "Dokładnie. Jesteś zaskakująco spostrzegawczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "The yujo excel at getting customers to reveal their true selves.\nIt's the perfect place for gathering information.",
+      "pl": "Yujo doskonale potrafią wydobyć od klientów ich prawdziwe\nintencje. To idealne miejsce do zbierania informacji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "I see... I get it now.",
+      "pl": "Rozumiem... Już wszystko jasne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "I know just about everything there is to know about Kyo,\nespecially when it comes to Gion.",
+      "pl": "Wiem o Kioto niemal wszystko,\nosobliwie jeśli chodzi o Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "So, do you also know that I'm a kakemawari?",
+      "pl": "Więc wiesz, że jestem *kakemawari*?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Of course. And not just any old kakemawari at that.\nYou're a man of many talents who'll take any job for the right price.",
+      "pl": "Oczywiście. I to nie byle jakim *kakemawari*.\nJesteś człowiekiem wielu talentów, który podejmie się\nkażdej roboty za odpowiednią cenę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Right...\nI should've expected.",
+      "pl": "Tak... \nTrzeba było się spodziewać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Well, getting back to earlier, can you tell me what you meant\nwhen you said you were looking for someone?",
+      "pl": "Wracając do wcześniejszej rozmowy, możesz mi powiedzieć,\nco miałeś na myśli, mówiąc, że kogoś szukasz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Sure. I'm actually looking for a man named \"Miyamoto Musashi.\"",
+      "pl": "Oczywiście. Szukam człowieka o imieniu \"Miyamoto Musashi\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Oh... Miyamoto Musashi, huh?\nHeh, sounds like you've accepted quite the difficult task.",
+      "pl": "Och... Miyamoto Musashi, powiadasz?\nHeh, wygląda na to, że wziąłeś się za trudne zadanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Do you know where he is now?",
+      "pl": "Wiesz może, gdzie on teraz jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Well, now we're talking business.\nI can't tell you anything unless I get paid in return.",
+      "pl": "No, teraz przechodzimy do interesów.\nNie powiem ci nic, jeśli nie dostanę zapłaty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "How much will it cost to find out?",
+      "pl": "Ile to będzie kosztować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Relax. I'd like you to do a job for me instead.",
+      "pl": "Spokojnie. Wolę, żebyś zrobił dla mnie przysługę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "A job?",
+      "pl": "Przysługę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Right. A job only a kakemawari like yourself can perform.",
+      "pl": "Dokładnie. Zadanie, które podoła tylko *kakemawari* taki\njak ty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Despite what you see here, I'm still an artist.\nFine art is more valuable to me than any amount of money.",
+      "pl": "Pomimo pozorów, wciąż jestem artystą.\nSztuka jest dla mnie cenniejsza niż jakiekolwiek\npieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "A few days ago, some thieves broke into my storage room and\nmade off with a very important piece of my collection.",
+      "pl": "Kilka dni temu, do mojego magazynu wdarli się złodzieje i\nukradli bardzo ważny element mojej kolekcji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Recover it for me, and I'll tell you Miyamoto Musashi's\nwhereabouts in return.",
+      "pl": "Odzyskaj go dla mnie, a ja w zamian powiem ci, gdzie\nprzebywa Miyamoto Musashi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Do you know who the thieves were?",
+      "pl": "Wiesz, kim byli ci złodzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Yes.\nThey're members of a gang led by a man named Shishido Baiken.",
+      "pl": "Tak.\nSą członkami gangu dowodzonego przez człowieka o imieniu\nShishido Baiken."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Shishido Baiken?",
+      "pl": "Shishido Baiken?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "His gang of bandits has become rather notorious around Kyo lately.",
+      "pl": "Jego banda rabusiów zyskała ostatnio złą sławę w Kioto."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "I heard they've set up their hideout in a cave at the end of a\nnarrow road just off the Forest Path.",
+      "pl": "Słyszałem, że urządzili sobie kryjówkę w jaskini na końcu\nwąskiej ścieżki tuż przy Leśnej Drodze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "And is that where they've taken your treasure?",
+      "pl": "I tam też ukryli twój skarb?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "I suspect so.\nIt'd be difficult to fence an item of that kind of value.\nThey're most likely going to sit on it for a while.",
+      "pl": "Tak przypuszczam.\nTrudno byłoby spieniężyć przedmiot o takiej wartości.\nPrawdopodobnie będą go trzymać przez jakiś czas."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Got it. So all I have to do is get your treasure back from this\n\"Shishido Baiken\" guy?",
+      "pl": "Rozumiem. Więc mam tylko odzyskać twój skarb od tego\n\"Shishido Baiken\"?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "Correct. Bring it back to me, and then we can do business.",
+      "pl": "Zgadza się. Przynieś to z powrotem, a wtedy będziemy mogli\npogadać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "Is that a promise?",
+      "pl": "Czy to obietnica?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "Of course. I always keep my end of a deal.",
+      "pl": "Oczywiście. Zawsze dotrzymuję słowa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Good. Then I'll head out immediately.",
+      "pl": "Dobrze. W takim razie ruszam od razu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "Wait. Let me give you one piece of advice.",
+      "pl": "Poczekaj. Pozwól, że udzielę ci jednej rady."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "Advice?",
+      "pl": "Rady?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Shishido is said to wield an unusual weapon called a kusarigama.\nSo be careful. He could kill you if you're caught off guard.",
+      "pl": "Mówią, że Shishido włada niezwykłą bronią zwaną\nkusarigamą.\nBądź ostrożny. Może cię zabić, jeśli cię zaskoczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "...Understood.",
+      "pl": "...Rozumiem."
+    }
+  ]
+}

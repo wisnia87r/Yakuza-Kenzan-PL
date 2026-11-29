@@ -1,0 +1,229 @@
+{
+  "file": "uid00b00019.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Kiryu",
+    "Shopkeeper"
+  ],
+  "line_count": 31,
+  "word_count": 300,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'll pay for our table. How about we play a game?",
+      "pl": "Ja płacę za nasz stolik. Może zagramy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, are you any good at shogi?",
+      "pl": "Hej, dobrze grasz w shogi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Sure, I can handle myself.",
+      "pl": "Oczywiście, sobie poradzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "No... I don't think I am...",
+      "pl": "Nie... Chyba nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Hmm... I see, I see...\nWell then, let's get started.",
+      "pl": "Hmm... rozumiem, rozumiem...\nNo dobrze, zaczynajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did ya enjoy your game, sir?\nThanks for comin'.",
+      "pl": "Czy panu się podobała partia, sir?\nDziękuję za wizytę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Do you want to play some shogi, sir?\nThe charge for a match is 50文.",
+      "pl": "Czy chciałby pan zagrać w shogi, sir?\nKoszt partii to 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Sure, I'll play a match.",
+      "pl": "Dobrze, zagram."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Of course.\nWhich opponent will ya be playin' against?",
+      "pl": "Oczywiście.\nPrzeciwko komu chciałby pan zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Great! Do your best!",
+      "pl": "Świetnie! Daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, chyba na razie zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "I see.\nFeel free to come back later if you change your mind.",
+      "pl": "Rozumiem.\nZapraszamy, jeśli zmieni pan zdanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Tell me about the rules here.",
+      "pl": "Proszę opowiedzieć mi o zasadach panujących tutaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "I don't think I've seen you around before.\nAre ya here to play shogi?\nIf that's the case, then you've come to the right place.",
+      "pl": "Nie sądzę, żebyśmy się wcześniej spotkali.\nPrzyszedł pan zagrać w shogi?\nJeśli tak, to trafił pan w odpowiednie miejsce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "This parlor follows a \"tournament ladder\" system. By advancing\nup the ladder, you can claim the top rank.",
+      "pl": "W naszym lokalu obowiązuje system drabinki turniejowej.\nAwansując\nw górę drabinki, można zdobyć najwyższy tytuł."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Our tournament uses \"knockout eliminations.\" Because of that,\nwe only permit matches between similar ranks. You must raise\nyour own rank before challenging more difficult opponents.",
+      "pl": "Nasz turniej korzysta z eliminacji pucharowych. Z tego\npowodu\ndopuszczamy pojedynki tylko między graczami o zbliżonym\npoziomie. Musi pan\npoprawić swoją rangę, zanim podejmie się walki\nz silniejszymi przeciwnikami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Defeating higher-ranked opponents raises your own rank.\nYou should aim to achieve the highest rank possible.",
+      "pl": "Pokonanie silniejszych przeciwników podnosi twoją rangę.\nPowinieneś dążyć do osiągnięcia najwyższego możliwego\npoziomu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "The cost to play each game is 50文, but you'll earn a nice prize\nif you win. Good luck.",
+      "pl": "Koszt każdej partii to 50 mon, ale w przypadku wygranej\nczeka cię\nładna nagroda. Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Excuse me, sir, but you seem to be out of money.\nPlease come back after you've saved up 50文.",
+      "pl": "Przepraszam, sir, ale wydaje się, że nie masz pieniędzy.\nProszę wrócić, gdy uzbierasz 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Well, well, if it isn't the Shogi King.\nDo ya want to play some shogi?\nIt's free for you, seeing as you'll be giving us a lesson.",
+      "pl": "No, no, spójrzmy, Król Shogi.\nChcesz zagrać w shogi?\nTo dla ciebie za darmo, skoro będziesz nas uczył."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Sure, I'll play a match.",
+      "pl": "Oczywiście, zagram."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Of course.\nWhich opponent will ya be playin' against?",
+      "pl": "Oczywiście.\nZ kim chcesz się zmierzyć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Great! Do your best!",
+      "pl": "Doskonale! Daj z siebie wszystko!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm Pretty Good",
+      "pl": "Jestem całkiem niezły."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm Not The Best",
+      "pl": "Nie jestem mistrzem."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play Ranked Match",
+      "pl": "Rozegraj mecz rankingowy."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Ask About The Rules",
+      "pl": "Zapytaj o zasady."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Play Ranked Match",
+      "pl": "Rozegraj mecz rankingowy."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Ask About The Rules",
+      "pl": "Zapytaj o zasady."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz."
+    }
+  ]
+}

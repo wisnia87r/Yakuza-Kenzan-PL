@@ -1,0 +1,74 @@
+{
+  "file": "uid00490072.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Farmer"
+  ],
+  "line_count": 9,
+  "word_count": 88,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Excuse me, mind sparing an egg?",
+      "pl": "Przepraszam, czy mógłbym prosić o jajko?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Where'd you come from!?\nWhatcha gonna do with it? Eat it?",
+      "pl": "Skąd się tu wziąłeś!?\nCo z nim zrobisz? Zjesz to?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "There's this elderly woman who says she wants to eat an egg\nbefore she dies.",
+      "pl": "Jest pewna starsza pani, która twierdzi, że chce zjeść\njajko\nprzed śmiercią."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh. Well, it's not like we get to eat these every day.",
+      "pl": "Hmm. No cóż, nie codziennie się takie trafiają."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Here, take this one, freshly laid and hard boiled.\nPerfect for her final meal, don't ya think?",
+      "pl": "Proszę, weź to. Świeżo zniesione i ugotowane na twardo.\nIdealne na jej ostatni posiłek, nie uważasz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Jajko na Twardo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Thanks, I owe you.",
+      "pl": "Dziękuję, jestem ci wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Now hurry and take it to that old woman.",
+      "pl": "Teraz pospiesz się i zanieś je tej staruszce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Now hurry and take it to that old woman.",
+      "pl": "Teraz pospiesz się i zanieś je tej staruszce."
+    }
+  ]
+}

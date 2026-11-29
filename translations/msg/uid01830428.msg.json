@@ -1,0 +1,111 @@
+{
+  "file": "uid01830428.msg",
+  "speakers_hint": [
+    "Kamaitachi Nobutaka",
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 14,
+  "word_count": 138,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Mwahahaha...\nIt's no mean feat to win a duel against \"Kamaitachi Nobutaka.\"\nNobody in Edo could defeat me. You should be proud.",
+      "pl": "Mwahahaha... Nie byle co wygrać pojedynek z \"Kamaitachi\nNobutaką\". Nikt w Edo nie mógł mnie pokonać. Powinieneś być\nz tego dumny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...You're a monster...",
+      "pl": "...Jesteś potworem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Mwahahaha...\nYou're a swordsman, aren't you? You know how it is.",
+      "pl": "Mwahahaha...\nJesteś miecznikiem, prawda? Wiesz, o co chodzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "A swordsman... is someone who perfects himself by killing people.\nToday... we live in a world where war is becoming a thing of the past.\n...Doesn't that make you feel empty inside?",
+      "pl": "Miecznik... to ktoś, kto doskonali się, zabijając ludzi.\nDzisiaj... żyjemy w świecie, w którym wojna odchodzi\nw zapomnienie. ...Czy nie czujesz pustki w środku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Mwahahaha... Nothing to say?\nYou don't have to say anything... I already know the answer...",
+      "pl": "Mwahahaha... Nic nie masz do powiedzenia?\nNie musisz... już znam odpowiedź..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "We're just the same... you and I...\nI'll be waiting for you... in hell...",
+      "pl": "Jesteśmy tacy sami... ty i ja...\nBędę na ciebie czekał... w piekle..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Aha!\nThat's definitely \"Kamaitachi Nobutaka\"!",
+      "pl": "Aha!\nTo na pewno \"Kamaitachi Nobutaka\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za pomoc!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "And here's the item we promised you.\nPlease, take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got the <Color:255,255,200,255>Twin Dragon Conquest Book<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Księgę Podboju Bliźniaczych Smoków<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

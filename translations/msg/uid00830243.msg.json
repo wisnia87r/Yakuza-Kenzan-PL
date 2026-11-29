@@ -1,0 +1,47 @@
+{
+  "file": "uid00830243.msg",
+  "speakers_hint": [
+    "Minoya Head Clerk",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah, Tatsuya-han.\nAre you really going to take that job?",
+      "pl": "Ach, Tatsuya-han.\nNaprawdę zamierzasz podjąć się tej roboty?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yes. I said I would.",
+      "pl": "Tak. Zgodziłem się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I'm telling you this for your own good, don't do it!\nThese are kidnappers we're talking about! The others must be\ncrazy to hire a kakemawari to handle this! You could be killed!",
+      "pl": "Mówię ci to dla twojego dobra, nie rób tego! Przecież to\nporywacze! Inni muszą być szaleni, że najmują kakemawari do\nzałatwienia tej sprawy! Możesz zginąć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Heh. Don't worry about it.\nBesides, I've already given my word.\nI can't go back on it now.",
+      "pl": "Heh. Nie martw się o to.\nPoza tym, już dałem słowo.\nNie mogę teraz od niego odstąpić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

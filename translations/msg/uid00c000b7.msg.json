@@ -1,0 +1,39 @@
+{
+  "file": "uid00c000b7.msg",
+  "speakers_hint": [
+    "Perplexed Traveler",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I see... So \"Kimoimimizuzura\" was that nanbanjin's way of saying\n\"Kiyomizudera\"...",
+      "pl": "Rozumiem... Więc \"Kimoimimizuzura\" było sposobem tego\nnanbanjina na\npowiedzenie \"Kiyomizudera\"..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I had no idea he was trying to ask for directions.",
+      "pl": "Nie miałem pojęcia, że próbował wypytać o drogę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I feel a lot better now that I understand what his problem was.\nSince everything's all good now, I suppose it's time I set off again.\nTake care.",
+      "pl": "Czuję się o wiele lepiej, teraz, gdy rozumiem, o co mu\nchodziło. Skoro wszystko jasne, chyba czas wyruszyć dalej. Do\nwidzenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Agh... This nanbanjin started talking to me, but I have no clue\nwhat he's trying to say. I can't make a single word out.",
+      "pl": "Agh... Ten nanbanjin zaczął do mnie mówić, ale nie mam\npojęcia, co on właściwie próbuje powiedzieć. Nie rozumiem ani\nsłowa."
+    }
+  ]
+}

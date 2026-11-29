@@ -1,0 +1,89 @@
+{
+  "file": "uid0083001d.msg",
+  "speakers_hint": [
+    "Yosaburo",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 11,
+  "word_count": 154,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey mister, do ya recognize what I've got here?",
+      "pl": "Hej, panie, rozpoznajesz, co mam tu w ręku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yes. That's a \"kisho,\" right?",
+      "pl": "Tak. To „kisho”, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That's right! And what's more, get this...\nThis one's from Beniume, \"The Purest in All of Gion\"!\nA kisho from her! Tee hee hee!!",
+      "pl": "Dokładnie! A co więcej, posłuchaj tego...\nTo kisho od Beniume, „Najczystszej w całym Gion”!\nKisho od niej! Hi hi hi!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "No, what is it?",
+      "pl": "No, co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Ya don't know!? It's a \"kisho\"! And not just from anyone...\nIt's a kisho from Beniume, \"The Purest in All of Gion\"!",
+      "pl": "Nie wiesz!? To „kisho”! I to nie od kogokolwiek...\nTo kisho od Beniume, „Najczystszej w całym Gion”!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "A written pledge of love from a girl of Gion to the man she's\nchosen as \"her one and only\"...!\nThat's a kisho...",
+      "pl": "Pisane wyznanie miłości od dziewczyny z Gion do mężczyzny,\nktórego wybrała jako „tego jedynego”...!\nTakie jest kisho..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Just thinking back to when Beniume blushed such a bright\nshade of red and shyly handed it to me with her gentle hands...\nHeh, heh heh... I can't stop laughing!",
+      "pl": "Wystarczy pomyśleć, jak Beniume zarumieniła się na jaskrawy\nczerwono i nieśmiało podała mi je swoimi delikatnymi dłońmi...\nHeh, heh heh... Nie mogę przestać się śmiać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Oh man, I almost feel bad for Manta...\nBut... I guess he'll learn that love can be cruel at times...",
+      "pl": "Och, prawie mi żal Manty...\nAle... chyba nauczy się, że miłość bywa okrutna..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "After all, it's the looks that make the man! Hee hee hee!",
+      "pl": "W końcu wygląd robi różnicę! Hi hi hi!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No, what is it?",
+      "pl": "No, co to jest?"
+    }
+  ]
+}

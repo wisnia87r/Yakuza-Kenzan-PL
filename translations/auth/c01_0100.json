@@ -1,0 +1,289 @@
+{
+  "cutscene": "c01_0100",
+  "par_file": "USRDIR/bin/auth/c01_0100/c01_0100.par",
+  "cmn_par": "C01_0100_cmn.par",
+  "line_count": 35,
+  "word_count": 187,
+  "entries": [
+    {
+      "track_offset": 49332,
+      "index": 0,
+      "start_frame": 182,
+      "end_frame": 279,
+      "en": "W-We're not done yet!",
+      "pl": "J-Jeszcze nie koniec!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 1,
+      "start_frame": 298,
+      "end_frame": 362,
+      "en": "This match is over.",
+      "pl": "Ten pojedynek jest zakończony."
+    },
+    {
+      "track_offset": 49332,
+      "index": 2,
+      "start_frame": 365,
+      "end_frame": 494,
+      "en": "If we were using real swords, you'd already be dead.",
+      "pl": "Gdybyśmy walczyli prawdziwymi katanami, już byś nie żył."
+    },
+    {
+      "track_offset": 49332,
+      "index": 3,
+      "start_frame": 546,
+      "end_frame": 606,
+      "en": "Why you...",
+      "pl": "Co ty..."
+    },
+    {
+      "track_offset": 49332,
+      "index": 4,
+      "start_frame": 618,
+      "end_frame": 732,
+      "en": "You've never even taken a life before, kid!",
+      "pl": "Nigdy wcześniej nie zabiłeś nikogo, dzieciaku!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 5,
+      "start_frame": 928,
+      "end_frame": 995,
+      "en": "Ma^ Marume-san!",
+      "pl": "Ma^ Marume-san!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 6,
+      "start_frame": 1076,
+      "end_frame": 1146,
+      "en": "What do you think you're doing?",
+      "pl": "Co ty robisz?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 7,
+      "start_frame": 1157,
+      "end_frame": 1229,
+      "en": "You should be saving your strength for battle.",
+      "pl": "Powinieneś zachować siły na walkę."
+    },
+    {
+      "track_offset": 49332,
+      "index": 8,
+      "start_frame": 1431,
+      "end_frame": 1526,
+      "en": "What's the problem, Marume?",
+      "pl": "Co się dzieje, Marume?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 9,
+      "start_frame": 1536,
+      "end_frame": 1653,
+      "en": "They're displaying a fine fighting spirit.",
+      "pl": "Wykazują całkiem niezły ducha walki."
+    },
+    {
+      "track_offset": 49332,
+      "index": 10,
+      "start_frame": 1664,
+      "end_frame": 1731,
+      "en": "Tenkai-sama.",
+      "pl": "Tenkai-sama."
+    },
+    {
+      "track_offset": 49332,
+      "index": 11,
+      "start_frame": 1946,
+      "end_frame": 2018,
+      "en": "Ho ho ho... You...",
+      "pl": "Ho ho ho... Ty..."
+    },
+    {
+      "track_offset": 49332,
+      "index": 12,
+      "start_frame": 2043,
+      "end_frame": 2154,
+      "en": "You're quite a skilled fighter, aren't you?",
+      "pl": "Jesteś całkiem niezłym wojownikiem, prawda?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 13,
+      "start_frame": 2210,
+      "end_frame": 2285,
+      "en": "Mind your manners, Miyamoto-dono...!",
+      "pl": "Uważaj na słowa, Miyamoto-dono...!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 14,
+      "start_frame": 2288,
+      "end_frame": 2364,
+      "en": "Don't you know who this is!?",
+      "pl": "Nie wiesz, kim on jest?!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 15,
+      "start_frame": 2474,
+      "end_frame": 2563,
+      "en": "You have a strong face.",
+      "pl": "Masz silną twarz."
+    },
+    {
+      "track_offset": 49332,
+      "index": 16,
+      "start_frame": 2579,
+      "end_frame": 2677,
+      "en": "Where are you from?",
+      "pl": "Skąd jesteś?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 17,
+      "start_frame": 2695,
+      "end_frame": 2755,
+      "en": "Mimasaka Province...",
+      "pl": "Prowincja Mimasaka..."
+    },
+    {
+      "track_offset": 49332,
+      "index": 18,
+      "start_frame": 2764,
+      "end_frame": 2847,
+      "en": "Oh, Sakushu?",
+      "pl": "O, Sakushu?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 19,
+      "start_frame": 2866,
+      "end_frame": 2981,
+      "en": "And what school are you from?",
+      "pl": "A z jakiej szkoły pochodzisz?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 20,
+      "start_frame": 3033,
+      "end_frame": 3093,
+      "en": "None.",
+      "pl": "Z żadnej."
+    },
+    {
+      "track_offset": 49332,
+      "index": 21,
+      "start_frame": 3157,
+      "end_frame": 3219,
+      "en": "How funny!",
+      "pl": "Jakie to śmieszne!"
+    },
+    {
+      "track_offset": 49332,
+      "index": 22,
+      "start_frame": 3220,
+      "end_frame": 3280,
+      "en": "He speaks the truth.",
+      "pl": "Mówi prawdę."
+    },
+    {
+      "track_offset": 49332,
+      "index": 23,
+      "start_frame": 3280,
+      "end_frame": 3418,
+      "en": "His name is Miyamoto Musashi,\nand he belongs to no school.",
+      "pl": "Nazywa się Miyamoto Musashi\ni nie należy do żadnej szkoły."
+    },
+    {
+      "track_offset": 49332,
+      "index": 24,
+      "start_frame": 3608,
+      "end_frame": 3668,
+      "en": "Marume.",
+      "pl": "Marume."
+    },
+    {
+      "track_offset": 49332,
+      "index": 25,
+      "start_frame": 3703,
+      "end_frame": 3774,
+      "en": "Come here.",
+      "pl": "Podejdź."
+    },
+    {
+      "track_offset": 49332,
+      "index": 26,
+      "start_frame": 3894,
+      "end_frame": 4094,
+      "en": "What are you thinking, Marume? How could you\nrecruit some no-name ronin into this force?",
+      "pl": "Co ty wyprawiasz, Marume? Jak mogłeś\nzatrudnić jakiegoś bezimiennego ronina?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 27,
+      "start_frame": 4104,
+      "end_frame": 4276,
+      "en": "Believe me, Tenkai-sama. He may not belong to a school,\nbut he's nevertheless a swordsman of remarkable skill.",
+      "pl": "Wierz mi, Tenkai-sama. Może i nie należy do żadnej szkoły,\nale to szermierz o niezwykłych umiejętnościach."
+    },
+    {
+      "track_offset": 49332,
+      "index": 28,
+      "start_frame": 4330,
+      "end_frame": 4399,
+      "en": "Hmph, is that so?",
+      "pl": "Hmm, naprawdę?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 29,
+      "start_frame": 4529,
+      "end_frame": 4708,
+      "en": "You do realize I cannot permit even the\nslightest mistake in handling this matter.",
+      "pl": "Zdajesz sobie sprawę, że nie dopuszczę do\nnajmniejszego błędu w tej sprawie."
+    },
+    {
+      "track_offset": 49332,
+      "index": 30,
+      "start_frame": 4720,
+      "end_frame": 4799,
+      "en": "Yes, I understand.",
+      "pl": "Tak, rozumiem."
+    },
+    {
+      "track_offset": 49332,
+      "index": 31,
+      "start_frame": 4857,
+      "end_frame": 4922,
+      "en": "...Where is Kojiro?",
+      "pl": "...Gdzie jest Kojiro?"
+    },
+    {
+      "track_offset": 49332,
+      "index": 32,
+      "start_frame": 4922,
+      "end_frame": 4991,
+      "en": "He's already in position.",
+      "pl": "Już zajął pozycję."
+    },
+    {
+      "track_offset": 49332,
+      "index": 33,
+      "start_frame": 5002,
+      "end_frame": 5109,
+      "en": "I see. Very good.",
+      "pl": "Rozumiem. Bardzo dobrze."
+    },
+    {
+      "track_offset": 49332,
+      "index": 34,
+      "start_frame": 5214,
+      "end_frame": 5293,
+      "en": "I'll leave the rest to you.",
+      "pl": "Resztę zostawiam ci."
+    }
+  ]
+}

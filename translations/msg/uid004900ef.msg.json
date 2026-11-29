@@ -1,0 +1,39 @@
+{
+  "file": "uid004900ef.msg",
+  "speakers_hint": [
+    "Excited Man",
+    "Unaware Man"
+  ],
+  "line_count": 4,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, have you heard?\nDon't tell anyone else, but the circus has an amazing new show!",
+      "pl": "Hej, słyszałeś?\nNie mów nikomu, ale w cyrku wystawiają niesamowite nowe\nprzedstawienie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What do you mean?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Listen carefully.\nI heard the performers are... hugging... and... naked...!",
+      "pl": "Posłuchaj uważnie.\nSłyszałem, że występujący... przytulają się... i... są\nnagi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "A-Are you serious!?\nLet's go there right now!",
+      "pl": "N-Naprawdę!?\nChodźmy tam od razu!"
+    }
+  ]
+}

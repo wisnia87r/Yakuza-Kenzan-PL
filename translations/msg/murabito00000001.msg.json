@@ -1,0 +1,45 @@
+{
+  "file": "murabito00000001.msg",
+  "speakers_hint": [
+    "Restless Man"
+  ],
+  "line_count": 5,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Agh, I'm bored as hell!\nI've got nothin' to do, and it's pissin' me off!",
+      "pl": "Agh, nudzę się niemiłosiernie!\nNic nie mam do roboty i doprowadza mnie to do szału!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Draw that sword of yours and come at me!",
+      "pl": "Wyciągnij miecz i zaatakuj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I'm sorry!!!\nI won't do that again!",
+      "pl": "Przepraszam!!!\nJuż tego nie powtórzę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm sorry!!!\nI won't do that again!",
+      "pl": "Przepraszam!!!\nJuż tego nie powtórzę!"
+    }
+  ]
+}

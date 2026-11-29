@@ -1,0 +1,24 @@
+{
+  "file": "uid0049017b.msg",
+  "speakers_hint": [
+    "Hungry Man"
+  ],
+  "line_count": 2,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "A coin just fell straight outta the sky!\nI'm gonna go buy myself a feast!",
+      "pl": "Moneta spadła mi prosto z nieba!\nIdę kupić sobie prawdziwą ucztę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "I'm so hungry... I don't even have the energy to move...\nI wanna work to earn money, but there's no work to be found.\nMy life's a mess...",
+      "pl": "Jestem tak głodny... Nie mam nawet siły się ruszyć...\nChciałbym pracować, żeby zarobić, ale nigdzie nie ma pracy.\nMoje życie to ruina..."
+    }
+  ]
+}

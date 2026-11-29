@@ -1,0 +1,22 @@
+{
+  "file": "pac_ST_UKIYO_IENONAKA.bin",
+  "count": 2,
+  "entries": [
+    {
+      "entry_idx": 27,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "There's no turtle here...",
+      "pl": "Żółwia tu nie ma..."
+    },
+    {
+      "entry_idx": 28,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "But it was there just a second ago!",
+      "pl": "Ale przed chwilą jeszcze był!"
+    }
+  ]
+}

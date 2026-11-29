@@ -1,0 +1,25 @@
+{
+  "file": "uid007c02a5.msg",
+  "speakers_hint": [
+    "Yoshioka Student",
+    "0"
+  ],
+  "line_count": 2,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "As a fellow swordsman, I truly admired your strength......",
+      "pl": "Jako samuraj, szczerze podziwiałem twoją siłę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "But now the future of the Yoshioka is at stake!\nCome! Let us duel with honor!",
+      "pl": "Lecz teraz los szkoły Yoshioka jest zagrożony!\nNo, stoczmy pojedynek z godnością!"
+    }
+  ]
+}

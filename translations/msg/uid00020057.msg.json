@@ -1,0 +1,60 @@
+{
+  "file": "uid00020057.msg",
+  "speakers_hint": [
+    "Sick Man",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I... I can't breathe...",
+      "pl": "N... Nie mogę oddychać..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "What's wrong? Are you all right?",
+      "pl": "Co się stało? Wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I'm... s-sorry, but could... you please... bring a doctor...?",
+      "pl": "P... Przepraszam, ale czy mógłbyś... proszę... wezwać\nlekarza...?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "My chest just got... so tight... Uh... Ugh...",
+      "pl": "W piersiach mnie tak ściska... Och... Ech..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "(Are there any doctors in the area...?\n Guess I'll have to ask around...)",
+      "pl": "(Czy w okolicy jest jakiś lekarz...? \nMuszę się rozejrzeć...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Hey! Are you doing all right?",
+      "pl": "Hej! Wszystko dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Uh... Ugh...\nP-Please bring me... a doctor...\nUgh... It hurts...",
+      "pl": "Och... Ech...\nProszę, wezwijcie lekarza...\nEch... Boli..."
+    }
+  ]
+}

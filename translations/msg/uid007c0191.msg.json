@@ -1,0 +1,116 @@
+{
+  "file": "uid007c0191.msg",
+  "speakers_hint": [
+    "Old Woman",
+    "Kiryu"
+  ],
+  "line_count": 15,
+  "word_count": 114,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Eh? You want to know what to feed a dog?\nSome leftovers ought to do the trick.",
+      "pl": "Hmm? Chcesz wiedzieć, czym karmić psa?\nResztki z obiadu powinny wystarczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You live alone?\nMy family's big, so we have plenty leftover.\nWould you like some?",
+      "pl": "Mieszkasz sam? W mojej rodzinie jest wielu członków, więc\nzawsze coś zostanie. Może chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(That dog was in really bad shape...\n I want to feed him something better than this, but...)",
+      "pl": "(Ten pies był w naprawdę złym stanie...\nChciałbym go nakarmić czymś lepszym, ale...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Oh, want some leftovers after all?",
+      "pl": "O, jednak chcesz resztki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Sorry to trouble you, but I'll take those leftovers.\nThe dog is starving.",
+      "pl": "Przepraszam, że zawracam ci głowę, ale wezmę te resztki.\nPies jest wygłodniały."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Sure thing!\nWait here a moment.",
+      "pl": "Jasne!\nPoczekaj chwilę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Sorry for the wait.\nHere you go!",
+      "pl": "Przepraszam za czekanie.\nProszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got some <Color:255,255,200,255>Leftovers<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Resztki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Thanks.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "No, it's all right.",
+      "pl": "Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You sure? Well, if you ever need some, let me know!\nWe like to help each other out around here!",
+      "pl": "Naprawdę? Cóż, jeśli kiedyś będziesz potrzebował, daj\nznać!\nLubimy sobie pomagać."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    }
+  ]
+}

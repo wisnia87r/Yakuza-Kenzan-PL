@@ -1,0 +1,78 @@
+{
+  "file": "uid004c0010.msg",
+  "speakers_hint": [],
+  "line_count": 10,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Which course would you like to attempt?",
+      "pl": "Który poziom chcesz wypróbować?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Be safe out there!",
+      "pl": "Uważaj na siebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Be safe out there!",
+      "pl": "Uważaj na siebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Be safe out there!",
+      "pl": "Uważaj na siebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Be safe out there!",
+      "pl": "Uważaj na siebie!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner Course",
+      "pl": "Poziom początkujący"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate Course",
+      "pl": "Poziom średniozaawansowany"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced Course",
+      "pl": "Poziom zaawansowany"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Expert Course",
+      "pl": "Poziom ekspercki"
+    }
+  ]
+}

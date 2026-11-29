@@ -1,0 +1,53 @@
+{
+  "file": "uid00490097.msg",
+  "speakers_hint": [
+    "Dejected Man",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 103,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You've heard of the artist Hon'ami Koetsu, right?\nThat old man parties in Gion all the time.\nHe's quite the Gion connoisseur, y'know.",
+      "pl": "Słyszałeś o artyście Hon'ami Koetsu, prawda?\nTen staruszek non stop imprezuje w Gion.\nJest niezłym znawcą tego rejonu, wiesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That must mean he has a lot of money.",
+      "pl": "To pewnie znaczy, że ma sporo pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Exactly.\nSpendin' his money in Gion... Now that's a real man!\nI wonder if his exploits influence his art...",
+      "pl": "Dokładnie. Wydawanie pieniędzy w Gion... To dopiero\nprawdziwy mężczyzna! Zastanawiam się, czy jego wybryki mają\nwpływ na jego sztukę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Well, maybe so.",
+      "pl": "Może i tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "If that's how it works, I'd gladly splash the cash just like him\nif it meant making a profit in the end.",
+      "pl": "Gdyby tak to działało, chętnie rozrzucałbym pieniądze jak\non,\ngdyby to przyniosło zysk w końcu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "But to do that, you've gotta have some money in the first place.\nDoes that mean poor people can't create art?\nWhat are we supposed to do...",
+      "pl": "Ale żeby to zrobić, trzeba najpierw mieć jakieś pieniądze.\nCzy to znaczy, że biedni nie mogą tworzyć sztuki?\nCo my mamy z tym zrobić..."
+    }
+  ]
+}

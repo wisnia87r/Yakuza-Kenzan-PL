@@ -1,0 +1,409 @@
+{
+  "cutscene": "c10_0130",
+  "par_file": "USRDIR/bin/auth/c10_0130/c10_0130.par",
+  "cmn_par": "C10_0130_cmn.par",
+  "line_count": 50,
+  "word_count": 303,
+  "entries": [
+    {
+      "track_offset": 87584,
+      "index": 0,
+      "start_frame": 246,
+      "end_frame": 294,
+      "en": "Shishido!",
+      "pl": "Shishido!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 1,
+      "start_frame": 294,
+      "end_frame": 397,
+      "en": "Oh, look who finally decided to show up...",
+      "pl": "O, patrz, kto się wreszcie raczył pojawić..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 2,
+      "start_frame": 397,
+      "end_frame": 439,
+      "en": "Kiryu-chan!",
+      "pl": "Kiryu-chan!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 3,
+      "start_frame": 439,
+      "end_frame": 531,
+      "en": "No, Musashi-chan!",
+      "pl": "Nie, Musashi-chan!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 4,
+      "start_frame": 533,
+      "end_frame": 643,
+      "en": "What have you done with Haruka!?",
+      "pl": "Co zrobiłeś z Haruką?!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 5,
+      "start_frame": 658,
+      "end_frame": 710,
+      "en": "Over there.",
+      "pl": "Tam."
+    },
+    {
+      "track_offset": 87584,
+      "index": 6,
+      "start_frame": 753,
+      "end_frame": 789,
+      "en": "Mister!",
+      "pl": "Panie!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 7,
+      "start_frame": 790,
+      "end_frame": 833,
+      "en": "Haruka!",
+      "pl": "Haruka!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 8,
+      "start_frame": 834,
+      "end_frame": 999,
+      "en": "This was the only way I could draw ya out alone.",
+      "pl": "To był jedyny sposób, by zwabić cię tutaj samemu."
+    },
+    {
+      "track_offset": 87584,
+      "index": 9,
+      "start_frame": 1000,
+      "end_frame": 1128,
+      "en": "Majima... do you remember everything now?",
+      "pl": "Majima... przypominasz sobie już wszystko?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 10,
+      "start_frame": 1135,
+      "end_frame": 1181,
+      "en": "That's right...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 11,
+      "start_frame": 1186,
+      "end_frame": 1341,
+      "en": "Everythin' came back to me after seein' that yujo at Tsuruya.",
+      "pl": "Wszystko wróciło do mnie, kiedy zobaczyłem tę yujo w Tsuruya."
+    },
+    {
+      "track_offset": 87584,
+      "index": 12,
+      "start_frame": 1355,
+      "end_frame": 1520,
+      "en": "How I got here... how I lost my eye...",
+      "pl": "Jak tu trafiłem... jak straciłem oko..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 13,
+      "start_frame": 1525,
+      "end_frame": 1653,
+      "en": "Good, then you must remember me too...",
+      "pl": "Dobrze, więc musisz pamiętać i mnie..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 14,
+      "start_frame": 1737,
+      "end_frame": 1814,
+      "en": "M-Majima!",
+      "pl": "M-Majima!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 15,
+      "start_frame": 1822,
+      "end_frame": 1864,
+      "en": "Why!?",
+      "pl": "Dlaczego?!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 16,
+      "start_frame": 1868,
+      "end_frame": 1994,
+      "en": "That's what I should be askin' you, Musashi-chan!",
+      "pl": "To ja powinienem cię o to pytać, Musashi-chan!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 17,
+      "start_frame": 1995,
+      "end_frame": 2140,
+      "en": "What are you talking about?\nThere's no reason for us to fight!",
+      "pl": "O czym ty mówisz?\nNie ma powodu, byśmy walczyli!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 18,
+      "start_frame": 2151,
+      "end_frame": 2256,
+      "en": "That's where yer wrong!",
+      "pl": "W tym się mylisz!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 19,
+      "start_frame": 2412,
+      "end_frame": 2507,
+      "en": "Explain yourself, Majima!",
+      "pl": "Wyjaśnij się, Majima!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 20,
+      "start_frame": 2508,
+      "end_frame": 2609,
+      "en": "...Ukiyo. It's about Ukiyo!",
+      "pl": "...Ukiyo. Chodzi o Ukiyo!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 21,
+      "start_frame": 2630,
+      "end_frame": 2687,
+      "en": "What about Ukiyo...?",
+      "pl": "Co z tą Ukiyo...?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 22,
+      "start_frame": 2691,
+      "end_frame": 2856,
+      "en": "I asked ya to take care of her.\n...How did that end up!?",
+      "pl": "Poprosiłem cię, żebyś się nią zaopiekował.\n...Jak to się skończyło?!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 23,
+      "start_frame": 2862,
+      "end_frame": 2933,
+      "en": "Majima, that was...",
+      "pl": "Majima, to było..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 24,
+      "start_frame": 2935,
+      "end_frame": 3075,
+      "en": "All I wanted was you two to be happy...",
+      "pl": "Chciałem tylko, żebyście oboje byli szczęśliwi..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 25,
+      "start_frame": 3076,
+      "end_frame": 3152,
+      "en": "How could you...!?",
+      "pl": "Jak mogłeś...!?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 26,
+      "start_frame": 3153,
+      "end_frame": 3329,
+      "en": "Majima... you're right. I failed to protect Ukiyo.",
+      "pl": "Majima... masz rację. Zawiodłem i nie potrafiłem ochronić Ukiyo."
+    },
+    {
+      "track_offset": 87584,
+      "index": 27,
+      "start_frame": 3346,
+      "end_frame": 3376,
+      "en": "But that was^",
+      "pl": "Ale to... ^"
+    },
+    {
+      "track_offset": 87584,
+      "index": 28,
+      "start_frame": 3377,
+      "end_frame": 3504,
+      "en": "Then why the hell's Ukiyo workin' in a yukaku!?",
+      "pl": "Więc dlaczego, do diabła, Ukiyo pracuje w yukaku?!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 29,
+      "start_frame": 3530,
+      "end_frame": 3568,
+      "en": "Eh!? Ukiyo!?",
+      "pl": "Ej!? Ukiyo!?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 30,
+      "start_frame": 3568,
+      "end_frame": 3705,
+      "en": "The Ukiyo I knew would never work in a place like that!",
+      "pl": "Ukiyo, którą znałem, nigdy by nie pracowała w takim miejscu!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 31,
+      "start_frame": 3707,
+      "end_frame": 3852,
+      "en": "Ya musta tricked her and forced her into it!",
+      "pl": "Musiałeś ją oszukać i zmusić do tego!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 32,
+      "start_frame": 3907,
+      "end_frame": 3986,
+      "en": "That's not true! Hear me out, Majima!",
+      "pl": "To nieprawda! Posłuchaj mnie, Majima!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 33,
+      "start_frame": 3987,
+      "end_frame": 4084,
+      "en": "I don't wanna hear it!",
+      "pl": "Nie chcę tego słyszeć!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 34,
+      "start_frame": 4137,
+      "end_frame": 4262,
+      "en": "Kiryu-chan! No, wait... Musashi-chan!?",
+      "pl": "Kiryu-chan! Nie, czekaj... Musashi-chan!?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 35,
+      "start_frame": 4263,
+      "end_frame": 4376,
+      "en": "Ah, fuck it! I don't care who you are!",
+      "pl": "A, cholera! Nie obchodzi mnie, kim jesteś!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 36,
+      "start_frame": 4377,
+      "end_frame": 4528,
+      "en": "Either way, you're the one who sold Ukiyo to a yukaku!",
+      "pl": "Tak czy siak, to ty sprzedałeś Ukiyo do domu rozrywki!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 37,
+      "start_frame": 4529,
+      "end_frame": 4609,
+      "en": "No! You've got it wrong!",
+      "pl": "Nie! Wszystko się pomyliło!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 38,
+      "start_frame": 4614,
+      "end_frame": 4813,
+      "en": "Now you'll find out how it feels when\nsomeone you care about is toyed with!",
+      "pl": "Teraz poznasz, jak to jest, gdy ktoś, na kim ci zależy, jest\nbezlitośnie wykorzystywany!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 39,
+      "start_frame": 4994,
+      "end_frame": 5040,
+      "en": "Mister!",
+      "pl": "Panie!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 40,
+      "start_frame": 5043,
+      "end_frame": 5093,
+      "en": "Why...?",
+      "pl": "Dlaczego...?"
+    },
+    {
+      "track_offset": 87584,
+      "index": 41,
+      "start_frame": 5211,
+      "end_frame": 5459,
+      "en": "You may be my best friend...\nBut I won't let you harm this girl!",
+      "pl": "Możesz być moim najlepszym przyjacielem...\nAle nie pozwolę ci skrzywdzić tej dziewczyny!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 42,
+      "start_frame": 5721,
+      "end_frame": 5873,
+      "en": "Oh... Now you're fired up.",
+      "pl": "Och... Widzę, że się rozgorączkowałeś."
+    },
+    {
+      "track_offset": 87584,
+      "index": 43,
+      "start_frame": 5911,
+      "end_frame": 6070,
+      "en": "...I've decided to protect her, no matter the cost!",
+      "pl": "...Zdecydowałem, że będę ją chronił, za wszelką cenę!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 44,
+      "start_frame": 6121,
+      "end_frame": 6282,
+      "en": "And if that means fighting you... so be it.",
+      "pl": "A jeśli to oznacza walkę z tobą... niech tak będzie."
+    },
+    {
+      "track_offset": 87584,
+      "index": 45,
+      "start_frame": 6386,
+      "end_frame": 6494,
+      "en": "I see... Then how about we set the stakes?",
+      "pl": "Rozumiem... W takim razie ustalmy stawkę."
+    },
+    {
+      "track_offset": 87584,
+      "index": 46,
+      "start_frame": 6518,
+      "end_frame": 6723,
+      "en": "If I win, you let Ukiyo go.\nIf you win, I'll forget about her.",
+      "pl": "Jeśli wygram, pozwalasz Ukiyo odejść.\nJeśli ty wygrasz, zapomnę o niej."
+    },
+    {
+      "track_offset": 87584,
+      "index": 47,
+      "start_frame": 6750,
+      "end_frame": 6824,
+      "en": "That's fine by me...",
+      "pl": "Zgadzam się..."
+    },
+    {
+      "track_offset": 87584,
+      "index": 48,
+      "start_frame": 6898,
+      "end_frame": 6975,
+      "en": "Let's dance, Kiryu-chan!",
+      "pl": "Zatańczmy, Kiryu-chan!"
+    },
+    {
+      "track_offset": 87584,
+      "index": 49,
+      "start_frame": 6976,
+      "end_frame": 7067,
+      "en": "I mean, Musashi-chan!",
+      "pl": "Chciałem powiedzieć, Musashi-chan!"
+    }
+  ]
+}

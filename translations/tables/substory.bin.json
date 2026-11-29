@@ -1,0 +1,5326 @@
+{
+  "file": "substory.bin",
+  "count": 665,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 0,
+      "flg": 1,
+      "en": "Dig Here, Doggy",
+      "pl": "Kop tu, psisko!"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 2,
+      "flg": 1,
+      "en": "The Shirohebi Dream",
+      "pl": "Marzenie Shirohebi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 3,
+      "flg": 1,
+      "en": "Terakoya Homework - Reading",
+      "pl": "Zadanie domowe z terakoya - Czytanie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 4,
+      "flg": 1,
+      "en": "Terakoya Homework - Writing",
+      "pl": "Zadanie domowe z terakoya - Pisanie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 5,
+      "flg": 1,
+      "en": "Terakoya Homework - Arithmetic",
+      "pl": "Zadanie domowe z terakoya - Arytmetyka"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 6,
+      "flg": 1,
+      "en": "Terakoya Homework - The Letter",
+      "pl": "Zadanie domowe z terakoya - List"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 7,
+      "flg": 1,
+      "en": "The Cursed Teacup",
+      "pl": "Przeklęte kubeczki do herbaty"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 8,
+      "flg": 1,
+      "en": "Today's Excuses",
+      "pl": "Dzisiejsze wymówki"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 9,
+      "flg": 1,
+      "en": "Slaying the Oni",
+      "pl": "Pokonanie Oni"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 10,
+      "flg": 1,
+      "en": "The Yamato-e Painter",
+      "pl": "Malarz Yamato-e"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 11,
+      "flg": 1,
+      "en": "Gion's Famous Doctor 1",
+      "pl": "Słynny lekarz z Gion 1"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 12,
+      "flg": 1,
+      "en": "Gion's Famous Doctor 2",
+      "pl": "Słynny lekarz z Gion 2"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 13,
+      "flg": 1,
+      "en": "The Fiance",
+      "pl": "Zaręczona"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 14,
+      "flg": 1,
+      "en": "The Taste of Candy 1 - Sweet Memories",
+      "pl": "Smak cukierków 1 - Słodkie wspomnienia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 15,
+      "flg": 1,
+      "en": "The Taste of Candy 2 - The Candy Man's Secret",
+      "pl": "Smak cukierków 2 - Sekret cukiernika"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 16,
+      "flg": 1,
+      "en": "The Taste of Candy 3 - The Value of Candy",
+      "pl": "Smak cukierków 3 - Wartość cukierków"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 17,
+      "flg": 1,
+      "en": "Exorcism",
+      "pl": "Egzorcyzm"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 18,
+      "flg": 1,
+      "en": "The Oracle",
+      "pl": "Wyrocznia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 19,
+      "flg": 1,
+      "en": "Crazy Tanaka Appears",
+      "pl": "Pojawia się Szalony Tanaka"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 20,
+      "flg": 1,
+      "en": "Crazy Tanaka Appears Again",
+      "pl": "Szalony Tanaka znowu się pojawia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 21,
+      "flg": 1,
+      "en": "Crazy Tanaka Appears Yet Again",
+      "pl": "Szalony Tanaka po raz kolejny"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 22,
+      "flg": 1,
+      "en": "Benkei and Ushiwakamaru of Legend",
+      "pl": "Benkei i Ushiwakamaru z legend"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 23,
+      "flg": 1,
+      "en": "Vows of Love",
+      "pl": "Przysięgi miłosne"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 24,
+      "flg": 1,
+      "en": "Osaki's Situation",
+      "pl": "Sytuacja Osakiego"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 25,
+      "flg": 1,
+      "en": "The Faithful Old Hound",
+      "pl": "Wierny stary pies"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 26,
+      "flg": 1,
+      "en": "The Taste of an Onigiri",
+      "pl": "Smak onigiri"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 27,
+      "flg": 1,
+      "en": "Kiryu the Tour Guide",
+      "pl": "Kiryu przewodnik turystyczny"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 28,
+      "flg": 1,
+      "en": "Gonnosuke",
+      "pl": "Gonnosuke"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 29,
+      "flg": 1,
+      "en": "Investment 101",
+      "pl": "Inwestycje dla początkujących"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 30,
+      "flg": 1,
+      "en": "The Mysterious Scrap of Paper",
+      "pl": "Tajemniczy strzępek papieru"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 31,
+      "flg": 1,
+      "en": "Seer of the Underworld",
+      "pl": "Wieszcz z podziemi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 32,
+      "flg": 1,
+      "en": "The Landlord's Treat",
+      "pl": "Podarunek od gospodarza"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 33,
+      "flg": 1,
+      "en": "Legend of the Yamanba",
+      "pl": "Legenda o Yamanba"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 34,
+      "flg": 1,
+      "en": "Soft Touch",
+      "pl": "Delikatny dotyk"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 35,
+      "flg": 1,
+      "en": "Enkiridera",
+      "pl": "Enkiridera"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 36,
+      "flg": 1,
+      "en": "The Rumored Miracle Swordsman",
+      "pl": "Plotki o cudownym mistrzu miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 37,
+      "flg": 1,
+      "en": "The Masseur and the Master Swordsman",
+      "pl": "Masażysta i mistrz miecza"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 38,
+      "flg": 1,
+      "en": "The Truth of the Donations",
+      "pl": "Prawda o datkach"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 39,
+      "flg": 1,
+      "en": "The Monk's Secret",
+      "pl": "Sekret mnicha"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 40,
+      "flg": 1,
+      "en": "An Alluring House",
+      "pl": "Uroczy dom"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 41,
+      "flg": 1,
+      "en": "The Golden Sword",
+      "pl": "Złoty miecz"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 42,
+      "flg": 1,
+      "en": "Hole in the Shoji",
+      "pl": "Dziura w shoji"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 43,
+      "flg": 1,
+      "en": "The Red Diary",
+      "pl": "Czerwony pamiętnik"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 44,
+      "flg": 1,
+      "en": "Gion Guidebook",
+      "pl": "Przewodnik po Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 45,
+      "flg": 1,
+      "en": "Becoming a Man",
+      "pl": "Stanie się mężczyzną"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 46,
+      "flg": 1,
+      "en": "Kintaro 1",
+      "pl": "Kintaro 1"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 47,
+      "flg": 1,
+      "en": "Kintaro 2",
+      "pl": "Kintaro 2"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 48,
+      "flg": 1,
+      "en": "Kintaro 3",
+      "pl": "Kintaro 3"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 49,
+      "flg": 1,
+      "en": "Kakemawari-ed",
+      "pl": "Kakemawari"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 50,
+      "flg": 1,
+      "en": "Water from the Ladle 1",
+      "pl": "Woda z Czerpaka 1"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 51,
+      "flg": 1,
+      "en": "Water from the Ladle 2",
+      "pl": "Woda z Czerpaka 2"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 52,
+      "flg": 1,
+      "en": "Water from the Ladle 3",
+      "pl": "Woda z Czerpaka 3"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 53,
+      "flg": 1,
+      "en": "The Dual Sword Man",
+      "pl": "Człowiek z Dwoma Mieczami"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 54,
+      "flg": 1,
+      "en": "The Baby",
+      "pl": "Niemowlę"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 55,
+      "flg": 1,
+      "en": "Cesspit Discovery",
+      "pl": "Odkrycie w Szambie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 56,
+      "flg": 1,
+      "en": "Talent",
+      "pl": "Talent"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 57,
+      "flg": 1,
+      "en": "The Cursed Flute",
+      "pl": "Przeklęta Fletnia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 58,
+      "flg": 1,
+      "en": "Old Man of the Enchanted Swords",
+      "pl": "Starzec z Zaklętymi Mieczami"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 59,
+      "flg": 1,
+      "en": "Enchanted Sword - Drunken Blade",
+      "pl": "Zaklęty Miecz - Pijackie Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 60,
+      "flg": 1,
+      "en": "Enchanted Sword - Beckoning Sword",
+      "pl": "Zaklęty Miecz - Wzywające Ostrze"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 61,
+      "flg": 1,
+      "en": "Enchanted Sword - Greedy Katana",
+      "pl": "Zaklęty Miecz - Chciwe Katana"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 62,
+      "flg": 1,
+      "en": "The Wish-Fulfilling Sword",
+      "pl": "Miecz Spełniający Życzenia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 63,
+      "flg": 1,
+      "en": "Enchanted Sword Retrieval",
+      "pl": "Odzyskanie Zaklętych Mieczy"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 64,
+      "flg": 1,
+      "en": "The Yujo's Request 1",
+      "pl": "Prośba Yujo 1"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 65,
+      "flg": 1,
+      "en": "The Yujo's Request 2",
+      "pl": "Prośba yujo 2"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 66,
+      "flg": 1,
+      "en": "The Weight of Duty",
+      "pl": "Ciężar obowiązku"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 67,
+      "flg": 1,
+      "en": "The Show-Off",
+      "pl": "Próżniak"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 68,
+      "flg": 1,
+      "en": "Riot at the Blacksmith",
+      "pl": "Zamieszki u kowala"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 69,
+      "flg": 1,
+      "en": "Gizoku Aspirations",
+      "pl": "Ambice gizoku"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 70,
+      "flg": 1,
+      "en": "Gizoku No Longer",
+      "pl": "Były gizoku"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 71,
+      "flg": 1,
+      "en": "Where's the Palanquin Bearer?",
+      "pl": "Gdzie jest tragarz palankinu?"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 72,
+      "flg": 1,
+      "en": "Troubled Foreigner",
+      "pl": "Problemy cudzoziemca"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 73,
+      "flg": 1,
+      "en": "Kstayer",
+      "pl": "Kstayer"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 74,
+      "flg": 1,
+      "en": "The Egg 1 - What I Want to Eat Before I Die",
+      "pl": "Jajko 1 – Co chcę zjeść przed śmiercią"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 75,
+      "flg": 1,
+      "en": "The Egg 2 - A High-Quality Egg",
+      "pl": "Jajko 2 – Jajko najwyższej jakości"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 76,
+      "flg": 1,
+      "en": "Master and Apprentice",
+      "pl": "Mistrz i uczeń"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 77,
+      "flg": 1,
+      "en": "The Master's Apprentice",
+      "pl": "Uczeń mistrza"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 78,
+      "flg": 1,
+      "en": "The Master Becomes the Apprentice",
+      "pl": "Mistrz staje się uczniem"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 79,
+      "flg": 1,
+      "en": "The Togarashi Girl",
+      "pl": "Dziewczyna z chili"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 80,
+      "flg": 1,
+      "en": "The Togarashi Girl's Father",
+      "pl": "Ojciec dziewczyny z chili"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 81,
+      "flg": 1,
+      "en": "Ingredients for the Togarashi Seller",
+      "pl": "Składniki dla sprzedawcy togarashi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 82,
+      "flg": 1,
+      "en": "Spices for the Udon Restaurant",
+      "pl": "Przyprawy do restauracji udon"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 83,
+      "flg": 1,
+      "en": "Soul of the Udon Restaurant",
+      "pl": "Dusza restauracji udon"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 84,
+      "flg": 1,
+      "en": "Like a Cat to Catnip",
+      "pl": "Jak kot do kocimiętki"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 85,
+      "flg": 1,
+      "en": "Like a Cat to Coins",
+      "pl": "Jak kot do monet"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 86,
+      "flg": 1,
+      "en": "Suzukaze of Yumejiya",
+      "pl": "Suzukaze z Yumejiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 87,
+      "flg": 1,
+      "en": "Kinuyo of Yumejiya",
+      "pl": "Kinuyo z Yumejiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 88,
+      "flg": 1,
+      "en": "Momochika of Yumejiya",
+      "pl": "Momochika z Yumejiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 89,
+      "flg": 1,
+      "en": "Hinagiku of Azamiya",
+      "pl": "Hinagiku z Azamiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 90,
+      "flg": 1,
+      "en": "Hanamaru of Azamiya",
+      "pl": "Hanamaru z Azamiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 91,
+      "flg": 1,
+      "en": "Shirayuki of Azamiya",
+      "pl": "Shirayuki z Azamiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 92,
+      "flg": 1,
+      "en": "Asagiri of Yumejiya",
+      "pl": "Asagiri z Yumejiya"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 93,
+      "flg": 1,
+      "en": "Izumo no Okuni",
+      "pl": "Izumo no Okuni"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 94,
+      "flg": 1,
+      "en": "Murder-Suicide",
+      "pl": "Morderstwo i samobójstwo"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 95,
+      "flg": 1,
+      "en": "How to Make Delicious Sweets",
+      "pl": "Jak zrobić pyszne słodycze"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 96,
+      "flg": 1,
+      "en": "Offering to the Gods",
+      "pl": "Ofiara dla bogów"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 97,
+      "flg": 1,
+      "en": "A Man's Pride",
+      "pl": "Duma Samuraja"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 98,
+      "flg": 1,
+      "en": "Flying Towards the Future",
+      "pl": "Wzlatując ku przyszłości"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 99,
+      "flg": 1,
+      "en": "The Woman",
+      "pl": "Kobieta"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 100,
+      "flg": 1,
+      "en": "Justice For All",
+      "pl": "Sprawiedliwość dla wszystkich"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "A samurai is saying he's going to try his sword out on a dog...\nI hope nothing bad happens to that dog...",
+      "pl": "Słyszę, jak samuraj mówi, że chce wypróbować miecz na psie…\nMam nadzieję, że nic mu się nie stanie…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "I won't forgive anyone who tries to test their sword out on\na defenseless animal.",
+      "pl": "Nie przebaczę nikomu, kto spróbuje testować ostrze na\nbezbronnym zwierzęciu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 2,
+      "flg": 0,
+      "en": "That dog seems quite weak.\nI'd like to feed him something...",
+      "pl": "Ten pies wydaje się dość słaby.\nChciałbym go czymś nakarmić…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "He's recovered a little.\nI should give the dog something that'll recover his strength more...",
+      "pl": "Już trochę odzyskał siły.\nPowinienem dać mu coś, co jeszcze bardziej go wzmocni…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "He's recovered a lot.\nI should feed the dog just a bit more...",
+      "pl": "Odzyskał już sporo sił.\nNakarmę go jeszcze odrobinę…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 5,
+      "flg": 0,
+      "en": "Is the dog I helped calling for me? I should follow him.",
+      "pl": "Czy ten pies, któremu pomogłem, mnie woła? Powinienem go\npodążać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "The dog is barking at this spot...\nIs there something here?",
+      "pl": "Pies szczeka w tym miejscu…\nCzy tu coś jest?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "Perhaps that dog was trying to thank me for helping him.",
+      "pl": "Może ten pies próbuje mi podziękować za pomoc."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 8,
+      "flg": 0,
+      "en": "Perhaps that dog was trying to thank me for helping him.\nI'm very grateful.",
+      "pl": "Może ten pies próbuje mi podziękować za pomoc.\nJestem bardzo wdzięczny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 10,
+      "flg": 0,
+      "en": "It seems there's a shirohebi, or white snake, in this area.\nI should try to catch it if I find it.",
+      "pl": "Wygląda na to, że w tej okolicy jest shirohebi, czyli biały wąż.\nPowinienem spróbować go złapać, jeśli go znajdę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 11,
+      "flg": 0,
+      "en": "I wonder where the shirohebi went...",
+      "pl": "Zastanawiam się, gdzie się podział ten shirohebi…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 12,
+      "flg": 0,
+      "en": "So the shirohebi really does exist!\nIt may be hidden, but it's probably still nearby.",
+      "pl": "Więc shirohebi naprawdę istnieje!\nMoże się ukrywa, ale prawdopodobnie jest jeszcze gdzieś w pobliżu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 13,
+      "flg": 0,
+      "en": "He seems to be quite angry...\nGuess I'll fight him off.",
+      "pl": "Wygląda na bardzo rozzłoszczonego...\nChyba będę musiał go powstrzymać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 14,
+      "flg": 0,
+      "en": "That little boy said he lives along the Riverside Path.\nI should stop by next time I'm in the area and see how he's doing.",
+      "pl": "Ten chłopiec powiedział, że mieszka wzdłuż Ścieżki Nadbrzeżnej.\nPowinienem zajrzeć, gdy będę w okolicy i sprawdzić, jak się ma."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 15,
+      "flg": 0,
+      "en": "That merchant seemed quite pleased, but I wonder if I did the\nright thing...",
+      "pl": "Ten kupiec wydawał się zadowolony, ale zastanawiam się, czy dobrze postąpiłem..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 16,
+      "flg": 0,
+      "en": "I'm glad I let the little boy have the shirohebi.\nHe seems to be doing well, thankfully.",
+      "pl": "Cieszę się, że pozwoliłem chłopcu mieć shirohebi.\nNa szczęście wygląda na to, że mu dobrze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 18,
+      "flg": 0,
+      "en": "That little boy was having trouble with his homework.\nMaybe I should help him out when I have some time...",
+      "pl": "Ten mały chłopiec miał kłopoty z lekcjami.\nMoże pomogę mu, kiedy znajdę chwilę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 19,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nI'm not too sure about the answers I gave him, though...",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nNie jestem jednak pewien, czy udzieliłem mu właściwych odpowiedzi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 20,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nI hope the other kids will stop bullying him.",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nMam nadzieję, że przestaną go dręczyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 22,
+      "flg": 0,
+      "en": "Mametaro is having trouble with his homework again.\nMaybe I should help him out when I have some time...",
+      "pl": "Mametaro znowu ma kłopoty z lekcjami.\nMoże pomogę mu, kiedy znajdę chwilę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 23,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nI'm not too sure about the answers I gave him, though...",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nNie jestem jednak pewien, czy udzieliłem mu właściwych odpowiedzi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 24,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nHe should be all right next time he comes to class.",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nPowinien dać sobie radę na następnej lekcji."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 26,
+      "flg": 0,
+      "en": "Mametaro is having trouble with his homework again.\nMaybe I should help him out when I have some time...",
+      "pl": "Mametaro znowu ma kłopoty z lekcjami.\nMoże pomogę mu, kiedy znajdę chwilę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 27,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nI'm not too sure about the answers I gave him, though...",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nNie jestem jednak pewien, czy udzieliłem mu właściwych odpowiedzi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 28,
+      "flg": 0,
+      "en": "Looks like he's finished all his homework.\nHe should be well-prepared for all his lessons now.",
+      "pl": "Wygląda na to, że skończył wszystkie zadania.\nPowinien być teraz dobrze przygotowany na wszystkie lekcje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 30,
+      "flg": 0,
+      "en": "It seems Mametaro remembered what I taught him.\nI was very pleased with his letter.",
+      "pl": "Wygląda na to, że Mametaro zapamiętał to, czego go nauczyłem.\nBardzo mnie to ucieszyło, zwłaszcza jego list."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 31,
+      "flg": 0,
+      "en": "Although the wording was a little off, I was happy to receive\nMametaro's letter.",
+      "pl": "Choć sformułowania były nieco niedokładne, byłem szczęśliwy, że dostałem list od Mametaro."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 32,
+      "flg": 0,
+      "en": "I hope Mametaro continues to study hard from now on.",
+      "pl": "Mam nadzieję, że Mametaro będzie się dalej pilnie uczyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 34,
+      "flg": 0,
+      "en": "A cursed teacup...\nIs there really such a thing...?",
+      "pl": "Przeklęta filiżanka do herbaty...\nCzyżby takie rzeczy naprawdę istniały...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 35,
+      "flg": 0,
+      "en": "A cursed teacup...\nI'm intrigued.\nI should ask about it next time I'm in Kawaramachi.",
+      "pl": "Przeklęta filiżanka do herbaty...\nIntryguje mnie to.\nPowinienem wypytać o nią następnym razem, gdy będę w Kawaramachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 36,
+      "flg": 0,
+      "en": "Who the hell is this guy!?\nI'll defeat him and make him talk...",
+      "pl": "Kim, do diabła, jest ten człowiek!?\nPokonam go i zmuszę do mówienia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 37,
+      "flg": 0,
+      "en": "To think this was all because of a rival potter's grudge...\nEveryone can rest easy now that the truth's out.",
+      "pl": "Wszystko to okazało się zemstą rywala garncarza...\nTeraz wszyscy mogą odetchnąć z ulgą, bo prawda wyszła na jaw."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 39,
+      "flg": 0,
+      "en": "Looks like I pulled it off somehow.\nBut that's the last time I'm doing something like this.",
+      "pl": "Wygląda na to, że jakoś mi się udało.\nAle to ostatni raz, kiedy biorę się za coś takiego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 40,
+      "flg": 0,
+      "en": "So his wife figured out that he was lying...\nOh well, I guess that's how things go sometimes...",
+      "pl": "Jego żona odkryła, że kłamie...\nNo cóż, takie życie. Czasem tak bywa..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 42,
+      "flg": 0,
+      "en": "I came across a man who was weary and unconscious.\nI'll need to give him some kind of medicine in order to wake him up...",
+      "pl": "Natknąłem się na człowieka, który był wyczerpany i nieprzytomny.\nPotrzebuję jakiegoś lekarstwa, żeby go obudzić..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 43,
+      "flg": 0,
+      "en": "To think that the \"oni\" he was talking about was really his wife...\nAnyway, I should find a way to look inside the house.",
+      "pl": "Aż trudno uwierzyć, że tym „onim”, o którym mówił, była jego żona...\nW każdym razie, muszę znaleźć sposób, żeby zajrzeć do środka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 44,
+      "flg": 0,
+      "en": "I promised the man I would buy a Kusa Dango in his place.\nI know the Riverside Teahouse sells them...",
+      "pl": "Obiecałem temu człowiekowi, że kupię kusa dango za niego.\nWiem, że w herbaciarni nad rzeką takie sprzedają..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 45,
+      "flg": 0,
+      "en": "I'm glad that the quarrel between the man and his \"oni-wife\" seems to\nhave been resolved.\nStill, breaking a promise to a woman can have terrifying consequences.",
+      "pl": "Cieszę się, że kłótnia między tym człowiekiem a jego „oni-żoną” zdaje się\nbyć zażegnana.\nNiemniej, złamanie obietnicy złożonej kobiecie może mieć straszne konsekwencje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 46,
+      "flg": 0,
+      "en": "To think that the \"oni\" that man was talking about was really his wife...\nI'm curious about what happened with them, but I didn't have the time to get involved.",
+      "pl": "Aż trudno uwierzyć, że tym „onim”, o którym mówił, była jego żona...\nJestem ciekawy, co się z nimi stało, ale nie miałem czasu się w to mieszać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 48,
+      "flg": 0,
+      "en": "He wants to draw me...?\nSome people have such strange requests.",
+      "pl": "Chce mnie portretować...?\nNiektórzy mają naprawdę dziwne prośby."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 49,
+      "flg": 0,
+      "en": "What the hell is this guy thinking!?\n...I have to win this fight, no matter what!",
+      "pl": "Co ten człowiek właściwie kombinuje!?\n...Muszę wygrać tę walkę, za wszelką cenę!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 50,
+      "flg": 0,
+      "en": "That was way too close...\nWell, I'm glad I made it out with my dignity intact...",
+      "pl": "To było o włos...\nNa szczęście wyszedłem z tego z godnością..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 52,
+      "flg": 0,
+      "en": "I have to find a doctor quickly!\nI'll have to ask around town for a doctor...",
+      "pl": "Muszę jak najszybciej znaleźć lekarza!\nRozpytam po mieście o jakiegoś lekarza..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 53,
+      "flg": 0,
+      "en": "Apparently there's a doctor at the sushiya.\nI must get there as soon as possible for the sake of that\nafflicted man.",
+      "pl": "Podobno jest lekarz w sushiya.\nMuszę się tam jak najszybciej dostać dla dobra tego\nchorego człowieka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 54,
+      "flg": 0,
+      "en": "He has such great talent...\nKen-san, where in the world do you plan to go?",
+      "pl": "Ma naprawdę wielki talent...\nKen-san, gdzie w ogóle planujesz się udać?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 56,
+      "flg": 0,
+      "en": "I hope Ken-san's still in Gion.\nI'll check the sushiya where we met before.",
+      "pl": "Mam nadzieję, że Ken-san wciąż jest w Gion.\nSprawdzę sushiya, gdzie się wcześniej spotkaliśmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 57,
+      "flg": 0,
+      "en": "If I don't hurry, Ken-san will leave Gion.\nI have to get to the main gate fast.",
+      "pl": "Jeśli się pospieszę, Ken-san opuści Gion.\nMuszę szybko dotrzeć do głównej bramy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 58,
+      "flg": 0,
+      "en": "This bastard isn't even a doctor.\nTime to beat him up.",
+      "pl": "Ten łajdak nawet nie jest lekarzem.\nCzas go sprać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 59,
+      "flg": 0,
+      "en": "Wakamatsu couldn't save that yujo...\nI should've searched for Ken-san...",
+      "pl": "Wakamatsu nie zdołał uratować tej yujo...\nPowinienem poszukać Ken-san..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 60,
+      "flg": 0,
+      "en": "Ken-san really is the best doctor in Gion.\nWith him around, everyone in Gion can live in peace.",
+      "pl": "Ken-san to naprawdę najlepszy lekarz w Gion.\nDopóki on tu jest, wszyscy w Gion mogą żyć w spokoju."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 62,
+      "flg": 0,
+      "en": "Tasuke is too weak to beat me...\nI need to get out of this situation somehow.",
+      "pl": "Tasuke jest za słaby, żeby mnie pokonać...\nMuszę jakoś się z tej sytuacji wydostać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 63,
+      "flg": 0,
+      "en": "I'm caught up in a weird situation...\nShould I follow the advice of Okiku's father and save Tasuke's face\nhere?",
+      "pl": "Wplątałem się w dziwną sprawę...\nCzy powinienem posłuchać rady ojca Okiku i ratować Tasukemu twarz?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 64,
+      "flg": 0,
+      "en": "Again...\nI should probably lose on purpose.",
+      "pl": "Znowu...\nPrawdopodobnie powinienem przegrać celowo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 65,
+      "flg": 0,
+      "en": "How long is this going to go on...\nTasuke's determined to challenge me until he wins.",
+      "pl": "Jak długo to jeszcze potrwa...\nTasuke jest zdeterminowany, by rzucać mi wyzwania, aż wygra."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 66,
+      "flg": 0,
+      "en": "I'm free at last...\nI really hope this won't happen again.",
+      "pl": "Wreszcie jestem wolny...\nNaprawdę mam nadzieję, że to się nie powtórzy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 68,
+      "flg": 0,
+      "en": "There's a child at the market entrance who wants some candy...\nShould I go buy some?",
+      "pl": "Przy wejściu na targ jest dziecko, które chce cukierków...\nCzy powinienem pójść je kupić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 69,
+      "flg": 0,
+      "en": "Should I buy him some candy?\nWhich kind of candy is he nostalgic for?",
+      "pl": "Czy powinienem kupić mu cukierki?\nNa jakie cukierki on tęskni?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 70,
+      "flg": 0,
+      "en": "That was some expensive candy...\nThe boy who wanted it ran off pretty fast, too.",
+      "pl": "To były całkiem drogie cukierki...\nChłopiec, który ich chciał, uciekł w popłochu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 72,
+      "flg": 0,
+      "en": "What's going on?\nI thought that boy's father was dead?",
+      "pl": "Co się dzieje?\nMyślałem, że ojciec tego chłopca nie żyje?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 73,
+      "flg": 0,
+      "en": "Using a child to scam people is unforgivable.",
+      "pl": "Wykorzystywanie dziecka do oszustw jest niedopuszczalne."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 74,
+      "flg": 0,
+      "en": "What a shady candyman...\nI believe he'll do business honestly from now on.",
+      "pl": "Jaki podejrzany sprzedawca słodyczy...\nWierzę, że od teraz będzie uczciwie handlował."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 76,
+      "flg": 0,
+      "en": "Is that candyman at it again?\nI suppose I'd better check in with him.",
+      "pl": "Znowu ten sprzedawca słodyczy coś knuje?\nWydaje się, że powinienem do niego zajrzeć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 77,
+      "flg": 0,
+      "en": "He seems to be doing business honestly.\nWhich candy does that girl want?",
+      "pl": "Wygląda na to, że handluje uczciwie.\nJakich słodyczy chce ta dziewczynka?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 78,
+      "flg": 0,
+      "en": "I wonder if this is the candy that girl wanted.\nI'll try giving it to her.",
+      "pl": "Zastanawiam się, czy to te słodycze, których chciała ta dziewczynka.\nSpróbuję jej je dać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 79,
+      "flg": 0,
+      "en": "Looks like I gave her the right candy.\nStill, that was pretty expensive...",
+      "pl": "Wygląda na to, że dałem jej odpowiednie słodycze.\nNiemniej jednak, całkiem sporo to kosztowało..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 80,
+      "flg": 0,
+      "en": "That candyman should be able to pay off his debts since he sold out of\nall his candies.\nThat girl looked very happy, too.",
+      "pl": "Ten cukiernik powinien spłacić długi, skoro rozsprzedał wszystkie\nsłodycze.\nDziewczynka wyglądała na bardzo szczęśliwą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 81,
+      "flg": 0,
+      "en": "Perhaps that candyman turned over a new leaf, but it seems some habits\ndie hard.",
+      "pl": "Może ten cukiernik się poprawił, ale niektóre nawyki trudno\nwyplenić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 82,
+      "flg": 0,
+      "en": "I should've told him that the candyman has changed his ways and\nworks honestly now.",
+      "pl": "Powinienem był mu powiedzieć, że cukiernik się zmienił i teraz\nuczciwie zarabia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 83,
+      "flg": 0,
+      "en": "I lied to that merchant...\nIt seemed like he was looking for the candyman...",
+      "pl": "Skłamałem temu kupcowi...\nWyglądało na to, że szuka cukiernika..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 85,
+      "flg": 0,
+      "en": "Seems like they're looking for an escort for that man's daughter.\nDo ghosts really exist?",
+      "pl": "Wygląda na to, że szukają eskorty dla córki tego człowieka.\nCzy duchy naprawdę istnieją?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 86,
+      "flg": 0,
+      "en": "Sure doesn't look like a ghost, but I'll have to defeat this man to\nprotect the girl...",
+      "pl": "Nie wygląda jak duch, ale będę musiał pokonać tego człowieka,\naby chronić dziewczynę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 87,
+      "flg": 0,
+      "en": "I'm glad I was able to keep the girl safe.\nI hope that samurai regains his pride too.",
+      "pl": "Cieszę się, że udało mi się uratować dziewczynę.\nMam nadzieję, że ten samuraj odzyska dumę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 89,
+      "flg": 0,
+      "en": "Apparently if you offer some ohagi to the Jizo statue on the\nCountryside Path, you'll receive a divine prophecy.",
+      "pl": "Podobno jeśli złożysz ohagi u posągu Jizo na Ścieżce Wiejskiej,\ndostaniesz boską przepowiednię."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 90,
+      "flg": 0,
+      "en": "I heard a voice that sounds like an oracle.\nI'd like to hear the rest of the prophecy, so I'll offer more ohagi.",
+      "pl": "Usłyszałem głos, który brzmi jak wyrocznia.\nChciałbym usłyszeć resztę przepowiedni, więc złożę więcej ohagi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 91,
+      "flg": 0,
+      "en": "A suspicious figure!\nI knew it was somebody!\nI'm going after him.",
+      "pl": "Podejrzana postać!\nWiedziałem, że to ktoś!\nIdę za nim."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 92,
+      "flg": 0,
+      "en": "The ohagi disappeared again!\nWill I get to hear the rest next time?",
+      "pl": "Ohagi znowu zniknęło!\nCzy następnym razem usłyszę resztę?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 93,
+      "flg": 0,
+      "en": "I knew it was the work of that old man...\nHe's a wicked man to exploit a Jizo statue like that.",
+      "pl": "Wiedziałem, że to robota tego starca...\nTo podły człowiek, że wykorzystuje posąg Jizo w ten sposób."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 94,
+      "flg": 0,
+      "en": "I can no longer hear the oracle.\nI wonder if it really was the voice of Jizo...",
+      "pl": "Nie słyszę już wyroczni.\nZastanawiam się, czy to naprawdę był głos Jizo..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 96,
+      "flg": 0,
+      "en": "I met a man selling some kind of coin purse.\nHis sales pitch promises it'll bring great wealth and prosperity.",
+      "pl": "Spotkałem człowieka, który sprzedaje coś w rodzaju sakiewki.\nJego reklama obiecuje wielkie bogactwo i pomyślność."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 97,
+      "flg": 0,
+      "en": "I bought a coin purse from Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem sakiewkę od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 98,
+      "flg": 0,
+      "en": "I bought a coin purse from Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem sakiewkę od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 99,
+      "flg": 0,
+      "en": "I used the coin purse I bought from Tanaka.\nThe sales pitch wasn't wrong, but...",
+      "pl": "Użyłem sakiewki, którą kupiłem od Tanaki.\nReklama nie kłamała, ale..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 101,
+      "flg": 0,
+      "en": "I met Tanaka again.\nThis time he's selling a gourd that he says will make food cravings\ndisappear.",
+      "pl": "Znowu spotkałem Tanakę.\nTym razem sprzedaje tykwę, która ponoć uśmierza głód."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 102,
+      "flg": 0,
+      "en": "I bought a fullness gourd from Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem tykwę sycąca od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 103,
+      "flg": 0,
+      "en": "I bought a fullness gourd from Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem tykwę sycąca od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 104,
+      "flg": 0,
+      "en": "I bought a fullness gourd from Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem tykwę sycąca od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 105,
+      "flg": 0,
+      "en": "Someone wanted the gourd, but I declined his offer to trade.",
+      "pl": "Ktoś chciał wymienić się tykwą, ale odmówiłem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 106,
+      "flg": 0,
+      "en": "Someone wanted the gourd, so we traded and both ended up satisfied.",
+      "pl": "Ktoś chciał wymienić się tykwą, więc się zgodziłem i obaj byliśmy zadowoleni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 108,
+      "flg": 0,
+      "en": "I met Tanaka yet again.\nThis time he's selling a box that he says allows minds to\ncommunicate from far away.",
+      "pl": "Znowu spotkałem Tanakę.\nTym razem sprzedaje pudełko, które ponoć pozwala na komunikację\nz daleka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 109,
+      "flg": 0,
+      "en": "I bought a telepathy box from the Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem pudełko do telepatycznego porozumiewania się od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 110,
+      "flg": 0,
+      "en": "I bought a telepathy box from the Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem pudełko do telepatycznego porozumiewania się od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 111,
+      "flg": 0,
+      "en": "I bought a telepathy box from the Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem pudełko do telepatycznego porozumiewania się od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 112,
+      "flg": 0,
+      "en": "I bought a telepathy box from the Tanaka.\nWhat effect will it have...?",
+      "pl": "Kupiłem pudełko do telepatii od Tanaki.\nJaki to będzie miał efekt...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 113,
+      "flg": 0,
+      "en": "The foreigner seemed happy when I used the telepathy box.",
+      "pl": "Obcokrajowiec wydawał się zadowolony, kiedy użyłem pudełka do telepatii."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 114,
+      "flg": 0,
+      "en": "I didn't use the telepathy box.\nShould I have tried it...?",
+      "pl": "Nie użyłem pudełka do telepatii.\nCzy powinienem był spróbować...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 116,
+      "flg": 0,
+      "en": "The \"toy seller\" in Rakugai has a favor to ask of me.\nApparently there's an onryo on Shijo Bridge...",
+      "pl": "Sprzedawca zabawek w Rakugai ma do mnie prośbę.\nPodobno na moście Shijo grasuje onryo..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 117,
+      "flg": 0,
+      "en": "I received some goods for \"Lewd Heisuke.\"\nApparently he's in Kawaramachi.",
+      "pl": "Dostałem przesyłkę dla „Rozpustnego Heisuke”.\nPodobno przebywa w Kawaramachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 118,
+      "flg": 0,
+      "en": "I received the payment for the \"toy seller\" from \"Lewd Heisuke.\"\nI'll head back to Rakugai to deliver it.",
+      "pl": "Otrzymałem zapłatę za „sprzedawcę zabawek” od „Rozpustnego Heisuke”.\nWracam do Rakugai, żeby ją dostarczyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 119,
+      "flg": 0,
+      "en": "I delivered the money without incident.\nWhat could the rumors of the onryo on the bridge be about...",
+      "pl": "Dostarczyłem pieniądze bez incydentów.\nZastanawiam się, co kryje się za plotkami o onryo na moście…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 120,
+      "flg": 0,
+      "en": "I heard a scream coming from Shijo Bridge!\nDid someone encounter the onryo again!?",
+      "pl": "Dosłyszałem krzyk dochodzący z Mostu Shijo!\nCzy ktoś znowu spotkał onryo?!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 121,
+      "flg": 0,
+      "en": "So the onryo is stealing weapons...\nSomething seems a little fishy here.",
+      "pl": "Więc onryo kradnie broń…\nCoś mi się nie podoba."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 122,
+      "flg": 0,
+      "en": "It seems the onryo has finally reappeared.\nLet's go to Shijo Bridge and take a look.",
+      "pl": "Wygląda na to, że onryo w końcu się pojawiło.\nPójdźmy na Most Shijo i przyjrzyjmy się."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 123,
+      "flg": 0,
+      "en": "I won't give in to the onryo's demands!\nThere must be some way to take it down...",
+      "pl": "Nie ustąpię żądaniom onryo!\nMusi być jakiś sposób, żeby je pokonać…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 124,
+      "flg": 0,
+      "en": "Is this really the onryo of Benkei!?\nI'll find out firsthand!",
+      "pl": "Czy to naprawdę onryo Benkeia!?\nSprawdzę to osobiście!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 125,
+      "flg": 0,
+      "en": "I can't afford to lose here!\nIt's time to show what I can do!",
+      "pl": "Nie mogę przegrać tutaj!\nCzas pokazać, na co mnie stać!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 126,
+      "flg": 0,
+      "en": "Let's settle this once and for all...",
+      "pl": "Załatwmy to raz na zawsze…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 127,
+      "flg": 0,
+      "en": "The onryo turned out to be nothing more than a pair of foolish robbers...",
+      "pl": "Onryo okazało się niczym więcej niż parą głupich rabusiów…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 129,
+      "flg": 0,
+      "en": "Two men are arguing over a yujo named Beniume, whom they say is the\n\"purest in all of Gion.\"",
+      "pl": "Dwóch mężczyzn kłóci się o yujo o imieniu Beniume, którą uważają za\n„najczystszą w całym Gion”."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 130,
+      "flg": 0,
+      "en": "It seems Yosaburo received a kisho from Beniume.",
+      "pl": "Wygląda na to, że Yosaburo otrzymał kisho od Beniume."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 131,
+      "flg": 0,
+      "en": "It seems Manta received a kisho from Beniume.\nYet Yosaburo claims Beniume gave him one too...",
+      "pl": "Wygląda na to, że Manta również otrzymał kisho od Beniume.\nJednak Yosaburo twierdzi, że Beniume dała go również jemu…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 132,
+      "flg": 0,
+      "en": "I told Yosaburo about the kisho Manta received.\nHe ran off in a rage... Perhaps I should follow him.",
+      "pl": "Powiedziałem Yosaburo o kisho, które otrzymał Manta.\nUciekł wściekły… Może powinienem za nim podążyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 133,
+      "flg": 0,
+      "en": "This is bad, they're planning to get revenge on Beniume...!\nI have to hurry and stop them.",
+      "pl": "Źle się dzieje, planują zemstę na Beniume…!\nMuszę ich pospiesznie powstrzymać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 134,
+      "flg": 0,
+      "en": "They've completely lost it...\nNow it's up to me to cool them down.",
+      "pl": "Całkowicie stracili głowę...\nTeraz muszę ich uspokoić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 135,
+      "flg": 0,
+      "en": "The men seem to have calmed down, but I don't think Beniume has\nlearned her lesson... Good grief.",
+      "pl": "Wygląda na to, że mężczyźni się uspokoili, ale wątpię, by\nBeniume wyciągnęła z tego jakąś lekcję... Ech, no cóż."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 137,
+      "flg": 0,
+      "en": "It seems that a rich young woman named Osaki is being targeted by\nsuspicious men.",
+      "pl": "Wygląda na to, że bogata młoda dama, Osaki, jest celem podejrzanych\nmężczyzn."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 138,
+      "flg": 0,
+      "en": "Two men are arguing with that young woman, Osaki, by the river...\nMaybe I should help her...",
+      "pl": "Dwóch mężczyzn kłóci się z tą młodą damą, Osaki, nad rzeką...\nMoże powinienem jej pomóc..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 139,
+      "flg": 0,
+      "en": "I don't know what's going on, but I'll help Osaki anyway.",
+      "pl": "Nie wiem, co się dzieje, ale i tak pomogę Osaki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 140,
+      "flg": 0,
+      "en": "She went into debt trying to get a man to notice her.\nI wonder how he'd feel if he knew about this...",
+      "pl": "Zadłużyła się, próbując zwrócić na siebie uwagę pewnego mężczyzny.\nZastanawiam się, co by on pomyślał, gdyby się o tym dowiedział..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 141,
+      "flg": 0,
+      "en": "I ran into the same debt collectors I met on the Riverside Path.\nThis time they were threatening a young man.",
+      "pl": "Natknąłem się na tych samych windykatorów, których spotkałem na Ścieżce Nadbrzeżnej.\nTym razem grozili młodemu mężczyźnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 142,
+      "flg": 0,
+      "en": "I've summoned the two of them to the small shrine near\nHigashiyama Shopping District in Rakugai.\nI should head over there right away.",
+      "pl": "Wezwałem ich obu do małej kapliczki w pobliżu\nDzielnicy Handlowej Higashiyama w Rakugai.\nPowinienem się tam natychmiast udać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 143,
+      "flg": 0,
+      "en": "Those two were a handful, but I hope things will work out for them going\nforward.",
+      "pl": "Byli niezłymi awanturnikami, ale mam nadzieję, że wszystko się\nukończy dobrze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 144,
+      "flg": 0,
+      "en": "There's not much I can do if this is about a debt...\nI chose to stay out of it.",
+      "pl": "Niewiele mogę zrobić, jeśli chodzi o długi...\nPostanowiłem nie mieszać się w to."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 146,
+      "flg": 0,
+      "en": "Apparently, there was a burglary the other day.\nTo make matters worse, the shop's guard dog was useless, sleeping\nthrough the ordeal after being fed by the thief.",
+      "pl": "Podobno kilka dni temu doszło do włamania.\nCo gorsza, pies stróżujący okazał się bezużyteczny, zasnął po\nkarmieniu przez złodzieja."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 147,
+      "flg": 0,
+      "en": "The old dog is barking fiercely now.\nIs he trying to tell me something...?",
+      "pl": "Stary pies teraz głośno szczeka.\nCzy próbuje mi coś powiedzieć...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 148,
+      "flg": 0,
+      "en": "I guess the dog was trying to alert us that his master was in danger...\nWhat a remarkable dog. Of course I'll help out.",
+      "pl": "Wygląda na to, że pies próbował nas ostrzec, że jego pan jest w niebezpieczeństwie...\nCo za niezwykły pies. Oczywiście, że pomogę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 149,
+      "flg": 0,
+      "en": "Looks like the dog and his master have patched things up.\nI received a token of his gratitude too, so that's that.",
+      "pl": "Wygląda na to, że pies i jego pan pogodzili się.\nDostałem też od niego symbol wdzięczności, więc to wszystko."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 151,
+      "flg": 0,
+      "en": "It seems like this man's daughter hasn't come home in two days.\nMaybe I should hear a bit more about it.",
+      "pl": "Wygląda na to, że córka tego mężczyzny nie wróciła do domu od dwóch dni.\nMoże powinienem posłuchać, co ma do powiedzenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 152,
+      "flg": 0,
+      "en": "My only clue is the name \"Okiku\"...\nIf there's anyone who knows where she went, I'd probably find them in\nRakugai.",
+      "pl": "Mam tylko jedną wskazówkę – imię \"Okiku\"...\nJeśli ktoś wie, gdzie ona poszła, prawdopodobnie znajdę go w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 153,
+      "flg": 0,
+      "en": "The man in front of the circus called that woman \"Okiku.\"\nI should investigate further.",
+      "pl": "Człowiek przed cyrkiem nazywał tę kobietę „Okiku”.\nPowinienem to zbadać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 154,
+      "flg": 0,
+      "en": "Turns out she really was Okiku.\nAfter I deal with these guys, I'll ask her why she ran away from home.",
+      "pl": "Okazało się, że to naprawdę Okiku.\nPo pozbyciu się tych ludzi, zapytam ją, dlaczego uciekła z domu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 155,
+      "flg": 0,
+      "en": "Okiku's father seemed so happy when she had her change of heart...",
+      "pl": "Ojciec Okiku wydawał się taki szczęśliwy, kiedy zmieniła zdanie..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 157,
+      "flg": 0,
+      "en": "She wants a place with a good view of Kiyomizudera...\nMaybe I'll help guide her when I've got some free time.",
+      "pl": "Chce miejsce z dobrym widokiem na Kiyomizuderę...\nMoże pomogę jej znaleźć odpowiednie, gdy będę miał czas."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 158,
+      "flg": 0,
+      "en": "I'll head to Kiyomizudera first.\nI need to find a spot with a nice view.",
+      "pl": "Najpierw udaję się do Kiyomizudery.\nMuszę znaleźć miejsce z ładnym widokiem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 159,
+      "flg": 0,
+      "en": "I've found a place that looks pretty good.\nGuess I'll bring her over here.",
+      "pl": "Znalazłem miejsce, które wygląda całkiem nieźle.\nPomyślę, czy przyprowadzić ją tutaj."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 160,
+      "flg": 0,
+      "en": "Looks like she liked it.\nI'm glad I was able to show her a nice spot.",
+      "pl": "Wygląda na to, że jej się spodobało.\nCieszę się, że mogłem pokazać jej to miejsce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 161,
+      "flg": 0,
+      "en": "Looks like she didn't like it...\nI should've taken more time to pick a nicer spot.",
+      "pl": "Wygląda na to, że jej się nie spodobało...\nPowinienem był poświęcić więcej czasu na znalezienie lepszego miejsca."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 163,
+      "flg": 0,
+      "en": "Threatening to cut people down with his sword...!\nHe's not worthy of being called a samurai...",
+      "pl": "Grozi ludziom okaleczeniem mieczem...!\nNie zasługuje na miano samuraja..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 164,
+      "flg": 0,
+      "en": "If this keeps up, the girl's going to get hurt!\nI have to go help her immediately!",
+      "pl": "Jeśli to będzie trwało, dziewczyna może ucierpieć!\nMuszę jej natychmiast pomóc!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 165,
+      "flg": 0,
+      "en": "I don't know why he was pretending to be a samurai, but I'll search\nfor Gonbei along with his wife.",
+      "pl": "Nie wiem, dlaczego udawał samuraja, ale poszukam Gonbeia wraz z jego żoną."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 166,
+      "flg": 0,
+      "en": "I hope that Gonnosuke, or rather, Gonbei, heard what his wife had\nto say. Anyway, looks like it's all sorted out now.",
+      "pl": "Mam nadzieję, że Gonnosuke, a właściwie Gonbei, wysłuchał, co powiedziała jego żona. W każdym razie, wygląda na to, że wszystko zostało załatwione."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 167,
+      "flg": 0,
+      "en": "Things may have calmed down, but in the end, I never found out the\ntrue identity of that samurai named Gonnosuke...",
+      "pl": "Sytuacja się uspokoiła, ale ostatecznie nigdy nie dowiedziałem się, kim naprawdę był ten samuraj o imieniu Gonnosuke..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 168,
+      "flg": 0,
+      "en": "It turns out Gonnosuke was actually a farmer named Gonbei.\nEven so, I never found out why he did all of that...",
+      "pl": "Okazało się, że Gonnosuke był w rzeczywistości rolnikiem o imieniu Gonbei. Nawet wtedy nie dowiedziałem się, dlaczego to wszystko zrobił..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 170,
+      "flg": 0,
+      "en": "A shady-looking guy on the Riverside Path says he has an\namazing opportunity for me...",
+      "pl": "Podejrzany typ na Ścieżce Nadbrzeżnej twierdzi, że ma dla mnie niezwykłą okazję..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 171,
+      "flg": 0,
+      "en": "Collect soy sauce and make a fortune!?\nMaybe I'll get on board...",
+      "pl": "Zbieraj sos sojowy i zarabiaj fortunę!? Może powinienem się zaangażować..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 172,
+      "flg": 0,
+      "en": "I've invested, but I wonder if it's really going to be a good deal...\nI'll return to the Riverside Path after a while and check on things.",
+      "pl": "Zainwestowałem, ale zastanawiam się, czy to na pewno dobry interes... Wracam na Ścieżkę Nadbrzeżną za jakiś czas, by to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 173,
+      "flg": 0,
+      "en": "Failures happen all the time...\nFor now, I'll just trust him and wait.",
+      "pl": "Porażki zdarzają się często... Na razie po prostu mu ufam i czekam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 174,
+      "flg": 0,
+      "en": "I can't believe he actually succeeded...\nHe's more capable than I thought.\nI'm glad I trusted him.",
+      "pl": "Nie mogę uwierzyć, że mu się udało... Jest zdolniejszy, niż myślałem. Dobrze, że mu zaufałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 175,
+      "flg": 0,
+      "en": "Did he really encounter a storm?\nI guess there's always a catch to deals that sound too good to be\ntrue...",
+      "pl": "Naprawdę natknął się na sztorm? Wygląda na to, że zawsze jest haczyk w ofertach, które brzmią zbyt dobrze, by były prawdziwe..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 177,
+      "flg": 0,
+      "en": "Are those guys Majima's henchmen?\nThey're talking about some shady money-making scheme...",
+      "pl": "Czy to przypadkiem ludzie Majimy? Mówią o jakimś podejrzanym sposobie zarabiania..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 178,
+      "flg": 0,
+      "en": "I got a strange scrap of paper from one of Majima's men.\nIt says, \"Heaven Hell Earth Knot Connecting Knife Chain Not Be As Low.\nDuring this year's Daimonji, skip the word-burning.\" ...What could it mean?",
+      "pl": "Dostałem od jednego z ludzi Majimy dziwny strzęp papieru. Jest na nim napisane: \"Niebo Piekło Ziemia Węzeł Łączący Nóż Łańcuch Nie Bądź Niski. Podczas tegorocznego Daimonji, pomiń spalanie słów.\"... Co to może znaczyć?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 179,
+      "flg": 0,
+      "en": "I'll try searching for clues in Majima's cave.\nI'll check anything that catches my eye for now.",
+      "pl": "Spróbuję poszukać wskazówek w kryjówce Majimy. Sprawdzę wszystko, co przyciągnie moją uwagę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 180,
+      "flg": 0,
+      "en": "I guess Majima's henchmen were using me.\nBut I'm not about to just hand over the treasure without a fight.",
+      "pl": "Wygląda na to, że ludzie Majimy mnie wykorzystali. Ale nie zamierzam oddawać im skarbu bez walki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 181,
+      "flg": 0,
+      "en": "I got caught up in a strange situation.\nStill, it seems Majima's underlings have learned their lesson, so I'll\nleave it at that.",
+      "pl": "Wplątałem się w dziwną sytuację. Mimo to, wygląda na to, że podwładni Majimy wyciągnęli wnioski, więc zostawię to na tym."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 183,
+      "flg": 0,
+      "en": "I got pulled aside by a suspicious fortune-teller.\nThe way she talks, I can barely get a word in with her.",
+      "pl": "Zostałem zatrzymany przez podejrzaną wróżbitę. Mówi tak szybko, że ledwo mogę wtrącić słowo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 184,
+      "flg": 0,
+      "en": "I didn't expect this would come to a fight...\nLooks like I'll just have to teach them a lesson.",
+      "pl": "Nie spodziewałem się, że dojdzie do bójki... Wygląda na to, że będę musiał im dać lekcję."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 185,
+      "flg": 0,
+      "en": "It was rather unlucky of her to pick a fight with me of all people.\nSome fortune-teller she is, if she can't even foresee her own fate.",
+      "pl": "Niezbyt fortunnie wybrała sobie osobę do walki. Jakaś to z niej wróżbitka, skoro nie potrafi przewidzieć własnego losu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 186,
+      "flg": 0,
+      "en": "She had a rather strange way of setting things right...\nbut close enough, I guess.",
+      "pl": "Miała dość osobliwy sposób na załatwienie sprawy...\nalbo i nie, trudno."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 188,
+      "flg": 0,
+      "en": "A man told me that if I go to a certain mansion in his stead, I can\nhave a feast...",
+      "pl": "Pewien człowiek powiedział mi, że jeśli pójdę w jego\nzastępstwie do pewnej rezydencji, mogę liczyć na ucztę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 189,
+      "flg": 0,
+      "en": "I agreed to represent the man.\nHe said that the mansion is located in the middle of Kawaramachi.",
+      "pl": "Zgodziłem się zastąpić tego człowieka.\nPowiedział, że rezydencja znajduje się w samym sercu Kawaramachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 190,
+      "flg": 0,
+      "en": "I knew there was something behind this...\nLet's get this over with and get out of here.",
+      "pl": "Wiedziałem, że za tym coś się kryje...\nSkończmy z tym i stąd wyjdźmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 191,
+      "flg": 0,
+      "en": "Sure, I ate quite the feast, but I don't want to receive an invitation\nlike that ever again...",
+      "pl": "Rzeczywiście, ucztowałem niemało, lecz nie chcę już\nponownie otrzymywać takich zaproszeń..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 193,
+      "flg": 0,
+      "en": "That disheveled old woman is being bullied.\nI'll help her.",
+      "pl": "Starszą kobietę znęca się jakiś oprych.\nPomożę jej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 194,
+      "flg": 0,
+      "en": "A Yamanba...\nI don't think there's such a thing.",
+      "pl": "Yamanba...? \nNie sądzę, by takie stworzenia istniały."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 195,
+      "flg": 0,
+      "en": "Is that someone being attacked by a Yamanba?\nI'll head in the direction of that noise.",
+      "pl": "Czy ktoś jest atakowany przez yamanbę?\nKieruję się w stronę tego hałasu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 196,
+      "flg": 0,
+      "en": "Did a Yamanba just appear in front of us...?\nI'll reveal her true identity.",
+      "pl": "Czy przed nami właśnie pojawiła się yamanba...?\nOdkryję jej prawdziwą tożsamość."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 197,
+      "flg": 0,
+      "en": "A murderer pretending to be a Yamanba...\nWas that really the case...?",
+      "pl": "Morderca udający yamanbę...\nCzy to naprawdę tak było...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 199,
+      "flg": 0,
+      "en": "I was solicited in Gion.\nSometimes it's nice to go to a shop you don't know.",
+      "pl": "Zaproponowano mi usługi w Gion.\nCzasem dobrze jest zajrzeć do nieznanego lokalu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 200,
+      "flg": 0,
+      "en": "I've entered a terrible shop.\nLet's finish this up and get out of here.",
+      "pl": "Wpadłem w okropny sklep.\nSzybko to załatwimy i stąd wyjdziemy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 201,
+      "flg": 0,
+      "en": "I didn't know there was such a place in Gion.\nI had no idea...",
+      "pl": "Nie wiedziałem, że w Gion istnieje takie miejsce.\nNie miałem pojęcia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 202,
+      "flg": 0,
+      "en": "I was tricked, and I even paid for it...",
+      "pl": "Dałem się oszukać i za to zapłaciłem..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 204,
+      "flg": 0,
+      "en": "A head priest asked me to watch over his temple.\nI turned him down once, but what exactly does the job entail?",
+      "pl": "Główny kapłan poprosił mnie, abym czuwał nad jego świątynią.\nOdmówiłem raz, ale na czym dokładnie polega ta praca?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 205,
+      "flg": 0,
+      "en": "What a lousy bastard, laying a hand on his own wife.\nI'll shut him up quickly and send him packing.",
+      "pl": "Podły łajdak, podniósł rękę na własną żonę.\nSzybko go uciszę i przepędzę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 206,
+      "flg": 0,
+      "en": "You don't deserve to be called a man if you drag a woman into debt.\nMaybe I'll rough him up a bit before kicking him out.",
+      "pl": "Nie zasługujesz na miano mężczyzny, jeśli wciągasz kobietę w długi.\nMoże trochę cię poturbuję, zanim cię wyproszę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 207,
+      "flg": 0,
+      "en": "To think that I caused a \"relationship-cutting temple\" to become a\n\"relationship-mending temple\"...\nYou really never know how things will turn out...",
+      "pl": "Kto by pomyślał, że sprawię, iż świątynia rozrywki\nzwiązywania relacji stanie się świątynią ich naprawiania...\nRzeczywiście nigdy nie wiadomo, jak się potoczy..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 208,
+      "flg": 0,
+      "en": "I did receive a reward, but what was the point of watching over that\ntemple in the first place?",
+      "pl": "Otrzymałem nagrodę, ale po co w ogóle czuwać nad tą\nświątynią?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 210,
+      "flg": 0,
+      "en": "A blind swordsman, huh...\nI'd like to meet him someday.",
+      "pl": "Niewidomy szermierz, powiadasz...\nChciałbym go kiedyś poznać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 211,
+      "flg": 0,
+      "en": "He said he was blind.\nIs this the miraculous swordsman I heard about?",
+      "pl": "Mówił, że jest niewidomy.\nCzy to ten cudowny szermierz, o którym słyszałem?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 212,
+      "flg": 0,
+      "en": "He looks very different from what I was expecting...",
+      "pl": "Wygląda zupełnie inaczej, niż się spodziewałem…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 213,
+      "flg": 0,
+      "en": "Looks like you can get away with anything if you're blind...",
+      "pl": "Wygląda na to, że można wiele wybaczyć, jeśli ktoś jest niewidomy…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 214,
+      "flg": 0,
+      "en": "This blind swordsman seems to be causing trouble for the locals of\nRakugai.",
+      "pl": "Wygląda na to, że ten niewidomy szermierz sprawia problemy mieszkańcom\nRakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 215,
+      "flg": 0,
+      "en": "He went into a house in Nagayamachi...\nLet's go in and talk with him.",
+      "pl": "Wszedł do domu w Nagayamachi…\nChodźmy do środka i z nim porozmawiajmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 216,
+      "flg": 0,
+      "en": "I knew he was lying about being blind!\nThat's unforgivable!",
+      "pl": "Wiedziałem, że kłamie na temat swojej ślepoty!\nTo niedopuszczalne!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 217,
+      "flg": 0,
+      "en": "He can lie with words, but not with his swordsmanship.",
+      "pl": "Może kłamać słowami, ale nie w szermierce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 219,
+      "flg": 0,
+      "en": "A blind swordsman who lives in Rakugai...\nI think I've heard this one before.",
+      "pl": "Niewidomy szermierz mieszkający w Rakugai…\nMyślę, że już o nim słyszałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 220,
+      "flg": 0,
+      "en": "Gozo, a talented masseur, and his daughter Okei...\nThey seem to be living a humble life.",
+      "pl": "Gozo, utalentowany masażysta, i jego córka Okei…\nWygląda na to, że prowadzą skromne życie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 221,
+      "flg": 0,
+      "en": "Gozo's daughter has been kidnapped!\nApparently the man who kidnapped her, Inoyama, has a mansion in\nKawaramachi.",
+      "pl": "Córkę Gozo porwano!\nPodobno porywacz, Inoyama, ma rezydencję w\nKawaramachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 222,
+      "flg": 0,
+      "en": "I'm interested in Gozo's backstory, but...\nLet's get this over with for now.",
+      "pl": "Interesuje mnie przeszłość Gozo, ale…\nZałatwmy to najpierw."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 223,
+      "flg": 0,
+      "en": "People can have a surprising past...\nI hope this father and daughter can live peacefully from now on.",
+      "pl": "Ludzie potrafią mieć zaskakującą przeszłość…\nMam nadzieję, że ojciec i córka będą mogli żyć w spokoju od teraz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 225,
+      "flg": 0,
+      "en": "There's some interesting people around here.\nUsing coins as a weapon...",
+      "pl": "Wokół kręcą się interesujące osobistości.\nUżywa monet jako broni…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 226,
+      "flg": 0,
+      "en": "He said something about going to the shrine.\nHe was acting strangely, I wonder why...",
+      "pl": "Mówił coś o udaniu się do świątyni.\nDziwnie się zachowywał, zastanawiam się, co go gryzie…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 227,
+      "flg": 0,
+      "en": "I guess he's still worried about his surroundings...\nLet's go after him.",
+      "pl": "Wygląda na to, że wciąż martwi się o swoje otoczenie…\nPościgajmy go."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 228,
+      "flg": 0,
+      "en": "He was nervous because he was stealing from the donation box.\nWhat kind of bastard steals from a shrine!? ",
+      "pl": "Był zdenerwowany, bo kradł z pudła na datki.\nNa co zdolni są łajdacy, żeby kraść ze świątyni!?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 229,
+      "flg": 0,
+      "en": "No matter how great you are, stealing will get you arrested.\nHe should reflect on that in jail.",
+      "pl": "Nieważne jak wielki ktoś jest, kradzież kończy się aresztowaniem.\nPowinien się nad tym zastanowić w więzieniu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 231,
+      "flg": 0,
+      "en": "That monk was just robbed...\nI'll help him out.",
+      "pl": "Oszukano tego mnicha...\nPomogę mu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 232,
+      "flg": 0,
+      "en": "The culprit must still be in Rakugai!\nI think he's wearing a black hood and black clothes.",
+      "pl": "Sprawca na pewno jeszcze jest w Rakugai!\nMyślę, że ma na sobie czarny kaptur i czarne ubrania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 233,
+      "flg": 0,
+      "en": "He's a very quick runner!\nI'll just keep following him.",
+      "pl": "Jest szybki jak błyskawica!\nPo prostu będę go śledził."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 234,
+      "flg": 0,
+      "en": "The thief must be getting tired by now...\nI doubt he's left Rakugai yet.",
+      "pl": "Złodziej musi być już zmęczony...\nWątpię, żeby opuścił Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 235,
+      "flg": 0,
+      "en": "Let's beat him up and get back what he stole.",
+      "pl": "Pobijemy go i odzyskamy to, co ukradł."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 236,
+      "flg": 0,
+      "en": "What the hell is this hair... Is it a wig!?\nAnyway, let's give it back to the monk.",
+      "pl": "Co to za fryzura... Czy to peruka!?\nW każdym razie, oddamy ją mnichowi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 237,
+      "flg": 0,
+      "en": "It really wasn't a wig!?\nIt sure looked like a wig to me...",
+      "pl": "To naprawdę nie była peruka!?\nWyglądała jak peruka..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 239,
+      "flg": 0,
+      "en": "An old man I helped near the Yoshioka Dojo wants to thank me.\nI'll have a drink with him when I have some free time.",
+      "pl": "Starzec, któremu pomogłem w pobliżu Dojo Yoshioka, chce mi podziękować.\nWypiję z nim sake, gdy znajdę chwilę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 240,
+      "flg": 0,
+      "en": "A sudden marriage proposal!?\nThis makes no sense at all...",
+      "pl": "Propozycja małżeństwa znikąd!?\nTo nie ma żadnego sensu..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 241,
+      "flg": 0,
+      "en": "He was searching for a son-in-law...\nThough his approach was far too heavy-handed, the ise-ebi was delicious.",
+      "pl": "Szukał zięcia...\nChoć jego podejście było zbyt nachalne, ise-ebi były przepyszne."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 243,
+      "flg": 0,
+      "en": "I heard a rumor that there's a waterfall where, if you throw a sword\ninto it, a woman will appear. I'll have to look for a place that deals in\nswords for a suitable offering...",
+      "pl": "Słyszałem plotkę, że istnieje wodospad, do którego wrzucenie miecza\nprzywołuje kobietę. Muszę poszukać miejsca handlującego\nmieczami, żeby znaleźć odpowiednią ofiarę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 244,
+      "flg": 0,
+      "en": "The blacksmith's apprentice needs to get rid of a sword.\nIt looks pretty useless, but...",
+      "pl": "Uczeń kowala musi się pozbyć miecza.\nWygląda na bezużyteczny, ale..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 245,
+      "flg": 0,
+      "en": "The blacksmith's apprentice gave me a blunt sword.\nI'll try throwing it into the waterfall off the Mountain Path to\ntest the rumor.",
+      "pl": "Uczeń kowala dał mi tępy miecz.\nSpróbuję wrzucić go do wodospadu na Ścieżce Górskiej,\naby sprawdzić, czy plotka się potwierdzi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 246,
+      "flg": 0,
+      "en": "I threw the sword into the waterfall.\nRumor has it that a beautiful woman will appear after this...",
+      "pl": "Wrzuciłem miecz do wodospadu.\nSłyszałem, że po tym ma pojawić się piękna kobieta..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 247,
+      "flg": 0,
+      "en": "Could that woman really not find my sword?\nI wonder where she went. Let's look around.",
+      "pl": "Czy ta kobieta naprawdę nie znalazła mojego miecza?\nZastanawiam się, gdzie poszła. Rozejrzę się."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 248,
+      "flg": 0,
+      "en": "That woman was in cahoots with a thief!\nLet's deal with him and get my sword back.",
+      "pl": "Ta kobieta była w zmowie z łotrem!\nPoradzimy sobie z nim i odzyskam miecz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 249,
+      "flg": 0,
+      "en": "The rumor of the golden sword was spread by a couple of crooks.\nI guess some things really are too good to be true.",
+      "pl": "Plotkę o złotym mieczu rozpuszczała dwójka oszustów.\nWygląda na to, że niektóre rzeczy są zbyt piękne, by były prawdziwe."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 250,
+      "flg": 0,
+      "en": "I didn't even get my original sword back because I lied...\nI guess I shouldn't have been so greedy...",
+      "pl": "Nawet nie odzyskałem swojego miecza, bo skłamałem...\nPrzypuszczam, że nie powinienem być tak chciwy..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 252,
+      "flg": 0,
+      "en": "An old man asked me to keep an eye on his shoji screens.\nThough I refused, he seems really troubled...",
+      "pl": "Pewien starzec poprosił mnie, żeby zwrócić uwagę na jego parawany.\nChoć odmówiłem, wydaje się bardzo zmartwiony..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 253,
+      "flg": 0,
+      "en": "Is that the guy poking holes in the shoji?\nLet's confront him...",
+      "pl": "Czy to ten gość robi dziury w parawanach?\nStawimy mu czoła..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 254,
+      "flg": 0,
+      "en": "That peeping tom ran off!\nI'll catch him and make him confess why he did it!",
+      "pl": "Ten podglądacz uciekł!\nDopadnę go i zmuszę do wyjaśnienia, co robił!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 255,
+      "flg": 0,
+      "en": "Good grief... Seems like I won't hear the reason behind the holes in\nthe shoji unless I win this fight.",
+      "pl": "Och, cholera... Wygląda na to, że nie usłyszę powodu dziur w\nparawanach, dopóki nie wygram tej walki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 256,
+      "flg": 0,
+      "en": "Apparently, a man named Ukichi is the mastermind behind all this...\nI was told he's near the main gate to Gion...",
+      "pl": "Podobno za wszystkim stoi pewien Ukichi...\nPowiedziano mi, że jest niedaleko głównej bramy Gion..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 257,
+      "flg": 0,
+      "en": "Is that Ukichi!?\nGuess I'll talk to him and hear what he has to say...",
+      "pl": "Czy to Ukichi!?\nPorozmawiam z nim i posłucham, co ma do powiedzenia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 258,
+      "flg": 0,
+      "en": "He attacked me without warning!\nI don't know what he's plotting, but I'll make him talk after\nroughing him up...",
+      "pl": "Zaatakował mnie bez ostrzeżenia!\nNie wiem, co knuje, ale poobijam go, a potem wypytać..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 259,
+      "flg": 0,
+      "en": "Turns out the one spreading the rumors was the shoji repairman.\nThough it was a hassle, at least the old man can rest easy now.",
+      "pl": "Okazało się, że plotki rozpuszczał naprawiacz parawanów.\nChoć to było męczące, przynajmniej starzec może teraz odpocząć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 261,
+      "flg": 0,
+      "en": "I found a red booklet at Suiten Inari Shrine.\nPerhaps someone lost it...?",
+      "pl": "Znalazłem czerwoną książeczkę w świątyni Suiten Inari.\nMoże ją ktoś zgubił...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 262,
+      "flg": 0,
+      "en": "Judging by its contents, this red diary seems to belong to a yujo...\nI'll stop by an ageya I'm familiar with and see if it can find its\nowner...",
+      "pl": "Sądząc po zawartości, ten czerwony pamiętnik wydaje się należeć do yujo...\nZajrzę do znanej mi ageyi i sprawdzę, czy uda się znaleźć jego właścicielkę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 263,
+      "flg": 0,
+      "en": "Yumejiya is a large ageya.\nPerhaps a yujo there will know about this red diary.",
+      "pl": "Yumejiya to duża ageya.\nMoże jakaś yujo tam coś wie o tym czerwonym pamiętniku."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 264,
+      "flg": 0,
+      "en": "I got a lead on the diary's owner.\nLet's head over to \"Yoshidaya\" and check it out.",
+      "pl": "Mam trop co do właścicielki pamiętnika.\nUdajmy się do \"Yoshidaya\" i sprawdźmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 265,
+      "flg": 0,
+      "en": "Seems the owner is from \"Waseya\"...\nIf I remember right, that's the shop next to the Jizo statue on\nKamemachi Alley.",
+      "pl": "Wygląda na to, że właścicielka pochodzi z \"Waseya\"...\nJeśli dobrze pamiętam, to sklep obok posągu Jizo na Kamemachi Alley."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 266,
+      "flg": 0,
+      "en": "That girl... Is she a kamuro from Waseya?\nMaybe I'll ask her about this red diary.",
+      "pl": "Ta dziewczyna... Czy to kamuro z Waseya?\nMoże wypytam ją o ten czerwony pamiętnik."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 267,
+      "flg": 0,
+      "en": "I promised Omayu, a kamuro from Waseya, that I would buy her a\n\"Red Hairpiece\" from the general store in Rakugai.",
+      "pl": "Obiecałem Omayu, kamuro z Waseya, że kupię jej \"Czerwony Ornament do Włosów\" w sklepie ogólnym w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 268,
+      "flg": 0,
+      "en": "I just managed to buy the last red hairpiece.\nI should hurry back to Waseya, where Omayu is waiting.",
+      "pl": "Udało mi się kupić ostatni czerwony ornament.\nPowinienem pospiesznie wrócić do Waseya, gdzie czeka Omayu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 269,
+      "flg": 0,
+      "en": "What a troublesome bunch...\nI can't afford to lose this, for the sake of Omayu's relationship with\nher okami.",
+      "pl": "Co za kłopotliwa sprawa...\nNie mogę tego stracić, dla dobra relacji Omayu z jej okami."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 270,
+      "flg": 0,
+      "en": "Good grief, what a waste of time.\nOmayu's still waiting for me, so I'd better get back to Gion and\nhead to Waseya.",
+      "pl": "Boże, jaka strata czasu.\nOmayu wciąż na mnie czeka, więc lepiej wrócę do Gion i podążę w stronę Waseya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 271,
+      "flg": 0,
+      "en": "All that running around to find the red diary's owner seems to have\npaid off. After all, it brought Omayu and her okami closer together.",
+      "pl": "Wszystkie te zabiegi, by znaleźć właściciela czerwonego pamiętnika, okazały się opłacalne. W końcu zbliżyły Omayu i jej okami."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 272,
+      "flg": 0,
+      "en": "Turns out the diary belonged to the okami of a local ageya.\nA candid look at the private lives of the yujo...\nI kind of wish I'd peeked at it a little.",
+      "pl": "Okazuje się, że pamiętnik należał do okami lokalnego ageya.\nSzczery wgląd w prywatne życie yujo...\nTrochę żałuję, że nie zajrzałem do niego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 273,
+      "flg": 0,
+      "en": "That kamuro from Waseya...\nShe was worried about her relationship with her okami...\nMaybe I should've let her read a little of the diary...",
+      "pl": "Ta kamuro z Waseya...\nMartwiła się o swoją relację z okami...\nMoże powinienem był pozwolić jej przeczytać fragment pamiętnika..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 274,
+      "flg": 0,
+      "en": "It seemed like Omayu wanted to get her okami a gift.\nI turned her down, but maybe helping her buy it wouldn't have been\nsuch a bad idea...",
+      "pl": "Wyglądało na to, że Omayu chciała zrobić prezent swojej okami.\nOdmówiłem jej, ale może pomoc w jego zakupie nie byłaby takim złym pomysłem..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 276,
+      "flg": 0,
+      "en": "I promised the man near the main gate that I'll give him\ninformation about any yujo I get close with.",
+      "pl": "Obiecałem mężczyźnie przy bramie głównej, że przekażę mu informacje o każdej yujo, z którą się zbliżę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 277,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 278,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 279,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do\nmężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 280,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do\nmężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 281,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do\nmężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 282,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do\nmężczyzny przy bramie głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 283,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 284,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 285,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 286,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 287,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 288,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 289,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 290,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 291,
+      "flg": 0,
+      "en": "Now that I've become well-acquainted with a yujo, I'll return to the\nman near the main gate and answer his questions.",
+      "pl": "Skoro już zapoznałem się z yujo, wrócę do mężczyzny\nbramy głównej i odpowiem na jego pytania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 292,
+      "flg": 0,
+      "en": "After getting to know all the yujo from both Yumejiya and Azamiya,\nthe Gion Guidebook is finally complete.",
+      "pl": "Po poznaniu wszystkich yujo z Yumejiya i Azamiya,\nprzewodnik po Gion jest wreszcie kompletny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 294,
+      "flg": 0,
+      "en": "I'll accompany the Gion Guidebook writer to an ageya.\nNo harm in going with someone every once in a while.",
+      "pl": "Pójdę z autorem przewodnika po Gion do ageya.\nCzasem dobrze jest komuś towarzyszyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 295,
+      "flg": 0,
+      "en": "To think he'd never even set foot in an ageya before...\nWell, he seemed grateful at least...",
+      "pl": "Kto by pomyślał, że nigdy wcześniej nie był w ageya...\nPrzynajmniej wydawał się wdzięczny..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 297,
+      "flg": 0,
+      "en": "Seems like a woman in Rakugai has a favor to ask of me...",
+      "pl": "Wygląda na to, że jakaś kobieta w Rakugai ma do mnie prośbę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 298,
+      "flg": 0,
+      "en": "Apparently, an \"oihagi\" has been appearing on the Mountain Path.\nI should head over and check it out.",
+      "pl": "Podobno na Ścieżce Górskiej pojawia się \"oihagi\".\nPowinienem się tam udać i sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 299,
+      "flg": 0,
+      "en": "A strange individual is blocking a bridge along the Mountain Path...\nCould he be the \"oihagi\" everyone's talking about?",
+      "pl": "Jakiś dziwny osobnik blokuje most na Ścieżce Górskiej...\nCzyżby to był ten \"oihagi\", o którym wszyscy mówią?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 300,
+      "flg": 0,
+      "en": "Doesn't seem like he'll let me through if I use a weapon...\nI'll have to fight him unarmed.",
+      "pl": "Wygląda na to, że nie przepuści mnie, jeśli użyję broni...\nBędę musiał z nim walczyć bez niej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 301,
+      "flg": 0,
+      "en": "Fighting barehanded suits me just fine.",
+      "pl": "Walka gołymi rękami w zupełności mi odpowiada."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 302,
+      "flg": 0,
+      "en": "I don't think he'll hear me out unless I give him some food.",
+      "pl": "Wątpię, żeby mnie wysłuchał, jeśli mu czegoś nie dam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 303,
+      "flg": 0,
+      "en": "So he was really just lonely...",
+      "pl": "Czyli tak naprawdę był tylko samotny…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 305,
+      "flg": 0,
+      "en": "Another guy blocking the bridge along the Mountain Path...\nIs this a copycat?",
+      "pl": "Kolejny typ blokujący most na Ścieżce Górskiej…\nCzy to jakiś naśladowca?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 306,
+      "flg": 0,
+      "en": "Either way, looks like I'll have to beat him to make him clear the way.",
+      "pl": "Tak czy inaczej, wygląda na to, że będę musiał go pokonać, żeby ustąpił."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 307,
+      "flg": 0,
+      "en": "Seriously... what a pain.",
+      "pl": "No nie, co za zamieszanie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 308,
+      "flg": 0,
+      "en": "So Kintaro's helping others now...\nPeople really can change.",
+      "pl": "Więc Kintaro teraz pomaga innym…\nLudzie potrafią się zmienić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 310,
+      "flg": 0,
+      "en": "Looks like the youth I met on the Mountain Path is being bullied in\nRakugai. Maybe I should help him...",
+      "pl": "Wygląda na to, że młodzieniec, którego spotkałem na Ścieżce Górskiej, jest zastraszany w\nRakugai. Może powinienem mu pomóc…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 311,
+      "flg": 0,
+      "en": "I should ask him what happened...",
+      "pl": "Powinienem go zapytać, co się stało…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 312,
+      "flg": 0,
+      "en": "He must have been really upset...\nHe seems to have run off somewhere crying.",
+      "pl": "Musiał być naprawdę zdenerwowany…\nWygląda na to, że gdzieś pobiegł płakać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 313,
+      "flg": 0,
+      "en": "To think he could lift that log I couldn't even budge...\nI think Kintaro is going to do just fine.",
+      "pl": "Do pomyślenia, że podniósł ten pień, którego ja nawet nie mogłem poruszyć…\nMyślę, że Kintaro da sobie radę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 315,
+      "flg": 0,
+      "en": "This guy's got some nerve, using my name.\nI hear he may be at the sakaya...",
+      "pl": "Ten śmiałek używa mojego imienia.\nSłyszałem, że może być w sakeya…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 316,
+      "flg": 0,
+      "en": "He got away! I have to chase him down...!",
+      "pl": "Uciekł! Muszę go dopaść…!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 317,
+      "flg": 0,
+      "en": "I'm the one who should be angry here!\nI'll show him what the real Dragon of Gion is like!",
+      "pl": "To ja powinienem być wściekły!\nPokażę mu, co to znaczy być prawdziwym Smokiem z Gion!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 318,
+      "flg": 0,
+      "en": "Damn, I lost him.\nGuess I have no choice but to head back to the kakemawari...",
+      "pl": "Cholera, zgubiłem go.\nWygląda na to, że muszę wrócić do obchodu…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 319,
+      "flg": 0,
+      "en": "I managed to recover the debt safely.\nTime to go back and hand over the money.",
+      "pl": "Udało mi się bezpiecznie odzyskać dług.\nCzas wracać i oddać pieniądze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 320,
+      "flg": 0,
+      "en": "Being known by name can be a real pain...\nAnyone with a mouth can become the Dragon of Gion.",
+      "pl": "Sława potrafi być przekleństwem...\nKażdy z językiem w ustach może się nazywać Smokiem z Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 321,
+      "flg": 0,
+      "en": "Thankfully the gatekeeper caught him...\nI've still got a long way to go.",
+      "pl": "Na szczęście strażnik go złapał...\nJeszcze długa droga przede mną."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 323,
+      "flg": 0,
+      "en": "An innkeeper's daughter splashed water on me with a ladle.\nShe seems pretty clumsy... is she going to be all right?",
+      "pl": "Córka karczmarza oblała mnie wodą chochlą.\nWygląda na niezgrabną... Mam nadzieję, że wszystko z nią w porządku?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 325,
+      "flg": 0,
+      "en": "Good grief...\nEven though they got splashed with cold water, those guys seemed\nrather heated.",
+      "pl": "O rany...\nNawet po oblanie zimną wodą ci ludzie wyglądali na wściekłych."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 326,
+      "flg": 0,
+      "en": "I helped the innkeeper's clumsy daughter.\nShe seems to have really lost confidence in herself...",
+      "pl": "Pomogłem niezgrabnej córce karczmarza.\nWygląda na to, że straciła pewność siebie..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 328,
+      "flg": 0,
+      "en": "I bumped into a man holding a kiseru.\nSay, it feels unusually hot today...",
+      "pl": "Natknąłem się na mężczyznę z kiseru.\nCoś mi się wydaje, że dziś wyjątkowo upalnie..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 329,
+      "flg": 0,
+      "en": "This is bad! I have to find a way to put out the fire!\nIs there anywhere around here where I can get some water?",
+      "pl": "Źle to wygląda! Muszę znaleźć sposób, by ugasić ogień!\nCzy gdzieś w pobliżu jest woda?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 330,
+      "flg": 0,
+      "en": "Ugh, what a mess...\nBut on the bright side, the innkeeper's daughter is feeling better\nabout herself now.",
+      "pl": "Co za bałagan...\nAle na plus, córka karczmarza czuje się teraz lepiej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 332,
+      "flg": 0,
+      "en": "A suspicious man asked me if I wanted to buy some information from him.\nHe says it's the \"breaking news,\" but what the hell is breaking news?",
+      "pl": "Podejrzany jegomość zapytał, czy chcę od niego kupić informacje.\nMówi, że to „sensacja”, ale co to w ogóle ma być ta sensacja?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 333,
+      "flg": 0,
+      "en": "A dual sword practitioner that isn't me... I'd love to be able to train\nwith him. The man said he'd be at the Ikkonya in Rakugai.",
+      "pl": "Użytkownik dwóch mieczy, który nie jestem ja... Chciałbym móc z nim potrenować.\nMężczyzna powiedział, że będzie w Ikkonii w Rakugai."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 334,
+      "flg": 0,
+      "en": "The man drinking with that woman is named Sasemon...\nIs he the dual sword practitioner the information broker mentioned?",
+      "pl": "Człowiek, który pije z tą kobietą, nazywa się Sasemon...\nCzy to on jest tym użytkownikiem dwóch mieczy, o którym wspominał informator?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 335,
+      "flg": 0,
+      "en": "Sasemon is not a dual sword practitioner.\nLooks like I was given false information...",
+      "pl": "Sasemon nie jest użytkownikiem dwóch mieczy.\nWygląda na to, że dostałem fałszywe informacje..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 336,
+      "flg": 0,
+      "en": "It's... a letter of challenge from Sasemon!?\nLet's head to the shrine in Rakugai as the letter states.",
+      "pl": "To... list z wyzwaniem od Sasemona!?\nRuszajmy do świątyni w Rakugai, jak wskazuje list."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 337,
+      "flg": 0,
+      "en": "If I lose this fight, the consequences will be dreadful!\nMy dual sword style must prevail over his!!",
+      "pl": "Jeśli przegram tę walkę, konsekwencje będą straszne!\nStyl walki dwoma mieczami musi zwyciężyć!!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 338,
+      "flg": 0,
+      "en": "Two-sword style... I didn't realize it meant... that.\nSometimes a figure of speech can cause a terrible situation...",
+      "pl": "Styl walki dwoma mieczami... nie zdawałem sobie sprawy, że to oznacza...\nCzasami figura retoryczna może doprowadzić do okropnej sytuacji..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 340,
+      "flg": 0,
+      "en": "Who would leave a baby behind...\nA girl passing by asked me to help the baby's mother.",
+      "pl": "Kto by porzucił niemowlę...\nPrzechodząca dziewczyna poprosiła mnie o pomoc w znalezieniu matki dziecka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 341,
+      "flg": 0,
+      "en": "A woman in a bright green kimono...\nLet's find her quickly for the baby's sake.",
+      "pl": "Kobieta w jaskrawozielonym kimono...\nMusimy ją szybko znaleźć dla dobra dziecka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 342,
+      "flg": 0,
+      "en": "That woman's about to drown in the river!",
+      "pl": "Ta kobieta zaraz utonie w rzece!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 343,
+      "flg": 0,
+      "en": "The baby's mother told me that the loan sharks are in Nagayamachi in\nRakugai. I'll go talk to them.",
+      "pl": "Matka dziecka powiedziała mi, że lichwiarze są w Nagayamachi w Rakugai. Pójdę z nimi porozmawiać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 344,
+      "flg": 0,
+      "en": "These moneylenders are total crooks.\nLet's teach these guys a lesson and return to the baby's mother.",
+      "pl": "Ci pożyczkodawcy to same oszustwa.\nNauczmy tych łajdaków lekcji i wróćmy do matki dziecka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 345,
+      "flg": 0,
+      "en": "Now the baby's mother won't have to worry about the debt anymore.\nI can't wait to let her know.",
+      "pl": "Teraz matka dziecka nie będzie się już martwić długami.\nNie mogę się doczekać, aż jej to powiem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 346,
+      "flg": 0,
+      "en": "That mother and her baby... I'm sure they'll be fine on their own from\nhere on.",
+      "pl": "Ta matka i jej dziecko... Jestem pewien, że dadzą sobie radę same od teraz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 347,
+      "flg": 0,
+      "en": "That mother and her baby... I'm sure they'll be fine on their own from\nhere on.",
+      "pl": "Ta matka i jej dziecko... Jestem pewien, że dadzą sobie radę same od teraz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 349,
+      "flg": 0,
+      "en": "He dropped his vegetables into a cesspit...\nThere's no saving them now.",
+      "pl": "Upuścił warzywa do szamba...\nNie ma już czego ratować."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 350,
+      "flg": 0,
+      "en": "I can't believe those vegetables ended up fermenting into a new kind\nof cuisine... You really never know what misfortune might turn into.",
+      "pl": "Nie mogę uwierzyć, że te warzywa sfermentowały się i powstała nowa potrawa... Nigdy nie wiadomo, co z nieszczęścia może wyniknąć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 352,
+      "flg": 0,
+      "en": "An old man asked me for help.\nI don't know what's going on, but I'll help him out.",
+      "pl": "Starzec poprosił mnie o pomoc.\nNie wiem, o co chodzi, ale mu pomogę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 353,
+      "flg": 0,
+      "en": "An old man asked me for help.\nI don't know what's going on, but I'll help him out.",
+      "pl": "Starzec poprosił mnie o pomoc.\nNie wiem, o co chodzi, ale mu pomogę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 354,
+      "flg": 0,
+      "en": "The old man asked me to walk him back to his house.\nIt shouldn't take too long, so I'll help him.",
+      "pl": "Starzec poprosił mnie, żeby go odprowadził do domu.\nNie powinno to zająć dużo czasu, więc mu pomogę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 355,
+      "flg": 0,
+      "en": "The old man was attacked in the street on Kinzo's orders.\nIt's time to make him pay.",
+      "pl": "Starzec został zaatakowany na ulicy na rozkaz Kinzo.\nCzas sprawić, że zapłaci."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 356,
+      "flg": 0,
+      "en": "Kamotaro's injuries will heal with time.\nKinzo seemed genuinely remorseful too.",
+      "pl": "Rany Kamotaro z czasem się zagoją.\nKinzo wydawał się też szczerze żałować swojego czynu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 358,
+      "flg": 0,
+      "en": "A flute that drives people insane?\nLet's hear the story from the man at the teahouse.",
+      "pl": "Flet, który doprowadza ludzi do szaleństwa?\nPosłuchajmy, co ma do powiedzenia człowiek w herbaciarni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 359,
+      "flg": 0,
+      "en": "Apparently the komuso plays the flute on the Cliffside Path.",
+      "pl": "Podobno komuso gra na flecie na Ścieżce Klifowej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 360,
+      "flg": 0,
+      "en": "That terrible sound echoes through the mountains...\nAnyway, let's go meet the komuso.",
+      "pl": "Ten straszliwy dźwięk roznosi się po górach...\nNo dobrze, chodźmy spotkać się z komuso."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 361,
+      "flg": 0,
+      "en": "I don't want to hear any more, but I'll just have to persevere and\nlisten to the rest of his performance.",
+      "pl": "Nie chcę tego słuchać, ale muszę się przemóc i\ndokończyć jego występ."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 362,
+      "flg": 0,
+      "en": "That was horrible...\nI should just tell him that his music is terrible.",
+      "pl": "To było okropne...\nPowinienem mu powiedzieć, że jego muzyka jest straszna."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 363,
+      "flg": 0,
+      "en": "Flying into a rage like that...\nHe's a nasty piece of work!",
+      "pl": "Wpada w taki szał...\nTo paskudny typ!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 364,
+      "flg": 0,
+      "en": "I managed to get the komuso to leave.\nLet's report back to the man at the teahouse.",
+      "pl": "Udało mi się nakłonić komuso do opuszczenia tego miejsca.\nZgłosimy to człowiekowi w herbaciarni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 365,
+      "flg": 0,
+      "en": "That was such an unbearable sound...\nI hope I never have to hear it again...",
+      "pl": "To był nie do zniesienia dźwięk...\nMam nadzieję, że nigdy więcej go nie usłyszę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 367,
+      "flg": 0,
+      "en": "I met an old man who's trying to recover all the enchanted swords he made.\nHe says the last five swords are somewhere in Kyo...",
+      "pl": "Spotkałem starca, który próbuje odzyskać wszystkie zaczarowane miecze, które wykonał.\nMówi, że ostatnich pięć mieczy znajduje się gdzieś w Kioto..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 369,
+      "flg": 0,
+      "en": "That drunkard... had an enchanted sword?\nLet's hear what that woman has to say.",
+      "pl": "Ten pijak... miał zaczarowany miecz?\nPosłuchajmy, co ma do powiedzenia ta kobieta."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 370,
+      "flg": 0,
+      "en": "The \"Drunken Blade\"...?\nThis might be one of those enchanted swords that old man made.\nI'll go to the sakaya and check things out.",
+      "pl": "\"Pijacki Ostrze\"...?\nTo może być jeden z tych zaczarowanych mieczy, które wykonał ten starzec.\nPójdę do sklepu z sake i sprawdzę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 371,
+      "flg": 0,
+      "en": "That man's sword is the \"Drunken Blade\"?\nIt sure looks like it's gotten sharper after a few drinks.",
+      "pl": "Miecz tego człowieka to \"Pijacki Ostrze\"?\nWygląda na to, że staje się ostrzejszy po kilku łykach."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 372,
+      "flg": 0,
+      "en": "I wonder if this is an enchanted sword that old man made...\nI'll have to beat this guy to find out.",
+      "pl": "Zastanawiam się, czy to jeden z zaczarowanych mieczy, które wykonał ten starzec...\nMuszę pokonać tego gościa, żeby się przekonać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 373,
+      "flg": 0,
+      "en": "I got a sword called the \"Drunken Blade.\"\nI should show this to the old man at the blacksmith.",
+      "pl": "Zdobyłem miecz zwany \"Pijackim Ostrem\".\nPowinienem pokazać go starcowi w kuźni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 375,
+      "flg": 0,
+      "en": "I met an inarticulate merchant named Keisuke.\nHe's jealous of Hanaoka next door because of his silver tongue.",
+      "pl": "Spotkałem niezgrabnego kupca o imieniu Keisuke.\nZazdrosci Hanaoce z sąsiedztwa ze względu na jego dar słowa."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 376,
+      "flg": 0,
+      "en": "Keisuke's not a good talker and Hanaoka doesn't have an eye for\nquality products... Neither shop seems to be doing very well.",
+      "pl": "Keisuke nie umie rozmawiać, a Hanaoka nie ma wyczucia dobrego towaru... Żaden z tych sklepów nie radzi sobie zbyt dobrze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 377,
+      "flg": 0,
+      "en": "A sword that attracts people...? I guess I'll hold onto it.\nMaybe I should give it to someone who needs it.",
+      "pl": "Miecz, który przyciąga ludzi...? Chyba go zatrzymam.\nMoże powinienem oddać go komuś, kto go potrzebuje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 378,
+      "flg": 0,
+      "en": "Damn! The sword seems to attract the wrong kind of customers.\nAnyway, I'll convince these guys to head home.",
+      "pl": "Cholera! Miecz przyciąga nieodpowiednich klientów.\nW każdym razie, przekonam tych ludzi, żeby wrócili do domu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 379,
+      "flg": 0,
+      "en": "There's no end to it.\nI'll have to defeat these guys quick and do something about that sword!",
+      "pl": "Nie ma końca tym potyczkom.\nMuszę szybko rozprawić się z tymi łotrami i zająć się tą szablą!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 380,
+      "flg": 0,
+      "en": "I got a sword that attracts negative attention.\nThis could be one of those enchanted swords.\nI'll go ask the old man.",
+      "pl": "Dostałem miecz, który przyciąga niechciane spojrzenia.\nWygląda na to, że to jeden z tych zaczarowanych.\nIdę zapytać starego mistrza."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 382,
+      "flg": 0,
+      "en": "That scream came from that girl Oshizu I saw earlier...\nSounds like she's in trouble. I'll catch up with her.",
+      "pl": "Ten krzyk dobiegł od Oshizu, którą widziałem wcześniej...\nWygląda na to, że wpadła w kłopoty. Dogonię ją."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 383,
+      "flg": 0,
+      "en": "What lowlifes to lay their hands on a defenseless woman...\nLet's beat them up for Kichiemon.",
+      "pl": "Jakie szumowiny tylko czekają, by zaatakować bezbronną kobietę...\nUkarzmy ich za Kichiemona."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 384,
+      "flg": 0,
+      "en": "Kichiemon gave me a sword called the \"Greedy Katana.\"\nI wonder if it's one of the enchanted swords that old man made...",
+      "pl": "Kichiemon podarował mi miecz zwany \"Chciwą Kataną\".\nZastanawiam się, czy to jeden z tych zaczarowanych, które robił stary mistrz..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 386,
+      "flg": 0,
+      "en": "A sword that grants wishes...\nIs it one of those enchanted swords?\nLet's pull out the sword and find out.",
+      "pl": "Miecz spełniający życzenia...\nCzy to jeden z tych zaczarowanych?\nWyciągnijmy go i sprawdźmy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 387,
+      "flg": 0,
+      "en": "This guy seems rather desperate...\nI'll calm him down.",
+      "pl": "Wygląda na to, że ten człowiek jest zrozpaczony...\nUspokoję go."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 388,
+      "flg": 0,
+      "en": "Looks like this guy was caught up in a shady situation.\nI guess it's a good thing I got involved.\nI'll help him out.",
+      "pl": "Wygląda na to, że ten człowiek wplątał się w podejrzane interesy.\nDobrze, że się w to wtrąciłem.\nPomogę mu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 389,
+      "flg": 0,
+      "en": "The \"Wish-Fulfilling Sword\" wasn't an enchanted sword after all.\nWell, at least that man and his grandma made it out all right.",
+      "pl": "\"Miecz Spełniający Życzenia\" wcale nie był zaczarowany.\nNo cóż, przynajmniej ten człowiek i jego babcia poradzili sobie dobrze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 391,
+      "flg": 0,
+      "en": "There's five enchanted swords to find in total.\nWhen I find one, I'll report to the old man at the blacksmith.",
+      "pl": "Do odnalezienia jest w sumie pięć zaczarowanych mieczy.\nKiedy znajdę któryś, zgłoszę to staremu mistrzowi w kuźni."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 392,
+      "flg": 0,
+      "en": "There's four more enchanted swords to find.\nWhere could they be in a city as vast as Kyo?",
+      "pl": "Zostały do odnalezienia jeszcze cztery zaczarowane miecze.\nGdzież mogłyby się znajdować w tak rozległym mieście jak Kioto?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 393,
+      "flg": 0,
+      "en": "There's three more enchanted swords to find.\nLet's find them quickly before they're put to the wrong use.",
+      "pl": "Zostały do odnalezienia jeszcze trzy zaczarowane miecze.\nZnajdźmy je szybko, zanim wpadną w niepowołane ręce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 394,
+      "flg": 0,
+      "en": "There's two more enchanted swords to find.\nJust a bit further to go.",
+      "pl": "Zostały do odnalezienia jeszcze dwa zaczarowane miecze.\nJeszcze tylko trochę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 395,
+      "flg": 0,
+      "en": "There's only one enchanted sword left to find.\nLet's find it quickly for the old man's sake.",
+      "pl": "Został do odnalezienia tylko jeden zaczarowany miecz.\nZnajdźmy go szybko dla starego mistrza."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 396,
+      "flg": 0,
+      "en": "I retrieved all of the old man's enchanted swords, and he rewarded me\nwith a powerful enchanted sword. Now he can go home and live in peace.",
+      "pl": "Odzyskałem wszystkie zaczarowane miecze starego mistrza i nagrodził mnie potężnym, zaczarowanym ostrzem.\nTeraz może wrócić do domu i żyć w spokoju."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 398,
+      "flg": 0,
+      "en": "A yujo in Gion asked me to check on her parents' home.\nI haven't accepted her request yet, though...",
+      "pl": "Yujo z Gion poprosiła mnie, by sprawdzić dom jej rodziców.\nJeszcze nie przyjąłem tego zlecenia..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 399,
+      "flg": 0,
+      "en": "A yujo in Gion asked me to check on her parents' home.\nSeems their house is along the Countryside Path.",
+      "pl": "Yujo z Gion poprosiła mnie, by sprawdzić dom jej rodziców.\nWygląda na to, że ich siedziba znajduje się przy Wiejskiej Ścieżce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 400,
+      "flg": 0,
+      "en": "I checked on the parents of a yujo at her request.\nThey were awful. What should I tell her...?",
+      "pl": "Sprawdziłem dom rodziców yujo na jej prośbę.\nByli okropni. Co mam jej powiedzieć...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 401,
+      "flg": 0,
+      "en": "I checked on the parents of a yujo at her request.\nThey were awful. What should I tell her...?",
+      "pl": "Sprawdziłem dom rodziców yujo na jej prośbę.\nByli okropni. Co mam jej powiedzieć...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 402,
+      "flg": 0,
+      "en": "I checked on the parents of a yujo at her request.\nI relayed what I heard at their home.",
+      "pl": "Sprawdziłem dom rodziców yujo na jej prośbę.\nPrzekazałem jej, co usłyszałem w ich domu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 404,
+      "flg": 0,
+      "en": "I can hear the yujo who asked me to check on her parents shouting\nsomething inside her ageya...",
+      "pl": "Słyszę, jak yujo, która poprosiła mnie o sprawdzenie jej rodziców,\nkrzyczy coś w swoim ageya..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 405,
+      "flg": 0,
+      "en": "I can hear the yujo who asked me to check on her parents shouting\nsomething inside her ageya...",
+      "pl": "Słyszę, jak yujo, która poprosiła mnie o sprawdzenie jej rodziców,\nkrzyczy coś w swoim ageya..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 406,
+      "flg": 0,
+      "en": "I can hear the yujo who asked me to check on her parents shouting\nsomething inside her ageya...",
+      "pl": "Słyszę, jak yujo, która poprosiła mnie o sprawdzenie jej rodziców,\nkrzyczy coś w swoim ageya..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 407,
+      "flg": 0,
+      "en": "I can hear the yujo who asked me to check on her parents shouting\nsomething inside her ageya...",
+      "pl": "Słyszę, jak yujo, która poprosiła mnie o sprawdzenie jej rodziców,\nkrzyczy coś w swoim ageya..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 408,
+      "flg": 0,
+      "en": "Looks like the father of the yujo who asked me to check on her parents\nhas turned over a new leaf.",
+      "pl": "Wygląda na to, że ojciec yujo, która poprosiła mnie o sprawdzenie jej rodziców,\npoprawił swoje postępowanie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 409,
+      "flg": 0,
+      "en": "Looks like the father of the yujo who asked me to check on her parents\nhas turned over a new leaf.",
+      "pl": "Wygląda na to, że ojciec yujo, która poprosiła mnie o sprawdzenie jej rodziców,\npoprawił swoje postępowanie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 411,
+      "flg": 0,
+      "en": "There's a kawaraban seller on the north end of Hanami Alley...\nMaybe I'll buy one.",
+      "pl": "Na północnym końcu Alei Hanami jest sprzedawca kawarabanu...\nMoże kupię jeden."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 412,
+      "flg": 0,
+      "en": "A kawaraban seller named Shinkichi seems to be writing some\ninteresting articles. I was told he's on Shijo Avenue.",
+      "pl": "Sprzedawca kawarabanu o imieniu Shinkichi pisze ciekawe artykuły.\nPowiedziano mi, że można go znaleźć na Shijo Avenue."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 413,
+      "flg": 0,
+      "en": "Shinkichi's kawaraban has already sold out.\nLooks like he's out searching the town for new stories.",
+      "pl": "Kawaraban Shinkichiego już się wyprzedał.\nWygląda na to, że szuka po mieście nowych historii."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 414,
+      "flg": 0,
+      "en": "Is Shinkichi really causing the incidents himself!?\nHe's an unforgivable bastard if that's what's going on.",
+      "pl": "Czy Shinkichi naprawdę stoi za tymi incydentami!?\nTo podły łajdak, jeśli tak jest."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 415,
+      "flg": 0,
+      "en": "Turns out Shinkichi was causing the incidents himself!\nDoes Fumizo already know about this?",
+      "pl": "Okazuje się, że to Shinkichi stał za tymi incydentami!\nCzy Fumizo już o tym wie?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 416,
+      "flg": 0,
+      "en": "I hope Shinkichi understands the weight of his duty now.\nIf he and Fumizo can work together, I'm sure they can produce a great\nkawaraban.",
+      "pl": "Mam nadzieję, że Shinkichi rozumie ciężar swoich obowiązków.\nJeśli on i Fumizo będą współpracować, jestem pewien, że stworzą wspaniały\nkawaraban."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 418,
+      "flg": 0,
+      "en": "A man who claims he was invited to teach at the Yoshioka Dojo went\noff to deal with some bandits. Looks like he's going to the Forest Path.",
+      "pl": "Mówią, że pewien człowiek, który twierdził, iż został zaproszony do nauki w Yoshioka Dojo, poszedł się rozprawić z bandytami. Wygląda\na to, że zmierza w stronę Leśnej Ścieżki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 419,
+      "flg": 0,
+      "en": "Those two women from earlier just ran off...\nDid they run into the bandits?",
+      "pl": "Te dwie kobiety, które widzieliśmy wcześniej, właśnie uciekły...\nCzy natknęły się na bandytów?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 420,
+      "flg": 0,
+      "en": "That self-proclaimed master swordsman is being harassed by the\nbandits. He's acting pretty strange for someone claiming to be a master.",
+      "pl": "Ten samozwańczy mistrz miecza jest nękany przez bandytów. Zachowuje\nsię dość dziwnie jak na kogoś, kto twierdzi, że jest mistrzem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 421,
+      "flg": 0,
+      "en": "Good grief...\nI'm not obligated to help him, but I guess I can't just ignore this\neither.",
+      "pl": "No cóż...\nNie jestem zobowiązany mu pomagać, ale chyba nie mogę na to\nprzymknąć oka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 422,
+      "flg": 0,
+      "en": "He was awfully fixated on saving face.\nStill, he gave me a reward, so I'll call it even.",
+      "pl": "Bardzo zależało mu na zachowaniu honoru.\nNiemniej jednak dał mi nagrodę, więc uznam to za kwit."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 424,
+      "flg": 0,
+      "en": "I hear some voices coming from inside the blacksmith.\nIs something going on...?",
+      "pl": "Słyszę jakieś głosy dochodzące z kuźni.\nCzy coś się dzieje...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 425,
+      "flg": 0,
+      "en": "The blacksmith is being pressured to sell his land.\nI'd like to help if I can.",
+      "pl": "Ktoś wywiera presję na kowala, żeby sprzedał swoją ziemię.\nChciałbym mu pomóc, jeśli będę mógł."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 426,
+      "flg": 0,
+      "en": "The blacksmith is being pressured to sell his land.\nI'd like to help if I can.",
+      "pl": "Ktoś wywiera presję na kowala, żeby sprzedał swoją ziemię.\nChciałbym mu pomóc, jeśli będę mógł."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 427,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do\nsprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 428,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do\nsprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 429,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do\nsprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 430,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do\nsprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 431,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do sprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 432,
+      "flg": 0,
+      "en": "A fight has broken out in the blacksmith's shop, with the aim of\nforcing him to sell his land.",
+      "pl": "W kuźni wybuchła bójka, mająca na celu zmusić kowala do sprzedaży ziemi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 433,
+      "flg": 0,
+      "en": "The blacksmith won't be facing that kind of trouble again for a while.",
+      "pl": "Kowal nie będzie już przez jakiś czas miał takich kłopotów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 434,
+      "flg": 0,
+      "en": "The blacksmith won't be facing that kind of trouble again for a while.",
+      "pl": "Kowal nie będzie już przez jakiś czas miał takich kłopotów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 436,
+      "flg": 0,
+      "en": "What the hell was that just now?\nStaying here any longer might be a bad idea.",
+      "pl": "Co to było do cholery?! Zostawanie tutaj dłużej to zły pomysł."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 437,
+      "flg": 0,
+      "en": "They've mistaken me for an accomplice, but all I can do now is fight\nthrough this...",
+      "pl": "Wzięli mnie za wspólnika, ale teraz muszę się z tego wydostać..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 438,
+      "flg": 0,
+      "en": "They completely misunderstood the situation...\nI wonder if that guy is already long gone.",
+      "pl": "Całkowicie źle to zrozumieli...\nZastanawiam się, czy ten człowiek już dawno uciekł."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 439,
+      "flg": 0,
+      "en": "I don't really get what happened, but there sure are some strange\npeople out there...",
+      "pl": "Nie do końca rozumiem, co się stało, ale na tym świecie jest naprawdę sporo dziwnych ludzi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 441,
+      "flg": 0,
+      "en": "That man just now... I've seen him somewhere before.\nDidn't he fall from a roof...?",
+      "pl": "Tego człowieka już kiedyś widziałem.\nCzyżby spadł z dachu?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 442,
+      "flg": 0,
+      "en": "He seemed to be in a hurry.\nI think he said something about buying out a yujo...",
+      "pl": "Wyglądał na bardzo spieszącego się.\nMyślę, że wspominał coś o wykupieniu yujo..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 443,
+      "flg": 0,
+      "en": "Seems like I got his name wrong...\nHe did say something about buying out a yujo...",
+      "pl": "Wygląda na to, że pomyliłem go z kimś innym...\nRzeczywiście wspominał o wykupieniu yujo..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 444,
+      "flg": 0,
+      "en": "So he wasn't Ishikawa Goemon...\nBut he did mention buying out a yujo...",
+      "pl": "Więc to nie Ishikawa Goemon...\nAle jednak mówił o wykupieniu yujo..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 445,
+      "flg": 0,
+      "en": "He didn't seem to notice me.\nBut does he really have enough money to buy out that yujo?",
+      "pl": "Nie zauważył mnie.\nAle czy naprawdę ma wystarczająco pieniędzy, żeby wykupić tę yujo?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 446,
+      "flg": 0,
+      "en": "He probably does have the money... but wasn't that money meant for\nthe poor? I think he said he lives in Nagayamachi...",
+      "pl": "Prawdopodobnie ma... ale czy te pieniądze nie były przeznaczone dla ubogich? Chyba mówił, że mieszka w Nagayamachi..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 447,
+      "flg": 0,
+      "en": "Wasn't he trying to be a noble thief?\nAt this rate, he's just a common criminal!",
+      "pl": "Czyżby próbował być szlachetnym złodziejem?\nW takim razie to zwykły przestępca!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 448,
+      "flg": 0,
+      "en": "Looks like he actually handed out the gold coins.\nMaybe I should head back to Matsubaya, the ageya on\nNakatsuji Alley East.",
+      "pl": "Wygląda na to, że faktycznie rozdał złote monety.\nMoże powinienem wrócić do Matsubaya, ageya na Alejce Nakatsuji Wschód."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 449,
+      "flg": 0,
+      "en": "It seems he's had a change of heart.\nHe's probably working hard for that yujo's sake now.",
+      "pl": "Wygląda na to, że zmienił zdanie.\nPrawdopodobnie teraz ciężko pracuje dla tej yujo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 450,
+      "flg": 0,
+      "en": "Perhaps I was too late...\nThat yujo might still be at Matsubaya, the ageya on\nNakatsuji Alley East.",
+      "pl": "Może się spóźniłem...\nTa yujo może jeszcze być w Matsubaya, ageya na\nAlejce Nakatsuji Wschód."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 451,
+      "flg": 0,
+      "en": "So the two of them have already taken off...\nIn the end, he didn't distribute those gold coins after all.",
+      "pl": "Więc oboje już uciekli...\nOstatecznie nie rozdał tych złotych monet."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 453,
+      "flg": 0,
+      "en": "Looks like something's wrong at the palanquin.\nI'll go ask what's wrong.",
+      "pl": "Wygląda na to, że coś jest nie tak z noszą.\nPójdę zapytać, co się dzieje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 454,
+      "flg": 0,
+      "en": "It seems Yoshinosuke, the palanquin bearer, has gone missing.\nMaybe I'll help look for him later...",
+      "pl": "Wygląda na to, że zaginął Yoshinosuke, tragarz palankinu.\nMoże pomogę go poszukać później..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 455,
+      "flg": 0,
+      "en": "Yoshinosuke reportedly went to the sakaya.\nI'll look for him there.",
+      "pl": "Podobno Yoshinosuke poszedł do sklepu z sake.\nPoszukam go tam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 456,
+      "flg": 0,
+      "en": "Yoshinosuke reportedly went to the udon restaurant.\nI'll look for him there.",
+      "pl": "Podobno Yoshinosuke poszedł do restauracji z udonem.\nPoszukam go tam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 457,
+      "flg": 0,
+      "en": "Looks like Yoshinosuke has safely returned to work at the palanquin\nstand. Let's go check on him.",
+      "pl": "Wygląda na to, że Yoshinosuke bezpiecznie wrócił do pracy przy\nprzystani palankinów. Sprawdźmy, jak się ma."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 458,
+      "flg": 0,
+      "en": "It seems Yoshinosuke was visiting various shops to gather information so\nhe could increase the number of palanquin stops.\nThe palanquin is now more convenient than ever.",
+      "pl": "Wygląda na to, że Yoshinosuke odwiedzał różne sklepy, żeby zebrać\ninformacje i zwiększyć liczbę przystanków palankinu.\nTeraz palankin jest wygodniejszy niż kiedykolwiek."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 460,
+      "flg": 0,
+      "en": "What on earth is this foreigner saying?\nSeems I'll have to try to answer his questions, even if all I can do is\nguess.",
+      "pl": "Co ten cudzoziemiec mówi?\nWygląda na to, że spróbuję odpowiedzieć na jego pytania, nawet jeśli\nbędę musiał zgadywać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 461,
+      "flg": 0,
+      "en": "I didn't really understand him, but he seemed grateful...",
+      "pl": "Niezbyt go zrozumiałem, ale wydawał się wdzięczny..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 462,
+      "flg": 0,
+      "en": "Even now, I still don't get what he was trying to say...",
+      "pl": "Nadal nie rozumiem, co miał na myśli..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 464,
+      "flg": 0,
+      "en": "There's a girl in Rakugai searching for a food called \"kstayer\"...",
+      "pl": "W Rakugai jest dziewczyna, która szuka jakiegoś jedzenia o nazwie\n\"kstayer\"..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 465,
+      "flg": 0,
+      "en": "This \"kstayer\" is probably a foreign food.\nLet's try finding that foreigner I met before.",
+      "pl": "Ten \"kstayer\" to prawdopodobnie jakieś zagraniczne danie.\nSpróbujmy znaleźć tego cudzoziemca, którego spotkałem wcześniej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 466,
+      "flg": 0,
+      "en": "The foreigner seems to know about \"kstayer.\"\nLet's take him to the girl.",
+      "pl": "Cudzoziemiec wydaje się znać \"kstayer\".\nZaprowadźmy go do dziewczyny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 467,
+      "flg": 0,
+      "en": "The four ingredients I need are \"shoogar,\" \"seeryup,\" \"heg,\" and \"flawa.\"",
+      "pl": "Potrzebuję czterech składników: \"shoogar\", \"seeryup\", \"heg\" i\n\"flawa\"."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 468,
+      "flg": 0,
+      "en": "All the ingredients are gathered!\nWe'll ask the foreigner how to make it right away.",
+      "pl": "Mam wszystkie składniki!\nOd razu zapytamy cudzoziemca, jak to zrobić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 469,
+      "flg": 0,
+      "en": "That man looked content after he finally got to eat the dessert he'd\nbeen dreaming of.",
+      "pl": "Ten człowiek wygląda na zadowolonego, że w końcu mógł zjeść deser, o którym marzył."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 470,
+      "flg": 0,
+      "en": "Her father looks like he's fully recovered.\nThis \"castella\" stuff is really something...",
+      "pl": "Jej ojciec wygląda na w pełni zdrowego.\nTa \"castella\" to naprawdę coś..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 472,
+      "flg": 0,
+      "en": "There's an old woman who wants to eat an egg.\nI wonder if anyone nearby keeps chickens.",
+      "pl": "Jest starsza pani, która chce zjeść jajko.\nZastanawiam się, czy ktoś w pobliżu hoduje kury."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 473,
+      "flg": 0,
+      "en": "I found someone who keeps chickens!\nI'll try asking him to give me an egg.",
+      "pl": "Napotkałem człowieka, który hoduje kury!\nSpróbuję poprosić go o jajko."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 474,
+      "flg": 0,
+      "en": "I explained the situation to the farmer and he agreed to give me an egg.\nLet's head back to the old woman!",
+      "pl": "Wyjaśniłem rolnikowi sytuację i zgodził się dać mi jajko.\nWracajmy do staruszki!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 475,
+      "flg": 0,
+      "en": "She feels better after eating the egg.\nEggs are an amazing food.",
+      "pl": "Po zjedzeniu jajka poczuła się lepiej.\nJajka to wspaniałe pożywienie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 477,
+      "flg": 0,
+      "en": "That old woman... something doesn't sit right.\nIs she really feeling unwell?",
+      "pl": "Coś mi się nie podoba w tej staruszce...\nCzy naprawdę źle się czuje?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 478,
+      "flg": 0,
+      "en": "Looks like the old woman is sick again...\nI'll get her an egg again.",
+      "pl": "Wygląda na to, że staruszka znowu zachorowała...\nZnów poszukam dla niej jajka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 479,
+      "flg": 0,
+      "en": "That old woman... something doesn't sit right.\nIs she really feeling unwell?",
+      "pl": "Coś mi się nie podoba w tej staruszce...\nCzy naprawdę źle się czuje?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 480,
+      "flg": 0,
+      "en": "Looks like the old woman is sick again...\nI'll get her an egg again.",
+      "pl": "Wygląda na to, że staruszka znowu zachorowała...\nZnów poszukam dla niej jajka."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 481,
+      "flg": 0,
+      "en": "As expected, I didn't get an egg for free.\nLet's head back to the old woman.",
+      "pl": "Jak się spodziewałem, nie dostałem jajka za darmo.\nWracajmy do staruszki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 482,
+      "flg": 0,
+      "en": "I'll return to the old woman.\nThis time, I'll take a closer look at her condition.",
+      "pl": "Wracam do staruszki.\nTym razem przyjrę się jej uważniej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 483,
+      "flg": 0,
+      "en": "What's going on?\nShe looked like she was in so much pain...",
+      "pl": "Co się dzieje?\nWyglądała, jakby bardzo bolała..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 484,
+      "flg": 0,
+      "en": "She suddenly started groaning!\nHer face turned pale and she really looks unwell!",
+      "pl": "Nagle zaczęła jęczeć!\nJej twarz pobielała i naprawdę źle się czuje!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 485,
+      "flg": 0,
+      "en": "The old woman's condition improved again.\nShe doesn't seem to be sick anymore.",
+      "pl": "Stan staruszki znowu się poprawił.\nNie wygląda już na chorą."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 486,
+      "flg": 0,
+      "en": "The old woman really was sick...\nI should've given her an egg...",
+      "pl": "Staruszka naprawdę była chora...\nPowinienem był dać jej jajko..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 488,
+      "flg": 0,
+      "en": "A little boy asked to become my apprentice.",
+      "pl": "Mały chłopiec poprosił, abym go przyjął jako ucznia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 489,
+      "flg": 0,
+      "en": "That boy's heading for Kiyomizudera.\nI hope he doesn't actually do what I said.",
+      "pl": "Ten chłopiec zmierza do Kiyomizudera.\nMam nadzieję, że nie zrobi tego, o czym powiedziałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 490,
+      "flg": 0,
+      "en": "Looks like the boy was headed for the waterfall off the Mountain Path.\nI hope he doesn't actually do what I said.",
+      "pl": "Wygląda na to, że chłopiec zmierzał do wodospadu na Ścieżce Górskiej.\nMam nadzieję, że nie zrobi tego, o czym powiedziałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 491,
+      "flg": 0,
+      "en": "I ended up taking the boy as my apprentice.\nI had no other choice.",
+      "pl": "Zakończyło się na tym, że przyjąłem chłopca na ucznia.\nNie miałem innego wyboru."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 493,
+      "flg": 0,
+      "en": "I've begun training Sotaro.",
+      "pl": "Rozpocząłem trening Sotaro."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 494,
+      "flg": 0,
+      "en": "Let's find out if his expensive sword is just for show.",
+      "pl": "Sprawdźmy, czy jego kosztowna katana to tylko pozory."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 495,
+      "flg": 0,
+      "en": "My apprentice is quite a remarkable boy, but his behavior is very\nimpulsive.",
+      "pl": "Mój uczeń to niezwykle obiecujący chłopiec, ale jego zachowanie jest bardzo\nimpulsywne."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 497,
+      "flg": 0,
+      "en": "It's time to train with Sotaro again.",
+      "pl": "Czas na kolejny trening z Sotaro."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 498,
+      "flg": 0,
+      "en": "Sotaro has a younger brother...\nThat's his reason for wanting to become strong?",
+      "pl": "Sotaro ma młodszego brata...\nCzy to dlatego tak bardzo pragnie się wzmocnić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 499,
+      "flg": 0,
+      "en": "Sotaro did well to protect his brother.\nI'll take over from here.",
+      "pl": "Sotaro dobrze poradził sobie z ochroną brata.\nTeraz zajmę się tym ja."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 500,
+      "flg": 0,
+      "en": "What it means to be strong...\nI learned something from Sotaro.",
+      "pl": "Co to znaczy być silnym...\nNauczyłem się czegoś od Sotaro."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 502,
+      "flg": 0,
+      "en": "Looks like that girl is selling something...\nShe's been singing and calling out for a while now.",
+      "pl": "Wygląda na to, że ta dziewczyna coś sprzedaje...\nOd dłuższego czasu śpiewa i woła."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 503,
+      "flg": 0,
+      "en": "I don't really want togarashi, but that girl doesn't seem to be doing\nvery well...",
+      "pl": "Nie potrzebuję togarashi, ale ta dziewczyna wygląda na\nbardzo zdołowaną..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 504,
+      "flg": 0,
+      "en": "I bought some togarashi.\nI'm glad the girl's feeling a bit better.",
+      "pl": "Kupiłem trochę togarashi.\nCieszę się, że dziewczyna poczuła się lepiej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 505,
+      "flg": 0,
+      "en": "That little girl seems to have gotten into trouble with some unsavory\nmen! I have to do something now!",
+      "pl": "Ta mała dziewczynka wdała się w kłopoty z podejrzanymi\ntypami! Muszę coś zrobić!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 506,
+      "flg": 0,
+      "en": "I didn't step in to help the togarashi girl...\nBut I shouldn't let things go ahead like this.",
+      "pl": "Nie wtrąciłem się w pomoc dziewczynie sprzedającej togarashi...\nAle nie mogę pozwolić, żeby tak było."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 507,
+      "flg": 0,
+      "en": "How dare they threaten a little girl who's working her hardest despite\nthe odds! People like that need to be taught a serious lesson.",
+      "pl": "Jak śmią grozić małej dziewczynce, która mimo przeciwności losu tak ciężko pracuje! Tacy ludzie muszą ponieść srogą karę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 508,
+      "flg": 0,
+      "en": "I'm glad I was able to help the togarashi girl.\nShe was delighted she sold all her togarashi.",
+      "pl": "Cieszę się, że mogłem pomóc dziewczynie z togarashi.\nByła zachwycona, że sprzedała całe zapasy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 510,
+      "flg": 0,
+      "en": "That's the togarashi seller from the other day.\nShe may be young, but she's still such an earnest and admirable girl.",
+      "pl": "To sprzedawczyni togarashi z tamtego dnia.\nJest młoda, ale wciąż taka sumienna i godna podziwu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 511,
+      "flg": 0,
+      "en": "I was invited to the togarashi girl's home.\nSounds like her father wants to thank me...",
+      "pl": "Zostałem zaproszony do domu dziewczyny sprzedającej togarashi.\nWygląda na to, że jej ojciec chce mi podziękować..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 512,
+      "flg": 0,
+      "en": "I was invited to the togarashi girl's home.\nI'll follow her for now.",
+      "pl": "Zostałem zaproszony do domu dziewczyny sprzedającej togarashi.\nNa razie za nią podążę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 513,
+      "flg": 0,
+      "en": "So that's the togarashi girl's father...\nJust like she said, his back looks terribly inflamed...",
+      "pl": "To chyba ojciec dziewczyny z togarashi...\nTak jak mówiła, jego plecy wyglądają naprawdę źle..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 514,
+      "flg": 0,
+      "en": "They gave me a box of togarashi.\nI wonder if I can put it to good use somehow...",
+      "pl": "Dali mi pudełko togarashi.\nZastanawiam się, czy znajdę mu jakieś zastosowanie..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 515,
+      "flg": 0,
+      "en": "Gyotensai claims he can create something to help the girl's father if\nI bring him the right materials...",
+      "pl": "Gyotensai twierdzi, że jeśli przyniosę mu odpowiednie składniki, może stworzyć coś, co pomoże ojcu dziewczyny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 516,
+      "flg": 0,
+      "en": "The teahouse owner asked if I wanted to buy some dried agar.\nI don't normally need it, but now it might come in handy...",
+      "pl": "Właściciel herbaciarni zapytał, czy nie chcę kupić suszonego agar-agaru.\nZwykle go nie potrzebuję, ale teraz może się przydać..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 517,
+      "flg": 0,
+      "en": "I bought the dried agar.\nI don't need it myself, but it might be useful as a material for\nsomething.",
+      "pl": "Kupiłem suszony agar-agar.\nSam go nie potrzebuję, ale może się przydać jako składnik."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 518,
+      "flg": 0,
+      "en": "Gyotensai invented a \"Togarashi Poultice.\"\nWith this, maybe we can fix the girl's father's back pain.\nI think their home was somewhere in the middle of Nagayamachi.",
+      "pl": "Gyotensai wymyślił „Okład z Togarashi”.\nMoże dzięki niemu uda się wyleczyć ból pleców ojca dziewczyny.\nMyślę, że ich dom znajdował się gdzieś w środku Nagayamachi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 519,
+      "flg": 0,
+      "en": "I applied the \"Togarashi Poultice\" to the girl's father.\nI hope it works, for her sake too.",
+      "pl": "Nałożyłem „Okład z Togarashi” na plecy ojca dziewczyny.\nMam nadzieję, że zadziała, dla jej dobra."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 520,
+      "flg": 0,
+      "en": "Thanks to the \"Togarashi Poultice,\" the girl's father is feeling\nbetter. Their business seems to be going well too, so I can rest easy.",
+      "pl": "Dzięki „Okładowi z Togarashi” ojcu dziewczyny jest lepiej.\nIch interesy też zdają się dobrze prosperować, więc mogę być spokojny."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 522,
+      "flg": 0,
+      "en": "The togarashi seller's struggling to come up with new flavors for his\nproducts. I'll give him any ingredients I come across.",
+      "pl": "Sprzedawca togarashi ma problemy z wymyślaniem nowych smaków dla swoich produktów. Przyniosę mu wszystkie składniki, jakie znajdę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 523,
+      "flg": 0,
+      "en": "I gave some ingredients to the togarashi seller.\nHe still needs more, however.",
+      "pl": "Dałem sprzedawcy togarashi kilka składników.\nPotrzebuje ich jednak więcej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 524,
+      "flg": 0,
+      "en": "I got a 3-flavor togarashi.\nI'll keep bringing ingredients to the togarashi seller.",
+      "pl": "Dostałem togarashi o trzech smakach.\nBędę dalej przynosił składniki sprzedawcy togarashi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 525,
+      "flg": 0,
+      "en": "I got a 5-flavor togarashi.\nLooks like we're close to the ideal flavor the togarashi seller wants.",
+      "pl": "Dostałem togarashi o pięciu smakach.\nWygląda na to, że jesteśmy blisko idealnego smaku, którego szuka sprzedawca togarashi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 526,
+      "flg": 0,
+      "en": "I got a 7-flavor togarashi, the perfect blend.\nIt was worth the hard work of gathering all the ingredients.",
+      "pl": "Dostałem togarashi o siedmiu smakach, idealną mieszankę.\nWarto było się tak namęczyć, żeby zebrać wszystkie składniki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 528,
+      "flg": 0,
+      "en": "The udon shop's experiencing a shortage of customers.\nIs there any way to make business better?",
+      "pl": "Sklep z udon ma problemy z brakiem klientów.\nCzy jest jakiś sposób, żeby to poprawić?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 529,
+      "flg": 0,
+      "en": "What kind of ingredients would attract more customers...?\nIt sounds simple, but it's actually pretty difficult.",
+      "pl": "Zastanawiam się, jakie składniki przyciągnęłyby\nwięcej klientów... Brzmi to prosto, ale wcale nie jest łatwo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 530,
+      "flg": 0,
+      "en": "I gave him a 3-flavor togarashi.\nThere doesn't seem to be any increase in customers, however.",
+      "pl": "Dałem mu togarashi o siedmiu smakach.\nNiestety, nie widać wzrostu liczby klientów."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 531,
+      "flg": 0,
+      "en": "I gave him a 5-flavor togarashi.\nThere was a slight increase in customers, but there's more to be\ndone here.",
+      "pl": "Dałem mu togarashi o pięciu smakach.\nZauważyłem niewielki wzrost liczby klientów, ale jest\njeszcze nad czym popracować."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 532,
+      "flg": 0,
+      "en": "Thanks to the 7-flavor togarashi, there's been a significant increase\nin customers. I'll report to the togarashi seller as soon as possible.",
+      "pl": "Dzięki togarashi o siedmiu smakach liczba klientów\nznacznie wzrosła. Jak najszybciej zgłoszę to sprzedawcy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 533,
+      "flg": 0,
+      "en": "The togarashi seller jumped at the opportunity to sell stock to the udon shop.\nI'll stop by the udon shop later to see what's going on.",
+      "pl": "Sprzedawca togarashi rzucił się na możliwość sprzedaży\nzapasów do sklepu z udon. Później zajrzę do tego sklepu,\nżeby zobaczyć, co się dzieje."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 534,
+      "flg": 0,
+      "en": "Both the udon shop and the togarashi seller's businesses are doing well\nnow.",
+      "pl": "Sklep z udon i sprzedawca togarashi mają się teraz\nświetnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 536,
+      "flg": 0,
+      "en": "I was asked to help create a new dish for the udon shop.",
+      "pl": "Poproszono mnie o pomoc w stworzeniu nowego dania\ndla sklepu z udon."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 537,
+      "flg": 0,
+      "en": "I was asked to help create a new dish for the udon shop.",
+      "pl": "Poproszono mnie o pomoc w stworzeniu nowego dania\ndla sklepu z udon."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 538,
+      "flg": 0,
+      "en": "The owner of the udon shop was pleased with the new dish he created.",
+      "pl": "Właściciel sklepu z udon był zadowolony z nowego dania,\nktóre stworzył."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 540,
+      "flg": 0,
+      "en": "I'm looking for a cat that belongs to a man who speaks strangely.\nThe effects of the catnip are limited. I've got to hurry.",
+      "pl": "Szukam kota należącego do człowieka, który dziwnie mówi.\nDziałanie kocimiętki jest ograniczone. Muszę się pospieszyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 541,
+      "flg": 0,
+      "en": "That man spoke in such a strange manner...",
+      "pl": "Człowiek ten mówił w tak osobliwy sposób..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 542,
+      "flg": 0,
+      "en": "I got a reward from the man who speaks strangely.\nLooks like I found his cat...",
+      "pl": "Otrzymałem nagrodę od człowieka, który dziwnie mówi.\nWygląda na to, że znalazłem jego kota..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 544,
+      "flg": 0,
+      "en": "The girl said her cat hasn't come home yet.",
+      "pl": "Dziewczyna powiedziała, że jej kot jeszcze nie wrócił do domu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 545,
+      "flg": 0,
+      "en": "Hm... She wants her cat back...\nI'll talk to her later.",
+      "pl": "Hm... Chce, żeby jej kot wrócił...\nPorozmawiam z nią później."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 546,
+      "flg": 0,
+      "en": "Let's find that girl's cat.\nThe man who speaks weirdly hangs out on the Riverside Path.",
+      "pl": "Znajdźmy kota tej dziewczyny.\nTen, który dziwnie mówi, przesiaduje na Ścieżce Nadbrzeżnej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 547,
+      "flg": 0,
+      "en": "I gave him the money and got the cat back.\nLet's return to the girl.",
+      "pl": "Dałem mu pieniądze i odzyskałem kota.\nChodźmy, żeby go oddać dziewczynie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 548,
+      "flg": 0,
+      "en": "Let's deal with this and get the cat back.",
+      "pl": "Załatwmy to i odzyskajmy kota."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 549,
+      "flg": 0,
+      "en": "I got the cat back.\nLet's return to the girl as soon as possible.",
+      "pl": "Odzyskałem kota.\nJak najszybciej wróćmy do dziewczynki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 550,
+      "flg": 0,
+      "en": "I got the girl's cat back, but... I never should've paid for it...",
+      "pl": "Odzyskałem kotka dziewczynce, ale... nie powinienem był za niego płacić..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 551,
+      "flg": 0,
+      "en": "Whatever this entry's about is over before it even began...",
+      "pl": "Ta sprawa skończyła się, zanim się tak naprawdę zaczęła..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 552,
+      "flg": 0,
+      "en": "I got the girl's cat back.\nI got a small gift as thanks, and that concludes this matter.",
+      "pl": "Odzyskałem kotka dziewczynce.\nDostałem mały upominek w podziękowaniu i to kończy tę sprawę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 554,
+      "flg": 0,
+      "en": "The master of Yumejiya seems worried about something.",
+      "pl": "Właściciel Yumejiya wydaje się czymś zaniepokojony."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 555,
+      "flg": 0,
+      "en": "The master of Yumejiya asks me to investigate who Suzukaze's giving\nher earnings to.",
+      "pl": "Właściciel Yumejiya prosi mnie o zbadanie, komu Suzukaze oddaje\nswoje zarobki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 556,
+      "flg": 0,
+      "en": "I watched Suzukaze hand over money to a disheveled man.",
+      "pl": "Widziałem, jak Suzukaze wręcza pieniądze zaniedbanemu mężczyźnie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 557,
+      "flg": 0,
+      "en": "Looks like Suzukaze was handing over money to her father.\nHe's headed to Azamiya, I've got to stop him.",
+      "pl": "Wygląda na to, że Suzukaze oddawała pieniądze swojemu ojcu.\nIdzie do Azamiya, muszę go powstrzymać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 558,
+      "flg": 0,
+      "en": "Suzukaze's father seems to be having an argument with the Azamiya\nhead clerk.",
+      "pl": "Ojciec Suzukaze najwyraźniej kłóci się z głównym urzędnikiem Azamiya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 559,
+      "flg": 0,
+      "en": "I'll take on any fight that comes my way.",
+      "pl": "Podejmę się każdej walki, która stanie mi na drodze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 560,
+      "flg": 0,
+      "en": "Everything ended smoothly thanks to the nobility of the master of\nYumejiya.",
+      "pl": "Wszystko dobrze się skończyło dzięki szlachetności właściciela\nYumejiya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 561,
+      "flg": 0,
+      "en": "Everything ended smoothly thanks to the nobility of the master of\nYumejiya.",
+      "pl": "Wszystko dobrze się skończyło dzięki szlachetności właściciela Yumejiya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 562,
+      "flg": 0,
+      "en": "Everything ended smoothly thanks to the nobility of the master of\nYumejiya.",
+      "pl": "Wszystko dobrze się skończyło dzięki szlachetności właściciela Yumejiya."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 563,
+      "flg": 0,
+      "en": "I had a wonderful time with Suzukaze.",
+      "pl": "Spędziłem wspaniały czas z Suzukaze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 565,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Kinuyo.\nWe're meeting at Gion Inari Shrine.",
+      "pl": "Pospieszmy się na miejsce spotkania z Kinuyo.\nSpotykamy się w Świątyni Gion Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 566,
+      "flg": 0,
+      "en": "So Kinuyo's ex-husband's in Gion...?\nHe's been spotted in front of the main gate.\nLet's head over there.",
+      "pl": "Więc były mąż Kinuyo jest w Gion...? \nWidziano go przed główną bramą.\nPójdźmy tam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 567,
+      "flg": 0,
+      "en": "Is that Kinuyo's ex-husband...?\nHe seems to be a comedian.\nLet's hear what he has to say.",
+      "pl": "Czy to były mąż Kinuyo...? \nWygląda na komedianta.\nPosłuchajmy, co ma do powiedzenia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 568,
+      "flg": 0,
+      "en": "Tsurumaru didn't seem to know who Kinuyo was...?\nI'll report to Kinuyo at once.",
+      "pl": "Tsurumaru zdaje się nie wiedzieć, kim jest Kinuyo...? \nNatychmiast doniosę Kinuyo o tym."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 569,
+      "flg": 0,
+      "en": "I'll investigate a bit more.\nI'll look around for Tsurumaru.",
+      "pl": "Przeprowadzę jeszcze kilka dochodzeń.\nPoszukam Tsurumaru."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 570,
+      "flg": 0,
+      "en": "I'll beat some sense into Tsurumaru.",
+      "pl": "Dam Tsurumaru nauczkę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 571,
+      "flg": 0,
+      "en": "...It's not a pleasant story, but I'll go tell Kinuyo what I learned.",
+      "pl": "...To nieprzyjemna historia, ale pójdę powiedzieć Kinuyo, czego się dowiedziałem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 572,
+      "flg": 0,
+      "en": "I had a wonderful time with Kinuyo.",
+      "pl": "Spędziłem cudowny czas z Kinuyo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 574,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Momochika.\nWe're meeting at Gion Inari Shrine.",
+      "pl": "Pójdźmy do miejsca spotkania z Momochiką.\nSpotykamy się przy Świątyni Gion Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 575,
+      "flg": 0,
+      "en": "Despite Momochika's unreasonable request, I managed to grant her wish\nsomehow. I'll return to our meeting spot at Gion Inari Shrine.",
+      "pl": "Pomimo bezsensownego żądania Momochiki, jakoś udało mi się spełnić jej prośbę.\nWracam na miejsce spotkania przy Świątyni Gion Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 576,
+      "flg": 0,
+      "en": "Forcing someone into fake debt is a despicable thing to do.\nHe needs to be punished.",
+      "pl": "Zmuszanie kogoś do zmyślonych długów to podłe czyny.\nZasługuje na karę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 577,
+      "flg": 0,
+      "en": "I had a wonderful time with Momochika.",
+      "pl": "Spędziłem cudowny czas z Momochiką."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 579,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Hinagiku.\nWe're meeting at Gion Inari Shrine.",
+      "pl": "Pójdźmy do miejsca spotkania z Hinagiku.\nSpotykamy się przy Świątyni Gion Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 580,
+      "flg": 0,
+      "en": "Do these people have a grudge against Hinagiku...?\nI'll protect her.",
+      "pl": "Czy ci ludzie mają coś przeciwko Hinagiku...?\nObronię ją."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 581,
+      "flg": 0,
+      "en": "I had a wonderful time with Hinagiku.",
+      "pl": "Spędziłem cudowny czas z Hinagiku."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 583,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Hanamaru.\nWe're meeting at Suiten Inari Shrine.",
+      "pl": "Pójdźmy do miejsca spotkania z Hanamaru.\nSpotykamy się przy Świątyni Suiten Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 584,
+      "flg": 0,
+      "en": "I've got to get some medicine for Hanamaru's father!\nI'll go to the pharmacy.",
+      "pl": "Muszę zdobyć lekarstwa dla ojca Hanamaru!\nPójdę do apteki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 585,
+      "flg": 0,
+      "en": "I gave him the wrong medicine...\nI'll go back to that pharmacist.",
+      "pl": "Dałem mu złą miksturę...\nWrócę do tego aptekarza."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 586,
+      "flg": 0,
+      "en": "I had a wonderful time with Hanamaru.",
+      "pl": "Spędziłem wspaniały czas z Hanamaru."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 588,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Shirayuki.\nWe agreed to meet at the main gate.",
+      "pl": "Pospieszmy się do miejsca spotkania z Shirayuki.\nUmówiliśmy się przy głównej bramie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 589,
+      "flg": 0,
+      "en": "I'll help Yonekichi, Shirayuki's childhood friend from her hometown.\nSeems like he was taken to a less crowded area.",
+      "pl": "Pomogę Yonekichemu, przyjacielowi Shirayuki z jej rodzinnego miasta.\nWygląda na to, że zabrano go w mniej zatłoczone miejsce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 590,
+      "flg": 0,
+      "en": "These pesky thugs are scamming people in Gion with staged accidents.\nI'll make sure they learn a proper lesson.",
+      "pl": "Ci natrętni łotrzyki oszukują ludzi w Gion, aranżując upozorowane wypadki.\nZapewnię im należytą lekcję."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 591,
+      "flg": 0,
+      "en": "I had a wonderful time with Shirayuki.",
+      "pl": "Spędziłem wspaniały czas z Shirayuki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 593,
+      "flg": 0,
+      "en": "Let's head for the meeting place with Asagiri.\nWe're meeting at Gion Inari Shrine.",
+      "pl": "Pospieszmy się do miejsca spotkania z Asagiri.\nSpotykamy się w Świątyni Gion Inari."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 594,
+      "flg": 0,
+      "en": "Someone's buying Asagiri's contract...?\nI've got to get to Yumejiya right now!",
+      "pl": "Ktoś kupuje kontrakt Asagiri...?\nMogę natychmiast udać się do Yumejiya!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 595,
+      "flg": 0,
+      "en": "I've got to scrape together 50両...\nIt's a staggering amount of money, but it's the only way to\nstop Toramaro from buying Asagiri's contract.",
+      "pl": "Muszę uzbierać 50 ryo...\nTo ogromna suma, ale to jedyny sposób, by\npowstrzymać Toramaro przed kupnem kontraktu Asagiri."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 596,
+      "flg": 0,
+      "en": "...Though I have the money, it's still a huge sum, so I hesitated.\nI'll make up my mind before going to see Asagiri.",
+      "pl": "...Choć mam pieniądze, to wciąż spora kwota, więc się wahałem.\nPodejmę decyzję, zanim pójdę do Asagiri."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 597,
+      "flg": 0,
+      "en": "When things didn't go their way, they went so far as to target Yumejiya...\nThere's no room for mercy.\nI'll teach them a painful lesson, and they'll feel every bit of it.",
+      "pl": "Kiedy sprawy nie potoczyły się po ich myśli, posunęli się do ataku na Yumejiya...\nNie ma miejsca na litość.\nNauczę ich bolesnej lekcji i poczują każdy jej uderzenie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 598,
+      "flg": 0,
+      "en": "I had a wonderful time with Asagiri.",
+      "pl": "Spędziłem wspaniały czas z Asagiri."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 600,
+      "flg": 0,
+      "en": "I've been surrounded by a group of bounty hunters in front of\nYasaka Shrine. I have no choice but to fight.",
+      "pl": "Zostałem otoczony przez grupę łowców nagród przed Świątynią Yasaka. Nie mam innego wyboru, jak walczyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 601,
+      "flg": 0,
+      "en": "My pursuers even stormed into the dressing room where I took refuge.\nNow that we're outside, I can fight back with everything I've got.\nBut why is it so noisy out here...?",
+      "pl": "Moi prześladowcy wdarli się nawet do szatni, gdzie się ukryłem. Teraz, gdy jesteśmy na zewnątrz, mogę walczyć ze wszystkich sił. Ale dlaczego tutaj tak hałasują?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 602,
+      "flg": 0,
+      "en": "Okuni's troupe will do just fine.\nFrom here on, they'll carve out their own path in the world of theater.",
+      "pl": "Trupa Okuni poradzi sobie doskonale. Od teraz wytyczy własną ścieżkę w świecie teatru."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 604,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na drugim piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 605,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 606,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 607,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 608,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 609,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 610,
+      "flg": 0,
+      "en": "Looks like there's some kind of commotion on the second floor of that\nageya. Maybe I should check it out.",
+      "pl": "Wygląda na to, że na piętrze tego ageya coś się dzieje. Może powinienem to sprawdzić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 611,
+      "flg": 0,
+      "en": "Everyone has their own idea of happiness.\nAs long as Akimoto is happy, that's all that matters.",
+      "pl": "Wszyscy mają własne wyobrażenie o szczęściu. Skoro Akimoto jest zadowolony, to wystarczy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 612,
+      "flg": 0,
+      "en": "So that's Akimoto's love life.\nNot something I care to get involved with any further.",
+      "pl": "Więc to jest życie miłosne Akimoto. Nie mam zamiaru się w to mieszać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 614,
+      "flg": 0,
+      "en": "Perhaps I should be a judge in a sweets contest...\nI'll talk to the man at Gion Inari Shrine if I feel up for it.",
+      "pl": "Może powinienem zostać sędzią w konkursie słodyczy… Porozmawiam z człowiekiem w Świątyni Gion Inari, jeśli będę miał na to ochotę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 615,
+      "flg": 0,
+      "en": "Apparently the competition is tonight at Tsuruya.\nI'll head over to Tsuruya when the time comes.",
+      "pl": "Podobno konkurs odbędzie się dziś wieczorem w Tsuruya. Udam się do Tsuruya, gdy nadejdzie czas."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 616,
+      "flg": 0,
+      "en": "How could such disgusting sweets win...? Something seems off.\nI'll head to the daikan's mansion, which reportedly sits across from\nthe Yoshioka Dojo. I should go there at night...",
+      "pl": "Jak takie obrzydliwe słodycze mogły wygrać…? Coś tu nie gra. Pójdę do rezydencji daikana, która ponoć znajduje się naprzeciwko Dojo Yoshioka. Powinienem tam iść w nocy…"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 617,
+      "flg": 0,
+      "en": "Who knew this was going on behind the scenes?\nI'll do whatever it takes to make him set things right.",
+      "pl": "Kto by pomyślał, że za kulisami dzieją się takie rzeczy? Zrobię wszystko, żeby zmusić go do naprawienia tego."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 618,
+      "flg": 0,
+      "en": "Kanmido's owner seems to have regained his confidence.\nGlad that's resolved.",
+      "pl": "Właściciel Kanmido odzyskał pewność siebie.\nCieszę się, że to się udało."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 620,
+      "flg": 0,
+      "en": "Could that strange pattern in the field be the footprints of a god...?\nIs there any more evidence? I should go take a closer look.",
+      "pl": "Czy ten dziwny wzór na polu to ślady stóp bóstwa...?\nCzy są jakieś inne dowody? Powinienem przyjrzeć się temu bliżej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 621,
+      "flg": 0,
+      "en": "I found a slip of paper in the field.\nI'll show it to Tagosaku.",
+      "pl": "Znalazłem kartkę na polu.\nPokażę ją Tagosaku."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 622,
+      "flg": 0,
+      "en": "It seems that the god Ufo-sama is requesting that Tagosaku offer up\nhis cow, Hanako. It's up to Tagosaku to decide what to do.",
+      "pl": "Wygląda na to, że bóstwo Ufo-sama prosi Tagosaku, aby złożył w ofierze\nswoją krowę, Hanako. To Tagosaku musi zdecydować, co zrobić."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 623,
+      "flg": 0,
+      "en": "Apparently Tagosaku went to the hill near his house to offer\nhis cow Hanako to the god Ufo-sama. Maybe I'll see this Ufo-sama if\nI go there too...",
+      "pl": "Wygląda na to, że Tagosaku poszedł na wzgórze w pobliżu\nswego domu, by ofiarować bogu Ufo-sama swoją krowę Hanako.\nMoże i ja zobaczę tego Ufo-sama, jeśli tam pójdę..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 624,
+      "flg": 0,
+      "en": "So Moichi was behind this plot to kidnap Hanako the cow.\nI guess his plan was to trick Tagosaku into offering her. I'll teach him a lesson.",
+      "pl": "To Moichi stał za spiskowaniem w celu porwania krowy Hanako.\nWygląda na to, że planował nakłonić Tagosakiego do jej ofiarowania.\nNauczę go lekcji."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 625,
+      "flg": 0,
+      "en": "The messages from the god Ufo-sama were Moichi's handiwork.\nI wonder how Tagosaku is doing now?\nI should go and check on him.",
+      "pl": "Wiadomości od boga Ufo-sama były dziełem Moichiego.\nZastanawiam się, jak teraz miewa się Tagosaku?\nPowinienem sprawdzić, co u niego słychać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 626,
+      "flg": 0,
+      "en": "The messages from the god Ufo-sama were Moichi's handiwork.\nBut Tagosaku still completely believes them.\nI suppose I'll just leave things alone...",
+      "pl": "Wiadomości od boga Ufo-sama były dziełem Moichiego.\nAle Tagosaku wciąż w nie wierzy bezgranicznie.\nWydaje mi się, że zostawię to w spokoju..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 628,
+      "flg": 0,
+      "en": "I encountered a gang of bandits on the Forest Path.\nI'll teach them a lesson.",
+      "pl": "Na Leśnej Ścieżce natknąłem się na bandę rabusiów.\nNauczę ich manier."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 629,
+      "flg": 0,
+      "en": "I encountered a gang of bandits on the Forest Path.\nI'll teach them a lesson.",
+      "pl": "Na Leśnej Ścieżce natknąłem się na bandę rabusiów.\nNauczę ich manier."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 630,
+      "flg": 0,
+      "en": "I encountered a gang of bandits on the Forest Path.\nThey seemed like misguided young men.",
+      "pl": "Na Leśnej Ścieżce natknąłem się na bandę rabusiów.\nWyglądali jak zbłąkani młodzi ludzie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 631,
+      "flg": 0,
+      "en": "One of the bandits I met on the Forest Path has a legendary sword...\nWith that kind of power, one could steal enough money to live it up in Gion...",
+      "pl": "Jeden z rabusiów, których spotkałem na Leśnej Ścieżce, ma\nlegendarny miecz...\nZ taką mocą można by ukraść wystarczająco dużo pieniędzy,\nby dobrze się bawić w Gion..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 632,
+      "flg": 0,
+      "en": "I saw the gang of bandits I met earlier on the Forest Path.\nThey seem to be doing quite well. ",
+      "pl": "Zobaczyłem bandę rabusiów, których spotkałem wcześniej na\nLeśnej Ścieżce. Wygląda na to, że im się wiedzie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 633,
+      "flg": 0,
+      "en": "I saw the gang of bandits I met earlier on the Forest Path.\nThey seem to be doing quite well. ",
+      "pl": "Zobaczyłem bandę rabusiów, których spotkałem wcześniej na\nLeśnej Ścieżce. Wygląda na to, że im się wiedzie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 634,
+      "flg": 0,
+      "en": "I saw one of the bandits I met earlier on the Forest Path, a guy\ncalled Seizo. Did he say he's going to the Mountain Path during\nthe day...?",
+      "pl": "Zobaczyłem jednego z rabusiów, których spotkałem wcześniej na\nLeśnej Ścieżce, gościa o imieniu Seizo. Mówił, że idzie na\nGórską Ścieżkę w dzień...?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 635,
+      "flg": 0,
+      "en": "I taught that bandit what it means to have a true warrior's spirit.\nI'm certain he'll change his ways.",
+      "pl": "Pokazałem temu rabusiowi, co to znaczy mieć ducha prawdziwego\nbushi. Jestem pewien, że zmieni swoje postępowanie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 636,
+      "flg": 0,
+      "en": "I taught that bandit what it means to have a true warrior's spirit.\nI'm certain he'll change his ways.",
+      "pl": "Pokazałem temu rabusiowi, co to znaczy mieć ducha wojownika.\nJestem pewien, że zmieni swoje postępowanie."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 638,
+      "flg": 0,
+      "en": "Seems I'm gathering materials for a flying machine.\nFirst, the frame. Something made of wood with a split end...",
+      "pl": "Wygląda na to, że zbieram materiały do latającej maszyny.\nNajpierw rama. Coś z drewna z rozwidlonym końcem..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 639,
+      "flg": 0,
+      "en": "Seems I'm gathering materials for a flying machine.\nFirst, the frame. Something made of wood with a split end...",
+      "pl": "Wygląda na to, że zbieram materiały do latającej maszyny.\nNajpierw rama. Coś z drewna z rozwidlonym końcem..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 640,
+      "flg": 0,
+      "en": "A rake, huh... That's something made of wood with a split end.\nPerhaps I should take it back.",
+      "pl": "Grabie, hmm... To coś z drewna z rozwidlonym końcem.\nMoże powinienem je zabrać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 641,
+      "flg": 0,
+      "en": "I'll show Gyotensai the rake.\nIt might make for a good material.",
+      "pl": "Pokażę Gyotensai grabie.\nMogą się przydać jako materiał."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 642,
+      "flg": 0,
+      "en": "Next, a bundle of thin wooden sticks...\nThat'll be difficult.",
+      "pl": "Następnie pęczek cienkich patyków...\nTo będzie trudniejsze."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 643,
+      "flg": 0,
+      "en": "Bamboo sticks, huh... That's a bunch of thin wooden sticks.\nMaybe I can use them.",
+      "pl": "Patyki bambusowe, hmm... To całkiem sporo cienkich\ndrzewek. Może je wykorzystam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 644,
+      "flg": 0,
+      "en": "I'll show Gyotensai the bamboo sticks.\nThey might make for a good material.",
+      "pl": "Pokażę Gyotensai patyki bambusowe.\nMogą się przydać jako materiał."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 645,
+      "flg": 0,
+      "en": "Finally, paper... It seems Gyotensai needs a lot of it, too.",
+      "pl": "Na koniec papier... Wygląda na to, że Gyotensai potrzebuje\ngo całkiem sporo."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 646,
+      "flg": 0,
+      "en": "I'll show the stack of washi to Gyotensai.\nIt might make for a good material.",
+      "pl": "Pokażę Gyotensai stos washi.\nMogą się przydać jako materiał."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 647,
+      "flg": 0,
+      "en": "So Gyotensai wants to test his flying machine.\nPerhaps I'll try it if I have time.",
+      "pl": "Więc Gyotensai chce przetestować swój latający\nmechanizm. Może spróbuję, jeśli znajdę czas."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 648,
+      "flg": 0,
+      "en": "Apparently the flying machine test will be carried out on the\nCliffside Path. Let's head there.",
+      "pl": "Podobno test latającego mechanizmu odbędzie się na\nŚcieżce Klifowej. Ruszajmy tam."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 649,
+      "flg": 0,
+      "en": "We have to rescue the child who fell off the cliff!\nLet's find a spot where the wind's blowing in a favorable direction.",
+      "pl": "Musimy uratować dziecko, które spadło z klifu!\nPoszukajmy miejsca, gdzie wieje korzystny wiatr."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 650,
+      "flg": 0,
+      "en": "At first I wasn't sure what would happen, but I'm glad everyone's\nsafe now. Time to head back to Gion.",
+      "pl": "Początkowo nie byłem pewien, co się stanie, ale cieszę się,\nże wszyscy są bezpieczni. Czas wracać do Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 651,
+      "flg": 0,
+      "en": "Even that official seems to have acknowledged Gyotensai's talent.\nLooks like everything's wrapped up now.",
+      "pl": "Nawet ten urzędnik wydaje się doceniać talent\nGyotensaia. Wygląda na to, że wszystko zostało załatwione."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 653,
+      "flg": 0,
+      "en": "A woman's scream...!\nI don't know what's going on, but it seems best to help her.",
+      "pl": "Krzyk kobiety...! \nNie wiem, co się dzieje, ale wydaje się, że najlepiej\npomóc jej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 654,
+      "flg": 0,
+      "en": "Something seemed off with Momiji...\nI should check on her at Kamenoya...",
+      "pl": "Coś mi się wydaje, że z Momiji jest nie tak...\nPowinienem sprawdzić, co u niej słychać w Kamenoya..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 655,
+      "flg": 0,
+      "en": "Why did Momiji leave Kamenoya?\nShe might've returned home. She lives in Kawaramachi, if I remember\ncorrectly. I'll go and check on her.",
+      "pl": "Dlaczego Momiji opuściła Kamenoya?\nMoże wróciła do domu. Mieszka w Kawaramachi, o ile pamiętam.\nSprawdzę to."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 656,
+      "flg": 0,
+      "en": "I was ambushed by ninja in front of Momiji's house.\nWhat on earth is going on...?",
+      "pl": "Zostałem zaatakowany przez ninja przed domem Momiji.\nCo się właściwie dzieje?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 657,
+      "flg": 0,
+      "en": "This fight will decide Momiji's freedom.\nI can't lose.",
+      "pl": "Ta walka rozstrzygnie los Momiji.\nNie mogę przegrać."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 658,
+      "flg": 0,
+      "en": "I managed to free Momiji from the ninja world.\nI hope she does well for herself in Gion.",
+      "pl": "Udało mi się uwolnić Momiji ze świata ninja.\nMam nadzieję, że dobrze jej się powiedzie w Gion."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 660,
+      "flg": 0,
+      "en": "The okappiki said something curious.\nWhat did he mean by \"when the time's right\"?",
+      "pl": "Okappiki powiedział coś ciekawego.\nCo miał na myśli, mówiąc \"kiedy nadejdzie czas\"?"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 661,
+      "flg": 0,
+      "en": "I received a letter from the okappiki.\nIt says to come to Shijo Bridge in Kawaramachi at night...",
+      "pl": "Dostałem list od okappikiego.\nPisze, żebym przyszedł na Most Shijo w Kawaramachi nocą..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 662,
+      "flg": 0,
+      "en": "He's the one Kuroshima Raiden mentioned... Amon!!\nShit! I'm in for one hell of a fight...!!",
+      "pl": "To ten, o którym wspominał Kuroshima Raiden... Amon!!\nCholera! Czeka mnie piekielna walka...!!"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 663,
+      "flg": 0,
+      "en": "Amon Jonoshin... He was a fearsome master of the sword...",
+      "pl": "Amon Jonoshin... Był przerażającym mistrzem miecza..."
+    }
+  ]
+}

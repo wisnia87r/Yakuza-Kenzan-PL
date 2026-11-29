@@ -1,0 +1,123 @@
+{
+  "file": "uid00c0007f.msg",
+  "speakers_hint": [
+    "Gion Pleasure Shop Courier",
+    "Kiryu"
+  ],
+  "line_count": 16,
+  "word_count": 170,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I knew I could count on you!\nThank you so much!",
+      "pl": "Wiedziałem, że mogę na ciebie liczyć!\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "There's no way I'd cross that bridge after seeing what the onryo\ndid to those bushi!\nI'm glad I asked you to deliver the package!",
+      "pl": "Nie przejdę przez ten most, widząc, co onryo zrobiło\ntym bushi!\nDobrze, że poprosiłem cię o doręczenie paczki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Thank you so much!\nWell, here's your cut of the delivery fee.\nTake it!",
+      "pl": "Serdecznie dziękuję!\nNo dobrze, oto twój udział w opłacie za dostawę.\nWeź!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>100文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>100文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Deliver the package to \"Lewd Heisuke\" in Kawaramachi and\nbring me back his payment.\nI'm counting on you!",
+      "pl": "Dostarcz paczkę \"Lewemu Heisukemu\" w Kawaramachi i\nprzynieś mi jego zapłatę.\nLiczę na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I heard there's an onryo attacking people crossing Shijo Bridge\nafter dark.",
+      "pl": "Słyszałem, że po zmroku onryo atakuje ludzi przechodzących\nprzez most Shijo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "I'm supposed to deliver some goods in Kawaramachi, but...\n...I'm too scared to go... What am I going to do...?",
+      "pl": "Mam dostarczyć towary w Kawaramachi, ale...\n...boję się tam iść... Co mam robić...?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Ah, that's it! Could you deliver this package to a man named\n\"Lewd Heisuke\" in Kawaramachi for me?\nYou gotta help me out here! Please!",
+      "pl": "A, no tak! Mógłbyś dostarczyć tę paczkę pewnemu\n\"Lewemu Heisukemu\" w Kawaramachi za mnie?\nMusisz mi pomóc! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Thanks!\nAll right, bring this package to \"Lewd Heisuke\" in Kawaramachi\nand bring me back his payment.",
+      "pl": "Dzięki! Dobrze, zaniesiesz tę paczkę \"Lewemu Heisukemu\"\nw Kawaramachi i przyniesiesz mi jego zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "You got a <Color:255,255,200,255>Suspicious Package<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Podejrzaną Paczkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "I'm counting on you!",
+      "pl": "Liczę na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "Nope.",
+      "pl": "Nie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "I see...\nGuess onryo are scary even for tough guys too...",
+      "pl": "Rozumiem...\nWygląda na to, że onryo przerażają nawet twardzieli..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    }
+  ]
+}

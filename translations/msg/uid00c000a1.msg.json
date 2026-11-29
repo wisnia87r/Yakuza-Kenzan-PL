@@ -1,0 +1,67 @@
+{
+  "file": "uid00c000a1.msg",
+  "speakers_hint": [
+    "Pharmacy Kakemawari",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Tatsuya-san!",
+      "pl": "...Tatsuya-san!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I heard the commotion and came to check it out...\nDid ya defeat Kumanosuke already?",
+      "pl": "Dosłyszałem zamieszanie i przyszedłem zobaczyć, co się\ndzieje...\nUdało ci się już pokonać Kumanosuke?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yeah, and I got the money back.",
+      "pl": "Tak, i odzyskałem pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You handed over <Color:255,255,200,255>Kumanosuke's Payment<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Zapłatę Kumanosuke<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...Phew, I knew ya could handle him.\nHere's half his payment, as promised.",
+      "pl": "...Uff, wiedziałem, że sobie z nim poradzisz.\nOto połowa jego zapłaty, zgodnie z obietnicą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Man, you're honestly in a league of your own.\nThat's what makes ya Gion's number one kakemawari!\nWell, thanks again!",
+      "pl": "Człowieku, jesteś naprawdę z innej ligi.\nTo dlatego jesteś numerem jeden wśród kakemawari w Gion!\nNo, jeszcze raz dzięki!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    }
+  ]
+}

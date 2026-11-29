@@ -1,0 +1,273 @@
+{
+  "cutscene": "c00_0040",
+  "par_file": "USRDIR/bin/auth/c00_0040/c00_0040.par",
+  "cmn_par": "C00_0040_cmn.par",
+  "line_count": 33,
+  "word_count": 290,
+  "entries": [
+    {
+      "track_offset": 44888,
+      "index": 0,
+      "start_frame": 56,
+      "end_frame": 138,
+      "en": "Sleeping on the job again, are we?",
+      "pl": "Znowu śpisz w pracy?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 1,
+      "start_frame": 138,
+      "end_frame": 300,
+      "en": "Keep this up and you'll be out of business\nbefore long, won't you, Master Tatsuya?",
+      "pl": "Jak tak dalej pójdzie, szybko zbankrutujesz, prawda, Mistrzu\nTatsuyo?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 2,
+      "start_frame": 300,
+      "end_frame": 349,
+      "en": "Oh... it's you.",
+      "pl": "Ach... to ty."
+    },
+    {
+      "track_offset": 44888,
+      "index": 3,
+      "start_frame": 349,
+      "end_frame": 524,
+      "en": "It's been a while since I took a stroll,\nso I thought I'd stop by.",
+      "pl": "Dawno nie byłam na spacerze, więc pomyślałam, że zajrzę."
+    },
+    {
+      "track_offset": 44888,
+      "index": 4,
+      "start_frame": 534,
+      "end_frame": 648,
+      "en": "...You could at least offer me some tea, ya know?",
+      "pl": "...Mógłbyś chociaż poczęstować mnie herbatą, wiesz?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 5,
+      "start_frame": 648,
+      "end_frame": 744,
+      "en": "Hmph, a stroll? Yeah, right.",
+      "pl": "Hmph, na spacerze? Jasne."
+    },
+    {
+      "track_offset": 44888,
+      "index": 6,
+      "start_frame": 744,
+      "end_frame": 897,
+      "en": "You only went out because the Okami\ntold you to put on a show, didn't you?",
+      "pl": "Wyszłaś tylko dlatego, że Okami kazała ci się pokazać, prawda?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 7,
+      "start_frame": 897,
+      "end_frame": 956,
+      "en": "Well, yeah, but...",
+      "pl": "No tak, ale..."
+    },
+    {
+      "track_offset": 44888,
+      "index": 8,
+      "start_frame": 956,
+      "end_frame": 1041,
+      "en": "Cut it out.\nYou're giving the girls false hope.",
+      "pl": "Dajże spokój. Robisz tym dziewczynom fałszywe nadzieje."
+    },
+    {
+      "track_offset": 44888,
+      "index": 9,
+      "start_frame": 1058,
+      "end_frame": 1204,
+      "en": "All you're doing is increasing the number of\ngirls who'll be trapped in this town forever.",
+      "pl": "Tylko zwiększasz liczbę dziewczyn, które na zawsze utkną w tym\nmieście."
+    },
+    {
+      "track_offset": 44888,
+      "index": 10,
+      "start_frame": 1221,
+      "end_frame": 1283,
+      "en": "What are you getting at?",
+      "pl": "Do czego chcesz dojść?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 11,
+      "start_frame": 1293,
+      "end_frame": 1485,
+      "en": "Let's face it, only a handful of girls could\never hope to become a tayu like you.",
+      "pl": "Spójrzmy prawdzie w oczy, tylko nieliczne z nich mają szansę\nzostać tayu jak ty."
+    },
+    {
+      "track_offset": 44888,
+      "index": 12,
+      "start_frame": 1485,
+      "end_frame": 1569,
+      "en": "You should know that better than anyone.",
+      "pl": "Sama to najlepiej wiesz."
+    },
+    {
+      "track_offset": 44888,
+      "index": 13,
+      "start_frame": 1569,
+      "end_frame": 1659,
+      "en": "Ha! Was that your way of paying me a compliment?",
+      "pl": "Ha! Czy to był komplement?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 14,
+      "start_frame": 1659,
+      "end_frame": 1722,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "track_offset": 44888,
+      "index": 15,
+      "start_frame": 1722,
+      "end_frame": 1874,
+      "en": "And what does that make you?\nYou're only able to do business because of us.",
+      "pl": "A ty kim jesteś? Twój interes opiera się tylko na nas."
+    },
+    {
+      "track_offset": 44888,
+      "index": 16,
+      "start_frame": 1874,
+      "end_frame": 1973,
+      "en": "Oh, shut up.",
+      "pl": "Zamknij się."
+    },
+    {
+      "track_offset": 44888,
+      "index": 17,
+      "start_frame": 1973,
+      "end_frame": 2140,
+      "en": "Not only that, you can't seem to\nkeep your hands off us either.",
+      "pl": "Mało tego, nie możesz się od nas\nodwrócić."
+    },
+    {
+      "track_offset": 44888,
+      "index": 18,
+      "start_frame": 2150,
+      "end_frame": 2313,
+      "en": "Ever since you got here you've been\nbreaking hearts. It's quite the handful.",
+      "pl": "Odkąd tu przybyłeś, łamiesz serca.\nNieźle nam z tobą."
+    },
+    {
+      "track_offset": 44888,
+      "index": 19,
+      "start_frame": 2313,
+      "end_frame": 2381,
+      "en": "I pay my way just like everyone else.",
+      "pl": "Płacę jak każdy inny."
+    },
+    {
+      "track_offset": 44888,
+      "index": 20,
+      "start_frame": 2381,
+      "end_frame": 2446,
+      "en": "You've got no right to lecture me.",
+      "pl": "Nie masz prawa mi tego mówić."
+    },
+    {
+      "track_offset": 44888,
+      "index": 21,
+      "start_frame": 2450,
+      "end_frame": 2511,
+      "en": "You think you know it all...",
+      "pl": "Wszysko ci się wydaje..."
+    },
+    {
+      "track_offset": 44888,
+      "index": 22,
+      "start_frame": 2520,
+      "end_frame": 2711,
+      "en": "When you first came to this town,\nyou were just some naive samurai.",
+      "pl": "Kiedy tu przyjechałeś, byłeś jeszcze\nzielonym samurajem."
+    },
+    {
+      "track_offset": 44888,
+      "index": 23,
+      "start_frame": 2830,
+      "end_frame": 2940,
+      "en": "Pardon me, I went too far.",
+      "pl": "Przepraszam, poniosło mnie."
+    },
+    {
+      "track_offset": 44888,
+      "index": 24,
+      "start_frame": 3001,
+      "end_frame": 3111,
+      "en": "Well, I should head back to the shop.",
+      "pl": "No dobrze, wrócę do pracy."
+    },
+    {
+      "track_offset": 44888,
+      "index": 25,
+      "start_frame": 3129,
+      "end_frame": 3253,
+      "en": "If you feel like it later, come visit me\nat the shop ^ as a guest, of course.",
+      "pl": "Jeśli będziesz miał ochotę, wpadnij\npóźniej ^ oczywiście jako gość."
+    },
+    {
+      "track_offset": 44888,
+      "index": 26,
+      "start_frame": 3264,
+      "end_frame": 3412,
+      "en": "Sure, I'll take you up on that.",
+      "pl": "Dobrze, skorzystam."
+    },
+    {
+      "track_offset": 44888,
+      "index": 27,
+      "start_frame": 3423,
+      "end_frame": 3533,
+      "en": "If I come over, are we finally going to do it?",
+      "pl": "Jak już przyjdę, to co, w końcu?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 28,
+      "start_frame": 3538,
+      "end_frame": 3634,
+      "en": "That's not what I meant!",
+      "pl": "Nie o to chodziło!"
+    },
+    {
+      "track_offset": 44888,
+      "index": 29,
+      "start_frame": 3669,
+      "end_frame": 3729,
+      "en": "See you later.",
+      "pl": "Do zobaczenia."
+    },
+    {
+      "track_offset": 44888,
+      "index": 30,
+      "start_frame": 3735,
+      "end_frame": 3795,
+      "en": "Yeah...",
+      "pl": "Taa..."
+    },
+    {
+      "track_offset": 44888,
+      "index": 31,
+      "start_frame": 4296,
+      "end_frame": 4408,
+      "en": "What are you sitting around here\nin the middle of the day, Kiryu?",
+      "pl": "Co ty tu robisz w środku dnia, Kiryu?"
+    },
+    {
+      "track_offset": 44888,
+      "index": 32,
+      "start_frame": 4410,
+      "end_frame": 4504,
+      "en": "Ito-san?",
+      "pl": "Ito-san?"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "cutscene": "c11_0110",
+  "par_file": "USRDIR/bin/auth/c11_0110/c11_0110.par",
+  "cmn_par": "C11_0110_cmn.par",
+  "line_count": 10,
+  "word_count": 55,
+  "entries": [
+    {
+      "track_offset": 27608,
+      "index": 0,
+      "start_frame": 47,
+      "end_frame": 228,
+      "en": "My apologies if it feels like I've\nbeen deceiving you all this time.",
+      "pl": "Przepraszam, jeśli przez cały ten czas miałem cię zwodzić."
+    },
+    {
+      "track_offset": 27608,
+      "index": 1,
+      "start_frame": 245,
+      "end_frame": 274,
+      "en": "But I^",
+      "pl": "Ale ja^"
+    },
+    {
+      "track_offset": 27608,
+      "index": 2,
+      "start_frame": 275,
+      "end_frame": 337,
+      "en": "No, it's fine...",
+      "pl": "Nie, wszystko w porządku..."
+    },
+    {
+      "track_offset": 27608,
+      "index": 3,
+      "start_frame": 388,
+      "end_frame": 479,
+      "en": "I understand what you were doing.",
+      "pl": "Rozumiem, co chciałeś osiągnąć."
+    },
+    {
+      "track_offset": 27608,
+      "index": 4,
+      "start_frame": 498,
+      "end_frame": 591,
+      "en": "Forgive me, Kazumanosuke...",
+      "pl": "Wybacz mi, Kazumanosuke..."
+    },
+    {
+      "track_offset": 27608,
+      "index": 5,
+      "start_frame": 615,
+      "end_frame": 725,
+      "en": "No, I really don't mind.",
+      "pl": "Nie, naprawdę nie przejmuję się tym."
+    },
+    {
+      "track_offset": 27608,
+      "index": 6,
+      "start_frame": 766,
+      "end_frame": 930,
+      "en": "To think that even when I was completely\nalone, I had someone watching over me...",
+      "pl": "Gdy byłem zupełnie sam, ktoś mnie chronił... To niezwykłe."
+    },
+    {
+      "track_offset": 27608,
+      "index": 7,
+      "start_frame": 961,
+      "end_frame": 1021,
+      "en": "Would you like to see him?",
+      "pl": "Czy chciałbyś go zobaczyć?"
+    },
+    {
+      "track_offset": 27608,
+      "index": 8,
+      "start_frame": 1048,
+      "end_frame": 1093,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 27608,
+      "index": 9,
+      "start_frame": 1727,
+      "end_frame": 1782,
+      "en": "Miyamoto-dono.",
+      "pl": "Miyamoto-dono."
+    }
+  ]
+}

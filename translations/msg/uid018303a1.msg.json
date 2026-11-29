@@ -1,0 +1,69 @@
+{
+  "file": "uid018303a1.msg",
+  "speakers_hint": [
+    "018303a3",
+    "Yumejiya Master",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 79,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "M-Master Kiryu!",
+      "pl": "P-Panie Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Aren't you the master of Yumejiya!?\nWhy are you here instead of Asagiri?",
+      "pl": "Czyż nie jesteś panem Yumejiya?\nCo pan tu robi zamiast Asagiriego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Asagiri told me to come here and fetch you!\nThere's some big trouble back at the shop!\nSomeone's about to buy out Asagiri!",
+      "pl": "Asagiri kazał mi pana sprowadzić!\nW sklepie mamy poważne problemy!\nKtoś chce wykupić Asagiriego!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "What!?\nAre you serious?",
+      "pl": "Co!?\nCzy to prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Right after you left, one of our regulars, a nobleman named\nToramaro, suddenly showed up.",
+      "pl": "Tuż po twoim wyjściu pojawił się jeden z naszych stałych\nbywalców, arystokrata o imieniu Toramaro."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "He's brought an astounding sum of 400両 and is demanding to\nbuy out Asagiri's contract immediately!",
+      "pl": "Przyniósł oszałamiającą sumę 400 ryo i żąda\nnatychmiastowego wykupienia kontraktu Asagiriego!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Please hurry back to Yumejiya!",
+      "pl": "Proszę się pospieszyć z powrotem do Yumejiya!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Okay!",
+      "pl": "Dobrze!"
+    }
+  ]
+}

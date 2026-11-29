@@ -1,0 +1,95 @@
+{
+  "file": "uid00c0006a.msg",
+  "speakers_hint": [
+    "Thief",
+    "Kiryu"
+  ],
+  "line_count": 12,
+  "word_count": 69,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "*pant* *pant*\nI-I won't steal from anyone ever again, so p-please have mercy!!",
+      "pl": "*sap* *sap*\nN-Nie ukradnę już nigdy nikomu, błagam, okaż mi litość!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Fine.\nNow, give me the monk's bag.",
+      "pl": "Dobrze.\nTeraz oddaj torbę mnicha."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A-All right.",
+      "pl": "Tak jest."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>Monk's Bag<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Torba Mnicha<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "G-Goodbye!!",
+      "pl": "Do widzenia!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "(The bag's already open...)",
+      "pl": "(Torba już jest otwarta...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(...Hm? W-What's this?)",
+      "pl": "(...Hm? Co to?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(Hair...? Is this a wig meant for that monk?)",
+      "pl": "(Włosy...? Czy to peruka przeznaczona dla tego mnicha?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey!",
+      "pl": "Hej!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Ah! You're still after me!",
+      "pl": "A! Wciąż mnie ścigasz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Give up and hand over what you stole from the monk.",
+      "pl": "Poddaj się i oddaj, co ukradłeś mnichowi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "S-Shit!\nI've gotta fight my way outta this!",
+      "pl": "Kiepsko!\nMuszę się z tego wydostać siłą!"
+    }
+  ]
+}

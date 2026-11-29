@@ -1,0 +1,109 @@
+{
+  "file": "uid000202d8.msg",
+  "speakers_hint": [
+    "Ranzan",
+    "Kiryu"
+  ],
+  "line_count": 14,
+  "word_count": 136,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ouch... So much for the brush being mightier than the sword...",
+      "pl": "Ała... Słowa niewiele mogą przeciw ostrzu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "What the hell is wrong with you!?",
+      "pl": "Co ci właściwie jest?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "My heart skipped a beat the moment I laid eyes on you.\nIt wasn't just a passing fancy, either... it was love at first sight...!",
+      "pl": "Serce mi podskoczyło, gdy cię zobaczyłem.\nTo nie był kaprys, lecz miłość od pierwszego wejrzenia...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'm so sorry! The last thing I want is for you to hate me.\nPlease, allow me to make it up to you...",
+      "pl": "Przepraszam! Najbardziej na świecie nie chcę, żebyś mnie\nnienawidził.\nPozwól mi to wynagrodzić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Alas, I don't have any money right now...\nThe only things I have of any value are my paintings.",
+      "pl": "Niestety, nie mam teraz pieniędzy...\nJedynymi wartościowymi rzeczami, które posiadam, są moje\nobrazy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "But... I still need to put food on the table...\nYou're welcome to pick your favorite, but please be merciful and\ntake only one.",
+      "pl": "Ale... wciąż muszę się czymś żywić... Możesz wybrać ten, który\nci się najbardziej podoba, ale proszę, okaż litość i zabierz\ntylko jeden."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Which painting do you want?",
+      "pl": "Który obraz chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Painting (Warrior)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz (Wojownik)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got a <Color:255,255,200,255>Painting (Actor)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz (Aktor)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got a <Color:255,255,200,255>Painting (Landscape)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz (Krajobraz)<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Painting (Warrior)",
+      "pl": "Obraz (Wojownik)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Painting (Actor)",
+      "pl": "Obraz (Aktor)"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Painting (Landscape)",
+      "pl": "Obraz (Krajobraz)"
+    }
+  ]
+}

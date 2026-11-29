@@ -1,0 +1,33 @@
+{
+  "file": "uid007c05c8.msg",
+  "speakers_hint": [
+    "Oyo",
+    "0",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 14,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Aaah! I'm being attacked!\nSomebody help me~!",
+      "pl": "Aaa! Atakują mnie!\nNiech ktoś mi pomoże!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, don't say things like that.",
+      "pl": "Hej, nie mów takich rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Gotcha!",
+      "pl": "Mam cię!"
+    }
+  ]
+}

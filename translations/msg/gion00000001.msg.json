@@ -1,0 +1,38 @@
+{
+  "file": "gion00000001.msg",
+  "speakers_hint": [
+    "Doubtful Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You're the Dragon of Gion, right?\nLet's see if your fightin' skills are as good as they say!",
+      "pl": "Podobno jesteś Smokiem z Gion?\nSprawdźmy, czy potrafisz walczyć tak dobrze, jak mówią!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You're the real deal, all right...\nSorry about that. T-Thanks for showin' me...",
+      "pl": "Wyglądasz na twardziela...\nPrzepraszam za to. D-Dziękuję, że mi pokazałeś..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "You're the real deal, all right...",
+      "pl": "Wyglądasz na twardziela..."
+    }
+  ]
+}

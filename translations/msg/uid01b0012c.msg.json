@@ -1,0 +1,215 @@
+{
+  "file": "uid01b0012c.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 29,
+  "word_count": 191,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Oh, that piece of junk.",
+      "pl": "Och, ten grat…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "It's just a souvenir I bought a while back.\nI eat my meals off it.",
+      "pl": "To tylko pamiątka, którą kupiłem jakiś czas temu.\nZ niej jem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(Should I take it...?)",
+      "pl": "(Czy powinienem to wziąć...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Maybe I should take something else...)",
+      "pl": "(Może powinienem wziąć coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(Maybe I should take something else...)",
+      "pl": "(Może powinienem wziąć coś innego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Ah, I could tell you were a reasonable man.",
+      "pl": "A, widzę, że jesteś rozsądnym człowiekiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Huh? Are you sure?\nDon't you want to keep looking around?",
+      "pl": "Hu? Jesteś pewien?\nNie chcesz się rozejrzeć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(Am I sure want to take it?)",
+      "pl": "(Czy jestem pewien, że chcę to wziąć?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Yeah, this will do.",
+      "pl": "Tak, to wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "No, no, no, wait!\nYou should take something more valuable, seriously!",
+      "pl": "Nie, nie, nie, poczekaj!\nPowinieneś wziąć coś cenniejszego, naprawdę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Stop. I've already made my decision.",
+      "pl": "Dosyć. Już podjąłem decyzję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "How about this hanging scroll instead?\nI'll even throw in the vase for free! Please!",
+      "pl": "Co powiesz na tę zwiniętą scenę zamiast tego?\nDam ci jeszcze wazę gratis! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(He's desperate to keep the dish...\n What should I do...?)",
+      "pl": "(Desperacko chce zatrzymać to naczynie…\nCo powinienem zrobić...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "No, I'm happy with this.",
+      "pl": "Nie, jestem zadowolony z tego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "But that's my favorite piece!\nI'm begging you, don't take it!",
+      "pl": "Ale to mój ulubiony przedmiot!\nBłagam, nie zabieraj go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Later.",
+      "pl": "Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You monster!",
+      "pl": "Ty monstrum!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got a <Color:255,255,200,255>Baking Dish<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Naczynie do Pieczenia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "All right, I'll take the hanging scroll and the vase.",
+      "pl": "Dobrze, wezmę zwój i wazę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "I have no choice... This dish is irreplaceable...\nNow take these and go, you thief!",
+      "pl": "Nie mam wyboru... To danie jest niezastąpione...\nTeraz weź to i znikaj, ty złodzieju!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "You got a <Color:255,255,200,255>Vase<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wazę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "You got a <Color:255,255,200,255>Hanging Scroll<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zwój wiszący<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take this one.",
+      "pl": "Wezmę ten."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Reconsider",
+      "pl": "Przemyśl to."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yeah, this will do.",
+      "pl": "Tak, to wystarczy."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Reconsider",
+      "pl": "Przemyśl to."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Take the Dish",
+      "pl": "Weź Naczynie"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Take the Hanging Scroll and the Vase",
+      "pl": "Weź Zwój wiszący i Wazę"
+    }
+  ]
+}

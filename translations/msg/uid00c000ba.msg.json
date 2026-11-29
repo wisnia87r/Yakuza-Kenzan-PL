@@ -1,0 +1,74 @@
+{
+  "file": "uid00c000ba.msg",
+  "speakers_hint": [
+    "Man at Leisure",
+    "Woman"
+  ],
+  "line_count": 9,
+  "word_count": 136,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Have ya heard? Apparently there's an extraordinary master\nswordsman livin' somewhere in Rakugai.",
+      "pl": "Słyszałeś? Mówią, że gdzieś w Rakugai żyje niezwykły\nmistrz fechtunku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Wow, is that so?",
+      "pl": "Och, naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hold your surprise until ya hear the rest.\nGet this... he's also blind.",
+      "pl": "Zaczekaj z podziwem, aż usłyszysz resztę.\nPosłuchaj tego... jest też ślepy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "A master swordsman who can't see?\nDoes he have some way to sense where his opponents are?",
+      "pl": "Mistrz fechtunku, który nie widzi?\nCzy ma jakiś sposób, by wyczuwać przeciwników?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "That's what makes him special.\nHe's gotta be able to see with the eyes of his heart.\nNow that's a master swordsman for ya!",
+      "pl": "To właśnie go wyróżnia.\nMusi widzieć oczami serca.\nTakiego mistrza fechtunku dopiero co masz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Oh, how impressive...\nMaybe he's really handsome, too...",
+      "pl": "Och, jak imponujące...\nMoże jest też przystojny..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You can see him around Higashiyama Shopping District!\nOr at least that's what they say.\nI wanna catch a glimpse of him myself at least once.",
+      "pl": "Można go spotkać w okolicy dzielnicy handlowej Higashiyama!\nPrzynajmniej tak mówią. Ja sam chciałbym go przynajmniej raz\nzobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I heard there's a man around Higashiyama Shopping District\nwho's a master swordsman despite being blind.",
+      "pl": "Słyszałem, że w okolicy dzielnicy handlowej Higashiyama\nżyje mistrz fechtunku, mimo że jest ślepy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I wonder what he's like?\n...I wouldn't mind if he was a rugged older gentleman...",
+      "pl": "Zastanawiam się, jaki on jest?\n...Nie miałbym nic przeciwko, gdyby był przystojnym,\ndojrzałym mężczyzną..."
+    }
+  ]
+}

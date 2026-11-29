@@ -1,0 +1,54 @@
+{
+  "file": "pac_ST_TSURUYA_2F.bin",
+  "count": 6,
+  "entries": [
+    {
+      "entry_idx": 132,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Fire!",
+      "pl": "Pożar!"
+    },
+    {
+      "entry_idx": 133,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Somebody help me~!",
+      "pl": "Niech ktoś mi pomoże~!"
+    },
+    {
+      "entry_idx": 134,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Is there someone there!?\nI'm here!",
+      "pl": "Czy ktoś tu jest!?\nJestem tutaj!"
+    },
+    {
+      "entry_idx": 135,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I can't take it anymore...\nIs everybody else safe?",
+      "pl": "Nie dam rady już tego znieść...\nCzy wszyscy inni są bezpieczni?"
+    },
+    {
+      "entry_idx": 173,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Is there someone there!?\nI'm here!",
+      "pl": "Czy ktoś tu jest!?\nJestem tutaj!"
+    },
+    {
+      "entry_idx": 174,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I can't take it anymore...\nIs everybody else safe?",
+      "pl": "Nie dam rady już tego znieść...\nCzy wszyscy inni są bezpieczni?"
+    }
+  ]
+}

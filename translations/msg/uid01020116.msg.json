@@ -1,0 +1,223 @@
+{
+  "file": "uid01020116.msg",
+  "speakers_hint": [
+    "Smoker",
+    "Innkeeper's Daughter",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 30,
+  "word_count": 280,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "T-The fire's out... Thank goodness...\nBut where did all that water come from...?",
+      "pl": "Ogień zgasł... Na szczęście...\nAle skąd się tyle wody wzięło...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ahh! Sorry! Sorry!",
+      "pl": "A-Przepraszam! Przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry! Sorr^",
+      "pl": "Przepraszam! Przepraszam^"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "That was you?\nYou splashed water on him?",
+      "pl": "To ty to zrobiłeś?\nObskubałeś go wodą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Huh...?\nYes... That's right...",
+      "pl": "Hm...?\nTak... To prawda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I see! Wow, ya really saved us!",
+      "pl": "Rozumiem! Wow, naprawdę nas uratowałaś!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Huh...?",
+      "pl": "Hm...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "If it weren't for you, my good man here would've been burnt to\na crisp thanks to a fire I started!",
+      "pl": "Gdyby nie ty, mój dobry człowieku, spłonąłbyś żywcem\nz powodu ognia, który sam rozpętałem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...But bein' serious here...\nEven the thought of what could've happened...\n...That woulda taken years off my life...",
+      "pl": "...Ale mówiąc poważnie...\nSamo myślenie o tym, co mogło się stać...\n...Skróciłoby mi życie o lata..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...But we narrowly avoided disaster, all thanks to you!\nSo really, thank ya so much!",
+      "pl": "...Ale ledwo uniknęliśmy katastrofy, wszystko dzięki tobie!\nWięc naprawdę, bardzo ci dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "S-Sure...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "As for you, mister...\nI'm really, really sorry about what happened...",
+      "pl": "A ty, panie...\nNaprawdę przepraszam za to, co się stało..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Just be more careful from now on.",
+      "pl": "Po prostu bądź bardziej ostrożny od teraz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Yes, of course.\n...Here, do ya mind acceptin' this, as my way of sayin' sorry?",
+      "pl": "Tak, oczywiście.\n...Posłuchaj, czy zechcesz przyjąć to jako przeprosiny?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got a <Color:255,255,200,255>Decorated Tobacco Pouch<Color:Default>.",
+      "pl": "Otrzymujesz <Color:255,255,200,255>Bogato zdobioną sakiewkę na tytoń<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Sorry again... Take care now...",
+      "pl": "Jeszcze raz przepraszam... Żegnaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "You really saved me today. Thank you.",
+      "pl": "Naprawdę mnie dziś uratowałeś. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "N-No, I didn't do anything...\nPlease don't thank me...",
+      "pl": "N-Nie, nic nie zrobiłam...\nProszę, nie dziękuj mi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "This has made one thing very clear.\nYou're not useless at all.",
+      "pl": "To uświadomiło mi jedną rzecz.\nNie jesteś bezużyteczna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Huh...?\nN-No, that was... me bein' careless like last time...\nI accidentally splashed water on ya again, Samurai-san...",
+      "pl": "Hm...?\nN-Nie, to ja byłam nieostrożna jak ostatnim razem...\nZnowu przypadkowo ochlapałam cię wodą, Samurai-san..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "And yet if it hadn't been for the water from your ladle...\nI could've burned to death today.",
+      "pl": "A jednak gdyby nie woda z twojej chochelki...\nSpłonąłbym dziś żywcem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "H-Hold on!\nThat was just a lucky accident!",
+      "pl": "P-Poczekaj!\nTo był tylko przypadek!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Well, perhaps it was just an accident...\nBut even so, the fact remains you saved my life.",
+      "pl": "Może i to był przypadek...\nAle nawet tak, fakt pozostaje, że uratowałaś mi życie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "As long as you wish to help others and keep acting on that wish,\nyou'll never be useless.",
+      "pl": "Dopóki pragniesz pomagać innym i będziesz to robić,\nnie będziesz bezużyteczna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "In fact, I'm sure there are others out there who need your help,\njust as I did today.",
+      "pl": "W rzeczywistości jestem pewien, że są inni, którzy\npotrzebują twojej pomocy,\ntak jak ja dziś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Samurai-sama......",
+      "pl": "Samuraju-sama......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "U-Understood!\nI'll keep tryin' my very hardest!!",
+      "pl": "R-Rozumiem!\nBędę się starać jak nigdy dotąd!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Thank ya so much, Samurai-sama!",
+      "pl": "Dziękuję serdecznie, Samuraju-sama!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

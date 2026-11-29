@@ -1,0 +1,334 @@
+{
+  "file": "uid00020242.msg",
+  "speakers_hint": [
+    "Exhausted Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 46,
+  "word_count": 270,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Give the man something?",
+      "pl": "Dać mu coś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Ugh... Nghhhhh...",
+      "pl": "Ugh... Nchhhhh..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...He still won't wake up...\n I'll try giving him something else.)",
+      "pl": "(...On nadal nie odzyskuje przytomności...\nSpróbuję dać mu coś innego.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...No, I'll leave him alone.",
+      "pl": "...Nie, zostawię go w spokoju."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Ugh...... Ugh......",
+      "pl": "Ugh...... Ugh......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Pull yourself together!",
+      "pl": "Weź się w garść!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Ugh... Ngh... Ah...",
+      "pl": "Ugh... Nch... Ach..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Here's some medicine! Take it!",
+      "pl": "Proszę, weź to lekarstwo! Napij się!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "The man took the <Color:255,255,200,255>Special Vitality Pill<Color:Default>.",
+      "pl": "Mężczyzna przyjął <Color:255,255,200,255>Specjalną Pigułkę Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "...*gasp*!",
+      "pl": "...*sapnięcie*!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Feeling better now?",
+      "pl": "Czujesz się lepiej?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Y-Yes...\n...Are you the one who saved me?",
+      "pl": "T-Tak...\n...Czy to pan mnie uratował?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Thanks a lot...\nI-I'll be fine now... *cough*!",
+      "pl": "Dziękuję bardzo...\nB-Będę już dobrze... *kaszel*!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Take it easy, don't strain yourself.",
+      "pl": "Spokojnie, nie przemęczaj się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Ugh......",
+      "pl": "Ugh......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "That's a nasty wound...\n...Who did this to you?",
+      "pl": "To paskudna rana...\n...Kto ci to zrobił?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "...Ugh... The... o... ni...",
+      "pl": "...Ugh... O... ni..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Eh?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Ugh... Ngh... The oni... in my house...",
+      "pl": "Ugh... Nch... Oni... w moim domu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "What!? An oni!?\nAre you telling me an oni did this!?",
+      "pl": "Co!? Oni!?\nMówisz, że to oni to zrobili?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Yes... the oni... in my house... did it...",
+      "pl": "Tak... oni... w moim domu... to zrobili..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "That's impossible! ...You can't be serious!",
+      "pl": "To niemożliwe! ...Czy ty mówisz poważnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "I'm serious...\nThere really is... an oni... in my house...",
+      "pl": "Mówię poważnie...\nNaprawdę jest... oni... w moim domu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "(Do oni really exist...?)",
+      "pl": "(Czy naprawdę istnieją oni...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "P-Please... Master...\nC-Come with me... to my house...\nYou have to... slay... the oni...",
+      "pl": "P-Proszę... Panie...\nP-Chodź ze mną... do mojego domu...\nMusisz... zabić... tego oniego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Sorry, you'll have to ask someone else.\nI don't believe you.",
+      "pl": "Przepraszam, musisz poprosić kogoś innego.\nNie wierzę ci."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...Ugh... I-I'm not lying...\nThere really is... an oni... in my house...",
+      "pl": "...Ugh... N-Nie kłamię...\nNaprawdę jest... oni... w moim domu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Please, Master...\nYou're... my only hope...\nUgh... I'm begging you...",
+      "pl": "Proszę, Panie...\nPan jest... moją jedyną nadzieją...\nUgh... błagam cię..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "(Will a sword even work against an oni...?\n ...I might as well give it a shot...)\nAll right. I'll go with you.",
+      "pl": "(Czy miecz w ogóle zadziała na oniego...?\n ...Spróbuję...)\nDobrze. Pójdę z tobą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "T-Thank you... Master...",
+      "pl": "D-Dziękuję... Panie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "I know you're in pain, but you'll have to lead the way.",
+      "pl": "Wiem, że cierpisz, ale poprowadź mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Y-Yes...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Are you all right!?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Ugh... Nghhhhh...",
+      "pl": "Ugh... Nghhhhh..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Hey! Pull yourself together!",
+      "pl": "Hej! Weź się w garść!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "O......",
+      "pl": "O......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "O... ni......",
+      "pl": "O... ni......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "(...It's no use. He's not showing any signs of waking up.\n I'll have to go find some kind of medicine to revive him...)",
+      "pl": "(...To bezcelowe. Nie wykazuje żadnych oznak odzyskiwania\nprzytomności.\nMuszę poszukać jakiegoś lekarstwa, żeby go ocucić...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse to Slay the Oni",
+      "pl": "Odmów zabicia Oniego"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Slay the Oni",
+      "pl": "Zabij Oniego"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse to Slay the Oni",
+      "pl": "Odmów zabicia Oniego"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Slay the Oni",
+      "pl": "Zabij Oniego"
+    }
+  ]
+}

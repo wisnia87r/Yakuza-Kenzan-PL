@@ -1,0 +1,31 @@
+{
+  "file": "uid00c00167.msg",
+  "speakers_hint": [
+    "Spirited Bushi"
+  ],
+  "line_count": 3,
+  "word_count": 60,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Not a man alive stands a chance against those onryo.\nWe should get out of here, fast!",
+      "pl": "Żaden śmiertelnik nie ma szans w starciu z tymi onryo.\nPowinniśmy stąd jak najszybciej uciekać!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Gahh... I tried to take on the onryo, and now look at me...\nIt was dressed like a warrior monk, just like Benkei...",
+      "pl": "Gahh... Próbowałem stawić czoła onryo, a teraz popatrz na\nmnie...\nByło ubrane jak wojowniczy mnich, zupełnie jak Benkei..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "I tried to challenge it head on, but an onryo who looked like\nUshiwakamaru appeared... I didn't stand a chance...",
+      "pl": "Próbowałem rzucić mu wyzwanie, ale ukazało się onryo\nprzypominające\nUshiwakamaru... Nie miałem żadnych szans..."
+    }
+  ]
+}

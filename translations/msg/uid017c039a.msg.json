@@ -1,0 +1,83 @@
+{
+  "file": "uid017c039a.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "017c039a",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 10,
+  "word_count": 103,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Mind if I step in?",
+      "pl": "Mogę wejść?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "So today's the big showdown, huh?",
+      "pl": "Więc dziś jest ten wielki pojedynek, co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yeah. I'll be fighting Miyamoto Musashi on behalf of the Yoshioka.\nHow's Ito-san doing?",
+      "pl": "Tak. Będę walczył z Miyamoto Musashim w imieniu Yoshioki.\nJak się ma Ito-san?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Ah, he's doing fine.\nHe's still resting back at my place as a precaution.",
+      "pl": "Ach, ma się dobrze.\nJeszcze odpoczywa u mnie, na wszelki wypadek."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well, there's not much I can do to help you out at this point,\nbut I'll be praying for your safety.",
+      "pl": "No cóż, niewiele mogę dla ciebie zrobić w tej chwili,\nal będę trzymał kciuki za twoje bezpieczeństwo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "<Color:255,200,200,255>Rendaino<Color:Default> lies beyond the Yoshioka Dojo, at the end of the\nCountryside Path.",
+      "pl": "<Color:255,200,200,255>Rendaino<Color:Default> leży za dojo Yoshioka, na końcu\nWiejskiej Ścieżki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "End of <Color:255,200,200,255>Countryside Path<Color:Default>.\nGot it.",
+      "pl": "Koniec <Color:255,200,200,255>Wiejskiej Ścieżki<Color:Default>.\nZrozumiałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Make sure you're fully prepared before you head to Rendaino.\nThere's no telling what kind of master swordsman might show up.",
+      "pl": "Upewnij się, że jesteś w pełni przygotowany, zanim udasz się\ndo Rendaino. Nie wiadomo, jacy mistrzowie miecza mogą tam na\nciebie czekać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Right.",
+      "pl": "Tak."
+    }
+  ]
+}

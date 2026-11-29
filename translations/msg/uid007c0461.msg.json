@@ -1,0 +1,377 @@
+{
+  "file": "uid007c0461.msg",
+  "speakers_hint": [
+    "Young Man",
+    "Kiryu",
+    "Monk in Training",
+    "Farmer"
+  ],
+  "line_count": 52,
+  "word_count": 349,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ever since meetin' you, all my bad luck's vanished.\nNothing but good things are happenin' now!",
+      "pl": "Odkąd cię poznałem, całe moje nieszczęście minęło.\nTeraz wszystko układa się po mojej myśli!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Here, this is for discovering Nukazuke! Take it!",
+      "pl": "Proszę, to za odkrycie Nukazuke! Weź to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>2500文<Color:Default> from profits.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2500文<Color:Default> z zysków."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hell yeah!\nTime to make more pickles!!!!",
+      "pl": "No to świetnie!\nCzas zrobić więcej ogórków kiszonych!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "All right then!\nThanks a lot!!",
+      "pl": "Dobrze zatem!\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Is something wrong?",
+      "pl": "Czy coś cię niepokoi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Hm? Ah.\nYou don't mind hearing out some stranger, do you?",
+      "pl": "...Hm? Ach.\nNie masz nic przeciwko, jeśli wysłuchasz jakiegoś\nobcego, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "......*sigh*",
+      "pl": "......*westchnienie*"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "My family are farmers so I came here from Omi to sell some\nof our vegetables, but...",
+      "pl": "Moja rodzina to rolnicy, więc przybyłem tutaj z Omi, by\nsprzedać część\n naszych warzyw, ale..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I got lost on the way...\nAnd then a bear attacked me in the woods...",
+      "pl": "Zgubiłem się po drodze...\nA potem zaatakował mnie niedźwiedź w lesie..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I figured my goods would spoil if I took too long, so I started\nrunning... And then...",
+      "pl": "Pomyślałem, że towary się zepsują, jeśli zwlokę, więc\nzacząłem\nbiec... A potem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I tripped on this godforsaken dirt road and dropped my entire\nstock into that cesspit.",
+      "pl": "Potknąłem się na tej przeklętej polnej drodze i wrzuciłem\ncały\n swój zapas do tego ścieku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "...Into that cesspit.",
+      "pl": "...Do tego ścieku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Yeah. I almost fainted when I dug in with my bare hands to try\nand salvage 'em...",
+      "pl": "Tak. Prawie zemdlałem, gdy próbowałem gołymi rękami\nwydobyć\n choć trochę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "But now I can't sell 'em anymore...\nAnd goin' home empty-handed ain't an option either.",
+      "pl": "Ale teraz nie mogę już niczego sprzedać...\nA powrót do domu z pustymi rękami też nie wchodzi w grę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "A proper damned-if-I-do situation.",
+      "pl": "No i po co to wszystko."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "*sigh*...",
+      "pl": "*westchnienie...*"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Um, pardon me.",
+      "pl": "Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "I'm ashamed to ask this, but... could you spare a bite to eat?",
+      "pl": "Wstyd mi prosić, ale... czy mógłbyś się ze mną podzielić\njedzeniem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "...Hahaha.",
+      "pl": "...Hahaha."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "I'm sorry, I don't have anything anymore.\nThe vegetables I was gonna sell have gone bad...",
+      "pl": "Przepraszam, już nic nie mam. Warzywa, które chciałem\nsprzedać, się zepsuły..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "...That's fine.",
+      "pl": "...W porządku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Huh!?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "...Truth is, I'm so hungry I feel like I'm going to faint.\nExcuse me.",
+      "pl": "...Wiesz co, jestem tak głodny, że zaraz mogę paść.\nPrzepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "...*munch munch*... *munch munch*...",
+      "pl": "...*żuje*... *żuje*..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Ah!!!!",
+      "pl": "Aaaaa!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "T-That's...",
+      "pl": "T-To..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "...*munch munch*... *munch munch*...",
+      "pl": "...*żuje*... *żuje*..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Aaah-!!\nAaaaaaaaaaah-!!!",
+      "pl": "Aaaah-!!\nAaaaaaaaaaah-!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "...*gulp* ...*gulp*",
+      "pl": "...*połyka*... *połyka*"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "No-! That's-!",
+      "pl": "Nie-! To...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "T-This is...",
+      "pl": "T-To jest..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "That's, um, well...",
+      "pl": "To, no wiesz..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "...Delicious!!!!",
+      "pl": "...Pyszne!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "Huh!?\n...You've got to be joking!!",
+      "pl": "Co?! \n...Żartujesz sobie!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "How should I say this...",
+      "pl": "Jak to powiedzieć..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "The perfect balance of fermented tang!\nThe crisp-yet-tender texture! The umami-rich nuka aroma!",
+      "pl": "Doskonała równowaga fermentowanej ostrości!\nKrucha, lecz delikatna konsystencja! Aromat nuka bogaty\nw umami!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Huh? Nuka? Rice bran?",
+      "pl": "Huh? Nuka? Otręby ryżowe?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "Didn't you say you dropped them into a cesspit?",
+      "pl": "Czy nie mówiłeś, że wrzuciłeś je do szamba?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "...A cesspit!?\nBut there wasn't any smell...",
+      "pl": "...Do szamba!?\nAle nie czułem żadnego zapachu..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "W-What?",
+      "pl": "C-Co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "...What's all this fuss about?",
+      "pl": "...O co tu chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "Oh, um, it's about this cesspit...",
+      "pl": "Och, um, chodzi o to szambo..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "Oh, that!\nActually, I was thinking of trying to use rice bran as fertilizer.\nThat's how I'm fermenting things.",
+      "pl": "Och, tak! Tak właściwie, myślałem o użyciu otrębów ryżowych\njako nawozu. W ten sposób fermentuję te rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "...So this isn't waste?",
+      "pl": "...Więc to nie śmieci?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "This... how should I put this?\nNukasuke...? no, \"Nukazuke\"!\nThese pickles are great! Simply delicious!",
+      "pl": "To... jak to ująć?\nNukasuke...? Nie, \"Nukazuke\"!\nTe kiszonki są świetne! Po prostu pyszne!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "Huh?",
+      "pl": "Huh?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "An acquaintance of mine runs a pickle shop.\nYou should take them to him.",
+      "pl": "Mam znajomego, który prowadzi sklep z kiszonkami.\nPowinieneś mu je zanieść."
+    }
+  ]
+}

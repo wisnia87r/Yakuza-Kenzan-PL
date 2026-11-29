@@ -1,0 +1,32 @@
+{
+  "file": "uid01b00154.msg",
+  "speakers_hint": [
+    "Musashi",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 36,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(A sign.\n It says something about this tree being of historic significance.)",
+      "pl": "(Tablica.\n Mówi coś o historycznym znaczeniu tego drzewa.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(A sign.\n It says something about this tree being of historic significance.)",
+      "pl": "(Tablica.\n Mówi coś o historycznym znaczeniu tego drzewa.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(A sign.\n It says that this felled tree once held historic significance.)",
+      "pl": "(Tablica.\n Mówi, że ścięte drzewo niegdyś miało historyczne\n znaczenie.)"
+    }
+  ]
+}

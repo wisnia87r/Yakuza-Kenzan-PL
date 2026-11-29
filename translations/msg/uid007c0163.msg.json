@@ -1,0 +1,67 @@
+{
+  "file": "uid007c0163.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, Kiryu.\nYou got the 2両 ready?",
+      "pl": "Hej, Kiryu.\nMasz już te dwa ryo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "No, not yet...",
+      "pl": "Jeszcze nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I see...\nI'll wait here, so come back when you've got it.",
+      "pl": "Rozumiem...\nPoczekam, więc wróć, jak już je będziesz miał."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Is Toji inside?",
+      "pl": "Czy Toji jest w środku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Yeah, he's been here for a few hours.\nI'll go inside and send him out...",
+      "pl": "Tak, jest tu od kilku godzin.\nWejdę i go wyślę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Wait here.",
+      "pl": "Poczekaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "All right.",
+      "pl": "Dobrze."
+    }
+  ]
+}

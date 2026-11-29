@@ -1,0 +1,96 @@
+{
+  "file": "uid00b0000c.msg",
+  "speakers_hint": [
+    "Chef",
+    "Musashi",
+    "Kiryu"
+  ],
+  "line_count": 12,
+  "word_count": 84,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hello!\nWhat'll ya have today?",
+      "pl": "Witaj!\nCo dziś zechcesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie muszę teraz nic jeść...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Thanks as always!\nCome back soon!",
+      "pl": "Dziękuję jak zwykle!\nZajrzyj do nas ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I see.\nUntil next time then!",
+      "pl": "Rozumiem.\nDo następnego razu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Thanks for always supporting our shop.\nHere, take this misemono show ticket.",
+      "pl": "Dziękuję za częste odwiedziny.\nProszę, weź ten bilet na przedstawienie misemono."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Nude Dance)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Taniec Nagi)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hello!\nWhat'll ya have today?",
+      "pl": "Witaj!\nCo dziś zechcesz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie muszę teraz nic jeść...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Thanks as always!\nCome back soon!",
+      "pl": "Dziękuję jak zwykle!\nZajrzyj do nas ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I see.\nUntil next time then!",
+      "pl": "Rozumiem.\nDo następnego razu!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Thanks for always supporting our shop.\nHere, take this misemono show ticket.",
+      "pl": "Dziękuję za częste odwiedziny.\nProszę, weź ten bilet na przedstawienie misemono."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Nude Dance)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Taniec Nagi)<Color:Default>"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "file": "uid007c006b.msg",
+  "speakers_hint": [
+    "Pharmacy Owner",
+    "Kiryu",
+    "Apothecary"
+  ],
+  "line_count": 23,
+  "word_count": 246,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah, Tatsuya-san.",
+      "pl": "Ach, Tatsuya-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Did you meet up with my decchi yet?\nHe should be at a ryotei called the \"<Color:255,200,200,255>Koyoro<Color:Default>.\"",
+      "pl": "Spotkałeś się już z moim pomocnikiem?\nPowinien być w restauracji ryotei o nazwie \"<Color:255,200,200,255>Koyoro<Color:Default>\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "No, not yet...",
+      "pl": "Nie, jeszcze nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I see.\nWould you like to buy something?",
+      "pl": "Rozumiem.\nCzy coś kupisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Thanks as always.\nTake care now.",
+      "pl": "Dziękuję jak zawsze.\nTrzymaj się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "All right.\nCome back anytime.",
+      "pl": "W porządku.\nWpadaj kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome.\nAh, Tatsuya-san, are you feeling sick?",
+      "pl": "Witam.\nAch, Tatsuya-san, źle się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm not here to buy anything.\nI'm here to collect a bill on behalf of the Tsuruya.",
+      "pl": "Nie przyszedłem tu kupować.\nPrzyszedłem odebrać należność w imieniu Tsuruyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Huh!? It's the fifth already!?\nI completely forgot!",
+      "pl": "Co!? To już piąty!?\nCałkowicie zapomniałem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Sorry about this.\nCould I please have a bit more time?",
+      "pl": "Przepraszam za to.\nCzy mógłbym prosić o trochę więcej czasu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Sorry. I'm just the middleman.\nI can't make decisions like that.\nYou'll have to pay up now, no matter what.",
+      "pl": "Przykro mi, jestem tylko pośrednikiem.\nNie mogę podejmować takich decyzji.\nMusisz zapłacić teraz, bez względu na wszystko."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Well, I'd love to pay you back, but I just don't have the cash on me\nright now...",
+      "pl": "Chętnie bym zapłacił, ale po prostu nie mam teraz przy\nsobie gotówki..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "How can you run a business and have no money?",
+      "pl": "Jak można prowadzić interes bez pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "No, no, we also do business on credit, and there's still some places \nwe haven't been able to collect money from yet...",
+      "pl": "Nie, nie, my też sprzedajemy na kredyt i w kilku miejscach\njeszcze nie udało nam się odebrać zapłaty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "My decchi is out collecting the money right now as we speak.\nWould you mind getting the money from him?",
+      "pl": "Mój pomocnik właśnie teraz zbiera należności.\nMógłbyś odebrać pieniądze od niego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Decchi?\nAh, you mean the kid you've got working in your shop?\nWhere did he go?",
+      "pl": "Pomocnik? Ach, masz na myśli tego chłopaka, który u ciebie\npracuje? Gdzie on poszedł?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "He went to a ryotei called the \"<Color:255,200,200,255>Koyoro<Color:Default>.\"",
+      "pl": "Poszedł do ryotei o nazwie \"<Color:255,200,200,255>Koyoro<Color:Default>\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Apparently they specialize in medicinal cuisine, they ordered a\nlarge amount of Chinese herbs from us.",
+      "pl": "Wygląda na to, że specjalizują się w kuchni leczniczej.\nZamówili u nas dużą partię chińskich ziół."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...Damn it, what a pain in the ass.",
+      "pl": "...Cholera, jakże mnie to wkurza."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "I'm terribly sorry...",
+      "pl": "Bardzo przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome!\nWhat kind of medicine can I get you today?",
+      "pl": "Witajcie!\nJakie lekarstwo mogę wam dziś przygotować?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Thanks as always.\nTake care now.",
+      "pl": "Dziękuję jak zawsze.\nŻyczę miłego dnia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "All right.\nCome back anytime.",
+      "pl": "Dobrze.\nWpadajcie kiedy indziej."
+    }
+  ]
+}

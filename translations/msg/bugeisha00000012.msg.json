@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000012.msg",
+  "speakers_hint": [
+    "Accusatory Bugeisha"
+  ],
+  "line_count": 6,
+  "word_count": 49,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ha! Your gait gives it all away, you fucking dumbass!",
+      "pl": "Ha! Chód cię zdradza, ty głupi niedorajdo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Let's test your skills right now!! Prepare yourself!!!",
+      "pl": "Sprawdźmy twoje umiejętności już teraz!! Przygotuj\nsię!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Just as I thought...\nYou were no ordinary man after all...",
+      "pl": "Tak jak myślałem...\nNie jesteś zwykłym człowiekiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "But our duel is not yet over.\nUntil we meet again!",
+      "pl": "Ale nasz pojedynek jeszcze się nie skończył.\nDo zobaczenia ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobądź <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Our duel is not yet over...",
+      "pl": "Nasz pojedynek jeszcze się nie skończył..."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "file": "uid007c044f.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Kiryu"
+  ],
+  "line_count": 16,
+  "word_count": 77,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, it's you!\nDid ya change yer mind about saving her?",
+      "pl": "O, to ty!\nPrzemyślałeś ratowanie tej kobiety?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, I'll save her.",
+      "pl": "Tak, ją uratuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Thank heavens! Good luck!",
+      "pl": "Dziękuj Bogu! Powodzenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Sorry, but... I can't swim either.",
+      "pl": "Przykro mi, ale... sam nie potrafię pływać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see... that's a problem...",
+      "pl": "Rozumiem... to kłopot..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Oh, you've come just in time!",
+      "pl": "Och, przybyłeś w samą porę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "A woman's drowning!",
+      "pl": "Kobieta się topi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I can't swim!\nPlease, you've gotta save her!",
+      "pl": "Nie potrafię pływać!\nProszę, uratuj ją!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "All right. I'll save her.",
+      "pl": "Dobrze. Uratuję ją."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Thank heavens! Good luck!",
+      "pl": "Dziękuj Bogu! Powodzenia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Sorry, but... I can't swim either.",
+      "pl": "Przykro mi, ale... sam nie potrafię pływać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "I see... that's a problem...",
+      "pl": "Rozumiem... to kłopot..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Save Her",
+      "pl": "Nie ratuj jej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Save Her",
+      "pl": "Ratuj ją"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Save Her",
+      "pl": "Nie ratuj jej"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Save Her",
+      "pl": "Ratuj ją"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "file": "pac_ST_BUKIYA.bin",
+  "count": 2,
+  "entries": [
+    {
+      "entry_idx": 9,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Such brilliance...",
+      "pl": "Takie mistrzostwo..."
+    },
+    {
+      "entry_idx": 9,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Man, I love swords...",
+      "pl": "No, lubię miecze..."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "file": "uid0183029e.msg",
+  "speakers_hint": [
+    "Kuroshima Raiden",
+    "Kiryu",
+    "Warden"
+  ],
+  "line_count": 14,
+  "word_count": 161,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Heh... You're pretty tough...\nMiyamoto Musashi...",
+      "pl": "Heh... Dość z ciebie twardziel...\nMiyamoto Musashi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...! How did you...!?",
+      "pl": "...! Jak ty...?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Heh...\nLet me... tell you something... before... death takes me.\nBeware of a man named... Amon.",
+      "pl": "Heh...\nPozwól mi... powiedzieć ci coś... przed śmiercią.\nUważaj na człowieka o imieniu... Amon."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Amon...\nIs that the name of the evil official you were talking about?\n...Who is he?",
+      "pl": "Amon...\nCzy to ten nikczemny urzędnik, o którym wspominałeś?\n...Kim on jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All I know for sure... is that he's some kind of official...\nHe's a cold-blooded murderer... and he's insanely strong...\nThey say he's mastered every form of swordsmanship there is...",
+      "pl": "Wiem tylko na pewno... że jest jakimś urzędnikiem...\nTo bezwzględny morderca... i niesamowicie silny...\nPowiadają, że opanował każdą formę szermierki..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "When I was a boy, my father had a bounty put on his head for\njust a petty crime... But Amon killed him right in front of me...\nA killer who targets wanted men without mercy... that's Amon.",
+      "pl": "Kiedy byłem chłopcem, ojciec miał nakaz aresztowania za banalne\nprzestępstwo... Ale Amon zabił go na moich oczach... Morderca,\nktóry bezlitośnie poluje na poszukiwanych... to jest Amon."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You're a wanted man too... Miyamoto Musashi.\nWatch... your... back...",
+      "pl": "Ty też jesteś poszukiwany... Miyamoto Musashi.\nUważaj... na siebie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Aha!\nThat's definitely \"Kuroshima Raiden\"!",
+      "pl": "Aha!\nTo na pewno \"Kuroshima Raiden\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got the <Color:255,255,200,255>Ancient Scroll of the Onigami<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Starożytny Zwój Onigami<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got 15,000 EXP.",
+      "pl": "Otrzymałeś 15 000 PD."
+    }
+  ]
+}

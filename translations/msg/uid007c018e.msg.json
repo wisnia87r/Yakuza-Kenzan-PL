@@ -1,0 +1,96 @@
+{
+  "file": "uid007c018e.msg",
+  "speakers_hint": [
+    "Samurai",
+    "Samurai's Companion",
+    "Dog"
+  ],
+  "line_count": 12,
+  "word_count": 76,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I just got my sword back from the blacksmith...\nI can't wait to test its sharpness!",
+      "pl": "Właśnie odebrałem miecz od kowala...\nNie mogę się doczekać, żeby sprawdzić jego ostrość!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Why don't you try it out on that dog?\nI'd love to see you slice it clean in half!",
+      "pl": "Może wypróbuj go na tym psie?\nChętnie zobaczę, jak go przekroisz na pół!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Yeah... good idea.\nLet's see what it can do!!",
+      "pl": "Tak... niezły pomysł.\nSprawdźmy, co potrafi!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "...*whimper*",
+      "pl": "...*skowyt*"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Save the dog?",
+      "pl": "Uratować psa?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Hehe... A freshly reforged sword...\nLet's see how well it works on this dog!",
+      "pl": "Hehe... Świeżo przekuty miecz...\nSprawdźmy, jak działa na tym psie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "...*whimper*",
+      "pl": "...*skowyt*"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Save the dog?",
+      "pl": "Uratować psa?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Save It",
+      "pl": "Uratuj go"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Save It",
+      "pl": "Nie ratuj go"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Save It",
+      "pl": "Uratuj go"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Save It",
+      "pl": "Nie ratuj go"
+    }
+  ]
+}

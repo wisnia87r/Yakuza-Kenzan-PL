@@ -1,0 +1,33 @@
+{
+  "cutscene": "c12_0040",
+  "par_file": "USRDIR/bin/auth/c12_0040/c12_0040.par",
+  "cmn_par": "C12_0040_cmn.par",
+  "line_count": 3,
+  "word_count": 11,
+  "entries": [
+    {
+      "track_offset": 9860,
+      "index": 0,
+      "start_frame": 486,
+      "end_frame": 540,
+      "en": "Haruka...",
+      "pl": "Haruka..."
+    },
+    {
+      "track_offset": 9860,
+      "index": 1,
+      "start_frame": 603,
+      "end_frame": 752,
+      "en": "Slip out of the banquet for some fresh air?",
+      "pl": "Wyszedłeś z uczty, żeby zaczerpnąć świeżego powietrza?"
+    },
+    {
+      "track_offset": 9860,
+      "index": 2,
+      "start_frame": 757,
+      "end_frame": 808,
+      "en": "Kojiro...!",
+      "pl": "Kojiro...!"
+    }
+  ]
+}

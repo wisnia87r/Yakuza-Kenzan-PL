@@ -1,0 +1,53 @@
+{
+  "file": "uid00c001d6.msg",
+  "speakers_hint": [
+    "Bounty-Hunting Swordsman",
+    "Intrigued Swordsman"
+  ],
+  "line_count": 6,
+  "word_count": 76,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I heard they're offering 200両 for Miyamoto Musashi's head.",
+      "pl": "Słyszałem, że oferują 200 ryo za głowę Miyamoto\nMusashiego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "200両......!?\nYou could party forever in Gion with that kind of cash!",
+      "pl": "200 ryo......!?\nNa to można urządzić niezłe pijackie harce w Gion!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What do you say? Why don't we hunt him down together?\nCome on, I'm sure we could do it if we worked together!",
+      "pl": "Co ty na to? Może wspólnie go wytropimy?\nNo dalej, jestem pewien, że razem damy radę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Good idea...... Let's give it a shot!\nSo, what does this Miyamoto Musashi look like?",
+      "pl": "Dobry pomysł...... Spróbujmy!\nWięc jak wygląda ten Miyamoto Musashi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Well, he's, you know......\nUh, I forgot.",
+      "pl": "No wiesz, on jest... \nEch, zapomniałem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You're hopeless!\nGo take another look at the wanted poster.",
+      "pl": "Beznadziejny jesteś!\nIdź jeszcze raz popatrz na list gończy."
+    }
+  ]
+}

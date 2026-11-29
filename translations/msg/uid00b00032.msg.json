@@ -1,0 +1,326 @@
+{
+  "file": "uid00b00032.msg",
+  "speakers_hint": [
+    "Host",
+    "Kiryu"
+  ],
+  "line_count": 45,
+  "word_count": 270,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nPozwól, że zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co zechcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję uprzejmie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba powinienem coś zamówić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Serdecznie dziękuję, jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nPozwól, że zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co zechcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję uprzejmie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba powinienem coś zamówić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Serdecznie dziękuję, jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nPozwól, że zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co zechcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję uprzejmie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba powinienem coś zamówić...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Serdecznie dziękuję, jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nPozwól, że zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co chcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba jednak coś zamówię...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Jak zawsze, serdecznie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nProszę, zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co chcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba jednak coś zamówię...)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Jak zawsze, serdecznie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nProszę, zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co chcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba jednak coś zamówię...)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Jak zawsze, serdecznie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nProszę, zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "What would ya like to order?",
+      "pl": "Co chcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję uprzejmie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "(No, I should probably order something...)",
+      "pl": "(Nie, chyba zamówię coś...)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "Many thanks as always.",
+      "pl": "Serdecznie dziękuję, jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Welcome.\nAllow me to show ya to your seat.",
+      "pl": "Witaj.\nPozwól, że zaprowadzę cię do stolika."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie chcę teraz nic jeść...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "Sorry, something just came up.\nI'll come back later.",
+      "pl": "Przepraszam, coś mi wypadło.\nWracam później."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "I see...\nWe look forward to your next visit.",
+      "pl": "Rozumiem...\nCzekamy na kolejną wizytę."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "What would ya like to order?",
+      "pl": "Co zechcesz zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "Thank ya kindly.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "I see...\nUntil next time then.",
+      "pl": "Rozumiem... \nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "Many thanks as always.",
+      "pl": "Serdecznie dziękuję, jak zawsze."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "We truly appreciate your patronage.\nHere's a ticket for a misemono show.\nPlease, take it.",
+      "pl": "Jesteśmy niezmiernie wdzięczni za twoje łaskawe wsparcie.\nProszę, przyjmij bilet na przedstawienie misemono. Zechciej\ngo przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "You got a <Color:255,255,200,255>Ticket (Naked Couple)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Naga Para)<Color:Default>."
+    }
+  ]
+}

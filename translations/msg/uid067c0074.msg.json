@@ -1,0 +1,59 @@
+{
+  "file": "uid067c0074.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(There's something on the ground...)",
+      "pl": "(Coś leży na ziemi...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take the locker key?",
+      "pl": "Wziąć klucz do szafki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>Locker Key J-1<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Klucz do Szafki J-1<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Okay, I found the key.\n I'll go collect the money at the <Color:255,200,200,255>Storage Lockers<Color:Default>.)",
+      "pl": "(Dobrze, znalazłem klucz.\nIdę odebrać pieniądze w <Color:255,200,200,255>Szafkach Magazynowych<Color:Default>.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(I'll leave it here for now...)",
+      "pl": "(Zostawię to tutaj na razie...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Take It",
+      "pl": "Wziąć to"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Take It",
+      "pl": "Nie brać tego"
+    }
+  ]
+}

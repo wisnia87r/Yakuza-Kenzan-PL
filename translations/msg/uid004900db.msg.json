@@ -1,0 +1,53 @@
+{
+  "file": "uid004900db.msg",
+  "speakers_hint": [
+    "Reflective Man",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 96,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Do ya know why Hon'ami Koetsu is simply called an \"artist\"?",
+      "pl": "Wiesz, dlaczego Hon'ami Koetsu nazywają po prostu\n„artystą”?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hmm... I don't.",
+      "pl": "Hmm... Nie mam pojęcia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Well, it's because the man does everything.\nI heard his family business was originally sword-related, but he\nwas blessed with immense talent for calligraphy.",
+      "pl": "Otóż to, bo ten człowiek potrafi wszystko. Słyszałem, że jego\nrodzinna firma zajmowała się pierwotnie mieczami, ale posiadał\nogromny talent do kaligrafii."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "He's also tried his hand at various other arts, including pottery\nand the tea ceremony. It's amazing how he's able to excel at\neverything he does.",
+      "pl": "Próbował też swoich sił w różnych innych dziedzinach sztuki,\ntakich jak ceramika i ceremonia parzenia herbaty. Niesamowite,\njak mu wszystko wychodzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "It's impractical to describe him by pickin' any one of his talents,\nso everyone just calls him an artist.",
+      "pl": "Niepraktyczne byłoby określanie go za pomocą jednego\nz jego talentów,\nwięc wszyscy nazywają go po prostu artystą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(That reminds me of how I take on \"do-it-all\" work at my shop...)",
+      "pl": "(Przypomina mi to, jak ja podejmuję się różnorodnych prac\nw moim warsztacie...)"
+    }
+  ]
+}

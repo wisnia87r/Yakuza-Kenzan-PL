@@ -1,0 +1,75 @@
+{
+  "file": "uid01b0007f.msg",
+  "speakers_hint": [
+    "Suzukaze's Father",
+    "Azamiya Head Clerk",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 104,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey!\nSend Hinagiku out here!",
+      "pl": "Hej!\nWyślij Hinagiku tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Um... Sorry about this, but Miss Hinagiku says she doesn't want\nto see you. So, please... you should leave.",
+      "pl": "E-Przepraszam, ale panna Hinagiku mówi, że nie chce cię\nwidzieć. Więc, proszę... odejdź."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "W-What did you say?\nHer own father comes to see her, and this is the thanks I get?\nThat little brat...",
+      "pl": "C-Co powiedziałeś? Jej ojciec przychodzi ją zobaczyć, a ja\ndostaję takie podziękowania? To małe szczurze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Damn it!\nEverybody around here is useless!\nI might as well just die right here!",
+      "pl": "Do cholery!\nWszyscy tutaj są bezużyteczni!\nLepiej od razu umrę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "S-Sir!\nPlease calm down!",
+      "pl": "P-Panie!\nProszę się uspokoić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey.\nI heard everything from Suzukaze.",
+      "pl": "Hej.\nSłyszałem wszystko od Suzukaze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Y-You!\nYou followed me here?",
+      "pl": "T-Ty!\nPodążyłeś za mną tutaj?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You're trying to ruin your own daughter's future.\nAren't you ashamed?\nYou have no right to call yourself her father.",
+      "pl": "Próbujesz zrujnować przyszłość własnej córki.\nCzy nie wstydzi cię to?\nNie masz prawa nazywać się jej ojcem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "S-Shut up!\nThis is none of your damn business!",
+      "pl": "Z-Zamknij się!\nTo nie twoja sprawa!"
+    }
+  ]
+}

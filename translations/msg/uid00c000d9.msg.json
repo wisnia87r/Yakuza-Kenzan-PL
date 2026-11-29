@@ -1,0 +1,138 @@
+{
+  "file": "uid00c000d9.msg",
+  "speakers_hint": [
+    "Udon Shop Poster Girl",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 18,
+  "word_count": 258,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The strange nanbanjin who recently came to the shop would've\npronounced \"flour\" as \"flawa.\" We've got plenty of udon flour,\nwould ya like to have some?",
+      "pl": "Ten dziwny nanbanjin, który niedawno zawitał do sklepu,\nwymawiał \"mąkę\" jako \"flawa\". Mamy sporo mąki udon, czy\nchciałbyś trochę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That'd be a big help.",
+      "pl": "Byłaby to dla mnie wielka pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Oh, Samurai-san~♪\nAre ya in the mood for some udon?",
+      "pl": "Och, Samurai-san~♪\nMasz ochotę na udon?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella\".\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego \"castella\".\nCzy wiesz coś o składnikach takich jak \"cukier\", \"syrop\",\n\"jaja\", albo \"mąka\"?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" or \"flawa\"... Nope, nothin' rings a bell.\n...Wait, could it be!? Ya see, speakin' of foreigners, a strange\nnanbanjin came to the shop the other day.",
+      "pl": "\"Cukier\", \"syrop\", \"jaja\", albo \"mąka\"... Nic mi to nie mówi.\n...Poczekaj, czyżby!? Wiesz, jeśli chodzi o cudzoziemców, to\nkilka dni temu odwiedził nas dziwny nanbanjin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "He ordered his \"udon\" by calling it \"yoodawn,\" so perhaps \"flour\"\nin his tongue is \"flawa.\" If that's the case, then we've got plenty\nof udon flour to spare. Would ya like to have some?",
+      "pl": "Zamawiał \"udon\", nazywając go \"judon\", więc może w jego\njęzyku \"mąka\" brzmi \"flawa\". Jeśli tak, to mamy sporo mąki\nudon na zapas. Czy chciałbyś trochę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "That'd be a big help.",
+      "pl": "Byłaby to dla mnie wielka pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "We owe ya a great deal for helpin' our business thrive,\nSamurai-san. This flour's on the house.",
+      "pl": "Jesteśmy ci bardzo wdzięczni za pomoc w rozwijaniu\nnaszego\nbiznesu, Samurai-san. Ta mąka jest od nas."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You got some <Color:255,255,200,255>Udon Flour<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Mąkę Udon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I wish ya good luck with making your dessert.\nIt looks like the shop's gettin' busy now, so please excuse me.",
+      "pl": "Życzę powodzenia w przygotowaniu twojego deseru. Wygląda na\nto, że sklep zaczyna się zapełniać, więc wybacz, muszę się\noddalić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Still, flour is the most precious ingredient for any udon shop, so\nwe can't just give it away for free. I'll let ya have some for 100文.\nHow's that sound?",
+      "pl": "Mimo wszystko, mąka to najcenniejszy składnik w każdym sklepie\nudon, więc nie możemy jej po prostu oddawać za darmo. Dam ci\nją za 100文. Jak brzmi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...Sorry, but I think I'll hold off on buying the flour for now.",
+      "pl": "...Przepraszam, ale chyba wstrzymam się z zakupem mąki na\nrazie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Feel free to come back whenever ya want some udon flour.",
+      "pl": "Zapraszamy ponownie, kiedy tylko będziesz potrzebował\nmąki\nudon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "...I'll take you up on that.",
+      "pl": "...W takim razie skorzystam z tej oferty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...I want to buy the flour, but I don't have enough money.",
+      "pl": "...Chciałbym kupić mąkę, ale nie mam wystarczająco\npieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Then save up some more and come back.",
+      "pl": "W takim razie uzbieraj więcej i wróć."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

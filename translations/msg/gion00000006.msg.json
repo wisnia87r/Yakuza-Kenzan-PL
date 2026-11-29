@@ -1,0 +1,38 @@
+{
+  "file": "gion00000006.msg",
+  "speakers_hint": [
+    "Irritable Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The fuck are ya lookin' at, asshole!?\nIf it's a fight ya want, it's a fight you'll get!",
+      "pl": "Na co patrzysz, chamie?! Chcesz się bić, to dostaniesz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "S-Sorry, this was all a misunderstanding.\nHow about ya take this and we call it even?",
+      "pl": "P-Przepraszam, to wszystko nieporozumienie.\nMoże weź to, a uznamy to za kwit?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "S-Sorry, this was all a misunderstanding.",
+      "pl": "P-Przepraszam, to wszystko nieporozumienie."
+    }
+  ]
+}

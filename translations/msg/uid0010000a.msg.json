@@ -1,0 +1,57 @@
+{
+  "file": "uid0010000a.msg",
+  "speakers_hint": [],
+  "line_count": 7,
+  "word_count": 18,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What do you want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "It's hot here!",
+      "pl": "Ale tu gorąco!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Later.",
+      "pl": "Później."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Forging and Tempering",
+      "pl": "Kucie i hartowanie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "List Acquired Weapons",
+      "pl": "Lista posiadanej broni"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Make Small Talk",
+      "pl": "Porozmawiaj chwilę"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    }
+  ]
+}

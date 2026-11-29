@@ -1,0 +1,329 @@
+{
+  "cutscene": "c24_0020",
+  "par_file": "USRDIR/bin/auth/c24_0020/c24_0020.par",
+  "cmn_par": "C24_0020_cmn.par",
+  "line_count": 40,
+  "word_count": 232,
+  "entries": [
+    {
+      "track_offset": 55712,
+      "index": 0,
+      "start_frame": 73,
+      "end_frame": 124,
+      "en": "Come on!",
+      "pl": "No dalej!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 1,
+      "start_frame": 259,
+      "end_frame": 363,
+      "en": "Why!? Why aren't you drawing your sword!?",
+      "pl": "Co ty wyprawiasz!? Czemu nie dobywasz miecza?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 2,
+      "start_frame": 364,
+      "end_frame": 449,
+      "en": "Y-You think I won't kill you!?",
+      "pl": "Myślisz, że nie zdołam cię zabić?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 3,
+      "start_frame": 471,
+      "end_frame": 532,
+      "en": "I'm serious!",
+      "pl": "Mówię poważnie!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 4,
+      "start_frame": 559,
+      "end_frame": 668,
+      "en": "Draw! Draw your sword!",
+      "pl": "Dobywaj! Dobywaj miecz!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 5,
+      "start_frame": 692,
+      "end_frame": 784,
+      "en": "Draw! Draw it now!",
+      "pl": "Dobywaj! Dobywaj już!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 6,
+      "start_frame": 792,
+      "end_frame": 856,
+      "en": "Draw! Draw!",
+      "pl": "Dobywaj! Dobywaj!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 7,
+      "start_frame": 857,
+      "end_frame": 986,
+      "en": "Drawwwwwwwwwww!!",
+      "pl": "Dobywaj!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 8,
+      "start_frame": 1069,
+      "end_frame": 1150,
+      "en": "W-Why won't you draw your sword?",
+      "pl": "C-Czemu nie dobywasz miecza?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 9,
+      "start_frame": 1170,
+      "end_frame": 1220,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 55712,
+      "index": 10,
+      "start_frame": 1254,
+      "end_frame": 1309,
+      "en": "W-What is it!?",
+      "pl": "C-Co się dzieje?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 11,
+      "start_frame": 1313,
+      "end_frame": 1423,
+      "en": "You said you wanted to earn your pride as a man, right?",
+      "pl": "Mówiłeś, że chcesz zyskać honor jako mężczyzna, prawda?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 12,
+      "start_frame": 1466,
+      "end_frame": 1524,
+      "en": "Y-Yes.",
+      "pl": "T-Tak."
+    },
+    {
+      "track_offset": 55712,
+      "index": 13,
+      "start_frame": 1530,
+      "end_frame": 1640,
+      "en": "But you already have it.",
+      "pl": "Ale już go masz."
+    },
+    {
+      "track_offset": 55712,
+      "index": 14,
+      "start_frame": 1648,
+      "end_frame": 1693,
+      "en": "Eh...?",
+      "pl": "Ehh...?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 15,
+      "start_frame": 1707,
+      "end_frame": 1849,
+      "en": "You could've cut me down any time you wanted to.",
+      "pl": "Mógłbyś mnie powalić w każdej chwili."
+    },
+    {
+      "track_offset": 55712,
+      "index": 16,
+      "start_frame": 1850,
+      "end_frame": 1919,
+      "en": "But you didn't.",
+      "pl": "Ale tego nie uczyniłeś."
+    },
+    {
+      "track_offset": 55712,
+      "index": 17,
+      "start_frame": 1919,
+      "end_frame": 2086,
+      "en": "You don't recklessly kill people\njust to satisfy your own desires...",
+      "pl": "Nie zabijasz ludzi bezmyślnie,\ntylko po to, by zaspokoić własne zachcianki…"
+    },
+    {
+      "track_offset": 55712,
+      "index": 18,
+      "start_frame": 2099,
+      "end_frame": 2181,
+      "en": "That's something to be proud of.",
+      "pl": "To godny szacunku czyn."
+    },
+    {
+      "track_offset": 55712,
+      "index": 19,
+      "start_frame": 2244,
+      "end_frame": 2311,
+      "en": "Go and live an honest life!",
+      "pl": "Idź i żyj uczciwie!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 20,
+      "start_frame": 2315,
+      "end_frame": 2518,
+      "en": "Do things the right way, and you'll earn even more pride!",
+      "pl": "Postępuj słusznie, a zyskasz jeszcze więcej dumy!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 21,
+      "start_frame": 2570,
+      "end_frame": 2623,
+      "en": "You coward!",
+      "pl": "Tchórz!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 22,
+      "start_frame": 2628,
+      "end_frame": 2689,
+      "en": "You think you can get out of this with a sermon?",
+      "pl": "Myślisz, że wywiniesz się z tego moralizowaniem?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 23,
+      "start_frame": 2690,
+      "end_frame": 2773,
+      "en": "I'm challenging you to a duel!",
+      "pl": "Wzywam cię na pojedynek!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 24,
+      "start_frame": 2776,
+      "end_frame": 2928,
+      "en": "Only a coward would turn down a duel!",
+      "pl": "Tylko tchórz odrzuciłby wyzwanie!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 25,
+      "start_frame": 2952,
+      "end_frame": 3040,
+      "en": "I haven't drawn my sword because...",
+      "pl": "Jeszcze nie dobyłem miecza, ponieważ…"
+    },
+    {
+      "track_offset": 55712,
+      "index": 26,
+      "start_frame": 3056,
+      "end_frame": 3183,
+      "en": "I was testing you to see if you're even worth killing.",
+      "pl": "Sprawdzałem, czy w ogóle zasługujesz na to, bym cię zabił."
+    },
+    {
+      "track_offset": 55712,
+      "index": 27,
+      "start_frame": 3184,
+      "end_frame": 3245,
+      "en": "W-What?",
+      "pl": "C-Co ty powiedziałeś?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 28,
+      "start_frame": 3433,
+      "end_frame": 3547,
+      "en": "Our duel will have to wait.",
+      "pl": "Nasz pojedynek będzie musiał zaczekać."
+    },
+    {
+      "track_offset": 55712,
+      "index": 29,
+      "start_frame": 3554,
+      "end_frame": 3726,
+      "en": "Come back when you've gained true pride that\ndoesn't depend on the power of a sword...",
+      "pl": "Wróć, gdy zdobędziesz prawdziwą dumę, która nie\nzależy od potęgi ostrza…"
+    },
+    {
+      "track_offset": 55712,
+      "index": 30,
+      "start_frame": 3727,
+      "end_frame": 3861,
+      "en": "Do that, and I'll give you the fight you want.",
+      "pl": "Spełnij to, a dostaniesz walkę, jakiej pragniesz."
+    },
+    {
+      "track_offset": 55712,
+      "index": 31,
+      "start_frame": 3914,
+      "end_frame": 4000,
+      "en": "H-Hey, wait! Where are you going!?",
+      "pl": "H-Hej, czekaj! Dokąd idziesz?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 32,
+      "start_frame": 4002,
+      "end_frame": 4058,
+      "en": "You're going to run away, after all that!?",
+      "pl": "Po tym wszystkim zamierzasz uciec?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 33,
+      "start_frame": 4059,
+      "end_frame": 4117,
+      "en": "You really are a coward!",
+      "pl": "Naprawdę jesteś tchórzem!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 34,
+      "start_frame": 4118,
+      "end_frame": 4232,
+      "en": "If you aren't, then draw your sword\nand honor your duty as a bushi!",
+      "pl": "Jeśli nie, dobądź miecza i wypełnij swój obowiązek jako bushi!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 35,
+      "start_frame": 4270,
+      "end_frame": 4430,
+      "en": "I have no intention of stooping that low.",
+      "pl": "Nie zamierzam się do tego obniżać."
+    },
+    {
+      "track_offset": 55712,
+      "index": 36,
+      "start_frame": 4502,
+      "end_frame": 4584,
+      "en": "W-What's that supposed to mean...",
+      "pl": "Co to ma znaczyć…"
+    },
+    {
+      "track_offset": 55712,
+      "index": 37,
+      "start_frame": 4622,
+      "end_frame": 4667,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 55712,
+      "index": 38,
+      "start_frame": 5012,
+      "end_frame": 5057,
+      "en": "Eh!?",
+      "pl": "Ech?!"
+    },
+    {
+      "track_offset": 55712,
+      "index": 39,
+      "start_frame": 5186,
+      "end_frame": 5272,
+      "en": "I... I lost...",
+      "pl": "Ja… przegrałem…"
+    }
+  ]
+}

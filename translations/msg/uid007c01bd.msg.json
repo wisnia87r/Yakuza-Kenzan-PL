@@ -1,0 +1,362 @@
+{
+  "file": "uid007c01bd.msg",
+  "speakers_hint": [
+    "Sakaya Owner",
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 50,
+  "word_count": 396,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Na razie nie mam ochoty na jedzenie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zawsze.\nZapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Thanks for your continued patronage.\nHere's a misemono show ticket.\nIt's in Rakugai, make sure ya check it out.",
+      "pl": "Dziękuję za dalsze zaufanie.\nOto bilet na przedstawienie misemono.\nOdbędzie się w Rakugai, koniecznie go obejrzyj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Flaming Man)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Płonący Człowiek)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ah, Master Kiryu.\nDid you read my letter?",
+      "pl": "Ach, panie Kiryu.\nCzy przeczytał pan mój list?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Yeah.\nIt said you needed some help collecting a bill.",
+      "pl": "Tak.\nPisał pan, że potrzebuje pomocy w ściągnięciu długu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "That's right.\nI'll be in serious trouble if I don't get that money soon.",
+      "pl": "Dokładnie.\nWpadnę w poważne tarapaty, jeśli nie odzyskam tych\npieniędzy wkrótce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I'd be grateful to just get one ryo back.\nThink you could do that?",
+      "pl": "Byłbym wdzięczny, gdybym odzyskał choćby jeden ryo.\nCzy pan to załatwi?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Anything extra you collect beyond that...\nConsider it your cut.",
+      "pl": "Wszystko, co uda się panu ściągnąć ponadto...\nMoże pan zatrzymać jako zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Truth is, his bill is nearly 3両...\nBut I've given up hope on getting that much back.\nAnyway, I'm countin' on ya.",
+      "pl": "Prawda jest taka, że jego dług sięga prawie 3 ryo...\nAle nie mam już nadziei na odzyskanie tak dużej kwoty.\nW każdym razie, liczę na pana."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ah, if it isn't Kiryu-han.\nHow'd it go? Did you manage to collect the money?\nJust 1両 would do me fine.",
+      "pl": "Ach, jeśli to nie pan Kiryu-han.\nJak poszło? Udało się panu ściągnąć pieniądze?\nWystarczy jeden ryo, to mi wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Yeah, got it right here.",
+      "pl": "Tak, mam to tutaj."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "You gave <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Przekazał pan <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "That's the Dragon of Gion for ya.\nMany thanks!",
+      "pl": "To prawdziwy Smok z Gion.\nSerdecznie dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "(Handing over just one ryo... that isn't enough...)",
+      "pl": "Przekazanie tylko jednego ryo… to za mało…"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Sorry, this might take a bit longer.",
+      "pl": "Przepraszam, to może trochę potrwać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "I see.\nA troublesome client, eh?\nI'll leave it in your hands, Kiryu-han.",
+      "pl": "Rozumiem.\nKłopotliwy klient, co?\nZostawiam to w twoich rękach, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCo mogę ci podać?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie chcę teraz nic jeść…)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Thanks for your continued patronage.\nHere's a misemono show ticket.\nIt's in Rakugai, make sure ya check it out.",
+      "pl": "Dziękuję za dalsze zainteresowanie.\nOto bilet na przedstawienie misemono.\nOdbędzie się w Rakugai, koniecznie sprawdź."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Flaming Man)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Płonący Człowiek)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCo mogę ci podać?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "A lost key?\nNo, I didn't see anything.",
+      "pl": "Zgubiony klucz?\nNie, niczego takiego nie widziałem."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Looks like you're busy.\nCome by for a drink when you're free.",
+      "pl": "Wygląda na to, że masz sporo pracy.\nWpadnij na drinka, kiedy będziesz miał czas."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Seeing as you're here, would you like to order something?",
+      "pl": "Skoro już jesteś, chcesz coś zamówić?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "You haven't seen a locker key lying around, have you?",
+      "pl": "Nie widziałeś przypadkiem gdzieś klucza do szafki?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Can't say I have.\nNobody left anything behind them.",
+      "pl": "Nie, nic takiego nie zauważyłem.\nNikt tu niczego nie zostawiał."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "I see, sorry for bothering you.",
+      "pl": "Rozumiem, przepraszam za zawracanie głowy."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCo mogę podać?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Na razie nie jestem głodny...)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZapraszam ponownie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "Thanks for your continued patronage.\nHere's a misemono show ticket.\nIt's in Rakugai, make sure ya check it out.",
+      "pl": "Dziękuję za dalsze zaufanie.\nOto bilet na występ misemono.\nOdbędzie się w Rakugai, koniecznie go obejrzyj."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Flaming Man)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Płonący Człowiek)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCo sobie życzysz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Jak zawsze dziękuję.\nCzekam na twoją kolejną wizytę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Drink",
+      "pl": "Napić się"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy to Go",
+      "pl": "Na wynos"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Drink",
+      "pl": "Napić się"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Buy to Go",
+      "pl": "Na wynos"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    }
+  ]
+}

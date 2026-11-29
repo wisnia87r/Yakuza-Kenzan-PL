@@ -1,0 +1,32 @@
+{
+  "file": "uid00490182.msg",
+  "speakers_hint": [
+    "Matsubaya Head Clerk",
+    "dummy"
+  ],
+  "line_count": 3,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "An unpopular yujo with no real charms was just bought out.\nShe's just left Gion.",
+      "pl": "Niezbyt popularną yujo, pozbawioną prawdziwego uroku,\nwłaśnie wykupiono.\nOpuściła właśnie Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It seems the man who bought her freedom had some urgent\nbusiness back in Edo. The second he paid the buyout fee, the\ntwo of them packed their bags and left town.",
+      "pl": "Wygląda na to, że mężczyzna, który wykupił jej wolność, miał\npilne sprawy w Edo. Tuż po zapłaceniu okupu, spakowali manatki\ni wyjechali z miasta."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Well, as far as business is concerned, he dropped an absolute\nfortune on her buyout fee without even blinking.\nIt was a very profitable deal indeed.",
+      "pl": "No cóż, jeśli chodzi o interesy, to wyłożył na jej wykup\nnaprawdę ogromną fortunę, nawet nie mrugnął okiem.\nBył to bardzo opłacalny interes, rzeczywiście."
+    }
+  ]
+}

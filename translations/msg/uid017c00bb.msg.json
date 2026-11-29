@@ -1,0 +1,82 @@
+{
+  "file": "uid017c00bb.msg",
+  "speakers_hint": [
+    "Ukiyo",
+    "Gen-san",
+    "Musashi"
+  ],
+  "line_count": 10,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "What's the matter, Gen-san!?",
+      "pl": "Co się stało, Gen-san?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "*huff*... *huff*... *huff*...",
+      "pl": "*sapnięcie*... *sapnięcie*... *sapnięcie*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "T-This is bad!\nA bunch of scary-lookin' bandits are coming this way...!!",
+      "pl": "Źle się dzieje!\nW naszą stronę zmierza banda groźnie wyglądających\nbandytów...!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Bandits?",
+      "pl": "Bandytów?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "T-That's right!\nIt looks like they've got pieces of paper with someone's face drawn\non them... They're looking for someone!",
+      "pl": "T-Tak jest!\nWygląda na to, że mają kartki z narysowaną na nich\ntwarzą... Kogoś szukają!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Oh my goodness!",
+      "pl": "Och, Boże!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...!!",
+      "pl": "...!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "They'll be here any minute!\nThey look dangerous, we'd better get outta here fast!!",
+      "pl": "Będą tu za chwilę!\nWyglądają na niebezpiecznych, lepiej stąd szybko\nuciekajmy!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Ah...!",
+      "pl": "Ach...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Ah!! It's them!!",
+      "pl": "Ach!! To oni!!"
+    }
+  ]
+}

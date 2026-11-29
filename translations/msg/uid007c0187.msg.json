@@ -1,0 +1,32 @@
+{
+  "file": "uid007c0187.msg",
+  "speakers_hint": [
+    "Yoshino",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You're late. I've been waitin' forever.",
+      "pl": "Spóźniłeś się. Czekałam już wieki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sorry.\n...So, what about Haruka?",
+      "pl": "Przepraszam.\n...A co z Haruką?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Right, I'll bring her out now.\nGive me a second.",
+      "pl": "Dobrze, zaraz ją wyprowadzę.\nChwileczkę."
+    }
+  ]
+}

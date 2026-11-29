@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000003.msg",
+  "speakers_hint": [
+    "Adherent Bugeisha"
+  ],
+  "line_count": 6,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey asshole! You dare brandish a sword on the streets of Kyo!?\nA bugeisha ought to carry himself better.",
+      "pl": "Ej, łajzo! Śmiesz wystawić miecz na ulicach Kioto!?\nBushi powinien zachowywać się z godnością."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You've let your warrior spirit rot, no!?\nI'll beat it back into form!",
+      "pl": "Pozwoliłeś, by twój duch wojownika zardzewiał, co!?\nPrzywrócę ci go do formy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Perhaps I was the one with the rotten spirit...",
+      "pl": "Może to ja miałem zgniliznę w duszy..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "So I'll embark on a training pilgrimage! Farewell!!",
+      "pl": "Wyruszę więc w pielgrzymkę treningową! Żegnaj!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Perhaps I was the one with the rotten spirit...",
+      "pl": "Może to ja miałem zgniliznę w duszy..."
+    }
+  ]
+}

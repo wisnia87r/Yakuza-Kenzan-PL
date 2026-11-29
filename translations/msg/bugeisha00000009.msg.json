@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000009.msg",
+  "speakers_hint": [
+    "Rhetorical Bugeisha"
+  ],
+  "line_count": 6,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Whose spirit as a bugeisha has grown weak?",
+      "pl": "Czyj duch wojownika osłabł?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Yours!!!!!!!",
+      "pl": "...Twój!!!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Seems I was actually the one who'd grown weak...",
+      "pl": "Wygląda na to, że to ja osłabłem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "My apologies.",
+      "pl": "Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Seems I was actually the one who'd grown weak...",
+      "pl": "Wygląda na to, że to ja osłabłem..."
+    }
+  ]
+}

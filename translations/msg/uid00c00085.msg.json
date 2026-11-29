@@ -1,0 +1,210 @@
+{
+  "file": "uid00c00085.msg",
+  "speakers_hint": [
+    "Onryo of Ushiwakamaru",
+    "Kiryu",
+    "Onryo of Benkei",
+    "dummy",
+    "?"
+  ],
+  "line_count": 28,
+  "word_count": 447,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...I-I yield, I yield!\nIf I get hit any more, I'll really die!",
+      "pl": "...P-Podda-podda-poddam się!\nJeszcze jeden cios i naprawdę umrę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Heh. Since when do ghosts worry about dying?\nYou're an onryo, you're supposed to be dead already!\nNow then, allow me to put you out of your misery!",
+      "pl": "Heh. Od kiedy duchy boją się śmierci?\nJesteście onryo, macie już być martwi!\nNo więc, pozwolę wam zakończyć męki!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Awawawawa! W-Wait!\nP-Please, have mercy! We're humans!",
+      "pl": "A-A-Aaa! P-Poczekajcie!\nB-Błagam, okażcie litość! Jesteśmy ludźmi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "We tricked everyone into thinking we were the onryo of Benkei\nand Ushiwakamaru... We mugged people crossin' the Shijo\nBridge, stole their stuff, and sold it off!",
+      "pl": "Oszukaliśmy wszystkich, udając onryo Benkeia\ni Ushiwakamaru... Napadaliśmy na ludzi przechodzących\nprzez Most Shijo, okradaliśmy ich i sprzedawaliśmy łup!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "But, I swear we'll never do anythin' like that again.\nPlease, spare us! I beg you!",
+      "pl": "Ale przysięgam, że nigdy więcej czegoś takiego nie\nzrobimy.\nProszę, oszczędźcie nas! Błagam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Here, take this as an apology!\nToday's your lucky day, bro! This is a beauty~!",
+      "pl": "Weź to na przeprosiny!\nDziś masz szczęśliwy dzień, brachu! To prawdziwy\nrarytas~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Legendary Shintogo<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Legendarnego Shintogo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "...B-Benkei, y-you better apologize too~!",
+      "pl": "...B-Benkei, ty też lepiej przeproś~!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...Please forgive me, Samurai-han!\nI was only doing what he told me to, I had no choice!",
+      "pl": "...Proszę wybaczyć, Samurai-han!\nRobiłem tylko to, co mi kazał, nie miałem wyboru!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "T-The hell's that supposed to mean!?\nYou tryna pin this all on me!?",
+      "pl": "C-Co ty wygadujesz!?\nChcesz zrzucić to wszystko na mnie!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "And another thing! Your voice is too high-pitched and feminine,\nit gives me the creeps! Lower your voice!\nIf ya can't do that, then just shut up already! Dumbass!",
+      "pl": "I jeszcze jedno! Twój głos jest zbyt wysoki i kobiecy, to\nmnie przeraża! Obniż go!\nJeśli nie potrafisz, to po prostu zamilcz! Głupku!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Eeeeek! Well, excuuuse me for having a high-pitched voice!\nTell me, why did we set up on Shijo Bridge in the first place?\nEveryone knows they had their big showdown on Gojo Bridge!",
+      "pl": "Eeeeek! No przepraszam, że mam wysoki głos! Powiedz mi,\ndlaczego w ogóle rozłożyliśmy się na Moście Shijo? Przecież\nwszyscy wiedzą, że to na Moście Gojo odbyła się ich bitwa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "W-What!? Are you kidding me!?\nI always thought Shijo Bridge was the one Benkei and\nUshiwakamaru were famous for!",
+      "pl": "C-Co!? Żartujesz!?\nZawsze myślałem, że to Most Shijo rozsławił Benkeia\ni Ushiwakamaru!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "If ya knew the truth, why didn't ya say something!?\nAlmost like we've been impersonatin' Benkei and Ushiwakamaru\nwithout knowing a damn thing about 'em! It's embarrassing!",
+      "pl": "Skoro wiedziałeś, dlaczego nic nie powiedziałeś!?\nWygląda na to, że udajemy Benkeia i Ushiwakamaru nie mając\no nich pojęcia! To wstyd!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Exactly! You don't know anything about them!\nLet me ask you a simple question.\nWhere exactly was Benkei's weak spot?",
+      "pl": "Dokładnie! Nic nie wiesz o nich!\nZadam ci proste pytanie.\nGdzie dokładnie znajdował się słaby punkt Benkeia?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "W-What kinda stupid question's that!?\nOf course I know the answer, dumbass!\nIt's his \"armpit,\" right?",
+      "pl": "C-Co za głupie pytanie!?\nOczywiście, że znam odpowiedź, głupku!\nTo jego \"pacha\", prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You absolute moron! The correct answer is \"shin\"!\nIf it were his \"armpit,\" that'd be his laughing spot, wouldn't it?\nHahahahaha!",
+      "pl": "Jesteś absolutnym kretynem! Prawidłowa odpowiedź to \"shin\"!\nGdyby to była jego \"pacha\", to byłaby jego strefą śmiechu,\nprawda? Hahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "W-What!? Are you kidding me!?\nMan, I shoulda called myself Ushibakamaru instead of\nUshiwakamaru... I look like a total idiot!",
+      "pl": "C-Co!? Żartujesz!?\nPowinienem był nazwać się Ushibakamaru, a nie\nUshiwakamaru... Wyglądam jak totalny dureń!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "...You two can keep up the comedy act behind bars for the\nrest of your days.",
+      "pl": "...Możecie kontynuować tę komedię za kratami\nprzez resztę życia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...*gasp*... W-Who is this guy...!?\nNo wonder you had such a hard time...\n...I underestimated him too...*pant*...!",
+      "pl": "...*szarpnięcie oddechu*... K-Kim to jest za postać...!?\nNie dziwota, że miałeś z nim takie trudności...\n...Również go niedoceniłem...*sapnięcie*...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Hmph, I didn't know ghosts could get tired...\nYour fake voice is starting to fall apart too.\nHave you given up already?",
+      "pl": "...Hmph, nie wiedziałem, że duchy mogą się zmęczyć...\nTwój fałszywy głos też zaczyna się kruszyć.\nCzy już się poddałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "S-Shut up, dumbass!\nB-Benkei, get over here! Let's jump him, like always!",
+      "pl": "Z-Zamknij się, głupku!\nB-Benkei, chodź tu! Zaatakujmy go, jak zawsze!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...A-As you wish!",
+      "pl": "...Jak sobie życzysz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Gang up on me all you want, but...\nYou'll both be sent to the afterlife!",
+      "pl": "Napadać na mnie możecie w dowolnym składzie, ale...\nOboje skończycie na tamtym świecie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Guh!\nWhat strength you have...!",
+      "pl": "...Agh!\nJaką masz siłę...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Benkei!",
+      "pl": "Benkei!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "To think you could be bested by a mere mortal... Pathetic!\nVery well, this time I, Ushiwakamaru, shall be your opponent!",
+      "pl": "Żeby pomyśleć, że mógłbyś zostać pokonany przez zwykłego\nśmiertelnika... Żałosne!\nDobrze, tym razem ja, Ushiwakamaru, stanę do walki z tobą!"
+    }
+  ]
+}

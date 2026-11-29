@@ -1,0 +1,239 @@
+{
+  "file": "uid003b0000.msg",
+  "speakers_hint": [],
+  "line_count": 33,
+  "word_count": 98,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ready? Here we go.",
+      "pl": "Gotowi? No to zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What's it gonna be!?",
+      "pl": "No i co teraz?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Now they fall.",
+      "pl": "Teraz padają."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Game on!",
+      "pl": "Zaczynamy zabawę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hm, not bad.",
+      "pl": "Hm, całkiem nieźle."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hm, that's the way it goes.",
+      "pl": "Hm, tak to już jest."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Snake Eyes, even!",
+      "pl": "Podwójny strzał, nawet!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "1-2, odd!",
+      "pl": "1-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "3-1, even!",
+      "pl": "3-1, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "4-1, odd!",
+      "pl": "4-1, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "5-1, even!",
+      "pl": "5-1, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "1-6, odd!",
+      "pl": "1-6, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "2-2, even!",
+      "pl": "2-2, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "3-2, odd!",
+      "pl": "3-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "4-2, even!",
+      "pl": "4-2, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "5-2, odd!",
+      "pl": "5-2, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "2-6, even!",
+      "pl": "2-6, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 0,
+      "en": "3-3, even!",
+      "pl": "3-3, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 0,
+      "en": "4-3, odd!",
+      "pl": "4-3, nieparzysta!"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 0,
+      "en": "5-3, even!",
+      "pl": "5-3, parzysta!"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 0,
+      "en": "3-6, odd!",
+      "pl": "3-6, nieparzyste!"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 0,
+      "en": "4-4, even!",
+      "pl": "4-4, parzyste!"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 0,
+      "en": "5-4, odd!",
+      "pl": "5-4, nieparzyste!"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 0,
+      "en": "4-6, even!",
+      "pl": "4-6, parzyste!"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 0,
+      "en": "5-5, even!",
+      "pl": "5-5, parzyste!"
+    },
+    {
+      "g": 0,
+      "s": 24,
+      "m": 0,
+      "en": "5-6, odd!",
+      "pl": "5-6, nieparzyste!"
+    },
+    {
+      "g": 0,
+      "s": 25,
+      "m": 0,
+      "en": "6-6, even!",
+      "pl": "6-6, parzyste!"
+    },
+    {
+      "g": 0,
+      "s": 26,
+      "m": 0,
+      "en": "So, what'll it be?",
+      "pl": "Więc, co wybierasz?"
+    },
+    {
+      "g": 0,
+      "s": 27,
+      "m": 0,
+      "en": "Heh, try again next time.",
+      "pl": "Heh, spróbuj jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 28,
+      "m": 0,
+      "en": "You're outta tags.\nGo buy some at the desk and come back.",
+      "pl": "Skończyły ci się znaczniki.\nKup nowe przy ladzie i wróć."
+    },
+    {
+      "g": 0,
+      "s": 29,
+      "m": 0,
+      "en": "Congratulations!",
+      "pl": "Gratulacje!"
+    },
+    {
+      "g": 0,
+      "s": 30,
+      "m": 0,
+      "en": "Carry over your winnings to play the house?",
+      "pl": "Przenieść wygraną, by zagrać z kasynem?"
+    },
+    {
+      "g": 0,
+      "s": 31,
+      "m": 0,
+      "en": "My apologies, sir.",
+      "pl": "Przepraszam, panie."
+    }
+  ]
+}

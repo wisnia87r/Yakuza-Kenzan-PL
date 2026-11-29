@@ -1,0 +1,145 @@
+{
+  "file": "uid00c0008a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Middle-Aged Woman",
+    "Man"
+  ],
+  "line_count": 19,
+  "word_count": 223,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Is something the matter?",
+      "pl": "Czy coś cię trapi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Oh, Samurai-san!\nHow lucky we ran into ya...",
+      "pl": "Och, Samuraju!\nJakie szczęście, że cię spotkaliśmy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Please forgive the sudden question, but...\nHow good at fightin' are ya?",
+      "pl": "Przepraszam za nagłe pytanie, ale...\nJak dobrze władasz mieczem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Since you mention it...\nI suppose I'm decently strong...",
+      "pl": "Skoro już pytasz...\nWydaje mi się, że jestem całkiem silny..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "In that case, could ya listen to what we have to say?",
+      "pl": "W takim razie, czy wysłuchasz, co mamy do powiedzenia?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Ya see, it seems there's been an oihagi in the nearby mountains\nas of late.",
+      "pl": "Podobno w pobliskich górach grasuje oihagi\nostatnio."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Rumor has it several of us townsfolk were attacked already.\nAll of us are too scared to travel down the Mountain Path now.",
+      "pl": "Krążą pogłoski, że kilku z nas, mieszkańców miasteczka, już\nzostało zaatakowanych. Wszyscy boimy się teraz przejść Ścieżką\nGórską."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "But I'm sure a samurai like yourself could handle him!\nIn fact, I can't think of anyone better for the job!\nSo we're counting on ya!",
+      "pl": "Ale jestem pewna, że samuraj taki jak ty sobie z nim\nporadzi! Właściwie, nie mogę sobie wyobrazić nikogo lepszego\ndo tej pracy! Dlatego na ciebie liczymy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "They say the oihagi shows up on the Mountain Path just past\nKiyomizudera. Look after yourself up there!",
+      "pl": "Mówią, że oihagi pojawia się na Ścieżce Górskiej, tuż za\nKiyomizudera. Uważaj na siebie tam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Sorry, but I'm too weak to do much of anything.",
+      "pl": "Przykro mi, ale jestem zbyt słaby, żeby cokolwiek\nzrobić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Huh? Really?\nYou're pretty strong by the looks of ya...\nGuess my intuition ain't what it used to be.",
+      "pl": "Hu? Naprawdę?\nWyglądasz na całkiem silnego...\nWygląda na to, że moja intuicja zawiodła."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "What a mess...\nIf we ask the authorities for help, it'll take them ages before\nthey'll actually do something...",
+      "pl": "Co za kłopoty...\nJeśli poprosimy władze o pomoc, to minie wieki, zanim\ncokolwiek zrobią..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Oh, you're that samurai from before!\nBut didn't ya say you're not strong enough to help us...?",
+      "pl": "Och, to ty, ten samuraj z tamtego czasu! Ale czy nie\nmówiłeś, że nie jesteś wystarczająco silny, żeby nam\npomóc...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Well, could it be you're actually strong after all?",
+      "pl": "Czy to możliwe, że w rzeczywistości jesteś silny?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I suppose I'm decently strong.",
+      "pl": "Wydaje mi się, że jestem całkiem silny."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm useless in that regard.",
+      "pl": "W tej kwestii jestem bezużyteczny."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I suppose I'm decently strong.",
+      "pl": "Wydaje mi się, że jestem całkiem silny."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'm still as weak as ever.",
+      "pl": "Nadal jestem tak samo słaby."
+    }
+  ]
+}

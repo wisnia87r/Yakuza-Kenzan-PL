@@ -1,0 +1,194 @@
+{
+  "file": "uid0002015c.msg",
+  "speakers_hint": [
+    "Togarashi Girl",
+    "0",
+    "Kiryu"
+  ],
+  "line_count": 26,
+  "word_count": 185,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome, Mister!\nLookin' to buy somethin'?\nSomething spicy or the poultice?",
+      "pl": "Witaj, panie!\nSzukasz czegoś do kupienia?\nMoże czegoś ostrego albo plastrów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Sorry, not now.",
+      "pl": "...Przepraszam, nie teraz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Aww, what a shame.\nNext time, make sure ya buy some, 'kay?",
+      "pl": "A szkoda, wielka szkoda.\nNastępnym razem postaraj się coś kupić, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Sorry, it looks like I'm short on money.",
+      "pl": "...Przepraszam, widzę, że nie mam dość pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Mister, ya sure are poor, ain'tcha?\nSave up your money and then come again.",
+      "pl": "Pan jest biedny, co?\nOdłóż trochę monet, a potem wróć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'll buy a togarashi.",
+      "pl": "Kupię togarashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You bought <Color:255,255,200,255>Togarashi<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Thanks as always, Mister!\nThey're spicy, but real tasty!",
+      "pl": "Dziękuję jak zawsze, panie!\nOstre, ale pyszne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I'll buy a 3-Blend Togarashi.",
+      "pl": "Kupię togarashi z trzema mieszankami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "You bought a <Color:255,255,200,255>3-Blend Togarashi<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Togarashi z trzema mieszankami<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Thanks as always, Mister!\nThese ones have a deeper taste than regular togarashi!",
+      "pl": "Dziękuję jak zawsze, panie!\nTe mają głębszy smak niż zwykłe togarashi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "I'll buy a 5-Blend Togarashi.",
+      "pl": "Kupię togarashi z pięcioma mieszankami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You bought a <Color:255,255,200,255>5-Blend Togarashi<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Togarashi z pięcioma mieszankami<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Thanks as always, Mister!\nAll sorts of flavors are mixed together in just the right balance!",
+      "pl": "Dziękuję jak zawsze, panie!\nWszystkie smaki zmieszane w idealnej harmonii!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "I'll buy a 7-Blend Togarashi.",
+      "pl": "Kupię togarashi z siedmioma mieszankami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "You bought a <Color:255,255,200,255>7-Blend Togarashi<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Togarashi z siedmioma mieszankami<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Thanks as always, Mister!\nIt's the explosive spiciness everyone's talkin' about right now!",
+      "pl": "Dziękuję jak zawsze, panie!\nTo piekielnie ostre, o tym teraz wszyscy mówią!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "I'll buy a poultice.",
+      "pl": "Kupię maść."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "You bought a <Color:255,255,200,255>Togarashi Poultice<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Maść z Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Thanks as always, Mister!\nStick it on and it'll slowly work its magic, your aches and\npains will vanish!",
+      "pl": "Dziękuję jak zawsze, panie!\nPrzyłóż ją, a poczuję, jak powoli działa, bóle i\ndolegliwości znikną!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Togarashi Poultice for 100文",
+      "pl": "Maść z pieprzu togarashi za 100 mon"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "7-Blend Togarashi for 70文",
+      "pl": "Mieszanka siedmiu pieprzów togarashi za 70 mon"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "5-Blend Togarashi for 50文",
+      "pl": "Mieszanka pięciu pieprzów togarashi za 50 mon"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "3-Blend Togarashi for 30文",
+      "pl": "Mieszanka trzech pieprzów togarashi za 30 mon"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Togarashi for 10文",
+      "pl": "Pieprz togarashi za 10 mon"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    }
+  ]
+}

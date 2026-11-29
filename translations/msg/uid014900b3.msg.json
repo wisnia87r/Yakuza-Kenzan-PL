@@ -1,0 +1,25 @@
+{
+  "file": "uid014900b3.msg",
+  "speakers_hint": [
+    "Chicken",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 15,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Cl-cl-cluck!",
+      "pl": "Kuk-kuk-kuk!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(This place seems to keep chickens...\n Maybe I can ask them for an egg...)",
+      "pl": "(Wygląda na to, że w tym miejscu trzymają kury...\n Może uda mi się poprosić o jajko...)"
+    }
+  ]
+}

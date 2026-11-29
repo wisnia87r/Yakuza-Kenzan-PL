@@ -1,0 +1,41 @@
+{
+  "cutscene": "c04_0010",
+  "par_file": "USRDIR/bin/auth/c04_0010/c04_0010.par",
+  "cmn_par": "C04_0010_cmn.par",
+  "line_count": 4,
+  "word_count": 29,
+  "entries": [
+    {
+      "track_offset": 32320,
+      "index": 0,
+      "start_frame": 680,
+      "end_frame": 801,
+      "en": "We meet at last, Miyamoto Musashi.",
+      "pl": "Wreszcie spotykamy się, Miyamoto Musashi."
+    },
+    {
+      "track_offset": 32320,
+      "index": 1,
+      "start_frame": 913,
+      "end_frame": 978,
+      "en": "...Good to see we weren't mistaken.",
+      "pl": "...Dobrze wiedzieć, że nie myliliśmy się."
+    },
+    {
+      "track_offset": 32320,
+      "index": 2,
+      "start_frame": 1216,
+      "end_frame": 1410,
+      "en": "He looks like a real beast... definitely the\nkind of man who'd murder the Tokugawa heir.",
+      "pl": "Wygląda jak prawdziwy bestia... zdecydowanie typ\nczłowieka, który zabiłby dziedzica Tokugawy."
+    },
+    {
+      "track_offset": 32320,
+      "index": 3,
+      "start_frame": 1453,
+      "end_frame": 1538,
+      "en": "...Attack!",
+      "pl": "...Atak!"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "file": "uid007c015d.msg",
+  "speakers_hint": [
+    "Merchant",
+    "Kiryu",
+    "Medicine Seller"
+  ],
+  "line_count": 26,
+  "word_count": 204,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yikes! Y-Ya startled me...\nP-Please don't scare me like that...",
+      "pl": "Ojejku! P-Pan mnie wystraszył...\nProszę, nie strasz mnie już więcej..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Dear me, I seem to have gotten lost.\nWhere exactly are we??",
+      "pl": "Och, cóż... Wygląda na to, że się zgubiłam.\nGdzie właściwie jesteśmy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "We're outside the lair of a bandit named Shishido Baiken.",
+      "pl": "Jesteśmy przed kryjówką bandyty o imieniu Shishido\nBaiken."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Eeeeeeek!!\nY-Ya mean that Shishido Baiken!?",
+      "pl": "Eeeeeek!!\nP-Pan ma na myśli tego Shishido Baiken?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Um, S-Sir... Are...\nAre you one of his henchmen...??",
+      "pl": "U-Panie... Czy...\nCzy pan jest jednym z jego ludzi...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "No, I'm not...",
+      "pl": "Nie, nie jestem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Whew...\n...Seriously, don't scare me like that...",
+      "pl": "Uff...\n...Naprawdę, proszę, nie strasz mnie już..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Still, this is very, very bad!\nWe've gotta get outta here quick if we wanna live!",
+      "pl": "Mimo to, to bardzo, bardzo zła sytuacja!\nMusimy stąd jak najszybciej uciekać, jeśli chcemy\nprzeżyć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Hurry up, let's scram.\nC'mon sir, let's make a break for it together!",
+      "pl": "Pośpiesz się, uciekajmy.\nChodź, panie, spróbujmy się wydostać stąd razem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I have business here...",
+      "pl": "Mam tu swoje interesy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Sir!\nWhaddya mean ya have business here!?",
+      "pl": "Panie!\nCo pan ma na myśli, mówiąc, że ma pan tu interesy?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "And with Shishido Baiken, no less?\nHe ain't just some common thug, y'know!?",
+      "pl": "A do tego z Shishido Baiken?! \nTo nie byle jaki przestępca, wiesz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Let me say this for your own good...\nWhatever you're here for, you need to drop it!",
+      "pl": "Powiem ci to dla twojego dobra...\nCokolwiek tu robisz, lepiej to porzuć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Wait, could it be...\nAre ya plannin' to wipe out those bandits...?",
+      "pl": "Poczekaj... Czy to możliwe...\nCzy planujesz wykończyć tych bandytów...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Well... something like that.",
+      "pl": "No cóż... coś w tym stylu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Is that so?\nThen I'd be more than happy to help ya out!",
+      "pl": "Rozumiem.\nW takim razie chętnie ci pomogę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "I'm a travelin' medicine seller from Toyama.\nI'll sell ya my goods for cheap!",
+      "pl": "Jestem wędrownym sprzedawcą lekarstw z Toyamy.\nSprzedam ci towary za grosze!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Buy some medicine?",
+      "pl": "Kupić lekarstwa?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Hello!\nHow can I help ya?",
+      "pl": "Witaj!\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Thanks a bunch!\nHope to see ya again soon.",
+      "pl": "Dziękuję serdecznie!\nMam nadzieję, że się jeszcze zobaczymy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Are ya sure?\nHope to see ya again soon.",
+      "pl": "Jesteś pewien?\nDo zobaczenia wkrótce."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

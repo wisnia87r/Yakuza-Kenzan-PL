@@ -1,0 +1,298 @@
+{
+  "file": "uid007c018c.msg",
+  "speakers_hint": [
+    "Receptionist",
+    "Kiryu"
+  ],
+  "line_count": 41,
+  "word_count": 404,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Are you here to participate in the tournament?",
+      "pl": "Czy przybyłeś na turniej?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "That's right.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "May I have your name?",
+      "pl": "Czy mogę poznać twoje imię?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Kiryu Kazumanosuke.",
+      "pl": "Kiryu Kazumanosuke."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Good. And what school do you represent?",
+      "pl": "Dobrze. A jaką szkołę reprezentujesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "No... I'm just a swordsman.\nI'm not affiliated with any school.",
+      "pl": "Nie... Jestem roninem.\nNie przysięgam wierności żadnej szkole."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Oh...? How unusual.",
+      "pl": "Oho...? To nietypowe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Is there a problem with that?",
+      "pl": "Czy to problem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Claiming victory at Hozoin's martial arts tournament guarantees\nthe victor a heroic reputation across the land.",
+      "pl": "Zwycięstwo w turnieju sztuk walki w Hozoin gwarantuje\nzwycięzcy chwałę i sławę w całym kraju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Even if they're not competing under a school's banner, many\ncompeting bugeisha will invent a fake style just to lend a bit of\nprestige to their name.",
+      "pl": "Nawet ci, którzy nie walczą pod sztandarem żadnej szkoły,\nczęsto kreują fałszywy styl, aby dodać prestiżu swojemu\nimieniu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "I see, so that's how it is......",
+      "pl": "Rozumiem, więc tak to wygląda......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "That said, such individuals are usually turned away at the gate by\nour gatekeepers, so they don't even get the chance to participate.",
+      "pl": "Niemniej jednak, naszych strażników zwykle odsyłają takich\nosobników przy bramie, nie dopuszczając ich nawet do\nudziału."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "But you seem to possess considerable skill.\nDo you have any special techniques?",
+      "pl": "Lecz wydajesz się posiadać niemałe umiejętności.\nCzy masz jakieś specjalne techniki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "No, not particularly......",
+      "pl": "Nie, nic szczególnego......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(It would be wise not to stand out more than necessary.\n If I use two swords, people might figure out I'm Musashi.)",
+      "pl": "(Byłoby rozsądnie nie rzucać się za bardzo w oczy.\nJeśli użyję dwóch mieczy, mogą domyślić się, że jestem\nMusashim.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "(I should avoid using unusual weapons as well.\n I'll stick to the basics and fight with a single sword.)",
+      "pl": "(Powinienem unikać nietypowej broni.\nZadowolę się podstawami i walczyć jednym mieczem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Now then, the tournament will be contested by eight participants.\nThe four winners from the first round will advance to the semifinals,\nand the two winners from there will face off in the finals.",
+      "pl": "W turnieju zmierzy się ośmiu uczestników.\nCzworo zwycięzców pierwszej rundy awansuje do półfinałów,\na dwóch zwycięzców z półfinałów czeka finał."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Leaving the arena is strictly prohibited until all matches have\nconcluded. Rest assured, our monks will provide light medical\ntreatment between rounds, so you may fight with no worries.",
+      "pl": "Opuszczenie areny jest surowo zabronione do zakończenia wszystkich\nwalk. Zapewniamy, że nasi mnisi udzielą lekkiej pomocy medycznej\nmiędzy rundami, więc możesz walczyć bez zmartwień."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "For this special occasion only, we request that all participants\nenter in peak physical condition.",
+      "pl": "Z okazji tego wyjątkowego wydarzenia prosimy wszystkich\nuczestników o stawienie się w szczytowej formie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Your health has been fully restored.",
+      "pl": "Twój stan zdrowia został w pełni przywrócony."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Now then, the tournament is about to begin.\nAre you ready?",
+      "pl": "A więc, turniej zaraz się rozpocznie.\nCzy jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Are you ready?",
+      "pl": "Czy jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "What can I do for you?",
+      "pl": "W czym mogę ci pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Tell me about the tournament.",
+      "pl": "Opowiedz mi o tym turnieju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Now then, the tournament will be contested by eight participants.\nThe four winners from the first round will advance to the semifinals,\nand the two winners from there will face off in the finals.",
+      "pl": "Turniej rozgrywany będzie przez ośmiu uczestników. Czwórka\nzwycięzców pierwszej rundy przejdzie do półfinałów, a dwóch\nzwycięzców z półfinałów czeka finałowa potyczka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Leaving the arena is strictly prohibited until all matches have\nconcluded. Rest assured, our monks will provide light medical\ntreatment in between rounds, so you may fight with no worries.",
+      "pl": "Opuszczenie areny jest surowo zabronione, dopóki wszystkie\nwalki się nie zakończą. Spokojnie, nasi mnisi udzielą lekkiej\npomocy medycznej pomiędzy rundami, więc walcz bez zmartwień."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Is there anything else?",
+      "pl": "Czy coś jeszcze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "No, not yet.",
+      "pl": "Nie, jeszcze nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Once you're ready, please come speak to me again.",
+      "pl": "Gdy będziesz gotów, podejdź do mnie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Yeah, I'm ready.",
+      "pl": "Tak, jestem gotów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Very well. Please follow me...",
+      "pl": "Dobrze. Proszę, chodź za mną..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm ready.",
+      "pl": "Jestem gotów."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'm ready.",
+      "pl": "Jestem gotów."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'll participate in the tournament.",
+      "pl": "Wezmę udział w turnieju."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about the tournament.",
+      "pl": "Opowiedz mi o tym turnieju."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "I'll participate in the tournament.",
+      "pl": "Wezmę udział w turnieju."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about the tournament again.",
+      "pl": "Opowiedz mi o tym turnieju jeszcze raz."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zostaw to."
+    }
+  ]
+}

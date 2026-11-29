@@ -1,0 +1,1086 @@
+{
+  "file": "ougi.bin",
+  "count": 135,
+  "entries": [
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Essence of Terrain",
+      "pl": "Istota Terenu"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Mumyo Wasteland",
+      "pl": "Pustkowie Mumyo"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Essence of Jutte",
+      "pl": "Istota Jutte"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Essence of Parasol",
+      "pl": "Istota Parasola"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Essence of Smoking",
+      "pl": "Istota Palenia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Essence of Repeating Strikes",
+      "pl": "Istota Powtarzających się Ciosów"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Essence of Karate Chops",
+      "pl": "Istota Karatowych Uderzeń"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Essence of Pummeling",
+      "pl": "Istota Okładania"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Essence of Farm Implement",
+      "pl": "Istota Narzędzi Rolniczych"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Essence of Spear Throwing",
+      "pl": "Istota Rzutu Włócznią"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Essence of Herculean Drop",
+      "pl": "Istota Herkulesowego Uderzenia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Essence of Finishing",
+      "pl": "Istota Wykończenia"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Essence of Finishing (Sword)",
+      "pl": "Istota Wykończenia (Miecz)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Essence of Finishing (Greatsword)",
+      "pl": "Istota Wykończenia (Wielki Miecz)"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Shadow Stab",
+      "pl": "Ukryty Cios"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Oblivious Cat",
+      "pl": "Niewzruszony Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Spectacular Squirrel",
+      "pl": "Spektakularna Wiewiórka"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Ascending Fish",
+      "pl": "Wznosząca się Ryba"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Soundless Serpent",
+      "pl": "Bezszelestny Wąż"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 19,
+      "flg": 0,
+      "en": "Diving Swallow",
+      "pl": "Nurzająca się Jaskółka"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Snatching Kite",
+      "pl": "Chwytny Kanarek"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Raging Bull",
+      "pl": "Wściekły Byk"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Tatami Flip",
+      "pl": "Przewrót Tatami"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 23,
+      "flg": 0,
+      "en": "True Dual Sword Dance",
+      "pl": "Prawdziwy Podwójny Taniec Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Devastating Duo",
+      "pl": "Niszczycielski Duet"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Dancing Cat",
+      "pl": "Tańczący Kot"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Orochi Bladestorm",
+      "pl": "Sztorm Ostrzy Orochiego"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Enmei",
+      "pl": "Enmei"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Fly Swatter",
+      "pl": "Łapacz Much"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Monkey Drop",
+      "pl": "Upadek Małpy"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Karakuri Spin",
+      "pl": "Karakuri Wir"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Two Bones",
+      "pl": "Dwie Kości"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Dragon Catch",
+      "pl": "Chwyt Smoka"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Illusory Wolf",
+      "pl": "Iluzoryczny Wilk"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Flowing Stream",
+      "pl": "Płynący Strumień"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 35,
+      "flg": 0,
+      "en": "Strong Judgment",
+      "pl": "Silny Osąd"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Heavens Converge",
+      "pl": "Zbieg Niebios"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Dry Leaf Smash",
+      "pl": "Rozbijający Liść"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Unshackling Slash",
+      "pl": "Wyzwolenie Ciosem"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Swallow Drop",
+      "pl": "Lot Łąki"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Swordless Catch",
+      "pl": "Chwyt bez Miecza"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Bowl Crusher",
+      "pl": "Kruszący Kielich"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Fist Reversal",
+      "pl": "Odwrócenie Ciosu"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Shot Stopper",
+      "pl": "Blokada Strzały"
+    },
+    {
+      "col": 1,
+      "col_name": "ヒートアクション名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Swordless Justice",
+      "pl": "Bezmieczna Sprawiedliwość"
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 0,
+      "flg": 0,
+      "en": "Typically performed by making use of common structures such as walls,\nplatforms, and pillars, but can also be unleashed from high places like\nbridges, ledges, and stairways.\nThis fundamental technique of brawling offers endless possibilities when\nused with proper awareness of one's surroundings.",
+      "pl": "Wykorzystuje otoczenie – mury, platformy, filary – ale można ją\nwykonać także z wysokości, jak mosty, półki czy schody.\nPodstawowa technika walki, dająca nieskończone możliwości przy\nświadomym wykorzystaniu otoczenia."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 1,
+      "flg": 0,
+      "en": "A slap that concentrates all of one's fighting spirit into the palm.\nIts name refers to its power to banish an opponent's soul beyond the\nplane of unconsciousness to the \"Mumyo Wasteland,\" a realm of sheer\ndesolation.\nIt requires knowledge of which attacks leave enemies in a stunned state.",
+      "pl": "Uderzenie, w którym cała siła ducha wojownika koncentruje się w\ndłoni. Nazwa nawiązuje do mocy, jaką posiada, by zesłać duszę\nprzeciwnika w „Pustkowia Mumyo” – krainę całkowitej pustki.\nWymaga wiedzy, które ataki wprowadzają wrogów w stan oszołomienia."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 2,
+      "flg": 0,
+      "en": "Uses a jutte or similar one-handed weapon to disarm and strike an enemy.",
+      "pl": "Używa jutte lub podobnej broni jednoręcznej, by rozbroić i uderzyć\nprzeciwnika."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 3,
+      "flg": 0,
+      "en": "Catches an opponent's sword with a parasol, then closes it around the\nblade and throws them to the ground.\nAn elegant technique well-suited for the streets of Gion.",
+      "pl": "Chwyta ostrze przeciwnika parasolem, zamyka je wokół\nniego i rzuca nim na ziemię.\nElegancka technika, idealna na ulice Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 4,
+      "flg": 0,
+      "en": "Places the lit end of a kiseru down onto an enemy's head, then strikes\nthem in the stomach and face once the heat breaks their focus.\nA stylish technique born on the streets of Gion.",
+      "pl": "Przyklada rozżarzony koniec kiseru do głowy wroga, a\npotem uderza go w brzuch i twarz, gdy ten traci\nkoncentrację.\nStylowa technika, zrodzona na ulicach Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 5,
+      "flg": 0,
+      "en": "Repeatedly bashes an opponent over the head with a one-handed weapon.\nThis highly versatile technique makes use of whatever is on hand.",
+      "pl": "Powtarzanie uderzeń w głowę przeciwnika bronią\nw jednej ręce.\nTa niezwykle wszechstronna technika wykorzystuje\ndostępne pod ręką przedmioty."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 6,
+      "flg": 0,
+      "en": "A brutal yet ingenious technique.\nSticks a pot or similar object onto an enemy's head, spins it around with\nopen-hand strikes, then finally destroys it with a devastating chop.",
+      "pl": "Brutalna, lecz pomysłowa technika.\nNakłada wrogowi na głowę garnek lub podobny przedmiot,\nrozpędza go uderzeniami dłoni, a na koniec niszczy\nzmiażdżającym ciosem."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 7,
+      "flg": 0,
+      "en": "Slams an object onto an enemy's head, then unleashes a flurry of punches\nto the stomach before finishing with a hook to the face.",
+      "pl": "Uderza przedmiotem w głowę wroga, a następnie\nwyprowadza serię ciosów w brzuch, kończąc hakiem\nw twarz."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 8,
+      "flg": 0,
+      "en": "Staggers an opponent with a kick, then slides a long pole between their\nlegs and swings it upward to launch them into the air.\n\nA technique learned during a bygone year of respite.",
+      "pl": "Osłabia przeciwnika kopnięciem, po czym wsuwa\ndługi kij między jego nogi i podrzuca go w górę.\nTechnika poznana za dawnych, spokojnych czasów."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 9,
+      "flg": 0,
+      "en": "Drives a spear or staff into an enemy's torso and hurls them overhead.",
+      "pl": "Wbija włócznię lub laskę w tors wroga i rzuca nim\nprzez głowę."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 10,
+      "flg": 0,
+      "en": "Uses the weight of a heavy object to deliver a crushing blow.",
+      "pl": "Wykorzystuje ciężar przedmiotu, by zadać miażdżący\ncios."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 11,
+      "flg": 0,
+      "en": "This brutal follow-up stomps a downed enemy or launches them with a kick.",
+      "pl": "Brutalny atak wykończeniowy na powalonego wroga lub\npodrzuca go w powietrze."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 12,
+      "flg": 0,
+      "en": "Sure to finish off a downed enemy.\nPerformed while wielding a tachi or katana.",
+      "pl": "Zapewnia wykończenie powalonego wroga.\nWykonuje się, dzierżąc tachi lub katany."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 13,
+      "flg": 0,
+      "en": "This devastating follow-up uses a greatsword's immense weight to strike\nterror into a downed enemy.",
+      "pl": "Niszczycielski atak wykończeniowy, wykorzystujący\nimponującą wagę miecza, by wzbudzić grozę w\npowalonego wroga."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 14,
+      "flg": 0,
+      "en": "Impales an enemy through a shoji.\nA secret technique useful when enemies are approaching indoors.",
+      "pl": "Przebija wroga przez shoji.\nTajemna technika przydatna, gdy wrogowie zbliżają\nsię w pomieszczeniach."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 15,
+      "flg": 0,
+      "en": "Takes advantage of an opponent's reckless charge.\nPerformed when an enemy attacks from behind.",
+      "pl": "Wykorzystuje nieostrożny atak przeciwnika.\nWykonuje się, gdy wróg atakuje od tyłu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 16,
+      "flg": 0,
+      "en": "Distracts opponents with something flying overhead, thereby creating an\nopening to attack.\nPerformed on an enemy keeping their distance.",
+      "pl": "Rozprasza przeciwników lecącym przedmiotem, tworząc\ntym samym okazję do ataku.\nWykonuje się na wroga trzymającego dystans."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 17,
+      "flg": 0,
+      "en": "Evokes the beauty of a fish leaping up to devour its prey.\nPerformed while rolling forward.",
+      "pl": "Naśladuje piękno ryby wyskakującej z wody, by\npożreć zdobycz.\nWykonuje się podczas przewrotu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 18,
+      "flg": 0,
+      "en": "Seizes opponents in the blink of an eye.\nPerformed on an enemy who is about to stand up or otherwise\nincapacitated.",
+      "pl": "Chwyta przeciwników w mgnieniu oka.\nWykonuje się na wrogu, który zamierza wstać lub jest\ninaczej unieruchomiony."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 19,
+      "flg": 0,
+      "en": "Mimics a swallow's sudden powerful dives from great heights.\nPerformed while falling off raised or high ledges.",
+      "pl": "Naśladuje gwałtowne, lotne pikowanie jaskółki z dużej wysokości.\nWykonane podczas spadania z podwyższenia lub krawędzi."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 20,
+      "flg": 0,
+      "en": "Recreates the way a kite ensnares its prey and carries it into the sky.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Odtwarza sposób, w jaki latawiec chwyta zdobycz i unosi ją w niebo.\nWykonane, gdy napastuje cię od frontu przeciwnik posługujący się mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 21,
+      "flg": 0,
+      "en": "After building up power, release it in an explosive charge like a bull.\nPerformed with full Heat and an enemy some distance away.\n\nBuilding up power with <Sign:2> increases the potency of the final attack.",
+      "pl": "Po zgromadzeniu energii uwolnij ją w wybuchowym szarżowaniu niczym rozwścieczony byk.\nWykonane przy pełnym pasku Heat i wrogim przeciwniku w pewnej odległości.\n\nZwiększanie mocy za pomocą <Sign:2> wzmacnia ostateczny atak."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 22,
+      "flg": 0,
+      "en": "The kodachi flips up a tatami mat, then the tachi is used to stab both the\nmat and an enemy...\nA practical technique usable only when wielding dual swords.",
+      "pl": "Kodachi podrzuca matę tatami, a następnie tachi przebija zarówno matę, jak i wroga...\nPraktyczna technika dostępna tylko podczas posługiwania się dwoma mieczami."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 23,
+      "flg": 0,
+      "en": "Inspired by a yujo's graceful practice dance with dual fans.\nPerformed when two enemies are near.",
+      "pl": "Natchniona wdzięczną praktyką taneczną yujo z użyciem dwóch wachlarzy.\nWykonane, gdy w pobliżu znajdują się dwaj wrogowie."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 24,
+      "flg": 0,
+      "en": "Inspired by the sight of a farmer pinned against a tree by a bull's horns.\nPerformed on an enemy with their back to a wall.",
+      "pl": "Natchniona widokiem rolnika przyciśniętego do drzewa przez rogi byka.\nWykonane na wrogu, który ma plecami do ściany."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 25,
+      "flg": 0,
+      "en": "Mimics a cat's skillful leaps and bounds.\nPerformed while running at an enemy from a distance.",
+      "pl": "Naśladuje zwinne skoki i podskoki kota.\nWykonane podczas biegu w kierunku wroga z dystansu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 26,
+      "flg": 0,
+      "en": "Ferociously attacks an enemy like Yamata no Orochi in the picture story.\nPerformed when an enemy is close by.",
+      "pl": "Zdziczałym atakiem napada na wroga niczym Yamata no Orochi z opowieści obrazkowej.\nWykonane, gdy wróg znajduje się w pobliżu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 27,
+      "flg": 0,
+      "en": "The spirit of Sitting Buddha \"Daruma\" was embodied by a dog who never\nleft his circle! It inspired a new lethal sword technique, performed with full\nHeat and an enemy some distance away.\n\nLosing focus while drawing the circle will cause the move to fail.",
+      "pl": "Duch Siedzącego Buddy „Daruma” ucieleśnił się w psie, który nigdy nie\nopuszczał swojego kręgu! Natchnął nową, śmiertelną technikę miecza, wykonywaną przy pełnym\npasku Heat i wrogu w pewnej odległości.\n\nUtrata koncentracji podczas rysowania kręgu spowoduje niepowodzenie ruchu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 28,
+      "flg": 0,
+      "en": "Channels the art of squishing a fly as soon as it lands.\nPerformed when an enemy is near a wall.",
+      "pl": "Wykorzystuje sztukę miażdżenia muchy zaraz po wylądowaniu.\nWykonane, gdy wróg znajduje się w pobliżu ściany."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 29,
+      "flg": 0,
+      "en": "Adapted from the flashy performance of a pole vaulting monkey.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Zaadaptowana z efektownego występu małpy skaczącej z tyczką.\nWykonane, gdy napastuje cię od frontu przeciwnik posługujący się mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 30,
+      "flg": 0,
+      "en": "Inspired by a karakuri (mechanism) powered by the dropping, rolling,\nand launching of balls.\nPerformed with full Heat.",
+      "pl": "Natchniona karakuri (mechanizmem) zasilanym spadającymi, toczącymi się\ni wystrzeliwanymi kulami.\nWykonane przy pełnym pasku Heat."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 31,
+      "flg": 0,
+      "en": "Reinvents a dog's trick of catching two bones with his mouth.\nPerformed when a sword-wielding enemy attacks from the front.",
+      "pl": "Odtwarza sztuczkę psa, który łapie w pysk dwie kości.\nWykonane, gdy napastuje cię od frontu przeciwnik posługujący się mieczem."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 32,
+      "flg": 0,
+      "en": "Recreates a little girl's accidentally brilliant rolling throw.\nPerformed against a guarding enemy.",
+      "pl": "Odtwarza przypadkowo genialny rzut toczący małej dziewczynki.\nWykonane przeciwko broniącemu się wrogowi."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 33,
+      "flg": 0,
+      "en": "Move fluidly between opponents like a wolf scaling a cliff.\nPerformed while running towards a group of enemies.",
+      "pl": "Płynnie przemieszczaj się między przeciwnikami niczym wilk wspinający się po klifie.\nWykonane podczas biegu w kierunku grupy wrogów."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 34,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nUsable when wielding one sword against a formidable foe.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tego pod przewodnictwem En no Ozumy.\nNazwa oddaje hołd ogromnej mocy, którą pomógł on stworzyć.\nDostępne podczas posługiwania się jednym mieczem przeciwko potężnemu wrogowi.\nJeśli brakuje ci wystarczającej ilości Heat, szybko naciskaj <Sign:5>, aby naładować pasek Heat\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 35,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nUsable when wielding a greatsword against a formidable foe.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tej techniki pod przewodnictwem En no Ozumy.\nJej nazwa oddaje ogromną moc, w której stworzeniu pomógł.\nMożna jej użyć, posługując się mieczem dwuręcznym przeciw potężnemu wrogowi.\nJeśli brakuje ci wystarczającej energii, szybko naciśnij <Sign:5>, aby ją naładować\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 36,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nUsable when wielding dual swords against a formidable foe.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tej techniki pod przewodnictwem En no Ozumy.\nJej nazwa oddaje ogromną moc, w której stworzeniu pomógł.\nMożna jej użyć, posługując się dwoma mieczami przeciw potężnemu wrogowi.\nJeśli brakuje ci wystarczającej energii, szybko naciśnij <Sign:5>, aby ją naładować\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 37,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nIt was invented for a battle against Hozoin Inshun.\nUnleash it to turn the tide of battle.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tej techniki pod przewodnictwem En no Ozumy.\nJej nazwa oddaje ogromną moc, w której stworzeniu pomógł.\nZostała stworzona do walki z Hozoin Inshunem.\nUżyj jej, by odwrócić losy bitwy.\nJeśli brakuje ci wystarczającej energii, szybko naciśnij <Sign:5>, aby ją naładować\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 38,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nIt was invented for a battle against Shishido Baiken.\nUnleash it to turn the tide of battle.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tej techniki pod przewodnictwem En no Ozumy.\nJej nazwa oddaje ogromną moc, w której stworzeniu pomógł.\nZostała stworzona do walki z Shishido Baikenem.\nUżyj jej, by odwrócić losy bitwy.\nJeśli brakuje ci wystarczającej energii, szybko naciśnij <Sign:5>, aby ją naładować\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 39,
+      "flg": 0,
+      "en": "Learned under the guidance of En no Ozuma.\nThe name honors the immense power he helped create.\nIt was invented for a battle against Sasaki Kojiro.\nUnleash it to turn the tide of battle.\nIf you lack sufficient Heat, rapidly press <Sign:5> to build up your Heat\nbefore the time limit expires.",
+      "pl": "Nauczyłeś się tej techniki pod przewodnictwem En no Ozumy.\nJej nazwa oddaje ogromną moc, w której stworzeniu pomógł.\nZostała stworzona do walki z Sasaki Kojiro.\nUżyj jej, by odwrócić losy bitwy.\nJeśli brakuje ci wystarczającej energii, szybko naciśnij <Sign:5>, aby ją naładować\nprzed upływem czasu."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 40,
+      "flg": 0,
+      "en": "Disarm a sword-wielding opponent and turn the tide of battle in your favor.\nExecute it the moment a sword-wielding enemy lunges to attack.",
+      "pl": "Rozbrój przeciwnika posługującego się mieczem i odwróć losy bitwy na swoją korzyść.\nWykonaj ją w momencie, gdy uzbrojony wróg rusza do ataku."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 41,
+      "flg": 0,
+      "en": "Turn an attacker's momentum against them by grappling and redirecting\nthem headfirst into a rock or another low-lying object behind you.",
+      "pl": "Wykorzystaj impet atakującego, chwyć go i skieruj głową w skałę lub inny niski obiekt za sobą."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 42,
+      "flg": 0,
+      "en": "Wait for an enemy to attack unarmed and respond with a flowing counter.\nA quintessential secret technique of the Gion Martial Arts Dojo.",
+      "pl": "Poczekaj, aż wróg zaatakuje bez broni, i odpowiedz płynnym kontratakiem.\nKluczowa tajna technika Dojo Sztuk Walki Gion."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 43,
+      "flg": 0,
+      "en": "Komaki devised this technique to counter matchlock-wielding opponents.\nUse it before an enemy fires their gun.",
+      "pl": "Komaki opracował tę technikę, by kontrować przeciwników posługujących się arkabuzami.\nUżyj jej, zanim wróg odda strzał."
+    },
+    {
+      "col": 3,
+      "col_name": "ヒートアクション説明",
+      "idx": 44,
+      "flg": 0,
+      "en": "The ultimate secret technique of the Gion Martial Arts Dojo.\nIt converts a non-lethal disarmament into a deadly piercing strike.\nUsable only in the most dire of circumstances, this forbidden \nmaneuver is intertwined with the souls of Komaki and Shibusawa.",
+      "pl": "Najwyższa tajna technika Dojo Sztuk Walki Gion.\nPrzekształca nieśmiertelne rozbrojenie w śmiertelny, przeszywający cios.\nMożna jej użyć tylko w najtrudniejszych okolicznościach, a jej wykonanie jest splecione z duszami Komakiego i Shibusawy."
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 0,
+      "flg": 0,
+      "en": "1. Grab an enemy with <Sign:0>\n2. Press <Sign:1> near a wall",
+      "pl": "1. Chwyć wroga za pomocą <Sign:0>\n2. Naciśnij <Sign:1> w pobliżu ściany"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 1,
+      "flg": 0,
+      "en": "1. When the <Color:109,193,240,255>Heat Gauge<Color:Default> is full\n2. Press <Sign:1> near a stunned enemy while unarmed",
+      "pl": "1. Gdy <Color:109,193,240,255>wskaźnik energii<Color:Default> jest pełny\n2. Naciśnij <Sign:1> w pobliżu ogłuszonego wroga, będąc bez broni"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 2,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a long one-handed weapon",
+      "pl": "1. Naciśnij <Sign:1>, trzymając w ręku długą broń jednoręczną"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 3,
+      "flg": 0,
+      "en": "1. With a parasol in hand\n2. Press <Sign:1> when attacked with a sword",
+      "pl": "1. Trzymając w ręku parasol\n2. Naciśnij <Sign:1> podczas ataku mieczem"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 4,
+      "flg": 0,
+      "en": "1. Press <Sign:1> with a kiseru in hand",
+      "pl": "1. Naciśnij <Sign:1>, trzymając w ręku kiseru"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 5,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a large one-handed weapon",
+      "pl": "1. Naciśnij <Sign:1>, trzymając w ręku dużą broń jednoręczną"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 6,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a two-handed weapon\n※ <Color:240,240,109,255>More likely to trigger with jar-like objects<Color:Default>",
+      "pl": "1. Naciśnij <Sign:1> trzymając broń oburęczną\n※ <Color:240,240,109,255>Większa szansa na aktywację z przedmiotami przypominającymi naczynia<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 7,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a two-handed weapon\n※ <Color:240,240,109,255>More likely to trigger with box-like objects<Color:Default>",
+      "pl": "1. Naciśnij <Sign:1> trzymając broń oburęczną\n※ <Color:240,240,109,255>Większa szansa na aktywację z przedmiotami przypominającymi skrzynie<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 8,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a pole-like weapon",
+      "pl": "1. Naciśnij <Sign:1> trzymając broń długą"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 9,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a spear or staff",
+      "pl": "1. Naciśnij <Sign:1> trzymając włócznię lub laskę"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 10,
+      "flg": 0,
+      "en": "1. Press <Sign:1> while holding a heavy two-handed weapon\n※ <Color:240,240,109,255>Such weapons have a 3-swing combo with<Color:Default> <Sign:2>",
+      "pl": "1. Naciśnij <Sign:1> trzymając ciężką broń oburęczną\n※ <Color:240,240,109,255>Taka broń wykonuje trójdzielny atak z <Sign:2><Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 11,
+      "flg": 0,
+      "en": "1. While unarmed\n2. Press <Sign:1> near a downed enemy",
+      "pl": "1. Bez broni\n2. Naciśnij <Sign:1> w pobliżu powalonego wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 12,
+      "flg": 0,
+      "en": "1. While wielding a sword\n2. Press <Sign:1> near a downed enemy",
+      "pl": "1. Trzymając miecz\n2. Naciśnij <Sign:1> w pobliżu powalonego wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 13,
+      "flg": 0,
+      "en": "1. While wielding a greatsword\n2. Press <Sign:1> near a downed enemy",
+      "pl": "1. Trzymając odachi\n2. Naciśnij <Sign:1> w pobliżu powalonego wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 14,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Press <Sign:1> with an enemy on the other side of a shoji",
+      "pl": "1. Z wysuniętym mieczem\n2. Naciśnij <Sign:1> gdy wróg jest po drugiej stronie shoji"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 15,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Press <Sign:1> when an enemy attacks from behind",
+      "pl": "1. Z wysuniętym mieczem\n2. Naciśnij <Sign:1> gdy wróg atakuje od tyłu"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 16,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Hold <Sign:4> far from an enemy and press <Sign:1>",
+      "pl": "1. Z wysuniętym mieczem\n2. Przytrzymaj <Sign:4> z dala od wroga i naciśnij <Sign:1>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 17,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Roll forward with (<Sign:3>→<Sign:3>)\n3. Press <Sign:1> when close to an enemy\n※ <Color:240,240,109,255>Does not trigger with sideways or backward rolls<Color:Default>",
+      "pl": "1. Z wysuniętym mieczem\n2. Wykonaj unik do przodu (<Sign:3>→<Sign:3>)\n3. Naciśnij <Sign:1> gdy znajdziesz się blisko wroga\n※ <Color:240,240,109,255>Nie działa z unikami bocznymi lub do tyłu<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 18,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Press <Sign:1> far from a stunned or standing up enemy",
+      "pl": "1. Z wysuniętym mieczem\n2. Naciśnij <Sign:1> z dala od ogłuszonego lub podnoszącego się wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 19,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Run off an elevated ledge\n3. Press <Sign:1> while falling onto an enemy",
+      "pl": "1. Z wysuniętym mieczem\n2. Zeskocz z podwyższenia\n3. Naciśnij <Sign:1> podczas spadania na wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 20,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. Press <Sign:1> when an enemy attacks from the front\n※ <Color:240,240,109,255>The enemy must be attacking with a sword<Color:Default>",
+      "pl": "1. Z wysuniętym mieczem\n2. Naciśnij <Sign:1> gdy wróg atakuje od przodu\n※ <Color:240,240,109,255>Wrog musi atakować mieczem<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 21,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. When the <Color:109,193,240,255>Heat Gauge<Color:Default> is full\n3. Press <Sign:1> far from an enemy",
+      "pl": "1. Z wysuniętym mieczem\n2. Gdy <Color:109,193,240,255>Wskaźnik Rozgrzewki<Color:Default> jest pełny\n3. Naciśnij <Sign:1> z dala od wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 22,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. When standing on a tatami mat\n3. Press <Sign:1> when an enemy attacks",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Stojąc na tatami\n3. Naciśnij <Sign:1>, gdy wróg atakuje"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 23,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. Press <Sign:1> when two enemies are in front or flanking",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Naciśnij <Sign:1>, gdy przed tobą lub po bokach znajdują się dwaj wrogowie"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 24,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. Press <Sign:1> when an enemy is against a wall\n※ <Color:240,240,109,255>Can only be performed on sword-wielding enemies<Color:Default>",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Naciśnij <Sign:1>, gdy wróg stoi przy ścianie\n※ <Color:240,240,109,255>Można wykonać tylko na wrogach posługujących się mieczem<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 25,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. Press <Sign:1> while running towards an enemy",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Naciśnij <Sign:1> podczas biegu w stronę wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 26,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. Press <Sign:1> near an enemy",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Naciśnij <Sign:1> w pobliżu wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 27,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. When the <Color:109,193,240,255>Heat Gauge<Color:Default> is full\n3. Press <Sign:1> far from an enemy",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Gdy <Color:109,193,240,255>Wskaźnik Rozgrzewki<Color:Default> jest pełny\n3. Naciśnij <Sign:1> z daleka od wroga"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 28,
+      "flg": 0,
+      "en": "1. With a greatsword drawn\n2. Press <Sign:1> when an enemy is near a wall",
+      "pl": "1. Przy wysuniętym odachi\n2. Naciśnij <Sign:1>, gdy wróg znajduje się blisko ściany"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 29,
+      "flg": 0,
+      "en": "1. With a greatsword drawn\n2. Press <Sign:1> when an enemy attacks from the front\n※ <Color:240,240,109,255>The enemy must be attacking with a sword<Color:Default>",
+      "pl": "1. Przy wysuniętym odachi\n2. Naciśnij <Sign:1>, gdy wróg atakuje z przodu\n※ <Color:240,240,109,255>Wróg musi atakować mieczem<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 30,
+      "flg": 0,
+      "en": "1. With a greatsword drawn\n2. Press <Sign:1> When the <Color:109,193,240,255>Heat Gauge<Color:Default> is full",
+      "pl": "1. Przy wysuniętym odachi\n2. Naciśnij <Sign:1>, gdy <Color:109,193,240,255>Wskaźnik Rozgrzewki<Color:Default> jest pełny"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 31,
+      "flg": 0,
+      "en": "1. With a shortsword drawn\n2. Press <Sign:1> when an enemy attacks from the front\n※ <Color:240,240,109,255>The enemy must be attacking with a sword<Color:Default>",
+      "pl": "1. Przy wysuniętej wakizashi\n2. Naciśnij <Sign:1>, gdy wróg atakuje z przodu\n※ <Color:240,240,109,255>Wróg musi atakować mieczem<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 32,
+      "flg": 0,
+      "en": "1. With a shortsword drawn\n2. Press <Sign:1> when an enemy is guarding",
+      "pl": "1. Przy wysuniętej wakizashi\n2. Naciśnij <Sign:1>, gdy wróg się broni"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 33,
+      "flg": 0,
+      "en": "1. With a shortsword drawn\n2. Press <Sign:1> while running towards four enemies",
+      "pl": "1. Przy wysuniętej wakizashi\n2. Naciśnij <Sign:1> podczas biegu w stronę czwórki wrogów"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 34,
+      "flg": 0,
+      "en": "1. With a single sword drawn\n2. When a strong opponent has lost some health",
+      "pl": "1. Przy wysuniętej katanie\n2. Gdy silny przeciwnik straci część zdrowia"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 35,
+      "flg": 0,
+      "en": "1. With a greatsword drawn\n2. When a strong opponent has lost some health",
+      "pl": "1. Przy wysuniętym odachi\n2. Gdy silny przeciwnik straci część zdrowia"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 36,
+      "flg": 0,
+      "en": "1. With dual swords drawn\n2. When a strong opponent has lost some health",
+      "pl": "1. Przy dwóch wysuniętych katanach\n2. Gdy silny przeciwnik straci część zdrowia"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 37,
+      "flg": 0,
+      "en": "1. When fighting Hozoin Inshun\n2. With a single sword drawn\n3. Withstand Inshun's onslaught and this will activate\n    after wearing him down",
+      "pl": "1. Podczas walki z Hozoin Inshunem\n2. Przy wysuniętej katanie\n3. Wytrzymaj natarcie Inshuna, a aktywuje się\n    po jego osłabieniu"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 38,
+      "flg": 0,
+      "en": "1. When fighting Shishido Baiken\n2. With dual swords drawn\n3. Withstand Baiken's onslaught and this will activate\n    after wearing him down",
+      "pl": "1. Podczas walki z Shishido Baiken\n2. Przy odciągniętych dwóch mieczach\n3. Wytrzymaj jego natarcie, a aktywuje się po\nosłabieniu go."
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 39,
+      "flg": 0,
+      "en": "1. When fighting Sasaki Kojiro\n2. With dual swords drawn\n3. Withstand Kojiro's onslaught and this will activate\n    after wearing him down",
+      "pl": "1. Podczas walki z Sasaki Kojiro\n2. Przy odciągniętych dwóch mieczach\n3. Wytrzymaj natarcie Kojiro, a aktywuje się po\nosłabieniu go."
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 40,
+      "flg": 0,
+      "en": "1. While unarmed\n2. Press <Sign:1> when an enemy attacks from the front\n※ <Color:240,240,109,255>The enemy must be attacking with a sword<Color:Default>",
+      "pl": "1. Bez broni w ręku\n2. Naciśnij <Sign:1>, gdy wróg atakuje od przodu\n※ <Color:240,240,109,255>Wróg musi atakować mieczem<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 41,
+      "flg": 0,
+      "en": "1. While unarmed\n2. When in front of a knee-high platform\n3. Press <Sign:1> while between an enemy and the platform",
+      "pl": "1. Bez broni w ręku\n2. Gdy znajdujesz się przed platformą o wysokości kolana\n3. Naciśnij <Sign:1>, stając między wrogiem a platformą"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 42,
+      "flg": 0,
+      "en": "1. While unarmed\n2. Press <Sign:1> when an enemy attacks\n※ <Color:240,240,109,255>The technique changes depending on direction<Color:Default>\n※ <Color:240,240,109,255>The enemy must be attacking unarmed<Color:Default>",
+      "pl": "1. Bez broni w ręku\n2. Naciśnij <Sign:1>, gdy wróg atakuje\n※ <Color:240,240,109,255>Technika zmienia się w zależności od kierunku<Color:Default>\n※ <Color:240,240,109,255>Wróg musi atakować bez broni<Color:Default>"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 43,
+      "flg": 0,
+      "en": "1. While unarmed\n2. Press <Sign:1> near an enemy with a firearm",
+      "pl": "1. Bez broni w ręku\n2. Naciśnij <Sign:1> w pobliżu wroga z bronią palną"
+    },
+    {
+      "col": 4,
+      "col_name": "ヒートアクション起動条件",
+      "idx": 44,
+      "flg": 0,
+      "en": "1. While unarmed\n2. When the <Color:240,240,109,255>Health Gauge<Color:Default> is <Color:240,109,109,255>flashing red<Color:Default>\n3. Press <Sign:1> when an enemy attacks from the front\n※ <Color:240,240,109,255>The enemy must be attacking with a sword<Color:Default>",
+      "pl": "1. Bez broni w ręku\n2. Gdy <Color:240,240,109,255>wskaźnik zdrowia<Color:Default> miga na\n   <Color:240,109,109,255>czerwono<Color:Default>\n3. Naciśnij <Sign:1>, gdy wróg atakuje od przodu\n※ <Color:240,240,109,255>Wróg musi atakować mieczem<Color:Default>"
+    }
+  ]
+}

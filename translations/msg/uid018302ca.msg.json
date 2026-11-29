@@ -1,0 +1,69 @@
+{
+  "file": "uid018302ca.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Heinosuke",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 79,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...You're Heinosuke, aren't you?",
+      "pl": "...Jesteś Heinosuke, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Yeah... That's right.\n...At last, I'm free from my destiny as a killer.\nI suppose... I ought to thank you...",
+      "pl": "...Tak... To prawda.\n...Wreszcie jestem wolny od swojego losu zabójcy.\nWydaje się, że powinienem ci podziękować..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...My sword... I want you to take it...\nWill you master it... or will it master you?\nThat... is the question...",
+      "pl": "...Mój miecz... Chcę, żebyś go przyjął...\nZapanujesz nad nim... czy to on zapanuje nad tobą?\nTo... jest pytanie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got the <Color:255,255,200,255>Mortal Blade<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Śmiertelny Ostrz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Aha! That's definitely \"Heinosuke of Karasuya\"!\nThe town can rest easy now, thanks to you!\nHere's your reward! Please accept it!",
+      "pl": "Aha! To na pewno \"Heinosuke z Karasuyi\"!\nMiasteczko może teraz odetchnąć z ulgą dzięki tobie!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

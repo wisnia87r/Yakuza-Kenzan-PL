@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000000.msg",
+  "speakers_hint": [
+    "Insecure Husband"
+  ],
+  "line_count": 6,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, hey!\nYou're the one who's been sweet-talkin' my wife, ain't ya?",
+      "pl": "Hej, hej!\nTo ty podrywasz moją żonę, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Save the excuses! I'm gonna bash your head in!!!",
+      "pl": "Oszczędź wymówek! Rozbiję ci czaszkę!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "S-Sorry!! I had the wrong guy!\nSomeone as good-lookin' as you would never go for my wife!!",
+      "pl": "P-Przepraszam!! Pomyliłem cię!\nTaki przystojniak jak ty nie spoglądałby na moją żonę!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "P-Please take this and forgive me...",
+      "pl": "P-Proszę, weź to na przebaczenie..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "S-Sorry!! I had the wrong guy!",
+      "pl": "P-Przepraszam!! Pomyliłem cię!"
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+  "file": "uid00b00040.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Ticket Taker",
+    "Kiryu"
+  ],
+  "line_count": 140,
+  "word_count": 1382,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Oh! This is the circus!",
+      "pl": "Och! To cyrk!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Come on! Let's go inside.\nI heard there was a snake show running.\nI'd love to see it...",
+      "pl": "Chodź! Wejdźmy do środka.\nSłyszałem, że grają pokaz z wężami.\nChciałbym go bardzo zobaczyć..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Welcome! Come in!\nCheck out our misemono, where we've assembled rare acts from all\nover the world, east and west, past and present! Don't miss it!",
+      "pl": "Witajcie! Zapraszamy! Sprawdźcie nasze *misemono*, gdzie\nzgromadziliśmy rzadkie atrakcje z całego świata, ze wschodu\ni zachodu, przeszłości i teraźniejszości! Nie przegapcie tego!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Would you like to see a show, sir?\nIt'll be just 100文 for the two of you!\nNow then, what would you like to see?",
+      "pl": "Czy panowie chcieliby obejrzeć przedstawienie?\nBilet dla was obojga będzie kosztował tylko 100文!\nNo więc, co byście chcieli zobaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "A captivating nude dance that bares her voluptuous figure!\nIt's a performance that'll leave you dizzy with desire!",
+      "pl": "Zapierający dech w piersiach taniec nagości, ukazujący jej\npełne kształty!\nTo występ, który przyprawi was o zawrót głowy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100文.\nWchodźcie, wchodźcie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Tak! Oczywiście! Czy macie bilety?\nJako bonus wpuszczę was za darmo!\nPozwólcie, że zaprowadzę was do środka!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmę teraz te 100文!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "This seductive beauty will send you into dreamland with her\nmesmerizing dance!",
+      "pl": "Ta uwodzicielska piękność przeniesie was w krainę snów\nswoim\nzachwycającym tańcem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100文.\nWchodźcie, wchodźcie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Tak! Oczywiście! Czy macie bilety?\nJako bonus wpuszczę was za darmo!\nPozwólcie, że zaprowadzę was do środka!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmę teraz te 100文!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "A truly extraordinary genius monkey will astound you with its\nbreathtaking tricks!",
+      "pl": "Prawdziwie niezwykła, genialna małpka zachwyci was swoim\nzdumiewającym pokazem sztuczek!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100文.\nWchodźcie, wchodźcie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Tak! Oczywiście! Macie bilety?\nJako bonus wpuszczę was za darmo!\nPozwólcie, że was zaprowadzę do środka!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmę teraz te 100 mon!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "You'll be absolutely shocked by the terrifying diet of a woman\nwho eats snakes!",
+      "pl": "Będziecie w szoku, widząc przerażającą dietę kobiety,\nktóra je węże!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Owszem! Naturalnie! Czy macie bilety?\nJako bonus wpuszczę was obu za darmo!\nPozwólcie, że was zaprowadzę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 50,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Owszem! Naturalnie!\nPrzyjmuję teraz te 100 mon!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "The sheer intensity of a man breathing fire as easily as he breathes\nair will make you piss yourself!",
+      "pl": "Sam widok, jak człowiek z łatwością zionie ogniem,\njak oddycha, zmrozi ci krew w żyłach!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 53,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 54,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 55,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Owszem! Naturalnie! Czy macie bilety?\nJako bonus wpuszczę was obu za darmo!\nPozwólcie, że was zaprowadzę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 57,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Owszem! Naturalnie!\nPrzyjmuję teraz te 100 mon!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 59,
+      "en": "Witness the magnificent sword dance of one of the greatest\nswordsmen in history!",
+      "pl": "Zobaczcie wspaniały taniec miecza jednego z największych\nmieczników w historii!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 60,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 100 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 61,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 62,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Owszem! Naturalnie! Czy macie bilety?\nJako bonus wpuszczę was obu za darmo!\nPozwólcie, że was zaprowadzę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 64,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Owszem! Naturalnie!\nPrzyjmuję teraz sto mon!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 66,
+      "en": "Two glistening bodies entwined, bursting with energy...\nCome experience this thrilling adult performance!!",
+      "pl": "Dwa lśniące ciała splecione w gorącym uścisku, pulsujące\nenergią...\nPrzeżyjcie to ekscytujące przedstawienie dla dorosłych!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 67,
+      "en": "The fee will be 100文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi sto mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 68,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 69,
+      "en": "Yes! Of course! Do you have a ticket?\nAs a bonus, I'll let the two of you in free!\nNow, let me show you inside!",
+      "pl": "Owszem! Naturalnie! Czy macie bilety?\nJako bonus wpuszczę was obu za darmo!\nPozwólcie, że was zaprowadzę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 71,
+      "en": "Yes! Of course!\nI'll take the 100文 now!",
+      "pl": "Owszem! Naturalnie!\nPrzyjmuję teraz sto mon!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 73,
+      "en": "Huh? Sir, don't you have enough cash on you?\nCome back when you have enough!",
+      "pl": "Ech? Panie, czy nie macie dość gotówki?\nWróćcie, kiedy będziecie mieli!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 74,
+      "en": "What the hell!? We're just going to leave without seeing anything!?\n...Even after coming all this way to Kyo...\nWhat a shame...",
+      "pl": "Co do diabła!? Mamy po prostu tak odjechać, nie zobaczywszy\nniczego!? ...Po tak długiej podróży do Kioto... Jaka szkoda..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 75,
+      "en": "(Am I really sure about this?\n I might upset the old man...)",
+      "pl": "(Czy jestem tego pewien?\n Mogę narazić się staruszkowi...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 76,
+      "en": "That's too bad...\nDon't be a stranger, sir!",
+      "pl": "Szkoda tego...\nNie bądź obcy, panie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 77,
+      "en": "What the hell!? We're just going to leave without seeing anything!?\n...Even after coming all this way to Kyo...\nWhat a shame...",
+      "pl": "Co do diabła!? Mamy po prostu tak odjechać, nie zobaczywszy\nniczego!? ...Po tak długiej podróży do Kioto... Jaka szkoda..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Welcome! Come in!\nCheck out our misemono, where we've assembled rare acts from all\nover the world, east and west, past and present! Don't miss it!",
+      "pl": "Witajcie! Zapraszamy! Odwiedźcie nasz misemono, gdzie\nzgromadziliśmy rzadkie występy z całego świata, ze wschodu\ni zachodu, przeszłości i teraźniejszości! Nie przegapcie tego!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "(This isn't the time to watch a show...\n I have to show this old man around.)",
+      "pl": "(Teraz nie czas na przedstawienia...\nMuszę pokazać temu staruszkowi okolice.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "Welcome! Come in!\nCheck out our misemono, where we've assembled rare acts from all\nover the world, east and west, past and present! Don't miss it!",
+      "pl": "Witajcie! Zapraszamy! Odwiedźcie nasz misemono, gdzie\nzgromadziliśmy rzadkie występy z całego świata, ze wschodu\ni zachodu, przeszłości i teraźniejszości! Nie przegapcie tego!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "Would you like to see a show, sir?\nIt's only 50文 per person!\nNow then, what would you like to see?",
+      "pl": "Czy życzy sobie pan obejrzeć przedstawienie, panie?\nKosztuje tylko pięćdziesiąt mon od osoby!\nNo więc, co by pan chciał zobaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "A captivating nude dance that bares her voluptuous figure!\nIt's a performance that'll leave you dizzy with desire!",
+      "pl": "Zapierający dech w piersiach taniec nago, ukazujący jej\nkrągłe kształty!\nTo występ, który przyprawi pana o zawrót głowy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nProszę wejść, proszę wejść!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 21,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "Tak! Oczywiście!\nSkoro ma pan bilet, pierwszy wstęp jest gratis!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 23,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmę teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 25,
+      "en": "This seductive beauty will send you into dreamland with her\nmesmerizing dance!",
+      "pl": "Ta uwodzicielska piękność zabierze pana w krainę snów\nswoim hipnotyzującym tańcem!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 26,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nProszę wejść, proszę wejść!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 27,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 28,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "Tak! Oczywiście!\nSkoro ma pan bilet, pierwszy wstęp jest gratis!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 30,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmę teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 32,
+      "en": "A truly extraordinary genius monkey will astound you with its\nbreathtaking tricks!",
+      "pl": "Prawdziwie niezwykły, genialny małpka zachwyci pana\nzdumiewającymi sztuczkami!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 33,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nProszę wejść, proszę wejść!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 34,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 35,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "O tak! Oczywiście!\nSkoro masz bilet, pierwszy wstęp jest za darmo!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 37,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "O tak! Oczywiście!\nPrzyjmuję teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 42,
+      "en": "You'll be absolutely shocked by the terrifying diet of a woman\nwho eats snakes!",
+      "pl": "Przerażająca dieta kobiety, która żywi się wężami,\ndosłownie cię zszokuje!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 43,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 44,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 45,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "O tak! Oczywiście!\nSkoro masz bilet, pierwszy wstęp jest za darmo!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 47,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "O tak! Oczywiście!\nPrzyjmuję teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 49,
+      "en": "The sheer intensity of a man breathing fire as easily as he breathes\nair will make you piss yourself!",
+      "pl": "Intensywność, z jaką mężczyzna ziejący ogniem oddycha,\nzmusi cię do zmoczenia spodni!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 50,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 51,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 52,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "O tak! Oczywiście!\nSkoro masz bilet, pierwszy wstęp jest za darmo!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 54,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "O tak! Oczywiście!\nPrzyjmuję teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 56,
+      "en": "Witness the magnificent sword dance of one of the greatest\nswordsmen in history!",
+      "pl": "Zobaczysz wspaniały taniec mieczem jednego z największych\nmieczników w historii!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 57,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 58,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 59,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "O tak! Oczywiście!\nSkoro masz bilet, pierwszy wstęp jest za darmo!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 61,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "O tak! Oczywiście!\nPrzyjmuję teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 63,
+      "en": "Two glistening bodies entwined, bursting with energy...\nCome experience this thrilling adult performance!!",
+      "pl": "Dwa lśniące ciała splecione w namiętnym uścisku,\npulsujące energią...\nPrzeżyj to ekscytujące przedstawienie dla dorosłych!!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 64,
+      "en": "The fee will be 50文.\nCome on in, come on in!",
+      "pl": "Opłata wynosi 50 mon.\nZapraszam, zapraszam!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 65,
+      "en": "All right, I'll watch the show.",
+      "pl": "Dobrze, obejrzę przedstawienie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 66,
+      "en": "Yes! Of course!\nSince you have a ticket, your first entry is free!\nI'll show you inside!",
+      "pl": "Tak! Oczywiście!\nSkoro masz bilet, pierwszy wstęp jest gratis!\nZapraszam do środka!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 68,
+      "en": "Yes! Of course!\nI'll take the 50文 now!",
+      "pl": "Tak! Oczywiście!\nPrzyjmuję teraz 50 mon!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 70,
+      "en": "Huh? Sir, don't you have enough cash on you?\nCome back when you have enough!",
+      "pl": "Hmm? Panie, czy nie ma pan wystarczająco gotówki?\nWróć, kiedy ją zdobędziesz!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 71,
+      "en": "No, I won't bother.",
+      "pl": "Nie, nie będę się trudził."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 72,
+      "en": "That's too bad...\nDon't be a stranger, sir!",
+      "pl": "Szkoda... \nNie bądź obcy, panie!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Welcome! Come in!\nCheck out our misemono, where we've assembled rare acts from all\nover the world, east and west, past and present! Don't miss it!",
+      "pl": "Witaj! Zapraszam! Obejrzyj nasze misemono, gdzie\nzgromadziliśmy rzadkie występy z całego świata, ze wschodu\ni zachodu, przeszłości i teraźniejszości! Nie przegap tego!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Looks like you don't have a ticket, sir...\nI'm afraid I can't let you in to see the show without one...",
+      "pl": "Wygląda na to, że nie ma pan biletu, panie...\nObawiam się, że nie mogę wpuścić pana na przedstawienie\nbez niego..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "We distribute tickets to various shops.\nIf you become a regular somewhere, you'll definitely get one.",
+      "pl": "Rozdajemy bilety w różnych sklepach.\nJeśli zostaniesz stałym bywalcem gdzieś, na pewno go\ndostaniesz."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Once you've gotten yourself a ticket, you can watch that show as\nmany times as you like, as long as you pay, of course!\nWe've got seven shows waiting for you to see!",
+      "pl": "Kiedy już zdobędziesz bilet, możesz oglądać to przedstawienie\ntak wiele razy, jak chcesz, oczywiście za opłatą! Czeka na\nciebie siedem przedstawień!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "You couldn't see the show very well, could you, sir?\nWe're very sorry...",
+      "pl": "Nie udało się panu dobrze obejrzeć przedstawienia,\nprawda, panie?\nBardzo przepraszamy..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "It's not much of an apology, but please accept this.",
+      "pl": "To nie jest zbyt wielkie przeprosiny, ale proszę przyjąć\nto."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>Portrait of a Beauty<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Portret Pięknej<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Please come visit us again soon.",
+      "pl": "Proszę nas odwiedzić ponownie wkrótce."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Swoon in Arousal! Captivating Nude Dance!",
+      "pl": "Rozpala zmysły! Uwodzicielski Taniec Nagości!"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Bewitching and Provocative! Nude Woman's Seductive Dance!",
+      "pl": "Czarujący i Prowokujący! Zmysłowy Taniec Nagiej Kobiety!"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "An Extraordinary Trick! The Amazing Jumping Monkey!",
+      "pl": "Niezwykły Triuk! Niesamowita Skacząca Małpa!"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Terrifying Demoness! Bizarre Snake-Eating Woman!",
+      "pl": "Przerażająca Demonica! Dziwaczna Kobieta Pożerająca\nWęże!"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Daunting and Courageous! Dance of the Peerless Swordsman!",
+      "pl": "Zadziwiający i Waleczny! Taniec Niezrównanego\nSzermierza!"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "Soft-Skinned Heaven! Naked Couple's Embrace!",
+      "pl": "Miękka Skóra Raju! Uścisk Nagiej Pary!"
+    },
+    {
+      "g": 1,
+      "s": 6,
+      "m": 0,
+      "en": "Scorching-Hot Inferno! Fire-Breathing Man!",
+      "pl": "Płonące Piekło! Człowiek Ziejący Ogniem!"
+    },
+    {
+      "g": 1,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Patrz."
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Watch After All",
+      "pl": "W końcu popatrz!"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie patrz."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Swoon in Arousal! Captivating Nude Dance!",
+      "pl": "Omdlenie z rozkoszy! Uwodzicielski nagi taniec!"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Bewitching and Provocative! Nude Woman's Seductive Dance!",
+      "pl": "Czarująca i prowokująca! Nagi taniec uwodzicielskiej\nkobiety!"
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "An Extraordinary Trick! The Amazing Jumping Monkey!",
+      "pl": "Niezwykły fortel! Niesamowita skacząca małpa!"
+    },
+    {
+      "g": 10,
+      "s": 3,
+      "m": 0,
+      "en": "Terrifying Demoness! Bizarre Snake-Eating Woman!",
+      "pl": "Przerażająca demonica! Dziwaczna kobieta pożerająca\nwęże!"
+    },
+    {
+      "g": 10,
+      "s": 4,
+      "m": 0,
+      "en": "Daunting and Courageous! Dance of the Peerless Swordsman!",
+      "pl": "Zadziwiający i waleczny! Taniec niezrównanego\nszermierza!"
+    },
+    {
+      "g": 10,
+      "s": 5,
+      "m": 0,
+      "en": "Soft-Skinned Heaven! Naked Couple's Embrace!",
+      "pl": "Miękkie jak niebo! Uścisk nagiej pary!"
+    },
+    {
+      "g": 10,
+      "s": 6,
+      "m": 0,
+      "en": "Scorching-Hot Inferno! Fire-Breathing Man!",
+      "pl": "Piekielny ogień! Człowiek ziejący ogniem!"
+    },
+    {
+      "g": 10,
+      "s": 7,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Watch",
+      "pl": "Oglądaj"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Watch",
+      "pl": "Nie oglądaj"
+    }
+  ]
+}

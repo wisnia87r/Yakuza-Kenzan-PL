@@ -1,0 +1,129 @@
+{
+  "cutscene": "c20_0010",
+  "par_file": "USRDIR/bin/auth/c20_0010/c20_0010.par",
+  "cmn_par": "C20_0010_cmn.par",
+  "line_count": 15,
+  "word_count": 64,
+  "entries": [
+    {
+      "track_offset": 38588,
+      "index": 0,
+      "start_frame": 155,
+      "end_frame": 185,
+      "en": "Hey!",
+      "pl": "Hej!"
+    },
+    {
+      "track_offset": 38588,
+      "index": 1,
+      "start_frame": 186,
+      "end_frame": 248,
+      "en": "Hold still!",
+      "pl": "Stój!"
+    },
+    {
+      "track_offset": 38588,
+      "index": 2,
+      "start_frame": 288,
+      "end_frame": 354,
+      "en": "Hey, stop it!",
+      "pl": "Hej, dość!"
+    },
+    {
+      "track_offset": 38588,
+      "index": 3,
+      "start_frame": 897,
+      "end_frame": 952,
+      "en": "How's that?",
+      "pl": "No, jak to możliwe?"
+    },
+    {
+      "track_offset": 38588,
+      "index": 4,
+      "start_frame": 1009,
+      "end_frame": 1092,
+      "en": "Not bad, if I say so myself.",
+      "pl": "Nieźle, jeśli sam tak sądzę."
+    },
+    {
+      "track_offset": 38588,
+      "index": 5,
+      "start_frame": 1093,
+      "end_frame": 1187,
+      "en": "No one will recognize you like this.",
+      "pl": "W takim przebraniu nikt cię nie pozna."
+    },
+    {
+      "track_offset": 38588,
+      "index": 6,
+      "start_frame": 1210,
+      "end_frame": 1265,
+      "en": "Over there!",
+      "pl": "Tam!"
+    },
+    {
+      "track_offset": 38588,
+      "index": 7,
+      "start_frame": 1378,
+      "end_frame": 1488,
+      "en": "The fuck is that on your face!?",
+      "pl": "Co masz, do cholery, na twarzy?!"
+    },
+    {
+      "track_offset": 38588,
+      "index": 8,
+      "start_frame": 1490,
+      "end_frame": 1610,
+      "en": "Ah... They saw right through it.",
+      "pl": "Ach... Przechwycili nas."
+    },
+    {
+      "track_offset": 38588,
+      "index": 9,
+      "start_frame": 1611,
+      "end_frame": 1704,
+      "en": "Persistent bastards...",
+      "pl": "Upierdliwe paskudztwo..."
+    },
+    {
+      "track_offset": 38588,
+      "index": 10,
+      "start_frame": 1721,
+      "end_frame": 1804,
+      "en": "We shouldn't cause a scene in here.",
+      "pl": "Nie powinniśmy tutaj wszczynać zamieszania."
+    },
+    {
+      "track_offset": 38588,
+      "index": 11,
+      "start_frame": 1820,
+      "end_frame": 1883,
+      "en": "Let's go out back.",
+      "pl": "Chodźmy na zaplecze."
+    },
+    {
+      "track_offset": 38588,
+      "index": 12,
+      "start_frame": 1939,
+      "end_frame": 2022,
+      "en": "Ah! That's not^...",
+      "pl": "Ach! To nie tak^..."
+    },
+    {
+      "track_offset": 38588,
+      "index": 13,
+      "start_frame": 2233,
+      "end_frame": 2330,
+      "en": "I must've gone too easy on you...",
+      "pl": "Zbyt cię oszczędzałem..."
+    },
+    {
+      "track_offset": 38588,
+      "index": 14,
+      "start_frame": 2458,
+      "end_frame": 2590,
+      "en": "...But that ends now!",
+      "pl": "...Ale to się teraz kończy!"
+    }
+  ]
+}

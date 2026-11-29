@@ -1,0 +1,32 @@
+{
+  "file": "uid007c058a.msg",
+  "speakers_hint": [
+    "Girl",
+    "Boy"
+  ],
+  "line_count": 3,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Where's the turtle?",
+      "pl": "Gdzie jest żółw?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "It was here a minute ago!\nI'm not lying!",
+      "pl": "Chwilę temu jeszcze tu był!\nNie kłamię!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I wonder where it went?\nLet's look for it!",
+      "pl": "Zastanawiam się, gdzie się podział?\nPoszukajmy go!"
+    }
+  ]
+}

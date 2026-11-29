@@ -1,0 +1,26 @@
+{
+  "file": "uid007c0693.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c069a"
+  ],
+  "line_count": 2,
+  "word_count": 14,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Get out of here before it's too late.",
+      "pl": "Wynoś się stąd, póki nie jest za późno."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "O-Okay!\nThank ya so, so much!",
+      "pl": "O-Dobrze!\nBardzo, bardzo dziękuję!"
+    }
+  ]
+}

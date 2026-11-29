@@ -1,0 +1,45 @@
+{
+  "file": "uid007c0403.msg",
+  "speakers_hint": [
+    "Old Man"
+  ],
+  "line_count": 5,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Let's play a game of shogi to help us digest.\nCome on, let's go!",
+      "pl": "Zagrajmy w shogi, żeby wspomóc trawienie.\nNo, chodźmy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I sure would love some udon right about now.",
+      "pl": "Tak bym się teraz zjadł dobrej udon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Come on. Let's hurry to the misemono tent!",
+      "pl": "No już, pospieszmy do namiotu z przedstawieniami!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Gambling! Let's go gambling!",
+      "pl": "Hazard! Chodźmy zagrać!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I wouldn't mind a nice dango right about now.",
+      "pl": "Teraz bym się nie obraził na dobre dango."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "cutscene": "c10_0100",
+  "par_file": "USRDIR/bin/auth/c10_0100/c10_0100.par",
+  "cmn_par": "C10_0100_cmn.par",
+  "line_count": 13,
+  "word_count": 71,
+  "entries": [
+    {
+      "track_offset": 23608,
+      "index": 0,
+      "start_frame": 53,
+      "end_frame": 169,
+      "en": "My sincerest apologies for the tayu's behavior.",
+      "pl": "Najmocniej przepraszam za zachowanie kurtyzany."
+    },
+    {
+      "track_offset": 23608,
+      "index": 1,
+      "start_frame": 170,
+      "end_frame": 243,
+      "en": "Not at all. Don't worry about it, Okami.",
+      "pl": "Wcale nie. Nie martw się o to, Okami."
+    },
+    {
+      "track_offset": 23608,
+      "index": 2,
+      "start_frame": 244,
+      "end_frame": 323,
+      "en": "It didn't bother me one bit.",
+      "pl": "W ogóle mi to nie przeszkadzało."
+    },
+    {
+      "track_offset": 23608,
+      "index": 3,
+      "start_frame": 339,
+      "end_frame": 411,
+      "en": "You two feel the same way, right?",
+      "pl": "Czujecie to samo, prawda?"
+    },
+    {
+      "track_offset": 23608,
+      "index": 4,
+      "start_frame": 421,
+      "end_frame": 461,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 23608,
+      "index": 5,
+      "start_frame": 462,
+      "end_frame": 532,
+      "en": "What about you, Shishido?",
+      "pl": "A ty, Shishido?"
+    },
+    {
+      "track_offset": 23608,
+      "index": 6,
+      "start_frame": 543,
+      "end_frame": 628,
+      "en": "Huh? Yeah...",
+      "pl": "Hm? Tak..."
+    },
+    {
+      "track_offset": 23608,
+      "index": 7,
+      "start_frame": 636,
+      "end_frame": 767,
+      "en": "Same here. It's no problem at all, Okami.",
+      "pl": "Ja też. To w ogóle nie problem, Okami."
+    },
+    {
+      "track_offset": 23608,
+      "index": 8,
+      "start_frame": 769,
+      "end_frame": 853,
+      "en": "I appreciate your understanding...",
+      "pl": "Doceniam wasze zrozumienie..."
+    },
+    {
+      "track_offset": 23608,
+      "index": 9,
+      "start_frame": 854,
+      "end_frame": 976,
+      "en": "Well, that's that. You can rest easy, Okami.",
+      "pl": "No, to mamy z tym koniec. Możesz być spokojny, Okami."
+    },
+    {
+      "track_offset": 23608,
+      "index": 10,
+      "start_frame": 1034,
+      "end_frame": 1157,
+      "en": "I-Is something wrong, sir?",
+      "pl": "P-Czy coś się stało, panie?"
+    },
+    {
+      "track_offset": 23608,
+      "index": 11,
+      "start_frame": 1158,
+      "end_frame": 1235,
+      "en": "...I'm feelin' a little unwell.",
+      "pl": "...Czuję się trochę źle."
+    },
+    {
+      "track_offset": 23608,
+      "index": 12,
+      "start_frame": 1253,
+      "end_frame": 1348,
+      "en": "I'm gonna go get some fresh air.",
+      "pl": "Pójdę zaczerpnąć świeżego powietrza."
+    }
+  ]
+}

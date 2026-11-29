@@ -1,0 +1,910 @@
+{
+  "file": "shuren.bin",
+  "count": 113,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 0,
+      "flg": 1,
+      "en": "Gion Martial Arts",
+      "pl": "Sztuki Walki Gion"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 1,
+      "flg": 1,
+      "en": "Zanki Style",
+      "pl": "Styl Zanki"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 2,
+      "flg": 1,
+      "en": "Tengu Mask Battles",
+      "pl": "Walki w Maskach Tengu"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 3,
+      "flg": 1,
+      "en": "Scarecrow Formations",
+      "pl": "Formacje Przerażaków"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 4,
+      "flg": 1,
+      "en": "Jiraiya Chambers",
+      "pl": "Komnaty Jiraiyi"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 5,
+      "flg": 1,
+      "en": "Waterfall Meditation",
+      "pl": "Medytacja pod Wodospadem"
+    },
+    {
+      "col": 0,
+      "col_name": "修練名",
+      "idx": 6,
+      "flg": 1,
+      "en": "Iaigiri Spirit Tempering",
+      "pl": "Kształtowanie Ducha Iaigiri"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 0,
+      "flg": 0,
+      "en": "Movement Lesson",
+      "pl": "Lekcja Ruchu"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 1,
+      "flg": 0,
+      "en": "Grappling Lesson",
+      "pl": "Lekcja Zapaśnicza"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 2,
+      "flg": 0,
+      "en": "Movement Lesson 2",
+      "pl": "Lekcja Ruchu 2"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 3,
+      "flg": 0,
+      "en": "Striking Lesson",
+      "pl": "Lekcja Ciosów"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 4,
+      "flg": 0,
+      "en": "Grappling Lesson 2",
+      "pl": "Lekcja Zapaśnicza 2"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 5,
+      "flg": 0,
+      "en": "Grappling Lesson 3",
+      "pl": "Lekcja Zapaśnicza 3"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 6,
+      "flg": 0,
+      "en": "Secret Technique Initiation Exam",
+      "pl": "Egzamin Inicjacyjny – Technika Sekretna"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 7,
+      "flg": 0,
+      "en": "Secret Technique Initiation Exam 2",
+      "pl": "Egzamin Inicjacyjny – Technika Sekretna 2"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 8,
+      "flg": 0,
+      "en": "Secret Technique Initiation Exam 3",
+      "pl": "Egzamin Inicjacyjny – Technika Sekretna 3"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 9,
+      "flg": 0,
+      "en": "Secret Technique Initiation Exam 4",
+      "pl": "Egzamin Inicjacyjny – Technika Sekretna 4"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 10,
+      "flg": 0,
+      "en": "Witness Ultimate Secret Technique",
+      "pl": "Obejrzyj Ostateczną Technikę Sekretną"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 11,
+      "flg": 0,
+      "en": "Introductory Lesson",
+      "pl": "Lekcja Wprowadzająca"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 12,
+      "flg": 0,
+      "en": "Donate 3,000文",
+      "pl": "Podaruj 3000 mon"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 13,
+      "flg": 0,
+      "en": "Donate 5,300文",
+      "pl": "Podaruj 5300 mon"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 14,
+      "flg": 0,
+      "en": "Donate 1両500文",
+      "pl": "Podaruj 1 ryo 500 mon"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 15,
+      "flg": 0,
+      "en": "Donate 2両5,000文",
+      "pl": "Podaruj 2 ryo 5000 mon"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 16,
+      "flg": 0,
+      "en": "Survive 30-Man Gauntlet",
+      "pl": "Przetrwaj Próbę 30 Wojowników"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 17,
+      "flg": 0,
+      "en": "Survive 50-Man Gauntlet",
+      "pl": "Przetrwaj Próbę 50 Wojowników"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 18,
+      "flg": 0,
+      "en": "Survive 100-Man Gauntlet",
+      "pl": "Przetrwaj Próbę 100 Wojowników"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 19,
+      "flg": 0,
+      "en": "First Encounter",
+      "pl": "Pierwsze Starcia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 20,
+      "flg": 0,
+      "en": "Second Encounter",
+      "pl": "Drugie Starcia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 21,
+      "flg": 0,
+      "en": "Third Encounter",
+      "pl": "Trzecie Starcia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 22,
+      "flg": 0,
+      "en": "Final Encounter",
+      "pl": "Ostatnie Starcia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 23,
+      "flg": 0,
+      "en": "Single Formation",
+      "pl": "Pojedyncza Formacja"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 24,
+      "flg": 0,
+      "en": "Twin Formation",
+      "pl": "Podwójna Formacja"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 25,
+      "flg": 0,
+      "en": "Oni Formation",
+      "pl": "Formacja Oni"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 26,
+      "flg": 0,
+      "en": "Shinobi Formation",
+      "pl": "Formacja Shinobi"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 27,
+      "flg": 0,
+      "en": "Single Strength Formation",
+      "pl": "Formacja Jednej Siły"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 28,
+      "flg": 0,
+      "en": "Twin Strength Formation",
+      "pl": "Formacja Podwójnej Siły"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 29,
+      "flg": 0,
+      "en": "Great Strength Formation",
+      "pl": "Wielka Formacja Siły"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 30,
+      "flg": 0,
+      "en": "Enduring Strength Formation",
+      "pl": "Wytrwała Formacja Siły"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 31,
+      "flg": 0,
+      "en": "Enlightenment Formation",
+      "pl": "Oświecona Formacja"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 32,
+      "flg": 0,
+      "en": "Two Heavens Formation",
+      "pl": "Formacja Dwu Niebios"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 33,
+      "flg": 0,
+      "en": "Ultimate Formation",
+      "pl": "Ostateczna Formacja"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 34,
+      "flg": 0,
+      "en": "Purgatory Formation",
+      "pl": "Formacja Czyścica"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 35,
+      "flg": 0,
+      "en": "First Chamber",
+      "pl": "Pierwsza Komnata"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 36,
+      "flg": 0,
+      "en": "Earth Chamber",
+      "pl": "Komnata Ziemi"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 37,
+      "flg": 0,
+      "en": "Water Chamber",
+      "pl": "Komnata Wody"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 38,
+      "flg": 0,
+      "en": "Fire Chamber",
+      "pl": "Komnata Ognia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 39,
+      "flg": 0,
+      "en": "Wind Chamber",
+      "pl": "Komnata Wiatru"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 40,
+      "flg": 0,
+      "en": "Heavenly Chamber",
+      "pl": "Komnata Niebios"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 41,
+      "flg": 0,
+      "en": "Ultimate Chamber",
+      "pl": "Ostateczna Komnata"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 42,
+      "flg": 0,
+      "en": "Pleasurable Blows",
+      "pl": "Rozkoszne Uderzenia"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 43,
+      "flg": 0,
+      "en": "Spiked Shiny Bondage",
+      "pl": "Klucz z Kolcami"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 44,
+      "flg": 0,
+      "en": "Pure Romantic Kiss",
+      "pl": "Czysty, Romantyczny Pocałunek"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 45,
+      "flg": 0,
+      "en": "Dreamland Between the Legs",
+      "pl": "Kraina Snów Między Nogami"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 46,
+      "flg": 0,
+      "en": "Debauchery",
+      "pl": "Rozpusta"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 47,
+      "flg": 0,
+      "en": "Foundational Training",
+      "pl": "Podstawowy Trening"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 48,
+      "flg": 0,
+      "en": "Applied Training",
+      "pl": "Szkolenie Podstawowe"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 49,
+      "flg": 0,
+      "en": "Advanced Training",
+      "pl": "Szkolenie Zaawansowane"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 50,
+      "flg": 0,
+      "en": "Special Lecture: Boar Scroll",
+      "pl": "Specjalny Wykład: Zwój Dzikiej Bestii"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 51,
+      "flg": 0,
+      "en": "Special Lecture: Snake Scroll",
+      "pl": "Specjalny Wykład: Zwój Węża"
+    },
+    {
+      "col": 1,
+      "col_name": "技名",
+      "idx": 52,
+      "flg": 0,
+      "en": "Special Lecture: Asura Scroll",
+      "pl": "Specjalny Wykład: Zwój Asury"
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Cat Flip<Color:Default>.\nPress <Sign:3> when sent flying to land on your feet.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Kotka Przewrót<Color:Default>.\nNaciśnij <Sign:3> w momencie lotu, by wylądować na nogach."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Breaking Throw<Color:Default>.\nWhen grabbed by an enemy, repeatedly press <Sign:0> to throw them instead.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Kontra Rzutu<Color:Default>.\nKiedy wróg cię chwyci, szybko naciskaj <Sign:0>, by go odepchnąć."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 2,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Surviving Fist<Color:Default>.\nPress <Sign:1> when sent flying while unarmed to recover with a counterattack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Pięść Przetrwania<Color:Default>.\nNaciśnij <Sign:1> w momencie lotu bez broni, by odzyskać równowagę i kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Purgatory Palm<Color:Default>.\nHold down <Sign:1> while unarmed and release to perform a palm strike. ",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Dłoń Czyśćca<Color:Default>.\nPrzytrzymaj <Sign:1> bez broni i zwolnij, by wyprowadzić atak dłonią."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Herculean Throw<Color:Default>.\nThe damage dealt by your throwing attacks has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Herkulesowy Rzut<Color:Default>.\nSiła twoich rzutów wzrosła."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 5,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Herculean Throw 2<Color:Default>.\nThe collateral damage dealt by your throwing attacks has increased.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Herkulesowy Rzut 2<Color:Default>.\nZasięg twoich rzutów wzrósł."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Swordless Catch<Color:Default>.\nA deadly secret technique that captures an attacker's sword.\nIt does not work against especially strong enemies.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Chwyt Bez Miecza<Color:Default>.\nŚmiertelna technika pozwalająca przejąć miecz atakującego.\nNie działa na szczególnie silnych przeciwników."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Bowl Crusher<Color:Default>.\nA deadly secret technique that hurls an attacking enemy headfirst onto an\nelevated surface behind you.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Kruszyciel Miski<Color:Default>.\nŚmiertelna technika polegająca na rzuceniu atakującego głową w\nznajdującą się za tobą powierzchnię."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 8,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Fist Reversal<Color:Default>.\nA deadly secret technique that flexibly strikes down enemies attacking\nfrom all sides.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Odwrócenie Ciosu<Color:Default>.\nŚmiertelna technika pozwalająca zręcznie odpierać ataki\nz każdej strony."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 9,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Shot Stopper<Color:Default>.\nA deadly secret technique that consists of closing the distance with a\nfirearm-wielding enemy and bludgeoning them.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Zatrzymaj Strzał<Color:Default>.\nŚmiertelna technika polegająca na zbliżeniu się do przeciwnika z\nbronią palną i obezwładnieniu go."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 10,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Gion Martial Arts - Swordless Justice<Color:Default>.\nA deadly secret technique that can only be used in dire situations.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Gion-ryu – Sprawiedliwość Bez Miecza<Color:Default>.\nŚmiertelna technika, którą można użyć tylko w ostateczności."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 11,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Style - Rock Cutter<Color:Default>.\nPress <Sign:1> while holding <Sign:4> and <Sign:37> forwards to unleash an\nupward slice.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Kamienny Ciągacz<Color:Default>.\nPrzytrzymaj <Sign:1> podczas naciskania <Sign:4> i <Sign:37> w przód, aby wyprowadzić\ncios w górę."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 12,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Style - Serene Soul<Color:Default>.\nIf your guard is broken, you can re-guard by pressing <Sign:6> again.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Spokojna Dusza<Color:Default>.\nJeśli twoja garda zostanie złamana, możesz ponownie ją podnieść, naciskając\nponownie <Sign:6>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 13,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Style - Chasing Slice<Color:Default>.\nA blow delivered by pressing <Sign:1> while running.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Pogoń za Ciosem<Color:Default>.\nCios zadawany przez naciśnięcie <Sign:1> podczas biegu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 14,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Style - Whirlwind Slash<Color:Default>.\nPress <Sign:1> while holding <Sign:4> and <Sign:37> backwards to deliver a\npouncing blow.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Wirujący Cios<Color:Default>.\nNaciśnij <Sign:1> podczas przytrzymywania <Sign:4> i <Sign:37> w tył, aby wyprowadzić\ncios z obrotu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 15,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Style - Riposte<Color:Default>.\nPress <Sign:6> to guard the moment before an attack connects to parry it,\nthen press <Sign:1> to counterattack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Kontra<Color:Default>.\nNaciśnij <Sign:6>, aby zablokować tuż przed atakiem, by go sparować,\na następnie naciśnij <Sign:1>, aby kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 16,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Blade<Color:Default> after defeating 30 opponents in a row.\nHold, then release <Sign:1> to perform a powerful stab.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki<Color:Default> po pokonaniu 30 przeciwników z rzędu.\nPrzytrzymaj, a następnie puść <Sign:1>, aby wykonać potężny pchnięcie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 17,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Blade - 2nd Degree<Color:Default> after defeating 50 opponents in a row.\nPress <Sign:1> after Zanki Blade to perform a powerful follow-up attack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki – 2. Stopień<Color:Default> po pokonaniu 50 przeciwników z rzędu.\nNaciśnij <Sign:1> po Ostrzu Zanki, aby wykonać potężny atak\ndołączony."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 18,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Zanki Blade - 3rd Degree<Color:Default> after defeating 100 opponents in a row.\nPress <Sign:1> after Zanki Blade - 2nd Degree to unleash an oni-killing\nfollow-up attack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki – 3. Stopień<Color:Default> po pokonaniu 100 przeciwników z rzędu.\nNaciśnij <Sign:1> po Ostrzu Zanki – 2. Stopień, aby uwolnić atak\ndołączony, zabijający oni."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 19,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Dual Sword - Cartwheel Slash<Color:Default> through a life-or-death battle.\nRoll to the left or right with (<Sign:3>→<Sign:3>), then press <Sign:1> for a spinning attack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Wirującego Cięcia z Dwoma Mieczami<Color:Default> w walce\no życie i śmierć.\nPrzetocz się w lewo lub w prawo (<Sign:3>→<Sign:3>), a następnie naciśnij <Sign:1>\naby wykonać obrotowy atak."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 20,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Dual Sword - Onmyo Reversal<Color:Default> through a life-or-death battle.\nPress <Sign:6> to guard the moment before an attack connects to parry it,\nthen press <Sign:1> to counterattack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Odwrócenia Onmyo z Dwoma Mieczami<Color:Default> w walce o życie i śmierć.\nNaciśnij <Sign:6>, aby zablokować tuż przed atakiem i go sparować,\na następnie naciśnij <Sign:1>, aby kontratakować."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 21,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Dual Sword - Tengu Drop<Color:Default> through a life-or-death battle.\nHold <Sign:4> and press <Sign:1> at the exact moment of an enemy's attack to\nperform a lightning-quick dual thrust.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Upadku Tengu z Dwoma Mieczami<Color:Default> w walce o życie i śmierć.\nPrzytrzymaj <Sign:4> i naciśnij <Sign:1> w momencie ataku przeciwnika, aby wykonać błyskawiczne podwójne pchnięcie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 22,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Hidden Body - Tengu Step<Color:Default> through a life-or-death battle.\nPress <Sign:3> to quickstep during a <Sign:2> attack.\nConsumes Heat as a consequence.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ukrytego Ruchu – Kroku Tengu<Color:Default> w walce o życie i śmierć.\nNaciśnij <Sign:3>, aby wykonać szybki krok podczas ataku <Sign:2>. Zużywa energię cieplną."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 23,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Single Sword - Slash Combo Extension<Color:Default>.\nAn additional consecutive single-sword <Sign:2> attack can be performed.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Rozszerzenia Kombinacji Ciosów Jednym Mieczem<Color:Default>.\nMożna wykonać dodatkowy, ciągły atak jednym mieczem <Sign:2>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 24,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Dual Sword - Slash Combo Extension<Color:Default>.\nAn additional consecutive dual-sword <Sign:2> attack can be performed.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Rozszerzenia Kombinacji Ciosów Dwoma Mieczami<Color:Default>.\nMożna wykonać dodatkowy, ciągły atak dwoma mieczami <Sign:2>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 25,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Great Sword - Haymaker<Color:Default>.\nHold <Sign:1> and release when fully charged to unleash a spinning slash.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Potężnego Uderzenia z Wielkim Mieczem<Color:Default>.\nPrzytrzymaj <Sign:1> i puść, gdy naładuje się, aby wyprowadzić obrotowy ciosek."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 26,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Short Sword - Running Stab<Color:Default>.\nPress <Sign:1> while running with a shortsword to perform an agile stab.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Pchnięcia podczas Biegu z Krótkim Mieczem<Color:Default>.\nNaciśnij <Sign:1> podczas biegu z krótkim mieczem, aby wykonać zwinne pchnięcie."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 27,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Single Sword - Dodge Strike<Color:Default>.\nPress <Sign:1> after a quickstep with <Sign:3> to perform an evasive sword attack.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Techniki Uniku z Jednym Mieczem<Color:Default>.\nNaciśnij <Sign:1> po szybkim kroku z <Sign:3>, aby wykonać uniku z ciosem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 28,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Dual Sword - Slash Combo Extension 2<Color:Default>.\nAn additional consecutive dual-sword <Sign:2> attack can be performed.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Podwójny Miecz - Rozszerzenie Kombinacji Cięć 2<Color:Default>.\nMożna teraz wykonać dodatkowy, ciągły atak dwoma mieczami <Sign:2>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 29,
+      "flg": 0,
+      "en": "Got <Color:255,255,200,255>Greatest Fighting Spirit - Chapter 1<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Najwyższego Ducha Walki - Rozdział 1<Color:Default>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 30,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Iron Body Discipline<Color:Default>.\nYou are harder to knock down while in Heat Mode.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Żelaznej Dyscypliny Ciała<Color:Default>.\nTrudniej cię powalić w trybie Nagrzewania."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 31,
+      "flg": 0,
+      "en": "Got <Color:255,255,200,255>Greatest Fighting Spirit - Chapter 2<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Najwyższego Ducha Walki - Rozdział 2<Color:Default>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 32,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>True Iron Body Discipline<Color:Default>.\nYou are even harder to knock down while in Heat Mode.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Prawdziwej Żelaznej Dyscypliny Ciała<Color:Default>.\nJeszcze trudniej cię powalić w trybie Nagrzewania."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 33,
+      "flg": 0,
+      "en": "Got <Color:255,255,200,255>Greatest Fighting Spirit - Chapter 3<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Najwyższego Ducha Walki - Rozdział 3<Color:Default>."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 34,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Masamune Tanto<Color:Default>, Koetsu's prized shortsword.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Masamune Tanto<Color:Default>, cenny sztylet Koetsu."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 35,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Juzumaru<Color:Default>.\nOne of the \"Five Greatest Swords Under Heaven.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Juzumaru<Color:Default>.\nJeden z \"Pięciu Najpotężniejszych Mieczy Pod Niebem.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 36,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Mikazuki Munechika<Color:Default>.\nOne of the \"Five Greatest Swords Under Heaven.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Mikazuki Munechika<Color:Default>.\nJeden z \"Pięciu Najpotężniejszych Mieczy Pod Niebem.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 37,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Onimaru Kunitsuna<Color:Default>.\nOne of the \"Five Greatest Swords Under Heaven.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Onimaru Kunitsuna<Color:Default>.\nJeden z \"Pięciu Najpotężniejszych Mieczy Pod Niebem.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 38,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Dojigiri Yasutsuna<Color:Default>.\nOne of the \"Five Greatest Swords Under Heaven.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Dojigiri Yasutsuna<Color:Default>.\nJeden z \"Pięciu Najpotężniejszych Mieczy Pod Niebem.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 39,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Odenta<Color:Default>.\nOne of the \"Five Greatest Swords Under Heaven.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Odenta<Color:Default>.\nJeden z \"Pięciu Najpotężniejszych Mieczy Pod Niebem.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 40,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Muramasa<Color:Default>.\nMasterwork of the legendary swordsmith \"Sengo Muramasa.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Muramasę<Color:Default>.\nArcydzieło legendarnego kowala \"Sengo Muramasa.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 41,
+      "flg": 0,
+      "en": "Got the <Color:255,255,200,255>Masamune<Color:Default>.\nMasterwork of the legendary swordsmith \"Goro Nyudo Masamune.\"",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Masamune<Color:Default>.\nArcydzieło legendarnego kowala \"Goro Nyudo Masamune.\""
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 42,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Red Spirit<Color:Default>.\nHeat gradually increases when the health gauge is low and flashing red.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Czerwonego Ducha<Color:Default>.\nTryb Nagrzewania napełnia się szybciej, gdy pasek życia jest niski i pulsuje na czerwono."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 43,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>White Spirit<Color:Default>.\nRaises the amount of Heat generated by Zanshin.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Białego Ducha<Color:Default>.\nZwiększa ilość generowanego ciepła (Heat) podczas używania Zanshin."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 44,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Black Spirit<Color:Default>.\nSuccessfully blocking attacks builds up Heat.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Czarnego Ducha<Color:Default>.\nSkuteczne blokowanie ataków napełnia wskaźnik ciepła (Heat)."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 45,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Blue Spirit<Color:Default>.\nYou cannot die while in Heat Mode.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Niebieskiego Ducha<Color:Default>.\nNie możesz zginąć, będąc w trybie ciepła (Heat Mode)."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 46,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Yellow Spirit<Color:Default>.\nHold down <Sign:5> while unarmed to continuously generate Heat.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Żółtego Ducha<Color:Default>.\nWciśnij i przytrzymaj <Sign:5> bez uzbrojenia, by stale generować ciepło (Heat)."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 47,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Flowing Stream<Color:Default>.\nAn ultimate single-sword technique that can only be unleashed\nagainst formidable foes.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Płynący Strumień<Color:Default>.\nOstateczna technika dla pojedynczego miecza, którą można uwolnić tylko przeciwko potężnym wrogom."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 48,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Strong Judgment<Color:Default>.\nAn ultimate greatsword technique that can only be unleashed\nagainst formidable foes.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Stanowcze Osądzenie<Color:Default>.\nOstateczna technika dla miecza dwuręcznego, którą można uwolnić tylko przeciwko potężnym wrogom."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 49,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Heavens Converge<Color:Default>.\nAn ultimate dual-sword technique that can only be unleashed\nagainst formidable foes.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Zbieg Niebios<Color:Default>.\nOstateczna technika dla dwóch mieczy, którą można uwolnić tylko przeciwko potężnym wrogom."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 50,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Dry Leaf Smash<Color:Default>.\nAn ultimate technique invented for the battle with Hozoin Inshun.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Niszczący Wir<Color:Default>.\nOstateczna technika stworzona do walki z Hozoin Inshunem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 51,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Unshackling Slash<Color:Default>.\nAn ultimate technique invented for the battle with Shishido Baiken.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Uwolniający Cios<Color:Default>.\nOstateczna technika stworzona do walki z Shishido Baikenem."
+    },
+    {
+      "col": 3,
+      "col_name": "説明文",
+      "idx": 52,
+      "flg": 0,
+      "en": "Learned <Color:220,255,255,255>Ultimate Sword Secret - Swallow Drop<Color:Default>.\nAn ultimate technique invented for the battle with Sasaki Kojiro.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostatecznego Sekretu Miecza - Lot Łąki<Color:Default>.\nOstateczna technika stworzona do walki z Sasaki Kojiro."
+    }
+  ]
+}

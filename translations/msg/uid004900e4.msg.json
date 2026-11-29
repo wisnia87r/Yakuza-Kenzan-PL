@@ -1,0 +1,46 @@
+{
+  "file": "uid004900e4.msg",
+  "speakers_hint": [
+    "Troubled Bugeisha",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 82,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "A certain gang of bandits has become notorious in Kyo lately.",
+      "pl": "Ostatnio w Kioto zasłynęła pewna banda rozbójników."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The gang's leader, Shishido, was completely unknown until now.\nHe's quite a skilled fighter from what I hear.",
+      "pl": "Przywódca tej bandy, Shishido, był do tej pory zupełnie\nnieznany.\nPodobno całkiem nieźle włada mieczem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'd love to test myself against him, but who knows where he\ncould be hiding......",
+      "pl": "Chętnie bym go sprawdził, ale kto wie, gdzie się ukrywa..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Do you know where he is?",
+      "pl": "Wiesz może, gdzie go szukać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "If I knew that, I wouldn't be standing here.\nBesides, a lowlife bandit like him would never accept a fair and\nhonorable duel. I guess I'll just have to let it go...",
+      "pl": "Gdybym wiedział, nie stałbym tu i nie tracił czasu.\nPoza tym, taki przestępca nigdy nie zgodziłby się na\nuczciwy pojedynek. Chyba muszę się z tym pogodzić..."
+    }
+  ]
+}

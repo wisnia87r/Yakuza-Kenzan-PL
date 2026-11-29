@@ -1,0 +1,187 @@
+{
+  "file": "uid00b00182.msg",
+  "speakers_hint": [
+    "Shop",
+    "Tanaka",
+    "Kiryu"
+  ],
+  "line_count": 25,
+  "word_count": 325,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hello, welcome, welcome!\nHere you'll find products sure to be adored by people of all walks\nof life, courtesy of <Color:255,50,50,255>Crazy Tanaka<Color:Default>, your friendly local street vendor!",
+      "pl": "Witaj, witaj serdecznie!\nU mnie znajdziesz towary, które z pewnością przypadną do\ngustu\nludziom wszelkich stanów, dzięki uprzejmości <Color:255,50,50,255>Wariata\nTanaki<Color:Default>, twojego\nprzyjaznego lokalnego sprzedawcy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "As always, I'm featuring a spectacular one-of-a-kind item.\nStep right up and take a look!",
+      "pl": "Jak zwykle, prezentuję niezwykły, jedyny w swoim rodzaju\nprzedmiot.\nPopatrz i oceń!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Have you ever met someone with such a strong accent that you\ncouldn't understand what they were saying? Or perhaps a\nforeigner who speaks a different language?",
+      "pl": "Czy zdarzyło ci się spotkać kogoś z tak silnym akcentem, że\nnie rozumiałbyś, co mówi? A może cudzoziemca, który mówi\nw innym języku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well, worry no longer! Behold!\nI present to you the <Color:255,255,200,255>Telepathy Box<Color:Default>!\nIt's not just any ordinary box!",
+      "pl": "Nie martw się już dłużej! Oto i on!\nPrzedstawiam wam <Color:255,255,200,255>Pudełko Telepatii<Color:Default>!\nTo nie jest zwykłe pudełko!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "With this item in your possession, the next time you meet someone\nyou can't understand, you'll have no problem at all getting along!\nYou'll be able to converse through <Color:255,50,50,255>heart-to-heart<Color:Default> communication!",
+      "pl": "Posiadając ten przedmiot, następnym razem, gdy spotkasz\nkogoś,\nkogo nie rozumiesz, nie będziesz miał żadnych problemów z\nnawiązaniem kontaktu! Będziesz mógł rozmawiać poprzez\n<Color:255,50,50,255>szczere porozumienie<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Today we're having a special sale on this miraculous box!\nIt can be yours for half price, only <Color:255,50,50,255>500文<Color:Default>!!\nYou're not going to find a deal like this anywhere else!",
+      "pl": "Dziś mamy specjalną wyprzedaż tego cudownego pudełka!\nMożesz je mieć za połowę ceny, zaledwie <Color:255,50,50,255>500 mon<Color:Default>!!\nTakiej okazji nie znajdziesz nigdzie indziej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "And what's more, we're even including a cologne sachet soaked\nwith plenty of perfume that's all the rage overseas! You'll smell so\nsuave, the ladies won't be able to keep their hands off you!",
+      "pl": "Co więcej, dołączamy saszetkę z kolonią nasączoną perfumami,\nktóre są teraz modne za granicą! Będziesz pachniał tak\nwyrafinowanie, że panie nie będą mogły się od ciebie oderwać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "We \"heartfully\" present you with this <Color:255,50,50,255>limited-time offer<Color:Default>!\nYou won't want to miss out!",
+      "pl": "Z \"całym sercem\" prezentujemy tę <Color:255,50,50,255>ograniczoną ofertę<Color:Default>!\nNie możesz tego przegapić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Thank you very much!\nHere you are.",
+      "pl": "Dziękuję bardzo!\nProszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Telepathy Box<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pudełko Telepatii<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got a <Color:255,255,200,255>Foreign Cologne Sachet<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zagraniczną Saszetkę z Kolonią<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Thanks again.\nWe've sold out of every last item from our inventory, too.\nSo with that, it's time to bid you farewell!",
+      "pl": "Jeszcze raz dziękuję.\nWyprzedaliśmy już wszystkie towary z naszego asortymentu.\nZatem na tym się żegnam!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "It seems you don't have enough money, sir...\nWhat a shame...",
+      "pl": "Wygląda na to, że nie masz wystarczająco pieniędzy,\nsir...\nSzkoda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "No, I'll pass.",
+      "pl": "Nie, zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "I see... How unfortunate!\nI'll be here until we run out of stock, so come back soon if you\nchange your mind!",
+      "pl": "Rozumiem... Jakże mi przykro! Będę tutaj, dopóki zapasy się\nnie wyczerpią, więc wróć, jeśli zmienisz zdanie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Hello, welcome, welcome!\nAre you interested in purchasing the <Color:255,255,200,255>Telepathy Box<Color:Default>?\nOr would you like to hear about it again?",
+      "pl": "Witaj, witaj serdecznie!\nCzy jesteś zainteresowany zakupem <Color:255,255,200,255>Pudełka Telepatii<Color:Default>?\nA może chcesz, żebym opowiedział o nim jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Could you please tell me about it again?",
+      "pl": "Mógłbyś mi o nim jeszcze raz opowiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Of course.\nAllow me to explain!",
+      "pl": "Oczywiście.\nPozwól, że wyjaśnię!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Hear The Pitch",
+      "pl": "Posłuchaj oferty"
+    }
+  ]
+}

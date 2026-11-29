@@ -1,0 +1,143 @@
+{
+  "file": "uid00b0001b.msg",
+  "speakers_hint": [
+    "Street Vendor"
+  ],
+  "line_count": 19,
+  "word_count": 166,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Welcome!\nI've got plenty of pet food, perfect for goldfish and turtles!\nAnd if you're lookin' to keep a turtle, how about a bucket?",
+      "pl": "Witajcie! Mam w ofercie mnóstwo karmy dla zwierząt, idealnej\ndla ryjek i żółwi! A jeśli planujecie hodować żółwia, może\nwiadro?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Welcome!\nI've got plenty of pet food, perfect for goldfish and turtles!",
+      "pl": "Witajcie!\nMam w ofercie mnóstwo karmy dla zwierząt, idealnej dla\nryjek i żółwi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Thanks a bunch!\nCome again soon.",
+      "pl": "Dziękuję bardzo!\nZajrzyjcie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Huh? Are ya sure that's it?\nAll right then, see ya next time!",
+      "pl": "Co? Jesteś pewien, że to wszystko?\nDobrze, do zobaczenia następnym razem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Thanks a bunch!\nCome again soon.",
+      "pl": "Dziękuję bardzo!\nZajrzyjcie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Huh? Are ya sure that's it?\nAll right then, see ya next time!",
+      "pl": "Co? Jesteś pewien, że to wszystko?\nDobrze, do zobaczenia następnym razem!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "So ya want a pet turtle, sir?\nWell, that's great... Really great!",
+      "pl": "Czyli pan chce żółwia?\nWspaniale... Naprawdę wspaniale!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "All right, here's what I'll do!\nI'll give ya this bucket for free!\nAnd I'll even deliver it to your house!",
+      "pl": "Dobrze, to posłuchaj!\nDam panu to wiadro za darmo!\nI nawet dostarczę je do domu!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "All I ask for in return is your patronage. I'll provide ya with the \nhighest-quality feed and the best turtles around.",
+      "pl": "W zamian proszę tylko o zaufanie. Zapewnię panu karmę\nnajwyższej jakości i najlepsze żółwie w okolicy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Thanks a bunch! Feel free to come back and show me any more \nfine turtles you're raising!",
+      "pl": "Dziękuję bardzo! Zapraszam, by wracał pan i pokazywał mi\nkolejne, piękne żółwie, które pan hoduje!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy Turtle Bucket",
+      "pl": "Kup wiadro na żółwia"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy Turtle Food",
+      "pl": "Kup karmę dla żółwi"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Buy Turtles",
+      "pl": "Kup żółwie"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Sell Turtles",
+      "pl": "Sprzedaj żółwie"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Zmień zdanie."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy Turtle Food",
+      "pl": "Kup karmę dla żółwi"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Buy Turtles",
+      "pl": "Kup żółwie"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Sell Turtles",
+      "pl": "Sprzedaj żółwie"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Daruj sobie."
+    }
+  ]
+}

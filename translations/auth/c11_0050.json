@@ -1,0 +1,137 @@
+{
+  "cutscene": "c11_0050",
+  "par_file": "USRDIR/bin/auth/c11_0050/c11_0050.par",
+  "cmn_par": "C11_0050_cmn.par",
+  "line_count": 16,
+  "word_count": 96,
+  "entries": [
+    {
+      "track_offset": 26272,
+      "index": 0,
+      "start_frame": 285,
+      "end_frame": 373,
+      "en": "Hey, Mister... where are we?",
+      "pl": "Hej, panie... gdzie my jesteśmy?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 1,
+      "start_frame": 374,
+      "end_frame": 426,
+      "en": "Nijo Castle.",
+      "pl": "Zamek Nijo."
+    },
+    {
+      "track_offset": 26272,
+      "index": 2,
+      "start_frame": 429,
+      "end_frame": 475,
+      "en": "Nijo Castle?",
+      "pl": "Zamek Nijo?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 3,
+      "start_frame": 477,
+      "end_frame": 721,
+      "en": "This is where the Shogun and other high-ranking\nBakufu officials stay when they come to Kyo.",
+      "pl": "To tutaj Siogun i inni wysoko postawieni urzędnicy Bakufu\nzatrzymują się, gdy przybywają do Kioto."
+    },
+    {
+      "track_offset": 26272,
+      "index": 4,
+      "start_frame": 743,
+      "end_frame": 843,
+      "en": "Why did the old man bring us here...?",
+      "pl": "Czemu stary nas tu przyprowadził...?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 5,
+      "start_frame": 1039,
+      "end_frame": 1126,
+      "en": "Oh, you've arrived! Welcome!",
+      "pl": "O, już jesteście! Witajcie!"
+    },
+    {
+      "track_offset": 26272,
+      "index": 6,
+      "start_frame": 1127,
+      "end_frame": 1247,
+      "en": "Dear oh dear.\nMy apologies for keeping you two waiting.",
+      "pl": "Och, wybaczcie, że was długo czekałem."
+    },
+    {
+      "track_offset": 26272,
+      "index": 7,
+      "start_frame": 1247,
+      "end_frame": 1405,
+      "en": "I thought I'd treat you two to something called \"tempura.\"",
+      "pl": "Pomyślałem, że poczęstuję was czymś zwanym „tempura”."
+    },
+    {
+      "track_offset": 26272,
+      "index": 8,
+      "start_frame": 1406,
+      "end_frame": 1559,
+      "en": "I was frying it in oil, you see,\nso I couldn't leave it unattended.",
+      "pl": "Smażyłem to na oleju, rozumiecie, więc nie mogłem tego zostawić\nbez nadzoru."
+    },
+    {
+      "track_offset": 26272,
+      "index": 9,
+      "start_frame": 1607,
+      "end_frame": 1682,
+      "en": "Hm? What's wrong?",
+      "pl": "Hm? Coś nie tak?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 10,
+      "start_frame": 1684,
+      "end_frame": 1751,
+      "en": "You don't want tempura?",
+      "pl": "Nie chcecie tempury?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 11,
+      "start_frame": 1751,
+      "end_frame": 1823,
+      "en": "Never mind that.",
+      "pl": "Zostawmy to."
+    },
+    {
+      "track_offset": 26272,
+      "index": 12,
+      "start_frame": 1826,
+      "end_frame": 1898,
+      "en": "Just be straight with me.",
+      "pl": "Mówcie od razu, czego ode mnie chcecie."
+    },
+    {
+      "track_offset": 26272,
+      "index": 13,
+      "start_frame": 1915,
+      "end_frame": 1975,
+      "en": "I'm asking you again.",
+      "pl": "Pytam jeszcze raz."
+    },
+    {
+      "track_offset": 26272,
+      "index": 14,
+      "start_frame": 2008,
+      "end_frame": 2089,
+      "en": "...Who exactly are you?",
+      "pl": "...Kim właściwie jesteś?"
+    },
+    {
+      "track_offset": 26272,
+      "index": 15,
+      "start_frame": 2127,
+      "end_frame": 2232,
+      "en": "...Tokugawa Ieyasu.",
+      "pl": "...Tokugawa Ieyasu."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "file": "uid01cc0001.msg",
+  "speakers_hint": [],
+  "line_count": 9,
+  "word_count": 169,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Instructions for Konpira Fune Fune",
+      "pl": "Instrukcje do gry Konpira Fune Fune"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Using an object called a \"hakama,\" two players take turns making\nhand gestures to the rhythm of music. There are rules regarding\nwhich hand gestures are correct depending on the situation.",
+      "pl": "Używając przedmiotu zwanego „hakama”, dwóch graczy na zmianę\nwykonuje gesty rękami w rytm muzyki. Istnieją zasady dotyczące\nprawidłowości gestów w zależności od sytuacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "If the hakama is not on the table, press <Sign:2> to play \"Fist.\"",
+      "pl": "Jeśli hakama nie leży na stole, naciśnij <Sign:2>, aby zagrać\n„Pięść”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "If the hakama is on the table, press <Sign:1> to play \"Palm.\"",
+      "pl": "Jeśli hakama leży na stole, naciśnij <Sign:1>, aby zagrać\n„Dłoń”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "When the hakama is on the table, you also have the option\nto pick it up.",
+      "pl": "Kiedy hakama leży na stole, masz również możliwość jej\npodniesienia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Press <Sign:0> to pick up the hakama.\nWhile holding the hakama, you can keep hold of it during turns\nby pressing the same button.",
+      "pl": "Naciśnij <Sign:0>, aby podnieść hakama.\nTrzymając hakama, możesz utrzymać je podczas swojej tury,\nnaciskając ten sam przycisk."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "You cannot hold onto the hakama for more than three\nconsecutive turns. Press <Sign:1> to put it back on the table.",
+      "pl": "Nie możesz trzymać hakama przez więcej niż trzy kolejne\ntury. Naciśnij <Sign:1>, aby odłożyć je z powrotem na stół."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "If you make the wrong hand gesture, or are too slow to make\none, it's considered a foul and you lose the round.",
+      "pl": "Jeśli wykonasz nieprawidłowy gest lub zareagujesz zbyt\nwolno, liczy się to jako faul i przegrywasz rundę."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "One last time......\nIf the hakama is not on the table, play Fist (<Sign:2>).\nIf the hakama is on the table, play Palm (<Sign:1>).",
+      "pl": "Jeszcze raz...\nJeśli hakama nie leży na stole, zagraj Pięść (<Sign:2>).\nJeśli hakama leży na stole, zagraj Dłoń (<Sign:1>)."
+    }
+  ]
+}

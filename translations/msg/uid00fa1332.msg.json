@@ -1,0 +1,424 @@
+{
+  "file": "uid00fa1332.msg",
+  "speakers_hint": [
+    "Imprisoned Worker",
+    "Kiryu"
+  ],
+  "line_count": 59,
+  "word_count": 602,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'll tell you everything I know, just ask!",
+      "pl": "Opowiem ci wszystko, co wiem, wystarczy zapytać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Tell me how to get into the fortress.",
+      "pl": "Powiedz mi, jak dostać się do fortecy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "First, blow up those stones and drop down to the path below.\nFollow the path and you'll find a door.",
+      "pl": "Najpierw podmuchaj te kamienie i zejdź na ścieżkę poniżej.\nPodążaj ścieżką, a znajdziesz drzwi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "That door leads to the wharf. There you'll find an outpost, from\nwhich you can take an underground passageway that leads to\nthe inner keep of the fortress.",
+      "pl": "Te drzwi prowadzą do nabrzeża. Tam znajdziesz punkt\nwartowniczy, z którego można przejść podziemnym przejściem do\nwewnętrznej części fortecy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hmm.",
+      "pl": "Hmm."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "But be careful.\nThere's no telling where Tenkai's soldiers may be hiding.",
+      "pl": "Ale bądź ostrożny.\nNie wiadomo, gdzie mogą czaić się żołnierze Tenkaia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Okay, got it.",
+      "pl": "Rozumiem, jasne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey! You!\nAre you going up against Tenkai?",
+      "pl": "Hej! Ty!\nIdziesz walczyć z Tenkaiem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yes. I promise I'll save you guys too.\nJust sit tight.",
+      "pl": "Tak. Obiecuję, że i was uratuję.\nPo prostu poczekajcie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Thanks a lot! And good luck!\nI'll tell you everything I know, just ask!",
+      "pl": "Dziękuję bardzo! I powodzenia!\nOpowiem ci wszystko, co wiem, wystarczy zapytać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'll tell you everything I know, just ask!",
+      "pl": "Opowiem ci wszystko, co wiem, wystarczy zapytać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Tenkai escaped into the fortress.\nIs there some way I can get inside?",
+      "pl": "Tenkai uciekł do fortecy.\nCzy jest jakiś sposób, żeby się tam dostać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well, you'll need to do something about those stones over\nthere for a start.",
+      "pl": "Na początek musisz zająć się tymi kamieniami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Stones?",
+      "pl": "Kamieniami?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "The ones over there.",
+      "pl": "Tymi tam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "There are some explosives in the box nearby.\nYou can use those to blow up the stones.",
+      "pl": "W pobliskiej skrzyni są ładunki wybuchowe.\nMożesz ich użyć, żeby zniszczyć kamienie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Why do I need to get past the stones?",
+      "pl": "Dlaczego muszę przedostać się przez te kamienie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Let me tell you. After blowing up the stones, drop down to the\npath below. Follow the path and you'll find a door.",
+      "pl": "Pozwól, że ci wyjaśnię. Po zniszczeniu kamieni zejdź na\nścieżkę poniżej. Podążaj nią, a znajdziesz drzwi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "That door leads to the wharf. There you'll find an outpost, from\nwhich you can take an underground passageway that leads to\nthe inner keep of the fortress.",
+      "pl": "Te drzwi prowadzą do nabrzeża. Tam znajdziesz punkt\nwartowniczy, z którego można przejść podziemnym przejściem\ndo wewnętrznej części fortecy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Hmm.",
+      "pl": "Hmm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "But be careful.\nThere's no telling where Tenkai's soldiers may be hiding.",
+      "pl": "Lecz uważaj.\nNie wiadomo, gdzie mogą czaić się żołnierze Tenkaia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Okay, got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Why are you here?",
+      "pl": "Co cię tu sprowadza?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Because Tenkai tricked me...\nHe said he was gathering skilled craftsmen across the country.",
+      "pl": "Bo Tenkai mnie oszukał...\nTwierdził, że zbiera utalentowanych rzemieślników z całego\nkraju."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Didn't you ask what kind of job it was?",
+      "pl": "Nie zapytałeś, jaka to robota?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Of course I did!\nBut all they'd say was that it was some big job for the Bakufu...",
+      "pl": "Oczywiście, że zapytałem!\nLecz odpowiadali tylko, że to jakaś duża robota dla\nBakufu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Besides...",
+      "pl": "Poza tym..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Besides?",
+      "pl": "Poza tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I needed the money...\nAn advance payment of 10両 was too much to refuse.",
+      "pl": "Potrzebowałem pieniędzy...\nZaliczka w wysokości 10両 była zbyt kusząca, by ją\nodrzucić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Seems like you let your greed get the better of you.\nHow careless...",
+      "pl": "Wygląda na to, że chciwość cię zgubiła.\nJak lekkomyślne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "No! It wasn't like that!!\n...Well, maybe you're right...",
+      "pl": "Nie! Nie tak to było!!\n...No dobrze, może masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "...Did you have some other reason?",
+      "pl": "...Miałeś jeszcze jakiś inny powód?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "My mother... she's sick.\nShe's bedridden with a strange illness no one can figure out.",
+      "pl": "Moja matka... jest chora.\nPrzykutą do łóżka trapi ją dziwna choroba, której nikt nie\npotrafi zdiagnozować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "I wanted to have her seen by a scholar of foreign medicine, but I\ndidn't have the money...",
+      "pl": "Chciałem, żeby obejrzał ją uczony w dziedzinie\nzagranicznej medycyny, ale\nbrakowało mi pieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Still, if I'd known things would turn out like this, I would've stayed\nby Mom's side and looked after her instead of taking this job.\nNow I might never see her again...",
+      "pl": "Gdybym wiedział, że sprawy tak się potoczą, zostałbym przy\nmamie i się nią opiekował, zamiast brać tę pracę.\nTeraz mogę jej już nigdy nie zobaczyć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Get it together!",
+      "pl": "Weź się w garść!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Your mother's still battling her illness, so you can't give up either!\nKeep fighting! I'll make sure you get to see your mother again.",
+      "pl": "Twoja matka wciąż walczy z chorobą, więc ty też nie możesz\nsię poddać!\nWalcz dalej! Zapewnię, że znowu ją zobaczysz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "You'd really...",
+      "pl": "Naprawdę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Where are you from?",
+      "pl": "Skąd jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Me? I'm from Musashi Province.",
+      "pl": "Ja? Pochodzę z Prowincji Musashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Musashi Province...",
+      "pl": "Prowincja Musashi…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "That's right. I'd like to say I'm from the prosperous city of Edo,\nbut I live a little too far away.",
+      "pl": "Tak jest. Chciałbym powiedzieć, że pochodzę\nz rozkwitającego Edo,\nalenie mieszkam aż tak blisko."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "My town's Kanagawajuku, the third of the 53 stations of the\nTokaido. You know, the road connecting Edo and Kyo?\nHave you heard of Kanagawajuku?",
+      "pl": "Moje miasto to Kanagawajuku, trzecia z 53 stacji Tokaido.\nWiesz, szlaku łączącego Edo i Kioto?\nCzy słyszałeś o Kanagawajuku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "No...",
+      "pl": "Nie…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Where do you live?",
+      "pl": "A gdzie ty mieszkasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Yamashiro Province. I live in Kyo's Gion district.",
+      "pl": "Z Prowincji Yamashiro. Mieszkam w dzielnicy Gion\nw Kioto."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Whoa...\nI bet it's a glamorous place.",
+      "pl": "Oho…\nPewnie jest tam bardzo wystawnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Yeah.\nIf you make it out of here alive, you should come visit sometime.\nI'll show you around.",
+      "pl": "Tak.\nJeśli wyjdziesz stąd żywy, koniecznie wpadaj w odwiedziny.\nPokażę ci okolice."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "I'm looking forward to that!\nNow I feel like I've got the will to keep pushing on.",
+      "pl": "Już się na to cieszę!\nTeraz czuję, że mam siłę, by iść dalej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Still, we have to bring down Tenkai before any of that.\nI'll be praying for your luck in battle!",
+      "pl": "Mimo wszystko, musimy najpierw pokonać Tenkai, zanim\ncokolwiek.\nBędę modlił się o twoje szczęście w bitwie!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me how to get into the fortress.",
+      "pl": "Powiedz mi, jak dostać się do fortecy."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me how to get into the fortress.",
+      "pl": "Powiedz mi, jak dostać się do fortecy."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Why are you here?",
+      "pl": "Co cię tu sprowadza?"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Where are you from?",
+      "pl": "Skąd pochodzisz?"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me how to get into the fortress.",
+      "pl": "Powiedz mi, jak dostać się do fortecy."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Why are you here?",
+      "pl": "Co cię tu sprowadza?"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Where are you from?",
+      "pl": "Skąd pochodzisz?"
+    }
+  ]
+}

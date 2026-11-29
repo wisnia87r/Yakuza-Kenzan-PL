@@ -1,0 +1,187 @@
+{
+  "file": "uid0049005d.msg",
+  "speakers_hint": [
+    "Wealthy-Looking Merchant",
+    "Kiryu",
+    "Girl"
+  ],
+  "line_count": 25,
+  "word_count": 228,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Excuse me for a moment.",
+      "pl": "Przepraszam na chwilę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "What is it?",
+      "pl": "W czym rzecz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "My granddaughter here tells me you bought her some candy.",
+      "pl": "Moja wnuczka mówi, że pan jej kupił cukierki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I don't think I did.",
+      "pl": "Nie jestem pewien, czy to zrobiłem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I see... Guess I had the wrong person.\nSorry about that.",
+      "pl": "Rozumiem... Chyba pomyliłem pana. Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What!?\nI'm sure it was that man!",
+      "pl": "Co!?\nJestem pewna, że to był ten człowiek!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "No, no, we're mistaking him for someone else...\nI'll find something else tasty to buy you, so please give up on\nfinding more of that candy...",
+      "pl": "Nie, nie, musimy go pomylić z kimś innym...\nKupię jej coś innego, więc proszę zapomnieć o\ntych cukierkach..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Yes, that's right.",
+      "pl": "Tak, racja."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Is that so!?\nMy granddaughter really liked that candy you bought her.",
+      "pl": "Naprawdę!?\nMoja wnuczka bardzo polubiła te cukierki, które pan jej\nkupił."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "She's normally quite a reserved child, but once she got her\nhands on that candy, she opened up like a flower in bloom.",
+      "pl": "Zazwyczaj jest bardzo nieśmiała, ale jak tylko dostała te\nsłodycze,\nrozkwitła jak kwiat."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "I'd like to get more of the same candy.\nCould you please tell me where it's sold?",
+      "pl": "Chciałbym kupić więcej takich samych. Czy mógłby mi pan\npowiedzieć, gdzie je można dostać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "No, I'm afraid I can't.",
+      "pl": "Obawiam się, że nie mogę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Huh? Why won't you tell me?\n...What's that? The candyman tricked you before!?",
+      "pl": "Huh? Dlaczego nie chcesz mi powiedzieć?\n...Co to? Ten cukiernik już pana oszukał!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "...I see. As a fellow businessman, I can't forgive that either.\nI have no desire to buy candy from someone like that.\nSorry for bothering you... Goodbye now.",
+      "pl": "...Rozumiem. Jako kupiec, nie mogę tego darować.\nNie mam ochoty kupować słodyczy od takiego człowieka.\nPrzepraszam, że przeszkadzam... Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "He's just up ahead.",
+      "pl": "Idzie prosto przed siebie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Thank you very much.\nHere's something to show my appreciation.",
+      "pl": "Bardzo dziękuję.\nProszę, przyjmij to jako wyraz wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "You got <Color:255,255,200,255>5両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "I plan to buy out that candyman's entire stock.\nI want to see my granddaughter smile, after all.",
+      "pl": "Zamierzam wykupić cały zapas tego cukiernika.\nPrzecież chcę, żeby moja wnuczka się uśmiechała."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "I'm so happy, Grandpa!",
+      "pl": "Jestem taka szczęśliwa, dziadku!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Well then, we'll be going now.",
+      "pl": "W takim razie ruszamy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "That's right.",
+      "pl": "Zgadza się."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I don't think I did.",
+      "pl": "Wątpię, że mi się udało."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Tell Him",
+      "pl": "Powiedz mu."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Tell",
+      "pl": "Nie mów mu."
+    }
+  ]
+}

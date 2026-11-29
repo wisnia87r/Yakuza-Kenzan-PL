@@ -1,0 +1,83 @@
+{
+  "file": "uid0083019d.msg",
+  "speakers_hint": [
+    "Shopkeeper",
+    "Dog",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 10,
+  "word_count": 131,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "How could he allow himself to be won over so easily...\nGuess old age finally caught up with him...",
+      "pl": "Jak on dał się tak łatwo uwieść...\nWygląda na to, że dopadła go starość..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "*whimpers*...",
+      "pl": "*szlocha*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Good grief...",
+      "pl": "No nie wierzę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Is something wrong?",
+      "pl": "Coś się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Ah, pardon me.\n...It's just... a thief broke into my shop the other day.",
+      "pl": "Przepraszam.\n...Chodzi o to, że... włamywacz włamał się do mojego\nsklepu kilka dni temu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'm sorry to hear that.",
+      "pl": "Przykro mi to słyszeć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Mm... But you'd think in a situation like that this little guy would've\nbitten them, or at least barked to scare 'em off, wouldn't ya?",
+      "pl": "Hm... Ale w takiej sytuacji można by oczekiwać, że ten mały\nugryzie go, albo przynajmniej szczeka, żeby go przestraszyć,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "But no, he just gobbled up all the food the thief threw at him,\nand slept the whole way through the burglary!\nHow could he allow himself to be won over so easily...",
+      "pl": "A on co? Pożarł wszystkie smakołyki, które rzucił mu włamywacz\ni przespał całe włamanie! Jak on dał się tak łatwo uwieść..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "*whimpers*...",
+      "pl": "*szlocha*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "We've been together twenty years now, and I can honestly say\nthis is the first time he's let me down.\nGuess old age finally caught up with him...",
+      "pl": "Jesteśmy razem od dwudziestu lat i szczerze mówiąc,\nto jest pierwszy raz, kiedy mnie zawodzi.\nWygląda na to, że dopadła go starość..."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "file": "uid01b00011.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 8,
+  "word_count": 101,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Right now I should be taking these two to Tsuruya...)",
+      "pl": "(Właśnie teraz powinienem zawieźć tych dwóch do\nTsuruya...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę jak najszybciej dotrzeć do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(This is... an ageya. It's called Yumejiya.)",
+      "pl": "(To... ageya. Nazywa się Yumejiya.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(Looks like they're fully booked.\n I'll have to come back another time...)",
+      "pl": "(Wygląda na to, że wszystko jest zajęte.\n Wrócę innym razem...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(This is... an ageya. It's where you can have fun with yujo.\n This one's called Yumejiya.)",
+      "pl": "(To... ageya. Miejsce, gdzie można zabawić się z yujo.\n Ta nazywa się Yumejiya.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Yumejiya...\n I'm concerned about Hinagiku from Azamiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Yumejiya...\n Martwię się o Hinagiku z Azamiya...)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Yumejiya...\n I'm concerned about Hanamaru from Azamiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Yumejiya...\n Martwię się o Hanamaru z Azamiya...)"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "(...Right now's no time to be having fun at Yumejiya...\n I'm concerned about Shirayuki from Azamiya...)",
+      "pl": "(...Teraz nie czas na rozrywki w Yumejiya...\n Martwię się o Shirayuki z Azamiya...)"
+    }
+  ]
+}

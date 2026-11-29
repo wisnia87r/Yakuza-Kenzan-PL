@@ -1,0 +1,71 @@
+{
+  "file": "uid0183042e.msg",
+  "speakers_hint": [
+    "Yabusame: Introduction",
+    "Yabusame: Drawing and Firing Arrows",
+    "Yabusame: Aiming at Targets",
+    "Yabusame: Targets",
+    "Yabusame: Scoring",
+    "Yabusame: Obstacles"
+  ],
+  "line_count": 8,
+  "word_count": 243,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "In Yabusame, the objective is to score points by hitting targets\nwith arrows while riding a horse at full speed.\nThis practice trains both mind and body.",
+      "pl": "W Yabusame celem jest zdobywanie punktów poprzez trafianie\nstrzałami w cel, jadąc konno z pełną prędkością.\nTa praktyka ćwiczy zarówno ciało, jak i umysł."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hold <Sign:4> to draw an arrow and enter a shooting stance.\n<Color:100,255,255,255>Releasing<Color:Default> <Sign:4> <Color:100,255,255,255>too early will cause you to drop the arrow<Color:Default>.\n\nOnce an arrow is drawn tightly, release <Sign:4> to fire it.",
+      "pl": "Przytrzymaj <Sign:4>, aby naciągnąć łuk i przejść w pozycję\nstrzelecką.\n<Color:100,255,255,255>Puść<Color:Default> <Sign:4> <Color:100,255,255,255>zbyt wcześnie, a strzała wypadnie<Color:Default>.\n\nPo naciągnięciu łuku, puść <Sign:4>, aby wystrzelić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Furthermore, by holding down <Sign:4> longer than normal,\na powerful <Color:100,255,255,255>charged shot<Color:Default> can be executed.",
+      "pl": "Ponadto, przytrzymując <Sign:4> dłużej niż zwykle, można oddać\npotężny <Color:100,255,255,255>strzał naładowany<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Use <Sign:37> to aim.",
+      "pl": "Użyj <Sign:37>, aby wycelować."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "There are two types of targets: <Color:255,75,75,255>red targets<Color:Default> and <Color:178,255,178,255>green targets<Color:Default>.\nThe amount of points scored when a target is hit depends on\nthe type of target.",
+      "pl": "Istnieją dwa rodzaje celów: <Color:255,75,75,255>czerwone<Color:Default> i <Color:178,255,178,255>zielone<Color:Default>.\nIlość punktów zdobytych za trafienie celu zależy od jego\nrodzaju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "The amount of points earned also depends on where a target is hit:\n\n　Edge of a <Color:255,75,75,255>red target<Color:Default>:　　　　　　　　  10 points\n　Center of a <Color:255,75,75,255>red target<Color:Default>:　                     　 20 points\n　Edge of a <Color:178,255,178,255>green target<Color:Default>: 　　　　              15 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, standard shot:      25 points\n　Center of a <Color:178,255,178,255>green target<Color:Default>, <Color:100,255,255,255>charged shot<Color:Default>:　  40 points",
+      "pl": "Ilość zdobytych punktów zależy również od miejsca\ntrafienia:\n\n　Brzeg <Color:255,75,75,255>czerwonego celu<Color:Default>:　　　　　　　　  10 punktów\n　Środek <Color:255,75,75,255>czerwonego celu<Color:Default>:                     　 20 punktów\n　Brzeg <Color:178,255,178,255>zielonego celu<Color:Default>: 　　　　              15 punktów\n　Środek <Color:178,255,178,255>zielonego celu<Color:Default>, strzał standardowy: 25 punktów\n　Środek <Color:178,255,178,255>zielonego celu<Color:Default>, <Color:100,255,255,255>strzał naładowany<Color:Default>:　  40 punktów"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You may encounter 3 <Color:255,75,75,255>red targets<Color:Default> lined up in a row.\nIt is possible to hit all 3 using a <Color:100,255,255,255>charged shot<Color:Default>.\nBe patient and wait for the targets to line up before firing.",
+      "pl": "Możesz napotkać 3 <Color:255,75,75,255>czerwone cele<Color:Default> ustawione w rzędzie. Można trafić\nwszystkie trzy za pomocą <Color:100,255,255,255>strzału naładowanego<Color:Default>. Bądź cierpliwy\ni poczekaj, aż cele ustawią się w linii, zanim wystrzelisz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Fallen trees may obstruct your path.\nA button prompt (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>) will\nappear as you approach one.\nPress the displayed button before it vanishes to dodge it.\n\nIf you press the wrong button or don't react in time, you will\ncollide with the fallen tree, leaving you temporarily stunned.",
+      "pl": "Upadłe drzewa mogą zablokować drogę.\nPodpowiedź dotycząca przycisku (<Sign:0>, <Sign:3>, <Sign:1>, <Sign:2>) pojawi\nsię, gdy się do niego zbliżysz.\nNaciśnij wyświetlony przycisk, zanim zniknie, aby go\nominąć.\n\nJeśli naciśniesz zły przycisk lub nie zareagujesz na czas,\nzderzysz się z upadłym drzewem, co na chwilę cię ogłuszy."
+    }
+  ]
+}

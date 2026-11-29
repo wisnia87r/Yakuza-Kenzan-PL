@@ -1,0 +1,39 @@
+{
+  "file": "uid0002002a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Daughter"
+  ],
+  "line_count": 4,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...You're still crying?",
+      "pl": "...Wciąż płaczesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "*sob*... I-I don't care what happens to me...\nM-My father is sick and I can't bear to think what'll happen\nwhen he's left all alone... *sob*",
+      "pl": "*szloch*... N-Nie obchodzi mnie, co się ze mną stanie...\nO-Ojciec jest chory i nie mogę znieść myśli o tym, co się\nstanie, gdy zostanie sam... *szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "With Mom already gone, if I were to die too, then...\nI'm afraid he won't be able to survive on his own...",
+      "pl": "Skoro mama już odeszła, a ja bym umarła, to...\nBoję się, że sam sobie nie poradzi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...\nLet's get going.",
+      "pl": "...\nChodźmy."
+    }
+  ]
+}

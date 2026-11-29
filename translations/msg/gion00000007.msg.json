@@ -1,0 +1,38 @@
+{
+  "file": "gion00000007.msg",
+  "speakers_hint": [
+    "Envious Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You've got some nerve struttin' around like that!\nIt's about time someone knocked ya down a peg!",
+      "pl": "Śmiałość cię zdradza, przechwalając się tak na ulicy!\nCzas, żeby ktoś cię sprowadził na ziemię!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ow-ow-ow! I'm so sorry!\nJust take this and forgive me!",
+      "pl": "Ała! Przepraszam, panie!\nWeź to i daruj mi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm so sorry!",
+      "pl": "Przepraszam bardzo!"
+    }
+  ]
+}

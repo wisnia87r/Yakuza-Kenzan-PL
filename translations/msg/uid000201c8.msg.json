@@ -1,0 +1,25 @@
+{
+  "file": "uid000201c8.msg",
+  "speakers_hint": [
+    "Jubilant Man",
+    "Composed Man"
+  ],
+  "line_count": 2,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You don't have to go into an ageya, watchin' from outside\nis just as fun!",
+      "pl": "Nie trzeba od razu wchodzić do ageyi, popatrzeć\nz zewnątrz\nrównie dobrze się bawi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "All right, I get it. No need to get so worked up.\nIt's embarrassin'...",
+      "pl": "Dobra, rozumiem. Nie ma się tak spinać.\nŻenujące to..."
+    }
+  ]
+}

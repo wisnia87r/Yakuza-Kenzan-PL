@@ -1,0 +1,201 @@
+{
+  "cutscene": "c21_0040",
+  "par_file": "USRDIR/bin/auth/c21_0040/c21_0040.par",
+  "cmn_par": "C21_0040_cmn.par",
+  "line_count": 24,
+  "word_count": 95,
+  "entries": [
+    {
+      "track_offset": 35500,
+      "index": 0,
+      "start_frame": 90,
+      "end_frame": 135,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 35500,
+      "index": 1,
+      "start_frame": 171,
+      "end_frame": 221,
+      "en": "It's just as I thought...",
+      "pl": "Tak jak myślałem..."
+    },
+    {
+      "track_offset": 35500,
+      "index": 2,
+      "start_frame": 251,
+      "end_frame": 375,
+      "en": "I knew I didn't have what it takes to support a family.",
+      "pl": "Wiedziałem, że nie mam dość siły, by utrzymać rodzinę."
+    },
+    {
+      "track_offset": 35500,
+      "index": 3,
+      "start_frame": 382,
+      "end_frame": 468,
+      "en": "That's not true, Akimoto-san!",
+      "pl": "To nieprawda, Akimoto-san!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 4,
+      "start_frame": 469,
+      "end_frame": 516,
+      "en": "Dad!",
+      "pl": "Ojcze!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 5,
+      "start_frame": 546,
+      "end_frame": 694,
+      "en": "The only way we can stay a family is to die together...!",
+      "pl": "Jedynym sposobem, by pozostać rodziną, jest umrzeć razem...!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 6,
+      "start_frame": 726,
+      "end_frame": 789,
+      "en": "N-No...!",
+      "pl": "N-Nie...!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 7,
+      "start_frame": 800,
+      "end_frame": 974,
+      "en": "As a bushi... I must commit seppuku!",
+      "pl": "Jako bushi... muszę popełnić seppuku!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 8,
+      "start_frame": 1374,
+      "end_frame": 1466,
+      "en": "Are you sure about this?",
+      "pl": "Czy jesteś tego pewien?"
+    },
+    {
+      "track_offset": 35500,
+      "index": 9,
+      "start_frame": 1869,
+      "end_frame": 1914,
+      "en": "Ow!",
+      "pl": "Au!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 10,
+      "start_frame": 2074,
+      "end_frame": 2153,
+      "en": "That was close.",
+      "pl": "O mały włos."
+    },
+    {
+      "track_offset": 35500,
+      "index": 11,
+      "start_frame": 2442,
+      "end_frame": 2545,
+      "en": "Here goes!",
+      "pl": "No to zaczynam!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 12,
+      "start_frame": 2822,
+      "end_frame": 2919,
+      "en": "Ahhhhhhhhh!",
+      "pl": "Aaaaaaaaaaa!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 13,
+      "start_frame": 3000,
+      "end_frame": 3062,
+      "en": "Ow-ow-ow-ow-ow...",
+      "pl": "Au-au-au-au-au..."
+    },
+    {
+      "track_offset": 35500,
+      "index": 14,
+      "start_frame": 3063,
+      "end_frame": 3105,
+      "en": "Eh!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 15,
+      "start_frame": 3106,
+      "end_frame": 3195,
+      "en": "Why does it hurt so much!?",
+      "pl": "Dlaczego to tak boli?!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 16,
+      "start_frame": 3196,
+      "end_frame": 3289,
+      "en": "I could've died!",
+      "pl": "Mógłbym zginąć!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 17,
+      "start_frame": 3387,
+      "end_frame": 3476,
+      "en": "How do other people do this?",
+      "pl": "Jak oni to robią?"
+    },
+    {
+      "track_offset": 35500,
+      "index": 18,
+      "start_frame": 3479,
+      "end_frame": 3581,
+      "en": "Perhaps... there's a less painful way?",
+      "pl": "Może... jest jakiś mniej bolesny sposób?"
+    },
+    {
+      "track_offset": 35500,
+      "index": 19,
+      "start_frame": 3779,
+      "end_frame": 3867,
+      "en": "Eh? Hold on...",
+      "pl": "Ehh? Chwila..."
+    },
+    {
+      "track_offset": 35500,
+      "index": 20,
+      "start_frame": 4097,
+      "end_frame": 4228,
+      "en": "Ah! Maybe it won't hurt if I do it like this!",
+      "pl": "Aha! Może tak nie będzie bolało!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 21,
+      "start_frame": 4290,
+      "end_frame": 4329,
+      "en": "Again!",
+      "pl": "Jeszcze!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 22,
+      "start_frame": 4359,
+      "end_frame": 4446,
+      "en": "Ahhhhhhhhhhhhhhh!",
+      "pl": "Aaaaaaaaaaaaaaaaa!"
+    },
+    {
+      "track_offset": 35500,
+      "index": 23,
+      "start_frame": 4447,
+      "end_frame": 4545,
+      "en": "Ow-ow-ow-ow-ow...!",
+      "pl": "Auć-auć-auć-auć-auć...!"
+    }
+  ]
+}

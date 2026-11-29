@@ -1,0 +1,782 @@
+{
+  "file": "uid007c006c.msg",
+  "speakers_hint": [
+    "Pawn Shop Owner",
+    "Kiryu",
+    "Pawn Shop Owner"
+  ],
+  "line_count": 110,
+  "word_count": 1081,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Huh?\nHey, can I please see that scroll?",
+      "pl": "Hm?\nHej, czy mogę poprosić o ten zwój?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...? Yeah, sure.",
+      "pl": "...? Tak, oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Wow, it's the real deal, all right...!\nI-I never thought I'd find something like that here of all places...",
+      "pl": "O rany, to naprawdę oryginał...!\nNigdy nie przypuszczałem, że znajdę coś takiego akurat\ntutaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What do you mean?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Don't ya know what this is, Tatsuya-san!?\nWell, I guess ya might be too young...\nIt's been decades since his last work, after all.",
+      "pl": "Nie wiesz, co to jest, Tatsuya-san!? No cóż, chyba jesteś\njeszcze za młody... Od jego ostatniego dzieła minęły\nprzecież dziesięciolecia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "This here is the work of none other than Arashiyama Dorohei,\nthe legendary calligrapher!",
+      "pl": "To jest dzieło samego Arashiyamy Doroheia,\nlegendarnego kaligrafa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Just look at his dynamic brushstrokes!\nWhat an amazing piece.",
+      "pl": "Spójrz tylko na te dynamiczne pociągnięcia pędzla!\nCo za niesamowite arcydzieło."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Dynamic brushstrokes, huh...",
+      "pl": "Dynamiczne pociągnięcia pędzla, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "So, would ya mind selling this to me? Please?\nI'll give ya 7, no, 10両 for it!\nI'm begging ya!",
+      "pl": "Więc sprzedasz mi to? Proszę?\nDam ci 7, nie, 10両!\nBłagam cię!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Sure. I'll sell it to you.",
+      "pl": "Dobrze. Sprzedam ci go."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Wonderful!!\nThis is officially a family treasure now!",
+      "pl": "Wspaniale!!\nOd dziś to oficjalnie rodzinna pamiątka!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You sold the <Color:255,255,200,255>Incomprehensible Scroll<Color:Default> for <Color:255,255,200,255>10両<Color:Default>.",
+      "pl": "Sprzedałeś <Color:255,255,200,255>Niezrozumiały Zwój<Color:Default> za <Color:255,255,200,255>10両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "(I would have never guessed that scroll was worth so much.)",
+      "pl": "(Nigdy bym nie przypuszczał, że ten zwój jest aż tyle\nwart.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 EXP."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "No thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Don't be so cruel!\nI can tell you're not even that interested in it!\nPlease, sir, let me buy it off ya!",
+      "pl": "Nie bądź taki bezlitosny!\nWidzę, że nawet cię to nie interesuje!\nProszę, panie, pozwól mi go od ciebie kupić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Ah, the Dragon of Gion is here!\nI've been expectin' ya!",
+      "pl": "Ach, Smok z Gion się zjawił!\nCzekałem na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You wrote that you needed a yojimbo because a certain customer\nwas causing you trouble. Can you tell me more about him?",
+      "pl": "Pisałeś, że potrzebujesz yojimbo, bo pewien klient sprawia\nci kłopoty. Możesz mi o nim powiedzieć coś więcej?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Sure. He's a samurai who pawned his sword here about six\nmonths ago.",
+      "pl": "Jasne. To samuraj, który około pół roku temu zastawił\nu mnie swój miecz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Apparently he'd lost a lot of money gambling, so he pawned his\nsword to cover his losses.",
+      "pl": "Podobno przegrał sporo pieniędzy w hazardzie, więc\nzastawił miecz, żeby pokryć straty."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "He said it was a precious heirloom given to him by his lord.\nIt was certainly very valuable, so I paid a high price for it.",
+      "pl": "Mówił, że to cenna pamiątka po jego panie.\nRzeczywiście był wartościowy, więc sporo za niego\nzapłaciłem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "He was so grateful, he said, \"You saved my life!\"\nWalked out of here with a smile on his face.",
+      "pl": "Był tak wdzięczny, że powiedział: „Uratowałeś mi życie!”\nWyszedł stąd z uśmiechem na twarzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Then he came back the other day, asking for the sword he had\npawned six months earlier.",
+      "pl": "A potem wrócił parę dni temu, domagając się miecza, który\nzastawił pół roku wcześniej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "But he wanted it back for free...!",
+      "pl": "Tyle że chciał go z powrotem za darmo...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "What a ridiculous request!\nNaturally, I told him I wouldn't give it back for free.",
+      "pl": "Co za niedorzeczne żądanie!\nOczywiście odmówiłem mu oddania go za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Of course, you were right to refuse him.",
+      "pl": "Jasne, słusznie mu odmówiłeś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Ain't that the truth?\nBut as soon as I refused him, he flew into a rage...\nIt got pretty ugly.",
+      "pl": "No cóż.\nAle jak tylko odmówiłem, wpadł w szał...\nZrobiło się naprawdę nieprzyjemnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "He started screaming, \"You don't even care if I die!?\"\nThe whole shop could hear him, and the other customers\nstarted running for the exit. What a disaster.",
+      "pl": "Zaczął krzyczeć: „Czy ciebie w ogóle obchodzi, że mogę\nzginąć?!” Słyszał go cały sklep, a inni klienci zaczęli\nuciekać do wyjścia. Prawdziwa katastrofa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Sounds like it was pretty bad.",
+      "pl": "Brzmi poważnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "He's been showing up every day since, causing an even bigger\nruckus each time. That's what led me to ask for your help.",
+      "pl": "Od tamtej pory przychodzi codziennie i za każdym razem\nrobi jeszcze większą awanturę. Dlatego poprosiłem cię\no pomoc."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Okay, I understand. If that samurai returns here, you want me to\nchase him out.",
+      "pl": "Dobra, rozumiem. Jeśli ten samuraj tu wróci, mam go stąd\nprzegonić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Right. I also wouldn't mind if ya made it so that he never wants\nto return here again. Please keep watch outside for me.",
+      "pl": "Dobrze. Nie zaszkodziłoby, gdyby już nigdy nie chciał tu\nwracać. Popilnuj na zewnątrz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Please keep watch outside for me. I wouldn't mind if ya made it\nso that he never wants to return here again.",
+      "pl": "Popilnuj na zewnątrz. Nie zaszkodziłoby, gdyby już nigdy\nnie chciał tu wracać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I probably dropped the key to the locker containing the payment\nat either <Color:255,200,200,255>Sake Nakanokura<Color:Default> or <Color:255,200,200,255>Gion Inari Shrine<Color:Default>.\nSorry, but you'll have to find it yourself.",
+      "pl": "Klucz do skrytki z pieniędzmi zgubiłem pewnie w <Color:255,200,200,255>Sake\nNakanokura<Color:Default> albo przy <Color:255,200,200,255>Gion Inari Shrine<Color:Default>. Przykro mi, ale musisz\ngo znaleźć sam."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "By the way, can I help you with anything?",
+      "pl": "Mogę ci w czymś pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "I'm good for now.",
+      "pl": "Na razie nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "All right, drop in again sometime.",
+      "pl": "W porządku, wpadaj kiedyś."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, co masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Here's what we have right now.",
+      "pl": "To wszystko, co mamy w tej chwili."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było zrobić z tobą interesy!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "I see.\nI'll try to stock goods more to your liking next time.",
+      "pl": "Rozumiem.\nNastępnym razem postaram się sprowadzić coś, co ci\nbardziej odpowiada."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "I'd like to sell some stuff...",
+      "pl": "Chciałbym coś sprzedać..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było zrobić z tobą interesy!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Welcome.\nAre ya here to pawn something? Or buy it back, perhaps?",
+      "pl": "Witam.\nChcesz coś zastawić? A może wykupić?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Neither. I'm here to collect a debt on behalf of Tsuruya.",
+      "pl": "Ani jedno, ani drugie. Przyszedłem odebrać dług\nw imieniu Tsuruyi."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Right, of course. Let me get the payment.",
+      "pl": "Ach, oczywiście. Już przynoszę zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "I left it inside the storage lockers on Monzen Alley, so ya can\npick it up from there if ya don't mind.",
+      "pl": "Zostawiłem ją w skrytkach w alejce Monzen, więc jeśli nie\nmasz\nnic przeciwko, możesz odebrać ją stamtąd."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Huh? Why did you go through the trouble of putting it there?",
+      "pl": "Co? Po co w ogóle się wysilałeś, żeby to tam chować?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "It's just... Gion is getting pretty dangerous nowadays, ya know?\nI'd be in big trouble if someone broke into my shop and made\noff with all the cash in here.",
+      "pl": "Po prostu... w Gion robi się ostatnio dość niebezpiecznie,\nwiesz? Miałbym niezłe problemy, gdyby ktoś włamał się do\nsklepu i wyniósł wszystką gotówkę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "But one of those lockers is the safest place around. I even use\nthem to store my surplus inventory.",
+      "pl": "A te skrytki to najbezpieczniejsze miejsce w okolicy.\nNawet tam trzymam\nnadwyżki towaru."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Here, I'll get ya the key now.\nYes, the key... the key......",
+      "pl": "Proszę, zaraz ci dam klucz.\nTak, klucz... klucz......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Huh!? Oh no!\nDid I drop it somewhere!?",
+      "pl": "Co!? O nie!\nCzyżbym go gdzieś zgubił!?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "I lost the key to the storage locker! Oh, come on...\nI think I dropped it somewhere...",
+      "pl": "Zgubiłem klucz do skrytki! No nie wierzę...\nChyba go gdzieś upuściłem..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Where do you think you dropped it?",
+      "pl": "Gdzie myślisz, że go zgubiłeś?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Hmm, I haven't left the shop all day...",
+      "pl": "Hmm, przez cały dzień nie wychodziłem ze sklepu..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "What about yesterday?",
+      "pl": "A wczoraj?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "Well, yesterday......",
+      "pl": "No wczoraj......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "I had a drink at the sakaya......",
+      "pl": "Wypiłem coś w sakayi......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "Then I stopped at Gion Inari Shrine on my way home......",
+      "pl": "Potem w drodze do domu zatrzymałem się w Gion Inari\nShrine......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "And after that?",
+      "pl": "A potem?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "After that I went straight home......\nWait! That's it!",
+      "pl": "Potem poszedłem prosto do domu......\nChwila! Już wiem!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "By the time I took my kimono off to take a bath, the key was\nalready gone!",
+      "pl": "Kiedy zdjąłem kimono, żeby się wykąpać, klucza już nie\nbyło!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 21,
+      "en": "Okay. So you dropped the key at either <Color:255,200,200,255>Sake Nakanokura<Color:Default> or\n<Color:255,200,200,255>Gion Inari Shrine<Color:Default>...",
+      "pl": "Dobra. Czyli zgubiłeś klucz albo w <Color:255,200,200,255>Sake Nakanokura<Color:Default>, albo\nprzy <Color:255,200,200,255>Gion Inari Shrine<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 22,
+      "en": "...Um, sorry to ask, but could ya perhaps look for it yourself?",
+      "pl": "...Przepraszam, ale mógłbyś sam go poszukać?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 23,
+      "en": "You're being a real pain, you know...",
+      "pl": "Dajesz mi niezły wycisk, wiesz..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 24,
+      "en": "...I'm really sorry about this, sir.\nI've prepared the exact payment, so it's ready for ya to just take.",
+      "pl": "...Naprawdę bardzo przepraszam, panie.\nPrzygotowałem dokładną kwotę, więc proszę ją odebrać."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 25,
+      "en": "All right, got it.",
+      "pl": "Dobra, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Welcome.\nWhat can I do for ya today?",
+      "pl": "Witam.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "I'm good for now.",
+      "pl": "Na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "All right, drop in again sometime.",
+      "pl": "W porządku, wpadaj kiedy indziej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, co masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Here's what we have right now.",
+      "pl": "To wszystko, co mamy w tej chwili."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, jaki ekwipunek masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Since it's you, I'll allow it, but please keep this a secret between us.\nKeep in mind too that we only sell equipment one at a time.",
+      "pl": "Skoro to ty, zrobię wyjątek, ale zachowaj to w tajemnicy.\nPamiętaj też, że sprzedajemy ekwipunek tylko pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "I see.\nI'll try to stock goods more to your liking next time.",
+      "pl": "Rozumiem.\nNastępnym razem postaram się sprowadzić coś bardziej dla\nciebie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "I'd like to sell some stuff...",
+      "pl": "Chciałbym coś sprzedać..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Welcome.\nWhat can I do for ya today?",
+      "pl": "Witam.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "I'm good for now.",
+      "pl": "Na razie dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "All right, drop in again sometime.",
+      "pl": "Dobrze, wpadaj kiedy indziej."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Show me what items you've got for sale.",
+      "pl": "Pokaż, co masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Here's what we have right now.",
+      "pl": "To wszystko, co mamy w tej chwili."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Show me what equipment you've got for sale.",
+      "pl": "Pokaż, jaki ekwipunek masz na sprzedaż."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Since it's you, I'll allow it, but please keep this a secret between us.\nKeep in mind too that we only sell equipment one at a time.",
+      "pl": "Skoro to ty, zrobię wyjątek, ale zachowaj to w tajemnicy.\nPamiętaj też, że sprzedajemy ekwipunek pojedynczo."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "I see.\nI'll try to stock goods more to your liking next time.",
+      "pl": "Rozumiem.\nNastępnym razem postaram się sprowadzić coś bardziej dla\nciebie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "I'd like to sell some stuff...",
+      "pl": "Chciałbym coś sprzedać..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 14,
+      "en": "Pleasure doin' business with ya!",
+      "pl": "Miło było z tobą handlować!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Sell",
+      "pl": "Sprzedaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odmów"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Sell",
+      "pl": "Sprzedaj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odmów"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę kupić przedmioty."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to sell.",
+      "pl": "Chcę coś sprzedać."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę kupić przedmioty."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Chcę kupić ekwipunek."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "I'm here to sell.",
+      "pl": "Chcę coś sprzedać."
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to buy items.",
+      "pl": "Chcę kupić przedmioty."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to buy equipment.",
+      "pl": "Chcę kupić ekwipunek."
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "I'm here to sell.",
+      "pl": "Chcę coś sprzedać."
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    }
+  ]
+}

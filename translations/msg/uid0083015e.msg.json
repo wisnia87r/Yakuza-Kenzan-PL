@@ -1,0 +1,31 @@
+{
+  "file": "uid0083015e.msg",
+  "speakers_hint": [
+    "Wheeler-Dealer"
+  ],
+  "line_count": 3,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey there, man!\nGot any junk ya don't need?\nI'll buy whatever you're sellin'!",
+      "pl": "Hej, panie!\nMasz może jakieś rupiecie, których chcesz się pozbyć?\nKupię wszystko, co masz do sprzedania!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Appreciate the business!\nCome back anytime.",
+      "pl": "Dziękuję za interesy!\nWpadaj śmiało, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I see.\nCome back soon.",
+      "pl": "Rozumiem.\nWracaj niebawem."
+    }
+  ]
+}

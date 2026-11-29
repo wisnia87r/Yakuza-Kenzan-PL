@@ -1,0 +1,24 @@
+{
+  "file": "uid01020469.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 12,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm? That's one of the wanted men...)",
+      "pl": "(Hm? To jeden z poszukiwanych...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(He's... \"Kinta the Brawler,\" right?)",
+      "pl": "(To... \"Kinta Bijak,\" prawda?)"
+    }
+  ]
+}

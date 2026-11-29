@@ -1,0 +1,105 @@
+{
+  "cutscene": "c07_0080",
+  "par_file": "USRDIR/bin/auth/c07_0080/c07_0080.par",
+  "cmn_par": "C07_0080_cmn.par",
+  "line_count": 12,
+  "word_count": 57,
+  "entries": [
+    {
+      "track_offset": 24216,
+      "index": 0,
+      "start_frame": 107,
+      "end_frame": 258,
+      "en": "This is the guest list sent to\nTsuruya by the Kyoto Shoshidai.",
+      "pl": "To jest lista gości przesłana do\nTsuruya przez Shoshidai z Kioto."
+    },
+    {
+      "track_offset": 24216,
+      "index": 1,
+      "start_frame": 343,
+      "end_frame": 452,
+      "en": "Sasaki Kojiro's name is here.",
+      "pl": "Na liście widnieje imię Sasaki Kojiro."
+    },
+    {
+      "track_offset": 24216,
+      "index": 2,
+      "start_frame": 542,
+      "end_frame": 621,
+      "en": "Hm? That's...!",
+      "pl": "Hm? Co to…!"
+    },
+    {
+      "track_offset": 24216,
+      "index": 3,
+      "start_frame": 629,
+      "end_frame": 674,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 24216,
+      "index": 4,
+      "start_frame": 737,
+      "end_frame": 785,
+      "en": "Here.",
+      "pl": "Popatrz."
+    },
+    {
+      "track_offset": 24216,
+      "index": 5,
+      "start_frame": 806,
+      "end_frame": 857,
+      "en": "T-That's^",
+      "pl": "T-To jest^"
+    },
+    {
+      "track_offset": 24216,
+      "index": 6,
+      "start_frame": 858,
+      "end_frame": 977,
+      "en": "Hm? Marume Nagayoshi...",
+      "pl": "Hm? Marume Nagayoshi…"
+    },
+    {
+      "track_offset": 24216,
+      "index": 7,
+      "start_frame": 998,
+      "end_frame": 1096,
+      "en": "I feel like I've heard that name before...",
+      "pl": "Czuję, że już kiedyś słyszałem to nazwisko…"
+    },
+    {
+      "track_offset": 24216,
+      "index": 8,
+      "start_frame": 1182,
+      "end_frame": 1227,
+      "en": "Wait...",
+      "pl": "Zaczekaj…"
+    },
+    {
+      "track_offset": 24216,
+      "index": 9,
+      "start_frame": 1271,
+      "end_frame": 1317,
+      "en": "Could it be...!",
+      "pl": "Czy to możliwe…!"
+    },
+    {
+      "track_offset": 24216,
+      "index": 10,
+      "start_frame": 1318,
+      "end_frame": 1497,
+      "en": "Yeah. He's the man who led me\nto Sekigahara five years ago.",
+      "pl": "Tak. To on poprowadził mnie\ndo Sekigahary pięć lat temu."
+    },
+    {
+      "track_offset": 24216,
+      "index": 11,
+      "start_frame": 1556,
+      "end_frame": 1640,
+      "en": "And now he's coming to Gion...",
+      "pl": "A teraz przybywa do Gion…"
+    }
+  ]
+}

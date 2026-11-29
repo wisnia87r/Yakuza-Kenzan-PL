@@ -1,0 +1,214 @@
+{
+  "file": "uid00b0003b.msg",
+  "speakers_hint": [
+    "Shogi Lover",
+    "Kiryu"
+  ],
+  "line_count": 29,
+  "word_count": 334,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Wanna play some shogi, gentlemen?",
+      "pl": "Panowie, kto chętny na partię shogi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(This is no time to play around...\n I have to take these two to Tsuruya.)",
+      "pl": "(Teraz nie czas na żarty...\nMuszę zawieźć tych dwóch do Tsuruya.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "So, did ya have fun?\nCome back again sometime.",
+      "pl": "No, jak się państwu podobało?\nZapraszam w wolnej chwili."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hey mister, do ya like shogi?\nWell, we've got our own little twist on it here.",
+      "pl": "Hej, panie, lubi pan shogi?\nMy tu mamy na to własną wersję."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "We call them \"challenge matches.\"\nEach game begins with a specially arranged board.",
+      "pl": "Nazywamy to \"meczem wyzwania\".\nKażda partia rozpoczyna się specjalnie przygotowaną\nplanszą."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Once you complete a challenge, the next one becomes available.\nTry to progress from Challenge 1 all the way to Challenge 10.\nEach challenge gets progressively more difficult.",
+      "pl": "Po ukończeniu jednego wyzwania odblokowuje się kolejne.\nSpróbuj przejść od Wyzwania 1 aż do Wyzwania 10.\nZ każdym wyzwaniem trudność wzrasta."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Some challenge matches are played under \"Heian Shogi\" rules.\nIn \"Heian Shogi,\" there's no reusing captured pieces.",
+      "pl": "Niektóre mecze wyzwania rozgrywane są według zasad \"Heian\nShogi\". W \"Heian Shogi\" nie można ponownie wykorzystywać\nzbitych figur."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "That means once you capture a piece, it's out of the game\npermanently, so be careful.",
+      "pl": "Oznacza to, że po zbiciu figura znika z planszy\nna stałe, więc bądź ostrożny."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Anyway, it's 50文 per game.\nThe fee's compensation for my time. I hope you'll understand.",
+      "pl": "W każdym razie, kosztuje to 50 mon za partię.\nOpłata to rekompensata za mój czas. Mam nadzieję, że pan\nto zrozumie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "So, how about having a go at a challenge match?\nIt's 50文 per attempt.",
+      "pl": "To co, zagra pan w mecz wyzwania?\nKosztuje 50 mon za próbę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Sure, I'll play a match.",
+      "pl": "Jasne, zagram."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Of course.\nWhich challenge would ya like?",
+      "pl": "Oczywiście.\nKtóre wyzwanie pana interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Great! Do your best!",
+      "pl": "Świetnie! Daj z siebie wszystko!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "What's up?\nWanna try your hand at some challenge matches, mister??",
+      "pl": "O co chodzi?\nPan również chciałby spróbować swoich sił w meczach\nwyzwania?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "What's going on, man? You got no money?\nCome back when you've saved up 50文.",
+      "pl": "Co się dzieje, człowieku? Nie masz pieniędzy?\nWróć, kiedy uzbierasz 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "No, I think I'll pass for now.",
+      "pl": "Nie, chyba zrezygnuję na razie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "I see.\nWell, that's just how it is.",
+      "pl": "Rozumiem.\nNo cóż, taka już jest rzeczywistość."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "Sorry, but could you explain the rules again?",
+      "pl": "Przepraszam, ale czy mógłby pan jeszcze raz wyjaśnić\nzasady?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "Sure, no worries.\nThe shogi matches we play here are called \"challenge matches.\"",
+      "pl": "Jasne, nie ma problemu.\nMecze shogi, w które gramy tutaj, nazywamy \"mecze\nwyzwania\"."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "Each game begins with a specially arranged board.\nThese can get pretty strange, so keep an eye out.",
+      "pl": "Każda partia rozpoczyna się specjalnie ustawioną\nplanszą.\nMogą być naprawdę dziwaczne, więc uważaj."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 21,
+      "en": "Once you complete a challenge, the next one becomes available.\nTry to progress from Challenge 1 all the way to Challenge 10.\nEach challenge gets progressively more difficult.",
+      "pl": "Po ukończeniu jednego wyzwania odblokowuje się kolejne.\nSpróbuj przejść od Wyzwania 1 aż do Wyzwania 10.\nZ każdym wyzwaniem poziom trudności wzrasta."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 22,
+      "en": "Some challenge matches are played under \"Heian Shogi\" rules.\nIn \"Heian Shogi,\" there's no reusing captured pieces.",
+      "pl": "Niektóre pojedynki odbywają się według zasad \"Heian Shogi\".\nW \"Heian Shogi\" nie można ponownie wykorzystywać zdobytych\nfigur."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 23,
+      "en": "That means once you capture a piece, it's out of the game\npermanently, so be careful.",
+      "pl": "Oznacza to, że gdy raz zdobędziesz figurę, znika ona\nz gry na stałe, więc bądź ostrożny."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 24,
+      "en": "Lastly, it's 50文 per game.\nThe fee's compensation for my time. I hope you'll understand.",
+      "pl": "Na koniec, kosztuje to 50 mon za grę.\nOpłata rekompensuje mi czas. Mam nadzieję, że zrozumiesz."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play Challenge Match",
+      "pl": "Rozpocznij Pojedynek Wyzwania"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie Teraz"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play Challenge Match",
+      "pl": "Rozpocznij Pojedynek Wyzwania"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Ask About The Rules",
+      "pl": "Zapytaj o Zasady"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie Teraz"
+    }
+  ]
+}

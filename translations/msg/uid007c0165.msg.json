@@ -1,0 +1,1701 @@
+{
+  "file": "uid007c0165.msg",
+  "speakers_hint": [
+    "Shibusawa",
+    "Zanki Blade - 3rd Degree",
+    "Kiryu",
+    "Zanki Blade - 2nd Degree",
+    "Zanki Blade - 1st Degree"
+  ],
+  "line_count": 241,
+  "word_count": 2759,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You've mastered every technique of the Zanki Style.\nI have nothing more to teach you.",
+      "pl": "Opanowałeś każdą technikę stylu Zanki.\nNie mam już czego cię uczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Now go and make the name of the Zanki Dojo known throughout\nthe world! I'm counting on you! You're my best student!",
+      "pl": "Teraz idź i rozsław dojo Zanki na całym świecie!\nLiczyć na ciebie! Jesteś moim najlepszym uczniem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Was facing 100 opponents too much for you?\nOh well, I can't blame you for failing the final grading match.\n...I'm actually kind of impressed you're still alive.",
+      "pl": "Starcie ze stu przeciwnikami okazało się zbyt trudne? No cóż,\nnie mogę cię winić za niezdanie egzaminu końcowego… Szczerze\nmówiąc, jestem pod wrażeniem, że w ogóle przeżyłeś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Wow! That was impressive!\nAt last, I have a worthy successor!",
+      "pl": "...Niesamowite! To było imponujące!\nWreszcie mam godnego następcę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Now then, Kiryu!\nAllow me to give you a certificate and the training manual!\nRead it carefully!",
+      "pl": "A więc Kiryu!\nPozwól, że wręczę ci dyplom i podręcznik treningowy!\nPrzeczytaj go uważnie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Press <Sign:1> after performing \"Zanki Blade - 2nd Degree\" to\nunleash a powerful follow-up attack that's said to be powerful\nenough to cut down even oni.",
+      "pl": "Naciśnij <Sign:1> po wykonaniu ataku \"Ostrze Zanki - Stopień 2\", aby\nwyzwolić potężny atak kontynuacyjny, który ponoć jest\nwystarczająco silny, by pokonać nawet oniego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You learned <Color:220,255,255,255>Zanki Blade - 3rd Degree<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki - Stopień 3<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'm overcome with emotion!\nFrom this day forth, continue working hard and make the name of\nthe Zanki Dojo and the Zanki Blade known throughout the world!",
+      "pl": "Ogarnia mnie wzruszenie! Od dziś kontynuuj ciężką pracę\ni rozsław dojo Zanki oraz Ostrze Zanki na całym świecie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I will.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You're exhausted...\nI'm a little disappointed.\nWell, come back again once you've rested up.",
+      "pl": "Jesteś wyczerpany…\nJestem trochę rozczarowany.\nNo, wróć, jak odpoczniesz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "...Wow! That was impressive!\nI never thought you'd survive that!",
+      "pl": "...Niesamowite! To było imponujące!\nNigdy nie myślałem, że to przetrwasz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Now then, Kiryu!\nAllow me to give you a certificate and the training manual!\nRead it carefully!",
+      "pl": "A więc Kiryu!\nPozwól, że wręczę ci dyplom i podręcznik treningowy!\nPrzeczytaj go uważnie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Press <Sign:1> after performing \"Zanki Blade - 1st Degree\" to\nunleash a powerful follow-up attack.",
+      "pl": "Naciśnij <Sign:1> po wykonaniu ataku \"Ostrze Zanki - Stopień\n1\", aby\nwyzwolić potężny atak kontynuacyjny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "You learned <Color:220,255,255,255>Zanki Blade - 2nd Degree<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki - Stopień 2<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "The final grading match will be for the third degree \"Zanki Blade.\"\nWhen you think you're ready for it, let me know!",
+      "pl": "Egzamin końcowy będzie dotyczył trzeciego stopnia \"Ostrza\nZanki\".\nKiedy uznasz, że jesteś gotów, daj mi znać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "...All right, that's enough for today!\nNow go and make the name of the Zanki Dojo and the Zanki Blade\nknown throughout the world!",
+      "pl": "...Dobrze, to na dziś wystarczy!\nTeraz idź i rozsław dojo Zanki oraz Ostrze Zanki\nna całym świecie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Bwahahahahaha!\nKiryu! Are you still alive?\nYou've still got a long way to go!",
+      "pl": "Bwahahahahaha!\nKiryu! Jeszcze żyjesz?\nCzeka cię jeszcze długa droga!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "You're totally spent, aren't you?\nCome back once you've rested up!",
+      "pl": "Jesteś zupełnie wyczerpany, prawda?\nWróć, jak odpoczniesz!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "...Wow! That was impressive!\nFinally, a man worthy of inheriting the \"Zanki Blade\" has arrived!",
+      "pl": "...Niesamowite! To było imponujące!\nWreszcie pojawił się człowiek godny dziedzictwa \"Ostrza\nZanki\"!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Now then, Kiryu!\nAllow me to give you a certificate and the training manual!\nRead it carefully!",
+      "pl": "Dobrze, Kiryu! Pozwól, że wręczę ci zaświadczenie oraz\npodręcznik treningowy! Przeczytaj go uważnie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "With a single sword drawn, press and hold <Sign:1> to unleash\na powerful attack.",
+      "pl": "Przy jednym wyciągniętym mieczu, przytrzymaj <Sign:1>, aby\nuwolnić\npotężny atak."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "You learned <Color:220,255,255,255>Zanki Blade - 1st Degree<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Ostrza Zanki - Stopień 1.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "As you probably guessed, the next grading match will be for the\nsecond degree \"Zanki Blade.\"\nWhen you think you're ready for it, let me know!",
+      "pl": "Jak zapewne się domyśliłeś, następny egzamin będzie dotyczył\ndrugiego stopnia „Ostrza Zanki”. Kiedy poczujesz się gotowy,\ndaj mi znać!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "...All right, that's enough for today!\nNow go and make the name of the Zanki Dojo and the Zanki Blade\nknown throughout the world!",
+      "pl": "...Dobrze, to na dziś wystarczy!\nTeraz idź i rozsławiaj imię Dojo Zanki oraz Ostrza Zanki\nna całym świecie!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...All right, I will.",
+      "pl": "...Rozumiem, tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "You learned <Color:220,255,255,255>Zanki Style - Riposte<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki - Kontra.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Wow, such incredible swordsmanship!\nYou're starting to look like a master!",
+      "pl": "Och, niezwykła szermierka!\nZaczynasz wyglądać jak mistrz!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "If you can use this technique successfully in a real fight, becoming\nunrivalled under the heavens might not be such a pipe dream\nafter all. Hahahaha!",
+      "pl": "Jeśli uda ci się z powodzeniem użyć tej techniki w prawdziwej\nwalce, stanie się niepokonanym pod niebem może nie być takim\nmrzonką. Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "All right then, that's enough practice of that technique for now!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to na razie wystarczy z tą techniką!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "You learned <Color:220,255,255,255>Zanki Style - Whirlwind Slash<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki - Wirujący Cios.<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Wow, that was great! With the world becoming more and more\npeaceful, people these days only practice self-defense.\nCatch them off guard with this technique.",
+      "pl": "Wow, wspaniale! W dzisiejszych czasach, gdy na świecie panuje\ncoraz więcej pokoju, ludzie ćwiczą głównie samoobronę. Zaskocz\nich tą techniką."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "I'll try.",
+      "pl": "Postaram się."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "All right then, that's enough practice of that technique for now!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to na razie wystarczy z tą techniką!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "You learned <Color:220,255,255,255>Zanki Style - Chasing Slice<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki - Pogoń za Ciosem<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Wow, that was impressive! This technique's particularly effective\nwhen fighting in large areas, but you'll be vulnerable for a moment\nafter you perform it, so don't use it too often.",
+      "pl": "Wow, imponujące! Ta technika jest szczególnie skuteczna\nw walce na otwartych przestrzeniach, ale będziesz narażony na\nchwilę po jej wykonaniu, więc nie używaj jej zbyt często."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "I understand.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "All right then, that's enough practice of that technique for now!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to na razie wystarczy z tą techniką!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You learned <Color:220,255,255,255>Zanki Style - Serene Soul<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Spokojna Dusza<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Wow, looks like you've already mastered it!\nWith this technique you'll be able to keep up your defenses even\nagainst attacks from heavy weapons like greatswords.",
+      "pl": "Oho, widzę, że już go opanowałeś! Dzięki tej technice będziesz\nw stanie utrzymać obronę nawet przed atakami ciężkiej broni,\njak na przykład wielkich mieczy."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "I'm not as burly as someone like you, you see.\nI like to use this technique to deflect a bigger opponent's attacks\nand wait for openings to strike.",
+      "pl": "Nie jestem tak potężny jak ty, rozumiesz.\nLubię używać tej techniki, by odbijać ataki większego\nprzeciwnika i czekać na okazję do uderzenia."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "...I see.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "All right then, that's enough practice of that technique for now!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to na razie wystarczy ćwiczeń tej techniki!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Hmm, I've collected enough funds!",
+      "pl": "Hmm, zebrałem wystarczająco funduszy!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "I'm going to head off to recruit some students.\nSorry, but you'll have to come back later!",
+      "pl": "Idę poszukać uczniów.\nPrzykro mi, ale będziesz musiał wrócić później!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "That's enough training for today!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "To na dziś wystarczy treningów!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "Is that you, Kiryu?\nHow've you been?",
+      "pl": "To ty, Kiryu?\nCo słychać?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "Same old, same old.\nYou look like you're doing well though.",
+      "pl": "Po staremu.\nWyglądasz całkiem dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "Hahahaha! Yeah!!\nI rented a farm nearby, and I've been doing some fishing too.\nLet's just say I won't be starving any time soon.",
+      "pl": "Hahahaha! Tak!\nWypożyczyłem farmę w pobliżu i trochę łowię.\nPowiedzmy, że głodu w najbliższym czasie nie zaznam."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "...So, what brings you here today?\nYou didn't come here for a cup of tea, did you?",
+      "pl": "...Więc, co cię tu sprowadza?\nNie przyszedłeś po herbatę, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "...So, what are you here for?",
+      "pl": "...Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 10,
+      "en": "...Huh?\nIs there something wrong with what's written down there?",
+      "pl": "...Co? Coś jest nie tak z tym, co tu napisano?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 11,
+      "en": "What's this written next to the technique names on this list?\n...They look like prices?",
+      "pl": "Co to jest dopisane obok nazw technik na tej liście?\n...Wygląda jak ceny?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 12,
+      "en": "Yes, that's the instruction fee.\nThe lesson fee's included in that. Pretty good deal, isn't it?",
+      "pl": "Tak, to opłata za naukę.\nW cenie jest również lekcja. Całkiem niezła oferta,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 13,
+      "en": "...Didn't you say earlier you weren't going to charge me anything?",
+      "pl": "...Czy nie mówiłeś wcześniej, że nie będziesz mnie\nobciążać?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 14,
+      "en": "I only said there wouldn't be any registration or monthly tuition\nfees. I never said anything about instruction fees.\nBesides, I never asked you for any money after your first lesson.",
+      "pl": "Mówiłem tylko, że nie będzie opłat rejestracyjnych ani\nmiesięcznego czesnego. Nigdy nie wspomniałem o opłatach za naukę.\nPoza tym, nie prosiłem cię o pieniądze po twojej pierwszej lekcji."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 15,
+      "en": "You don't have the time to come here every day and practice.\nSo I had to set my prices this way in order to make a living.",
+      "pl": "Nie masz czasu przychodzić tu codziennie na treningi.\nWięc ustaliłem ceny, żeby się utrzymać."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 16,
+      "en": "I see... Well, I can understand that.\nSince we're on the subject of money...\nWhat's this \"Donation\" option about?",
+      "pl": "Rozumiem… Cóż, mogę to pojąć.\nPrzy okazji pieniędzy… Co to za opcja „Datków”?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 17,
+      "en": "Hm? You don't know what the word \"donation\" means?\nIt means performing an act of goodwill towards others.\nIn this case, it's a donation to the dojo.",
+      "pl": "Hm? Nie wiesz, co oznacza słowo „datek”?\nOznacza czynienie dobra innym.\nW tym przypadku jest to datek na rzecz dojo."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 18,
+      "en": "I know what a donation is.\nI've just never heard of a dojo asking for charity.",
+      "pl": "Wiem, co to jest datek.\nPo prostu nigdy nie słyszałem, żeby dojo prosiło\no jałmużnę."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 19,
+      "en": "The money will be used to develop the dojo.\nIf you offer a small token of your appreciation, I'll make sure it\ngoes toward our growth.",
+      "pl": "Pieniądze zostaną wykorzystane do rozwoju dojo.\nJeśli złożysz skromny wyraz uznania, upewnię się, że\npójdą na nasz wzrost."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 20,
+      "en": "I won't use the money for myself.\nA bushi never goes back on his word!\nIf you ever feel like it, make a donation... Please!",
+      "pl": "Nie wykorzystam tych pieniędzy dla siebie.\nBushi nigdy nie łamie danego słowa!\nJeśli poczujesz taką potrzebę, złóż datek… Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 21,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 22,
+      "en": "Hahahaha! Now we're talking!\n...So, what would you like to do now?",
+      "pl": "Hahahaha! Tak mi się podoba!\n…Więc, co chcesz teraz zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 30,
+      "en": "Ah, Kiryu!\nThanks to your donations, the number of students here has\nskyrocketed. I'm so happy I could die!",
+      "pl": "Ach, Kiryu! Dzięki twoim datkom liczba uczniów tu gwałtownie\nwzrosła. Jestem tak szczęśliwy, że mógłbym umrzeć!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 31,
+      "en": "...What? How did you do that?",
+      "pl": "...Co? Jak ty to zrobiłeś?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 32,
+      "en": "Hey, just hear me out, okay?\nTruth is... I might have gone on a spending spree in Gion.",
+      "pl": "Posłuchaj mnie, dobrze? Szczerze mówiąc… Może trochę\nposzalałem z wydawaniem pieniędzy w Gion."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 33,
+      "en": "...!?\nWhat does that have to do with recruiting students?",
+      "pl": "...!?\nCo to ma wspólnego z rekrutacją uczniów?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 34,
+      "en": "I'll get to that, just hear me out, please!",
+      "pl": "Zaraz ci to wyjaśnię, posłuchaj mnie, proszę!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 35,
+      "en": "...At first I admit I played around with the yujo and showered them\nwith luxurious gifts. But I became friendly with one in particular,\nso I asked her to work together with me on a little scheme.",
+      "pl": "...Początkowo przyznaję, że zabawiam się z yujo\ni obdarowuję\nją luksusowymi prezentami. Ale zaprzyjaźniłem się z jedną\nw\nszczególności, więc poprosiłem ją o współpracę w pewnym\nschemacie."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 36,
+      "en": "I had her look out for bushi who don't look tough, and tell\nthem that she prefers strong, manly men. Naturally, they'll want to\nimpress her and say something like: \"Well, I'm pretty strong.\"",
+      "pl": "Poprosiłem ją, żeby wypatrywała bushi, którzy nie\nwyglądają na twardzieli, i mówiła im, że woli silnych,\nmęskich mężczyzn. Naturalnie, będą chcieli zrobić na nią\nwrażenie i powiedzą coś w stylu: „Jestem całkiem silny.”"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 37,
+      "en": "Then, the yujo will reply with the obvious answer:\n\"I don't know, I've never seen you in action.\"",
+      "pl": "Wtedy yujo odpowie oczywistą odpowiedzią:\n„Nie wiem, nigdy cię nie widziałam w akcji.”"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 38,
+      "en": "...After hearing that, the man will get offended and will say\nsomething like: \"Want me to prove it to you!?\"\nThat's when she moves in for the kill.",
+      "pl": "...Po usłyszeniu tego, mężczyzna się obrazi i powie\ncoś w stylu: „Chcesz, żebym ci to udowodnił!?\"\nWtedy ona wchodzi do akcji."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 39,
+      "en": "The yujo will set out a challenge for the man:\n\"If you can defeat the master of the Zanki Dojo in a duel,\nI'll acknowledge your strength.\"",
+      "pl": "Yujo postawi wyzwanie każdemu śmiałkowi:\n\"Jeśli pokonasz mistrza dojo Zanki na pojedynku,\nuznam twoją siłę.\""
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 40,
+      "en": "And how are they going to prove they won?",
+      "pl": "A jak udowodnią, że wygrali?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 41,
+      "en": "Because I also had the yujo say:\n\"The master of the Zanki Dojo will give you a certificate if you win,\nbring it back to me as proof.\"",
+      "pl": "Bo też poprosiłem yujo, żeby powiedziała:\n\"Mistrz dojo Zanki da ci zaświadczenie, jeśli wygrasz,\nprzynieś je jako dowód.\""
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 42,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 43,
+      "en": "It wasn't long before horny bushi flocked to the dojo in droves!\nI took care of them one by one.\n...In the end, most of them ended up joining.",
+      "pl": "Niedługo do dojo zaczęły ściągać tłumy rozgorączkowanych\nbushi! Radziłem sobie z nimi po kolei. ...Ostatecznie\nwiększość dołączyła do nas."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 44,
+      "en": "Eh!? Why is that?",
+      "pl": "Ej!? Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 45,
+      "en": "Because they all want to beat me and get a certificate, of course!",
+      "pl": "Bo wszyscy chcą mnie pokonać i zdobyć zaświadczenie,\noczywiście!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 46,
+      "en": "Once I tell them, \"With skills like yours, you could earn your\ncertificate in a couple of months...\" ^ they can't wait to sign up.",
+      "pl": "Kiedy im mówię: \"Przy twoich umiejętnościach, możesz zdobyć\nzaświadczenie w ciągu kilku miesięcy...\" ^ nie mogą się\ndoczekać zapisów."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 47,
+      "en": "...Heh, that's pretty clever...\nBut were you really able to defeat them all, at your age?\nYou've got some serious skills.",
+      "pl": "...Heh, niezły spryt...\nAle czy naprawdę pokonałeś ich wszystkich w swoim wieku?\nMasz spore umiejętności."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 48,
+      "en": "Yeah, but there were times when the girl's judgment was a bit off\nand an incredibly strong opponent showed up at the dojo.\nHonestly, I'm lucky to still be alive...",
+      "pl": "Tak, ale zdarzały się momenty, kiedy dziewczyna trochę się\npomyliła i do dojo przychodził niezwykle silny przeciwnik.\nSzczerze mówiąc, cudem przeżyłem..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 49,
+      "en": "...You shouldn't push yourself so hard.",
+      "pl": "...Nie przemęczaj się."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 50,
+      "en": "I know, I'm not using that strategy anymore.\nI can't even play around in Gion in peace because of it.\nBesides, I now have over a hundred students.",
+      "pl": "Wiem, już nie stosuję tej strategii. Nie mogę nawet\nspokojnie pospacerować po Gion z jej powodu. Poza tym, mam\nteraz ponad sto uczniów."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 51,
+      "en": "...So, what would you like to do today?",
+      "pl": "...Co chciałbyś dzisiaj robić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 53,
+      "en": "Ah, Kiryu!\nThanks to your donations, the number of students here has\nincreased to fifty! With that, the dojo's future is secure! Hahahaha!",
+      "pl": "Ach, Kiryu! Dzięki twoim datkom liczba uczniów tutaj wzrosła\ndo pięćdziesięciu! Dzięki temu przyszłość dojo jest\nzapewniona! Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 54,
+      "en": "...How exactly did you do that?",
+      "pl": "...Jak to zrobiłeś?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 55,
+      "en": "Hm? ...Oh, that's a secret.",
+      "pl": "Hm? ...Och, to tajemnica."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 56,
+      "en": "...So, what would you like to do today?",
+      "pl": "...Co chcesz dzisiaj robić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 58,
+      "en": "Ah, Kiryu!\nThanks to your generous donation, I've recruited some new\nstudents!",
+      "pl": "Ach, Kiryu! Dzięki twojej hojnej darowiźnie udało mi się\nzrekrutować nowych uczniów!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 59,
+      "en": "...? How did you do that?",
+      "pl": "...? Jak ci się to udało?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 60,
+      "en": "I went to Gion and asked the kawaraban man to advertise the dojo!\nWhen I paid him 1両, he was happy to help me out. Not only did he\ndistribute the paper, he even delivered it to people's homes!",
+      "pl": "Poszedłem do Gion i poprosiłem kawaraban-yę o reklamę dojo!\nKiedy zapłaciłem mu 1両, chętnie mi pomógł. Nie tylko roznosił\npapier, ale nawet dostarczał go do domów!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 61,
+      "en": "...He really went above and beyond to be generous.",
+      "pl": "...Naprawdę się postarał."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 62,
+      "en": "...I promised I would never use the money for myself.\nBut, to tell you the truth, I was tempted to when I had the money\nin my hands, so I gave it to the kawaraban man.",
+      "pl": "...Obiecałem, że nigdy nie wykorzystam tych pieniędzy dla\nsiebie. Ale, szczerze mówiąc, kusiło mnie to, kiedy już je\nmiałem w rękach, więc oddałem je kawarabanowi."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 63,
+      "en": "......",
+      "pl": "..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 64,
+      "en": "Hey, don't look at me like that. It worked out, didn't it?\nNow you'll be able to practice fighting against multiple opponents.\n...So, what would you like to do?",
+      "pl": "Hej, nie patrz na mnie tak. Wszystko dobrze się skończyło,\nprawda? Teraz będziesz mógł ćwiczyć walkę z wieloma\nprzeciwnikami. ...Więc, co chcesz robić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 65,
+      "en": "Oh, Kiryu!\nBack again for some more training?",
+      "pl": "Och, Kiryu!\nZnowu wracasz na trening?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 66,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 67,
+      "en": "Very good.",
+      "pl": "Bardzo dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 68,
+      "en": "What would you like to do?",
+      "pl": "Co chcesz robić?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 74,
+      "en": "...Looks like you can't afford to pay for that lesson.\nI'm sorry, but I can't teach you if that's the case.",
+      "pl": "...Wygląda na to, że nie stać cię na tę lekcję.\nPrzykro mi, ale nie mogę cię uczyć, jeśli tak jest."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 75,
+      "en": "...Looks like you're completely broke.\nYou can't afford anything.\nCome back when you're a little... Mmm... richer!",
+      "pl": "...Wygląda na to, że jesteś zupełnie spłukany.\nNie masz na nic pieniędzy.\nWróć, kiedy będziesz trochę... Mmm... bogatszy!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 76,
+      "en": "Do you want to learn \"Serene Soul\"?",
+      "pl": "Czy chcesz nauczyć się techniki „Spokojna Dusza”?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 77,
+      "en": "All right then, I'll take the instruction fee of 3,000文 in advance.",
+      "pl": "Dobrze, pobiorę z góry opłatę za instruktaż w wysokości\n3,000文."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 79,
+      "en": "You paid <Color:255,255,200,255>3,000文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>3,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 81,
+      "en": "Do you want to learn \"Chasing Slice\"?",
+      "pl": "Czy chcesz nauczyć się techniki „Pnące Cięcie”?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 82,
+      "en": "All right then, I'll take the instruction fee of 5,300文 in advance.",
+      "pl": "Dobrze, pobiorę z góry opłatę za instruktaż w wysokości\n5,300文."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 84,
+      "en": "You paid <Color:255,255,200,255>5,300文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>5,300文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 86,
+      "en": "Do you want to learn \"Whirlwind Slash\"?",
+      "pl": "Czy chcesz nauczyć się techniki „Wirujący Cios”?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 87,
+      "en": "All right then, I'll take the instruction fee of 1両500文 in advance.",
+      "pl": "Dobrze, pobiorę z góry opłatę za instruktaż w wysokości\n1両500文."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 89,
+      "en": "You paid <Color:255,255,200,255>1両500文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>1両500文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 91,
+      "en": "Do you want to learn \"Riposte\"?",
+      "pl": "Czy chcesz nauczyć się techniki „Parowanie”?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 92,
+      "en": "All right then, I'll take the instruction fee of 2両5,000文 in advance.",
+      "pl": "Dobrze, zatem przyjmuję opłatę za instruktaż w wysokości\n2両5,000文 z góry."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 94,
+      "en": "You paid <Color:255,255,200,255>2両5,000文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 98,
+      "en": "The certificate for the \"Zanki Blade\" technique is something money\ncan't buy. You'll face thirty of my students all at once. If you can\ndefeat them, I'll consider you worthy of the technique.",
+      "pl": "Certyfikat techniki „Zanki Blade” nie jest na sprzedaż.\nStaniesz do walki z trzydziestoma moimi uczniami naraz.\nJeśli ich pokonasz, uznam cię godnym tej nauki."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 99,
+      "en": "...Why is the training for this technique so special?",
+      "pl": "...Dlaczego trening tej techniki jest tak szczególny?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 100,
+      "en": "The \"Zanki Blade\" is my dojo's signature move.\nYou can't just sell off something like that, it must be handed\ndown to a worthy successor!",
+      "pl": "\"Zanki Blade\" to wizytówka naszej szkoły.\nNie można po prostu sprzedawać czegoś takiego, musi być\nprzekazane godnemu następcy!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 101,
+      "en": "I see...\nIt must be a pretty incredible technique.",
+      "pl": "Rozumiem...\nTo musi być naprawdę niesamowita technika."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 102,
+      "en": "Yes... This technique means everything to me.\nPlease keep that in mind.",
+      "pl": "Tak... Ta technika to dla mnie wszystko.\nPamiętaj o tym, proszę."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 103,
+      "en": "...Now, let's begin the grading match for the first degree of\n\"Zanki Blade\"! The match will end if you run out of energy.\nAre you ready?",
+      "pl": "...A zatem, rozpocznijmy egzamin na pierwszy stopień\nmistrzostwa w „Zanki Blade”! Pojedynek zakończy się, gdy\nwyczerpie cię energia. Czy jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 104,
+      "en": "Are you ready to take on the grading match for the first degree\nof \"Zanki Blade\"?\nDefeat thirty of my students, and you'll pass.",
+      "pl": "Czy jesteś gotów podjąć egzamin na pierwszy stopień\nw \"Zanki Blade\"?\nPokonaj trzydziestu moich uczniów, a zaliczysz."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 105,
+      "en": "I see... Come back later then.",
+      "pl": "Rozumiem... Wróć później."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 106,
+      "en": "Wonderful!\n...Let's begin the grading match for my number one\nstudent, Kiryu!",
+      "pl": "Wspaniale!\n...Rozpoczynamy egzamin na pierwszy stopień dla mojego\nnajlepszego ucznia, Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 110,
+      "en": "Hm... so you're thinking of attempting the second degree\n\"Zanki Blade\" grading match.\nThis time, you'll be taking on fifty of my students.",
+      "pl": "Hm... więc myślisz o próbie egzaminu na drugi stopień\nw \"Zanki Blade\". Tym razem zmierzysz się z pięćdziesięcioma\nmoimi uczniami."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 111,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 112,
+      "en": "...Now, let's begin the grading match for the second degree of\n\"Zanki Blade\"! The rules are exactly the same as last time.\nThe match will end if you run out of energy. Are you ready?",
+      "pl": "...A zatem, rozpocznijmy egzamin na drugi stopień w \"Zanki\nBlade\"! Zasady są dokładnie takie same jak poprzednio. Pojedynek\nzakończy się, gdy wyczerpie cię energia. Czy jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 113,
+      "en": "Are you ready to take on the grading match for the second degree\nof \"Zanki Blade\"?\nDefeat fifty of my students, and you'll pass.",
+      "pl": "Czy jesteś gotów podjąć egzamin na drugi stopień w \"Zanki\nBlade\"?\nPokonaj pięćdziesięciu moich uczniów, a zaliczysz."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 114,
+      "en": "I see... Come back later then.",
+      "pl": "Rozumiem... Wróć później."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 115,
+      "en": "Wonderful!\n...Let's begin the grading match for my number one\nstudent, Kiryu!",
+      "pl": "Wspaniale!\n...Rozpoczynamy egzamin na drugi stopień dla mojego\nnajlepszego ucznia, Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 119,
+      "en": "So you're finally ready to go for the third degree of \"Zanki Blade\"...\nThis time, you'll be up against one hundred opponents.\nAnd the final man you'll face will be me.",
+      "pl": "Więc wreszcie jesteś gotów na trzeci stopień \"Zanki Blade\"...\nTym razem zmierzysz się ze stu przeciwnikami. A ostatnim,\nz którym się zmierzysz, będę ja."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 120,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 121,
+      "en": "...Now, let's begin the grading match for the third degree of\n\"Zanki Blade\"! The rules are exactly the same as last time.\nThe match will end if you run out of energy. Are you ready?",
+      "pl": "...A zatem, rozpocznijmy egzamin na trzeci stopień w \"Zanki\nBlade\"! Zasady są dokładnie takie same jak poprzednio. Pojedynek\nzakończy się, gdy wyczerpie cię energia. Czy jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 122,
+      "en": "Are you ready to take on the grading match for the third degree\nof \"Zanki Blade\"?\nDefeat all one hundred opponents, including me, and you'll pass.",
+      "pl": "Czy jesteś gotów poddać się egzaminowi na trzeci dan\nw \"Ostrzu Zanki”?\nPokonaj wszystkich stu przeciwników, w tym mnie, a zdasz."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 123,
+      "en": "I see... Come back later then.",
+      "pl": "Rozumiem... Wróć później."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 124,
+      "en": "Wonderful!\n...Let's begin the grading match for my number one\nstudent, Kiryu!",
+      "pl": "Wspaniale!\n...Rozpoczynamy egzamin na trzeci dan dla mojego\nnajlepszego ucznia, Kiryu!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 135,
+      "en": "...Hmm.\nI wonder if I almost have enough funds...",
+      "pl": "...Hmm.\nZastanawiam się, czy mam już wystarczające fundusze..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 136,
+      "en": "Hmm. The funds seem to be piling up now.\nWe still have a lot of work to do though!",
+      "pl": "Hmm. Wygląda na to, że fundusze zaczynają się kumulować.\nNadal mamy jednak wiele pracy do wykonania!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 137,
+      "en": "I need your help now more than ever to make this dojo flourish!\nPlease!",
+      "pl": "Potrzebuję teraz twojej pomocy bardziej niż kiedykolwiek,\naby ta dojo rozkwitła! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 138,
+      "en": "...Hmm.\nI wonder if I almost have enough funds...",
+      "pl": "...Hmm.\nZastanawiam się, czy mam już wystarczające fundusze..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 139,
+      "en": "Hmm. The funds seem to be piling up now.\nWe still have a lot of work to do though!",
+      "pl": "Hmm. Wygląda na to, że fundusze zaczynają się kumulować.\nNadal mamy jednak wiele pracy do wykonania!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 140,
+      "en": "I need your help now more than ever to make this dojo flourish!\nPlease!",
+      "pl": "Potrzebuję teraz twojej pomocy bardziej niż kiedykolwiek,\naby ta dojo rozkwitła! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 141,
+      "en": "...Hmm.\nI wonder if I almost have enough funds...",
+      "pl": "...Hmm.\nZastanawiam się, czy mam już wystarczające fundusze..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 142,
+      "en": "Hmm. The funds seem to be piling up now.\nWe still have a lot of work to do though!",
+      "pl": "Hmm. Wygląda na to, że fundusze zaczynają się kumulować.\nNadal mamy jednak wiele pracy do wykonania!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 143,
+      "en": "I need your help to make this dojo flourish!\nPlease!",
+      "pl": "Potrzebuję twojej pomocy, aby ta dojo rozkwitła!\nProszę!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 144,
+      "en": "I need your help to make this dojo flourish!\nSo, how much can you spare?",
+      "pl": "Potrzebuję twojej pomocy, aby ta dojo rozkwitła!\nWięc, ile możesz wesprzeć?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 145,
+      "en": "Set a donation amount and press <Sign:D> to confirm.",
+      "pl": "Ustaw kwotę darowizny i naciśnij <Sign:D>, aby potwierdzić."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 147,
+      "en": "...Thank you so much!",
+      "pl": "...Bardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 151,
+      "en": "...Okay. Some other time then, please.",
+      "pl": "...Dobrze. Może innym razem, proszę."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 156,
+      "en": "All right, I guess that's enough for today then...\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, chyba na dzisiaj wystarczy...\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "All right then, that's enough training for today!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to wystarczy treningu na dzisiaj!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak będzie."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Wow, you hit pretty hard!\nIf we'd been using real swords you would've sliced me in half!\nHahahaha!",
+      "pl": "Wow, całkiem mocno bijesz! Gdybyśmy używali prawdziwych\nmieczy, przecięłoby cię na pół! Hahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "You learned <Color:220,255,255,255>Zanki Style - Rock Cutter<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Stylu Zanki – Rozbijający Cios<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "(This guy is something else...\n Even if I was only using a bokuto, how did he take all those hits\n without flinching?)",
+      "pl": "(Ten człowiek to istne zjawisko...\nNawet z samym bokuto, jak on znosił te ciosy\nbez zmarszczki?)"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "Eh? Why are you staring at me like that?\n...You're not developing feelings for me or something, are you?",
+      "pl": "Hmm? Czemu tak na mnie patrzysz?\n...Nie zaczynasz chyba do mnie garnąć, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "Don't be stupid.\nI'm just impressed you're still able to move like that at your age.",
+      "pl": "Nie bądź śmieszny.\nPo prostu jestem pod wrażeniem, że w twoim wieku\njeszcze tak się poruszasz."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "Hahahaha!\nI guess I'll take that as a compliment!\n...Well then, would you like to join my dojo?",
+      "pl": "Hahahaha!\nW takim razie przyjmę to jako komplement!\n...A więc, czy chciałbyś dołączyć do mojego dojo?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "Yes... I will.",
+      "pl": "Tak... Dołączę."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 7,
+      "en": "Excellent! You're now officially my student!\n...But, don't think you have to come here every day.\nYou've got your own life to live, after all.",
+      "pl": "Doskonale! Jesteś teraz oficjalnie moim uczniem!\n...Ale nie myśl, że musisz tu przychodzić każdego dnia.\nPrzecież masz swoje życie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 8,
+      "en": "By the way, what's your name?",
+      "pl": "Przy okazji, jak masz na imię?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 9,
+      "en": "I'm Kiryu Kazumanosuke.\nI'll stop by again whenever I have the time.",
+      "pl": "Nazywam się Kiryu Kazumanosuke.\nZajrzę tu, kiedy znajdę czas."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 10,
+      "en": "All right then, that's enough training for today!\nPlease come again soon! I'll be waiting here for you!",
+      "pl": "Dobrze, to na dziś wystarczy treningów!\nProszę, wpadaj częściej! Będę na ciebie czekał!"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 11,
+      "en": "All right, I will.",
+      "pl": "Dobrze, tak zrobię."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontra 2両5,000文"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Wpłać, ile chcesz"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontra 2両5,000文"
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Zanki Blade - 1st Degree",
+      "pl": "Ostrze Zanki - Stopień 1"
+    },
+    {
+      "g": 2,
+      "s": 5,
+      "m": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki - Stopień 2"
+    },
+    {
+      "g": 2,
+      "s": 6,
+      "m": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki - Stopień 3"
+    },
+    {
+      "g": 2,
+      "s": 7,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Ofiaruj, ile chcesz"
+    },
+    {
+      "g": 2,
+      "s": 8,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontra 2両5,000文"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "Zanki Blade - 1st Degree",
+      "pl": "Ostrze Zanki - Stopień 1"
+    },
+    {
+      "g": 3,
+      "s": 5,
+      "m": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki - Stopień 2"
+    },
+    {
+      "g": 3,
+      "s": 6,
+      "m": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki - Stopień 3"
+    },
+    {
+      "g": 3,
+      "s": 7,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Ofiaruj, ile chcesz"
+    },
+    {
+      "g": 3,
+      "s": 8,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontratak 2両5,000文"
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "Zanki Blade - 1st Degree",
+      "pl": "Ostrze Zanki - Stopień 1"
+    },
+    {
+      "g": 4,
+      "s": 5,
+      "m": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki - Stopień 2"
+    },
+    {
+      "g": 4,
+      "s": 6,
+      "m": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki - Stopień Trzeci"
+    },
+    {
+      "g": 4,
+      "s": 7,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Podaruj, ile chcesz"
+    },
+    {
+      "g": 4,
+      "s": 8,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 5,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontratak 2両5,000文"
+    },
+    {
+      "g": 5,
+      "s": 4,
+      "m": 0,
+      "en": "Zanki Blade - 1st Degree",
+      "pl": "Ostrze Zanki - Stopień Pierwszy"
+    },
+    {
+      "g": 5,
+      "s": 5,
+      "m": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki - Stopień Drugi"
+    },
+    {
+      "g": 5,
+      "s": 6,
+      "m": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki - Stopień Trzeci"
+    },
+    {
+      "g": 5,
+      "s": 7,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Podaruj, ile chcesz"
+    },
+    {
+      "g": 5,
+      "s": 8,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Zanki Style - Serene Soul 3,000文",
+      "pl": "Styl Zanki - Spokojna Dusza 3,000文"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Zanki Style - Chasing Slice 5,300文",
+      "pl": "Styl Zanki - Pogoń za Cięciem 5,300文"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "Zanki Style - Whirlwind Slash 1両500文",
+      "pl": "Styl Zanki - Wirujące Cięcie 1両500文"
+    },
+    {
+      "g": 6,
+      "s": 3,
+      "m": 0,
+      "en": "Zanki Style - Riposte 2両5,000文",
+      "pl": "Styl Zanki - Kontratak 2両5,000文"
+    },
+    {
+      "g": 6,
+      "s": 4,
+      "m": 0,
+      "en": "Zanki Blade - 1st Degree",
+      "pl": "Ostrze Zanki - Stopień Pierwszy"
+    },
+    {
+      "g": 6,
+      "s": 5,
+      "m": 0,
+      "en": "Zanki Blade - 2nd Degree",
+      "pl": "Ostrze Zanki - Stopień Drugi"
+    },
+    {
+      "g": 6,
+      "s": 6,
+      "m": 0,
+      "en": "Zanki Blade - 3rd Degree",
+      "pl": "Ostrze Zanki - Stopień Trzeci"
+    },
+    {
+      "g": 6,
+      "s": 7,
+      "m": 0,
+      "en": "Donate Whatever You Want",
+      "pl": "Podaruj, ile chcesz"
+    },
+    {
+      "g": 6,
+      "s": 8,
+      "m": 0,
+      "en": "Nothing.",
+      "pl": "Nic."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "I'm always ready.",
+      "pl": "Zawsze jestem gotów."
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Na razie nie."
+    }
+  ]
+}

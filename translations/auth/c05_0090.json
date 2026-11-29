@@ -1,0 +1,17 @@
+{
+  "cutscene": "c05_0090",
+  "par_file": "USRDIR/bin/auth/c05_0090/c05_0090.par",
+  "cmn_par": "C05_0090_cmn.par",
+  "line_count": 1,
+  "word_count": 6,
+  "entries": [
+    {
+      "track_offset": 13520,
+      "index": 0,
+      "start_frame": 372,
+      "end_frame": 468,
+      "en": "Now you see my other side.",
+      "pl": "Teraz poznasz moją drugą twarz."
+    }
+  ]
+}

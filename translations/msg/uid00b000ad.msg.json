@@ -1,0 +1,80 @@
+{
+  "file": "uid00b000ad.msg",
+  "speakers_hint": [
+    "Hinagiku"
+  ],
+  "line_count": 10,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Okay, Mister.\nAre you ready?",
+      "pl": "Dobrze, panie.\nCzy jest pan gotowy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Thanks, Mister ⑮\nWere you going easy on me?",
+      "pl": "Dziękuję, panie ⑮\nOsłabiał się pan nade mną?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wow, Mister...\nYou're so mean to me ⑮",
+      "pl": "Och, panie...\nJest pan dla mnie taki bezlitosny ⑮"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "How many rounds are we playing?",
+      "pl": "Ile rund mamy rozegrać?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Check The Rules",
+      "pl": "Sprawdź zasady"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "15 Rounds",
+      "pl": "15 rund"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "23 Rounds",
+      "pl": "23 rundy"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "47 Rounds",
+      "pl": "47 rund"
+    }
+  ]
+}

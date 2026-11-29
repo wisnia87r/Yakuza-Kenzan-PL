@@ -1,0 +1,40 @@
+{
+  "file": "uid00c00059.msg",
+  "speakers_hint": [
+    "Shokichi",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I-I'm sorry... I'll pay the debt...\nThis is all I've got... H-Here.",
+      "pl": "P-Przepraszam... Spłacę dług...\nTo wszystko, co mam... P-Proszę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You collected <Color:255,255,200,255>Shokichi's Payment<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zapłatę od Shokichiego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(...It's a bunch of loose change, but it looks like there's enough\n there to make up 1両.)",
+      "pl": "(...To garść drobnych monet, ale wygląda na to, że\nwystarczy na 1 ryo.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I-I'm totally broke now...\nI've decided to run away to another province...\nG-Goodbye...",
+      "pl": "J-Jestem już całkowicie spłukany...\nZdecydowałem uciec do innego regionu...\nD-Do widzenia..."
+    }
+  ]
+}

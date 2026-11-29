@@ -1,0 +1,52 @@
+{
+  "file": "uid000204a5.msg",
+  "speakers_hint": [
+    "Ninja #17"
+  ],
+  "line_count": 6,
+  "word_count": 93,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Did Koetsu-sama tell you about Ganryujima yet?\nHe ordered us to investigate the island...\nIt's become a <Color:255,255,0,255>fortress<Color:Default> for Tenkai, so to speak...",
+      "pl": "Czy Koetsu-sama wspomniał panu o wyspie Ganryujima?\nNakazał nam zbadać tę wyspę...\nStała się ona, można powiedzieć, <Color:255,255,0,255>twierdzą<Color:Default> dla Tenkaia..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "What's more, there seems to be an iron mine in operation on the\nisland. The workers there are forced to work day and night, and\nseem to live in horrible conditions.",
+      "pl": "Co więcej, wydaje się, że na wyspie działa kopalnia żelaza.\nRobotnicy są zmuszani do pracy dzień i noc i żyją w strasznych\nwarunkach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "However, that's the most we could find out...",
+      "pl": "Jednak to wszystko, co udało nam się ustalić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Tenkai's personal ninja, the \"<Color:255,255,0,255>Five Oni<Color:Default>,\" prevented us from investigating\nfurther. Those guys are monsters, we never stood a chance against\nthem... Kiryu-dono, please be careful...",
+      "pl": "Osobisty oddział ninja Tenkaia, zwany „<Color:255,255,0,255>Pięcioma Onimi<Color:Default>”,\nuniemożliwił nam dalsze dochodzenie. To potwory, nie mieliśmy\nz nimi żadnych szans... Panie Kiryu, proszę uważać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

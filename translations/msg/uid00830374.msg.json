@@ -1,0 +1,126 @@
+{
+  "file": "uid00830374.msg",
+  "speakers_hint": [
+    "Angry Choji",
+    "Broke Hoichi",
+    "Nodding Sanpei",
+    "Kiryu",
+    "SyagamiM"
+  ],
+  "line_count": 16,
+  "word_count": 169,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Damn! Yer really tough as they say, takin' down the boss.\nWe ain't got a chance against ya!",
+      "pl": "Cholera! Faktycznie jesteś twardziel, jak mówili,\npowalając szefa.\nNie mamy z tobą szans!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "All right, we give up!\nThe treasure's all yours.",
+      "pl": "Dobrze, poddajemy się!\nSkarb jest twój."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "But hey, at least let us see what's inside, eh?\nWe're dyin' to know what all the fuss was about.",
+      "pl": "Ale hej, pozwólcie nam chociaż zobaczyć, co w środku,\nco?\nŚmiertelnie ciekawi jesteśmy, o co tyle hałasu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Ugh... Y-Yeah, yeah...",
+      "pl": "Ugh... T-Tak, tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Fine.\nI'll open it right here...",
+      "pl": "...Dobrze.\nOtworzę to tutaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "...The hell's this? There's just an eyepatch in here.",
+      "pl": "...Co to, do cholery, jest? W środku jest tylko\nprzepaska na oko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "That's Oyabun Shishido's eyepatch! ...So that means the boss\nwas the one who wrote that paper and buried this thing...",
+      "pl": "To przepaska na oko Oyabuna Shishido! ...Czyli szef\nbył tym, który napisał ten list i zakopał to..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Now that I think about it, he used to brag about how it was\ncustom-made by Kyo's top craftsman...",
+      "pl": "Teraz pomyślę, on kiedyś chwalił się, że była\nwykonana na zamówienie przez najlepszego rzemieślnika\nw Kioto..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Mighta been treasure to him, but it's worthless to us.",
+      "pl": "Może to dla niego był skarb, ale dla nas jest\nbezwartościowe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "This is why we got our asses kicked...? Man... \nI guess we're never gonna get a yujo now.",
+      "pl": "Dlatego dostaliśmy taki łomot...? No cóż...\nWygląda na to, że nigdy nie zdobędziemy yujo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Yeah, yeah, that's right.",
+      "pl": "Tak, tak, masz rację."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Dammit!\nWhat a waste of time!",
+      "pl": "Do diabła!\nJaka strata czasu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Bet yer disappointed too, but...\nAh, nothin' to do but laugh I s'pose.\nHere, you can have it.",
+      "pl": "Pewnie jesteś rozczarowany, ale...\nAch, nic nie poradzimy, trzeba się śmiać.\nProszę, możesz to mieć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got <Color:255,255,200,255>Shishido's Eyepatch<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Przepaskę na Oko Shishido<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Anyway, we're outta here.",
+      "pl": "No nic, spływamy."
+    }
+  ]
+}

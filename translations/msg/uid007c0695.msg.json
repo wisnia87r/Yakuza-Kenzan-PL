@@ -1,0 +1,26 @@
+{
+  "file": "uid007c0695.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c06a6"
+  ],
+  "line_count": 2,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You're safe now.\nHurry up and get out of here.",
+      "pl": "Jesteś już bezpieczna.\nPośpiesz się i wynoś stąd."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I thought I was a goner for sure......\nThank ya truly.",
+      "pl": "Myślałam, że to już koniec... \nBardzo panu dziękuję."
+    }
+  ]
+}

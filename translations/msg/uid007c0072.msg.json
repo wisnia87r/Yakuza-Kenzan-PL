@@ -1,0 +1,302 @@
+{
+  "file": "uid007c0072.msg",
+  "speakers_hint": [
+    "Pharmacy Decchi",
+    "Kiryu",
+    "Pharmacy Owner",
+    "017c0087",
+    "0",
+    "dummy"
+  ],
+  "line_count": 41,
+  "word_count": 353,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "T-Thank you so much!",
+      "pl": "B-Bardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "There's no need to thank me.\nThe debt payment will be thanks enough.",
+      "pl": "Nie musisz mi dziękować.\nSpłata długu będzie wystarczającą zapłatą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Are you really collecting for the Tsuruya?\nIf you're lying, I...",
+      "pl": "Naprawdę zbierasz pieniądze dla Tsuruyi?\nJeśli kłamiesz, to..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "What...!? You fool! I'm a genuine kakemawari!\nLook, I have the contract right here.",
+      "pl": "Co...!? Głupcze! Jestem prawdziwym kakemawari!\nPatrz, mam tu umowę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "......Is it real?",
+      "pl": "......Czy to prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Enough!",
+      "pl": "Dość!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Hey! Narisuke!",
+      "pl": "Hej! Narisuke!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I was wondering why you hadn't come back yet, and here you are\nslacking off again!",
+      "pl": "Zastanawiałem się, czemu jeszcze nie wróciłeś, a ty znowu\nsię obijasz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Ah! Master, I'm real sorry...\nBy the way, Master.",
+      "pl": "Ach! Mistrzu, najmocniej przepraszam...\nA tak przy okazji, Mistrzu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "This man here's saying I have to pay your bill...",
+      "pl": "Ten człowiek twierdzi, że mam zapłacić twój rachunek..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "What, you mean you still haven't paid him!?",
+      "pl": "Co, wciąż mu nie zapłaciłeś!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "...I'm terribly sorry about this, Tatsuya-han.\nPlease, take it.",
+      "pl": "...Najmocniej przepraszam, Tatsuya-han.\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got <Color:255,255,200,255>Collection Money (Tenguya Drugs)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Zebrane pieniądze (Tenguya - narkotyki)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Finally...",
+      "pl": "Wreszcie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Here's a small gift to make up for the trouble I've caused you.",
+      "pl": "Oto drobny upominek, żeby zrekompensować ci kłopoty."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got a <Color:255,255,200,255>Deluxe Vitality Pill<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Luksusowy Eliksir Witalności<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Well then, we'll be off now...",
+      "pl": "W takim razie my już idziemy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Hey! Narisuke!\nIt's time to go get back!\nThere's more work to be done, let's go!",
+      "pl": "Hej! Narisuke!\nPora wracać!\nJeszcze sporo pracy, ruszajmy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Yes, sir!",
+      "pl": "Tak, panie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Tatsuya-han.\nI'm sorry for doubting ya earlier.",
+      "pl": "Tatsuya-han.\nPrzepraszam, że wcześniej w ciebie zwątpiłem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "It's fine.\nIf you're aiming to become a businessman, being cautious won't\nhurt you.",
+      "pl": "Nic się nie stało.\nJeśli chcesz zostać kupcem, ostrożność ci nie zaszkodzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "As an apology, I'll tell you something good.",
+      "pl": "Na przeprosiny powiem ci coś ciekawego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Something good? What is it?",
+      "pl": "Coś ciekawego? Co to takiego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "It's a secret that only I know, but I'll let you in on it, Tatsuya-han.",
+      "pl": "To tajemnica, którą znam tylko ja, ale zdradzę ją tobie,\nTatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "You've seen those little Jizo statues around the place, right?",
+      "pl": "Widziałeś te małe posążki Jizo rozsiane po okolicy,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Well, the other day, when I was making a wish at a Jizo statue, it\nspoke to me.",
+      "pl": "Cóż, kilka dni temu, kiedy składałem życzenie przy posążku\nJizo, on do mnie przemówił."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "That's ridiculous.\nAre you sure you weren't having a dream?",
+      "pl": "To niedorzeczne.\nCzy jesteś pewien, że ci się to nie przyśniło?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "I'm telling the truth!\nIt really spoke to me!",
+      "pl": "Mówię prawdę!\nNaprawdę do mnie przemówił!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "All right, all right.\nWhat did the statue say?",
+      "pl": "Dobra, dobra.\nCo powiedział ten posążek?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "I couldn't catch it fully, but it sounded like,\n\"Do you want to save?\"",
+      "pl": "Nie dosłyszałem wszystkiego, ale brzmiało to mniej\nwięcej tak:\n\"Czy chcesz zapisać?\""
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "\"Save\"? What does that even mean?",
+      "pl": "\"Zapisać\"? Co to w ogóle ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "I don't have a clue...\nBut, not all the Jizo statues talk.\nOnly the ones that sparkle do.",
+      "pl": "Nie mam pojęcia...\nAle nie wszystkie posążki Jizo mówią.\nTylko te, które się mienią."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "The statues that don't sparkle won't say a thing, no matter how\nmuch you try to talk to them.",
+      "pl": "Te, które się nie mienią, nie wydadzą z siebie ani słowa,\nnieważne jak bardzo\nbędziesz do nich mówił."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "I don't know what it all means, but it's pretty cool, right?",
+      "pl": "Nie wiem, co to wszystko znaczy, ale to całkiem fajne,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "You should try talking to one sometime!",
+      "pl": "Spróbuj kiedyś do któregoś zagadać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Hey! Narisuke!\nLet's get going already!",
+      "pl": "Hej! Narisuke!\nNo rusz się w końcu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "Oh! Sorry, Master!",
+      "pl": "Och! Przepraszam, Mistrzu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "See you later, Tatsuya-han.\nI've gotta go.",
+      "pl": "Do zobaczenia, Tatsuya-han.\nMuszę już iść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "(Sparkling Jizo statues, huh...)",
+      "pl": "(Lśniące posążki Jizo, hmm...)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "file": "uid0083003b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Hanbei",
+    "dummy"
+  ],
+  "line_count": 7,
+  "word_count": 59,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Here's the money.",
+      "pl": "Oto pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You handed over the <Color:255,255,200,255>Old Man's Payment<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Zapłatę od Staruszka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Wow, ya really are the Dragon of Gion.\nYa collected it all without a hitch!\nHere's yer reward. Please take it.",
+      "pl": "Wow, faktycznie jesteś Smokiem z Gion.\nUdało ci się zebrać wszystko bez problemów!\nOto twoja nagroda. Proszę, przyjmij ją."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I knew I could rely on ya!",
+      "pl": "Wiedziałem, że mogę na ciebie liczyć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "We're countin' on ya!\nWe'll sustain a huge loss if they don't pay up...",
+      "pl": "Liczymy na ciebie!\nPoniesiemy ogromne straty, jeśli nie zapłacą..."
+    }
+  ]
+}

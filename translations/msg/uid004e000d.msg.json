@@ -1,0 +1,5374 @@
+{
+  "file": "uid004e000d.msg",
+  "speakers_hint": [
+    "Hanamaru",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 766,
+  "word_count": 5436,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah?",
+      "pl": "Tak?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Kiryu-han, why did ya choose me?",
+      "pl": "Kiryu, dlaczego wybrałeś właśnie mnie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Let's see...",
+      "pl": "Hm... pozwól pomyśleć..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Because you're the prettiest.",
+      "pl": "Bo jesteś najładniejsza."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "For real!?",
+      "pl": "Naprawdę?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Of course...",
+      "pl": "Oczywiście..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Cheesy lines don't get ya far around here, y'know.",
+      "pl": "Takie słodkie gadułki nic tu nie dadzą, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Women prefer to be complimented on the finer details.",
+      "pl": "Kobiety wolą komplementy dotyczące drobiazgów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...Is that so?",
+      "pl": "...Tak mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Yes.\nIn this line of work, we hear lines like that all the time.",
+      "pl": "Tak. W naszym zawodzie słyszy się takie teksty na porządku\ndziennym."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Because you looked the most unique.",
+      "pl": "Bo wyglądałaś najbardziej wyjątkowo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Ahahaha ⑮\nIs that so~?",
+      "pl": "Aha ⑮\nNaprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You seem like someone with a strong personality.",
+      "pl": "Wyglądasz na osobę o silnym charakterze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You know how I'm wearin' these flashy clothes?\nIt's all because I want to stand out.\nI'd just blend into the crowd if I looked like everyone else.",
+      "pl": "Widzisz, jak noszę te krzykliwe szaty?\nChcę się wyróżniać.\nZgubiłbym się w tłumie, gdybym wyglądała jak wszyscy inni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Heh... I see.",
+      "pl": "Heh... rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Because anyone would have.",
+      "pl": "Bo każdy by tak postąpił."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "*sigh*...\nThat's just sad to hear.",
+      "pl": "*wzdycha*...\nSmutne to słyszeć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "I was just joking.",
+      "pl": "Żartowałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "No, you said that with a straight face, Kiryu-han.\nWell then, let's have ya finish your drink and be on your way.",
+      "pl": "Nie, mówisz to z powagą, Kiryu-han.\nNo dobrze, dokończ swój napój i spadaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Y'know, customers often tell me I seem like an old-timer.",
+      "pl": "Wiesz, klienci często mówią, że wyglądam jak staruszek."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Don't you think it's awful, callin' a young maiden that?",
+      "pl": "Czy nie uważasz, że to okropne, tak mówić do młodej kobiety?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That's a bit much.",
+      "pl": "To już trochę za dużo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ya think so too, don't you, Kiryu-han?",
+      "pl": "Ty też tak myślisz, prawda, Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...Well, \"maiden\" might be pushing it.",
+      "pl": "...No cóż, „panna” to może jednak zbyt dużo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Did you say somethin'?",
+      "pl": "Coś powiedziałeś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...Nah, never mind.",
+      "pl": "...A, zapomnij."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "My job is to give unfortunate men a little bit of happiness.\nI'm not just a maiden, I'm a... heavenly maiden.",
+      "pl": "Moim zadaniem jest dawać odrobinę szczęścia nieszczęśliwym\nmężczyznom. Nie jestem tylko panną, jestem... niebiańską\nkurtyzaną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "It's a form of affection.",
+      "pl": "To przejaw uczuć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Affection?",
+      "pl": "Uczucia?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Yeah...\nDoesn't it just mean they feel comfortable enough with you\nto call you that?",
+      "pl": "Tak...\nCzy to nie znaczy, że czują się z tobą na tyle swobodnie,\nże mogą ci tak mówić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Oh, I see~\nSo that's how it is.",
+      "pl": "Och, rozumiem.\nWięc tak to jest."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "To me, you just look like a peerless beauty.",
+      "pl": "Dla mnie po prostu jesteś niedoścignioną pięknością."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "That's such a cheesy line, Kiryu-han~\nHehe, thank you ⑮",
+      "pl": "Ależ ty masz dar do banału, Kiryu-han!\nHehe, dziękuję ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "How exactly are you a young maiden?",
+      "pl": "W jaki sposób jesteś młodą panną?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Excuse me?",
+      "pl": "Przepraszam?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Are you findin' fault with my appearance?",
+      "pl": "Czy masz coś przeciwko mojemu wyglądowi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...I think I went too far.",
+      "pl": "...Wydaje mi się, że przesadziłem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "If you dislike me that much,\nyou should just request a different girl.",
+      "pl": "Jeśli tak bardzo mi nie ufasz,\npoproś o inną yujo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Say...\nKiryu-han, are ya... involved in some dangerous work?",
+      "pl": "Powiedz mi...\nKiryu-han, czy zajmujesz się czymś niebezpiecznym?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Dangerous work? What do you mean?",
+      "pl": "...Niebezpieczną pracą? Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Your scent...\nYou kinda smell like blood.",
+      "pl": "Czuję od ciebie zapach...\nCzujesz krwią."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "I've got a pretty bad injury.",
+      "pl": "Mam dość poważną ranę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Whoa!\nReally!?",
+      "pl": "Oho!\nNaprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Yeah...\nI got a deep cut right on my inner thigh...",
+      "pl": "Tak...\nMam głębokie cięcie na wewnętrznej stronie uda..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Ahahaha ⑮\nYou're just sayin' that to get me to touch you, aren't ya?",
+      "pl": "Aha, ha ha ⑮\nChcesz mnie tylko sprowokować, żeby cię dotknąć, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "...You got me.",
+      "pl": "...Przyłapałaś mnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "But, hmm, it feels like you've got another side to you.",
+      "pl": "Ale hmm, wydaje mi się, że masz w sobie drugie dno."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Ah well, I like mysterious men, so it's fine by me!",
+      "pl": "No cóż, lubię tajemniczych mężczyzn, więc wszystko\nw porządku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "I haven't had the chance to bathe in a while.",
+      "pl": "Dawno nie miałem okazji się wykąpać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Eww!\nThat's so gross.",
+      "pl": "Fuj!\nTo obrzydliwe."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "I can't stand dirty men.\nWho knows what kind of weird disease I might catch.",
+      "pl": "Nie znoszę brudnych mężczyzn.\nKto wie, jaką chorobę mogę złapać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "...I bathe properly, you know.",
+      "pl": "...Dbam o higienę, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Get too close to me, and you might get hurt.",
+      "pl": "Zbliż się za bardzo, a możesz się skaleczyć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Are ya some kind of hitman or somethin'?",
+      "pl": "Jesteś przypadkiem zabójcą na zlecenie, co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "I'm a respectable kakemawari.",
+      "pl": "Jestem szanowanym kakemawari."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Ah, you did say that, didn't ya?\nHmm... but I still feel like there's somethin' more to it.",
+      "pl": "A tak, faktycznie to powiedziałem, prawda?\nHmm... ale wciąż mam wrażenie, że coś ukrywasz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Kiryu-han, you've got a nose hair stickin' out.",
+      "pl": "Kiryu-han, masz włos, który wystaje z nosa."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "...What?",
+      "pl": "...Co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Ahahahahaha...",
+      "pl": "Ahahahahaha..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Ya totally fell for it! ⑮",
+      "pl": "Dałeś się nabrać! ⑮"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Fell for what?",
+      "pl": "Nabrać na co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Nothin', just that you fell for my little joke.",
+      "pl": "Na nic, po prostu chciałem cię rozbawić."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "I kinda killed the mood there...\nSeems like ya don't care for jokes much...",
+      "pl": "Trochę zepsułem ci humor...\nWygląda na to, że nie lubisz żartów..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "You've got one sticking out too.",
+      "pl": "Ty też masz jeden wystający."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "No way!?\nFor real!?",
+      "pl": "Żartujesz!?\nSerio!?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...Peeking out from the hem of your kimono.",
+      "pl": "...Wychodzi spod obszycia kimono."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "You're so mean!\nDon't go scarin' me like that ⑮",
+      "pl": "Jesteś bezlitosny!\nNie strasz mnie tak ⑮"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "As if there's anyone out there with hair that long!",
+      "pl": "Kto by miał takie długie włosy!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "...That's payback for tricking me.",
+      "pl": "...To odpłata za oszustwo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Do you have a death wish?",
+      "pl": "Szukasz kłopotów?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Whoa, wait!\nNo need to get so serious.\nI was just jokin'!",
+      "pl": "Ej, stój!\nNie ma co się tak napinać.\nŻartowałem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "...You looked like you actually wanted to kill me. That's scary.",
+      "pl": "...Wyglądało, jakbyś naprawdę chciał mnie zabić. To\nniepokojące."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "What is it?",
+      "pl": "O co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "I believe a man's worth is measured by his ability to earn money.\nIf you have enough money, you can buy anything.",
+      "pl": "Uważam, że wartość człowieka mierzy się jego zdolnością do\nzarabiania. Jeśli ma się wystarczająco dużo pieniędzy, można\nkupić wszystko."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "That's true.",
+      "pl": "To prawda."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "I knew you'd agree~\nEspecially in a town like this, which practically runs on money.",
+      "pl": "Wiedziałem, że się zgodzisz~\nSzczególnie w takim mieście, gdzie pieniądze są wszystkim."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "By the way, Kiryu-han...\nHow much money do you have on ya right now?",
+      "pl": "Słuchaj, Kiryu-han...\nIle pieniędzy masz teraz przy sobie?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Not that much.",
+      "pl": "Niewiele."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Didn't I just say a man is his money?\nWere you even listening?",
+      "pl": "Czyż nie powiedziałam właśnie, że człowiek to jego\npieniądze?\nCzy mnie w ogóle słuchasz?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "How much would buying you cost?",
+      "pl": "Ile musiałbym zapłacić, żeby cię mieć?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Me?\nAhahaha ⑮\nThat'd cost ya a thousand ryo, at least.",
+      "pl": "Mnie?\nAhahaha ⑮\nTo kosztowałoby cię co najmniej tysiąc ryo."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "That's outrageous.",
+      "pl": "To jest skandaliczne."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "Well, for a woman of my caliber, that's a bargain, I tell ya.",
+      "pl": "No cóż, dla kobiety mojego pokroju to całkiem niezła okazja,\npowiem wam."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "Can I have a discount?",
+      "pl": "Czy mogę prosić o zniżkę?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "Ahahaha ⑮\nAre you tryin' to haggle?\nYou're so funny⑮",
+      "pl": "Ahahaha ⑮\nPróbujesz się targować?\nAleż jesteś śmieszny⑮"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "There are some things money alone can't buy.",
+      "pl": "Są rzeczy, których nie da się kupić za pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 18,
+      "en": "For example...\nWhat would that be?",
+      "pl": "Na przykład...\nO co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 19,
+      "en": "...A person's heart.",
+      "pl": "...Serce."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "I knew you were going to say that~\nThat might be true, but that's so cliche~",
+      "pl": "Wiedziałem, że to powiesz~\nMoże i masz rację, ale to takie truizmy~"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 21,
+      "en": "I thought it was a pretty good line...",
+      "pl": "Uważałem, że to całkiem niezłe."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I have this one habit I just can't seem to break.",
+      "pl": "Mam pewien nawyk, którego nie mogę się pozbyć."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "A habit?",
+      "pl": "Nawyku?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Yes.\nIt's a rather embarrassin' habit I don't usually tell people about.\nCare to guess what it is?",
+      "pl": "Tak.\nTo dość wstydliwy nawyk, o którym zwykle nikomu nie mówię.\nChcesz spróbować zgadnąć, co to?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Playing with your hair?",
+      "pl": "Bawisz się włosami?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "A common guess...\nBut wrong.",
+      "pl": "Częsty typ...\nAle się mylisz."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "Besides, if I play with my hair done up like this, it'd get all messy.",
+      "pl": "Poza tym, gdybym się tak bawiła włosami, to by się\nrozczochrały."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "Guess that's true.",
+      "pl": "No tak, masz rację."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "It's somethin' much more embarrassing.",
+      "pl": "To coś o wiele bardziej wstydliwego."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "Sucking your thumb?",
+      "pl": "Ssanie kciuka?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Hey!\nI'm not a child, ya know?\nI'm way past that age!",
+      "pl": "Hej!\nPrzecież nie jestem dzieckiem, wiesz?\nTo już dawno za mną!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "...That makes sense.",
+      "pl": "...To ma sens."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "Guess I just won't tell ya my habit, Kiryu-han.",
+      "pl": "W takim razie nie powiem ci o moim nałogu, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "Scratching your crotch?",
+      "pl": "Drapie się po kroczy?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "Correct!",
+      "pl": "Zgadza się!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Really?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "It's my only habit and it's really hard to break.",
+      "pl": "To mój jedyny nawyk i naprawdę trudno mi z nim walczyć."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "That's a bit manly, isn't it?",
+      "pl": "To dość męski odruch, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 20,
+      "en": "Ahahaha ⑮\nThat's the first time anyone's ever said that to me ⑮",
+      "pl": "Ahahaha ⑮\nTo pierwszy raz, kiedy ktoś mi to powiedział ⑮"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Can ya hear me out?",
+      "pl": "Mogę ci coś powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Lately, there's been this strange guest who's been requesting me,\nbut he's never spoken a single word to me so far.",
+      "pl": "Ostatnio pojawił się dziwny gość, który mnie prosi,\nale do tej pory ani razu do mnie nie zagadał."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Is that so?",
+      "pl": "Tak?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "Our time together always ends up with just me making small talk.\nI wonder what's so fun about that...",
+      "pl": "Nasze spotkania zawsze kończą się moją paplaniną.\nZastanawiam się, co w tym takiego fajnego..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "Maybe he's just overwhelmed by your energy?",
+      "pl": "Może jest przytłoczony twoją energią?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Whoa!\nYa think so?",
+      "pl": "Oho!\nNaprawdę tak uważasz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Well, you do give off the impression that once you start talking,\nyou don't stop...",
+      "pl": "No cóż, sprawiasz wrażenie, że jak już zaczniesz mówić,\nto nie potrafisz się powstrzymać..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "I see...\nSo, does it feel like that even now?",
+      "pl": "Rozumiem...\nWięc tak się czujesz nawet teraz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 9,
+      "en": "N-No...",
+      "pl": "N-Nie..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "I had a hunch, but I do talk too much, don't I...",
+      "pl": "Miałem przeczucie, ale chyba zbyt dużo gadam, co?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "Maybe he gets nervous in front of you?",
+      "pl": "Może po prostu się przed tobą stresuje?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "Huh?\nYa think so?",
+      "pl": "Hu?\nNaprawdę tak myślisz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 14,
+      "en": "Sometimes people get so nervous in front of someone they like\nthat they can't do anything.",
+      "pl": "Czasami ludzie tak się stresują w obecności kogoś,\nktóry im się podoba, że nie mogą nic zrobić."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "Maybe he's like that too.",
+      "pl": "Może on jest podobny."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "I see...\nBut you don't seem like that at all, Kiryu-han.",
+      "pl": "Rozumiem...\nAle ty wcale nie wydajesz się taki, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 17,
+      "en": "To be honest, I'm a little nervous.",
+      "pl": "Szczerze mówiąc, trochę się niepokoję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 18,
+      "en": "Hehehe... ⑮\nReally~?",
+      "pl": "Hehehe... ⑮\nNaprawdę~?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 19,
+      "en": "Maybe you're just bad at talking?",
+      "pl": "Może po prostu nie umiesz się wyrażać?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 20,
+      "en": "Hey...\nDon't say such things, please?",
+      "pl": "Hej...\nProszę, nie mów tak."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 21,
+      "en": "My job is to entertain guests with interestin' stories...",
+      "pl": "Moim zadaniem jest zabawiać gości ciekawymi\nopowieściami..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 22,
+      "en": "Now I just feel deflated.",
+      "pl": "Teraz czuję się tylko zdołowana."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 23,
+      "en": "...Sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Lately, my skin has been losin' its luster, and it really makes me\nfeel my age...",
+      "pl": "Ostatnio moja skóra straciła blask i naprawdę odczuwam\nciężar lat..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "...Is that so?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Yes.\nSo, every mornin', just puttin' on my makeup takes an awful\nlong time, and it's become a real bother.",
+      "pl": "Tak.\nCodziennie rano samo nałożenie makijażu zajmuje mi mnóstwo\nczasu i stało się to prawdziwą uciążliwością."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "I could never let a guest see me without makeup.",
+      "pl": "Nigdy nie pozwoliłabym gościowi zobaczyć mnie bez\nmakijażu."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "What's wrong with seeing you without makeup?",
+      "pl": "Co złego w zobaczeniu cię bez makijażu?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "No, no...\nIf you saw me without it, you'd surely be shocked.",
+      "pl": "Nie, nie...\nGdybyś mnie zobaczył bez niego, na pewno byłbyś\nprzerażony."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "...I think you have pretty features.",
+      "pl": "...Myślę, że masz ładne rysy."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "Oh, stop it ⑮\nYou're just sayin' that to sweet-talk me, aren't ya?",
+      "pl": "Och, przestań ⑮\nPo prostu chcesz mnie zagadać, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "Heh...\nMaybe I am.",
+      "pl": "Heh...\nMoże i tak."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "The only time I'll take my makeup off is when I quit bein' a yujo.\nYou can be the one to buy my freedom, Kiryu-han.",
+      "pl": "Zdejmę makijaż dopiero wtedy, gdy przestanę być yujo.\nTy możesz wykupić moją wolność, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "It's a deal...",
+      "pl": "Ustalmy to..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "I'd rather not see that.",
+      "pl": "Wolałbym tego nie widzieć."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "Hey!\nYa don't have to be so blunt about it!",
+      "pl": "Hej!\nNie musisz być tak bezpośredni!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "Well, isn't that what you're getting at?",
+      "pl": "Czyż to nie o to ci chodziło?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 14,
+      "en": "I'm just a wrinkly, spot-covered woman anyway!",
+      "pl": "I tak jestem już tylko pomarszczoną kobietą w plamach."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "If that's how you feel, maybe ya should just request some other\nyounger girl instead...",
+      "pl": "Jeśli tak się czujesz, może lepiej poproś o jakąś młodszą\ndziewczynę..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "You don't have to get so angry...",
+      "pl": "Nie musisz się tak denerwować..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "Women are all like that.",
+      "pl": "Wszystkie kobiety są takie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "Ahahaha.\nMaybe you're right.",
+      "pl": "Aha ha ha.\nMoże masz rację."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 19,
+      "en": "I'm not too fond of women who are all dolled up.",
+      "pl": "Nie przepadam za kobietami, które się tak wystroją."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 20,
+      "en": "Oh my...\nIs that really true?",
+      "pl": "Och, mój...\nCzy to naprawdę prawda?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 21,
+      "en": "Men who say that who end up pickin' the flashiest women\nanyway.",
+      "pl": "Mężczyźni, którzy to mówią, zwykle i tak wybierają\nnajbardziej wystawne kobiety."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 22,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Y'know, for me, a man's gotta be funny for me to fall for him.",
+      "pl": "Wiesz, dla mnie mężczyzna musi być zabawny, żeby mnie\nzainteresować."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "...Is that so?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Makin' people laugh means you're really considerate of the\nother person, I think.",
+      "pl": "Rozśmieszanie ludzi oznacza, że naprawdę troszczysz się\no drugą osobę, myślę."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "Besides, it's just a given that it's better to  be with someone\nwho's fun to be around.",
+      "pl": "Poza tym, to oczywiste, że lepiej być z kimś, z kim po prostu\nmiło spędza się czas."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "Men are better off keeping quiet.",
+      "pl": "Mężczyźni lepiej, żeby milczeli."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "Why's that?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "I can't stand guys who chatter away...\nA man's philosophy should be to protect his woman in silence.",
+      "pl": "Nie znoszę mężczyzn, którzy bez przerwy gadają... Filozofia\nprawdziwego mężczyzny to ochraniać swoją kobietę w ciszy."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "But if you're just silent all the time, no one will even look your\nway. I can't stand such boring men.",
+      "pl": "Ale jeśli człowiek jest cały czas cichy, nikt nawet na niego\nnie spojrzy. Nie cierpię takich nudziarzy."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 9,
+      "en": "I'll conquer the world with my jokes.",
+      "pl": "Podbiję świat swoimi dowcipami."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 10,
+      "en": "Ahahaha ⑮\nYou're the first person I've ever heard say that!",
+      "pl": "Ahahaha ⑮ Jesteś pierwszym człowiekiem, który to powiedział!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 11,
+      "en": "Heh... Just kidding.\nBut I do like telling a good story.",
+      "pl": "Heh... Żartowałem. Ale lubię opowiadać dobre historie."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 12,
+      "en": "I see...\nI actually write short stories as a hobby.",
+      "pl": "Rozumiem... Ja zresztą piszę opowiadania dla przyjemności."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 13,
+      "en": "...I wrote one about a womanizing kakemawari.\nMaybe ya can read it sometime.",
+      "pl": "...Napisałam kiedyś o kobieciarzu, który był kakemawari.\nMoże kiedyś to przeczytasz."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 14,
+      "en": "S-Sure...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 15,
+      "en": "Speaking of which, I heard a cow got loose and found its way\ninto town the other day.",
+      "pl": "A propos, słyszałem, że krowa się wymknęła i zabłądziła do\nmiasta."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 16,
+      "en": "...Kiryu-han... don't tell me.\nYou're waitin' for me to say somethin' like,\n\"That's udder nonsense,\" aren't ya?",
+      "pl": "...Kiryu-han... nie mów mi. Czekasz, aż powiem coś w stylu,\n\"To krowie żarty,\" prawda?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 17,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 18,
+      "en": "You might wanna try a little harder next time.",
+      "pl": "Następnym razem postaraj się bardziej."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Mind hearin' me out?",
+      "pl": "Pozwolisz, że coś ci opowiem?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "We yujo wear our hair up in these styles, but pullin' it back so\ntight makes our hair prone to fall out.",
+      "pl": "My, yujo, upinamy włosy w ten sposób, ale zbyt mocne\nzaciskanie powoduje, że wypadają."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 3,
+      "en": "...Is that so?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "Some girls are already startin' to go bald up there.",
+      "pl": "Niektóre dziewczyny już zaczynają mieć przerzedzone\nwłosy."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "That's a pretty well-made wig.",
+      "pl": "To całkiem dobrze wykonana peruka."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "Oh yeah...\nThis one just slips right on, so it's real easy.",
+      "pl": "O tak...\nTa po prostu łatwo się zakłada, więc jest bardzo\nwygodna."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 7,
+      "en": "...Hey, what are ya tryin' to make me say!?",
+      "pl": "...Hej, co ty chcesz osiągnąć?!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 8,
+      "en": "Heh... am I wrong?",
+      "pl": "Heh... czyżbym się pomylił?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 9,
+      "en": "Ahahaha ⑮\nYou're so funny, Kiryu-han.\nYou've got some talent.",
+      "pl": "Aha, ha ha ⑮\nJesteś naprawdę zabawny, Kiryu-han.\nMasz dryg."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 10,
+      "en": "Thanks.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 11,
+      "en": "Just wear a wig then.",
+      "pl": "To po prostu załóż perukę."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 12,
+      "en": "You think so~?",
+      "pl": "Naprawdę tak uważasz~?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 13,
+      "en": "I'd end up bald as a nun.",
+      "pl": "Skończyłbym łysy jak mnich."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 14,
+      "en": "That might not be so bad.",
+      "pl": "Może nie byłoby to takie złe."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 15,
+      "en": "Hey!\nDon't take me seriously!",
+      "pl": "Hej!\nNie traktuj mnie poważnie!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 16,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 17,
+      "en": "What's wrong with being bald?",
+      "pl": "Co złego w łysinie?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 18,
+      "en": "No, no, that's not what I mean.\nWould you be fine with going bald?",
+      "pl": "Nie, nie o to chodzi.\nCzy byś się nie martwił, gdybyś zaczął łysieć?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 19,
+      "en": "If it happens, I'll just shave my head clean.",
+      "pl": "Gdyby tak się stało, po prostu ogolę się na łyso."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 20,
+      "en": "Really~?\nYa wouldn't end up doin' something desperate to save it?",
+      "pl": "Naprawdę~?\nNie próbowałbyś za wszelką cenę tego uniknąć?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 21,
+      "en": "...I wouldn't.",
+      "pl": "...Nie zrobiłbym."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "Yeah...?",
+      "pl": "Tak...?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "I absolutely adore children.\nTheir innocence is just so precious.",
+      "pl": "Uwielbiam dzieci.\nIch niewinność jest bezcenna."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 3,
+      "en": "It makes me want to just squeeze 'em tight.",
+      "pl": "Mam ochotę je mocno przytulić."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "I love kids too.",
+      "pl": "Ja też lubię dzieci."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "Really?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "Yeah...\nTheir pure-heartedness is adorable.",
+      "pl": "Tak...\nIch czyste serca są takie urocze."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "I really can't see you playin' around with children.",
+      "pl": "Nie widzę cię bawiącego się z dziećmi."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "No?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 9,
+      "en": "Well, with such a scary face, I think you'd make any child\nburst into tears.",
+      "pl": "No cóż, z tak groźną twarzą, sądzę, że każde dziecko\nzaraz by się rozpłakało."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 10,
+      "en": "Ahahahaha!",
+      "pl": "Ahahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 11,
+      "en": "...That's pretty rude.",
+      "pl": "...To dość niegrzeczne."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 12,
+      "en": "You should tone it down a bit.",
+      "pl": "Powinieneś się trochę opanować."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 13,
+      "en": "And why is that?",
+      "pl": "Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 14,
+      "en": "People might get the wrong idea and think you're a kidnapper.",
+      "pl": "Ludzie mogliby źle zinterpretować i pomyśleć, że jesteś\nporywaczem."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 15,
+      "en": "What about me looks like a kidnapper?",
+      "pl": "Co we mnie wygląda jak porywacz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 16,
+      "en": "Children are the ones comin' up to me, callin' me \"nice lady\"...\nYou're so rude.",
+      "pl": "To dzieci do mnie podchodzą i nazywają mnie \"miłą\npanią\"...\nPan jest naprawdę nieuprzejmy."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 17,
+      "en": "...Sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 18,
+      "en": "Squeeze me too.",
+      "pl": "Pościskaj mnie też."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 19,
+      "en": "Ahahaha ⑮\nYou want a hug too, Kiryu-han?",
+      "pl": "Ahahaha ⑮\nTy też chcesz przytulasa, Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 20,
+      "en": "...Please?",
+      "pl": "...Proszę?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 21,
+      "en": "I can't say no when you look at me with those eyes.\nYou're really just a big kid yourself ⑮",
+      "pl": "Nie mogę ci odmówić, kiedy patrzysz na mnie takimi\noczami.\nTak naprawdę jesteś tylko dużym dzieckiem ⑮"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 22,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "I have a dream, but it's kind of embarrassing...",
+      "pl": "Mam marzenie, ale trochę mnie zawstydza..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "What kind of dream?",
+      "pl": "Jakie to marzenie?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "...I want to become a doctor.\nI want to become a doctor and help people.",
+      "pl": "...Chcę zostać lekarzem.\nChcę leczyć ludzi."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 3,
+      "en": "That's impossible.",
+      "pl": "To niemożliwe."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 4,
+      "en": "...You don't have to be so blunt about it.",
+      "pl": "...Nie musisz być aż tak dosadny."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "...Sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 6,
+      "en": "No one have ever gone from being a yujo to a doctor...",
+      "pl": "Nikt jeszcze nie przeobraził się z yujo w lekarza..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 7,
+      "en": "I'm just talkin' about a silly dream, so it's fine, isn't it...?",
+      "pl": "Po prostu mam głupie marzenie, więc wszystko w porządku,\nprawda...?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 9,
+      "en": "That'll require a lot of effort.",
+      "pl": "To wymagałoby ogromnego wysiłku."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 10,
+      "en": "...I know that.",
+      "pl": "...Wiem o tym."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 11,
+      "en": "To become a doctor, you don't just need to know about the body,\nyou need all sorts of knowledge.",
+      "pl": "By zostać lekarzem, trzeba znać się nie tylko na anatomii,\nalę także posiadać wszechstronną wiedzę."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 12,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 13,
+      "en": "But if you keep at it, I'm sure you can make it happen.",
+      "pl": "Ale jeśli się nie poddasz, jestem pewien, że ci się uda."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 14,
+      "en": "That's right, isn't it?\nThank you, Kiryu-han ⑮",
+      "pl": "Masz rację, prawda?\nDziękuję, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 15,
+      "en": "I'm rooting for you.",
+      "pl": "Trzymam za ciebie kciuki."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 16,
+      "en": "What do I say about this?\nI'm not sure how to react.",
+      "pl": "Co mam na to powiedzieć?\nNie wiem, jak na to zareagować."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 17,
+      "en": "...React? I'm not jokin', you know.",
+      "pl": "...Reagować? Mówię poważnie, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 18,
+      "en": "...You're not?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 19,
+      "en": "Ugh!\nI'm bein' serious here.",
+      "pl": "Ugh!\nJestem całkiem poważna."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 20,
+      "en": "I know it's no easy goal, but it's a dream.",
+      "pl": "Wiem, że to niełatwy cel, ale to moje marzenie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 21,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "Y'know, even though I'm a yujo now, I think those of us in this\nbusiness need to start proposin' new kinds of  ideas.",
+      "pl": "Wiesz, choć teraz jestem yujo, myślę, że my, kobiety w tym\nfachu, powinnyśmy zacząć proponować nowe pomysły."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "That so?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "Yes.\nGenerally speakin', any business will fade away if it doesn't innovate.",
+      "pl": "Tak. Ogólnie rzecz biorąc, każdy biznes zniknie, jeśli nie\nbędzie się rozwijał."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "For example, wouldn't it be great to have events where men\nentertain female guests?",
+      "pl": "Na przykład, czy nie byłoby wspaniale organizować\nwydarzenia, gdzie mężczyźni bawiliby gości żeńskich?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "Just imagining that makes me feel sick.",
+      "pl": "Sama myśl o tym mnie mdli."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 7,
+      "en": "Really?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 8,
+      "en": "I think it'd be fine...\nI'd like to have a man pour me a drink for once.",
+      "pl": "Myślę, że to byłoby w porządku...\nChciałabym, żeby raz mężczyzna nalał mi sake."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 9,
+      "en": "Seems like that'd just lead to a bunch of cowardly men...",
+      "pl": "Wydaje mi się, że to doprowadziłoby tylko do gromadki\ntchórzliwych mężczyzn..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 10,
+      "en": "That's a good idea.",
+      "pl": "To dobry pomysł."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 11,
+      "en": "Really!?\nI think it'd definitely become popular.",
+      "pl": "Naprawdę!?\nMyślę, że to na pewno by się przyjęło."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 12,
+      "en": "Well, I wouldn't want to be on the entertaining side, though.",
+      "pl": "No cóż, nie chciałbym być po tej stronie, choć."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 13,
+      "en": "Ahahahaha ⑮\nMaybe not.",
+      "pl": "Ahahahaha ⑮\nMoże i nie."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 14,
+      "en": "But there might be people who like the rugged type.",
+      "pl": "Ale może niektóre kobiety lubią szorstki typ."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 15,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 16,
+      "en": "That kind of thing would never work.\nMen entertaining instead of women?",
+      "pl": "To by nigdy nie wypaliło.\nMężczyźni bawiący zamiast kobiet?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 17,
+      "en": "*sigh*...\nYou just don't get it, Kiryu-han...",
+      "pl": "*wzdycha*...\nPo prostu nie rozumiesz, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 18,
+      "en": "Women also desire to be fawned over by all sorts of handsome\nmen, ya know.",
+      "pl": "Kobiety też pragną, by adorowali je różni przystojni\nmężczyźni, wiesz."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 19,
+      "en": "The era of us just sittin' still is over.",
+      "pl": "Czasy, kiedy mogłyśmy siedzieć bezczynnie, minęły."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 20,
+      "en": "You might be right...",
+      "pl": "Może masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "To tell ya the truth, I'm really weak when a man pats my head.",
+      "pl": "Szczerze mówiąc, nie mam odporności, kiedy ktoś mnie\npogłaska po głowie."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 1,
+      "en": "Even if it's someone I'm not interested in, if they pat my head,\nI get all fluttery inside...",
+      "pl": "Nawet jeśli to ktoś, na kim mi nie zależy, gdy mnie\npogłaska po głowie, robi mi się miło..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 2,
+      "en": "Heh... is that so?",
+      "pl": "Heh... naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 3,
+      "en": "Kiryu-han, is there anything a woman could do that might make\nyou accidentally fall for her?",
+      "pl": "Kiryu-han, czy jest coś, co kobieta mogłaby zrobić, byś\nprzypadkiem się w niej zakochał?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 4,
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 6,
+      "en": "When she sweeps her hair back.",
+      "pl": "Kiedy poprawia włosy."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 7,
+      "en": "Hey now!\nThere's no one like that.",
+      "pl": "Ej no!\nNie ma takich."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 8,
+      "en": "What woman would just let her hair down without tying it up\nproperly?",
+      "pl": "Która kobieta pozwoliłaby sobie na rozpuszczone włosy\nzamiast je związać?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 9,
+      "en": "W-Well, that's true...",
+      "pl": "W-Właściwie masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 10,
+      "en": "You're a bit strange, Kiryu-han...",
+      "pl": "Jesteś trochę dziwny, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 11,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 12,
+      "en": "When she looks at me with dewy eyes.",
+      "pl": "Kiedy patrzy na mnie z błyskiem w oczach."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 13,
+      "en": "Ahahaha ⑮\nI knew you'd say something like that.",
+      "pl": "Ahahaha ⑮\nWiedziałem, że coś w tym stylu powiesz."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 14,
+      "en": "Yeah...\nHard not to take it seriously when you're stared at like that.",
+      "pl": "Tak...\nTrudno to brać na poważnie, kiedy ktoś tak się wpatruje."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 15,
+      "en": "Then I'll give it a try too.\n*stares intently*",
+      "pl": "W takim razie spróbuję i ja.\n*wpatruje się intensywnie*"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 17,
+      "en": ".........",
+      "pl": "........."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 18,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 19,
+      "en": "(How long is she going to keep this up?)",
+      "pl": "(Jak długo to jeszcze potrwa?)"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 20,
+      "en": "When she licks her lips seductively.",
+      "pl": "Kiedy oblizuje usta."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 21,
+      "en": "...Isn't that a bit too obvious?",
+      "pl": "...Czy to nie jest trochę zbyt oczywiste?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 22,
+      "en": "I-Is it?",
+      "pl": "J-Czy na pewno?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 23,
+      "en": "Kiryu-han, have you been lookin' at too many dirty picture scrolls?",
+      "pl": "Kiryu-han, czy oglądałeś zbyt wiele obscenicznych zwitków?"
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 24,
+      "en": "If there's a woman who actually does that, I'd like to see her for\nmyself.",
+      "pl": "Gdybym spotkał kobietę, która to robi, sam bym chciał ją\nzobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 25,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "Say...\nKiryu-han, have ya ever experienced love at first sight?",
+      "pl": "Powiedz mi... Kiryu-han, czy kiedykolwiek doświadczyłeś\nmiłości od pierwszego wejrzenia?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 1,
+      "en": "Love at first sight?\nHmm...",
+      "pl": "Miłości od pierwszego wejrzenia?\nHmm..."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 2,
+      "en": "I think love at first sight is the most honest kind.\nSure, if you're with someone for years, a sense of attachment\ngrows, but...",
+      "pl": "Uważam, że miłość od pierwszego wejrzenia jest najbardziej\nszczera. Owszem, z kimś, z kim spędzasz lata, rodzi się\nprzywiązanie, ale..."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 3,
+      "en": "I think it's better to decide based on whether you suit each\nother from the very first glance.",
+      "pl": "Lepiej ocenić, czy do siebie pasujecie, już od pierwszego\nspojrzenia."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 4,
+      "en": "That's an extreme view.",
+      "pl": "To skrajne podejście."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 5,
+      "en": "Ya think so?",
+      "pl": "Naprawdę tak myślisz?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 6,
+      "en": "You shouldn't judge people by their looks.",
+      "pl": "Nie powinno się oceniać ludzi po wyglądzie."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 7,
+      "en": "No, you can generally tell a person's character from their\nappearance, ya know.",
+      "pl": "Nie, po wyglądzie można zwykle wyczuć charakter człowieka,\nwiesz."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 8,
+      "en": "You can?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 9,
+      "en": "When you've seen as many men as I have you can tell a lot from\ntheir mannerisms and expressions.",
+      "pl": "Kiedy widzi się tylu mężczyzn, jak ja, można wiele wyczytać\nz ich manier i wyrazu twarzy."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 10,
+      "en": "...I can even tell what kind of man you are, Kiryu-han.",
+      "pl": "...Potrafię nawet ocenić, jakim jesteś człowiekiem,\nKiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 11,
+      "en": "I wouldn't know...",
+      "pl": "Nie wiem..."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 12,
+      "en": "You're saying... appearance is what matters?",
+      "pl": "Czyli mówisz, że liczy się wygląd?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 13,
+      "en": "It's not that I'm sayin' a handsome face is what's good.",
+      "pl": "Nie twierdzę, że przystojna twarz to coś dobrego."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 14,
+      "en": "No, you're basically saying you want a good-looking guy, right?",
+      "pl": "Czyli szukasz po prostu przystojnego mężczyzny, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 15,
+      "en": "That just means you lack an eye for people.\nWhat I mean isn't somethin' that simple.",
+      "pl": "To tylko świadczy o braku gustu.\nNie chodzi o coś tak prostego."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 16,
+      "en": "That's complicated...",
+      "pl": "To skomplikowane..."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 17,
+      "en": "Isn't attachment a form of genuine affection too?\nAnd aren't there parts of a person that don't show unless you're\nwith them for a long time?",
+      "pl": "Czy przywiązanie nie jest również przejawem szczerej\nuczuciowości? Czy nie ujawniają się dopiero po dłuższym czasie\nprawdziwe cechy charakteru?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 18,
+      "en": "Oh, I see...\nYou might be right about that.",
+      "pl": "Och, rozumiem...\nMoże masz rację."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 19,
+      "en": "People who say they're \"swept along by attachment\" are just\nvoicing their dissatisfaction.",
+      "pl": "Ci, którzy mówią, że są „ponoszeni przez przywiązanie”,\nw rzeczywistości\nwyrażają swoje niezadowolenie."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 20,
+      "en": "And isn't accepting that dissatisfaction part of what real love is\nall about?",
+      "pl": "Czy zaakceptowanie tego niezadowolenia nie jest istotą\nprawdziwej miłości?"
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 21,
+      "en": "I didn't know ya could be so passionate about something ⑮",
+      "pl": "Nie wiedziałam, że możesz być tak zapalczywa w tej\nkwestii ⑮"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "By the way, I have a father.",
+      "pl": "A, tak przy okazji, mam ojca."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 1,
+      "en": "But he fell ill and has been bedridden for a long time.",
+      "pl": "Ale zachorował i od dawna jest przykuty do łóżka."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 2,
+      "en": "So, I'm tryin' to earn money to pay for his treatment.",
+      "pl": "Dlatego staram się zarobić na jego leczenie."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 3,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 5,
+      "en": "I didn't expect you to be such a filial daughter.",
+      "pl": "Nie spodziewałem się, że jesteś tak oddana rodzicom."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 6,
+      "en": "Hehe.\nI may not look it, but I am.",
+      "pl": "Hehe.\nMoże to nie widać, ale taka właśnie jestem."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 7,
+      "en": "...Isn't it hard for you?",
+      "pl": "...Czy nie jest ci z tym ciężko?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 8,
+      "en": "The only path left for me to earn money was to become a yujo.\nI believe this is my fate.",
+      "pl": "Jedyną drogą do zarobku, jaka mi pozostała, było zostanie\nyujo.\nWierzę, że to mój los."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 9,
+      "en": "But I've been able to keep goin' this long thanks to the\nencouragement of my many guests.",
+      "pl": "Ale mogłam wytrwać tak długo dzięki wsparciu moich\nlicznych gości."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 10,
+      "en": "But thanks for your concern ⑮",
+      "pl": "Ale dziękuję za troski ⑮"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 11,
+      "en": "It's fine...",
+      "pl": "Wszystko w porządku..."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 12,
+      "en": "Can he be cured?",
+      "pl": "Czy można go wyleczyć?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 13,
+      "en": "There's no medicine that can cure him as of now.\nBesides, my father is gettin' on in years, so it might be time to\nprepare myself.",
+      "pl": "Na razie nie ma lekarstwa, które by mu pomogło.\nPoza tym, ojciec jest w podeszłym wieku, więc może\nczas się przygotować."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 14,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 15,
+      "en": "Maybe I should start makin' funeral arrangements already.",
+      "pl": "Może powinnam już zacząć przygotowywać pogrzeb?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 17,
+      "en": "Maybe it's better to just give up?",
+      "pl": "Może lepiej się poddać?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 18,
+      "en": "What do you mean by that?",
+      "pl": "Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 19,
+      "en": "Wouldn't it be better to just leave it to nature?",
+      "pl": "Czy nie lepiej pozwolić, żeby sprawy potoczyły się same?"
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 20,
+      "en": "I wouldn't have any worries if I could think that way.",
+      "pl": "Mógłbym odetchnąć z ulgą, gdybym mógł tak pomyśleć."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 21,
+      "en": "I don't think that's a fair thing to say, when I'm sufferin' like this.",
+      "pl": "Nie sądzę, żeby to było fair, skoro sam tak cierpię."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 22,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 0,
+      "en": "I might not look like it, but I'm actually really good at shogi.",
+      "pl": "Mogę nie wyglądać na gracza, ale naprawdę dobrze gram\nw shogi."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 1,
+      "en": "I often play with guests, and I've never lost once.",
+      "pl": "Często gram z gośćmi i jeszcze nigdy nie przegrałem."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 2,
+      "en": "That's amazing.",
+      "pl": "Niesamowite."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 3,
+      "en": "My strategy is purely defensive.\nCare to guess what it's called?",
+      "pl": "Moja strategia jest czysto defensywna.\nZgadzasz się, jak się nazywa?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 4,
+      "en": "Let me think...",
+      "pl": "Pozwól pomyśleć..."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 6,
+      "en": "Polar-bear-in-the-hole castle?",
+      "pl": "Zamek niedźwiedzia polarnego w dziurze?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 7,
+      "en": "What the heck is that?",
+      "pl": "Co to w ogóle ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 8,
+      "en": "Was I wrong?",
+      "pl": "Pomyliłem się?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 9,
+      "en": "Have mercy.\nI've never heard of such a strategy.\nKiryu-han, have ya ever even played shogi?",
+      "pl": "Ulżyj mi.\nNigdy nie słyszałem o takiej strategii.\nKiryu-han, czy ty w ogóle kiedykolwiek grałeś w shogi?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 11,
+      "en": "Bear-in-the-hole castle?",
+      "pl": "Zamek Niedźwiedzia w Norze?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 12,
+      "en": "Correct ⑮",
+      "pl": "Zgadza się ⑮"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 13,
+      "en": "That's a tough one.",
+      "pl": "To niezłe wyzwanie."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 14,
+      "en": "I really enjoy putting up a solid defense and slowly tirin' out my\nopponent. How 'bout a game sometime?",
+      "pl": "Uwielbiam solidną obronę i powolne męczenie przeciwnika.\nMoże kiedyś zagramy?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 15,
+      "en": "...No thanks.",
+      "pl": "...Nie, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 16,
+      "en": "Hanamaru-in-the-hole castle?",
+      "pl": "Zamek Hanamaru w Norze?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 17,
+      "en": "Ahahaha!\nWhat kind of castle is that supposed to be?",
+      "pl": "Ahahaha!\nCo to za zamek?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 18,
+      "en": "Was I wrong?",
+      "pl": "Pomyliłem się?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 19,
+      "en": "I'm actually in the middle of makin' my own original strategy.",
+      "pl": "Właściwie pracuję nad własną, oryginalną strategią."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 20,
+      "en": "Once it's finished, I'm going to name it that!",
+      "pl": "Gdy ją dopracuję, tak ją nazwę!"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 1,
+      "en": "Yeah...?",
+      "pl": "Tak?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 2,
+      "en": "Kiryu-han, how would ya confess your feelings to someone?",
+      "pl": "Kiryu-han, jak byś wyznał komuś swoje uczucia?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 3,
+      "en": "Let me think...",
+      "pl": "Pozwól pomyśleć..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 5,
+      "en": "I'd shout \"I love you\" at the top of my lungs.",
+      "pl": "Wykrzyknąłbym: „Kocham cię!” co sił w nogach."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 6,
+      "en": "Ahahahaha ⑮\nThat's so manly~",
+      "pl": "Ahahahaha ⑮\nTo takie męskie~"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 7,
+      "en": "It's important to convey your feelings directly.",
+      "pl": "Ważne jest, by wyrażać uczucia wprost."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 8,
+      "en": "That's true~\nI don't like beatin' around the bush either.",
+      "pl": "Masz rację~\nJa też nie lubię wokół kręcić."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 9,
+      "en": "I wonder if the day will ever come when you shout that at me...",
+      "pl": "Zastanawiam się, czy kiedyś powiesz to do mnie..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 10,
+      "en": "Heh... Who knows.",
+      "pl": "Heh... Kto wie."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 11,
+      "en": "Maybe I'd sneak a letter to them.",
+      "pl": "Może przemyciłbym im list."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 12,
+      "en": "Oh, spare me that, please.\nThat's just creepy.",
+      "pl": "Och, proszę, oszczędź mnie tego.\nTo po prostu niepokojące."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 13,
+      "en": "I think love letters have their own charm.",
+      "pl": "Uważam, że listy miłosne mają swój urok."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 14,
+      "en": "This isn't the Heian Period, ya know.\nI don't like such roundabout methods.",
+      "pl": "Nie jesteśmy w okresie Heian, wiesz?\nNie lubię takich zawiłych metod."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 15,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 16,
+      "en": "Maybe I'd ambush them while they're sleeping...",
+      "pl": "Może urządzić im zasadzkę, kiedy będą spać..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 17,
+      "en": "Hey...\nIsn't that a bit creepy?",
+      "pl": "Hej...\nCzy to nie trochę creepy?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 18,
+      "en": "...I-I guess.",
+      "pl": "...T-Tak, chyba."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 19,
+      "en": "You're not some beast, you know.\nGive me a proper answer next time.",
+      "pl": "Nie jesteś potworem, wiesz?\nNastępnym razem odpowiedz porządnie."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 20,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 0,
+      "en": "Umm...\nI have to tell ya somethin', Kiryu-han...",
+      "pl": "Emm...\nMuszę ci coś powiedzieć, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 1,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 2,
+      "en": "Truth is... I actually hate alcohol.",
+      "pl": "Szczerze mówiąc... nienawidzę alkoholu."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 3,
+      "en": "But in this job, you have to drink with guests, right?\nThat's really tough for me.",
+      "pl": "Ale w tej robocie trzeba pić z gośćmi, nieprawda?\nTo dla mnie naprawdę ciężkie."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 4,
+      "en": "It's part of the job. You just have to get used to it.",
+      "pl": "To część pracy. Trzeba się przyzwyczaić."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 5,
+      "en": "I know that, but...\nCan you teach me how to enjoy alcohol?",
+      "pl": "Wiem, ale...\nCzy mógłbyś mnie nauczyć, jak pić z przyjemnością?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 6,
+      "en": "Sure.",
+      "pl": "Oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 7,
+      "en": "Then let's have you drink some right away!\nHere ya go!",
+      "pl": "W takim razie napij się od razu!\nNo, dawaj!"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 8,
+      "en": "That's rude to a guest.",
+      "pl": "To niegrzeczne wobec gościa."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 9,
+      "en": "But I can't help what I dislike.",
+      "pl": "Ale nie mogę zmusić się do lubienia czegoś, czego nie\nlubię."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 10,
+      "en": "It wouldn't be much fun being entertained by a yujo who\ndoesn't drink...",
+      "pl": "Nie byłoby za wiele frajdy z yujo, która nie pije..."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 11,
+      "en": "Is that so?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 12,
+      "en": "I'm just telling you how it is.",
+      "pl": "Mówię, jak jest."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 13,
+      "en": "I thought you were the kind of person who wouldn't say\nsomething like that...",
+      "pl": "Wydawało mi się, że nie powiesz czegoś takiego..."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 14,
+      "en": "I'm not much of a drinker either.",
+      "pl": "Ja też nie przepadam za alkoholem."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 15,
+      "en": "No way!\nKiryu-han, you're such a liar~\nYou've been drinkin' like a fish this whole time.",
+      "pl": "Nie ma mowy!\nKiryu-han, jesteś niezłym kłamcą~\nPijesz jak smok od samego rana."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 16,
+      "en": "Huh?\nWas I?",
+      "pl": "Co?\nPijałem?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 17,
+      "en": "You don't have to lie for my sake, you know.",
+      "pl": "Nie musisz kłamać, wiesz."
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 18,
+      "en": "Ah, yeah...\nSorry...",
+      "pl": "Ach, tak...\nPrzepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 0,
+      "en": "By the way, Kiryu-han, what kind of women do ya like?",
+      "pl": "Słuchaj, Kiryu-han, jakie kobiety ci się podobają?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 1,
+      "en": "What kind?\nLet's see...",
+      "pl": "Jakie?\nZastanówmy się..."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 3,
+      "en": "An attentive woman like you, Hanamaru.",
+      "pl": "Taka troskliwa jak ty, Hanamaru."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 4,
+      "en": "Oh, you~\nYou're just sayin' that to sweet-talk me, aren't ya?",
+      "pl": "Och, ty~\nChcesz mnie tylko uwieść, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 5,
+      "en": "No, I mean it.",
+      "pl": "Nie, mówię poważnie."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 6,
+      "en": "You sayin' that makes me a little happy ⑮\nAre you praisin' my thoughtfulness?",
+      "pl": "To, co mówisz, trochę mnie cieszy ⑮\nChwalisz moją troskliwość?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 7,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 8,
+      "en": "Thank you, Kiryu-han ⑮",
+      "pl": "Dziękuję, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 9,
+      "en": "A charming woman like you, Hanamaru.",
+      "pl": "Jakaś ty urocza, Hanamaru."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 10,
+      "en": "Is that so~?",
+      "pl": "Naprawdę~?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 11,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 12,
+      "en": "Do I really have that much charm?",
+      "pl": "Czy naprawdę mam aż tyle uroku?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 13,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 14,
+      "en": "...Well, that's fine, I suppose.",
+      "pl": "...No cóż, chyba wszystko w porządku."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 15,
+      "en": "I don't really try to win people over with charm, though.\nYou're a bit strange, Kiryu-han.",
+      "pl": "Właściwie nie zabiegam o względy ludzi urokiem.\nJesteś trochę dziwny, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 17,
+      "en": "A straightforward woman like you, Hanamaru.",
+      "pl": "Jakaś ty prosta, Hanamaru."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 18,
+      "en": "Straightforward...\nWhat part of me is straightforward?",
+      "pl": "Prosta...? W czym niby jestem prosta?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 19,
+      "en": "...Maybe your mannish feel?",
+      "pl": "...Może w tym, że masz zadziorny charakter?"
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 20,
+      "en": "I'm not quite gettin' it, but I'm happy you're complementin' me.",
+      "pl": "Nie do końca rozumiem, ale cieszę się z komplementu."
+    },
+    {
+      "g": 0,
+      "s": 19,
+      "m": 21,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 0,
+      "en": "Say...\nYou know that big battle at Sekigahara from a while back, right?",
+      "pl": "Słuchaj...\nPamiętasz tę wielką bitwę pod Sekigaharą sprzed pewnego\nczasu, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 2,
+      "en": "It's over now, but do ya think another war like that might start\nagain someday?",
+      "pl": "Już po wszystkim, ale myślisz, że kiedyś może wybuchnąć\nponownie wojna tego typu?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 3,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 5,
+      "en": "War is inevitable...\nConflict is an endless part of human nature.",
+      "pl": "Wojna jest nieunikniona...\nKonflikt to nieodłączna część ludzkiej natury."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 6,
+      "en": "That's what I thought...",
+      "pl": "Właśnie tak myślałam..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 7,
+      "en": "Human history is just a repetition of wars.\nYou never know when you might get caught up in one.",
+      "pl": "Historia ludzkości to ciąg powtarzających się wojen.\nNigdy nie wiadomo, kiedy sam się w nią wplączesz."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 8,
+      "en": "...I wish this glamorous, peaceful life could just last forever.",
+      "pl": "...Chciałabym, żeby to wspaniałe, spokojne życie trwało\nwiecznie."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 9,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 10,
+      "en": "It probably won't happen again for a good while.",
+      "pl": "Prawdopodobnie nie zdarzy się to znowu przez długi czas."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 11,
+      "en": "Ya think so?",
+      "pl": "Naprawdę tak myślisz?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 12,
+      "en": "Even if a war did break out, I'd protect this town.",
+      "pl": "Nawet jeśli wybuchnie wojna, będę bronił tego miasta."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 13,
+      "en": "Hehehe... ⑮\nHow reliable ⑮",
+      "pl": "Hehehe... ⑮\nJakże wiarygodne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 14,
+      "en": "After all, I'm the Dragon of Gion...",
+      "pl": "W końcu jestem Smokiem z Gion..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 15,
+      "en": "I'm in the middle of a war right now.",
+      "pl": "Właśnie teraz toczę wojnę."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 16,
+      "en": "Huh!?\nReally?",
+      "pl": "Hu!?\nNaprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 17,
+      "en": "The war to win over your heart...",
+      "pl": "Wojnę o twoje serce..."
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 18,
+      "en": "...Don't go ruinin' the mood like that.\nI'm tryin' to have a serious conversation, ya know?",
+      "pl": "...Nie psuj mi klimatu.\nPróbuję poważnie porozmawiać, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 20,
+      "m": 19,
+      "en": "...Sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 0,
+      "en": "Um...\nMind hearin' me out?",
+      "pl": "Eee...\nCzy mogę ci coś powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 1,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 2,
+      "en": "Truth is, I was abandoned as a child.",
+      "pl": "Prawda jest taka, że jako dziecko zostałam porzucona."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 3,
+      "en": "Is that so?",
+      "pl": "Tak?"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 4,
+      "en": "My parents abandoned me, and while I was wanderin' around,\nmy current father found me.",
+      "pl": "Moi rodzice mnie porzucili, a podczas włóczęgi znalazł\nmnie\nmój obecny ojciec."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 5,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 7,
+      "en": "Tell me more about it.",
+      "pl": "Opowiedz mi o tym więcej."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 8,
+      "en": "My parents divorced right after I was born, and I was shuffled\naround between my relatives...",
+      "pl": "Moi rodzice rozwiedli się krótko po moim urodzeniu i byłam\nprzerzucana między krewnymi..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 9,
+      "en": "But wherever I went, I ended up gettin' kicked out...\nAnd then my current father, who ran a food stall, found me.",
+      "pl": "Ale gdziekolwiek mnie wysłali, zawsze mnie wyrzucali... \nA potem znalazł mnie mój obecny ojciec, który prowadził\nstragan z jedzeniem."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 10,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 11,
+      "en": "And now he's fallen ill...",
+      "pl": "A teraz jest chory..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 12,
+      "en": "...If you don't mind, I'll gladly lend you a hand.",
+      "pl": "...Jeśli pozwolisz, chętnie ci pomogę."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 13,
+      "en": "Thank you, Kiryu-han.\nThanks for listenin' to me ⑮",
+      "pl": "Dziękuję, Kiryu-han.\nDziękuję, że mnie wysłuchał pan ⑮"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 14,
+      "en": "That's a pretty common story here.",
+      "pl": "To całkiem powszechna historia w tych okolicach."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 15,
+      "en": "Maybe so...",
+      "pl": "Może i tak..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 16,
+      "en": "This town might look glamorous on the surface, but everyone\nhere carries deep wounds in their hearts.",
+      "pl": "To miasto może i błyszczy na powierzchni, ale każdy tu\nskrywa głębokie rany."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 17,
+      "en": "Aren't you glad just to be alive right now?",
+      "pl": "Czy nie cieszy pana sam fakt, że pan żyje?"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 18,
+      "en": "That might be true, but...\nSorry for talkin' about such strange things.",
+      "pl": "To prawda, ale...\nPrzepraszam, że rozmawiam o takich dziwnych rzeczach."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 19,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 20,
+      "en": "You were lucky.",
+      "pl": "Panu się poszczęściło."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 21,
+      "en": "Lucky...\nI've never once thought I was lucky.",
+      "pl": "Poszczęściło...?\nNigdy nie uważałam się za szczęściarkę."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 22,
+      "en": "There are people out there who can't even get a proper meal.",
+      "pl": "Są ludzie, którzy nie mogą nawet zjeść porządnego posiłku."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 23,
+      "en": "Maybe it's better to think you're fortunate just to be able to\nwork here...",
+      "pl": "Może lepiej myśleć, że ma się szczęście, że można pracować\nw tym miejscu..."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 24,
+      "en": "I know you're tryin' to comfort me, but  this just sounds like\nempty consolation.",
+      "pl": "Wiem, że pan próbuje mnie pocieszyć, ale to brzmi jak\npuste słowa."
+    },
+    {
+      "g": 0,
+      "s": 21,
+      "m": 25,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 0,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 1,
+      "en": "Yeah...?",
+      "pl": "Tak...?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 2,
+      "en": "Kiryu-han...\nDon't ya have any plans to get married?",
+      "pl": "Kiryu-han...\nCzy pan nie ma żadnych planów, by się ożenić?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 3,
+      "en": "Let me think...",
+      "pl": "Pozwoli pan, że pomyślę..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 5,
+      "en": "There's still things I have to do.\nUntil then, marrying is out of the question.",
+      "pl": "Mam jeszcze rzeczy do załatwienia.\nDopóki ich nie skończę, o żeniącym się nie ma mowy."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 6,
+      "en": "Oh, I see...\nWhat kind of things do you have to do?",
+      "pl": "Rozumiem...\nJakie to rzeczy?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 7,
+      "en": "That's a secret...",
+      "pl": "To tajemnica..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 8,
+      "en": "Hmph!\nAfter all this time together, ya could at least tell me!",
+      "pl": "Hmph!\nPo tylu wspólnie spędzonych chwilach, mógłbyś mi to\npowiedzieć!"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 9,
+      "en": "I really thought we'd connected quite a bit, Kiryu-han.",
+      "pl": "Naprawdę myślałem, że się zżyjemy, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 10,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 11,
+      "en": "There's a woman I'm interested in...",
+      "pl": "Jest jedna kobieta, która mnie interesuje..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 12,
+      "en": "And who... might that be?",
+      "pl": "I któraż to... mogłaby być?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 13,
+      "en": "Isn't it obvious?",
+      "pl": "Czy to oczywiste?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 14,
+      "en": "Could it be... me?",
+      "pl": "Czy to... ja?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 15,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 16,
+      "en": "Ahaha ⑮\nI love you too, Kiryu-han ⑮",
+      "pl": "Ahaha ⑮\nJa ciebie też kocham, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 17,
+      "en": "Thanks...",
+      "pl": "Dziękuję..."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 18,
+      "en": "I don't plan on ever getting married.",
+      "pl": "Nie zamierzam nigdy się ożenić."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 19,
+      "en": "Hmm.\nSo you just play around with women and then toss 'em aside?",
+      "pl": "Hmm.\nWięc bawisz się kobietami i potem je porzucasz?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 20,
+      "en": "That's not what I said.",
+      "pl": "Nie o to chodzi."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 21,
+      "en": "Then why have ya been favorin' me so much all this time?",
+      "pl": "W takim razie dlaczego tak bardzo mnie faworyzujesz od\njakiegoś czasu?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 22,
+      "en": "Well, isn't it because I've taken a liking to you?",
+      "pl": "No cóż, czyż to nie dlatego, że mi się spodobałaś?"
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 23,
+      "en": "...Well, that's fine, I suppose.\nThought it does make me feel a little lonely.",
+      "pl": "...No dobrze, niech będzie.\nChoć muszę przyznać, że czuję się trochę samotna."
+    },
+    {
+      "g": 0,
+      "s": 22,
+      "m": 24,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 0,
+      "en": "I...\nI'm usually against fallin' for guests, but...",
+      "pl": "Ja...\nZazwyczaj nie darzę gości uczuciem, ale..."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 1,
+      "en": "I just can't stop thinkin' about you, Kiryu-han...",
+      "pl": "Nie mogę przestać o tobie myśleć, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 3,
+      "en": "Kiryu-han...\nWhat do ya think of me?",
+      "pl": "Kiryu-han...\nCo o mnie sądzisz?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 4,
+      "en": "You're good at seducing.",
+      "pl": "Potrafisz dobrze uwodzić."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 5,
+      "en": "That's awful...\nI'm bein' serious...",
+      "pl": "Och, jak strasznie...\nMówię poważnie..."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 6,
+      "en": "Huh?\nYou are?",
+      "pl": "Co? \nNaprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 7,
+      "en": "Enough of this!\nI misjudged you, Kiryu-han!",
+      "pl": "Dosyć tego!\nPomyliłam się, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 9,
+      "en": "I think you're a great woman.",
+      "pl": "Uważam, że jesteś wspaniałą kobietą."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 10,
+      "en": "Really?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 11,
+      "en": "Why else would I have become your regular?",
+      "pl": "Dlaczego inaczej miałbym zostać twoim stałym bywalcem?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 12,
+      "en": "I suppose you're right ⑮\nWhen will ya come see me again?",
+      "pl": "Masz rację, chyba ⑮\nKiedy znowu mnie odwiedzisz?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 13,
+      "en": "...You're getting ahead of yourself.\nI'm not sure when it'll be.",
+      "pl": "...Przedzierasz się za daleko.\nNie wiem, kiedy to będzie."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 14,
+      "en": "You're so mean... ⑮\nDon't keep me waitin' like that ⑮",
+      "pl": "Jesteś taki okrutny... ⑮\nNie trzymaj mnie w takim napięciu ⑮"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 15,
+      "en": "I think you're a proper woman.",
+      "pl": "Uważam, że jesteś porządną kobietą."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 16,
+      "en": "Is that so...?",
+      "pl": "Czy tak...?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 17,
+      "en": "You seem fun and flighty from your looks and all, but you're\nactually quite proper. Are you sure you love me?",
+      "pl": "Wyglądasz na wesołą i beztroską, ale w rzeczywistości\njesteś całkiem porządna. Czy jesteś pewna, że mnie\nkochasz?"
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 18,
+      "en": "...You're the only one I've ever felt this way about.\nAnd yet...",
+      "pl": "...Jesteś jedyną osobą, do której coś czuję.\nA jednak..."
+    },
+    {
+      "g": 0,
+      "s": 23,
+      "m": 19,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 24,
+      "m": 0,
+      "en": "Nice to meet ya, I'm Hanamaru!",
+      "pl": "Miło mi cię poznać, jestem Hanamaru!"
+    },
+    {
+      "g": 0,
+      "s": 25,
+      "m": 0,
+      "en": "Ya came to see me.",
+      "pl": "Przyszedłeś mnie zobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 26,
+      "m": 0,
+      "en": "Ya came to visit me.",
+      "pl": "Zaszczyciłeś mnie swoją wizytą."
+    },
+    {
+      "g": 0,
+      "s": 27,
+      "m": 0,
+      "en": "Shall we enjoy ourselves again today?",
+      "pl": "Może i dziś się dobrze pobawimy?"
+    },
+    {
+      "g": 0,
+      "s": 28,
+      "m": 0,
+      "en": "Kiryu-han... Last time was no laughing matter.",
+      "pl": "Kiryu-han... ostatnim razem nie było wesoło."
+    },
+    {
+      "g": 0,
+      "s": 28,
+      "m": 1,
+      "en": "About that... I'm sorry...",
+      "pl": "W tej sprawie... przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 28,
+      "m": 2,
+      "en": "You're unbelievable.\nDon't make me feel like that again, I won't stand for it.",
+      "pl": "Nie masz pojęcia.\nNie sprawiaj, że znowu się tak poczuję, nie zniosę tego."
+    },
+    {
+      "g": 0,
+      "s": 29,
+      "m": 0,
+      "en": "Kiryu-han... Last time was no laughing matter.\nIf you make a promise to meet with me, ya better show up.",
+      "pl": "Kiryu-han... ostatnim razem nie było wesoło.\nJeśli obiecujesz spotkanie, lepiej się zjaw."
+    },
+    {
+      "g": 0,
+      "s": 29,
+      "m": 1,
+      "en": "About that... I'm sorry...",
+      "pl": "W tej sprawie... przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 29,
+      "m": 2,
+      "en": "You're unbelievable.\nDon't make me feel like that again, I won't stand for it.",
+      "pl": "Nie masz pojęcia.\nNie sprawiaj, że znowu się tak poczuję, nie zniosę tego."
+    },
+    {
+      "g": 0,
+      "s": 30,
+      "m": 0,
+      "en": "A pleasure to make your acquaintance.",
+      "pl": "Miło mi cię poznać."
+    },
+    {
+      "g": 0,
+      "s": 31,
+      "m": 0,
+      "en": "Welcome.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 32,
+      "m": 0,
+      "en": "Thanks for comin'.",
+      "pl": "Dziękuję, że przyszedłeś."
+    },
+    {
+      "g": 0,
+      "s": 33,
+      "m": 0,
+      "en": "Let's enjoy ourselves.",
+      "pl": "Dobrze się bawmy."
+    },
+    {
+      "g": 0,
+      "s": 34,
+      "m": 0,
+      "en": "Bein' alone with you just puts me in the best mood ⑮\nLet's keep enjoyin' ourselves like this ⑮",
+      "pl": "Sam na sam z tobą czuję się wspaniale ⑮\nZostańmy tak i bawmy się dalej ⑮"
+    },
+    {
+      "g": 0,
+      "s": 35,
+      "m": 0,
+      "en": "Let's have another delightful time today, if ya please.",
+      "pl": "Jeśli pozwolisz, spędzimy dziś kolejny cudowny czas."
+    },
+    {
+      "g": 0,
+      "s": 36,
+      "m": 0,
+      "en": "You're truly a wonderful man, Kiryu-han ⑮\nI just can't help but find myself starin' ⑮",
+      "pl": "Jesteś naprawdę wspaniałym mężczyzną, Kiryu-han ⑮\nNie mogę się powstrzymać od wpatrywania się w ciebie ⑮"
+    },
+    {
+      "g": 0,
+      "s": 37,
+      "m": 0,
+      "en": "You're lookin' great today, Kiryu-han ⑮\nWearin' some nice stuff, all dressed up.",
+      "pl": "Wyglądasz dziś świetnie, Kiryu-han ⑮\nMasz na sobie ładne ubrania, wystrojony jesteś."
+    },
+    {
+      "g": 0,
+      "s": 38,
+      "m": 0,
+      "en": "If you spruced yourself up a bit more,\nI think you'd be even more handsome.",
+      "pl": "Gdybyś bardziej się wystroił,\nmógłbyś być jeszcze przystojniejszy."
+    },
+    {
+      "g": 0,
+      "s": 39,
+      "m": 0,
+      "en": "Kiryu-han... you look kind of tacky...\nYou're ruinin' your good looks dressed like that...",
+      "pl": "Kiryu-han... wyglądasz trochę kiczowato...\nNiszczysz swoją urodę, tak się ubierając..."
+    },
+    {
+      "g": 0,
+      "s": 40,
+      "m": 0,
+      "en": "Whoa... Kiryu-han...!\nWhat's with that outfit?",
+      "pl": "Oho... Kiryu-han...!\nCo to za stroje?"
+    },
+    {
+      "g": 0,
+      "s": 41,
+      "m": 0,
+      "en": "Huh!? You're giving this to me?",
+      "pl": "Co? Dajesz mi to?"
+    },
+    {
+      "g": 0,
+      "s": 41,
+      "m": 1,
+      "en": "Of course...",
+      "pl": "Oczywiście..."
+    },
+    {
+      "g": 0,
+      "s": 41,
+      "m": 2,
+      "en": "I'm so happy ⑮\nI'll treasure it forever ⑮",
+      "pl": "Jestem tak szczęśliwa ⑮\nBędę to pielęgnować na zawsze ⑮"
+    },
+    {
+      "g": 0,
+      "s": 42,
+      "m": 0,
+      "en": "You're giving this to me?",
+      "pl": "Dajesz mi to?"
+    },
+    {
+      "g": 0,
+      "s": 42,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 42,
+      "m": 2,
+      "en": "Thank you ⑮\nMy, sorry for the trouble ⑮",
+      "pl": "Dziękuję ⑮\nPrzepraszam za kłopoty ⑮"
+    },
+    {
+      "g": 0,
+      "s": 43,
+      "m": 0,
+      "en": "You're giving this to me?",
+      "pl": "Dajesz mi to?"
+    },
+    {
+      "g": 0,
+      "s": 43,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 43,
+      "m": 2,
+      "en": "Thanks.",
+      "pl": "Dzięki."
+    },
+    {
+      "g": 0,
+      "s": 44,
+      "m": 0,
+      "en": "You're giving this... to me?",
+      "pl": "Dajesz to... mnie?"
+    },
+    {
+      "g": 0,
+      "s": 44,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 44,
+      "m": 2,
+      "en": "...I'm not exactly happy about it, but... well, whatever...\nMaybe I can get some good money for it if I pawn it...",
+      "pl": "...Nie jestem specjalnie zadowolona, ale... cóż, niech będzie.\nMoże uda mi się za to dostać niezłe pieniądze, jeśli\nzastawię..."
+    },
+    {
+      "g": 0,
+      "s": 45,
+      "m": 0,
+      "en": "You're giving this... to me!?",
+      "pl": "Dajesz to... mnie?!"
+    },
+    {
+      "g": 0,
+      "s": 45,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 45,
+      "m": 2,
+      "en": "Kiryu-han, I'm sorry, but...\nIt seems ya don't know my tastes at all...",
+      "pl": "Kiryu-han, przepraszam, ale...\nWygląda na to, że w ogóle nie znasz mojego gustu..."
+    },
+    {
+      "g": 0,
+      "s": 46,
+      "m": 0,
+      "en": "I didn't really need what ya gave me last time.\nDon't waste your money on things like that.",
+      "pl": "Nie potrzebowałam tego, co mi dałeś ostatnim razem.\nNie wydawaj pieniędzy na takie rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 47,
+      "m": 0,
+      "en": "What would ya like to order?",
+      "pl": "Co sobie zamówisz?"
+    },
+    {
+      "g": 0,
+      "s": 47,
+      "m": 2,
+      "en": "I'll have this.",
+      "pl": "Poproszę to."
+    },
+    {
+      "g": 0,
+      "s": 47,
+      "m": 3,
+      "en": "You're not going to order anything?\nI see...",
+      "pl": "Nie zamówisz niczego?\nRozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 48,
+      "m": 0,
+      "en": "What would ya like to order?",
+      "pl": "Co sobie zamówisz?"
+    },
+    {
+      "g": 0,
+      "s": 48,
+      "m": 2,
+      "en": "I'll have this.",
+      "pl": "Poproszę to."
+    },
+    {
+      "g": 0,
+      "s": 48,
+      "m": 3,
+      "en": "You're not going to order anything?\nI see...",
+      "pl": "Nie zamówisz niczego?\nRozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 49,
+      "m": 0,
+      "en": "Thank you for choosin' this ⑮\nI love blackcurrant liquor... ⑮",
+      "pl": "Dziękuję, że wybrałeś to miejsce ⑮\nUwielbiam likier z czarnej porzeczki... ⑮"
+    },
+    {
+      "g": 0,
+      "s": 50,
+      "m": 0,
+      "en": "Even I can drink this down easily ⑮",
+      "pl": "Nawet ja to łatwo wypiję ⑮"
+    },
+    {
+      "g": 0,
+      "s": 51,
+      "m": 0,
+      "en": "Thank you for orderin'.",
+      "pl": "Dziękuję za zamówienie."
+    },
+    {
+      "g": 0,
+      "s": 52,
+      "m": 0,
+      "en": "I haven't drunk this much before...\nIt's not really my thing.",
+      "pl": "Dawno nie piłam tyle...\nTo nie do końca mój klimat."
+    },
+    {
+      "g": 0,
+      "s": 53,
+      "m": 0,
+      "en": "I don't really like this one...\nPlease, drink it yourself, Kiryu-han...",
+      "pl": "Nie przepadam za tym...\nProszę, wypij to pan sam, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 54,
+      "m": 0,
+      "en": "What would you like to eat?",
+      "pl": "Co chcesz zjeść?"
+    },
+    {
+      "g": 0,
+      "s": 54,
+      "m": 2,
+      "en": "I'll have this.",
+      "pl": "Poproszę to."
+    },
+    {
+      "g": 0,
+      "s": 54,
+      "m": 3,
+      "en": "Are you really not going to eat anything?\nI see...",
+      "pl": "Naprawdę nie zjesz niczego?\nRozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 55,
+      "m": 0,
+      "en": "I love that, Kiryu-han ⑮\nI can't wait to eat ⑮",
+      "pl": "Bardzo mi się to podoba, Kiryu-han ⑮\nNie mogę się doczekać ⑮"
+    },
+    {
+      "g": 0,
+      "s": 56,
+      "m": 0,
+      "en": "I like that one too ⑮\nI prefer lighter dishes ⑮",
+      "pl": "Ja też to lubię ⑮\nWole lżejsze potrawy ⑮"
+    },
+    {
+      "g": 0,
+      "s": 57,
+      "m": 0,
+      "en": "Thank you for orderin'.",
+      "pl": "Dziękuję za zamówienie."
+    },
+    {
+      "g": 0,
+      "s": 58,
+      "m": 0,
+      "en": "Thank you for orderin'.\nI'm not really hungry right now...",
+      "pl": "Dziękuję za zamówienie.\nNie jestem teraz głodna..."
+    },
+    {
+      "g": 0,
+      "s": 59,
+      "m": 0,
+      "en": "Oh...\nYou sure can eat a lot, Kiryu-han...\nThat's a bit much for me...",
+      "pl": "Och...\nNaprawdę potrafisz sporo zjeść, Kiryu-han...\nTo trochę za dużo dla mnie..."
+    },
+    {
+      "g": 0,
+      "s": 60,
+      "m": 0,
+      "en": "Well then, bottoms up...\nPlease, go ahead and drink.",
+      "pl": "No dobrze, na zdrowie...\nPij śmiało."
+    },
+    {
+      "g": 0,
+      "s": 60,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 60,
+      "m": 3,
+      "en": "*gulp*...",
+      "pl": "*chlap*..."
+    },
+    {
+      "g": 0,
+      "s": 61,
+      "m": 0,
+      "en": "Go on, have another drink.",
+      "pl": "No dalej, weź jeszcze jeden łyk."
+    },
+    {
+      "g": 0,
+      "s": 61,
+      "m": 1,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 61,
+      "m": 3,
+      "en": "*gulp*...",
+      "pl": "*chlap*..."
+    },
+    {
+      "g": 0,
+      "s": 62,
+      "m": 0,
+      "en": "Kiryu-han, ya saved my father.\nWords can't even express how grateful I am.",
+      "pl": "Kiryu-han, uratowałeś mojego ojca.\nSłowa nie wyrażą, jak bardzo jestem wdzięczna."
+    },
+    {
+      "g": 0,
+      "s": 62,
+      "m": 1,
+      "en": "Heh...",
+      "pl": "Heh..."
+    },
+    {
+      "g": 0,
+      "s": 62,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 0,
+      "en": "Here. Please, drink up.",
+      "pl": "Proszę, napij się."
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 2,
+      "en": "*gulp*... *gulp*... *gulp*...",
+      "pl": "*chlap*... *chlap*... *chlap*..."
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 4,
+      "en": "Pwaaah~!",
+      "pl": "Pwaaah~!"
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 5,
+      "en": "Wow ⑮\nDownin' it in one go's the way, huh?",
+      "pl": "Oho ⑮\nWypić wszystko na raz, co? ⑮"
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 6,
+      "en": "Nah, drink at your own pace.",
+      "pl": "Nie, pij we własnym tempie."
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 7,
+      "en": "Thank you, Kiryu-han ⑮",
+      "pl": "Dziękuję, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 63,
+      "m": 8,
+      "en": "(That was a little much...)",
+      "pl": "(To było trochę za mocne...)"
+    },
+    {
+      "g": 0,
+      "s": 64,
+      "m": 0,
+      "en": "It seems ya don't feel like drinkin' right now either.",
+      "pl": "Wygląda na to, że i ty nie masz ochoty na alkohol."
+    },
+    {
+      "g": 0,
+      "s": 65,
+      "m": 0,
+      "en": "I'm not very good with alcohol.",
+      "pl": "Nie jestem zbyt odporna na alkohol."
+    },
+    {
+      "g": 0,
+      "s": 66,
+      "m": 0,
+      "en": "I'm not very good with alcohol.",
+      "pl": "Nie jestem zbyt odporna na alkohol."
+    },
+    {
+      "g": 0,
+      "s": 67,
+      "m": 0,
+      "en": "It looks cool when you toss back from a sake cup,\nbut it's also nice watchin' ya drink from a teacup ⑮",
+      "pl": "Wygląda efektownie, gdy wypijasz sake z czarki,\nalle równie miło jest patrzeć, jak pijesz z filiżanki ⑮"
+    },
+    {
+      "g": 0,
+      "s": 67,
+      "m": 1,
+      "en": "A fine man looks good no matter what he does!",
+      "pl": "Szlachetny mężczyzna dobrze wygląda, niezależnie od tego, co\nrobi!"
+    },
+    {
+      "g": 0,
+      "s": 68,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya lose, you'll have to chug from a large cup in one go.\nThat's the rule this time...",
+      "pl": "Zagramy w jakąś grę? Jeśli przegrasz, będziesz musiał wypić\nwszystko na raz z dużej czarki. Takie są zasady tym razem..."
+    },
+    {
+      "g": 0,
+      "s": 68,
+      "m": 1,
+      "en": "Let's play tosenkyo!",
+      "pl": "Zagrajmy w tosenkyo!"
+    },
+    {
+      "g": 0,
+      "s": 68,
+      "m": 2,
+      "en": "Sure...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 68,
+      "m": 3,
+      "en": "Well then, let's have some fun.",
+      "pl": "W takim razie, dobrze się bawmy."
+    },
+    {
+      "g": 0,
+      "s": 69,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya lose, you'll have to chug from a large cup in one go.\nThat's the rule this time...",
+      "pl": "Zagramy w jakąś grę? Jeśli przegrasz, będziesz musiał wypić\nwszystko na raz z dużej czarki. Takie są zasady tym razem..."
+    },
+    {
+      "g": 0,
+      "s": 69,
+      "m": 1,
+      "en": "Let's play iroha karuta!",
+      "pl": "Zagrajmy w iroha karuta!"
+    },
+    {
+      "g": 0,
+      "s": 69,
+      "m": 2,
+      "en": "Sure...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 69,
+      "m": 3,
+      "en": "Well then, let's have some fun.",
+      "pl": "Świetnie, zabawmy się!"
+    },
+    {
+      "g": 0,
+      "s": 70,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya lose, you'll have to chug from a large cup in one go.\nThat's the rule this time...",
+      "pl": "Zagramy w coś. Jeśli przegrasz, wypijesz jednym haustem\nz wielkiego kubka. Takie są zasady tym razem..."
+    },
+    {
+      "g": 0,
+      "s": 70,
+      "m": 1,
+      "en": "What do ya wanna play?",
+      "pl": "W co chcesz zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 70,
+      "m": 2,
+      "en": "Let's play tosenkyo!",
+      "pl": "Zagrajmy w tosenkyo!"
+    },
+    {
+      "g": 0,
+      "s": 70,
+      "m": 5,
+      "en": "Let's play iroha karuta!",
+      "pl": "Zagrajmy w iroha karuta!"
+    },
+    {
+      "g": 0,
+      "s": 71,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya win, I'll perform a dance to celebrate your victory.",
+      "pl": "Zagrajmy w coś. Jeśli wygrasz, zatańczę dla uczczenia twojego\nzwycięstwa."
+    },
+    {
+      "g": 0,
+      "s": 71,
+      "m": 1,
+      "en": "Let's play tosenkyo!",
+      "pl": "Zagrajmy w tosenkyo!"
+    },
+    {
+      "g": 0,
+      "s": 71,
+      "m": 2,
+      "en": "Sure...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 71,
+      "m": 3,
+      "en": "Well then, let's have some fun.",
+      "pl": "Świetnie, zabawmy się!"
+    },
+    {
+      "g": 0,
+      "s": 72,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya win, I'll perform a dance to celebrate your victory.",
+      "pl": "Zagrajmy w coś.\nJeśli wygrasz, zatańczę z okazji twojego zwycięstwa."
+    },
+    {
+      "g": 0,
+      "s": 72,
+      "m": 1,
+      "en": "Let's play iroha karuta!",
+      "pl": "Zagrajmy w iroha karuta!"
+    },
+    {
+      "g": 0,
+      "s": 72,
+      "m": 2,
+      "en": "Sure...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 72,
+      "m": 3,
+      "en": "Well then, let's have some fun.",
+      "pl": "Świetnie, zabawmy się!"
+    },
+    {
+      "g": 0,
+      "s": 73,
+      "m": 0,
+      "en": "Shall we play a game?\nIf ya win, I'll perform a dance to celebrate your victory.",
+      "pl": "Zagrajmy w coś.\nJeśli wygrasz, zatańczę z okazji twojego zwycięstwa."
+    },
+    {
+      "g": 0,
+      "s": 73,
+      "m": 1,
+      "en": "What do ya wanna play?",
+      "pl": "W co chcesz zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 73,
+      "m": 2,
+      "en": "Let's play tosenkyo!",
+      "pl": "Zagrajmy w tosenkyo!"
+    },
+    {
+      "g": 0,
+      "s": 73,
+      "m": 5,
+      "en": "Let's play iroha karuta!",
+      "pl": "Zagrajmy w iroha karuta!"
+    },
+    {
+      "g": 0,
+      "s": 74,
+      "m": 0,
+      "en": "Shall we play a game?",
+      "pl": "Zagrajmy w coś?"
+    },
+    {
+      "g": 0,
+      "s": 74,
+      "m": 1,
+      "en": "Kiryu-han, what do ya wanna play?",
+      "pl": "Kiryu-han, na co masz ochotę?"
+    },
+    {
+      "g": 0,
+      "s": 74,
+      "m": 2,
+      "en": "Let's play tosenkyo!",
+      "pl": "Zagrajmy w tosenkyo!"
+    },
+    {
+      "g": 0,
+      "s": 74,
+      "m": 5,
+      "en": "Let's play iroha karuta!",
+      "pl": "Zagrajmy w iroha karuta!"
+    },
+    {
+      "g": 0,
+      "s": 75,
+      "m": 0,
+      "en": "Oh dear, I lost...",
+      "pl": "Och, kochanie... Przegrałam..."
+    },
+    {
+      "g": 0,
+      "s": 75,
+      "m": 1,
+      "en": "You really thought you could beat me?",
+      "pl": "Naprawdę myślałeś, że mnie pokonasz?"
+    },
+    {
+      "g": 0,
+      "s": 75,
+      "m": 2,
+      "en": "I just can't bring myself to win against the man I love ⑮",
+      "pl": "Po prostu nie mogę wygrać z mężczyzną, którego kocham ⑮"
+    },
+    {
+      "g": 0,
+      "s": 76,
+      "m": 0,
+      "en": "Yay~! \nI win ⑮",
+      "pl": "Jej~! \nWygrałam ⑮"
+    },
+    {
+      "g": 0,
+      "s": 76,
+      "m": 1,
+      "en": "Damn it... I lost...",
+      "pl": "Cholera... Przegrałem..."
+    },
+    {
+      "g": 0,
+      "s": 76,
+      "m": 2,
+      "en": "Losin' is pitiful, isn't it?",
+      "pl": "Przegrywanie jest żałosne, co?"
+    },
+    {
+      "g": 0,
+      "s": 77,
+      "m": 0,
+      "en": "Well then, as a penalty, one cup...",
+      "pl": "W takim razie, jako karę, jeden kieliszek..."
+    },
+    {
+      "g": 0,
+      "s": 77,
+      "m": 2,
+      "en": "Chug! Chug! Chug!",
+      "pl": "Pij! Pij! Pij!"
+    },
+    {
+      "g": 0,
+      "s": 77,
+      "m": 4,
+      "en": "Pwaaah~!",
+      "pl": "Pwaaah~!"
+    },
+    {
+      "g": 0,
+      "s": 77,
+      "m": 5,
+      "en": "You're so strong, Kiryu-han~",
+      "pl": "Jesteś taki silny, Kiryu-han~"
+    },
+    {
+      "g": 0,
+      "s": 78,
+      "m": 0,
+      "en": "I can't drink this much...",
+      "pl": "Nie dam rady tego wypić..."
+    },
+    {
+      "g": 0,
+      "s": 78,
+      "m": 2,
+      "en": "*gulp*... *gulp*... *gulp*...",
+      "pl": "*chlap*... *chlap*... *chlap*..."
+    },
+    {
+      "g": 0,
+      "s": 78,
+      "m": 3,
+      "en": "Whoa, I'm startin' to feel tipsy...!",
+      "pl": "Ojej, zaczynam się kręcić...!"
+    },
+    {
+      "g": 0,
+      "s": 79,
+      "m": 0,
+      "en": "Well then, I'll now dance for ya.",
+      "pl": "W takim razie potańczę dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 79,
+      "m": 1,
+      "en": "I'm looking forward to it...",
+      "pl": "Czekam na to z niecierpliwością..."
+    },
+    {
+      "g": 0,
+      "s": 79,
+      "m": 2,
+      "en": "I'll dance with all my heart.",
+      "pl": "Zatańczę z całego serca."
+    },
+    {
+      "g": 0,
+      "s": 80,
+      "m": 0,
+      "en": "How was my dance just now?",
+      "pl": "Jak ci się podobał mój taniec?"
+    },
+    {
+      "g": 0,
+      "s": 80,
+      "m": 1,
+      "en": "It was perfect...",
+      "pl": "To było wspaniale..."
+    },
+    {
+      "g": 0,
+      "s": 80,
+      "m": 2,
+      "en": "Thank you ⑮\nPlease stay and relax a while longer ⑮",
+      "pl": "Dziękuję ⑮\nProszę, zostań i odpocznij jeszcze chwilę ⑮"
+    },
+    {
+      "g": 0,
+      "s": 81,
+      "m": 0,
+      "en": "Kiryu-han... I'm so happy... ⑮",
+      "pl": "Kiryu-han... Jestem taka szczęśliwa... ⑮"
+    },
+    {
+      "g": 0,
+      "s": 81,
+      "m": 4,
+      "en": "Me too...",
+      "pl": "Ja też..."
+    },
+    {
+      "g": 0,
+      "s": 81,
+      "m": 5,
+      "en": "I love you, Kiryu-han... ⑮",
+      "pl": "Kocham cię, Kiryu-han... ⑮"
+    },
+    {
+      "g": 0,
+      "s": 82,
+      "m": 0,
+      "en": "You should go get some rest...",
+      "pl": "Powinieneś iść odpocząć..."
+    },
+    {
+      "g": 0,
+      "s": 82,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 82,
+      "m": 2,
+      "en": "I'm so happy...",
+      "pl": "Jestem taka szczęśliwa..."
+    },
+    {
+      "g": 0,
+      "s": 82,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 83,
+      "m": 0,
+      "en": "I'm going to clean your ears now, so don't move.",
+      "pl": "Zaraz ci uszy wypłuczę, więc się nie ruszaj."
+    },
+    {
+      "g": 0,
+      "s": 83,
+      "m": 1,
+      "en": "I'd stay like this forever if I could...",
+      "pl": "Chciałbym tak zostać na zawsze..."
+    },
+    {
+      "g": 0,
+      "s": 83,
+      "m": 2,
+      "en": "...Oh, stop sayin' things like that ⑮",
+      "pl": "...Och, przestań tak mówić ⑮"
+    },
+    {
+      "g": 0,
+      "s": 83,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 84,
+      "m": 0,
+      "en": "You're so tense.",
+      "pl": "Jesteś taki spięty."
+    },
+    {
+      "g": 0,
+      "s": 84,
+      "m": 1,
+      "en": "Gently massage me.",
+      "pl": "Pomasuj mnie delikatnie."
+    },
+    {
+      "g": 0,
+      "s": 84,
+      "m": 2,
+      "en": "Does that feel good?",
+      "pl": "Czy ci dobrze tak?"
+    },
+    {
+      "g": 0,
+      "s": 84,
+      "m": 3,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 85,
+      "m": 0,
+      "en": "Please, go ahead and smoke your kiseru.\nBut don't go blowin' any hot air now.",
+      "pl": "Proszę, pal śmiało swój kiseru.\nAle nie opowiadaj mi tu żadnych bzdur."
+    },
+    {
+      "g": 0,
+      "s": 85,
+      "m": 1,
+      "en": "Heh...\nI only blow smoke from my kiseru.",
+      "pl": "Heh...\nJa tylko dym z kiseru wypuszczam."
+    },
+    {
+      "g": 0,
+      "s": 85,
+      "m": 3,
+      "en": "*phew*...",
+      "pl": "*uf*..."
+    },
+    {
+      "g": 0,
+      "s": 86,
+      "m": 0,
+      "en": "Kiryu-han, ya look so cool smokin' your kiseru.\nI don't smoke, but it makes me want to try.\nCan I have a smoke too, next time?",
+      "pl": "Kiryu-han, naprawdę stylowo wyglądasz z tym kiseru.\nSam nie palę, ale aż mnie korci, żeby spróbować.\nMogę kiedyś i ja zapalić z tobą?"
+    },
+    {
+      "g": 0,
+      "s": 86,
+      "m": 1,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 86,
+      "m": 3,
+      "en": "*phew*...",
+      "pl": "*uff*..."
+    },
+    {
+      "g": 0,
+      "s": 87,
+      "m": 0,
+      "en": "Ah... ahhh...",
+      "pl": "Ach... achhh..."
+    },
+    {
+      "g": 0,
+      "s": 87,
+      "m": 1,
+      "en": "K-Kiryu-han!\nWhat's wrong!?",
+      "pl": "K-Kiryu-han!\nCo się dzieje?!"
+    },
+    {
+      "g": 0,
+      "s": 87,
+      "m": 2,
+      "en": "(D-Damn it, I drank too much...)",
+      "pl": "(D-Cholera, chyba za dużo wypiłem...)"
+    },
+    {
+      "g": 0,
+      "s": 88,
+      "m": 0,
+      "en": "Ugh... ugh... glug...",
+      "pl": "Ugh... ugh... glug..."
+    },
+    {
+      "g": 0,
+      "s": 88,
+      "m": 1,
+      "en": "Huh... Did you pass out?\nAre you all right?",
+      "pl": "Hmm... Omdlałeś?\nWszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 88,
+      "m": 2,
+      "en": "It's a shame, but I think we'll have to call it a night.\nGo on home and get some rest.",
+      "pl": "Szkoda, ale chyba musimy na tym zakończyć.\nIdź do domu i odpocznij."
+    },
+    {
+      "g": 0,
+      "s": 89,
+      "m": 0,
+      "en": "Ya sure can hold your liquor, Kiryu-han ⑮\nAs expected, you're really good with alcohol ⑮",
+      "pl": "Niezły jesteś z piciem, Kiryu-han ⑮\nJak się spodziewałem, naprawdę dobrze znosisz alkohol ⑮"
+    },
+    {
+      "g": 0,
+      "s": 90,
+      "m": 0,
+      "en": "Are you leavin' already?\nAww~ I had so much fun.\nPlease come see me again.",
+      "pl": "Już idziesz?\nOch~ świetnie się bawiłam.\nProszę, odwiedź mnie jeszcze."
+    },
+    {
+      "g": 0,
+      "s": 91,
+      "m": 0,
+      "en": "*sigh*... Is it already time...?\nWell then, goodbye.",
+      "pl": "*wzdycha*... Już czas...? \nNo cóż, do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 92,
+      "m": 0,
+      "en": "Kiryu-han, would ya like to go for a walk together next time?",
+      "pl": "Kiryu-han, może następnym razem wybierzemy się na spacer?"
+    },
+    {
+      "g": 0,
+      "s": 92,
+      "m": 1,
+      "en": "A walk...? Sure, why not.",
+      "pl": "Na spacer...? Pewnie, czemu nie."
+    },
+    {
+      "g": 0,
+      "s": 92,
+      "m": 2,
+      "en": "Then, later, I'll send my kamuro to come get ya.",
+      "pl": "W takim razie później wyślę swojego kamuro, żeby po\nciebie przyszedł."
+    },
+    {
+      "g": 0,
+      "s": 92,
+      "m": 3,
+      "en": "You'll then know where I am, so please don't leave me waitin'.",
+      "pl": "Będziesz wtedy wiedział, gdzie jestem, więc proszę, nie\nkaż mi czekać."
+    },
+    {
+      "g": 0,
+      "s": 92,
+      "m": 4,
+      "en": "All right, see you later.",
+      "pl": "Dobrze, do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 93,
+      "m": 0,
+      "en": "I had a wonderful time today ⑮\nThank you for orderin' all my favorite things.\nAs a thank-you, I'll cover my fee for tonight.",
+      "pl": "Wspaniale spędziłam dziś czas ⑮ Dziękuję za zamówienie moich\nulubionych rzeczy. Jako podziękowanie, zrezygnuję z opłaty\nza dzisiejszy wieczór."
+    },
+    {
+      "g": 0,
+      "s": 94,
+      "m": 0,
+      "en": "Kiryu-han...\nDo ya have a moment?",
+      "pl": "Kiryu-han...\nMasz chwilę?"
+    },
+    {
+      "g": 0,
+      "s": 94,
+      "m": 1,
+      "en": "There's someone I'd like ya to meet.",
+      "pl": "Chciałabym cię z kimś przedstawić."
+    },
+    {
+      "g": 0,
+      "s": 94,
+      "m": 2,
+      "en": "Yeah, sure...",
+      "pl": "Tak, jasne..."
+    },
+    {
+      "g": 0,
+      "s": 94,
+      "m": 3,
+      "en": "Let's meet in front of Suiten Inari Shrine.",
+      "pl": "Spotkajmy się przed Świątynią Suiten Inari."
+    },
+    {
+      "g": 0,
+      "s": 94,
+      "m": 4,
+      "en": "Suiten Inari Shrine...? All right...",
+      "pl": "Świątynia Suiten Inari...? Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 95,
+      "m": 0,
+      "en": "That was so much fun.\nI love spendin' time with you ⑮\nPlease feel free to come and see me again ⑮",
+      "pl": "To była świetna zabawa.\nUwielbiam spędzać z tobą czas ⑮\nŚmiało wpadaj do mnie jeszcze ⑮"
+    },
+    {
+      "g": 0,
+      "s": 95,
+      "m": 1,
+      "en": "Well then, see ya ⑮",
+      "pl": "No to do zobaczenia ⑮"
+    },
+    {
+      "g": 0,
+      "s": 96,
+      "m": 0,
+      "en": "Ugh... ugh... glug...",
+      "pl": "Ugh... ugh... plusk..."
+    },
+    {
+      "g": 0,
+      "s": 96,
+      "m": 1,
+      "en": "Huh... Did you pass out?\nAre you all right?",
+      "pl": "Co...? Zemdlałeś?\nWszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 96,
+      "m": 2,
+      "en": "It's a shame, but I think we'll have to call it a night.\nGo on home and get some rest.",
+      "pl": "Szkoda, ale chyba musimy na dziś zakończyć.\nIdź do domu i odpocznij."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "You're the prettiest.",
+      "pl": "Jesteś najpiękniejsza."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "You looked the most unique.",
+      "pl": "Wyglądasz najbardziej wyjątkowo."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Anyone would have.",
+      "pl": "Tak by postąpił każdy."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "That's a bit much.",
+      "pl": "To już za wiele."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "It's a form of affection.",
+      "pl": "To przejaw uczuć."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "A young maiden?",
+      "pl": "Młoda dama?"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I've got a pretty bad injury.",
+      "pl": "Mam dość poważną ranę."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I haven't bathed in a while.",
+      "pl": "Dawno nie miałem okazji się wykąpać."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Get close, and you might get hurt.",
+      "pl": "Zbliż się, a pożałujesz."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Fell for what?",
+      "pl": "Na co się nabrałeś?"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "You've got one sticking out too.",
+      "pl": "Tobie też coś wystaje."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Do you have a death wish?",
+      "pl": "Szukasz kłopotów?"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "That's true.",
+      "pl": "To prawda."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "How much would buying you cost?",
+      "pl": "Ile by mnie to kosztowało?"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "There are things money can't buy.",
+      "pl": "Są rzeczy, których pieniądze nie kupią."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Playing with your hair?",
+      "pl": "Bawisz się włosami?"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Sucking your thumb?",
+      "pl": "Ssiesz kciuk?"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "Scratching your crotch?",
+      "pl": "Drapiesz się po kroczu?"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Maybe he's just overwhelmed by your energy?",
+      "pl": "Może po prostu jest przytłoczony twoją energią?"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Maybe he gets nervous in front of you?",
+      "pl": "Może wstydzi się w twojej obecności?"
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "Maybe you're just bad at talking?",
+      "pl": "Może po prostu nie umiesz rozmawiać?"
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "What's wrong with that?",
+      "pl": "Co w tym złego?"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "I'd rather not see that.",
+      "pl": "Wolałbym tego nie widzieć."
+    },
+    {
+      "g": 8,
+      "s": 2,
+      "m": 0,
+      "en": "Women are all like that.",
+      "pl": "Wszystkie kobiety takie mają."
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Men are better off keeping quiet.",
+      "pl": "Mężczyźni lepiej, żeby się nie odzywać."
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "I'll conquer the world with my jokes.",
+      "pl": "Podbiję świat swoimi żartami!"
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "I heard a cow got loose the other day...",
+      "pl": "Słyszałem, że ostatnio uciekła krowa..."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "That's a pretty well-made wig.",
+      "pl": "To całkiem dobrze wykonana peruka."
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Just wear a wig then.",
+      "pl": "No to załóż perukę."
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "What's wrong with being bald?",
+      "pl": "Co złego w byciu łysym?"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "I love kids too.",
+      "pl": "Ja też lubię dzieci."
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "You should tone it down a bit.",
+      "pl": "Powinieneś trochę z siebie ścisnąć."
+    },
+    {
+      "g": 11,
+      "s": 2,
+      "m": 0,
+      "en": "Squeeze me too.",
+      "pl": "Uścisk mnie też."
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "That's impossible.",
+      "pl": "To niemożliwe."
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "That'll require a lot of effort.",
+      "pl": "To wymagałoby sporego wysiłku."
+    },
+    {
+      "g": 12,
+      "s": 2,
+      "m": 0,
+      "en": "What do I say about this?",
+      "pl": "Co mam na to powiedzieć?"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "Imagining that makes me feel sick.",
+      "pl": "Sama myśl mnie mdli."
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "That's a good idea.",
+      "pl": "To dobry pomysł."
+    },
+    {
+      "g": 13,
+      "s": 2,
+      "m": 0,
+      "en": "That would never work.",
+      "pl": "To nigdy nie zadziała."
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "When she sweeps her hair back.",
+      "pl": "Kiedy zaczesuje włosy."
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "When she looks at me with dewy eyes.",
+      "pl": "Kiedy patrzy na mnie wilgotnym spojrzeniem."
+    },
+    {
+      "g": 14,
+      "s": 2,
+      "m": 0,
+      "en": "When she licks her lips seductively.",
+      "pl": "Kiedy uwodzi mnie, oblizując wargi."
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "That's an extreme view.",
+      "pl": "To skrajna opinia."
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "You're saying appearance is what matters?",
+      "pl": "Czyli uważasz, że liczy się tylko wygląd?"
+    },
+    {
+      "g": 15,
+      "s": 2,
+      "m": 0,
+      "en": "Attachment is a form of affection.",
+      "pl": "Przywiązanie to przejaw uczucia."
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "You're so filial.",
+      "pl": "Jesteś bardzo oddany rodzinie."
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "Can he be cured?",
+      "pl": "Czy można go wyleczyć?"
+    },
+    {
+      "g": 16,
+      "s": 2,
+      "m": 0,
+      "en": "Maybe it's better to just give up?",
+      "pl": "Może lepiej się poddać?"
+    },
+    {
+      "g": 17,
+      "s": 0,
+      "m": 0,
+      "en": "Polar-bear-in-the-hole castle?",
+      "pl": "Zamek Niedźwiedziej Nory?"
+    },
+    {
+      "g": 17,
+      "s": 1,
+      "m": 0,
+      "en": "Bear-in-the-hole castle?",
+      "pl": "Zamek Niedźwiedziej Nory?"
+    },
+    {
+      "g": 17,
+      "s": 2,
+      "m": 0,
+      "en": "Hanamaru-in-the-hole castle?",
+      "pl": "Zamek Hanamaru w Norze?"
+    },
+    {
+      "g": 18,
+      "s": 0,
+      "m": 0,
+      "en": "I'd shout \"I love you.\"",
+      "pl": "Wykrzyknąłbym: \"Kocham cię!\""
+    },
+    {
+      "g": 18,
+      "s": 1,
+      "m": 0,
+      "en": "I'd sneak a letter to them.",
+      "pl": "Przekradam się z listem."
+    },
+    {
+      "g": 18,
+      "s": 2,
+      "m": 0,
+      "en": "I'd ambush them while they're sleeping.",
+      "pl": "Zaskoczyłbym ich, gdyby spali."
+    },
+    {
+      "g": 19,
+      "s": 0,
+      "m": 0,
+      "en": "It's part of the job.",
+      "pl": "To część mojej roboty."
+    },
+    {
+      "g": 19,
+      "s": 1,
+      "m": 0,
+      "en": "That's rude to a guest.",
+      "pl": "To niegrzeczność wobec gościa."
+    },
+    {
+      "g": 19,
+      "s": 2,
+      "m": 0,
+      "en": "I'm not much of a drinker either.",
+      "pl": "Sam też nie przepadam za alkoholem."
+    },
+    {
+      "g": 20,
+      "s": 0,
+      "m": 0,
+      "en": "An attentive women like you.",
+      "pl": "Jesteś tak troskliwa."
+    },
+    {
+      "g": 20,
+      "s": 1,
+      "m": 0,
+      "en": "A charming women like you.",
+      "pl": "Jesteś tak urocza."
+    },
+    {
+      "g": 20,
+      "s": 2,
+      "m": 0,
+      "en": "A straightforward women like you.",
+      "pl": "Jesteś tak szczera."
+    },
+    {
+      "g": 21,
+      "s": 0,
+      "m": 0,
+      "en": "War is inevitable.",
+      "pl": "Wojna jest nieunikniona."
+    },
+    {
+      "g": 21,
+      "s": 1,
+      "m": 0,
+      "en": "Not for a while.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 21,
+      "s": 2,
+      "m": 0,
+      "en": "I'm in the middle of a war.",
+      "pl": "Już jestem wplątany w wojnę."
+    },
+    {
+      "g": 22,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me more about it.",
+      "pl": "Opowiedz mi o tym."
+    },
+    {
+      "g": 22,
+      "s": 1,
+      "m": 0,
+      "en": "That's a common story here.",
+      "pl": "To powszechna historia w tych stronach."
+    },
+    {
+      "g": 22,
+      "s": 2,
+      "m": 0,
+      "en": "You were lucky.",
+      "pl": "Miałeś szczęście."
+    },
+    {
+      "g": 23,
+      "s": 0,
+      "m": 0,
+      "en": "There's still things I have to do.",
+      "pl": "Mam jeszcze rzeczy do załatwienia."
+    },
+    {
+      "g": 23,
+      "s": 1,
+      "m": 0,
+      "en": "There's a woman I'm interested in.",
+      "pl": "Jest jedna kobieta, która mnie interesuje."
+    },
+    {
+      "g": 23,
+      "s": 2,
+      "m": 0,
+      "en": "I don't plan on ever getting married.",
+      "pl": "Nie zamierzam się ożenić."
+    },
+    {
+      "g": 24,
+      "s": 0,
+      "m": 0,
+      "en": "You're good at seducing.",
+      "pl": "Widać, masz talent do uwodzenia."
+    },
+    {
+      "g": 24,
+      "s": 1,
+      "m": 0,
+      "en": "I think you're a great woman.",
+      "pl": "Uważam, że jesteś wspaniałą kobietą."
+    },
+    {
+      "g": 24,
+      "s": 2,
+      "m": 0,
+      "en": "I think you're a proper woman.",
+      "pl": "Uważam, że jesteś porządną kobietą."
+    },
+    {
+      "g": 25,
+      "s": 0,
+      "m": 0,
+      "en": "Tosenkyo",
+      "pl": "Tosenkyo"
+    },
+    {
+      "g": 25,
+      "s": 1,
+      "m": 0,
+      "en": "Iroha Karuta",
+      "pl": "Iroha Karuta"
+    },
+    {
+      "g": 26,
+      "s": 0,
+      "m": 0,
+      "en": "Tosenkyo",
+      "pl": "Tosenkyo"
+    },
+    {
+      "g": 26,
+      "s": 1,
+      "m": 0,
+      "en": "Iroha Karuta",
+      "pl": "Iroha Karuta"
+    },
+    {
+      "g": 27,
+      "s": 0,
+      "m": 0,
+      "en": "Tosenkyo",
+      "pl": "Tosenkyo"
+    },
+    {
+      "g": 27,
+      "s": 1,
+      "m": 0,
+      "en": "Iroha Karuta",
+      "pl": "Iroha Karuta"
+    }
+  ]
+}

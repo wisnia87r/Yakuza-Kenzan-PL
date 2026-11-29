@@ -1,0 +1,31 @@
+{
+  "file": "uid017c0478.msg",
+  "speakers_hint": [
+    "Jiraiya Training"
+  ],
+  "line_count": 3,
+  "word_count": 127,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "This training involves throwing shuriken at moving targets.\nThe methods for earning bonus points include the <Color:255,255,0,255>Double Shot<Color:Default>,\nwhich is when you knock down two targets in a single throw,\nand the <Color:255,255,0,255>Quick Shot<Color:Default>, which is when you knock a target down\nimmediately after it appears.",
+      "pl": "To trening polegający na rzucaniu shurikenami w ruchome\ncele.\nSposoby na zdobycie dodatkowych punktów to <Color:255,255,0,255>Podwójne\nTrafienie<Color:Default>,\nczyli powalenie dwóch celów jednym rzutem,\n oraz <Color:255,255,0,255>Szybkie Trafienie<Color:Default>, czyli powalenie celu\nbezpośrednio po jego pojawieniu się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Be careful though, hitting <Color:255,255,0,255>human-shaped targets<Color:Default> will result in a penalty.\n\nAdditionally, <Color:255,255,0,255>some targets may require multiple hits<Color:Default> to be knocked down.",
+      "pl": "Uważaj jednak, trafienie <Color:255,255,0,255>celów w kształcie człowieka<Color:Default>\nskutkuje karą.\n\nPonadto, <Color:255,255,0,255>niektóre cele mogą wymagać kilku trafień<Color:Default>, aby je\npowalić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Another important thing to consider is the machine's \"<Color:255,255,0,255>speed system<Color:Default>.\"\n\nHitting <Color:255,255,0,255>three targets in a row<Color:Default> increases the speed of the machine\nby one level, and <Color:255,255,0,255>each missed shot<Color:Default> decreases the speed by one\nlevel.\n\nIf you can reach the top speed within a certain time, a bonus target\nwill appear, so accuracy is crucial to earning high scores.",
+      "pl": "Kolejną ważną rzeczą jest \"<Color:255,255,0,255>system prędkości<Color:Default>\" maszyny.\n\nTrafienie <Color:255,255,0,255>trzech celów pod rząd<Color:Default> zwiększa prędkość maszyny\no jeden poziom, a <Color:255,255,0,255>każdy nietrafiony strzał<Color:Default> zmniejsza ją\no jeden\npoziom.\n\nJeśli uda ci się osiągnąć maksymalną prędkość w określonym\nczasie,\npojawi się dodatkowy cel, więc precyzja jest kluczowa do\nzdobycia wysokiego wyniku."
+    }
+  ]
+}

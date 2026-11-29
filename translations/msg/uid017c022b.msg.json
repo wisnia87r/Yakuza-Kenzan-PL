@@ -1,0 +1,32 @@
+{
+  "file": "uid017c022b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 3,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Right now I should be taking these two to Tsuruya...)",
+      "pl": "(Teraz powinienem zabrać tych dwóch do Tsuruyi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I have to get to Tsuruya right now.)",
+      "pl": "(Muszę natychmiast udać się do Tsuruyi.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(I'm curious about that yujo named Yoshino.\n I should follow that man named Ito for now.)",
+      "pl": "(Jestem ciekaw tej yujo o imieniu Yoshino.\nNa razie powinienem podążać za tym człowiekiem, Ito.)"
+    }
+  ]
+}

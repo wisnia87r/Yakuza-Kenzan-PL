@@ -1,0 +1,38 @@
+{
+  "file": "gion00000012.msg",
+  "speakers_hint": [
+    "Indignant Man"
+  ],
+  "line_count": 4,
+  "word_count": 45,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You're the Dragon of Gion, ain't ya?\nThe way ya strut around all unbothered pisses me off.\nC'mon, let's fight!",
+      "pl": "To ty jesteś Smokiem z Gion, co?\nTen twój bezczelny krok mnie wkurza.\nNo, pokaż się!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Eeek! I was way outta line! I'm sorry!\nPlease take this as an apology...",
+      "pl": "Och, przepraszam! Bardzo się pomyliłem! Przepraszam!\nProszę, przyjmij to jako przeprosiny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Eeek! I was way outta line! I'm sorry!",
+      "pl": "Och, przepraszam! Bardzo się pomyliłem!"
+    }
+  ]
+}

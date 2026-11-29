@@ -1,0 +1,401 @@
+{
+  "cutscene": "c00_0090",
+  "par_file": "USRDIR/bin/auth/c00_0090/c00_0090.par",
+  "cmn_par": "C00_0090_cmn.par",
+  "line_count": 49,
+  "word_count": 382,
+  "entries": [
+    {
+      "track_offset": 67880,
+      "index": 0,
+      "start_frame": 478,
+      "end_frame": 538,
+      "en": "Please!",
+      "pl": "Proszę!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 1,
+      "start_frame": 548,
+      "end_frame": 642,
+      "en": "Please take my revenge on Miyamoto Musashi!",
+      "pl": "Proszę, pomścij mnie na Miyamoto Musashim!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 2,
+      "start_frame": 662,
+      "end_frame": 740,
+      "en": "Kill him! I beg you!",
+      "pl": "Zabij go! Błagam!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 3,
+      "start_frame": 788,
+      "end_frame": 852,
+      "en": "No, I won't.",
+      "pl": "Nie zrobię tego."
+    },
+    {
+      "track_offset": 67880,
+      "index": 4,
+      "start_frame": 1195,
+      "end_frame": 1253,
+      "en": "Listen to me, young lady.",
+      "pl": "Posłuchaj mnie, panienko."
+    },
+    {
+      "track_offset": 67880,
+      "index": 5,
+      "start_frame": 1255,
+      "end_frame": 1356,
+      "en": "You'd be better off not to start killing.\nUnderstand?",
+      "pl": "Lepiej nie zaczynać zabijać.\nRozumiesz?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 6,
+      "start_frame": 1416,
+      "end_frame": 1452,
+      "en": "Besides...",
+      "pl": "Poza tym..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 7,
+      "start_frame": 1489,
+      "end_frame": 1660,
+      "en": "The man you want me to kill, this \"Miyamoto Musashi.\"\nI don't even know who he is...",
+      "pl": "Ten człowiek, ten Miyamoto Musashi.\nNawet nie wiem, kim on jest..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 8,
+      "start_frame": 1663,
+      "end_frame": 1696,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 9,
+      "start_frame": 1696,
+      "end_frame": 1756,
+      "en": "But what?",
+      "pl": "Ale co?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 10,
+      "start_frame": 1773,
+      "end_frame": 1874,
+      "en": "You said you'd do anything I asked if I paid you...",
+      "pl": "Powiedział pan, że zrobi wszystko, jeśli zapłacę..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 11,
+      "start_frame": 1973,
+      "end_frame": 2082,
+      "en": "Fine, let's say I'm willing to become a murderer.",
+      "pl": "Dobrze, załóżmy, że zgodzę się zostać mordercą."
+    },
+    {
+      "track_offset": 67880,
+      "index": 12,
+      "start_frame": 2128,
+      "end_frame": 2244,
+      "en": "Could you even afford to pay me?",
+      "pl": "Czy w ogóle cię stać, żeby mi zapłacić?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 13,
+      "start_frame": 2291,
+      "end_frame": 2434,
+      "en": "Like I said earlier, you need money\nto get anything done in this town.",
+      "pl": "Jak już mówiłem, w tym mieście bez pieniędzy\nnic nie załatwisz."
+    },
+    {
+      "track_offset": 67880,
+      "index": 14,
+      "start_frame": 2519,
+      "end_frame": 2670,
+      "en": "Gion's a pleasure district.\nSwords and rank mean nothing here.",
+      "pl": "Gion to dzielnica rozkoszy.\nMiecze i tytuły tu nic nie znaczą."
+    },
+    {
+      "track_offset": 67880,
+      "index": 15,
+      "start_frame": 2684,
+      "end_frame": 2805,
+      "en": "The only thing that matters here is money...",
+      "pl": "Liczą się tu tylko pieniądze..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 16,
+      "start_frame": 2854,
+      "end_frame": 2914,
+      "en": "...Look outside.",
+      "pl": "...Popatrz na zewnątrz."
+    },
+    {
+      "track_offset": 67880,
+      "index": 17,
+      "start_frame": 3002,
+      "end_frame": 3167,
+      "en": "In this town, girls not much older than\nyourself are being worked to the bone.",
+      "pl": "W tym mieście dziewczyny niewiele starsze od ciebie pracują do\nupadłego."
+    },
+    {
+      "track_offset": 67880,
+      "index": 18,
+      "start_frame": 3173,
+      "end_frame": 3508,
+      "en": "They were sold into slavery against their will.\nNow they desperately hone their craft in\norder to earn their keep.",
+      "pl": "Zostały sprzedane w niewolę wbrew swojej woli. Teraz desperacko\ndoskonalą swój fach, żeby zarobić na życie."
+    },
+    {
+      "track_offset": 67880,
+      "index": 19,
+      "start_frame": 3543,
+      "end_frame": 3716,
+      "en": "And the men go and spend their money on them.",
+      "pl": "A mężczyźni przychodzą i wydają na nie pieniądze."
+    },
+    {
+      "track_offset": 67880,
+      "index": 20,
+      "start_frame": 3865,
+      "end_frame": 4039,
+      "en": "...If I can make my own money, will you help me?",
+      "pl": "...Jeśli sama będę zarabiać pieniądze, to pan mi pomoże?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 21,
+      "start_frame": 4252,
+      "end_frame": 4410,
+      "en": "All right, you lot. By now you should all have\na pretty good idea what this town is like.",
+      "pl": "No dobrze, dziewczęta. Teraz już powinniście mniej więcej\nwiedzieć, jak wygląda to miasto."
+    },
+    {
+      "track_offset": 67880,
+      "index": 22,
+      "start_frame": 4482,
+      "end_frame": 4517,
+      "en": "Ah...",
+      "pl": "Ach..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 23,
+      "start_frame": 4522,
+      "end_frame": 4596,
+      "en": "This place is called the Tatsuya.",
+      "pl": "To miejsce nazywa się Tatsuya."
+    },
+    {
+      "track_offset": 67880,
+      "index": 24,
+      "start_frame": 4596,
+      "end_frame": 4714,
+      "en": "If the money's right, they'll take care of\nany job, no matter how low and dirty.",
+      "pl": "Jeśli dobrze zapłacisz, załatwią każdą sprawę, nieważne jak podła\ni brudna."
+    },
+    {
+      "track_offset": 67880,
+      "index": 25,
+      "start_frame": 4724,
+      "end_frame": 4833,
+      "en": "I guess ya could call it a kind\nof \"jack-of-all-trades\" shop.",
+      "pl": "Można powiedzieć, że to taki lokal \"od wszystkiego\"."
+    },
+    {
+      "track_offset": 67880,
+      "index": 26,
+      "start_frame": 4855,
+      "end_frame": 4963,
+      "en": "Ain't that right, \"Master\" of the Tatsuya?",
+      "pl": "Czyż nie mam racji, \"Mistrzu\" z Tatsuyi?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 27,
+      "start_frame": 4999,
+      "end_frame": 5255,
+      "en": "Of course, a shop as classy as the Tsuruya never has\nany problems with its staff or its customers.",
+      "pl": "Oczywiście, lokal z taką klasą jak Tsuruya nigdy nie ma problemów\nz personelem ani z klientami."
+    },
+    {
+      "track_offset": 67880,
+      "index": 28,
+      "start_frame": 5267,
+      "end_frame": 5375,
+      "en": "There's no way we would ever need to\nrely on this shop's services.",
+      "pl": "Nigdy w życiu nie musielibyśmy korzystać z usług tego przybytku."
+    },
+    {
+      "track_offset": 67880,
+      "index": 29,
+      "start_frame": 5389,
+      "end_frame": 5449,
+      "en": "That's a bit much, isn't it?",
+      "pl": "Nie przesadzasz trochę?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 30,
+      "start_frame": 5452,
+      "end_frame": 5503,
+      "en": "Oh?",
+      "pl": "Och?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 31,
+      "start_frame": 5514,
+      "end_frame": 5645,
+      "en": "Going after the young ones now, are ya?",
+      "pl": "Zaczynasz się interesować młodziutkimi, co?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 32,
+      "start_frame": 5652,
+      "end_frame": 5735,
+      "en": "You really don't discriminate, huh?",
+      "pl": "Naprawdę nie masz żadnych uprzedzeń, co?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 33,
+      "start_frame": 5735,
+      "end_frame": 5781,
+      "en": "No, she was just...",
+      "pl": "Nie, ona tylko..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 34,
+      "start_frame": 5781,
+      "end_frame": 5909,
+      "en": "Which establishment do you work for, young lady?",
+      "pl": "W którym domu pracujesz, panienko?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 35,
+      "start_frame": 5929,
+      "end_frame": 5999,
+      "en": "Well, never mind.",
+      "pl": "Zresztą, nie ważne."
+    },
+    {
+      "track_offset": 67880,
+      "index": 36,
+      "start_frame": 6008,
+      "end_frame": 6145,
+      "en": "But know this, if ya keep hanging around with men\nlike him your future will be very bleak.",
+      "pl": "Ale pamiętaj, jeśli będziesz się zadawać z takim jak on, to czeka\ncię ponura przyszłość."
+    },
+    {
+      "track_offset": 67880,
+      "index": 37,
+      "start_frame": 6182,
+      "end_frame": 6306,
+      "en": "Well, I'll leave you to it...",
+      "pl": "No dobrze, nie będę przeszkadzał..."
+    },
+    {
+      "track_offset": 67880,
+      "index": 38,
+      "start_frame": 6329,
+      "end_frame": 6422,
+      "en": "You lot better remember that, too.",
+      "pl": "I wy też to zapamiętajcie."
+    },
+    {
+      "track_offset": 67880,
+      "index": 39,
+      "start_frame": 6422,
+      "end_frame": 6624,
+      "en": "If any of you ever cause any trouble that requires this\nman's help, you'll never set foot in my shop again.",
+      "pl": "Jeśli któraś z was narobi kłopotów i będzie trzeba wzywać tego\nczłowieka, więcej jej u mnie nie zobaczycie."
+    },
+    {
+      "track_offset": 67880,
+      "index": 40,
+      "start_frame": 6644,
+      "end_frame": 6728,
+      "en": "Well then, bye-bye!",
+      "pl": "No to pa!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 41,
+      "start_frame": 6745,
+      "end_frame": 6805,
+      "en": "Come with me, girls.",
+      "pl": "Chodźcie ze mną, dziewczęta."
+    },
+    {
+      "track_offset": 67880,
+      "index": 42,
+      "start_frame": 6913,
+      "end_frame": 6972,
+      "en": "Where are you going?",
+      "pl": "Dokąd idziecie?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 43,
+      "start_frame": 7044,
+      "end_frame": 7104,
+      "en": "Excuse me!",
+      "pl": "Przepraszam!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 44,
+      "start_frame": 7223,
+      "end_frame": 7283,
+      "en": "What do ya want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 45,
+      "start_frame": 7323,
+      "end_frame": 7386,
+      "en": "Please... buy me!",
+      "pl": "Proszę... kup mnie!"
+    },
+    {
+      "track_offset": 67880,
+      "index": 46,
+      "start_frame": 7407,
+      "end_frame": 7449,
+      "en": "Eh?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 67880,
+      "index": 47,
+      "start_frame": 7471,
+      "end_frame": 7564,
+      "en": "Please, buy me so I can work for you as a yujo.",
+      "pl": "Proszę, kup mnie, abym mogła pracować dla ciebie jako yujo."
+    },
+    {
+      "track_offset": 67880,
+      "index": 48,
+      "start_frame": 7579,
+      "end_frame": 7624,
+      "en": "I beg you!",
+      "pl": "Błagam!"
+    }
+  ]
+}

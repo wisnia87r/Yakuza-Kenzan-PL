@@ -1,0 +1,97 @@
+{
+  "cutscene": "c04_0110",
+  "par_file": "USRDIR/bin/auth/c04_0110/c04_0110.par",
+  "cmn_par": "C04_0110_cmn.par",
+  "line_count": 11,
+  "word_count": 59,
+  "entries": [
+    {
+      "track_offset": 17256,
+      "index": 0,
+      "start_frame": 68,
+      "end_frame": 114,
+      "en": "I've got it!",
+      "pl": "Mam to!"
+    },
+    {
+      "track_offset": 17256,
+      "index": 1,
+      "start_frame": 122,
+      "end_frame": 202,
+      "en": "How about \"Kazumanosuke\"?",
+      "pl": "A co z \"Kazumanosuke\"?"
+    },
+    {
+      "track_offset": 17256,
+      "index": 2,
+      "start_frame": 206,
+      "end_frame": 285,
+      "en": "Hm? Kazumanosuke?",
+      "pl": "Hm? Kazumanosuke?"
+    },
+    {
+      "track_offset": 17256,
+      "index": 3,
+      "start_frame": 286,
+      "end_frame": 409,
+      "en": "Yes.\nLike a fine stallion charging straight ahead.",
+      "pl": "Tak.\nJak ogier, pędzący prosto naprzód."
+    },
+    {
+      "track_offset": 17256,
+      "index": 4,
+      "start_frame": 422,
+      "end_frame": 581,
+      "en": "It's a fitting name for a straightforward man like you.",
+      "pl": "Pasuje do takiego prostolinijnego człowieka jak ty."
+    },
+    {
+      "track_offset": 17256,
+      "index": 5,
+      "start_frame": 615,
+      "end_frame": 707,
+      "en": "Kazumanosuke...",
+      "pl": "Kazumanosuke…"
+    },
+    {
+      "track_offset": 17256,
+      "index": 6,
+      "start_frame": 712,
+      "end_frame": 852,
+      "en": "Hm? What's wrong?\nDon't you like it...?",
+      "pl": "Hm? Coś ci się nie podoba?\nNie podoba ci się…?"
+    },
+    {
+      "track_offset": 17256,
+      "index": 7,
+      "start_frame": 854,
+      "end_frame": 918,
+      "en": "No. I like it.",
+      "pl": "Nie. Podoba mi się."
+    },
+    {
+      "track_offset": 17256,
+      "index": 8,
+      "start_frame": 921,
+      "end_frame": 1002,
+      "en": "I'll take that name.",
+      "pl": "Przyjmuję to imię."
+    },
+    {
+      "track_offset": 17256,
+      "index": 9,
+      "start_frame": 1006,
+      "end_frame": 1173,
+      "en": "Good! From this day on,\nyou're Kiryu Kazumanosuke!",
+      "pl": "Doskonale! Od dziś jesteś\nKiryu Kazumanosuke!"
+    },
+    {
+      "track_offset": 17256,
+      "index": 10,
+      "start_frame": 1184,
+      "end_frame": 1283,
+      "en": "Now get out there and make Gion your own!",
+      "pl": "Teraz wyjdź i zawładnij Gion!"
+    }
+  ]
+}

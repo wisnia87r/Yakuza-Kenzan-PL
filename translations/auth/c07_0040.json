@@ -1,0 +1,17 @@
+{
+  "cutscene": "c07_0040",
+  "par_file": "USRDIR/bin/auth/c07_0040/c07_0040.par",
+  "cmn_par": "C07_0040_cmn.par",
+  "line_count": 1,
+  "word_count": 3,
+  "entries": [
+    {
+      "track_offset": 16196,
+      "index": 0,
+      "start_frame": 687,
+      "end_frame": 784,
+      "en": "...You win, Kiryu.",
+      "pl": "...Wygrasz, Kiryu."
+    }
+  ]
+}

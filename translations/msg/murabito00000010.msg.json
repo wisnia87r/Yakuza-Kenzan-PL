@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000010.msg",
+  "speakers_hint": [
+    "Con Artist"
+  ],
+  "line_count": 6,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey bro, remember bumpin' into my friend earlier?\nYou broke his bones!!",
+      "pl": "Hej, brachu, pamiętasz, jak wcześniej wpadłeś na mojego\nkumpla?\nPołamałeś mu kości!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So cough up the money for his treatment.\nUnless you'd rather hand over everything you've got!",
+      "pl": "Więc wyciągnij sakiewkę i zapłać za leczenie.\nNo chyba że wolisz oddać wszystko, co masz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I'm sorry!\nIt was all a lie! A lie!",
+      "pl": "P-przepraszam!\nTo wszystko była ściema! Kłamstwo!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I won't do it again!! Forgive me!!",
+      "pl": "Przysięgam, że już nigdy więcej!! Wybacz mi!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I won't do it again!! Forgive me!!",
+      "pl": "Przysięgam, że już nigdy więcej!! Wybacz mi!!"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cutscene": "c03_0075",
+  "par_file": "USRDIR/bin/auth/c03_0075/c03_0075.par",
+  "cmn_par": "C03_0075_cmn.par",
+  "line_count": 7,
+  "word_count": 51,
+  "entries": [
+    {
+      "track_offset": 2880,
+      "index": 0,
+      "start_frame": 814,
+      "end_frame": 905,
+      "en": "I will give up my sword...",
+      "pl": "Zrzeknę się miecza..."
+    },
+    {
+      "track_offset": 2880,
+      "index": 1,
+      "start_frame": 968,
+      "end_frame": 1082,
+      "en": "I'll give it up and protect you.",
+      "pl": "Zrzeknę się go i cię ochronię."
+    },
+    {
+      "track_offset": 2880,
+      "index": 2,
+      "start_frame": 1192,
+      "end_frame": 1272,
+      "en": "Majima and I are wanted men.",
+      "pl": "Majima i ja jesteśmy poszukiwanymi przestępcami."
+    },
+    {
+      "track_offset": 2880,
+      "index": 3,
+      "start_frame": 1282,
+      "end_frame": 1372,
+      "en": "Sooner or later they'll send more men after us.",
+      "pl": "W końcu wyślą po nas więcej ludzi."
+    },
+    {
+      "track_offset": 2880,
+      "index": 4,
+      "start_frame": 1445,
+      "end_frame": 1556,
+      "en": "I want to stay here and watch over you.",
+      "pl": "Chcę zostać tutaj i cię pilnować."
+    },
+    {
+      "track_offset": 2880,
+      "index": 5,
+      "start_frame": 1589,
+      "end_frame": 1707,
+      "en": "If you'll allow me, that is...",
+      "pl": "Jeśli mi na to pozwolisz..."
+    },
+    {
+      "track_offset": 2880,
+      "index": 6,
+      "start_frame": 1907,
+      "end_frame": 1987,
+      "en": "...I don't want you to feel alone anymore.",
+      "pl": "...Nie chcę, żebyś już dłużej czuła się samotna."
+    }
+  ]
+}

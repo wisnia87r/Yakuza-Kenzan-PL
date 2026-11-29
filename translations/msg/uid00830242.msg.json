@@ -1,0 +1,74 @@
+{
+  "file": "uid00830242.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Kiryu"
+  ],
+  "line_count": 9,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Goodness me...\nTo think it was the head clerk of Minoya...",
+      "pl": "...Och, Boże...\nŻeby aż naczelnik Minoyi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "He was behind it all along...",
+      "pl": "To on stał za wszystkim..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...In any case, I knew you were the right man for the job.\nHere's your payment, as promised. Take it.",
+      "pl": "...W każdym razie wiedziałem, że jesteś właściwym\nczłowiekiem do tej roboty.\nOto twoja zapłata, jak obiecałem. Weź."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got <Color:255,255,200,255>5両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "What about the girls he kidnapped?",
+      "pl": "A co z porwanymi dziewczynami?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "We decided to send them back home with some compensation.\nIt would be too much of a risk to keep them here.",
+      "pl": "Zdecydowaliśmy się odesłać je do domów z pewnym\nodszkodowaniem.\nTrzymanie ich tutaj byłoby zbyt ryzykowne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...I see.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

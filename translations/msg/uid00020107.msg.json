@@ -1,0 +1,152 @@
+{
+  "file": "uid00020107.msg",
+  "speakers_hint": [
+    "Exhausted Man",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 20,
+  "word_count": 194,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "M-Master...\nDid you... get me a dango?",
+      "pl": "P-Panie...\nCzy... czy pan przyniósł mi dango?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Wait! You don't have the kusa dango!?\n...P-Please, I'm begging you... Do it for the sake of my wife and me...",
+      "pl": "Poczekaj! Nie masz dango z trawy!?\n...P-Proszę, błagam... Zrób to dla żony i mnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "M-Master...\nDid you... get me a dango?",
+      "pl": "P-Panie...\nCzy... czy pan przyniósł mi dango?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yeah... Is this what you wanted?",
+      "pl": "Tak... Czy o to ci chodziło?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You handed over a <Color:255,255,200,255>Kusa Dango<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Dango z Puszystki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Yes! That's it!\nIt's just like the kusa dango I used to buy her!",
+      "pl": "Tak! Właśnie to!\nWygląda dokładnie jak te, które kiedyś dla niej\nkupowałem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Master... Thank you so much...\nIf I give her this, everything will go back to how it was...",
+      "pl": "Panie... Bardzo panu dziękuję...\nJeśli jej to dam, wszystko wróci do normy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...Are you sure about that?",
+      "pl": "...Czy jesteś tego pewien?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You still don't understand the real reason your wife was\nupset, do you?",
+      "pl": "Nadal nie rozumiesz, dlaczego twoja żona\nbyła zła, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "The real... reason...?",
+      "pl": "Prawdziwy... powód...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Your wife wasn't upset because you didn't give her a dango.",
+      "pl": "Twoja żona nie była zła, bo nie dałeś jej dango."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "She was upset because you broke your promise to her.",
+      "pl": "Była zła, bo złamałeś jej obietnicę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...\nYou're right...",
+      "pl": "...\nMasz rację..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "I-I've been so busy with work that I haven't been paying\nattention to her feelings.",
+      "pl": "Byłem tak zajęty pracą, że nie zwracałem uwagi na jej\nuczucia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "...Thank you, Master.\nI know how to make things right with her now...",
+      "pl": "...Dziękuję, panie.\nTeraz wiem, jak naprawić sytuację z nią..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Here...\nThis is one of the things I sell...\nConsider it a reward for your help today.",
+      "pl": "Proszę...\nTo jedna z rzeczy, które sprzedaję...\nPotraktuj to jako podziękowanie za dzisiejszą pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "You got <Color:255,255,200,255>Potted Chrysanthemum<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kwiat Chryzantemy w Doniczce<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "I can't thank you enough, Master...\nI'll take better care of my wife from now on...",
+      "pl": "Nie mogę panu wystarczająco podziękować, panie...\nOd teraz będę lepiej dbał o moją żonę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

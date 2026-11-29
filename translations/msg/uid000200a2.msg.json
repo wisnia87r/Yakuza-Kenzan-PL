@@ -1,0 +1,88 @@
+{
+  "file": "uid000200a2.msg",
+  "speakers_hint": [
+    "Romantic Yujo",
+    "Kiryu"
+  ],
+  "line_count": 11,
+  "word_count": 121,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh my, if it isn't the Master of Tatsuya.\nLong time no see.",
+      "pl": "Och, cóż za niespodzianka, sam Pan z Tatsuya.\nDawno się nie widzieliśmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, it's been a while.\n...This might seem sudden, but do you recognize this book?",
+      "pl": "Tak, minęło trochę czasu.\n...Może to zabrzmi nagle, ale czy rozpoznajesz tę książkę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "My, how charming. How did you get this?\n...Don't tell me it's yours? Hehehe...",
+      "pl": "Cóż za urokliwość. Skąd ją Pan zdobył?\n...Nie powiedz mi, że to Pańska? Hehehe..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "No. I found it lying on the ground just now.\nSeems like some other yujo must have dropped it...",
+      "pl": "Nie. Znalazłem ją przed chwilą na ziemi.\nWygląda na to, że musiała ją zgubić jakaś inna yujo..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hm...\nNow that you mention it, I feel like I've seen it before...",
+      "pl": "Hm... Teraz, kiedy o tym wspominasz, wydaje mi się, że już ją\nwidziałam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...You have?",
+      "pl": "...Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I think I saw someone from another ageya carrying it.\nIt might have been someone from... <Color:255,200,200,255>Yoshidaya<Color:Default>.",
+      "pl": "Myślę, że widziałam kogoś z innego ageya, jak ją niosła.\nMoże to była ktoś z... <Color:255,200,200,255>Yoshidaya<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "<Color:255,200,200,255>Yoshidaya<Color:Default>...",
+      "pl": "<Color:255,200,200,255>Yoshidaya<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Yes. I think so...\nSorry, my memory's a bit fuzzy...",
+      "pl": "Tak, chyba tak...\nPrzepraszam, pamięć mnie trochę zawodzi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "No, thank you. This helps.",
+      "pl": "Nie, dziękuję. To mi pomoże."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(<Color:255,200,200,255>Yoshidaya<Color:Default>, huh...\n It should be at the north end of Main Street.)",
+      "pl": "(<Color:255,200,200,255>Yoshidaya<Color:Default>, hmm...\nPowinno być na północnym końcu głównej ulicy.)"
+    }
+  ]
+}

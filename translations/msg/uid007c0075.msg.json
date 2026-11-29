@@ -1,0 +1,109 @@
+{
+  "file": "uid007c0075.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 14,
+  "word_count": 118,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey Kiryu.\nDid you collect all the money?",
+      "pl": "Hej, Kiryu.\nZebrałeś wszystkie pieniądze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You handed over the collection money.",
+      "pl": "Przekazałeś zebrane pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Good. Looks like it's all there.\nI knew I could count on you.",
+      "pl": "Dobrze. Wygląda na to, że wszystko się zgadza.\nWiedziałem, że mogę na ciebie liczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well then, here's your payment.",
+      "pl": "No to proszę, oto twoja zapłata."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Huh?\nI told you I'd do it for free this time, remember?",
+      "pl": "Co?\nMówiłem ci, że tym razem zrobię to za darmo, pamiętasz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Just take it, okay?",
+      "pl": "Po prostu je weź, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I never intended to make you work for free.\nYou deserve to be paid.",
+      "pl": "Nigdy nie zamierzałem kazać ci pracować za darmo.\nZasłużyłeś na zapłatę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "What the hell? So you were testing me?\nYou're a real piece of work, aren't you?",
+      "pl": "Co jest? Czyli mnie sprawdzałeś?\nNiezły z ciebie kawał, co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Heh, now don't say that.\nWe're both in the same boat, aren't we?",
+      "pl": "Heh, nie mów tak.\nObaj gramy w tej samej grze, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Heh.\nAll right, hand over the money.",
+      "pl": "Heh.\nDobra, dawaj pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>3000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>3000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "If you ever need any help in the future, you can count on me.",
+      "pl": "Jeśli kiedyś będziesz potrzebował pomocy, możesz na mnie\nliczyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "All right.",
+      "pl": "W porządku."
+    }
+  ]
+}

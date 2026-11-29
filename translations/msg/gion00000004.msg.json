@@ -1,0 +1,38 @@
+{
+  "file": "gion00000004.msg",
+  "speakers_hint": [
+    "Out-Of-Place Bumpkin"
+  ],
+  "line_count": 4,
+  "word_count": 49,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Stop lookin' at me like I'm some country hick!\nEveryone here treats me like a joke! Well, FUCK YOU!",
+      "pl": "Przestań na mnie tak patrzeć, jakbym jakiś parobek!\nTraktują mnie tu jak idiotę! No to czego, do diabła?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ow ow ow... S-Sorry. I let my anger get the best of me.\nPlease accept my apology.",
+      "pl": "Au, au, au... P-Przepraszam. Zapanował nade mną gniew.\nProszę przyjąć moje przeprosiny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "S-Sorry. I let my anger get the best of me.",
+      "pl": "P-Przepraszam. Zapanował nade mną gniew."
+    }
+  ]
+}

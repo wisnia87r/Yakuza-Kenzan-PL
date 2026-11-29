@@ -1,0 +1,116 @@
+{
+  "file": "uid007c018a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Hozoin Monk"
+  ],
+  "line_count": 15,
+  "word_count": 123,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I have a recommendation from Hozoin In'ei.\nI'm going to participate in the tournament.",
+      "pl": "Mam list rekomendacyjny od Hozoin In'ei.\nZamierzam wziąć udział w turnieju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "W-What!? A recommendation from In'ei-sama!?\nDon't you dare lie to me!!",
+      "pl": "C-Co!? Rekomendacja od In'ei-sama!?\nNie waż się mnie okłamywać!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I need to see proof!!",
+      "pl": "Muszę zobaczyć dowód!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Here.",
+      "pl": "Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "....W-What!?",
+      "pl": "....C-Co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Is there a problem?",
+      "pl": "Czy jest jakiś problem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "N-No, sir!\nMy deepest apologies!!\n...Please, this way.",
+      "pl": "N-Nie, panie!\nNajgłębsze przeprosiny!!\n...Proszę, tą drogą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "We can't just let some unknown stranger participate.\nNow, leave at once!",
+      "pl": "Nie możemy tak po prostu wpuścić jakiegoś nieznajomego\nna turniej.\nTeraz znikaj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "State your business.",
+      "pl": "Wyjaśnij, czego chcesz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "My name is Kiryu Kazumanosuke.\nI've come to participate in the tournament.",
+      "pl": "Nazywam się Kiryu Kazumanosuke.\nPrzybyłem, aby wziąć udział w turnieju."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I see.\n...Tell me, with whose recommendation have you come here?",
+      "pl": "Rozumiem.\n...Powiedz mi, z czyjej rekomendacji tu przyszedłeś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Recommendation? I don't have one......",
+      "pl": "Rekomendacja? Nie mam żadnej......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Then you have no business here.\nBe on your way now.",
+      "pl": "W takim razie nie masz tu czego szukać.\nZnikaj stąd."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "What's the meaning of this?",
+      "pl": "Co to ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "This is the world-renowned Hozoin.\nWe have no place for bushi of unknown origin here.\nNow, be on your way.",
+      "pl": "To słynny na cały świat Hozoin.\nNie ma tu miejsca dla bushi o nieznanym pochodzeniu.\nTeraz znikaj."
+    }
+  ]
+}

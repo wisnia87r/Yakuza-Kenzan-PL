@@ -1,0 +1,24 @@
+{
+  "file": "uid0102045f.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 15,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Hm, that guy...!)",
+      "pl": "(...Hm, ten facet...!)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...Is that \"Kodachi Hikozaemon\"?\n He matches the description from the wanted poster.)",
+      "pl": "(...Czy to \"Kodachi Hikozaemon\"?\nPasuje do opisu z listu gończego.)"
+    }
+  ]
+}

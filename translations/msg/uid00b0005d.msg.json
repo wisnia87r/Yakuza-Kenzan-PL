@@ -1,0 +1,212 @@
+{
+  "file": "uid00b0005d.msg",
+  "speakers_hint": [
+    "Host",
+    "0",
+    "Old Man",
+    "SitChairM",
+    "FollowIeyasu",
+    "Musashi",
+    "Kiryu"
+  ],
+  "line_count": 28,
+  "word_count": 222,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome, Samurai-san.\nWhat can we do for you today?",
+      "pl": "Witaj, Samurai-san.\nCzym mogę służyć dzisiaj?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "All right, let's eat.",
+      "pl": "Dobrze, zjedzmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "What's wrong? You don't have any money?\nWell, it's all right, I was the one who wanted to come here.\nI'll cover it.",
+      "pl": "Coś się stało? Nie masz pieniędzy?\nNic nie szkodzi, to ja chciałem tu przyjść.\nZapłacę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "What the...\nI was hoping to eat some dango, you know...",
+      "pl": "Co za... \nMiałem ochotę na dango, wiesz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "*munches*...\nAhh... Eating dango while gazing at the Kamo River is truly\nspecial, isn't it?",
+      "pl": "*żuje*...\nAhh... Jedzenie dango z widokiem na rzekę Kamo to\nprawdziwa rozkosz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Mmm, that really hit the spot.",
+      "pl": "Mmm, w sam raz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Thank you very much.\nPlease come again soon.",
+      "pl": "Dziękuję bardzo.\nProszę, wpadaj częściej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Thanks for always supporting our teahouse.\nHere's a free ticket to see a misemono show.",
+      "pl": "Dziękuję za częste wizyty w naszej herbaciarni.\nOto darmowy bilet na przedstawienie misemono."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "You got a <Color:255,255,200,255>Ticket (Sword Dance)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Taniec z Mieczem)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Oh, I see...\nUntil next time then.",
+      "pl": "Rozumiem...\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome, Samurai-san.\nWhat can we do for you today?",
+      "pl": "Witaj, Samurai-san.\nCzym mogę służyć dzisiaj?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(I need to buy something...)",
+      "pl": "(Muszę coś kupić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Thank you very much.\nPlease come again soon.",
+      "pl": "Dziękuję bardzo.\nProszę, wpadaj częściej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Oh, I see...\nUntil next time then.",
+      "pl": "Rozumiem...\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Thank you very much.\nPlease come again soon.",
+      "pl": "Dziękuję bardzo.\nProszę, wpadaj częściej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome, Samurai-san.\nWhat can we do for you today?",
+      "pl": "Witaj, Samurai-san.\nCzym mogę służyć dzisiaj?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Nie chcę teraz nic jeść...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "(What should I eat...)",
+      "pl": "(Co by tu zjeść...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Thank you very much.\nPlease come again soon.",
+      "pl": "Dziękuję bardzo.\nProszę, wpadaj częściej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Oh, I see...\nUntil next time then.",
+      "pl": "Rozumiem...\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "(What should I buy...)",
+      "pl": "(Co by tu kupić...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Thank you very much.\nPlease come again soon.",
+      "pl": "Dziękuję bardzo.\nProszę, wpadaj częściej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Oh, I see...\nUntil next time then.",
+      "pl": "A tak to wygląda...\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Thanks for always supporting our teahouse.\nHere's a free ticket to see a misemono show.",
+      "pl": "Dziękuję za częste odwiedziny naszej herbaciarni.\nOto darmowy bilet na przedstawienie misemono."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Ticket (Sword Dance)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Taniec Mieczem)<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Dine",
+      "pl": "Zjedz na miejscu"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy to Go",
+      "pl": "Na wynos"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Niech będzie."
+    }
+  ]
+}

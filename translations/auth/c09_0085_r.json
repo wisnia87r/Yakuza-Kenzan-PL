@@ -1,0 +1,185 @@
+{
+  "cutscene": "c09_0085_r",
+  "par_file": "USRDIR/bin/auth/c09_0085_r/c09_0085_r.par",
+  "cmn_par": "C09_0085_R_cmn.par",
+  "line_count": 22,
+  "word_count": 87,
+  "entries": [
+    {
+      "track_offset": 152168,
+      "index": 0,
+      "start_frame": 373,
+      "end_frame": 462,
+      "en": "Magnificently done... Miyamoto Musashi.",
+      "pl": "Wspaniale wykonane... Miyamoto Musashi."
+    },
+    {
+      "track_offset": 152168,
+      "index": 1,
+      "start_frame": 857,
+      "end_frame": 921,
+      "en": "M-Musashi...",
+      "pl": "M-Musashi..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 2,
+      "start_frame": 963,
+      "end_frame": 1036,
+      "en": "I must ask something of you.",
+      "pl": "Muszę cię o coś prosić."
+    },
+    {
+      "track_offset": 152168,
+      "index": 3,
+      "start_frame": 1069,
+      "end_frame": 1165,
+      "en": "Protect my younger brother, Denshichiro...",
+      "pl": "Ochroń mojego młodszego brata, Denshichiro..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 4,
+      "start_frame": 1207,
+      "end_frame": 1285,
+      "en": "Denshichiro...",
+      "pl": "Denshichiro..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 5,
+      "start_frame": 1306,
+      "end_frame": 1552,
+      "en": "The man... who lured you here... is the Yoshioka traitor.",
+      "pl": "Człowiek, który cię zwabił tutaj, to zdrajca z rodu Yoshioka."
+    },
+    {
+      "track_offset": 152168,
+      "index": 6,
+      "start_frame": 1579,
+      "end_frame": 1637,
+      "en": "You mean Toji!?",
+      "pl": "Chcesz powiedzieć Toji?"
+    },
+    {
+      "track_offset": 152168,
+      "index": 7,
+      "start_frame": 1647,
+      "end_frame": 1699,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 8,
+      "start_frame": 1778,
+      "end_frame": 1820,
+      "en": "Hang in there!",
+      "pl": "Wytrzymaj!"
+    },
+    {
+      "track_offset": 152168,
+      "index": 9,
+      "start_frame": 1824,
+      "end_frame": 1870,
+      "en": "Don't die on me!",
+      "pl": "Nie umieraj!"
+    },
+    {
+      "track_offset": 152168,
+      "index": 10,
+      "start_frame": 1993,
+      "end_frame": 2218,
+      "en": "I-I... wanted to face you... as a swordsman.",
+      "pl": "Chciałem... zmierzyć się z tobą... jako miecznik."
+    },
+    {
+      "track_offset": 152168,
+      "index": 11,
+      "start_frame": 2287,
+      "end_frame": 2429,
+      "en": "That's why... I came here.",
+      "pl": "Dlatego tu przyszedłem."
+    },
+    {
+      "track_offset": 152168,
+      "index": 12,
+      "start_frame": 2504,
+      "end_frame": 2717,
+      "en": "In the end... I just couldn't... abandon the blade.",
+      "pl": "Ostatecznie nie mogłem porzucić ostrza."
+    },
+    {
+      "track_offset": 152168,
+      "index": 13,
+      "start_frame": 2739,
+      "end_frame": 2788,
+      "en": "Seijuro!",
+      "pl": "Seijuro!"
+    },
+    {
+      "track_offset": 152168,
+      "index": 14,
+      "start_frame": 2854,
+      "end_frame": 3038,
+      "en": "Toji... plans to... kill Denshichiro.",
+      "pl": "Toji planuje zabić Denshichiro."
+    },
+    {
+      "track_offset": 152168,
+      "index": 15,
+      "start_frame": 3053,
+      "end_frame": 3168,
+      "en": "What...? Where's Denshichiro now!?",
+      "pl": "Co...? Gdzie teraz jest Denshichiro?"
+    },
+    {
+      "track_offset": 152168,
+      "index": 16,
+      "start_frame": 3198,
+      "end_frame": 3283,
+      "en": "Sanjusangendo...",
+      "pl": "Sanjusangendo..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 17,
+      "start_frame": 3319,
+      "end_frame": 3382,
+      "en": "Sanjusangendo...",
+      "pl": "Sanjusangendo..."
+    },
+    {
+      "track_offset": 152168,
+      "index": 18,
+      "start_frame": 3414,
+      "end_frame": 3653,
+      "en": "Toji told Denshichiro... that's where... the duel would happen.",
+      "pl": "Toji powiedział Denshichiro... tam ma się odbyć pojedynek."
+    },
+    {
+      "track_offset": 152168,
+      "index": 19,
+      "start_frame": 3680,
+      "end_frame": 3731,
+      "en": "I understand!",
+      "pl": "Rozumiem!"
+    },
+    {
+      "track_offset": 152168,
+      "index": 20,
+      "start_frame": 3732,
+      "end_frame": 3784,
+      "en": "I'll save Denshichiro!",
+      "pl": "Uratuję Denshichiro!"
+    },
+    {
+      "track_offset": 152168,
+      "index": 21,
+      "start_frame": 3959,
+      "end_frame": 4023,
+      "en": "Seijuro...!",
+      "pl": "Seijuro...!"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "file": "uid0102006c.msg",
+  "speakers_hint": [
+    "Ken-san",
+    "Kiryu",
+    "Wakamatsu"
+  ],
+  "line_count": 22,
+  "word_count": 250,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "You've helped me out so much recently.\nThanks for everything, Kiryu-san.",
+      "pl": "Ostatnio mi tak bardzo pomogłeś.\nSerdecznie dziękuję, Kiryu-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "This isn't much, but please accept it as a token of my thanks.",
+      "pl": "To niewiele, ale proszę, przyjmij to jako znak mojej\nwdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>Diagram of a Fly's Anatomy<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Schemat Anatomii Muchy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Leave Wakamatsu to me. I'll take him to the banya.",
+      "pl": "Zostaw Wakamatsu mnie. Zabiorę go do łaźni."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sure.\nPlease look out for us as \"Gion's Famous Doctor\" from now on.",
+      "pl": "Jasne.\nOd teraz proszę, traktuj nas jako \"Słynnego Lekarza\nz Gion\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "No problem. Leave it to me.",
+      "pl": "Żaden problem. Zostaw to mnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Well, until we meet again.\nTake care and stay healthy!",
+      "pl": "...No cóż, do zobaczenia.\nDbaj o siebie i bądź zdrowy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Well then, I suppose you won't be leaving Gion after all.",
+      "pl": "Wygląda na to, że jednak nie opuścisz Gion..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I guess not...\nBut I still have a long way to go to regain people's trust.",
+      "pl": "Tak chyba nie...\nAle wciąż mam wiele do zrobienia, by odzyskać zaufanie\nludzi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I'll keep working hard at that, one step at a time.",
+      "pl": "Będę ciężej pracował, krok po kroku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Sounds good...",
+      "pl": "Dobrze słyszeć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Hey, you assholes!!",
+      "pl": "Ej, wy śmiecie!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "W-Wakamatsu...!",
+      "pl": "W-Wakamatsu...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "How dare you sully my name like that!\nIt's your fault my reputation is ruined!",
+      "pl": "Jak śmiesz w ten sposób kalać moje imię!\nTo przez ciebie moja reputacja jest zrujnowana!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Goddamn it...!\nI was this close to getting rid of him for good...!\nMy whole plan is ruined...!",
+      "pl": "Cholera jasna...!\nByłem już tak blisko pozbycia się go raz na zawsze...!\nMój cały plan legł w gruzach...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Plan...? No way, did you...!?",
+      "pl": "Plan...? Niemożliwe, czy ty...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Heh! You're telling me you just figured it out?",
+      "pl": "Heh! Dopiero teraz to odkrywasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "That's right.\nIt was I who poisoned Ken's medicine so he'd be blamed for\nthat patient's death.",
+      "pl": "Tak jest.\nTo ja zatrułem lekarstwa Kena, by obarczyć go winą za\nśmierć tego pacjenta."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "With such a talented doctor around, I was always second best.\nBut once you're at the top, you can charge so much more.\nHeh heh...",
+      "pl": "Przy takim talencie, zawsze byłem na drugim miejscu. Ale kiedy\nznajdziesz się na szczycie, możesz żądać o wiele więcej. Heh\nheh..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Y-You monster... And you call yourself a doctor!?\nThat was a person's life you took!",
+      "pl": "T-Ty, potworze... I ty nazywasz się lekarzem!?\nOdbrałeś komuś życie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Heh! No person's life is worth more than money!\nYou should've left town when you had the chance...!\n...But hey, money talks! I'll make you disappear myself!",
+      "pl": "Heh! Życie ludzkie nie jest warte więcej niż pieniądze!\nPowinieneś był stąd uciekać, kiedy mogłeś...! ...Ale wiesz,\npieniądze rządzą światem! Sam sprawię, że znikniesz!"
+    }
+  ]
+}

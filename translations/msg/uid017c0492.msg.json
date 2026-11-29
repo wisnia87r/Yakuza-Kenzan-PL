@@ -1,0 +1,46 @@
+{
+  "file": "uid017c0492.msg",
+  "speakers_hint": [
+    "Palanquin Carrier Tetsutaro",
+    "Palanquin Carrier Yoshinosuke"
+  ],
+  "line_count": 5,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Here we are...",
+      "pl": "Doszliśmy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...The main gate!!",
+      "pl": "...Główna brama!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "We're usually at this spot by the main gate.\nFeel free to ride with us again if ya feel like it.",
+      "pl": "Zazwyczaj stoimy w tym miejscu przy głównej bramie.\nJeśli chcesz, śmiało dołącz do nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "We'll carry ya any time!",
+      "pl": "Podwieziemy cię w każdej chwili!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "And thanks again for earlier!",
+      "pl": "I jeszcze raz dziękuję za pomoc!"
+    }
+  ]
+}

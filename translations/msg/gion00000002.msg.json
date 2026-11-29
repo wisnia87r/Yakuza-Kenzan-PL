@@ -1,0 +1,38 @@
+{
+  "file": "gion00000002.msg",
+  "speakers_hint": [
+    "Thief"
+  ],
+  "line_count": 4,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Heh heh heh... Lookin' sharp there, mister.\nLooks like you can afford to part with your money!",
+      "pl": "He he he... Wyglądasz nieźle, panie.\nWygląda na to, że masz czym sypać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Eeek...!\nY-You'll forgive me if I give ya this, right?",
+      "pl": "Aaa...!\nPrzepraszam, jeśli weźmiesz to ode mnie, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Eeek...!",
+      "pl": "Aaa...!"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "kind": "shogi",
+  "file": "USRDIR/bin/minigame/shogi/taikyoku.bin",
+  "count": 31,
+  "entries": [
+    {
+      "opp": 0,
+      "off": 1040,
+      "en": "Generally weak",
+      "pl": "Ogólnie słaby"
+    },
+    {
+      "opp": 1,
+      "off": 2340,
+      "en": "Weak but defensively strong",
+      "pl": "Słaby, ale solidny w obronie"
+    },
+    {
+      "opp": 2,
+      "off": 3640,
+      "en": "Aggressive but weak",
+      "pl": "Agresywny, lecz słaby"
+    },
+    {
+      "opp": 3,
+      "off": 4940,
+      "en": "Defensive, but quick to give up",
+      "pl": "Obronne podejście, ale łatwo rezygnuje"
+    },
+    {
+      "opp": 4,
+      "off": 6240,
+      "en": "Attacking style but hard to read",
+      "pl": "Styl atakujący, lecz trudny do przewidzenia"
+    },
+    {
+      "opp": 5,
+      "off": 7540,
+      "en": "Establishes a firm defense",
+      "pl": "Buduje solidną obronę"
+    },
+    {
+      "opp": 6,
+      "off": 8840,
+      "en": "Attacking style",
+      "pl": "Styl atakujący"
+    },
+    {
+      "opp": 7,
+      "off": 10140,
+      "en": "Defensive style",
+      "pl": "Styl obronny"
+    },
+    {
+      "opp": 8,
+      "off": 11440,
+      "en": "Fairly strong, hard to read",
+      "pl": "Dość silny, trudny do rozszyfrowania"
+    },
+    {
+      "opp": 9,
+      "off": 12740,
+      "en": "Aggressive opening gambits",
+      "pl": "Agresywne otwarcie"
+    },
+    {
+      "opp": 10,
+      "off": 14040,
+      "en": "Aggressive, but makes mistakes",
+      "pl": "Agresywny, ale popełnia błędy"
+    },
+    {
+      "opp": 11,
+      "off": 15340,
+      "en": "Good attacks while maintaining strong defense",
+      "pl": "Dobre ataki przy zachowaniu silnej obrony"
+    },
+    {
+      "opp": 12,
+      "off": 16640,
+      "en": "Unpredictable attacks",
+      "pl": "Nieprzewidywalne ataki"
+    },
+    {
+      "opp": 13,
+      "off": 17940,
+      "en": "Creative moves",
+      "pl": "Kreatywne posunięcia"
+    },
+    {
+      "opp": 14,
+      "off": 19240,
+      "en": "Good balance between attack and defense",
+      "pl": "Dobra równowaga między atakiem a obroną"
+    },
+    {
+      "opp": 15,
+      "off": 20540,
+      "en": "Offensively manipulates rooks",
+      "pl": "Ofensywnie wykorzystuje wieże"
+    },
+    {
+      "opp": 16,
+      "off": 21840,
+      "en": "Sharp castle user",
+      "pl": "Biegły w obronie warownej"
+    },
+    {
+      "opp": 17,
+      "off": 23140,
+      "en": "Sharp reading of game state",
+      "pl": "Ostra percepcja sytuacji na planszy"
+    },
+    {
+      "opp": 18,
+      "off": 24440,
+      "en": "Unpredictable and aggressive",
+      "pl": "Nieprzewidywalny i agresywny"
+    },
+    {
+      "opp": 19,
+      "off": 25740,
+      "en": "Unpredictable attacks",
+      "pl": "Nieprzewidywalne ataki"
+    },
+    {
+      "opp": 20,
+      "off": 27040,
+      "en": "Strong player, stubborn defense",
+      "pl": "Silny gracz, uparty w obronie"
+    },
+    {
+      "opp": 21,
+      "off": 28340,
+      "en": "Cleverly manipulates rooks",
+      "pl": "Zręcznie posługuje się wieżami"
+    },
+    {
+      "opp": 22,
+      "off": 29640,
+      "en": "Strong player, always defending",
+      "pl": "Silny gracz, nieustannie się broni"
+    },
+    {
+      "opp": 23,
+      "off": 30940,
+      "en": "Anaguma castle specialist",
+      "pl": "Specjalista od zamku Anaguma"
+    },
+    {
+      "opp": 24,
+      "off": 32240,
+      "en": "Left Mino castle specialist",
+      "pl": "Specjalista od zamku Mino (lewa strona)"
+    },
+    {
+      "opp": 25,
+      "off": 33540,
+      "en": "Uses Static Rook",
+      "pl": "Stosuje strategię Statycznej Wieży"
+    },
+    {
+      "opp": 26,
+      "off": 34840,
+      "en": "Wide variety of attacks",
+      "pl": "Szeroki wachlarz ataków"
+    },
+    {
+      "opp": 27,
+      "off": 36140,
+      "en": "Powerful player, uses Ranging Rook strategy",
+      "pl": "Potężny gracz, używa strategii Wieży Dalekiego Zasięgu"
+    },
+    {
+      "opp": 28,
+      "off": 37440,
+      "en": "Attacking style, sharp player",
+      "pl": "Atakujący styl, ostry gracz"
+    },
+    {
+      "opp": 29,
+      "off": 38740,
+      "en": "Defensive master, uses Left Mino castle",
+      "pl": "Mistrz defensywy, używa zamku Mino (lewa strona)"
+    },
+    {
+      "opp": 30,
+      "off": 40040,
+      "en": "The strongest player in Kyo",
+      "pl": "Najsilniejszy gracz w Kioto"
+    }
+  ]
+}

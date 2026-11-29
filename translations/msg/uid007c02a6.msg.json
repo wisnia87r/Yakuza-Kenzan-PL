@@ -1,0 +1,25 @@
+{
+  "file": "uid007c02a6.msg",
+  "speakers_hint": [
+    "Yoshioka Student",
+    "0"
+  ],
+  "line_count": 2,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "To think you've made it this far, undeterred by such a vast number\nof swordsmen... You truly are a man to be feared...",
+      "pl": "Nigdy bym nie przypuszczał, że dotrzesz tak daleko,\nniezmordowany licznymi starciami z miecznikami... Jesteś\nnaprawdę godzien strachu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "But I won't let you reach Sanjusangendo!\nYou will die here, just like Denshichiro!",
+      "pl": "Ale nie pozwolę ci dotrzeć do Sanjusangendo!\nZginiesz tutaj, tak jak Denshichiro!"
+    }
+  ]
+}

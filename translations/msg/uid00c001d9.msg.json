@@ -1,0 +1,67 @@
+{
+  "file": "uid00c001d9.msg",
+  "speakers_hint": [
+    "Gion Connoisseur",
+    "Musashi"
+  ],
+  "line_count": 8,
+  "word_count": 104,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Is this your first time in Gion?",
+      "pl": "Czy to pańskie pierwsze wizyty w Gion?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "In that case, you'd better be well prepared.",
+      "pl": "W takim razie lepiej się dobrze przygotuj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Prepared? For what?",
+      "pl": "Przygotować? Na co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You might think you can just request a yujo you like and get cozy\nwith her right off the bat. But it ain't that easy.\nThere's a proper order to things, y'know.",
+      "pl": "Możesz myśleć, że wystarczy poprosić o yujo, która ci się\npodoba, i od razu się z nią zapoznać. Ale nie jest to takie\nproste. Jest pewna kolejność rzeczy, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You have to give her gifts, play parlor games with her, and even\ntake her for meals outside the shop.",
+      "pl": "Trzeba ją obdarowywać, bawić się z nią w gry i nawet\nzabierać na posiłki poza dom publiczny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "If you can do that and visit her often, you might be able to grow\nclose with her.\nWinning a woman's heart in Gion is no easy task...",
+      "pl": "Jeśli będziesz to robił i często ją odwiedzał, możesz zbliżyć\nsię do niej. Zdobycie serca kobiety w Gion to niełatwe\nzadanie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I see... That makes sense.",
+      "pl": "Rozumiem... Ma to sens."
+    }
+  ]
+}

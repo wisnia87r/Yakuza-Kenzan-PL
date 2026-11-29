@@ -1,0 +1,25 @@
+{
+  "file": "uid000202ca.msg",
+  "speakers_hint": [
+    "Azamiya Wakashu",
+    "Azamiya Regular"
+  ],
+  "line_count": 2,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, Master Kiryu!\nWe've had far less troublemakers ever since you arrived in Gion!",
+      "pl": "Och, panie Kiryu!\nOd kiedy przybył pan do Gion, mamy o wiele mniej kłopotów!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Damn right!\nWe can all relax and enjoy ourselves now!",
+      "pl": "Jasne!\nTeraz możemy wszyscy się zrelaksować i dobrze bawić!"
+    }
+  ]
+}

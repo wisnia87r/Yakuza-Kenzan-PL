@@ -1,0 +1,46 @@
+{
+  "file": "uid00c001fc.msg",
+  "speakers_hint": [
+    "Forgetful Swordsman",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 100,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "As someone who also aspires to the sword, you know about\nYagyu Shinkage-ryu, correct?",
+      "pl": "Jako ktoś, kto sam dąży do mistrzostwa w walce mieczem,\nznasz szkołę Yagyu Shinkage-ryu, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yeah. What about it?",
+      "pl": "Tak. I co z tego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Well, even though it's a famous style, you don't really hear about\nthe Yagyu as much these days. None of the others have reached\nthe same level of fame as the sword saint Yagyu Sekishusai.",
+      "pl": "Cóż, mimo że to słynny styl, w dzisiejszych czasach rzadko\nsłyszy się o Yagyu. Żaden z innych przedstawicieli nie\nosiągnął takiej sławy jak święty miecza Yagyu Sekishusai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You're right......\nI don't know any of the Yagyu besides Sekishusai either.",
+      "pl": "Masz rację......\nJa też nie znam żadnego z Yagyu oprócz Sekishusai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "If I recall correctly, the current shihan of swordsmanship to the\nBakufu came from the same school as Sekishusai. He's surely a\nmaster in his own right. But then why haven't I heard of him...?",
+      "pl": "Jeśli dobrze pamiętam, obecny shihan sztuki miecza przy Shogunacie\npochodzi z tej samej szkoły co Sekishusai. Z pewnością jest\nmistrzem w swoim fachu. Ale dlaczego o nim nie słyszałem...?"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "file": "uid0002049c.msg",
+  "speakers_hint": [
+    "Ninja #8"
+  ],
+  "line_count": 4,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Apparently the authorities have a system in place whereby they\nprovide information about \"<Color:255,255,0,255>Wanted Men<Color:Default>\" to the public, and <Color:255,255,0,255>offer\nrewards and prizes<Color:Default> to those who aid in their capture.",
+      "pl": "Wygląda na to, że władze wprowadziły system, w ramach którego\npublicznie udostępniają informacje o \"<Color:255,255,0,255>Poszukiwanych\nPrzestępcach<Color:Default>\" i <Color:255,255,0,255>oferują nagrody za pomoc w ich schwytaniu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Anyone carrying a \"<Color:255,255,0,255>Wanted Poster<Color:Default>\" with a suspect's details has the\nright to make an arrest on behalf of the authorities.\nYou can see the wanted posters at the <Color:255,255,0,255>notice board<Color:Default> in Rakugai.",
+      "pl": "Każdy, kto posiada \"<Color:255,255,0,255>Nakaz Aresztowania<Color:Default>\" z danymi podejrzanego,\nma prawo dokonać aresztowania w imieniu władz. Takie nakazy\nmożna znaleźć na <Color:255,255,0,255>tablicy ogłoszeń<Color:Default> w Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "cutscene": "c04_0060",
+  "par_file": "USRDIR/bin/auth/c04_0060/c04_0060.par",
+  "cmn_par": "C04_0060_cmn.par",
+  "line_count": 17,
+  "word_count": 87,
+  "entries": [
+    {
+      "track_offset": 37760,
+      "index": 0,
+      "start_frame": 1364,
+      "end_frame": 1446,
+      "en": "Ah... delicious!",
+      "pl": "Ach... wybornie!"
+    },
+    {
+      "track_offset": 37760,
+      "index": 1,
+      "start_frame": 1447,
+      "end_frame": 1590,
+      "en": "Fine sake, fine place, fine women...",
+      "pl": "Dobre sake, dobre miejsce, piękne kobiety..."
+    },
+    {
+      "track_offset": 37760,
+      "index": 2,
+      "start_frame": 1593,
+      "end_frame": 1712,
+      "en": "It can't get any better than this, right?",
+      "pl": "Czy może być lepiej?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 3,
+      "start_frame": 1713,
+      "end_frame": 1788,
+      "en": "Hm? Right.",
+      "pl": "Hm? Tak."
+    },
+    {
+      "track_offset": 37760,
+      "index": 4,
+      "start_frame": 2073,
+      "end_frame": 2187,
+      "en": "Hm? What's with the long face?",
+      "pl": "Hm? Co cię gryzie?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 5,
+      "start_frame": 2194,
+      "end_frame": 2285,
+      "en": "Don't you like the tenjin's dancing?",
+      "pl": "Nie podoba ci się taniec tenjin?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 6,
+      "start_frame": 2286,
+      "end_frame": 2366,
+      "en": "No, it's not that.",
+      "pl": "Nie o to chodzi."
+    },
+    {
+      "track_offset": 37760,
+      "index": 7,
+      "start_frame": 2374,
+      "end_frame": 2429,
+      "en": "Then what is it?",
+      "pl": "W takim razie co?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 8,
+      "start_frame": 2459,
+      "end_frame": 2566,
+      "en": "Well, how should I put it...",
+      "pl": "No... jak to powiedzieć..."
+    },
+    {
+      "track_offset": 37760,
+      "index": 9,
+      "start_frame": 2575,
+      "end_frame": 2643,
+      "en": "I'm not used to this kind of place.",
+      "pl": "Nie przywykłem do takich miejsc."
+    },
+    {
+      "track_offset": 37760,
+      "index": 10,
+      "start_frame": 2644,
+      "end_frame": 2679,
+      "en": "Besides...",
+      "pl": "Poza tym..."
+    },
+    {
+      "track_offset": 37760,
+      "index": 11,
+      "start_frame": 2680,
+      "end_frame": 2733,
+      "en": "Besides what?",
+      "pl": "Poza czym?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 12,
+      "start_frame": 2738,
+      "end_frame": 2846,
+      "en": "You've really gone above and beyond in helping me out...",
+      "pl": "Naprawdę przesadziłeś z pomocą..."
+    },
+    {
+      "track_offset": 37760,
+      "index": 13,
+      "start_frame": 2876,
+      "end_frame": 2977,
+      "en": "So that's what you're worried about?",
+      "pl": "Więc o to się martwisz?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 14,
+      "start_frame": 2978,
+      "end_frame": 3042,
+      "en": "Don't worry about it!",
+      "pl": "Nie martw się o to!"
+    },
+    {
+      "track_offset": 37760,
+      "index": 15,
+      "start_frame": 3043,
+      "end_frame": 3161,
+      "en": "It's nice to splash out once in a while, you know?",
+      "pl": "Czasem dobrze jest trochę poszaleć, wiesz?"
+    },
+    {
+      "track_offset": 37760,
+      "index": 16,
+      "start_frame": 3162,
+      "end_frame": 3232,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    }
+  ]
+}

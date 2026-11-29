@@ -1,0 +1,125 @@
+{
+  "file": "uid008303fe.msg",
+  "speakers_hint": [
+    "Decchi",
+    "Sanshiro",
+    "Kiryu",
+    "018305af"
+  ],
+  "line_count": 16,
+  "word_count": 97,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome, Samurai-sama.\nThe master's out right now.",
+      "pl": "Witaj, Samurai-sama.\nPan jest właśnie nieobecny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "He went to visit one of his regulars.\nBut come to think of it, he should be home by now...",
+      "pl": "Wyszedł odwiedzić jednego ze swoich stałych klientów.\nAle zamyślając się, powinien już być w domu..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Whoa! Sanshiro!\nI didn't know you could bark like that...",
+      "pl": "Ojej! Sanshiro!\nNie wiedziałem, że potrafisz tak szczekać..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "What's gotten into you!? Quiet down, Sanshiro!\nYou'll annoy the neighbors!",
+      "pl": "Co ci się stało!? Ucisz się, Sanshiro!\nRozdrażnisz sąsiadów!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "...Hold on. I think there's something wrong.",
+      "pl": "...Zaczekaj. Chyba coś jest nie w porządku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "...Is he trying to get me to follow him?",
+      "pl": "...Czy on chce, żebym go śledził?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "(...I'll follow him and see where this leads.)",
+      "pl": "(...Pójdę za nim i zobaczę, dokąd to prowadzi.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "(...I'll leave it.)",
+      "pl": "(...Zostawię to.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Leave It",
+      "pl": "Zostaw to"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Follow Him",
+      "pl": "Podążaj za nim"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "file": "uid0083034a.msg",
+  "speakers_hint": [
+    "Apprentice",
+    "Kiryu",
+    "?",
+    "Scion of a Noble Family",
+    "Son of a Noble Family",
+    "018305e8",
+    "018305e9",
+    "dummy"
+  ],
+  "line_count": 24,
+  "word_count": 260,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Master! You're lookin' strong as ever!",
+      "pl": "Mistrzu! Wyglądasz silny jak zawsze!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...You again.",
+      "pl": "...Znowu ty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "C'mon, please train me!\nI'm your apprentice now, after all!",
+      "pl": "No proszę, wytrenuj mnie!\nW końcu jestem teraz twoim uczniem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...I suppose I don't have a choice...)",
+      "pl": "(...Wydaje się, że nie mam wyboru...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "All right, let's get started.",
+      "pl": "Dobrze, zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Let's give it our all, Master!",
+      "pl": "Dajmy z siebie wszystko, mistrzu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...All right, I think that's enough for today.",
+      "pl": "...Dobrze, myślę, że na dziś wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "*huff*... *huff*.\nThank ya very much!",
+      "pl": "*sapnięcie*... *sapnięcie*.\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Huh? Isn't that Sotaro, the boy from the slums!?",
+      "pl": "Hę? Czyżby to Sotaro, chłopiec z nizin?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Yeah, yeah... Who else would be wearing those\nfarm-boy clothes but Sotaro!?",
+      "pl": "Tak, tak... Kto inny nosiłby takie\nwiejskie ciuchy jak Sotaro?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "...!",
+      "pl": "...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Hmm? I can't believe I'm asking this, but just to be sure...\nDo you really think he's practicing his swordsmanship?",
+      "pl": "Hmm? Nie mogę uwierzyć, że o to pytam, ale dla pewności...\nNaprawdę myślisz, że ćwiczy szermierkę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Eh? I watched them for a bit, so let me ask you this...\nYou seriously thought that was sword training!?\nIt was pathetic, right!? There was no form at all!",
+      "pl": "Ej? Przyglądałem się im przez chwilę, więc powiem ci...\nSerio myślałeś, że to trening miecza!?\nTo było żałosne, prawda!? Nie było w tym żadnej formy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Hahaha!\nThat's just how country bumpkins use their swords!\nIt's perfect for a loser without a mon to his name...",
+      "pl": "Hahaha!\nTak właśnie wieśniacy władają mieczami!\nIdealne dla takiego nędzarza bez grosza..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You jerks! Don't ya dare talk about my master's\nswordsmanship like that!",
+      "pl": "Wy dręczyciele! Nie ważcie się tak wypowiadać\no szermierce mojego mistrza!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Ohhh, he talks rough like a farm boy, too!",
+      "pl": "Och, on też mówi jak wieśniak!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Even the way he gets mad looks just like a stray dog!\nNow now, let's be on our way.",
+      "pl": "Nawet sposób, w jaki się złości, wygląda jak\nu bezpańskiego psa!\nNo dobrze, chodźmy stąd."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Damn it!",
+      "pl": "Cholera!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "...Who were those boys?",
+      "pl": "...Kim byli ci chłopcy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Just some rich kids from the big mansions 'round here.\nThey were probably on their way home from that\nfamous dojo... I forgot the name.",
+      "pl": "Tylko jacyś bogacze z wielkich rezydencji w okolicy.\nPrawdopodobnie wracali z tego\nznanego dojo... Zapomniałem nazwy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "...Wouldn't you be better off going there as well?\nIt's a famous dojo for a reason, right?",
+      "pl": "...Czy nie lepiej byłoby ci tam pójść?\nW końcu to słynne dojo, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "No way!\nAll the swordsmanship they teach is just for show!\n...What I wanna learn is how to become truly stronger.",
+      "pl": "W żadnym wypadku!\nWszystko, czego tam uczą, to puste popisy!\n…Chcę się nauczyć, jak stać się naprawdę silnym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Okay, Master! I'm lookin' forward to tomorrow's lesson!",
+      "pl": "Dobrze, Mistrzu! Czekam na jutrzejszą lekcję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...Sure.",
+      "pl": "...Jasne."
+    }
+  ]
+}

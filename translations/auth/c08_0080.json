@@ -1,0 +1,305 @@
+{
+  "cutscene": "c08_0080",
+  "par_file": "USRDIR/bin/auth/c08_0080/c08_0080.par",
+  "cmn_par": "C08_0080_cmn.par",
+  "line_count": 37,
+  "word_count": 172,
+  "entries": [
+    {
+      "track_offset": 12416,
+      "index": 0,
+      "start_frame": 40,
+      "end_frame": 152,
+      "en": "The winner is... Kiryu Kazumanosuke!",
+      "pl": "Zwycięzcą jest… Kiryu Kazumanosuke!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 1,
+      "start_frame": 365,
+      "end_frame": 520,
+      "en": "The final round is about to begin.",
+      "pl": "Rozpoczyna się ostatnia runda."
+    },
+    {
+      "track_offset": 12416,
+      "index": 2,
+      "start_frame": 1253,
+      "end_frame": 1338,
+      "en": "Second Head of the Hozoin, Inshun!",
+      "pl": "Drugi przełożony Hozoin, Inshun!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 3,
+      "start_frame": 1338,
+      "end_frame": 1393,
+      "en": "Who are you?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 4,
+      "start_frame": 1423,
+      "end_frame": 1493,
+      "en": "Kiryu Kazumanosuke.",
+      "pl": "Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 12416,
+      "index": 5,
+      "start_frame": 1509,
+      "end_frame": 1550,
+      "en": "E-Eh?",
+      "pl": "E-Co?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 6,
+      "start_frame": 1552,
+      "end_frame": 1600,
+      "en": "Kiryu?",
+      "pl": "Kiryu?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 7,
+      "start_frame": 1601,
+      "end_frame": 1683,
+      "en": "You aren't Miyamoto Musashi?",
+      "pl": "Nie jesteś Miyamoto Musashim?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 8,
+      "start_frame": 1692,
+      "end_frame": 1737,
+      "en": "No.",
+      "pl": "Nie."
+    },
+    {
+      "track_offset": 12416,
+      "index": 9,
+      "start_frame": 1760,
+      "end_frame": 1850,
+      "en": "My name is Kiryu Kazumanosuke.",
+      "pl": "Nazywam się Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 12416,
+      "index": 10,
+      "start_frame": 1854,
+      "end_frame": 1912,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 11,
+      "start_frame": 1913,
+      "end_frame": 1967,
+      "en": "Forget it then.",
+      "pl": "Zapomnij o tym."
+    },
+    {
+      "track_offset": 12416,
+      "index": 12,
+      "start_frame": 2004,
+      "end_frame": 2079,
+      "en": "But, Inshun-sama...!",
+      "pl": "Ale, Inshun-sama…!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 13,
+      "start_frame": 2179,
+      "end_frame": 2323,
+      "en": "They said Miyamoto Musashi was coming.\nI was looking forward to it.",
+      "pl": "Mówiono, że przyjdzie Miyamoto Musashi.\nCzekałem na to."
+    },
+    {
+      "track_offset": 12416,
+      "index": 14,
+      "start_frame": 2324,
+      "end_frame": 2446,
+      "en": "If that's not him, there's no point fighting.",
+      "pl": "Jeśli to nie on, nie ma sensu walczyć."
+    },
+    {
+      "track_offset": 12416,
+      "index": 15,
+      "start_frame": 2447,
+      "end_frame": 2520,
+      "en": "B-But, Master...",
+      "pl": "A-Ale, Mistrzu…"
+    },
+    {
+      "track_offset": 12416,
+      "index": 16,
+      "start_frame": 2521,
+      "end_frame": 2591,
+      "en": "It's Kiryu-san, right?",
+      "pl": "To Kiryu-san, prawda?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 17,
+      "start_frame": 2592,
+      "end_frame": 2695,
+      "en": "Sorry, but could you just go home?",
+      "pl": "Przepraszam, ale może po prostu wrócisz do domu?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 18,
+      "start_frame": 2696,
+      "end_frame": 2806,
+      "en": "You don't think I'm worth fighting, is that it?",
+      "pl": "Uważasz, że nie jestem godny walki?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 19,
+      "start_frame": 2807,
+      "end_frame": 2878,
+      "en": "Yes! Exactly!",
+      "pl": "Tak! Właśnie!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 20,
+      "start_frame": 2879,
+      "end_frame": 2959,
+      "en": "Glad we're on the same page, Kiryu-san!",
+      "pl": "Cieszę się, że rozumiemy się, Kiryu-san!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 21,
+      "start_frame": 3006,
+      "end_frame": 3080,
+      "en": "Hey, no hard feelings, all right?",
+      "pl": "Hej, bez obrazy, dobrze?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 22,
+      "start_frame": 3080,
+      "end_frame": 3125,
+      "en": "Later!",
+      "pl": "Na razie!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 23,
+      "start_frame": 3211,
+      "end_frame": 3307,
+      "en": "You seem awfully naive about the world.",
+      "pl": "Wydajesz się zaskakująco naiwny w kwestii świata."
+    },
+    {
+      "track_offset": 12416,
+      "index": 24,
+      "start_frame": 3316,
+      "end_frame": 3390,
+      "en": "...You little Nara brat.",
+      "pl": "...Ty mały łobuzie z Nary."
+    },
+    {
+      "track_offset": 12416,
+      "index": 25,
+      "start_frame": 3413,
+      "end_frame": 3589,
+      "en": "There's plenty of men in this \nworld stronger than you are.",
+      "pl": "Na tym świecie jest wielu mężczyzn silniejszych od ciebie."
+    },
+    {
+      "track_offset": 12416,
+      "index": 26,
+      "start_frame": 3609,
+      "end_frame": 3774,
+      "en": "...Do you think you're one of them, Kiryu-san?",
+      "pl": "...Myślisz, że jesteś jednym z nich, Kiryu-san?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 27,
+      "start_frame": 3775,
+      "end_frame": 3820,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 12416,
+      "index": 28,
+      "start_frame": 3830,
+      "end_frame": 4010,
+      "en": "Maybe I'm even stronger than Miyamoto Musashi.",
+      "pl": "Może jestem nawet silniejszy od Miyamoto Musashiego."
+    },
+    {
+      "track_offset": 12416,
+      "index": 29,
+      "start_frame": 4317,
+      "end_frame": 4452,
+      "en": "I guess you're not all talk after all.",
+      "pl": "Wygląda na to, że nie rzucasz słów na wiatr."
+    },
+    {
+      "track_offset": 12416,
+      "index": 30,
+      "start_frame": 4464,
+      "end_frame": 4585,
+      "en": "So? Are you starting to feel up to it now?",
+      "pl": "I co? Czujesz się już gotowy?"
+    },
+    {
+      "track_offset": 12416,
+      "index": 31,
+      "start_frame": 4600,
+      "end_frame": 4639,
+      "en": "Kid.",
+      "pl": "Dzieciaku."
+    },
+    {
+      "track_offset": 12416,
+      "index": 32,
+      "start_frame": 4869,
+      "end_frame": 4951,
+      "en": "This is going to be fun!",
+      "pl": "To będzie niezła zabawa!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 33,
+      "start_frame": 4959,
+      "end_frame": 4993,
+      "en": "Hey!",
+      "pl": "Hej!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 34,
+      "start_frame": 4994,
+      "end_frame": 5054,
+      "en": "Y-Yes, sir!",
+      "pl": "T-Tak, panie!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 35,
+      "start_frame": 5057,
+      "end_frame": 5138,
+      "en": "Fighters, face forward!",
+      "pl": "Do boju, wojownicy!"
+    },
+    {
+      "track_offset": 12416,
+      "index": 36,
+      "start_frame": 5386,
+      "end_frame": 5468,
+      "en": "Let the final round... begin!",
+      "pl": "Niech rozpocznie się ostatnia runda..."
+    }
+  ]
+}

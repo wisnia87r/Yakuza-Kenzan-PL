@@ -1,0 +1,89 @@
+{
+  "cutscene": "c05_0010",
+  "par_file": "USRDIR/bin/auth/c05_0010/c05_0010.par",
+  "cmn_par": "C05_0010_cmn.par",
+  "line_count": 10,
+  "word_count": 45,
+  "entries": [
+    {
+      "track_offset": 25044,
+      "index": 1,
+      "start_frame": 279,
+      "end_frame": 338,
+      "en": "Excuse me!",
+      "pl": "Przepraszam!"
+    },
+    {
+      "track_offset": 25044,
+      "index": 2,
+      "start_frame": 459,
+      "end_frame": 525,
+      "en": "What do ya want?",
+      "pl": "Czego chcesz?"
+    },
+    {
+      "track_offset": 25044,
+      "index": 3,
+      "start_frame": 557,
+      "end_frame": 646,
+      "en": "Please... buy me!",
+      "pl": "Proszę... kup mnie!"
+    },
+    {
+      "track_offset": 25044,
+      "index": 4,
+      "start_frame": 648,
+      "end_frame": 693,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 25044,
+      "index": 5,
+      "start_frame": 707,
+      "end_frame": 814,
+      "en": "Please, buy me so I can work for you as a yujo.",
+      "pl": "Proszę, kup mnie, abym mogła służyć ci jako yujo."
+    },
+    {
+      "track_offset": 25044,
+      "index": 6,
+      "start_frame": 814,
+      "end_frame": 866,
+      "en": "I beg you!",
+      "pl": "Błagam!"
+    },
+    {
+      "track_offset": 25044,
+      "index": 7,
+      "start_frame": 1079,
+      "end_frame": 1191,
+      "en": "Are ya new to this place...?",
+      "pl": "Jesteś tu nowy...?"
+    },
+    {
+      "track_offset": 25044,
+      "index": 8,
+      "start_frame": 1296,
+      "end_frame": 1429,
+      "en": "Do ya really understand what you're askin'?",
+      "pl": "Czy wiesz, o co prosisz?"
+    },
+    {
+      "track_offset": 25044,
+      "index": 9,
+      "start_frame": 1554,
+      "end_frame": 1686,
+      "en": "Very well. Come along with me.",
+      "pl": "Dobrze. Chodź ze mną."
+    },
+    {
+      "track_offset": 25044,
+      "index": 10,
+      "start_frame": 1758,
+      "end_frame": 1818,
+      "en": "Yes.",
+      "pl": "Tak."
+    }
+  ]
+}

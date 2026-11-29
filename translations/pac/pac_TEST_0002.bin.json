@@ -1,0 +1,310 @@
+{
+  "file": "pac_TEST_0002.bin",
+  "count": 38,
+  "entries": [
+    {
+      "entry_idx": 8,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "亀",
+      "pl": "Żółw"
+    },
+    {
+      "entry_idx": 9,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "一枚絵",
+      "pl": "Jednowarstwowy obraz"
+    },
+    {
+      "entry_idx": 10,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "武器",
+      "pl": "Broń"
+    },
+    {
+      "entry_idx": 11,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "記号",
+      "pl": "Symbol"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "将棋",
+      "pl": "Shogi (japońskie szachy)"
+    },
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "鍛冶屋",
+      "pl": "Kowal"
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "隠し鍛冶屋",
+      "pl": "Ukryty kowal"
+    },
+    {
+      "entry_idx": 15,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "発明家",
+      "pl": "Wynalazca"
+    },
+    {
+      "entry_idx": 22,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "亀飼育",
+      "pl": "Hodowla żółwi"
+    },
+    {
+      "entry_idx": 23,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "亀博士",
+      "pl": "Żółwi naukowiec"
+    },
+    {
+      "entry_idx": 24,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "CAVESHOP",
+      "pl": "Jaskiniowa Łada"
+    },
+    {
+      "entry_idx": 25,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "プレゼント",
+      "pl": "Prezent"
+    },
+    {
+      "entry_idx": 26,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "質屋",
+      "pl": "Lombard"
+    },
+    {
+      "entry_idx": 27,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "すし屋",
+      "pl": "Sushi-ya (restauracja sushi)"
+    },
+    {
+      "entry_idx": 28,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "セーブ",
+      "pl": "Zapisz"
+    },
+    {
+      "entry_idx": 29,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "YOROZU_GION",
+      "pl": "Wszystko dla ciebie - Gion"
+    },
+    {
+      "entry_idx": 30,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "DRUG_RAKUGAI",
+      "pl": "Lekarstwa - Rakugai"
+    },
+    {
+      "entry_idx": 31,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "酒屋洛外",
+      "pl": "Sklep z sake - Rakugai"
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "SHICHIYA",
+      "pl": "Shichiya"
+    },
+    {
+      "entry_idx": 33,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "ものあげます～",
+      "pl": "Dam ci coś..."
+    },
+    {
+      "entry_idx": 34,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "選択肢",
+      "pl": "Wybór"
+    },
+    {
+      "entry_idx": 35,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "闘技場さん",
+      "pl": "Panie od aren"
+    },
+    {
+      "entry_idx": 36,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "HPテスト",
+      "pl": "Test HP"
+    },
+    {
+      "entry_idx": 37,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "流鏑馬さん",
+      "pl": "Yabumeguri (strzelanie do celów z konia)"
+    },
+    {
+      "entry_idx": 38,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "駆け回りさん",
+      "pl": "Poszukiwacz zleceń"
+    },
+    {
+      "entry_idx": 65,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "将棋プレゼント",
+      "pl": "Prezent szachowy"
+    },
+    {
+      "entry_idx": 67,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "猫追い払い",
+      "pl": "Odpędzacz kotów"
+    },
+    {
+      "entry_idx": 68,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "手紙屋さん",
+      "pl": "Listonosz"
+    },
+    {
+      "entry_idx": 69,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "アイテムボックス",
+      "pl": "Skrzynia z przedmiotami"
+    },
+    {
+      "entry_idx": 70,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "コインロッカー",
+      "pl": "Szafka na drobiazgi"
+    },
+    {
+      "entry_idx": 71,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "アジト",
+      "pl": "Schron"
+    },
+    {
+      "entry_idx": 72,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "チュートリアル表示テスト",
+      "pl": "Test wyświetlania samouczka"
+    },
+    {
+      "entry_idx": 73,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "タクＣ",
+      "pl": "Taksówka C"
+    },
+    {
+      "entry_idx": 74,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "お知らせマップ",
+      "pl": "Mapa powiadomień"
+    },
+    {
+      "entry_idx": 75,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "地図指南",
+      "pl": "Wskazówki na mapie"
+    },
+    {
+      "entry_idx": 76,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "結城屋敷の説明",
+      "pl": "Wyjaśnienie rezydencji Yuki"
+    },
+    {
+      "entry_idx": 83,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "天啓",
+      "pl": "Objawienie"
+    },
+    {
+      "entry_idx": 148,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "HPテスト",
+      "pl": "Test HP"
+    }
+  ]
+}

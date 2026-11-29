@@ -1,0 +1,33 @@
+{
+  "file": "uid000203a8.msg",
+  "speakers_hint": [
+    "Togarashi Girl",
+    "Togarashi Girl's Father",
+    "dummy"
+  ],
+  "line_count": 3,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Dad, I'm home!\nI brought the man who helped me out the other day!",
+      "pl": "Tato, wróciłam!\nPrzyprowadziłam mężczyznę, który mi ostatnio pomógł."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ah, welcome home. Thank ya for your hard work.\nAnd sorry for makin' you work in my place.",
+      "pl": "Ach, witaj w domu. Dziękuję za ciężką pracę.\nPrzepraszam, że kazałem ci pracować za mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Don't just stand there, Samurai-han.\nCome on in.",
+      "pl": "Nie stój tak, Samuraju.\nWejdź."
+    }
+  ]
+}

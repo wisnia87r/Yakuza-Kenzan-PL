@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000013.msg",
+  "speakers_hint": [
+    "Spiteful Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That's a handsome face ya got there.\nI'm gonna beat it to a pulp!",
+      "pl": "Masz całkiem przystojną twarz.\nZaraz ci ją rozbiję na miazgę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Eeek!\nDamn, yer crazy strong!",
+      "pl": "Aaa!\nDo cholery, jesteś potwornie silny!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "C'mon, take this and cut me some slack!",
+      "pl": "No proszę, weź to i daj mi spokój!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Cut me some slack!",
+      "pl": "Daj mi spokój!"
+    }
+  ]
+}

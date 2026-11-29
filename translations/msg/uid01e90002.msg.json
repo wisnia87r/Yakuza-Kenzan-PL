@@ -1,0 +1,94 @@
+{
+  "file": "uid01e90002.msg",
+  "speakers_hint": [
+    "Nagaharu"
+  ],
+  "line_count": 12,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Let's pick the banker.",
+      "pl": "Wybierzmy bankiera."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "So I'm the banker.\nLet's place our bets.",
+      "pl": "Czyli ja jestem bankierem.\nCzas obstawiać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "How much you wanna wager?",
+      "pl": "Ile chcesz postawić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Let's do this!",
+      "pl": "Zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "My turn!",
+      "pl": "Moja kolej!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "I'll go again.",
+      "pl": "Idę jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Let's settle our bets.",
+      "pl": "Rozliczmy zakłady."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You're the banker.",
+      "pl": "Ty jesteś bankierem."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Banker change.",
+      "pl": "Zmiana bankiera."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Wanna play again?",
+      "pl": "Chcesz zagrać jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "I'm flat broke!",
+      "pl": "Jestem całkowicie spłukany!"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Better luck next time.",
+      "pl": "Może następnym razem ci się poszczęści."
+    }
+  ]
+}

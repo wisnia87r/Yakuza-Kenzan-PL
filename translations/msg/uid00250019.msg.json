@@ -1,0 +1,17 @@
+{
+  "file": "uid00250019.msg",
+  "speakers_hint": [
+    "チュートリアルの題名表示"
+  ],
+  "line_count": 1,
+  "word_count": 4,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid00250019.msgチュートリアルの内容表示します。\r\n二行目\r\n三行目\r\n四行目",
+      "pl": "Wyświetlę treść samouczka.\nDrugi wiersz\nTrzeci wiersz\nCzwarty wiersz"
+    }
+  ]
+}

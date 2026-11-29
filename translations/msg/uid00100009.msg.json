@@ -1,0 +1,295 @@
+{
+  "file": "uid00100009.msg",
+  "speakers_hint": [],
+  "line_count": 41,
+  "word_count": 621,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Here you can strengthen your weapons by tempering them.\nIf you have the necessary materials, you can even forge your\nweapons into something new.",
+      "pl": "W tym miejscu możesz ulepszać broń poprzez hartowanie.\nJeśli masz odpowiednie materiały, możesz nawet wykuć nową\nbroń."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You can check the weapons you've acquired here.\nFeel free to spread them out here.",
+      "pl": "Tutaj możesz sprawdzić zdobytą broń.\nŚmiało, rozłóż ją, by się przyjrzeć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Do you need to speak with the boss?",
+      "pl": "Czy chcesz porozmawiać z szefem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Bye now.",
+      "pl": "Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Hey, do you have something you want to ask?",
+      "pl": "Hej, masz coś, o co chcesz zapytać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Hey there, pal. Judging by the fact that your legs are still attached,\nI suppose you're still alive.",
+      "pl": "Hej, przyjacielu. Sądząc po tym, że nogi masz jeszcze na\nmiejscu, chyba żyjesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Heh heh heh, that's enough of the pleasantries.\nWhat can I do for you?",
+      "pl": "He he he, dość uprzejmości.\nCzym mogę ci pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "In my shop, tempering means carefully reforging swords with\nmeticulous attention to detail. I'm quite confident in my skills.",
+      "pl": "U mnie hartowanie to staranne przerabianie mieczy\nz dbałością o każdy szczegół. Jestem całkiem pewny swoich\numiejętności."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "The result will be a sharper sword, but some swords might also\nbecome heavier and their swing speeds might decrease.\nMake sure to check the final specifications carefully.",
+      "pl": "Rezultatem będzie ostrzejszy miecz, ale niektóre mogą też stać\nsię cięższe i ich szybkość machania może zmaleć. Upewnij się,\nże dokładnie sprawdzisz ostateczne specyfikacje."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Since we're running a business here, it's going to cost you some\nmoney, but I guarantee I'll sharpen it to a level you won't regret.",
+      "pl": "Skoro prowadzimy tu interesy, będzie to kosztować cię\ntrochę pieniędzy, ale gwarantuję, że naostrzę go tak, że\nnie pożałujesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Have you tested the sharpness of a sword after it reaches its\n\"EX\" tempering? It's pretty good, isn't it?",
+      "pl": "Czy sprawdzałeś ostrość miecza po osiągnięciu hartowania\nna poziomie \"EX\"? Jest całkiem niezła, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "If you want to make an already perfected danbira (sword) even\nbetter, the only way to do it is through \"forging.\"",
+      "pl": "Jeśli chcesz jeszcze bardziej ulepszyć już dopracowany\ndanbira (miecz), jedyne wyjście to \"wykuwanie\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Remember that unless your sword is exceptionally fine or\ncompletely worthless one, you can \"temper\" it instead.",
+      "pl": "Pamiętaj, że jeśli twój miecz nie jest wyjątkowo dobry\nlub całkowicie bezwartościowy, możesz go \"hartować\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Have you seen my work? The blades I make are incredibly sharp,\nright? I'm going to keep honing my skills on sword after sword.\nIf you get your hands on a good sword, bring it to me.",
+      "pl": "Czy widziałeś moje wyroby? Ostrza, które tworzę, są niesamowicie\nostre, prawda? Będę dalej doskonalił swoje umiejętności, miecz\npo mieczu. Jeśli zdobędziesz dobry miecz, przynieś go do mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Oh, I almost forgot to mention.\nYou can further temper weapons that have already been forged.\nYou can temper a single sword up to four times.",
+      "pl": "O, prawie zapomniałem wspomnieć.\nMożesz dalej hartować broń, która została już wykuta.\nMożesz hartować jeden miecz do czterech razy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Forging is the process of taking a sword you already have, pal,\nand combining it with other materials to create a new sword.",
+      "pl": "Wykuwanie to proces, w którym bierzesz miecz, który już masz,\nprzyjacielu, i łączysz go z innymi materiałami, aby stworzyć\nnowy miecz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "The materials... well, you'll have to get them yourself. You might be\nsurprised at what's useful, so don't be too picky about the quality.\nIt's a good idea to keep things instead of throwing them away.",
+      "pl": "Materiały... cóż, będziesz musiał je zdobyć sam. Możesz być\nzaskoczony, co się przyda, więc nie bądź zbyt wybredny co do\njakości. Dobrze jest coś zachowywać, zamiast to wyrzucać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Also, depending on the sword, certain \"documents\" might be\nnecessary. These are written materials that help explain how to\nmake the item or sword. They might even include illustrations.",
+      "pl": "Ponadto, w zależności od miecza, mogą być potrzebne pewne\n\"dokumenty\". Są to pisemne materiały, które pomagają wyjaśnić, jak\nwykonać dany przedmiot lub miecz. Mogą nawet zawierać ilustracje."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Well, remember that \"forging\" requires \"materials,\" and sometimes\neven \"documents.\" Make sure you keep that firmly in mind.",
+      "pl": "Pamiętaj, że \"wykuwanie\" wymaga \"materiałów\", a czasami\nnawet\n\"dokumentów\". Miej to mocno w pamięci."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "dummy I've talked about making weapon A before dummy",
+      "pl": "Mówiłem już o tworzeniu broni A..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "The documents used for \"forging\" can be found in various places.\nThey might be pawned as collateral or abandoned in unpopular\ntemples. Basically, they're items you can find all over the place.",
+      "pl": "Dokumenty potrzebne do wykuwania można znaleźć w różnych\nmiejscach.\nByć może zastawiono je w lombardach albo porzucono w mało\nuczęszczanych świątyniach. Krótko mówiąc, są dostępne\nwszędzie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "It would be a good idea to step into every possible place and\nexplore thoroughly.",
+      "pl": "Warto zajrzeć w każde możliwe miejsce i dokładnie je\nprzeszukiwać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Oh, by the way, I heard that there are some people who give out\ndocuments as proof of achievements in martial arts training.",
+      "pl": "O, słyszałem, że niektórzy ludzie wydają dokumenty jako\ndowodów swoich osiągnięć w treningach walki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Then there are those cowardly guys who lose in a serious duel\nand offer up a document instead of their lives.",
+      "pl": "Są też tchórze, którzy przegrywają poważny pojedynek i\noddają dokument zamiast życia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "That's how the world works... If you exert your body and put in the\neffort, such documents will naturally find their way into your hands.",
+      "pl": "Tak wygląda świat... Jeśli włożysz wysiłek w ćwiczenia,\ntakie\ndokumenty same znajdą drogę w twoje ręce."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Gold and silver would be obvious materials, wouldn't they?\nAnd then there are gemstones... beautiful, colorful stones.",
+      "pl": "Złoto i srebro to oczywiste materiały, prawda?\nA potem kamienie szlachetne... piękne, kolorowe kamienie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Also, objects that seem to be inhabited by the spirits of people\nor gods make for good materials. I have no qualms concerning\nsuch things, so feel free to bring them to me.",
+      "pl": "Również przedmioty, które zdają się być zamieszkane przez\nduchy ludzi lub bogów, nadają się jako materiały. Nie mam\nnic przeciwko takim rzeczom, więc śmiało przynoś mi je."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "dummy Familiar conversation about materials dummy",
+      "pl": "Rozmowa o materiałach..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "dummy No useful information in the conversation dummy",
+      "pl": "Rozmowa nie zawiera przydatnych informacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "dummy Conversations from Chapter 5 onwards dummy",
+      "pl": "Rozmowy od rozdziału piątego..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Forging and Tempering Weapons",
+      "pl": "Kuźnia i Hartowanie Broni"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Checking Weapons",
+      "pl": "Sprawdzanie broni"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Speak To The Boss.",
+      "pl": "Porozmawiaj z bossem."
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nieważne."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about tempering.",
+      "pl": "Powiedz mi o hartowaniu."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about forging.",
+      "pl": "Powiedz mi o kowaniu."
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about documents for forging.",
+      "pl": "Powiedz mi o dokumentach do kowania."
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Tell me about materials for forging.",
+      "pl": "Powiedz mi o materiałach do kowania."
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "Useful Information",
+      "pl": "Przydatne informacje"
+    },
+    {
+      "g": 2,
+      "s": 5,
+      "m": 0,
+      "en": "Go Back",
+      "pl": "Wróć"
+    }
+  ]
+}

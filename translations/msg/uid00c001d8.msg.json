@@ -1,0 +1,67 @@
+{
+  "file": "uid00c001d8.msg",
+  "speakers_hint": [
+    "Gion Familiar",
+    "Musashi"
+  ],
+  "line_count": 8,
+  "word_count": 133,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey man, have ya decided which shop ya wanna visit yet?",
+      "pl": "Hej, ziom, zdecydowałeś już, do jakiego domu chcesz się\nudać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, not yet...",
+      "pl": "Nie, jeszcze nie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If ya find a yujo you like, you'd better request her fast before\nanother guy snatches her up.",
+      "pl": "Jeśli wypatrzysz yujo, która ci się spodoba, lepiej szybko\nją zamów,\nbo zaraz ktoś inny ci ją sprzątnie sprzed nosa."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That said, not all yujo are created equal, there's a ranking\nsystem. For instance, if ya wanna request a top-tier one like a\ntayu, you'll need a serious amount of cash.",
+      "pl": "W każdym razie, nie wszystkie yujo są równe, istnieje system\nrankingowy. Na przykład, jeśli chcesz zamówić yujo z najwyższej\npółki, taką jak tayu, potrzebujesz naprawdę sporo gotówki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Since you're not used to this scene yet, you're better off requestin'\na kakoi or a tenjin to start off.",
+      "pl": "Skoro jesteś tu nowy, lepiej na początek zamów kakoi albo\ntenjin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "That's good to know...",
+      "pl": "Dobrze wiedzieć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Oh yeah, the little girls who serve as attendants to the older yujo\nare called kamuro.",
+      "pl": "Ach, te małe dziewczynki, które służą starszym yujo,\nnazywają się kamuro."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "They're still learnin' how to become yujo, so ya can't request them\njust yet. If ya wanna \"play\" with those girls, you've no choice but to\nwait a few years.",
+      "pl": "Są jeszcze w trakcie nauki, by zostać yujo, więc nie możesz\nich na razie zamówić. Jeśli chcesz się z takimi dziewczynami\nzabawić, musisz poczekać kilka lat."
+    }
+  ]
+}

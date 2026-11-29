@@ -1,0 +1,31 @@
+{
+  "file": "uid017c00b9.msg",
+  "speakers_hint": [
+    "Get to the Top! Become a Star!"
+  ],
+  "line_count": 3,
+  "word_count": 110,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Delight the audience by defeating the villains using only\nyour parasol until the music ends.\n\nEach time you defeat a villain, the audience will \"tip\" you\ndepending on how stylishly you took them out.\nYour goal is to collect as much of these tips as possible.",
+      "pl": "Zachwyć publiczność, pokonując złoczyńców wyłącznie za\npomocą\nparasola, aż muzyka się skończy.\n\nZa każdym pokonanym przeciwnikiem widzowie będą ci\n„dawać napiwki” w zależności od tego, jak stylowo to\nzrobiłeś.\nTwoim celem jest zebranie jak największej ilości napiwków."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Using the parasol Heat Action (<Sign:1> when a sword-wielding\nenemy attacks from the front) will make the audience go wild and\nshower you with tips.\n\nKeep in mind, however, that getting hit will lower their spirits.",
+      "pl": "Użycie ataku Heat Action parasolem (<Sign:1> gdy\nprzeciwnik z mieczem atakuje z przodu) doprowadzi\npubliczność\ndo szaleństwa i obdarzy cię hojnymi napiwkami.\n\nPamiętaj jednak, że otrzymanie ciosu obniży ich morale."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "They say a star actor is worth 1,000両.\n\nThe key to becoming such an actor is the ability to masterfully\nperform Heat Actions without taking a single hit.",
+      "pl": "Mówią, że gwiazdor jest wart 1000 ryo.\n\nKluczem do zostania takim aktorem jest umiejętność\nperfekcyjnego wykonywania ataków Heat Action bez\notrzymywania\nani jednego ciosu."
+    }
+  ]
+}

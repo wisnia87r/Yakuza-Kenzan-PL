@@ -1,0 +1,61 @@
+{
+  "file": "uid0183058a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 7,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...There were a lot more of them than I expected, but I managed\n to deal with them all.)",
+      "pl": "(Było ich znacznie więcej, niż się spodziewałem, ale\n udało mi się z nimi uporać.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Aha, that's definitely \"Oni-Killer Tetsuto\"!",
+      "pl": "Aha, to zdecydowanie \"Oni-Killer Tetsuto\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got <Color:255,255,200,255>White Lion Hair<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Białe Włosy Lwa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

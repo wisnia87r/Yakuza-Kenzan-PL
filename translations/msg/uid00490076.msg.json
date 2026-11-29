@@ -1,0 +1,942 @@
+{
+  "file": "uid00490076.msg",
+  "speakers_hint": [
+    "Farmer",
+    "Kiryu"
+  ],
+  "line_count": 133,
+  "word_count": 708,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "One egg for 500文. \nI can't go any lower than that, sorry.",
+      "pl": "Jeden jajek za 500 mon. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>500文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>500 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Co? Nie masz ani grosza!\nNie będę go rozdawał za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Ugotowane jajko, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "One egg for 450文. \nI can't go any lower than that, sorry.",
+      "pl": "Jeden jajek za 450 mon. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>450文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>450 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Co? Nie masz ani grosza!\nNie będę go rozdawał za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Ugotowane jajko, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "One egg for 350文. \nI can't go any lower than that, sorry.",
+      "pl": "Jeden jajek za 350 mon. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>350文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>350 mon<Color:Default>"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Co? Jesteś zupełnie bez grosza!\nNie oddam tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Ugotowane jajko, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "One egg for 300文. \nI can't go any lower than that, sorry.",
+      "pl": "Jajko kosztuje 300文. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>350文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>350文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Ej, czekaj! Ledwo masz co do kieszeni włożyć!\nNie oddam tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Ugotowane jajko, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "One egg for 250文. \nI can't go any lower than that, sorry.",
+      "pl": "Jajko kosztuje 250文. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>250文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>250文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Ej, czekaj! Ledwo masz co do kieszeni włożyć!\nNie oddam tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Ugotowane jajko, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "One egg for 200文. \nI can't go any lower than that, sorry.",
+      "pl": "Jajko kosztuje 200文. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>200文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>200文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Ej, czekaj! Ledwo masz co do kieszeni włożyć!\nNie oddam tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Jedno jajko na twardo, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Jajko na Twardo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "One egg for 100文. \nI can't go any lower than that, sorry.",
+      "pl": "Jeden jajko za 100文. \nNie mogę taniej, przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "You paid <Color:255,255,200,255>100文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>100文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Z czekaniem, co? Nie masz ani grosza!\nNie będę rozdawał tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "Guess you're going to have to look somewhere else then.",
+      "pl": "Wygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Here, take it. One boiled egg, as promised.",
+      "pl": "Proszę, weź. Jedno jajko na twardo, jak obiecałem."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Jajko na Twardo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Hey, sorry.\nMind sparing another egg?",
+      "pl": "Ej, przepraszam.\nCzy mógłbyś się podzielić jeszcze jednym jajkiem?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Huh? What now?\nIs it some dyin' grandpa this time?",
+      "pl": "Co teraz? \nZnowu jakiś umierający staruszek?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "No, it's not like that...",
+      "pl": "Nie, nie o to chodzi..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "Look, I can't just keep givin' them away for free.",
+      "pl": "Słuchaj, nie mogę tak rozdawać ich za darmo."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "Eggs're premium goods, ya know.\nHow's 500文 sound?",
+      "pl": "Jajka to rzadki towar, wiesz?\nCo powiesz na 500文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "(...Maybe he's willing to go lower...?)",
+      "pl": "(...Może da się go jeszcze przebić z ceną...?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Bit steep...\nHow's 400文 sound?",
+      "pl": "Trochę za drogo...\nCo powiesz na 400文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "Ugh, fine!\nAll right, 450文! Take it or leave it!",
+      "pl": "Ugh, niech będzie!\nDobrze, 450文! Bierz albo zostawiaj!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "(...Maybe he's willing to go lower...?)",
+      "pl": "(...Może da się go jeszcze przebić z ceną...?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "Bit steep...\nHow's 300文 sound?",
+      "pl": "Trochę za drogo...\nCo powiesz na 300文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 10,
+      "en": "Ugh, fine!\nAll right, 350文! Take it or leave it!",
+      "pl": "Ugh, niech będzie!\nDobrze, 350文! Bierz albo zostawiaj!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "(...Maybe he's willing to go lower...?)",
+      "pl": "(...Może da się go jeszcze przebić z ceną...?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "Bit steep...\nHow's 200文 sound?",
+      "pl": "Trochę za drogo...\nCo powiesz na 200文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "Ugh, fine!\nAll right, 250文! Take it or leave it!",
+      "pl": "Ugh, niech będzie!\nDobrze, 250文! To ostateczna oferta!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 14,
+      "en": "(...Maybe he's willing to go lower...?)",
+      "pl": "(...Może da się go jeszcze przebić z ceną...?)"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "Deal.",
+      "pl": "Dogadane."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "Fine, 500文!",
+      "pl": "Dobrze, 500文!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "Deal.",
+      "pl": "Dogadane."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "Fine, 450文!",
+      "pl": "Dobrze, 450文!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 19,
+      "en": "You paid <Color:255,255,200,255>450文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>450文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 20,
+      "en": "Deal.",
+      "pl": "Dogadane."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 21,
+      "en": "Fine, 350文!",
+      "pl": "Dobrze, 350文!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 22,
+      "en": "You paid <Color:255,255,200,255>350文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>350文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 23,
+      "en": "Deal.",
+      "pl": "Dogadane."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 24,
+      "en": "Fine, 250文!",
+      "pl": "Dobrze, 250文!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 25,
+      "en": "You paid <Color:255,255,200,255>250文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>250文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 26,
+      "en": "Still a bit pricey...\nHow about 300文?",
+      "pl": "Wciąż trochę drogo...\nMoże 300文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 27,
+      "en": "...All right!\nFine, 300文 it is!",
+      "pl": "...Dobrze!\nNiech będzie, 300文."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 28,
+      "en": "You paid <Color:255,255,200,255>300文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>300文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 29,
+      "en": "Still a bit pricey...\nHow about 250文?",
+      "pl": "Wciąż trochę drogo...\nMoże 250文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 30,
+      "en": "...All right!\nFine, 250文 it is!",
+      "pl": "...Dobrze!\nNiech będzie, 250文."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 31,
+      "en": "You paid <Color:255,255,200,255>200文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>200文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 32,
+      "en": "Still a bit pricey...\nHow about 200文?",
+      "pl": "Wciąż trochę drogo...\nCo powiesz na 200文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 33,
+      "en": "...All right!\nFine, 200文 it is!",
+      "pl": "...Dobrze!\nNiech będzie, 200文."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 34,
+      "en": "You paid <Color:255,255,200,255>200文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>200文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 35,
+      "en": "Still a bit pricey...\nHow about 100文?",
+      "pl": "Wciąż trochę drogo...\nMoże 100文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 36,
+      "en": "...All right!\nFine, 100文 it is!",
+      "pl": "...Dobrze!\nNiech będzie, 100文."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 37,
+      "en": "You paid <Color:255,255,200,255>100文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>100文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 38,
+      "en": "Still a bit pricey...\nHow about 50文?",
+      "pl": "Wciąż trochę drogo...\nA co z 50文?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 39,
+      "en": "50文!?\nWhat the hell do you think eggs are!?\nQuit messin' around!!",
+      "pl": "50文!?\nCzy ty w ogóle wiesz, ile kosztują jajka!?\nPrzestań sobie robić żarty!!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 40,
+      "en": "500文!\nNot a mon less!",
+      "pl": "500文!\nAni mona mniej!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 41,
+      "en": "...Fine.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 42,
+      "en": "You paid <Color:255,255,200,255>500文<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>500文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 43,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 44,
+      "en": "I see. \nGuess you're going to have to look elsewhere then.",
+      "pl": "Rozumiem.\nWygląda na to, że będziesz musiał poszukać gdzie\nindziej."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 45,
+      "en": "Wait, what? You're broke as hell!\nI'm not just going to give it away for free!",
+      "pl": "Zaczekaj, co? Jesteś zupełnie spłukany!\nNie oddam tego za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 46,
+      "en": "All right. Here's your damn egg.",
+      "pl": "Dobrze. Oto twoje cholerne jajko."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 47,
+      "en": "You got a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Odmówię."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Haggle",
+      "pl": "Potarguj się"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Buy for 500文",
+      "pl": "Kup za 500文"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "400文",
+      "pl": "400文"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "300文",
+      "pl": "300文"
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "200文",
+      "pl": "200文"
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Haggle Further",
+      "pl": "Potarguj się jeszcze"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Buy for 450文",
+      "pl": "Kup za 450文"
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "300文",
+      "pl": "300文"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "250文",
+      "pl": "250文"
+    },
+    {
+      "g": 11,
+      "s": 2,
+      "m": 0,
+      "en": "200文",
+      "pl": "200文"
+    },
+    {
+      "g": 12,
+      "s": 0,
+      "m": 0,
+      "en": "Haggle Further",
+      "pl": "Potarguj się jeszcze"
+    },
+    {
+      "g": 12,
+      "s": 1,
+      "m": 0,
+      "en": "Buy for 350文",
+      "pl": "Kup za 350文"
+    },
+    {
+      "g": 13,
+      "s": 0,
+      "m": 0,
+      "en": "200文",
+      "pl": "200文"
+    },
+    {
+      "g": 13,
+      "s": 1,
+      "m": 0,
+      "en": "100文",
+      "pl": "100文"
+    },
+    {
+      "g": 13,
+      "s": 2,
+      "m": 0,
+      "en": "50文",
+      "pl": "50文"
+    },
+    {
+      "g": 14,
+      "s": 0,
+      "m": 0,
+      "en": "Haggle Further",
+      "pl": "Potarguj się jeszcze"
+    },
+    {
+      "g": 14,
+      "s": 1,
+      "m": 0,
+      "en": "Buy for 250文",
+      "pl": "Kup za 250文"
+    },
+    {
+      "g": 15,
+      "s": 0,
+      "m": 0,
+      "en": "200文",
+      "pl": "200文"
+    },
+    {
+      "g": 15,
+      "s": 1,
+      "m": 0,
+      "en": "100文",
+      "pl": "100文"
+    },
+    {
+      "g": 15,
+      "s": 2,
+      "m": 0,
+      "en": "50文",
+      "pl": "50文"
+    },
+    {
+      "g": 16,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 16,
+      "s": 1,
+      "m": 0,
+      "en": "I'll pass.",
+      "pl": "Zrezygnuję."
+    }
+  ]
+}

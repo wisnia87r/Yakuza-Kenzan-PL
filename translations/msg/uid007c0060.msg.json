@@ -1,0 +1,608 @@
+{
+  "file": "uid007c0060.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu",
+    "017c0217",
+    "0"
+  ],
+  "line_count": 85,
+  "word_count": 800,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Go and collect the bills from <Color:255,200,200,255>Arigataya Market<Color:Default>, <Color:255,200,200,255>Tenguya Drugs<Color:Default>,\nand <Color:255,200,200,255>Ebisuya Pawn<Color:Default>.",
+      "pl": "Idź i odbierz należności z <Color:255,200,200,255>Arigataya Market<Color:Default>, <Color:255,200,200,255>Tenguya Drugs<Color:Default>\noraz <Color:255,200,200,255>Ebisuya Pawn<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Once you have the money, please wait for me at the Tatsuya.\nI'll come and collect it.",
+      "pl": "Gdy już zbierzesz pieniądze, poczekaj na mnie w Tatsuya.\nPrzyjdę po nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Skip the Map Tutorial?",
+      "pl": "Pominąć samouczek mapy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Skip the Map Tutorial?",
+      "pl": "Pominąć samouczek mapy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Press <Sign:21> to open the pause menu.",
+      "pl": "Naciśnij <Sign:21>, aby otworzyć menu pauzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Use <Sign:32> to move the cursor.",
+      "pl": "Użyj <Sign:32>, aby przesuwać kursor."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Press <Sign:D> to open the map.",
+      "pl": "Naciśnij <Sign:D>, aby otworzyć mapę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "When you open the map, the area where the player is currently\nlocated is displayed.",
+      "pl": "Po otwarciu mapy wyświetlany jest obszar, w którym obecnie\nznajdujesz się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "The objective location you need to head towards will flash red\non this map.",
+      "pl": "Cel, do którego musisz się udać, będzie migać na czerwono\nna tej mapie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Press <Sign:D> to zoom in.",
+      "pl": "Naciśnij <Sign:D>, aby przybliżyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Hovering over a shop's location will display its name.",
+      "pl": "Najechanie kursorem na sklep wyświetli jego nazwę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Press <Sign:1> to display the location list.",
+      "pl": "Naciśnij <Sign:1>, aby wyświetlić listę lokacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Moving the cursor over an item on this list will display its location\non the map.",
+      "pl": "Przesunięcie kursora na pozycję z listy pokaże jej\npołożenie\nna mapie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Press <Sign:1> to close the location list.",
+      "pl": "Naciśnij <Sign:1>, aby zamknąć listę lokacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Press <Sign:2> to zoom out and view the full map.",
+      "pl": "Naciśnij <Sign:2>, aby oddalić i zobaczyć całą mapę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Gion is currently the only location available, but as you progress\nthrough the game, you will be able to view maps of places\nyou have previously visited.",
+      "pl": "Obecnie dostępne jest tylko Gion, ale w miarę postępów w grze\nbędziesz mógł przeglądać mapy wcześniej odwiedzonych miejsc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Zooming out will return you to the map of Gion.\nThis concludes the map tutorial.\nTry opening the pause menu and giving it a go yourself.",
+      "pl": "Oddalenie przywróci cię do mapy Gion.\nTo kończy samouczek mapy.\nSpróbuj otworzyć menu pauzy i sam to przetestuj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Well? Do you understand now?",
+      "pl": "No i? Już rozumiesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Let's hear it one more time.",
+      "pl": "Powtórz jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "All right, listen carefully.",
+      "pl": "Dobrze, słuchaj uważnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Yeah, I got it.",
+      "pl": "Tak, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "All right then, I'm counting on you!",
+      "pl": "Świetnie, liczę na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What are you doing here at this time of day, Ito-san?",
+      "pl": "Co robisz tutaj o tej porze dnia, Ito-san?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I need you to do a little job for me.",
+      "pl": "Potrzebuję, żebyś załatwił mi drobną sprawę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "A job? What is it?",
+      "pl": "Sprawę? Jaką?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Debt collection, for the shop.\nToday's collection day.",
+      "pl": "Ściąganie długów dla lokalu.\nDzisiaj jest dzień ściągania."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "The shop?\nYou're asking me to collect payments for the \"Tsuruya\"?",
+      "pl": "Dla lokalu?\nChcesz, żebym zbierał należności dla \"Tsuruyi\"?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "That's right.",
+      "pl": "Zgadza się."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I mean, collecting unpaid bills customers leave behind is all\npart of our job as kakemawari, isn't it?",
+      "pl": "Wiesz, ściąganie niezapłaconych rachunków po klientach to\nczęść naszej pracy jako kakemawari, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Well, that's true, but...\nI don't like collection work.",
+      "pl": "Niby tak, ale...\nNie przepadam za ściąganiem długów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "I understand.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "In your case, being a kakemawari seems to only involve breaking\nup fights in shops.",
+      "pl": "Wygląda na to, że w twoim przypadku bycie kakemawari\nsprowadza się\ngłównie do rozbijania bójek w lokalach."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Going around begging strangers for money just isn't my style.",
+      "pl": "Nie mój styl, żeby żebrać po obcych o pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Besides, I don't even work for the Tsuruya.",
+      "pl": "Poza tym, nie jestem zatrudniony w Tsuruya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "I know that.",
+      "pl": "Wiem o tym."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "But I've got my hands full with another job today and I just can't\nget around to it!",
+      "pl": "Ale mam dziś pełne ręce roboty i po prostu nie dam rady\nsię tym zająć!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "That's why I'm asking you to do this for me!",
+      "pl": "Dlatego proszę cię o pomoc!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Hm.",
+      "pl": "Hm."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Listen, Kiryu.",
+      "pl": "Posłuchaj, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Being a kakemawari isn't just about being a shop's yojimbo.",
+      "pl": "Praca kakemawari to nie tylko ochrona lokalu jako yojimbo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "We've also got to take care of things like collecting debts and\nlooking after the yujo.",
+      "pl": "Musimy też zajmować się ściąganiem długów i opieką nad\nyujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "I know.",
+      "pl": "Wiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "I'm trying to make a living in Gion just like you.\nWhen it comes to work, I'll do anything.",
+      "pl": "Próbuję zarobić na życie w Gion, tak samo jak ty. Jeśli\nchodzi o robotę, nie mam skrupułów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Then what's it going to take for you to accept the job!?",
+      "pl": "No więc, czego chcesz, żebyś to zlecenie przyjął?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Money.\nI don't work for free.",
+      "pl": "Pieniędzy.\nNie pracuję za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Kiryu, you!",
+      "pl": "Kiryu, ty łajdaku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "You should know what kind of man I am by now, Ito-san.",
+      "pl": "Powinieneś już wiedzieć, jakim człowiekiem jestem,\nIto-san."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Money's everything in this town.\nI can't work for free.",
+      "pl": "W tym mieście pieniądze są wszystkim.\nNie mogę pracować za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Ugh...",
+      "pl": "Ech..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "Well, if you can't pay up, you could always let me borrow one of\nthe Tsuruya's yujo for the night instead.",
+      "pl": "Cóż, jeśli nie możesz zapłacić, zawsze możesz mi zamiast\ntego\npożyczyć na noc jedną z kurtyzan z Tsuruyi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Send me a woman.",
+      "pl": "Przyślij mi kobietę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Yes, send me over one of the Tsuruya's finest yujo.",
+      "pl": "Tak, przyślij mi jedną z najlepszych kurtyzan z Tsuruyi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Kiryu, you!",
+      "pl": "Kiryu, ty bezczelny...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "If you're going to ask someone like me to do a job for nothing,\nyou have to be prepared to offer terms like that.",
+      "pl": "Skoro prosisz kogoś takiego jak ja o robotę za darmo,\nmusisz się liczyć z takimi warunkami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "After all, money's all that's worth believing in this town.",
+      "pl": "W końcu w tym mieście warto wierzyć tylko pieniądzom."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "If you can't pay, then sending a yujo my way isn't too much of\nme to ask, is it?",
+      "pl": "Skoro nie możesz zapłacić, to przysłanie mi kurtyzany\nchyba nie jest\nzbyt wygórowaną prośbą, co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "Ugh...",
+      "pl": "Ech..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "Well, if you can't send me a woman, I'll take the job as long as\nyou pay me up front.",
+      "pl": "Dobra, jeśli nie możesz przysłać kobiety, wezmę robotę,\npod warunkiem, że zapłacisz z góry."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "Ugh... You're a real piece of work, you know that?",
+      "pl": "Ech... Niezły z ciebie typ, wiesz o tym?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "I'm the one who taught you the ropes as a kakemawari, and this\nis how you repay me!?",
+      "pl": "To ja nauczyłem cię fachu jako kakemawari, i tak mi się\nteraz odpłacasz!?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "It's true you were my mentor as a kakemawari.\n...But, I have my own way of doing things now.",
+      "pl": "Fakt, byłeś moim mentorem w tym fachu.\n...Ale teraz robię po swojemu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "Fine...",
+      "pl": "Dobra..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "Forget it.\nI'll go ask someone else...\n...Sorry for bothering you.",
+      "pl": "Nieważne.\nPoproszę kogoś innego...\n...Przepraszam za kłopot."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "Wait, Ito-san.",
+      "pl": "Zaczekaj, Ito-san."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "Hm? Is there something else you wanted to say?",
+      "pl": "Hm? Chciałeś coś jeszcze powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "I was just kidding.",
+      "pl": "Tylko żartowałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "...Since it's a favor for the one and only Ito-san, I'll work for free\njust this once.",
+      "pl": "...Skoro to przysługę robię dla samego Ito-sana, to tym\nrazem\nzrobię to za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "K-Kiryu! Are you serious!?",
+      "pl": "K-Kiryu! Mówisz poważnie?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "Heh. Did you really think I was serious?",
+      "pl": "Heh. Naprawdę myślałeś, że mówię na poważnie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "The only two things I can trust in this town are money, and you.\nIf it's a favor for you, I'll help out.",
+      "pl": "W tym mieście ufam tylko pieniądzom i tobie.\nJeśli to przysługę dla ciebie, pomogę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "Son of a...!\nYou had me fooled!",
+      "pl": "Ty sukinsynu!\nDałeś się nabrać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 50,
+      "en": "But, I don't know if I can collect the bills as smoothly as you would.",
+      "pl": "Ale nie wiem, czy uda mi się ściągnąć te długi tak\nsprawnie jak tobie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 51,
+      "en": "You can do it your own way.\nIt doesn't matter if you get a little rough.",
+      "pl": "Rób, jak uważasz.\nNic nie szkodzi, jeśli trochę poszalejesz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "So where do you want me to go?",
+      "pl": "Więc gdzie mam się udać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 53,
+      "en": "I need you to collect from <Color:255,200,200,255>Arigataya Market<Color:Default>, <Color:255,200,200,255>Tenguya Drugs<Color:Default>,\nand <Color:255,200,200,255>Ebisuya Pawn<Color:Default>.",
+      "pl": "Musisz odebrać pieniądze z <Color:255,200,200,255>Arigataya Market<Color:Default>, <Color:255,200,200,255>Tenguya Drugs<Color:Default>\noraz <Color:255,200,200,255>Ebisuya Pawn<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 54,
+      "en": "Once you have the money, please wait for me at the Tatsuya.\nI'll come and collect it.",
+      "pl": "Gdy już zbierzesz pieniądze, poczekaj na mnie w Tatsuyi.\nPrzyjdę po nie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 55,
+      "en": "Got it.\nNow then, can you fill me in on the details of the debtors?",
+      "pl": "Zrozumiałem.\nA teraz opowiedz mi szczegóły na temat dłużników."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Let's hear it one more time.",
+      "pl": "Powtórz to jeszcze raz."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I got it.",
+      "pl": "Zrozumiałem."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Give me money.",
+      "pl": "Daj mi pieniądze."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Send me a woman.",
+      "pl": "Sprowadź mi kobietę."
+    }
+  ]
+}

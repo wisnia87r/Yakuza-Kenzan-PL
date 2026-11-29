@@ -1,0 +1,38 @@
+{
+  "file": "pac_ST_YOROZUYA_01.bin",
+  "count": 4,
+  "entries": [
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Can I help ya, sir?",
+      "pl": "Mogę w czymś pomóc, panie?"
+    },
+    {
+      "entry_idx": 13,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What's that over there?",
+      "pl": "Co to tam leży?"
+    },
+    {
+      "entry_idx": 15,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "This might come in handy...",
+      "pl": "To może się przydać..."
+    },
+    {
+      "entry_idx": 17,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Nah, not a fan of that one...",
+      "pl": "Nie, nie przepadam za tym."
+    }
+  ]
+}

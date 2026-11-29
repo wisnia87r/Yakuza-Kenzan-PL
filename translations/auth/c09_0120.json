@@ -1,0 +1,73 @@
+{
+  "cutscene": "c09_0120",
+  "par_file": "USRDIR/bin/auth/c09_0120/c09_0120.par",
+  "cmn_par": "C09_0120_cmn.par",
+  "line_count": 8,
+  "word_count": 37,
+  "entries": [
+    {
+      "track_offset": 42376,
+      "index": 0,
+      "start_frame": 560,
+      "end_frame": 737,
+      "en": "The Yoshioka... was almost... mine...",
+      "pl": "Yoshioka... był prawie... mój..."
+    },
+    {
+      "track_offset": 42376,
+      "index": 1,
+      "start_frame": 1428,
+      "end_frame": 1479,
+      "en": "...I'm sorry.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "track_offset": 42376,
+      "index": 2,
+      "start_frame": 1513,
+      "end_frame": 1546,
+      "en": "Eh...!?",
+      "pl": "Ech...!?"
+    },
+    {
+      "track_offset": 42376,
+      "index": 3,
+      "start_frame": 1581,
+      "end_frame": 1705,
+      "en": "...I killed your brother.",
+      "pl": "...Zabiłem twojego brata."
+    },
+    {
+      "track_offset": 42376,
+      "index": 4,
+      "start_frame": 1750,
+      "end_frame": 1800,
+      "en": "Please, forgive me...",
+      "pl": "Proszę, wybaczyć mi..."
+    },
+    {
+      "track_offset": 42376,
+      "index": 5,
+      "start_frame": 2093,
+      "end_frame": 2139,
+      "en": "...Thank you.",
+      "pl": "...Dziękuję."
+    },
+    {
+      "track_offset": 42376,
+      "index": 6,
+      "start_frame": 2327,
+      "end_frame": 2444,
+      "en": "You're the one who saved the Yoshioka.",
+      "pl": "To ty uratowałeś Yoshiokę."
+    },
+    {
+      "track_offset": 42376,
+      "index": 7,
+      "start_frame": 2488,
+      "end_frame": 2670,
+      "en": "...Facing you in the end was everything\nmy brother could have wished for.\n",
+      "pl": "...Stawienie czoła tobie na koniec było wszystkim,\nczego mógłby zażyczyć sobie mój brat."
+    }
+  ]
+}

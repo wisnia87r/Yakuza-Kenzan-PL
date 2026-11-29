@@ -1,0 +1,1306 @@
+{
+  "file": "uid007c03fa.msg",
+  "speakers_hint": [
+    "Shichigoro",
+    "Kiryu"
+  ],
+  "line_count": 185,
+  "word_count": 1975,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, if it isn't Kiryu-san...",
+      "pl": "Och, spójrz, sam Kiryu-san..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Everything okay?",
+      "pl": "Wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Indeed. I've given you all the paintings I wanted to.\nI feel deeply satisfied, like I've accomplished a monumental task.",
+      "pl": "Rzeczywiście. Przekazałem ci już wszystkie obrazy, jakich\nchciałem. Czuję głęboką satysfakcję, jakbym dokonał czegoś\nmonumentalnego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Why not try painting your own pictures from now on?\nI'm sure you can create wonderful art if you set your mind to it.",
+      "pl": "Może spróbujesz sam malować od teraz?\nJestem pewien, że potrafisz tworzyć wspaniałe dzieła,\njeśli tylko się za to weźmiesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Sure thing...\nI'll give it a try when I'm in the mood.",
+      "pl": "Jasne...\nSpróbuję, kiedy będę miał na to ochotę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "W sam raz trafiłeś, panie.\nUkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Jaki to obraz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Wolf<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Wilka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "A dog? ...No, wait, that's a wolf.",
+      "pl": "Pies? ...Nie, czekaj, to wilk."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "That's right, it's a wolf.",
+      "pl": "Właśnie, to wilk."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "They say an \"illusory wolf\" lives in the nearby mountains.\nIts form and movement are hauntingly beautiful, like something\nout of an illusion.",
+      "pl": "Mówią, że w pobliskich górach żyje „iluzoryczny wilk”.\nJego kształt i ruch są niesamowicie piękne, jakby\nz jakiejś iluzji."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Have you ever seen it yourself?",
+      "pl": "Czy widziałeś go kiedyś na własne oczy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Indeed, I have.",
+      "pl": "Rzeczywiście, widziałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "...To be honest, I really wanted to see it howling, but I haven't\nbeen able to yet.",
+      "pl": "...Szczerze mówiąc, bardzo chciałem zobaczyć, jak wyje,\nale jak na razie\nnie udało mi się tego dokonać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Why do you want to see it howl?",
+      "pl": "Dlaczego chcesz zobaczyć, jak wyje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Whoever lays eyes on such a thing will have a single wish granted.\n...Or at least that's what they say.",
+      "pl": "Kto ujrzy takie stworzenie, temu spełni się jedno\nżyczenie.\n...Przynajmniej tak mówią."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Maybe you could be the one to find out if that's true.",
+      "pl": "Może to ty sprawdzisz, czy to prawda."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Where can I spot this wolf?",
+      "pl": "Gdzie mogę wypatrzeć tego wilka?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "I'm not entirely sure, but it seems to have a large territory, and\nthere have been sightings in remote areas far from civilization.",
+      "pl": "Nie jestem pewien, ale wydaje się, że ma rozległy teren i\nzauważono go w odległych, bezludnych obszarach."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Mountains... ravines... forests... it must be somewhere.",
+      "pl": "Góry... wąwozy... lasy... musi być gdzieś w pobliżu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Understood...\nIt'll be tough, but I'll try to find this wolf.",
+      "pl": "Rozumiem...\nBędzie ciężko, ale spróbuję go odnaleźć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Also...\nIt pains me to say this, but...",
+      "pl": "Ponadto...\nZ bólem to mówię, ale..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "This will be my final painting for you.",
+      "pl": "To będzie mój ostatni obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "What? ...Why?",
+      "pl": "Co? ...Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "The time has come for me to finally leave Gion.",
+      "pl": "Nadszedł czas, by wreszcie opuścić Gion."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "And that means I must say goodbye to you, too.",
+      "pl": "A to oznacza, że muszę pożegnać się również z tobą."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "...I see.\n...How unfortunate.\nBut thanks for everything.",
+      "pl": "...Rozumiem.\n...Jakże smutno.\nAle dziękuję za wszystko."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Ha ha ha...\nI look forward to the day you stand unrivaled under the heavens.",
+      "pl": "Ha ha ha...\nCzekam na dzień, w którym staniesz niepokonany pod niebem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "...And your name becomes legend.",
+      "pl": "...A twoje imię stanie się legendą."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "W samą porę, przybyłeś w idealnym momencie.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Running Bull<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Biegającego Wołu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "A bull.",
+      "pl": "Wół."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Just like horses, bulls are large animals we see regularly.",
+      "pl": "Podobnie jak konie, woły to duże zwierzęta, które można\nczęsto spotkać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "There's said to be an even larger animal called an \"elephant\" in\nthe distant land of India... I'd love to see one someday.",
+      "pl": "Mówi się, że w odległych Indiach żyje jeszcze większe\nzwierzę, zwane \"słoniem\"... Kiedyś chciałbym je zobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Bulls are often associated with red cloth... According to one theory,\nthe color doesn't really matter, the reason they charge is because\nof the way cloth flutters. Their power is immense.",
+      "pl": "Woły często kojarzone są z czerwonym płótnem... Według jednej\nteorii kolor nie ma większego znaczenia, a powodem ich szarży\njest sposób, w jaki płótno powiewa. Ich siła jest ogromna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Cattle are used to help with farming.\nYou can find them in places with lots of fields and paddies.",
+      "pl": "Bydło wykorzystywane jest do pomocy w rolnictwie. Można je\nspotkać w miejscach z dużą ilością pól i ryżowych upraw."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Understood, I'll try to find one.",
+      "pl": "Rozumiem, spróbuję go odnaleźć."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "O, dobrze, że akurat teraz przyszedłeś. Skończyłem\nkolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Jaki to obraz?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Sleeping Cat<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Śpiącego Kota<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "...Another cat?",
+      "pl": "...Kolejny kot?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "Yes, I love drawing cats.",
+      "pl": "Tak, uwielbiam rysować koty."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "There are plenty of them around, but each one has its own personality.\nSome people say cats and humans have a special affinity for each other.",
+      "pl": "Jest ich wiele, ale każdy ma swoją własną osobowość.\nNiektórzy mówią, że koty i ludzie mają szczególną więź."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "There might even be a few cats that could help with your swordsmanship.",
+      "pl": "Może nawet znajdzie się kilka kotów, które pomogą ci\nw szermierce."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Understood, I'll try to find such a cat.",
+      "pl": "Rozumiem, postaram się takiego kota znaleźć."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "O, dobrze, że akurat teraz przyszedłeś.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Monkey<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Małpy<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "A monkey, huh...",
+      "pl": "Małpę, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "Yep, that's right.",
+      "pl": "Tak, właśnie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "They possess remarkable intelligence for an animal, and their\nphysical abilities are said to surpass those of humans.",
+      "pl": "Posiadają niezwykłą inteligencję jak na zwierzę, a ich\nzdolności fizyczne ponoć przewyższają ludzkie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "Speaking of monkeys, you don't exactly see them just anywhere.",
+      "pl": "Mówiąc o małpach, nie spotyka się ich na każdym kroku."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "You're right about that...",
+      "pl": "Masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "Come to think of it, I heard there's a monkey act in Rakugai.",
+      "pl": "Zastanawiając się, słyszałem, że w Rakugai występuje trupa\nmałp."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "A monkey act?",
+      "pl": "Trupa małp?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "Yes, it's a performance where trained monkeys pull off tricks for\nan audience. A trained monkey is still worth observing, don't you\nthink?",
+      "pl": "Tak, to przedstawienie, w którym wytrenowane małpy prezentują\nswoje sztuczki przed publicznością. Warto obserwować\nwytrenowaną małpę, nie sądzisz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "...Well, I suppose so.",
+      "pl": "...Tak, chyba masz rację."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "I'll go check it out.",
+      "pl": "Pójdę to sprawdzić."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "O, dobrze, że akurat teraz przyszedłeś.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Dog<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Psa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "A dog, huh...",
+      "pl": "Psa, hmm..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "Yes, a dog.",
+      "pl": "Tak, psa."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Surely they can be found wherever people live, right?",
+      "pl": "Z pewnością można je spotkać wszędzie, gdzie żyją\nludzie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Understood, I'll go look for one.",
+      "pl": "Rozumiem, poszukam."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "O, dobrze, że akurat teraz przyszedłeś.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Rampaging Bull<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Szalejącego Byka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "Hm? I think I have this one already.",
+      "pl": "Hm? Chyba już taki mam."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "Yes, it's a bull.",
+      "pl": "Tak, to byk."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "I was so captivated by its form...\nI ended up drawing another one.",
+      "pl": "Byłem tak zafascynowany jego kształtem...\nŻe znowu go namalowałem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "I felt that bulls might still prove useful for your swordsmanship...\nThat's also why I drew it.",
+      "pl": "Pomyślałem, że byki mogą się jeszcze przydać w twojej\nsztuce walki mieczem... Dlatego go namalowałem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 9,
+      "en": "Understood.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 11,
+      "en": "Also...\nIt pains me to say this, but...",
+      "pl": "Ponadto...\nBoli mnie to mówić, ale..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 12,
+      "en": "This will be my final painting for you.",
+      "pl": "To będzie mój ostatni obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 13,
+      "en": "What...? Why?",
+      "pl": "Co...? Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 14,
+      "en": "The time has come for me to finally leave Gion.",
+      "pl": "Nadszedł czas, abym wreszcie opuścił Gion."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 15,
+      "en": "And that means I must say goodbye to you, too.",
+      "pl": "A to oznacza, że muszę pożegnać się również z tobą."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 16,
+      "en": "...I see.\n...How unfortunate.\nBut thanks for everything.",
+      "pl": "...Rozumiem.\n...Niestety.\nAle dziękuję za wszystko."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 17,
+      "en": "Ha ha ha...\nI look forward to the day you stand unrivaled under the heavens.",
+      "pl": "Ha ha ha...\nCzekam na dzień, w którym staniesz niepokonany pod niebem."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 18,
+      "en": "...And your name becomes legend.",
+      "pl": "...A twoje imię stanie się legendą."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "W samą porę się zjawiasz.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Snake<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Węża<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 5,
+      "en": "...A snake.",
+      "pl": "...Wąż."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 6,
+      "en": "Indeed.\nDespite their unusual shape, snakes are both strong and swift...",
+      "pl": "Rzeczywiście.\nPomimo niezwykłego kształtu, węże są silne i zwinne..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 7,
+      "en": "A snake's act of repeatedly shedding its skin symbolizes\nimmortality and rebirth. It's truly an exceptional creature.",
+      "pl": "Fakt, że wąż regularnie zrzuca skórę, symbolizuje\nnieśmiertelność i odrodzenie. To naprawdę wyjątkowe\nstworzenie."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 8,
+      "en": "As you might expect, there aren't any snakes in a place like this.\nWhy not try looking somewhere with trees or a forested area?\nYou might be able to find a snake there.",
+      "pl": "Jak możesz się domyślić, węży nie spotyka się w takich\nmiejscach. Może spróbuj poszukać gdzieś wśród drzew lub\nw lesie? Może uda ci się tam znaleźć węża."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 9,
+      "en": "Understood, I'll try to find one.",
+      "pl": "Rozumiem, spróbuję go znaleźć."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "W samą porę się zjawiasz.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Kite<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Latawca<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 5,
+      "en": "A kite, huh...",
+      "pl": "Latawiec, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 6,
+      "en": "Kites soar majestically through the sky and dive straight down to\nseize their prey... It wouldn't be an exaggeration to call them the \nrulers of the skies.",
+      "pl": "Latawce majestatycznie szybują po niebie i nurkują w dół,\nby schwycić zdobycz... Nie byłoby przesadą nazwać je\nwładcami przestworzy."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 7,
+      "en": "Right... I've seen one of these before.",
+      "pl": "Rzeczywiście... Widziałem już coś takiego."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 8,
+      "en": "You can probably observe them from a nice, high vantage point,\nsuch as in the mountains.",
+      "pl": "Można je obserwować z ładnego, wysokiego punktu\nwidokowego,\npodobnie jak w górach."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 9,
+      "en": "Understood, I'll try to find one.",
+      "pl": "Rozumiem, spróbuję poszukać."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "O, trafiłeś w sam raz.\nSkończyłem kolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Jaki to obraz?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of a Swallow<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Jaskółki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 5,
+      "en": "A swallow, huh...",
+      "pl": "Jaskółka, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 6,
+      "en": "Yep, that's right.",
+      "pl": "Tak, dokładnie."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 7,
+      "en": "They say if one builds a nest under the eaves of your house,\nit's a sign of great fortune and prosperity.",
+      "pl": "Mówią, że jeśli jaskółka zbuduje gniazdo pod okapem\ntwojego domu, to znak wielkiego szczęścia i pomyślności."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 8,
+      "en": "Its body appears perfectly designed for flight, with an almost\ndivine beauty in its streamlined form.",
+      "pl": "Jej ciało wydaje się idealnie przystosowane do lotu,\nz niemal boską urodą w opływowych kształtach."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 9,
+      "en": "The swallow couldn't be a more fitting inspiration for one's own\nswordsmanship.",
+      "pl": "Jaskółka jest jak najbardziej odpowiednim natchnieniem dla\nwłasnej techniki walki mieczem."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 10,
+      "en": "Don't you only see swallows in the summer...?",
+      "pl": "Czy jaskółki nie pojawiają się tylko latem...?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 11,
+      "en": "Indeed, they are migratory birds.\nI don't think they're around most of the time.",
+      "pl": "Rzeczywiście, są to ptaki wędrowne. Nie spotyka się ich\ntu zbyt często."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 12,
+      "en": "...So I can't find one now?",
+      "pl": "...Czyli teraz nie mogę jej znaleźć?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 13,
+      "en": "There's still a chance...\nYou might be able to spot a \"wintering swallow\" before it leaves.",
+      "pl": "Wciąż jest szansa… Możesz wypatrzeć „zimującą jaskółkę”\nprzed jej odlotem."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 14,
+      "en": "Where should I go?",
+      "pl": "Gdzie powinienem szukać?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 15,
+      "en": "You might find them near rivers.\nTry searching a riverbank or bridge.",
+      "pl": "Możesz je znaleźć w pobliżu rzek. Spróbuj poszukać na\nbrzegu lub przy moście."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 16,
+      "en": "Understood, I'll try to find one.",
+      "pl": "Rozumiem, spróbuję coś znaleźć."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Well now, you've come at just the right time.\nI've completed another painting for you.",
+      "pl": "Och, dobrze, że przyszedłeś w samą porę. Skończyłem\nkolejny obraz dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "Hm?\n...What kind of painting is it?",
+      "pl": "Hm?\n...Co to za obraz?"
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 2,
+      "en": "Ho ho ho... Here you go.",
+      "pl": "Ho ho ho... Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Painting of Swimming Fish<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Pływających Ryb<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 5,
+      "en": "Fish, huh...",
+      "pl": "Ryby, powiadasz..."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 6,
+      "en": "Yes, the kind you can find in the Kamo River.",
+      "pl": "Tak, takie, jakie można znaleźć w rzece Kamo."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 7,
+      "en": "Fish are far more primitive than humans, but in turn, they\npossess a certain kind of primal power.",
+      "pl": "Ryby są znacznie bardziej prymitywne od ludzi, ale\nw zamian\nposiadają pewnego rodzaju pierwotną moc."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 8,
+      "en": "These particular fish possess remarkably sharp senses that can\ndetect prey, even underwater, as well as incredible mobility.",
+      "pl": "Te konkretne ryby mają niezwykle wyczulone zmysły, które\nwykrywają zdobycz nawet pod wodą, a także niesamowitą\nzwinność."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 9,
+      "en": "There's a good chance one of them could aid your swordsmanship.",
+      "pl": "Jest duża szansa, że jedna z nich może pomóc\nw doskonaleniu twojej szermierki."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 10,
+      "en": "Understood, I'll try to find one.",
+      "pl": "Rozumiem, spróbuję coś znaleźć."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "Ho ho... \"<Color:220,255,255,255>Hidden Blade - Oblivious Cat<Color:Default>,\" huh?",
+      "pl": "Ho ho... \"<Color:220,255,255,255>Ukryty Ostrz - Nieświadomy Kot<Color:Default>,\" co?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 1,
+      "en": "I can't see it myself, but I'm certain something about this painting\ngave you a glimpse of the \"sword\" in the depths of your soul...\nMhm, mhm.",
+      "pl": "Sam go nie widzę, ale jestem pewien, że coś w tym obrazie\ndało ci wgląd w \"miecz\" głęboko w twojej duszy...\nMhm, mhm."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 2,
+      "en": "Yeah...\nI saw a brand-new sword technique.",
+      "pl": "Tak...\nZobaczyłem nową technikę walki mieczem."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 3,
+      "en": "Oh... Then that was most certainly your first Revelation.\n...I'm pleased I was able to play a small part in it.",
+      "pl": "Och... W takim razie to była z pewnością twoja pierwsza\nManifestacja.\n...Cieszę się, że mogłem odegrać w tym małą rolę."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 4,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 5,
+      "en": "Ho ho ho... You're quite welcome.",
+      "pl": "Ho ho ho... Nie ma za co."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 6,
+      "en": "It makes me happy to have found a fellow calligrapher and artist.\nYour calligraphy is so striking yet beautiful... Such exquisite work.",
+      "pl": "Cieszę się, że znalazłem innego kaligrafa i artystę. Twoja\nkaligrafia jest tak uderzająca, a zarazem piękna... Takie\nwyśmienite dzieło."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 7,
+      "en": "From now on, I will paint more pictures to help you with your\nswordsmanship.",
+      "pl": "Od teraz będę malował więcej obrazów, aby pomóc ci w\nudoskonaleniu szermierki."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 8,
+      "en": "Sure, thanks.",
+      "pl": "Oczywiście, dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 9,
+      "en": "Oh, that's right, I have this painting on me from the other day...\nHere, please take this with you.",
+      "pl": "Ach, tak, mam przy sobie obraz z zeszłego dnia...\nProszę, zabierz go sobie."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 11,
+      "en": "You got a <Color:255,255,200,255>Painting of a Flying Squirrel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Latającej Wiewiórki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 12,
+      "en": "What... is that?",
+      "pl": "Co... to jest?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 13,
+      "en": "It's known as a \"flying squirrel.\"",
+      "pl": "Nazywa się to „latająca wiewiórka”."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 14,
+      "en": "Although it looks like a mouse, it has flaps between its limbs that\ncatch the wind, letting it fly through the air.",
+      "pl": "Choć wygląda jak mysz, ma błony między kończynami, które\nłapią wiatr i pozwalają jej szybować w powietrzu."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 15,
+      "en": "It can fly?",
+      "pl": "Potrafi latać?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 16,
+      "en": "It would be more accurate to say that it glides instead.\nYou know how paper flies in the wind? It's something like that.",
+      "pl": "Właściwiej byłoby powiedzieć, że szybuje. \nWiesz, jak papier unosi się na wietrze? To coś w tym\nrodzaju."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 17,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 18,
+      "en": "But are there any of these animals nearby?",
+      "pl": "Ale czy te zwierzęta występują gdzieś w pobliżu?"
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 19,
+      "en": "Indeed. I only paint what I can see.\nThey're not the most common, but I spotted one in a forest.",
+      "pl": "Rzeczywiście. Maluję tylko to, co widzę.\nNie są zbyt powszechne, ale udało mi się wypatrzyć jedną\nw lesie."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 20,
+      "en": "Got it.\nI'll look for one if I get the chance.",
+      "pl": "Rozumiem.\nPopatrzę, jeśli nadarzy się okazja."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 21,
+      "en": "Ho ho ho...\nTake care out there.",
+      "pl": "Ho ho ho...\nUważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "Ho ho ho...\nGood luck.",
+      "pl": "Ho ho ho...\nPowodzenia."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "Inspiration won't come from only the paintings I make.\nThere are all kinds of drawings out there that'll suffice.",
+      "pl": "Inspiracja nie ogranicza się tylko do moich obrazów.\nJest wiele innych rysunków, które mogą się sprawdzić."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "Oh... I haven't finished any new paintings yet.",
+      "pl": "Och... jeszcze nie skończyłem żadnego nowego obrazu."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 1,
+      "en": "I'll let you know when I've drawn something good, so please do\ncome back later.",
+      "pl": "Dam ci znać, kiedy namaluję coś dobrego, więc proszę\nwróć później."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 2,
+      "en": "And also...\nInspiration won't come from only the paintings I make.\nThere are all kinds of drawings out there that'll suffice.",
+      "pl": "I jeszcze...\nInspiracja nie ogranicza się tylko do moich obrazów.\nJest wiele innych rysunków, które mogą się sprawdzić."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 3,
+      "en": "You're a creative person.\nGive it your all and you'll do fine.",
+      "pl": "Jesteś osobą twórczą.\nDaj z siebie wszystko, a ci się uda."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 4,
+      "en": "...Got it.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 0,
+      "en": "Ho ho ho... Did it not work?",
+      "pl": "Ho ho ho... Nie udało się?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 1,
+      "en": "Well, you shouldn't be in such a hurry.\nYou've got copies of that painting, so use another next time.",
+      "pl": "Nie spiesz się tak bardzo. Masz kopie tego obrazu, więc\nnastępnym razem użyj innej."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 2,
+      "en": "Don't miss the decisive moment, and try to express what you're\nthinking as precisely as possible.",
+      "pl": "Nie przegap decydującego momentu i staraj się wyrażać\nswoje myśli jak najprecyzyjniej."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 3,
+      "en": "If you do those things, maybe then you'll have a Revelation?",
+      "pl": "Jeśli to zrobisz, może wtedy cię coś oświeci?"
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 4,
+      "en": "Good, now take another look at that cat.",
+      "pl": "Dobrze, przyjrzyj się jeszcze raz temu kotu."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 0,
+      "en": "This is... Gion Inari Shrine.\nWhat are we doing here?",
+      "pl": "To... Świątynia Gion Inari. Co my tu robimy?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 1,
+      "en": "I thought I'd relay to you the art of receiving <Color:220,255,255,255>Revelations<Color:Default>.\nApologies for my insistence.",
+      "pl": "Chciałem ci przekazać sztukę otrzymywania <Color:220,255,255,255>Objawień<Color:Default>.\nPrzepraszam za naleganie."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 2,
+      "en": "Revelations...\nWhat are those?",
+      "pl": "Objawienia... Co to takiego?"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 3,
+      "en": "A Revelation is a \"flash\" of inspiration drawn from the world\naround us, whether from nature or from the actions of people.\nYou might even call it a vivid insight bestowed by the heavens.",
+      "pl": "Objawienie to „błysk” natchnienia czerpanego z otaczającego\nświata, czy to z natury, czy z czynów ludzi. Można by to\nnazwać żywym wglądem zesłanym przez niebiosa."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 4,
+      "en": "A vivid insight, huh...",
+      "pl": "Żywy wgląd, hmm..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 5,
+      "en": "Here, let me give you one of my paintings...\nIt's a picture of the cat that's been sitting here for a while.\nI can tell this cat in particular is quite the fascinating animal.",
+      "pl": "Proszę, podaruję ci jeden z moich obrazów... To wizerunek\nkota, który siedzi tu od jakiegoś czasu. Wygląda na\nfascynujące zwierzę."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Painting of a Playful Cat<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Bawiącego się Kota<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 8,
+      "en": "...That said, this one's still a work in progress.",
+      "pl": "...Ale to wciąż praca w toku."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 9,
+      "en": "How you complete my painting is up to you.\nI simply want you to add \"something\" more to it.\nEven if it's just calligraphy, that's fine by me.",
+      "pl": "Jak dokończysz mój obraz, to już zależy od ciebie. Po\nprostu chcę, żebyś dodał do niego „coś” więcej. Nawet\njeśli to będzie kaligrafia, będzie mi to odpowiadać."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 10,
+      "en": "Speaking of, I'll also give you a brush and this portable inkwell.\nNow you can draw whenever and wherever you want.",
+      "pl": "Przy okazji, dam ci też pędzel i przenośny kałamarz. Teraz\nmożesz rysować kiedy i gdzie tylko zechcesz."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 12,
+      "en": "You got a <Color:255,255,200,255>Paintbrush<Color:Default> and an <Color:255,255,200,255>Inkwell<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pędzel<Color:Default> i <Color:255,255,200,255>Kałamarz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 13,
+      "en": "But I don't know how to do calligraphy...",
+      "pl": "Ale nie potrafię pisać kaligrafią..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 14,
+      "en": "Oh, is that so?\nHere I thought you had a real passion for art...",
+      "pl": "Och, tak?\nMyślałem, że masz prawdziwą pasję do sztuki..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 15,
+      "en": "Perhaps as much as for the sword.\nWell, no, of course the sword is more important to you.",
+      "pl": "Może taką samą jak do miecza.\nNo cóż, oczywiście miecz jest dla ciebie ważniejszy."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 16,
+      "en": "...!! What makes you think that!?",
+      "pl": "...!! Co cię do tego skłania?!"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 17,
+      "en": "Somehow, you strike me as someone skilled with a blade...",
+      "pl": "Jakoś widzę w tobie kogoś, kto dobrze włada ostrzem..."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 18,
+      "en": "...\"A master of one skill is a master of many.\" Isn't that how the\nsaying goes? Perhaps you'll find wielding the brush similar to\nwielding the sword.",
+      "pl": "...\"Mistrz jednej sztuki jest mistrzem wielu.\" Tak to się\nmówi, prawda? Może odkryjesz, że władanie pędzlem\nprzypomina władanie mieczem."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 19,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 20,
+      "en": "Okay, okay, it's time... Observe that cat over there.\nI want you to write whatever comes to mind.",
+      "pl": "Dobrze, dobrze, czas zacząć... Spójrz na tego kota.\nChcę, żebyś spisał wszystko, co ci przyjdzie do głowy."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 21,
+      "en": "Maybe you'll see your swordsmanship somewhere in the\nfinished product?",
+      "pl": "Może dostrzeżesz w gotowym dziele coś ze swojego\nmistrzostwa miecza?"
+    }
+  ]
+}

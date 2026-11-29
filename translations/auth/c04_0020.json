@@ -1,0 +1,241 @@
+{
+  "cutscene": "c04_0020",
+  "par_file": "USRDIR/bin/auth/c04_0020/c04_0020.par",
+  "cmn_par": "C04_0020_cmn.par",
+  "line_count": 29,
+  "word_count": 164,
+  "entries": [
+    {
+      "track_offset": 72608,
+      "index": 0,
+      "start_frame": 219,
+      "end_frame": 265,
+      "en": "I've got you now!",
+      "pl": "Mam cię!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 1,
+      "start_frame": 801,
+      "end_frame": 866,
+      "en": "Shit...!",
+      "pl": "Cholera...!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 2,
+      "start_frame": 1266,
+      "end_frame": 1377,
+      "en": "You won't be able to draw a sword in that state.",
+      "pl": "W takim stanie nie podniesiesz miecza."
+    },
+    {
+      "track_offset": 72608,
+      "index": 3,
+      "start_frame": 1605,
+      "end_frame": 1707,
+      "en": "...Noisy idiots.",
+      "pl": "...Wstrętne hałasy."
+    },
+    {
+      "track_offset": 72608,
+      "index": 4,
+      "start_frame": 1760,
+      "end_frame": 1856,
+      "en": "Take this somewhere else, will you?",
+      "pl": "Zabierzcie to gdzie indziej, dobrze?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 5,
+      "start_frame": 1857,
+      "end_frame": 1925,
+      "en": "Who the hell are you!?",
+      "pl": "Kim, do cholery, jesteś?!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 6,
+      "start_frame": 1994,
+      "end_frame": 2072,
+      "en": "No manners either...",
+      "pl": "I zero manier..."
+    },
+    {
+      "track_offset": 72608,
+      "index": 7,
+      "start_frame": 2080,
+      "end_frame": 2258,
+      "en": "Weren't you ever taught that a bushi should\nintroduce himself before asking another's name?",
+      "pl": "Czy nikt cię nie nauczył, że bushi powinien przedstawić się, zanim\nzapyta o imię?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 8,
+      "start_frame": 2259,
+      "end_frame": 2357,
+      "en": "Out of our way, you stupid monk!",
+      "pl": "Zejdź mi z drogi, ty głupi mnichu!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 9,
+      "start_frame": 2362,
+      "end_frame": 2453,
+      "en": "You're the ones who are in the way.",
+      "pl": "To wy mi przeszkadzacie."
+    },
+    {
+      "track_offset": 72608,
+      "index": 10,
+      "start_frame": 2454,
+      "end_frame": 2563,
+      "en": "You interrupted my nap.",
+      "pl": "Przeszkadzacie mi w drzemce."
+    },
+    {
+      "track_offset": 72608,
+      "index": 11,
+      "start_frame": 2637,
+      "end_frame": 2768,
+      "en": "Hm? What's the matter? \nAre you hurt?",
+      "pl": "Hm? Co się stało?\nCzy jesteś ranny?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 12,
+      "start_frame": 2861,
+      "end_frame": 2982,
+      "en": "Hey, monk! This is none of your business!\nGet out of here!",
+      "pl": "Hej, mnichu! To cię nie dotyczy!\nWynoś się stąd!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 13,
+      "start_frame": 3012,
+      "end_frame": 3104,
+      "en": "You just can't keep your mouth shut, can you?",
+      "pl": "Nie możesz zamknąć dzioba, co?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 14,
+      "start_frame": 3145,
+      "end_frame": 3218,
+      "en": "W-What are you doing!?",
+      "pl": "C-Co robisz?!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 15,
+      "start_frame": 3218,
+      "end_frame": 3345,
+      "en": "What's happening!? Why can't I move!?",
+      "pl": "Co się dzieje!? Dlaczego nie mogę się ruszyć?!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 16,
+      "start_frame": 3393,
+      "end_frame": 3426,
+      "en": " ",
+      "pl": ""
+    },
+    {
+      "track_offset": 72608,
+      "index": 17,
+      "start_frame": 3594,
+      "end_frame": 3673,
+      "en": "W-Who the hell's this guy!?",
+      "pl": "K-Kim, do diabła, jest ten człowiek?!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 18,
+      "start_frame": 3731,
+      "end_frame": 3827,
+      "en": "Well? ...Shall we?",
+      "pl": "No? ...Zaczynamy?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 19,
+      "start_frame": 3907,
+      "end_frame": 4000,
+      "en": "...Shit! You'll pay for this!",
+      "pl": "...Cholera! Zapłacisz za to!"
+    },
+    {
+      "track_offset": 72608,
+      "index": 20,
+      "start_frame": 4326,
+      "end_frame": 4390,
+      "en": "Let me see that wound.",
+      "pl": "Pokaż mi tę ranę."
+    },
+    {
+      "track_offset": 72608,
+      "index": 21,
+      "start_frame": 4402,
+      "end_frame": 4447,
+      "en": "Eh...?",
+      "pl": "Ech...?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 22,
+      "start_frame": 4461,
+      "end_frame": 4561,
+      "en": "If left untreated, the wound will\nget infected and you'll die.",
+      "pl": "Jeśli nie zajmiesz się raną,\nzakaża się i umrzesz."
+    },
+    {
+      "track_offset": 72608,
+      "index": 23,
+      "start_frame": 4562,
+      "end_frame": 4621,
+      "en": "Now, let me see it.",
+      "pl": "Pozwól, że popatrzę."
+    },
+    {
+      "track_offset": 72608,
+      "index": 24,
+      "start_frame": 4708,
+      "end_frame": 4753,
+      "en": "Are you all right!?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "track_offset": 72608,
+      "index": 25,
+      "start_frame": 4762,
+      "end_frame": 4838,
+      "en": "Y-Yes...",
+      "pl": "T-Tak..."
+    },
+    {
+      "track_offset": 72608,
+      "index": 26,
+      "start_frame": 4857,
+      "end_frame": 4922,
+      "en": "I'm just a little tired.",
+      "pl": "Jestem tylko trochę zmęczony."
+    },
+    {
+      "track_offset": 72608,
+      "index": 27,
+      "start_frame": 4924,
+      "end_frame": 4967,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 72608,
+      "index": 28,
+      "start_frame": 4989,
+      "end_frame": 5107,
+      "en": "There's an old shrine just up the road.\nI can treat your wound there.",
+      "pl": "Niedaleko, za zakrętem, jest stara świątynia.\nTam mogę opatrzyć twoją ranę."
+    }
+  ]
+}

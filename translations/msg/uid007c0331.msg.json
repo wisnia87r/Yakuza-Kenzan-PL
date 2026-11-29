@@ -1,0 +1,95 @@
+{
+  "file": "uid007c0331.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Servant"
+  ],
+  "line_count": 12,
+  "word_count": 87,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "May I ask you something?",
+      "pl": "Czy mogę pana o coś zapytać?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yes? What is it?",
+      "pl": "Tak? O co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Is this the residence of Hon'ami Koetsu?",
+      "pl": "Czy to rezydencja Hon'ami Koetsu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "That's correct.\nWhat sort of business brings you here, sir?",
+      "pl": "Tak jest.\nCo pana sprowadza, sir?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I'm searching for a certain person and I'd like to consult\nKoetsu-dono about it.",
+      "pl": "Poszukuję pewnej osoby i chciałbym skonsultować to\nz Koetsu-dono."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "My name is Kiryu Kazumanosuke.\nIf it's all right, could you please announce me to Koetsu-dono?",
+      "pl": "Nazywam się Kiryu Kazumanosuke.\nJeśli pan pozwoli, proszę poinformować Koetsu-dono o mojej\nwizycie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Please wait a moment.\nI'll go ask Koetsu-sensei.",
+      "pl": "Proszę zaczekać chwilę.\nIdę poinformować Koetsu-sensei."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I appreciate it.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Koetsu-sensei has agreed to meet with you.",
+      "pl": "Koetsu-sensei zgodził się pana przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Thank you very much. You have my deepest gratitude.",
+      "pl": "Dziękuję bardzo. Jestem panu głęboko wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Right this way.",
+      "pl": "Proszę za mną."
+    }
+  ]
+}

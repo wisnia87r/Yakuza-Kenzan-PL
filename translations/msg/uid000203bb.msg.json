@@ -1,0 +1,49 @@
+{
+  "file": "uid000203bb.msg",
+  "speakers_hint": [
+    "Togarashi Girl's Father",
+    "0",
+    "Kiryu",
+    "Togarashi Girl",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, Samurai-han, do ya need somethin'?",
+      "pl": "O, Samuraju, coś panu potrzeba?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yeah. The udon shop asked me a favor.\nThey want to stock up on some 7-blend togarashi, so they told\nme to send for you.",
+      "pl": "Tak. Właściciel sklepu z udonem poprosił mnie o przysługę.\nChce uzupełnić zapasy siedmiu przypraw togarashi, więc kazał\nmi się do pana zwrócić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Seriously!? That's wonderful!\nIn that case, I'll head over there right away!\nAll right then, see ya later.",
+      "pl": "Naprawdę!? Wspaniale!\nW takim razie zaraz tam się udam!\nNo dobrze, do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "See ya later.",
+      "pl": "Do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Thanks to you, the 7-blend togarashi sold like hotcakes!\nNow I can hold my head high as a proper togarashi seller.",
+      "pl": "Dzięki tobie, siedmiu przypraw togarashi rozeszło się\nw mgnieniu oka! Teraz mogę dumnie patrzeć ludziom w oczy\njako porządny sprzedawca togarashi."
+    }
+  ]
+}

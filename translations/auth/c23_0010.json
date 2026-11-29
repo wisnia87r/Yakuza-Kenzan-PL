@@ -1,0 +1,89 @@
+{
+  "cutscene": "c23_0010",
+  "par_file": "USRDIR/bin/auth/c23_0010/c23_0010.par",
+  "cmn_par": "C23_0010_cmn.par",
+  "line_count": 10,
+  "word_count": 42,
+  "entries": [
+    {
+      "track_offset": 3232,
+      "index": 0,
+      "start_frame": 273,
+      "end_frame": 397,
+      "en": "Thank you ^ thank you!",
+      "pl": "Dziękuję ^ dziękuję!"
+    },
+    {
+      "track_offset": 3232,
+      "index": 1,
+      "start_frame": 447,
+      "end_frame": 569,
+      "en": "Is that... Ufo-sama?",
+      "pl": "Czy to... Ufo-sama?"
+    },
+    {
+      "track_offset": 3232,
+      "index": 2,
+      "start_frame": 744,
+      "end_frame": 812,
+      "en": "...This is ridiculous!",
+      "pl": "...To jest absurdalne!"
+    },
+    {
+      "track_offset": 3232,
+      "index": 3,
+      "start_frame": 843,
+      "end_frame": 999,
+      "en": "Ufo-sama!\nPlease bless us with a bountiful harvest this year!",
+      "pl": "Ufo-sama!\nNiech nam błogosławi obfitymi zbiorami w tym roku!"
+    },
+    {
+      "track_offset": 3232,
+      "index": 4,
+      "start_frame": 1253,
+      "end_frame": 1387,
+      "en": "Ufo-sama has appeared!",
+      "pl": "Ufo-sama się ukazał!"
+    },
+    {
+      "track_offset": 3232,
+      "index": 5,
+      "start_frame": 1538,
+      "end_frame": 1578,
+      "en": "Good work...",
+      "pl": "Dobrze to zrobiłeś..."
+    },
+    {
+      "track_offset": 3232,
+      "index": 6,
+      "start_frame": 1579,
+      "end_frame": 1613,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 3232,
+      "index": 7,
+      "start_frame": 1614,
+      "end_frame": 1693,
+      "en": "Keep hold of it.",
+      "pl": "Trzymaj to mocno."
+    },
+    {
+      "track_offset": 3232,
+      "index": 8,
+      "start_frame": 2208,
+      "end_frame": 2326,
+      "en": "All right... I think Tagosaku's gone.",
+      "pl": "Dobrze... Chyba Tagosaku odleciał."
+    },
+    {
+      "track_offset": 3232,
+      "index": 9,
+      "start_frame": 2340,
+      "end_frame": 2445,
+      "en": "Now, let her down easy...",
+      "pl": "Teraz delikatnie ją opuść..."
+    }
+  ]
+}

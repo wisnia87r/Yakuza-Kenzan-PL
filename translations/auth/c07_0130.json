@@ -1,0 +1,273 @@
+{
+  "cutscene": "c07_0130",
+  "par_file": "USRDIR/bin/auth/c07_0130/c07_0130.par",
+  "cmn_par": "C07_0130_cmn.par",
+  "line_count": 33,
+  "word_count": 114,
+  "entries": [
+    {
+      "track_offset": 11824,
+      "index": 0,
+      "start_frame": 283,
+      "end_frame": 328,
+      "en": "...Marume-san?",
+      "pl": "...Marume-san?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 1,
+      "start_frame": 366,
+      "end_frame": 439,
+      "en": "Is that you, Marume-san!?",
+      "pl": "Czy to ty, Marume-san?!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 2,
+      "start_frame": 793,
+      "end_frame": 879,
+      "en": "D-Damn it! This way's blocked too...!",
+      "pl": "Do cholery! Ta droga też jest zablokowana...!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 3,
+      "start_frame": 881,
+      "end_frame": 986,
+      "en": "Itakura-sama! Let's go back upstairs\nand wait for the fire brigade!",
+      "pl": "Itakura-sama! Wróćmy na górę\ni poczekajmy na straż pożarną!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 4,
+      "start_frame": 988,
+      "end_frame": 1066,
+      "en": "Don't tell me what to do!",
+      "pl": "Nie każ mi, co mam robić!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 5,
+      "start_frame": 1101,
+      "end_frame": 1142,
+      "en": "Damn...",
+      "pl": "Cholera..."
+    },
+    {
+      "track_offset": 11824,
+      "index": 6,
+      "start_frame": 1143,
+      "end_frame": 1269,
+      "en": "Why did the higher-ups order me to\nretrieve this little brat yujo...",
+      "pl": "Dlaczego ci z góry kazali mi\nprzynieść tę małą yujo..."
+    },
+    {
+      "track_offset": 11824,
+      "index": 7,
+      "start_frame": 1270,
+      "end_frame": 1323,
+      "en": "Come on, get up!",
+      "pl": "No, wstawaj!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 8,
+      "start_frame": 1488,
+      "end_frame": 1594,
+      "en": "What are you doing!? Come here!",
+      "pl": "Co ty robisz!? Chodź tutaj!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 9,
+      "start_frame": 1682,
+      "end_frame": 1725,
+      "en": "That's hot!",
+      "pl": "Ale gorąco!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 10,
+      "start_frame": 1726,
+      "end_frame": 1786,
+      "en": "S-Shit...",
+      "pl": "Kiepsko..."
+    },
+    {
+      "track_offset": 11824,
+      "index": 11,
+      "start_frame": 1787,
+      "end_frame": 1914,
+      "en": "I'm not about to die for some little girl!",
+      "pl": "Nie zamierzam ginąć dla jakiejś dziewczynki!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 12,
+      "start_frame": 1915,
+      "end_frame": 2046,
+      "en": "You can burn to death on your own!",
+      "pl": "Możesz sobie sama spłonąć!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 13,
+      "start_frame": 2347,
+      "end_frame": 2418,
+      "en": "W-Why...?",
+      "pl": "C-Czemu...?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 14,
+      "start_frame": 2442,
+      "end_frame": 2511,
+      "en": "Y-You...!?",
+      "pl": "T-Ty...!?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 15,
+      "start_frame": 2539,
+      "end_frame": 2604,
+      "en": "D-Don't...",
+      "pl": "N-Nie..."
+    },
+    {
+      "track_offset": 11824,
+      "index": 16,
+      "start_frame": 3973,
+      "end_frame": 4020,
+      "en": "Marume-san...",
+      "pl": "Marume-san..."
+    },
+    {
+      "track_offset": 11824,
+      "index": 17,
+      "start_frame": 4021,
+      "end_frame": 4121,
+      "en": "...Why are you doing this?",
+      "pl": "...Co ty wyprawiasz?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 18,
+      "start_frame": 4122,
+      "end_frame": 4248,
+      "en": "You've gotten stronger... Miyamoto-dono.",
+      "pl": "Stałeś się silniejszy... Miyamoto-dono."
+    },
+    {
+      "track_offset": 11824,
+      "index": 19,
+      "start_frame": 4539,
+      "end_frame": 4615,
+      "en": "Shit...!",
+      "pl": "Cholera...!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 20,
+      "start_frame": 5291,
+      "end_frame": 5362,
+      "en": "Are you all right!? Haruka!",
+      "pl": "Czy wszystko w porządku!? Haruka!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 21,
+      "start_frame": 5396,
+      "end_frame": 5471,
+      "en": "Huh...? Mister...?",
+      "pl": "Hę...? Panie...?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 22,
+      "start_frame": 5474,
+      "end_frame": 5526,
+      "en": "Haruka!",
+      "pl": "Haruka!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 23,
+      "start_frame": 5531,
+      "end_frame": 5622,
+      "en": "Are you hurt!?",
+      "pl": "Czy jesteś ranna!?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 24,
+      "start_frame": 5630,
+      "end_frame": 5666,
+      "en": "Huh...?",
+      "pl": "Hę...?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 25,
+      "start_frame": 5671,
+      "end_frame": 5812,
+      "en": "Why do you have... that bell?",
+      "pl": "Co masz... ten dzwonek?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 26,
+      "start_frame": 5842,
+      "end_frame": 5912,
+      "en": "What's wrong, Haruka?",
+      "pl": "Co się stało, Haruka?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 27,
+      "start_frame": 5913,
+      "end_frame": 5947,
+      "en": "Get away!",
+      "pl": "Odejdź!"
+    },
+    {
+      "track_offset": 11824,
+      "index": 28,
+      "start_frame": 5949,
+      "end_frame": 5993,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 29,
+      "start_frame": 5999,
+      "end_frame": 6046,
+      "en": "Why...?",
+      "pl": "Dlaczego...?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 30,
+      "start_frame": 6062,
+      "end_frame": 6121,
+      "en": "Why, Mister...?",
+      "pl": "Dlaczego, panie...?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 31,
+      "start_frame": 6156,
+      "end_frame": 6251,
+      "en": "W-Why...!?",
+      "pl": "C-Dlaczego...!?"
+    },
+    {
+      "track_offset": 11824,
+      "index": 32,
+      "start_frame": 6255,
+      "end_frame": 6315,
+      "en": "Haruka?",
+      "pl": "Haruka?"
+    }
+  ]
+}

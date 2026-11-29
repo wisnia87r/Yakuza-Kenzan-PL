@@ -1,0 +1,565 @@
+{
+  "file": "uid007c033b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Mametaro",
+    "Mametaro"
+  ],
+  "line_count": 79,
+  "word_count": 571,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Doing your homework?",
+      "pl": "Robisz lekcje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Hi, mister!",
+      "pl": "Witaj, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Thanks for helping me with my homework the other day.\n...But it seems some of my answers were wrong.\nI guess I'll have to keep studying...",
+      "pl": "Dziękuję za pomoc z lekcjami ostatnio. ...Ale wygląda na to,\nże część moich odpowiedzi była błędna. Muszę chyba jeszcze\npopracować..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Hi, mister!",
+      "pl": "Witaj, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Thanks for helping me with my homework the other day.\nThe teacher seemed shocked 'cause I got more answers right\nthan usual!",
+      "pl": "Dziękuję za pomoc z lekcjami ostatnio.\nNauczyciel był zaskoczony, bo odpowiedziałem poprawnie na\nwięcej pytań niż zwykle!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "I see.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Yeah, I was given more homework today.",
+      "pl": "Tak, dostałem dzisiaj więcej zadań."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "I've been tryin' really hard too, but today's assignment has been\ndifficult for me...",
+      "pl": "Starałem się bardzo, ale dzisiejsze zadanie sprawia mi\ntrudność..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "There are five questions I'm stumped on.\nDo you think you could help me...?",
+      "pl": "Mam problemy z pięcioma pytaniami.\nCzy mógłby mi pan pomóc...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Oh, hello again, mister.\nCould you please help me with my homework?",
+      "pl": "Och, witaj ponownie, panie.\nCzy mógłby mi pan pomóc z lekcjami?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You're meant to do your homework by yourself.",
+      "pl": "Lekcje masz robić samemu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "...I guess so...",
+      "pl": "...Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "All right, I'll take a look.",
+      "pl": "Dobrze, popatrzę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Thanks, mister!",
+      "pl": "Dziękuję, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "...Lemme see, here's today's homework.",
+      "pl": "...Pozwól, że zobaczę, jakie są dzisiejsze zadania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...These are questions about writing kanji.\nWhich ones are giving you trouble?",
+      "pl": "...To pytania dotyczące pisania kanji.\nZ którymi masz problem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Well, first of all... This one!\nHow do I rewrite the highlighted part with kanji?",
+      "pl": "No więc, przede wszystkim... ten!\nJak przepisać podświetlony fragment kanji?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Ｑ：\n　　<Color:255,200,200,255>やさしい<Color:Default>おじさん　(A <Color:255,200,200,255>kind<Color:Default> old man)\n　(Doesn't it look like <Color:205,247,205,255>愛<Color:Default>, the kanji for \"love\"...?)",
+      "pl": "P: <Color:255,200,200,255>やさしい<Color:Default>おじさん (Miły <Color:255,200,200,255>stary<Color:Default> człowiek) (Czy to nie wygląda jak <Color:205,247,205,255>愛<Color:Default>,\nkanji oznaczające \"miłość\"...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Hmm, I see...\nSo <Color:255,200,200,255>やさしい<Color:Default> written with kanji is <Color:205,247,205,255>淋しい<Color:Default>...\nBut isn't that \"lonely\"? I thought it was something else...",
+      "pl": "Hmm, rozumiem... Więc <Color:255,200,200,255>やさしい<Color:Default> zapisane kanji to <Color:205,247,205,255>淋しい<Color:Default>... Ale czy to\nnie znaczy \"samotny\"? Myślałem, że to coś innego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Hmm, I see!\nSo <Color:255,200,200,255>やさしい<Color:Default> written with kanji is <Color:205,247,205,255>優しい<Color:Default>.",
+      "pl": "Hmm, rozumiem!\nWięc <Color:255,200,200,255>やさしい<Color:Default> zapisane kanji to <Color:205,247,205,255>優しい<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Hmm, I see...\nSo <Color:255,200,200,255>やさしい<Color:Default> written with kanji is <Color:205,247,205,255>怪しい<Color:Default>...\nBut isn't that \"shady\"? I thought it was something else...",
+      "pl": "Hmm, rozumiem... Więc <Color:255,200,200,255>やさしい<Color:Default> zapisane kanji to <Color:205,247,205,255>怪しい<Color:Default>... Ale czy to\nnie znaczy „podejrzany”? Myślałem, że to coś innego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "What about this one?",
+      "pl": "A co z tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Ｑ：\n　　小粒でもピリリと<Color:255,200,200,255>からい<Color:Default>　(Small but sharp and <Color:255,200,200,255>spicy<Color:Default>)\n　(I remember it taking seven strokes to write...)",
+      "pl": "Pytanie: Małe, lecz ostre i <Color:255,200,200,255>ostre<Color:Default> (Small but sharp and\n<Color:255,200,200,255>spicy<Color:Default>) (Przypominam sobie, że pisze się to siedmioma\npociągnięciami...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "...All right.\nSo <Color:255,200,200,255>からい<Color:Default> written with kanji is <Color:205,247,205,255>幸い<Color:Default>.\n...Hmm.",
+      "pl": "...Dobrze.\nWięc <Color:255,200,200,255>からい<Color:Default> zapisane kanji to <Color:205,247,205,255>幸い<Color:Default>.\n...Hmm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "...Got it!!\nSo <Color:255,200,200,255>からい<Color:Default> written with kanji is <Color:205,247,205,255>辛い<Color:Default>.",
+      "pl": "...Zrozumiałem!!\nWięc <Color:255,200,200,255>からい<Color:Default> zapisane kanji to <Color:205,247,205,255>辛い<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "...All right.\nSo <Color:255,200,200,255>からい<Color:Default> written with kanji is <Color:205,247,205,255>唐い<Color:Default>.\n...Hmm.",
+      "pl": "...Dobrze.\nWięc <Color:255,200,200,255>からい<Color:Default> zapisane kanji to <Color:205,247,205,255>唐い<Color:Default>.\n...Hmm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "What about this one?",
+      "pl": "A co z tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Ｑ：\n　　<Color:255,200,200,255>くやしい<Color:Default>思いをする　(Feeling <Color:255,200,200,255>frustrated<Color:Default>)\n　(I seem to remember it being composed of <Color:205,247,205,255>心<Color:Default> and <Color:205,247,205,255>毋<Color:Default>...)",
+      "pl": "Pytanie:\n　　Czując <Color:255,200,200,255>frustrację<Color:Default> (Feeling <Color:255,200,200,255>frustrated<Color:Default>)\n　(Wydaje mi się, że składa się to z <Color:205,247,205,255>心<Color:Default> i <Color:205,247,205,255>毋<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Oh, I see!!\nSo <Color:255,200,200,255>くやしい<Color:Default> written with kanji is <Color:205,247,205,255>悔しい<Color:Default>.",
+      "pl": "O, rozumiem!!\nWięc <Color:255,200,200,255>くやしい<Color:Default> zapisane kanji to <Color:205,247,205,255>悔しい<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Oh, I see...\nSo <Color:255,200,200,255>くやしい<Color:Default> written as kanji is <Color:205,247,205,255>惜しい<Color:Default>.\nI didn't know that...",
+      "pl": "O, rozumiem...\nWięc <Color:255,200,200,255>くやしい<Color:Default> zapisane jako kanji to <Color:205,247,205,255>惜しい<Color:Default>.\nNie wiedziałem o tym..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Oh, I see...\nSo <Color:255,200,200,255>くやしい<Color:Default> written as kanji is <Color:205,247,205,255>侮しい<Color:Default>.\nI didn't know that...",
+      "pl": "O, rozumiem...\nWięc <Color:255,200,200,255>くやしい<Color:Default> zapisane jako kanji to <Color:205,247,205,255>侮しい<Color:Default>.\nNie wiedziałem o tym..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "What about this one?",
+      "pl": "A co z tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Ｑ：\n　　<Color:255,200,200,255>ほお<Color:Default>を赤らめる　(<Color:255,200,200,255>Cheeks<Color:Default> blushing red)\n　(Doesn't the kanji for \"cheek\" have four legs...?)",
+      "pl": "Pytanie: <Color:255,200,200,255>ほお<Color:Default>を赤らめる　(<Color:255,200,200,255>Policzki<Color:Default> się czerwienią) (Czy znak kanji\nna policzek nie ma przypadkiem czterech kresek...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Ugh... that was a tough one...\nSo <Color:255,200,200,255>ほお<Color:Default> written as kanji is <Color:205,247,205,255>頻<Color:Default>.\nGuess I remembered wrong...",
+      "pl": "Ugh... to było trudne...\nWięc <Color:255,200,200,255>policzek<Color:Default> zapisany kanji to <Color:205,247,205,255>頻<Color:Default>.\nWygląda na to, że źle zapamiętałem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Ugh... that was a tough one...\nSo <Color:255,200,200,255>ほお<Color:Default> written as kanji is <Color:205,247,205,255>瀕<Color:Default>.\nGuess I remembered wrong...",
+      "pl": "Ugh... to było trudne...\nWięc <Color:255,200,200,255>policzek<Color:Default> zapisany kanji to <Color:205,247,205,255>瀕<Color:Default>.\nWygląda na to, że źle zapamiętałem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Ugh... that was a tough one...\nSo <Color:255,200,200,255>ほお<Color:Default> written as kanji is <Color:205,247,205,255>頬<Color:Default>.",
+      "pl": "Ugh... to było trudne...\nWięc <Color:255,200,200,255>policzek<Color:Default> zapisany kanji to <Color:205,247,205,255>頬<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "What about this one?",
+      "pl": "A co z tym?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Ｑ：\n　　家と神社を<Color:255,200,200,255>おうふく<Color:Default>する　(A <Color:255,200,200,255>round trip<Color:Default> to the shrine)\n　(I seem to recall the left side of both kanji being the same...)",
+      "pl": "Ｑ： 家と神社を<Color:255,200,200,255>おうふく<Color:Default>する　(<Color:255,200,200,255>Podróż w obie strony<Color:Default> do chramu) (Zdaje mi się,\nże lewa strona obu znaków kanji jest taka sama...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "So <Color:255,200,200,255>おうふく<Color:Default> written as kanji is <Color:205,247,205,255>往複<Color:Default>.\n...I had something else written before...",
+      "pl": "Więc <Color:255,200,200,255>おうふく<Color:Default> zapisane kanji to <Color:205,247,205,255>往複<Color:Default>.\n...Miałem coś innego zapisanego wcześniej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "...I get it now!!\nSo <Color:255,200,200,255>おうふく<Color:Default> written as kanji is <Color:205,247,205,255>往復<Color:Default>.",
+      "pl": "...Już rozumiem!!\nWięc <Color:255,200,200,255>おうふく<Color:Default> zapisane kanji to <Color:205,247,205,255>往復<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "It's written... like this.",
+      "pl": "Pisze się to... tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "So <Color:255,200,200,255>おうふく<Color:Default> written as kanji is <Color:205,247,205,255>住復<Color:Default>.\n...I had something else written before...",
+      "pl": "Więc <Color:255,200,200,255>おうふく<Color:Default> zapisane kanji to <Color:205,247,205,255>住復<Color:Default>.\n...Miałem coś innego zapisanego wcześniej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "You're amazing, mister.\nYou must know everything!",
+      "pl": "Jest pan niesamowity.\nPan musi wszystko wiedzieć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "...I suppose.",
+      "pl": "...Tak przypuszczam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "Now I feel like I can get a good score on the next exam!\nThanks a lot, mister!",
+      "pl": "Teraz czuję, że mogę dobrze zdać następny egzamin!\nBardzo dziękuję, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Przyjrzę się."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll take a look.",
+      "pl": "Przyjrzę się."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Do it yourself.",
+      "pl": "Poradź sobie sam."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "淋しい",
+      "pl": "Smutno."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "優しい",
+      "pl": "Miło."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "怪しい",
+      "pl": "Podejrzane."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "幸い",
+      "pl": "Na szczęście."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "辛い",
+      "pl": "Bolesne."
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "唐い",
+      "pl": "Ostre."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "悔しい",
+      "pl": "Żal."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "惜しい",
+      "pl": "Szkoda."
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "侮しい",
+      "pl": "Obraźliwe."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "頻",
+      "pl": "Częstotliwość."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "瀕",
+      "pl": "Na skraju."
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "頬",
+      "pl": "Policzek."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "往複",
+      "pl": "W tę i z powrotem."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "往復",
+      "pl": "W obie strony."
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "住復",
+      "pl": "Powrót do miejsca zamieszkania."
+    }
+  ]
+}

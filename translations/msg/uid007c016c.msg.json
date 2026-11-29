@@ -1,0 +1,25 @@
+{
+  "file": "uid007c016c.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 11,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, shall we head back to town, then?",
+      "pl": "Dobrze, to wracajmy do Kioto?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Let's go.",
+      "pl": "Chodźmy."
+    }
+  ]
+}

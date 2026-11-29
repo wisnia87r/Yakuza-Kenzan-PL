@@ -1,0 +1,89 @@
+{
+  "cutscene": "c05_0060",
+  "par_file": "USRDIR/bin/auth/c05_0060/c05_0060.par",
+  "cmn_par": "C05_0060_cmn.par",
+  "line_count": 10,
+  "word_count": 43,
+  "entries": [
+    {
+      "track_offset": 15496,
+      "index": 0,
+      "start_frame": 107,
+      "end_frame": 174,
+      "en": "So you took the job, after all...",
+      "pl": "Więc jednak się zgodziłeś..."
+    },
+    {
+      "track_offset": 15496,
+      "index": 1,
+      "start_frame": 206,
+      "end_frame": 246,
+      "en": "Tough one, huh?",
+      "pl": "Niełatwa robota, co?"
+    },
+    {
+      "track_offset": 15496,
+      "index": 2,
+      "start_frame": 246,
+      "end_frame": 300,
+      "en": "Ito-san.",
+      "pl": "Ito-san."
+    },
+    {
+      "track_offset": 15496,
+      "index": 3,
+      "start_frame": 304,
+      "end_frame": 358,
+      "en": "How long have you been there?",
+      "pl": "Jak długo tu czekasz?"
+    },
+    {
+      "track_offset": 15496,
+      "index": 4,
+      "start_frame": 359,
+      "end_frame": 415,
+      "en": "The whole time.",
+      "pl": "Od samego początku."
+    },
+    {
+      "track_offset": 15496,
+      "index": 5,
+      "start_frame": 445,
+      "end_frame": 502,
+      "en": "I heard everything.",
+      "pl": "Słyszałem wszystko."
+    },
+    {
+      "track_offset": 15496,
+      "index": 6,
+      "start_frame": 512,
+      "end_frame": 563,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "track_offset": 15496,
+      "index": 7,
+      "start_frame": 564,
+      "end_frame": 655,
+      "en": "Well, what's done is done.\nNo point dwelling on it.",
+      "pl": "Co się stało, to się stało.\nNie ma sensu o tym myśleć."
+    },
+    {
+      "track_offset": 15496,
+      "index": 8,
+      "start_frame": 656,
+      "end_frame": 733,
+      "en": "Better get started soon, right?",
+      "pl": "Lepiej zabrać się do roboty, nie?"
+    },
+    {
+      "track_offset": 15496,
+      "index": 9,
+      "start_frame": 738,
+      "end_frame": 812,
+      "en": "Yeah, you're right.",
+      "pl": "Tak, masz rację."
+    }
+  ]
+}

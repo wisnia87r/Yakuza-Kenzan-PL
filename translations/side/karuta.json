@@ -1,0 +1,295 @@
+{
+  "kind": "karuta",
+  "file": "USRDIR/bin/minigame/karuta/karuta_fuda.bin",
+  "count": 48,
+  "entries": [
+    {
+      "card": 0,
+      "cid": 0,
+      "en": "It means that if someone tries hard enough, they will eventually find success.\nIt can also mean troub",
+      "pl": "Oznacza to, że kto się mocno postara, ten ostatecznie odniesie sukces. Może to też wróżyć kłopoty."
+    },
+    {
+      "card": 1,
+      "cid": 1,
+      "en": "Providing evidence is better than just talking. The picture is inspired by a play entitled\n\"Shinrei Yagu",
+      "pl": "Lepsze są czyny niż słowa. Obraz inspirowany jest przedstawieniem zatytułowanym \"Shinrei Yagu\"."
+    },
+    {
+      "card": 2,
+      "cid": 2,
+      "en": "Sometimes it's better to choose something practical over something stylish.",
+      "pl": "Czasem lepiej wybrać coś praktycznego niż efektowne."
+    },
+    {
+      "card": 3,
+      "cid": 3,
+      "en": "A phrase used to describe doing something in an impractical way. This phrase originates\nfrom a novel entitled",
+      "pl": "Fraza opisująca działanie bez sensu. Pochodzi z powieści zatytułowanej…"
+    },
+    {
+      "card": 4,
+      "cid": 4,
+      "en": "No matter how patient someone is, they will get angry if you keep annoying them.",
+      "pl": "Nawet najbardziej cierpliwy człowiek w końcu się rozgniewa, jeśli będziesz go ciągle drażnić."
+    },
+    {
+      "card": 5,
+      "cid": 5,
+      "en": "The best orators don't need to talk forever to get their point across.",
+      "pl": "Najlepsi mówcy nie potrzebują długich przemów, by przekazać swoje zdanie."
+    },
+    {
+      "card": 6,
+      "cid": 6,
+      "en": "A cautionary statement to older people who are thinking of doing something\ndangerous. Also used as a means of telling",
+      "pl": "Przestroga dla starszych, którzy myślą o czymś niebezpiecznym. Używana też, by dać komuś do zrozumienia…"
+    },
+    {
+      "card": 7,
+      "cid": 7,
+      "en": "Anything, even impossible things, can be done with money.",
+      "pl": "Wszystko da się załatwić za pieniądze, nawet to, co wydaje się niemożliwe."
+    },
+    {
+      "card": 8,
+      "cid": 8,
+      "en": "If a person is honest and faithful, they will have a good marriage with lots of children.",
+      "pl": "Jeśli ktoś jest uczciwy i wierny, czeka go szczęśliwe małżeństwo i liczne potomstwo."
+    },
+    {
+      "card": 9,
+      "cid": 9,
+      "en": "A phrase used to describe an impossible task, or something that is a waste of effort.",
+      "pl": "Fraza opisująca zadanie niemożliwe do wykonania lub marnotrawstwo czasu."
+    },
+    {
+      "card": 10,
+      "cid": 10,
+      "en": "People with similar interests, goals, or personalities will be found together.\nThis phrase originates from an ancient Chinese ",
+      "pl": "Ludzie o podobnych zainteresowaniach, celach lub charakterach znajdą się razem. Fraza pochodzi z dawnego chińskiego…"
+    },
+    {
+      "card": 11,
+      "cid": 11,
+      "en": "It means everything is better when it's young or fresh. Short form of <Color:205,247,205,255>鬼も十八、番茶も出花<Color:Default>",
+      "pl": "Wszystko jest lepsze, gdy jest młode lub świeże. Skrócona forma <Color:205,247,205,255>鬼も十八、番茶も出花<Color:Default>."
+    },
+    {
+      "card": 12,
+      "cid": 12,
+      "en": "Being positive will result in happiness and good fortune.",
+      "pl": "Pozytywne nastawienie przynosi szczęście i pomyślność."
+    },
+    {
+      "card": 13,
+      "cid": 13,
+      "en": "A phrase describing the ability to deal with setbacks or problems that arise.\nAlso means an ability to ignore bullying or deal with cr",
+      "pl": "Fraza opisująca umiejętność radzenia sobie z niepowodzeniami lub problemami. Oznacza też zdolność do ignorowania szykan lub radzenia sobie z…"
+    },
+    {
+      "card": 14,
+      "cid": 14,
+      "en": "Sometimes things appear more beautiful or intriguing the less we can see of it.\nOnly when we get closer can we see something for what it",
+      "pl": "Czasem rzeczy wydają się piękniejsze lub bardziej intrygujące, im mniej możemy ich zobaczyć. Dopiero zbliżając się, możemy dostrzec, czym naprawdę są."
+    },
+    {
+      "card": 15,
+      "cid": 15,
+      "en": "A phrase used to describe eloquent speech.",
+      "pl": "Fraza opisująca elokwentną mowę."
+    },
+    {
+      "card": 16,
+      "cid": 16,
+      "en": "Sometimes the most important advice is the hardest to take.",
+      "pl": "Czasem najcenniejsze rady są najtrudniejsze do przyjęcia."
+    },
+    {
+      "card": 17,
+      "cid": 17,
+      "en": "A phrase that means encounters with people are not a coincidence\nbut the result of a connection with a previous life.",
+      "pl": "Fraza oznaczająca, że spotkania z ludźmi nie są przypadkowe, lecz wynikiem połączenia z poprzednim życiem."
+    },
+    {
+      "card": 18,
+      "cid": 18,
+      "en": "Used to describe a person who is very stingy. Comes from a metaphor for a person\nlighting their nails on fire instead of a candle because it doesn",
+      "pl": "Używana do opisania osoby skąpej. Pochodzi z metafory osoby, która zamiast świecy podpala sobie paznokcie, ponieważ jest to…"
+    },
+    {
+      "card": 19,
+      "cid": 19,
+      "en": "A phrase used to describe giving a valuable thing to someone who doesn't\nunderstand its value.",
+      "pl": "Fraza opisująca oddawanie wartościowej rzeczy komuś, kto nie rozumie jej wartości."
+    },
+    {
+      "card": 20,
+      "cid": 20,
+      "en": "A bad thing happening right after another.",
+      "pl": "Nieszczęścia chodzą parami."
+    },
+    {
+      "card": 21,
+      "cid": 21,
+      "en": "Life doesn't always go to plan. Sometimes plans are brought down by\nunforeseen circumstances.",
+      "pl": "Życie rzadko układa się po naszej myśli. Czasem plany pokrzyżują nieprzewidziane okoliczności."
+    },
+    {
+      "card": 22,
+      "cid": 22,
+      "en": "Someone who has no talents whatsoever, all they can do is eat.",
+      "pl": "Kto nie ma żadnych talentów, ten tylko jeść umie."
+    },
+    {
+      "card": 23,
+      "cid": 23,
+      "en": "How someone was brought up is more important than who their parents were.",
+      "pl": "Wychowanie ma większe znaczenie niż pochodzenie."
+    },
+    {
+      "card": 24,
+      "cid": 24,
+      "en": "It's more important to believe in something rather than just see what it is.\nThe phrase originates from 節分 (Setsubun), which is the first day of spring in the\ntr",
+      "pl": "Ważniejsze jest w coś wierzyć, niż tylko to widzieć. Wyrażenie pochodzi z 節分 (Setsubun), czyli pierwszego dnia wiosny w kalendarzu."
+    },
+    {
+      "card": 25,
+      "cid": 25,
+      "en": "Think ahead when someone asks you to do something, don't just\ntake what they say literally. Be prepared to go the extra mile.",
+      "pl": "Zanim zgodzisz się na coś, dobrze przemyśl. Nie bierz słów na wprost. Bądź przygotowany na więcej."
+    },
+    {
+      "card": 26,
+      "cid": 26,
+      "en": "It means giving the right thing to the right person.\nA kanabo is a war club favored by the mythical oni.",
+      "pl": "Oznacza to dawanie właściwej rzeczy właściwej osobie. Kanabo to maczuga, ulubiona broń mitycznych oni."
+    },
+    {
+      "card": 27,
+      "cid": 27,
+      "en": "This means concealing or hiding a problem with a temporary solution,\nrather than actually solving the problem.",
+      "pl": "To ukrywanie problemu doraźnym rozwiązaniem, zamiast go naprawdę rozwiązać."
+    },
+    {
+      "card": 28,
+      "cid": 28,
+      "en": "A phrase used to describe a guess, or doing something without\nknowing what the outcome will be.",
+      "pl": "Wyrażenie używane, gdy zgadujemy, lub robimy coś na ślepo, nie wiedząc, jaki będzie rezultat."
+    },
+    {
+      "card": 29,
+      "cid": 29,
+      "en": "This means letting someone win, but gaining a better position for yourself.\nUsed to describe situations where avoiding conflict is the wiser decision.",
+      "pl": "Oznacza to pozwolenie komuś wygrać, ale zdobycie lepszej pozycji dla siebie. Używane w sytuacjach, gdy unikanie konfliktu jest mądrzejsze."
+    },
+    {
+      "card": 30,
+      "cid": 30,
+      "en": "This proverb means that learning skills can enrich your life and\nmake it more fulfilling.",
+      "pl": "To przysłowie oznacza, że nauka umiejętności może wzbogacić twoje życie i uczynić je pełniejszym."
+    },
+    {
+      "card": 31,
+      "cid": 31,
+      "en": "Even if a bushi is poor and unable to eat his fill, he will still have a toothpick in his mouth\nand pretend like he is full. It's often used ironically to describe someone keeping up",
+      "pl": "Nawet jeśli bushi jest biedny i nie może najeść się do syta, wciąż będzie miał w ustach wykałaczkę i udawał, że jest najedzony. Często używane ironicznie, by opisać kogoś, kto udaje."
+    },
+    {
+      "card": 32,
+      "cid": 32,
+      "en": "Sometimes one must learn things the hard way.",
+      "pl": "Czasem trzeba nauczyć się czegoś po ciężku."
+    },
+    {
+      "card": 33,
+      "cid": 33,
+      "en": "Short form of <Color:205,247,205,255>縁と月日の末を待て<Color:Default> (Wait for the outcome of fate and time).\nUsed as advice for women to wait before getting married and to choose the\nr",
+      "pl": "Skrócona forma <Color:205,247,205,255>縁と月日の末を待て<Color:Default> (Czekaj na wynik przeznaczenia i czasu).\nUżywane jako rada dla kobiet, by czekały przed wyjściem za mąż\ni wybierały mądrze."
+    },
+    {
+      "card": 34,
+      "cid": 34,
+      "en": "An analogy used to describe situations that are backwards.\nVillagers give gifts to the temple, not the other way around.",
+      "pl": "Analogia używana do opisania sytuacji, które są odwrócone.\nWioskowi dają dary świątyni, a nie na odwrót."
+    },
+    {
+      "card": 35,
+      "cid": 35,
+      "en": "No matter how much you try to conceal something, you will inevitably\nleave a clue. Also means exposing one's weak point while attempting to\nprotect oneself.",
+      "pl": "Nieważne jak bardzo coś będziesz ukrywał, zawsze zostawisz ślad.\nOznacza to również ujawnienie własnej słabości, próbując się ochronić."
+    },
+    {
+      "card": 36,
+      "cid": 36,
+      "en": "A phrase used to describe someone who is very talkative.",
+      "pl": "Wyrażenie używane do opisania kogoś, kto nie może się powstrzymać od mówienia."
+    },
+    {
+      "card": 37,
+      "cid": 37,
+      "en": "Don't believe everything you hear.\nReality is often much different than what rumors suggest.",
+      "pl": "Nie wierz we wszystko, co słyszysz.\nRzeczywistość często wygląda zupełnie inaczej niż sugerują plotki."
+    },
+    {
+      "card": 38,
+      "cid": 38,
+      "en": "A phrase meaning never let your guard down so as to avoid mistakes. The word\n<Color:205,247,205,255>油断<Color:Default> (carelessness) originates from a passage in the \"Great Nirvana Sutra\" where\na king",
+      "pl": "Wyrażenie oznaczające, że nigdy nie można tracić czujności, aby uniknąć błędów.\nSłowo <Color:205,247,205,255>油断<Color:Default> (nieuwaga) pochodzi z fragmentu \"Wielkiego Sutry Nirwany\", gdzie król"
+    },
+    {
+      "card": 39,
+      "cid": 39,
+      "en": "Something bothering you that gets in your way.",
+      "pl": "Coś, co cię trapi i przeszkadza."
+    },
+    {
+      "card": 40,
+      "cid": 40,
+      "en": "Rust on a blade originates from the blade itself. Similarly, the suffering\none endures is often a consequence of one's own wrongdoings.",
+      "pl": "Rdza na ostrzu pochodzi z samego ostrza. Podobnie i cierpienie, które człowiek znosi, jest często skutkiem jego własnych występków."
+    },
+    {
+      "card": 41,
+      "cid": 41,
+      "en": "Sometimes not knowing something allows you to remain as calm as a Buddha.\nAlso used as an insult for someone who doesn't know anything.",
+      "pl": "Czasem nieświadomość pozwala zachować spokój niczym Buddzie.\nUżywane również jako obelga wobec kogoś, kto niczego nie wie."
+    },
+    {
+      "card": 42,
+      "cid": 42,
+      "en": "A phrase describing a person who does very important work behind the scenes.",
+      "pl": "Wyrażenie opisujące osobę wykonującą ważną pracę w ukryciu."
+    },
+    {
+      "card": 43,
+      "cid": 43,
+      "en": "A phrase used to describe something appearing from a place you wouldn't expect.\nAlso used as a joke to say that something is unlikely to happen.",
+      "pl": "Fraza używana, gdy coś pojawia się z nieoczekiwanego miejsca.\nStosowana też jako żart, by wyrazić małe prawdopodobieństwo zaistnienia czegoś."
+    },
+    {
+      "card": 44,
+      "cid": 44,
+      "en": "It often takes time for one's actions to bear fruit.\nSome things can't be done overnight.",
+      "pl": "Owoce czynów zbiera się z czasem.\nNie wszystko da się zrobić od razu."
+    },
+    {
+      "card": 45,
+      "cid": 45,
+      "en": "Used to describe situations where someone has to sacrifice\nsomething less important to protect something more important.",
+      "pl": "Używane, gdy ktoś musi poświęcić coś mniej ważnego, by ochronić coś cenniejszego."
+    },
+    {
+      "card": 46,
+      "cid": 46,
+      "en": "Things that you learn when you're young will never be forgotten.",
+      "pl": "To, czego nauczy się w młodości, nigdy nie zostanie zapomniane."
+    },
+    {
+      "card": 47,
+      "cid": 47,
+      "en": "A set phrase that is recited while talking about one's dreams.",
+      "pl": "Używane jako stała fraza podczas opowiadania o marzeniach."
+    }
+  ]
+}

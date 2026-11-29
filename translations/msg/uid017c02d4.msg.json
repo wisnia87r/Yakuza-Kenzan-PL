@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d4.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Fang and Blade - Dragon Catch<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Kły i Ostrze – Smoczy Chwyt<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by a child's accidentally brilliant rolling throw.\nIt can be performed against a guarding enemy.",
+      "pl": "Technika zainspirowana przypadkowym, genialnym rzutem\ndziecka.\nMożna ją wykonać przeciwko wrogowi broniącemu się."
+    }
+  ]
+}

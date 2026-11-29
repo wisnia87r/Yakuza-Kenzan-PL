@@ -1,0 +1,57 @@
+{
+  "cutscene": "c07_0060",
+  "par_file": "USRDIR/bin/auth/c07_0060/c07_0060.par",
+  "cmn_par": "C07_0060_cmn.par",
+  "line_count": 6,
+  "word_count": 32,
+  "entries": [
+    {
+      "track_offset": 14112,
+      "index": 0,
+      "start_frame": 152,
+      "end_frame": 260,
+      "en": "Come on, let's head back to Gion.",
+      "pl": "No chodź, wróćmy do Gion."
+    },
+    {
+      "track_offset": 14112,
+      "index": 1,
+      "start_frame": 414,
+      "end_frame": 459,
+      "en": "...Kiryu.",
+      "pl": "...Kiryu."
+    },
+    {
+      "track_offset": 14112,
+      "index": 2,
+      "start_frame": 513,
+      "end_frame": 556,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 14112,
+      "index": 3,
+      "start_frame": 587,
+      "end_frame": 727,
+      "en": "If that's how you feel, I'll be the one to kill Kojiro.",
+      "pl": "Skoro tak chcesz, sam zajmę się zabiciem Kojiro."
+    },
+    {
+      "track_offset": 14112,
+      "index": 4,
+      "start_frame": 814,
+      "end_frame": 954,
+      "en": "But shouldn't you be more honest with yourself?",
+      "pl": "Czy nie powinieneś być wobec siebie bardziej szczery?"
+    },
+    {
+      "track_offset": 14112,
+      "index": 5,
+      "start_frame": 975,
+      "end_frame": 1002,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    }
+  ]
+}

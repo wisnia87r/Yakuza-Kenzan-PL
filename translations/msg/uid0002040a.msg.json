@@ -1,0 +1,200 @@
+{
+  "file": "uid0002040a.msg",
+  "speakers_hint": [
+    "Merchant",
+    "Kiryu"
+  ],
+  "line_count": 27,
+  "word_count": 250,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey there, mister!\nI've got somethin' great.\nHow's a sword that brings in business sound?",
+      "pl": "Hej, panie!\nMam coś ciekawego.\nJak brzmi miecz, który przyciąga klientów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "A sword that brings in business?\nWhat do you mean?",
+      "pl": "Miecz, który przyciąga klientów?\nCo masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "This sword's got some kinda mysterious power inside it.\nIt's kinda like a maneki-neko, but instead of a beckoning cat, it's\na beckoning sword!",
+      "pl": "Ten miecz ma w sobie jakąś tajemniczą moc. To trochę jak\nmaneki-neko, tylko zamiast machającej łapki kota, to machający\nmiecz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...A beckoning sword?",
+      "pl": "...Machający miecz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "That's right! How's that sound?\nWith this, your business'll boom for sure!",
+      "pl": "Właśnie! Jak ci się to podoba?\nZ nim twój interes rozkwitnie na pewno!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...Why are you selling it? You're a merchant, aren't you?\nShouldn't you keep it for yourself?",
+      "pl": "...Dlaczego go sprzedajesz? Przecież jesteś kupcem,\nnieprawdaż?\nNie powinieneś go zatrzymać dla siebie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Ah, well... I-I've already made plenty, so...\nHahaha...!\nH-Here, I'm simply spreadin' the wealth to others!",
+      "pl": "Ach, no tak... J-Ja już sporo zarobiłem, więc...\nHa ha ha...!\nO-Oddaję po prostu bogactwo innym!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...I see.\nSo, how much?",
+      "pl": "...Rozumiem.\nIle za niego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Hmm... \nHow 'bout <Color:255,255,200,255>100文<Color:Default>?",
+      "pl": "Hmm... \nCo powiesz na <Color:255,255,200,255>100 mon<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "<Color:255,255,200,255>100文<Color:Default>? That's awfully cheap...",
+      "pl": "<Color:255,255,200,255>100 mon<Color:Default>? To podejrzanie tanio..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Nah, nah.\nL-Look, I'm already sick of makin' money, so...",
+      "pl": "Nie, nie.\nL-Posłuchaj, już mam dość zarabiania pieniędzy, więc..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "(A sword that improves business...)",
+      "pl": "(Miecz, który poprawia interes...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "I'll take it.",
+      "pl": "Wezmę go."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Great!!",
+      "pl": "Świetnie!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You got the <Color:255,255,200,255>Beckoning Sword<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Machający Miecz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Does it really work?",
+      "pl": "Czy on naprawdę działa?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "No doubt!\nYou'll feel the effect right away... 'til you're sick of it...\nWell then! I'm off!!",
+      "pl": "Oczywiście!\nOd razu poczujesz jego działanie... aż ci się znudzi...\nNo to spadam!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "(A sword that improves business...\n Maybe those two I met earlier should have it.)",
+      "pl": "(Miecz, który poprawia interesy...\n Może ci dwaj, których spotkałem wcześniej, powinni go\n mieć.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I don't need it.",
+      "pl": "Nie potrzebuję tego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Aw, come on now!\nFine! Then I'll give it to ya for free! Here!",
+      "pl": "No co ty!\nDobrze! Oddam ci go za darmo! Proszę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "You got the <Color:255,255,200,255>Beckoning Sword<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Wabiący Miecz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "H-Hey!",
+      "pl": "H-Ej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "It's fine! The sword's power is real!\nYou'll feel the effect right away... 'til you're sick of it...\nWell then! I'm off!",
+      "pl": "Wszystko w porządku! Moc tego miecza jest prawdziwa!\nPoczujesz to od razu... aż ci się znudzi...\nNo dobrze! Zmykam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "(A sword that improves business...\n Maybe those two I met earlier should have it.)",
+      "pl": "(Miecz, który poprawia interesy...\n Może powinienem go dać tym dwóm, których wcześniej\n spotkałem.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Oh, you're broke?\nThat can't be helped, I guess.\nAll right, you can have it for free!",
+      "pl": "Och, nie masz ryo?\nNo cóż, nic na to nie poradzę.\nDobrze, oddam ci go za darmo!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy It",
+      "pl": "Nie kupuj"
+    }
+  ]
+}

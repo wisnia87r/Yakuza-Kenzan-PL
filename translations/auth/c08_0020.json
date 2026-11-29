@@ -1,0 +1,209 @@
+{
+  "cutscene": "c08_0020",
+  "par_file": "USRDIR/bin/auth/c08_0020/c08_0020.par",
+  "cmn_par": "C08_0020_cmn.par",
+  "line_count": 25,
+  "word_count": 133,
+  "entries": [
+    {
+      "track_offset": 35880,
+      "index": 0,
+      "start_frame": 204,
+      "end_frame": 247,
+      "en": "That's...",
+      "pl": "To..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 1,
+      "start_frame": 249,
+      "end_frame": 402,
+      "en": "A bell just like this... was attached to your sword.",
+      "pl": "Dzwonek taki jak ten... był przymocowany do twojej katany."
+    },
+    {
+      "track_offset": 35880,
+      "index": 2,
+      "start_frame": 419,
+      "end_frame": 476,
+      "en": "Where did you get that?",
+      "pl": "Skąd go masz?"
+    },
+    {
+      "track_offset": 35880,
+      "index": 3,
+      "start_frame": 544,
+      "end_frame": 665,
+      "en": "It was on the sword of the man who killed my family.",
+      "pl": "Był na mieczu człowieka, który zabił moją rodzinę."
+    },
+    {
+      "track_offset": 35880,
+      "index": 4,
+      "start_frame": 737,
+      "end_frame": 906,
+      "en": "I've kept it since then, so I\nwould never forget that moment.",
+      "pl": "Zachowałem go, by nigdy nie zapomnieć tej chwili."
+    },
+    {
+      "track_offset": 35880,
+      "index": 5,
+      "start_frame": 973,
+      "end_frame": 1018,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 6,
+      "start_frame": 1125,
+      "end_frame": 1197,
+      "en": "You killed Itakura-sama...",
+      "pl": "Zabiłeś Itakura-sama..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 7,
+      "start_frame": 1198,
+      "end_frame": 1292,
+      "en": "No! That was Marume-san...",
+      "pl": "Nie! To Marume-san..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 8,
+      "start_frame": 1321,
+      "end_frame": 1447,
+      "en": "What!?\nIf you're hiding something, then tell me!",
+      "pl": "Co!?\nJeśli coś ukrywasz, powiedz mi!"
+    },
+    {
+      "track_offset": 35880,
+      "index": 9,
+      "start_frame": 1488,
+      "end_frame": 1548,
+      "en": "...Look, that's not how it is.",
+      "pl": "...Posłuchaj, nie o to chodzi."
+    },
+    {
+      "track_offset": 35880,
+      "index": 10,
+      "start_frame": 1554,
+      "end_frame": 1635,
+      "en": "I'm not the one who killed Itakura.",
+      "pl": "To nie ja zabiłem Itakura."
+    },
+    {
+      "track_offset": 35880,
+      "index": 11,
+      "start_frame": 1636,
+      "end_frame": 1745,
+      "en": "Then why were you there at the Tsuruya?",
+      "pl": "W takim razie co robiłeś w Tsuruya?"
+    },
+    {
+      "track_offset": 35880,
+      "index": 12,
+      "start_frame": 1866,
+      "end_frame": 1929,
+      "en": "I knew it.",
+      "pl": "Wiedziałem to."
+    },
+    {
+      "track_offset": 35880,
+      "index": 13,
+      "start_frame": 1945,
+      "end_frame": 1990,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 35880,
+      "index": 14,
+      "start_frame": 2024,
+      "end_frame": 2090,
+      "en": "It was you all along...",
+      "pl": "To ty..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 15,
+      "start_frame": 2134,
+      "end_frame": 2185,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 16,
+      "start_frame": 2212,
+      "end_frame": 2320,
+      "en": "You murdered my family...",
+      "pl": "Zabiłeś moją rodzinę..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 17,
+      "start_frame": 2443,
+      "end_frame": 2493,
+      "en": "You're...",
+      "pl": "Jesteś..."
+    },
+    {
+      "track_offset": 35880,
+      "index": 18,
+      "start_frame": 2514,
+      "end_frame": 2600,
+      "en": "You're Miyamoto Musashi, aren't you!?",
+      "pl": "Jesteś Miyamoto Musashim, prawda!?"
+    },
+    {
+      "track_offset": 35880,
+      "index": 19,
+      "start_frame": 2618,
+      "end_frame": 2753,
+      "en": "That's why you could never find him,\nno matter how hard you tried!",
+      "pl": "Dlatego nie mogłeś go znaleźć,\nbez względu na to, jak się starałeś!"
+    },
+    {
+      "track_offset": 35880,
+      "index": 20,
+      "start_frame": 2755,
+      "end_frame": 2802,
+      "en": "Because you are him!",
+      "pl": "Bo ty nim jesteś!"
+    },
+    {
+      "track_offset": 35880,
+      "index": 21,
+      "start_frame": 2803,
+      "end_frame": 2863,
+      "en": "Haruka, I...",
+      "pl": "Haruko, ja…"
+    },
+    {
+      "track_offset": 35880,
+      "index": 22,
+      "start_frame": 2864,
+      "end_frame": 2910,
+      "en": "Enough!",
+      "pl": "Dosyć!"
+    },
+    {
+      "track_offset": 35880,
+      "index": 23,
+      "start_frame": 2911,
+      "end_frame": 2980,
+      "en": "I don't believe you, Mister!",
+      "pl": "Nie wierzę panu!"
+    },
+    {
+      "track_offset": 35880,
+      "index": 24,
+      "start_frame": 2984,
+      "end_frame": 3077,
+      "en": "I was a fool to ever put my trust in you!",
+      "pl": "Byłem głupcem, że kiedykolwiek panu zaufałem!"
+    }
+  ]
+}

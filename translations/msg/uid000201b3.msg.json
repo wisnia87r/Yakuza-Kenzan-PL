@@ -1,0 +1,33 @@
+{
+  "file": "uid000201b3.msg",
+  "speakers_hint": [
+    "Happy Man",
+    "Well-Prepared Man",
+    "Diligent Man"
+  ],
+  "line_count": 3,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "It's actually my first time in Gion... But I never imagined it'd be\nthis beautiful... This place is like a dream come true!",
+      "pl": "W Gion jestem po raz pierwszy... Nigdy nie przypuszczałem,\nże to miejsce będzie tak piękne... To jak spełnienie\nmarzeń!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Nightfall is comin' up soon, so maybe we should get ready to\nhead to the ageya.",
+      "pl": "Zapadnie noc, więc może powinniśmy się przygotować do\npójścia do ageya?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Then I suppose we should swing by the pawn shop on the way\nso we can show up with gifts for the girls...",
+      "pl": "W takim razie może zajdziemy po drodze do lombardu,\nżeby móc podarować dziewczętom prezenty..."
+    }
+  ]
+}

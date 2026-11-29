@@ -1,0 +1,31 @@
+{
+  "file": "uid017c0668.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(So, I've been asked to kill Miyamoto Musashi...)",
+      "pl": "(Więc dostałem zlecenie zabicia Miyamoto Musashiego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(I'll first need to find out who she thinks Miyamoto Musashi is.)",
+      "pl": "(Najpierw muszę dowiedzieć się, kogo ona uważa za Miyamoto\nMusashiego.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(I suppose I'll start by asking Ito-san for some guidance.)",
+      "pl": "(Wydaje się, że powinienem zacząć od prośby o radę pana\nIto.)"
+    }
+  ]
+}

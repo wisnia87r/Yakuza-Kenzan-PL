@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000001.msg",
+  "speakers_hint": [
+    "Out-Of-Shape Bugeisha"
+  ],
+  "line_count": 6,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, buddy.\nNice muscles ya got there.",
+      "pl": "Hej, przyjacielu.\nMasz niezłe mięśnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I've gotten a bit rusty.\nPardon the sudden intrusion, but let's have a sparring session!",
+      "pl": "Rdzewieję trochę.\nWybacz nagłe wtargnięcie, ale potrenujmy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Damn... Guess I've been out of practice longer than I thought...",
+      "pl": "Cholera... Chyba dawno nie trenowałem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Please forgive me for not putting up enough of a fight.\nUntil next time...",
+      "pl": "Przepraszam, że nie stawiłem większego oporu.\nDo zobaczenia następnym razem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Damn... Guess I've been out of practice longer than I thought...",
+      "pl": "Cholera... Chyba dawno nie trenowałem..."
+    }
+  ]
+}

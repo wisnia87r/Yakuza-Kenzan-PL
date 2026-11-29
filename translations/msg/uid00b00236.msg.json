@@ -1,0 +1,59 @@
+{
+  "file": "uid00b00236.msg",
+  "speakers_hint": [
+    "Kamuro"
+  ],
+  "line_count": 7,
+  "word_count": 120,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA letter from Hanamaru-neesan, inviting you out!",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nList od Hanamaru-neesan, zapraszający pana na spotkanie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The meeting place is written in the letter, so please hurry over!\nI've delivered the letter, so I'll be off now.",
+      "pl": "Miejsce spotkania jest napisane w liście, więc proszę się\npospieszyć!\nDostarczyłem list, więc już się zbieram."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA message from Hanamaru-neesan!\nShe says she wants to take another stroll through Gion with you.",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nWiadomość od Hanamaru-neesan!\nChce z panem ponownie pospacerować po Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "She said she'll be waiting at the same place as last time.\nYou'd better hurry up and get going.",
+      "pl": "Powiedziała, że będzie czekać w tym samym miejscu co\nostatnio.\nLepiej się pospieszyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If you've forgotten where that is, you should take a look at\nthe last letter she sent you. \nAll right, I've delivered the message!",
+      "pl": "Jeśli pan zapomniał, gdzie to jest, powinien pan zajrzeć do\nostatniego listu, który od niej otrzymał. Dobrze, przekazałem\nwiadomość!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Kiryu-sensei! Kiryu-sensei!\nA love letter from Hanamaru-neesan ⑮\nI'm so jealous! I hate you, Kiryu-sensei!",
+      "pl": "Kiryu-sensei! Kiryu-sensei!\nList miłosny od Hanamaru-neesan ⑮\nJestem taka zazdrosna! Nienawidzę pana, Kiryu-sensei!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "It's like she can't live without you anymore.\nAll right, I've delivered the letter.",
+      "pl": "Wygląda na to, że nie może bez pana żyć.\nDobrze, list został doręczony."
+    }
+  ]
+}

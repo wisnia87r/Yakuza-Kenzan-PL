@@ -1,0 +1,24 @@
+{
+  "file": "uid01830278.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 24,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(So this is the daikan's mansion...)",
+      "pl": "(Więc to rezydencja daikana...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(So this is the daikan's mansion...\n If I'm going to sneak in, I'd better come back at <Color:255,200,200,255>night<Color:Default>...)",
+      "pl": "(Więc to rezydencja daikana...\nJeśli mam się tu zakraść, lepiej wrócić nocą... <Color:255,200,200,255><Color:Default>)"
+    }
+  ]
+}

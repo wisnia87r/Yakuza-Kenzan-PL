@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000012.msg",
+  "speakers_hint": [
+    "Persistent Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 41,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, were ya tryin' to ignore me?\nToo bad, 'cuz I just caught yaaaaa...",
+      "pl": "Hej, próbowałeś mnie zignorować?\nNiestety, przyłapałem cię..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Here's yer payback!!",
+      "pl": "Oto twoja odpłata!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ugh... I guess ya weren't ignorin' me.\nYer a busy man, after all. Sorry for botherin' ya.",
+      "pl": "Ugh... widzę, że jednak mnie nie ignorowałeś.\nWidocznie jesteś zajęty. Przepraszam, że zawracam ci\ngłowę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Sorry for botherin' ya.",
+      "pl": "Przepraszam, że zawracam ci głowę."
+    }
+  ]
+}

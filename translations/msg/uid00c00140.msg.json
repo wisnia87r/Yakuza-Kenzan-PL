@@ -1,0 +1,845 @@
+{
+  "file": "uid00c00140.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 119,
+  "word_count": 1946,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, you look like you're new to Gion?\n...Wait, you're Tatsuya, aren't you?",
+      "pl": "Oho, wyglądasz na nowicjusza w Gion?\n...Poczekaj, to ty jesteś Tatsuya, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Haven't you learned your lesson yet?",
+      "pl": "Nauczyłeś się już na błędach?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "That's the thing, hehehe...\nI'm ashamed to say I don't have enough cash to go out and have\nfun... So I thought I might earn a bit acting as an informant.",
+      "pl": "Właśnie o to chodzi, hehehe... Wstyd mi to powiedzieć, ale nie\nmam wystarczająco pieniędzy, żeby wyjść się zabawić...\nPomyślałem, że może zarobię trochę jako informator."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "This guy's a real piece of work.",
+      "pl": "Ten człowiek to niezły cwaniak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Would you like to know anything, master?\nI won't take any money from you!",
+      "pl": "Czyżby pan chciał coś wiedzieć, panie?\nNie wezmę od pana ani grosza!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(Guess I have no choice but to humor him...)",
+      "pl": "(Wygląda na to, że muszę go wysłuchać...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(What should I ask him...?)",
+      "pl": "(O co powinienem go zapytać...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi coś o Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Gion is what's known as a yukaku.\nIt's surrounded by walls on all sides, and ageya are\nonly allowed to operate within this area.",
+      "pl": "Gion to tak zwany yukaku.\nJest otoczony murami ze wszystkich stron, a ageya\nmają prawo działać tylko na tym terenie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "See that huge gate to the south? That's the omon.\nIt's the link between Gion and Rakugai.\nNo one can enter Gion without passing through it.",
+      "pl": "Widzisz tę ogromną bramę na południu? To omon.\nŁączy Gion z Rakugai.\nNikt nie może wejść do Gion bez przejścia przez nią."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "What's more, there's also gatekeepers at the gate.\nIf you don't have any money, they won't let you pass.",
+      "pl": "Co więcej, przy bramie stoją strażnicy.\nJeśli nie masz pieniędzy, nie wpuszczą cię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "If you do have the cash, you'll be permitted entry and once inside\nyou can forget all the troubles of the outside world and enjoy\nyourself!",
+      "pl": "Jeśli jednak masz gotówkę, zostaniesz wpuszczony, a w środku\nmożesz zapomnieć o troskach świata zewnętrznego i dobrze się\nbawić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "However, in Gion, money is everything.\nNo matter how strong you are, if you have no money you'll never\nbe taken seriously.",
+      "pl": "Jednak w Gion pieniądze są wszystkim. Nieważne jak silny\njesteś, jeśli nie masz pieniędzy, nikt cię nie poszanuje."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "And if you want to enjoy yourself with a yujo, you'll need to save up\na lot of money!",
+      "pl": "A jeśli chcesz się zabawić z yujo, będziesz musiał\nzaoszczędzić sporo pieniędzy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Tell me about the relationship between yujo and yukaku.",
+      "pl": "Powiedz mi o relacji między yujo a yukaku."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Most of the yujo working here were sold into Gion because of\nfamily circumstances. What circumstances you might ask?\nIt's usually debt.",
+      "pl": "Większość yujo pracujących tutaj została sprzedana do Gion\nz powodu rodzinnych okoliczności. Jakich okoliczności? Zwykle\nchodzi o długi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Once bought, the yujo becomes the property of the ageya that\nbought her. She'll then spend years learning their craft and perfecting\nthe etiquette required to entertain patrons in a tatami room.",
+      "pl": "Po wykupieniu yujo staje się własnością ageya, która ją\nkupiła. Spędza lata na nauce zawodu i doskonaleniu etykiety\nniezbędnej do zabawy gości w pokoju tatami."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Yujo aren't allowed to leave Gion unless a customer pays the\nmoney to buy their freedom.",
+      "pl": "Yujo nie mogą opuścić Gion, chyba że klient zapłaci\npieniądze za wykupienie ich wolności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "However, buying a woman's freedom requires a great deal of\nmoney. When it comes to a tayu, the highest-ranking yujo, the\nsum needed for her release would be truly staggering.",
+      "pl": "Jednak wykupienie wolności kobiety wymaga ogromnej sumy\npieniędzy. W przypadku tayu, yujo o najwyższym randze, kwota\npotrzebna do jej uwolnienia byłaby naprawdę oszałamiająca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "It would be almost impossible for someone to buy a tayu's\ncontract, unless they were a daimyo or something.",
+      "pl": "Byłoby to prawie niemożliwe dla kogoś, kto nie jest\ndaimyo lub kimś podobnym."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Since there's no guarantee they'll be bought out, it's only natural\nthey'd try to escape. A yujo running away from her shop isn't\nexactly an uncommon occurrence.",
+      "pl": "Skoro nie ma gwarancji, że ktoś je wykupi, całkiem naturalne,\nże próbują uciec. Ucieczka yujo z domu publicznego to nie tak\nrzadkie zjawisko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Nine times out of ten, runaway yujo are caught right away and\nsent back to their establishment.\nThe walls and moat are there to prevent them from escaping easily.",
+      "pl": "Dziewięć na dziesięć uciekinierzek yujo zostaje złapanych\nniemal od razu i odesłanych z powrotem do swojego przybytku.\nMury i fosa mają zapobiegać łatwej ucieczce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Tell me about the ranks of yujo.",
+      "pl": "Opowiedz mi o hierarchii yujo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "The girls who are bought are not immediately put into the tatami\nroom to entertain customers.\nFirst, they must become apprentices, known as \"kamuro.\"",
+      "pl": "Dziewczęta, które zostaną wykupione, nie trafiają od razu do\nizby tatami, by zabawić gości. Najpierw muszą zostać\nuczennicami, zwanymi \"kamuro\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Kamuro learn how to become a good yujo under the guidance of\na senior yujo. They practice reading, writing, dancing, playing\nmusical instruments, and more.",
+      "pl": "Kamuro uczą się, jak zostać dobrą yujo pod okiem starszej\nsiostry. Ćwiczą czytanie, pisanie, taniec, grę na\ninstrumentach muzycznych i wiele innych."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Once they've gained enough experience, they'll become a \"shinzo\"\nand be able to enter the tatami room. However, even then, they\nwill only serve as an attendant to a senior yujo.",
+      "pl": "Gdy nabiorą wystarczająco doświadczenia, staną się \"shinzo\"\ni będą mogły wejść do izby tatami. Jednak nawet wtedy będą\npełnić jedynie rolę pomocnicy starszej yujo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Shinzo aren't permitted to take on customers of their own,\nthey're only there to assist their senior yujo with her work.\nIt takes a long time to become a full-fledged yujo.",
+      "pl": "Shinzo nie mogą przyjmować własnych klientów, służą jedynie do\npomocy starszej yujo w jej pracy. Droga do zostania\npełnoprawną yujo jest długa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "But, a girl with good looks and natural talent might be able to\nascend to the tatami room faster than usual.",
+      "pl": "Ale dziewczyna o urodzie i naturalnym talencie może\nawansować do izby tatami szybciej niż zwykle."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Once she becomes a \"kakoi,\" she'll finally be able to take on\ncustomers of her own.\nShe may even be able to take on kamuro under her.",
+      "pl": "Gdy stanie się \"kakoi\", wreszcie będzie mogła przyjmować\nwłasnych klientów.\nMoże nawet przyjąć kamuro pod swoje skrzydła."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "If a kakoi has a good reputation and is a good earner, she'll\neventually be promoted to the rank of \"tenjin.\"",
+      "pl": "Jeśli kakoi zyska dobrą reputację i będzie dobrze\nzarabiać,\nfinalnie zostanie awansowana do rangi \"tenjin\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Once she becomes one of the top earners in Gion, she'll be\nrecognized as a \"tayu,\" which is the highest rank.",
+      "pl": "Gdy stanie się jedną z najlepiej zarabiających w Gion,\nzostanie uznana za \"tayu\", najwyższy rangę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Men from all over the country will flock to Gion just to catch a\nglimpse of a tayu.\nYou have to be extremely wealthy to play with a tayu.",
+      "pl": "Mężczyźni z całego kraju zjeżdżają do Gion, by choć\nzobaczyć tayu.\nTrzeba być niezwykle bogatym, by spędzić czas z tayu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "However, only a handful of women can become a tayu.\nMost of them struggle to get by and desperately try to attract\ncustomers to avoid being overtaken by the younger yujo.",
+      "pl": "Jednak tylko nieliczne kobiety mogą zostać tayu. Większość\nz nich walczy o przetrwanie i rozpaczliwie próbuje przyciągnąć\nklientów, by nie zostać wyprzedzonym przez młodsze yujo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "The world of yujo sure is tough.",
+      "pl": "Świat yujo jest naprawdę bezlitosny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Tell me about the work a yujo does.",
+      "pl": "Opowiedz mi, czym zajmuje się yujo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "As the name suggests, a yujo's job is to entertain customers.\nThey serve drinks, converse with guests, perform dances, and \nplay musical instruments to entertain them.",
+      "pl": "Jak sama nazwa wskazuje, yujo zabawiają klientów.\nSerwują napoje, rozmawiają z gośćmi, tańczą i grają\nna instrumentach, by ich rozweselić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Additionally, they also play parlour games with their guests.",
+      "pl": "Dodatkowo, grają z gośćmi w gry towarzyskie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "If a customer becomes friendly with them, they may spend time\ntogether outside the shop. From there, it's up to the man how\nthings go.",
+      "pl": "Jeśli klient zaprzyjaźni się z nią, mogą spędzić czas\npoza domem publicznym. Potem wszystko zależy\nod mężczyzny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "Fundamentally, a yujo's job is to entertain her customers, but if a\nman is merely being entertained, he'll remain a \"customer\" forever.",
+      "pl": "Zasadniczo, yujo zabawiają klientów, ale jeśli\nmężczyzna ma jedynie być rozbawiany, na zawsze pozostanie\n\"klientem\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "If you want to take things further, you'll have to show a bit of\nmanliness and win the yujo's heart!",
+      "pl": "Jeśli chcesz pójść dalej, musisz okazać trochę męskości\ni zdobyć serce yujo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Tell me about kakemawari.",
+      "pl": "Powiedz mi coś o kakemawari."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "A kakemawari is a man hired by a shop to collect unpaid bills.",
+      "pl": "Kakemawari to mężczyzna wynajmowany przez sklep do\nściągania\nzaległych długów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "Besides that, they're also called upon to restrain unruly customers\nand deal with other kinds of trouble.\nIt's a job only a strong man can handle.",
+      "pl": "Poza tym zajmuje się też uspokajaniem niesfornych klientów\ni rozwiązywaniem innych problemów.\nTo praca dla silnego człowieka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "Most shops have their own in-house kakemawari, but some don't.",
+      "pl": "Większość sklepów ma własnych, zatrudnionych na stałe\nkakemawari, ale nie wszystkie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "In shops like that, they only call on freelance kakemawari when\nthe need arises.",
+      "pl": "W takich sklepach kakemawari zatrudnia się tylko w razie\npotrzeby."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "I don't need to know any more.",
+      "pl": "Nie muszę nic więcej wiedzieć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "I see.\nDo come talk to me again!",
+      "pl": "Rozumiem.\nOdwiedź mnie, jeśli będziesz miał ochotę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh, you look like you're new to Gion.",
+      "pl": "Oho, widzę, że jesteś nowicjuszem w Gion."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "What are you talking about? I'm...",
+      "pl": "O czym ty mówisz? Ja..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "It's fine, don't worry.\nI know everything about this town.\nIf you need to know anything, feel free to ask me.",
+      "pl": "Nic się nie martw.\nZnam to miasto jak własną kieszeń.\nJeśli będziesz czegoś potrzebował, śmiało pytaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I've got nothing to ask you.",
+      "pl": "Nie mam ci nic do zapytania."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "There's no need to be shy.\nEveryone feels a bit overwhelmed when they first come here.\nCome on, ask me anything!",
+      "pl": "Nie bądź nieśmiały.\nKażdy czuje się nieco przytłoczony, kiedy tu przybywa.\nNo dalej, pytaj o co chcesz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "(Guess I have no choice but to go along with this...)",
+      "pl": "(Wygląda na to, że muszę się dostosować...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "(What should I ask him...?)",
+      "pl": "(Co powinienem go zapytać...?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi coś o Gion."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Gion is what's known as a yukaku.\nIt's surrounded by walls on all sides, and ageya are\nonly allowed to operate within this area.",
+      "pl": "Gion to tak zwany yukaku.\nJest otoczony murami ze wszystkich stron, a ageya mogą\ndziałać tylko na tym terenie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "See that huge gate to the south? That's the omon.\nIt's the link between Gion and Rakugai.\nNo one can enter Gion without passing through it.",
+      "pl": "Widzisz tę ogromną bramę na południu? To omon.\nŁączy Gion z Rakugai.\nNikt nie może wejść do Gion bez przejścia przez nią."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "What's more, there's also gatekeepers at the gate.\nIf you don't have any money, they won't let you pass.",
+      "pl": "Co więcej, przy bramie stoją strażnicy.\nJeśli nie masz pieniędzy, nie wpuszczą cię."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "If you do have the cash, you'll be permitted entry and once inside\nyou can forget all the troubles of the outside world and enjoy\nyourself!",
+      "pl": "Jeśli jednak masz gotówkę, zostaniesz wpuszczony, a\nw środku możesz zapomnieć o troskach z zewnątrz i dobrze\nsię bawić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "However, in Gion, money is everything.\nNo matter how strong you are, if you have no money you'll never\nbe taken seriously.",
+      "pl": "Jednak w Gion pieniądze są wszystkim.\nNieważne jak silny jesteś, jeśli nie masz pieniędzy, nikt\ncię nie poszanuje."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "And if you want to enjoy yourself with a yujo, you'll need to save up\na lot of money!",
+      "pl": "A jeśli chcesz zabawić się z yujo, musisz najpierw zebrać\nsporo pieniędzy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Tell me about the relationship between yujo and yukaku.",
+      "pl": "Opowiedz mi o relacji między yujo a yukaku."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Most of the yujo working here were sold into Gion because of\nfamily circumstances. What circumstances you might ask?\nIt's usually debt.",
+      "pl": "Większość yujo pracujących tutaj została sprzedana do Gion\nz powodu problematycznej sytuacji rodzinnej. Jakiej\nsytuacji? Zazwyczaj chodzi o długi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Once bought, the yujo becomes the property of the ageya that\nbought her. She'll then spend years learning their craft and perfecting\nthe etiquette required to entertain patrons in a tatami room.",
+      "pl": "Po wykupieniu, yujo staje się własnością ageya, które ją\nkupiło. Spędza lata na szlifowaniu umiejętności i doskonaleniu\netykiety wymaganej do rozbawiania gości w pokoju na tatami."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Yujo aren't allowed to leave Gion unless a customer pays the\nmoney to buy their freedom.",
+      "pl": "Yujo nie wolno opuszczać Gion, chyba że klient zapłaci za\nwykupienie jej wolności."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "However, buying a woman's freedom requires a great deal of\nmoney. When it comes to a tayu, the highest-ranking yujo, the\nsum needed for her release would be truly staggering.",
+      "pl": "Jednak wykupienie wolności kobiety wymaga ogromnej sumy\npieniędzy. W przypadku tayu, yujo o najwyższej randze, kwota\nta byłaby prawdziwie astronomiczna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "It would be almost impossible for someone to buy a tayu's\ncontract, unless they were a daimyo or something.",
+      "pl": "Byłoby niemal niemożliwe dla kogoś wykupienie kontraktu\ntayu,\nchyba że byłby to daimyo lub ktoś podobny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Since there's no guarantee they'll be bought out, it's only natural\nthey'd try to escape. A yujo running away from her shop isn't\nexactly an uncommon occurrence.",
+      "pl": "Skoro nie ma gwarancji wykupu, naturalne jest, że próbują\nuciec.\nUcieczka yujo z domu publicznego nie jest rzadkością."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Nine times out of ten, runaway yujo are caught right away and\nsent back to their establishment.\nThe walls and moat are there to prevent them from escaping easily.",
+      "pl": "W dziewięciu na dziesięć przypadków uciekinierki yujo\nzostają złapane od razu i odesłane do swojego lokalu.\nMury i fosa mają zapobiegać łatwej ucieczce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Tell me about the ranks of yujo.",
+      "pl": "Opowiedz mi o hierarchii yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "The girls who are bought are not immediately put into the tatami\nroom to entertain customers.\nFirst, they must become apprentices, known as \"kamuro.\"",
+      "pl": "Dziewczęta, które zostają wykupione, nie trafiają od razu do\npokoju na tatami, by bawić klientów. Najpierw muszą zostać\nuczniami, zwanymi \"kamuro\"."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Kamuro learn how to become a good yujo under the guidance of a\nsenior yujo. They practice reading, writing, dancing, playing\nmusical instruments, and more.",
+      "pl": "Kamuro uczą się, jak zostać dobrą yujo pod okiem starszej\nyujo. Ćwiczą czytanie, pisanie, taniec, grę na instrumentach\nmuzycznych i wiele innych umiejętności."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Once they've gained enough experience, they'll become a \"shinzo\"\nand be able to enter the tatami room. However, even then, they\nwill only serve as an attendant to a senior yujo.",
+      "pl": "Gdy zdobędą wystarczające doświadczenie, staną się \"shinzo\"\ni będą mogły wejść do pokoju na tatami. Jednak nawet wtedy\nbędą jedynie asystować starszej yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Shinzo aren't permitted to take on customers of their own,\nthey're only there to assist their senior yujo with her work.\nIt takes a long time to become a full-fledged yujo.",
+      "pl": "Shinzo nie mogą przyjmować własnych klientów, służą jedynie do\npomocy starszej yujo w jej pracy. Droga do zostania\npełnoprawną yujo jest długa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "But, a girl with good looks and natural talent might be able to\nascend to the tatami room faster than usual.",
+      "pl": "Ale dziewczyna o urodzie i naturalnym talencie może\nawansować do\npokoju na tatami szybciej niż zwykle."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Once she becomes a \"kakoi,\" she'll finally be able to take on\ncustomers of her own.\nShe may even be able to take on kamuro under her.",
+      "pl": "Gdy stanie się \"kakoi\", wreszcie będzie mogła przyjmować\nwłasnych klientów.\nMoże nawet przyjąć kamuro pod swoje skrzydła."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "If a kakoi has a good reputation and is a good earner, she'll\neventually be promoted to the rank of \"tenjin.\"",
+      "pl": "Jeśli kakoi zyska dobrą reputację i będzie dobrze\nzarabiać, ostatecznie\nzostanie awansowana do rangi \"tenjin\"."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Once she becomes one of the top earners in Gion, she'll be\nrecognized as a tayu, which is the highest rank.",
+      "pl": "Gdy stanie się jedną z najlepiej zarabiających w Gion,\nzostanie\nuznana za tayu, czyli yujo o najwyższej randze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "Men from all over the country will flock to Gion just to catch a\nglimpse of a tayu.\nYou have to be extremely wealthy to play with a tayu.",
+      "pl": "Mężczyźni z całego kraju zjeżdżają do Gion, byle tylko rzucić\nokiem na tayu. Trzeba być niezwykle bogatym, by móc spędzić\nczas z tayu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "However, only a handful of women can become a tayu.\nMost of them struggle to get by and desperately try to attract\ncustomers to avoid being overtaken by the younger yujo.",
+      "pl": "Jednak tylko garstce kobiet udaje się zostać tayu. Większość\nz nich walczy o przetrwanie i rozpaczliwie próbuje przyciągnąć\nklientów, by nie zostać wyprzedzonymi przez młodsze yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "The world of yujo sure is tough.",
+      "pl": "Świat yujo to trudne życie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "Tell me about the work a yujo does.",
+      "pl": "Opowiedz mi, czym zajmuje się yujo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "As the name suggests, a yujo's job is to entertain customers.\nThey serve drinks, converse with guests, perform dances, and \nplay musical instruments to entertain them.",
+      "pl": "Jak sama nazwa wskazuje, praca yujo polega na zabawie gości.\nSerwują napoje, rozmawiają z gośćmi, tańczą i grają na\ninstrumentach, aby ich rozweselić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "Additionally, they also play parlour games with their guests.",
+      "pl": "Dodatkowo, bawią się z gośćmi w gry."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "If a customer becomes friendly with them, they may spend time\ntogether outside the shop. From there, it's up to the man how\nthings go.",
+      "pl": "Jeśli klient zaprzyjaźni się z yujo, mogą spędzać czas\nrazem poza domem publicznym. Dalej wszystko zależy od\nniego."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Fundamentally, a yujo's job is to entertain her customers, but if a\nman is merely being entertained, he'll remain a \"customer\" forever.",
+      "pl": "Zasadniczo, praca yujo polega na zabawie gości, ale jeśli\nmężczyzna ogranicza się tylko do rozrywki, na zawsze\npozostanie „klientem”."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "If you want to take things further, you'll have to show a bit of\nmanliness and win the yujo's heart!",
+      "pl": "Jeśli chcesz pójść dalej, musisz okazać trochę\nmęskości i zdobyć serce yujo!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "Tell me about kakemawari.",
+      "pl": "Powiedz mi coś o kakemawari."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "A kakemawari is a man hired by a shop to collect unpaid bills.",
+      "pl": "Kakemawari to mężczyzna wynajęty przez dom publiczny do\nściągania\nzaległych długów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "Besides that, they're also called upon to restrain unruly customers\nand deal with other kinds of trouble.\nIt's a job only a strong man can handle.",
+      "pl": "Oprócz tego, wzywa się ich również do uspokajania niesfornych\nklientów i rozwiązywania innych problemów. To praca dla\nsilnego człowieka."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "Most shops have their own in-house kakemawari, but some don't.",
+      "pl": "Większość domów publicznych ma własnych, zatrudnionych\nkakemawari, ale nie wszystkie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "In shops like that, they only call on freelance kakemawari when\nthe need arises.",
+      "pl": "W takich miejscach sięga się po wolnych strzelców dopiero,\ngdy zajdzie taka potrzeba."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "I don't need to know any more.",
+      "pl": "Nie muszę nic więcej wiedzieć."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "I see. Sorry for keeping you here.\nNow, go and have fun to your heart's content!",
+      "pl": "Rozumiem. Przepraszam, że cię zatrzymuję.\nTeraz idź i baw się dobrze do woli!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "I have to go to work now.\nI'm not going out to play.",
+      "pl": "Muszę wracać do pracy.\nNie wybieram się na zabawy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "Work......?",
+      "pl": "Praca...?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "I'm a kakemawari.\nI'm on my way to collect some debt.",
+      "pl": "Jestem kakemawari.\nIdę ściągać długi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 50,
+      "en": "What!?\nYou were from Gion all along!?",
+      "pl": "Co!?\nTy pochodzisz z Gion?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 51,
+      "en": "I'm a well-known kakemawari in Gion......\nYou seem to know a lot, but you don't even know about me.",
+      "pl": "Jestem znanym kakemawari w Gion... \nWygląda na to, że sporo wiesz, ale nawet mnie nie znasz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 52,
+      "en": "Forgive me!\nTruth be told, I only arrived in Gion yesterday, and I was just\nrepeating bits and pieces I picked up to sound like an expert.",
+      "pl": "Wybacz mi! Tak naprawdę, przybyłem do Gion dopiero wczoraj\ni powtarzałem strzępy wiedzy, żeby brzmieć jak ekspert."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 53,
+      "en": "Hmph. You won't learn anything unless you've actually experienced\nthis place for yourself. Around here, a man's worth is determined\nonly by the amount of money he spends.",
+      "pl": "Hm. Dopóki sam tego nie doświadczysz, niczego się nie\nnauczysz. W tych okolicach wartość człowieka mierzy się\ntylko ilością wydanych pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 54,
+      "en": "Right then!\nI'm going out to have some fun myself!",
+      "pl": "Dobrze! \nIdę się sam zabawić!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "About Gion",
+      "pl": "O Gion"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "About the Relationship between Yujo and Yukaku",
+      "pl": "O relacji między yujo a yukaku"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "About the Ranks of Yujo",
+      "pl": "O rangach yujo"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "About the Work of Yujo",
+      "pl": "O pracy yujo"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "About Kakemawari",
+      "pl": "O kakemawari"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "I don't need to know any more.",
+      "pl": "Nie muszę nic więcej wiedzieć."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "About Gion",
+      "pl": "O Gion"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "About the Relationship between Yujo and Yukaku",
+      "pl": "O relacji między yujo a yukaku"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "About the Ranks of Yujo",
+      "pl": "O rangach yujo"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "About the Work of Yujo",
+      "pl": "O pracy yujo"
+    },
+    {
+      "g": 2,
+      "s": 4,
+      "m": 0,
+      "en": "About Kakemawari",
+      "pl": "O kakemawari"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "About Gion",
+      "pl": "O Gion"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "About the Relationship between Yujo and Yukaku",
+      "pl": "O relacji między yujo a yukaku"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "About the Ranks of Yujo",
+      "pl": "O rangach yujo"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "About the Work of Yujo",
+      "pl": "O pracy yujo"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "About Kakemawari",
+      "pl": "O kakemawari"
+    },
+    {
+      "g": 3,
+      "s": 5,
+      "m": 0,
+      "en": "I don't need to know any more.",
+      "pl": "Nie chcę już nic wiedzieć."
+    }
+  ]
+}

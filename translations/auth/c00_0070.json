@@ -1,0 +1,609 @@
+{
+  "cutscene": "c00_0070",
+  "par_file": "USRDIR/bin/auth/c00_0070/c00_0070.par",
+  "cmn_par": "C00_0070_cmn.par",
+  "line_count": 75,
+  "word_count": 428,
+  "entries": [
+    {
+      "track_offset": 107564,
+      "index": 0,
+      "start_frame": 517,
+      "end_frame": 573,
+      "en": "That's her there.",
+      "pl": "To właśnie ona."
+    },
+    {
+      "track_offset": 107564,
+      "index": 1,
+      "start_frame": 602,
+      "end_frame": 662,
+      "en": "What the hell?\nShe's just some brat.",
+      "pl": "Co do diabła?\nPrzecież to tylko dzieciak."
+    },
+    {
+      "track_offset": 107564,
+      "index": 2,
+      "start_frame": 673,
+      "end_frame": 714,
+      "en": "Hey, come here!",
+      "pl": "Hej, chodź tu!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 3,
+      "start_frame": 718,
+      "end_frame": 739,
+      "en": "No!",
+      "pl": "Nie!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 4,
+      "start_frame": 748,
+      "end_frame": 790,
+      "en": "You'd better listen to me!",
+      "pl": "Lepiej mnie posłuchaj!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 5,
+      "start_frame": 798,
+      "end_frame": 867,
+      "en": "I need to speak to someone named Kiryu!\nQuickly!",
+      "pl": "Muszę porozmawiać z kimś o imieniu Kiryu!\nSzybko!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 6,
+      "start_frame": 915,
+      "end_frame": 995,
+      "en": "This is what I was talking about.",
+      "pl": "Właśnie o tym mówiłem."
+    },
+    {
+      "track_offset": 107564,
+      "index": 7,
+      "start_frame": 995,
+      "end_frame": 1106,
+      "en": "If she were just a common brat we would have driven\nher out already, but she kept asking for you by name.",
+      "pl": "Gdyby to był zwykły dzieciak, już dawno byśmy go wyrzucili, ale\nwciąż pyta o ciebie po imieniu."
+    },
+    {
+      "track_offset": 107564,
+      "index": 8,
+      "start_frame": 1168,
+      "end_frame": 1240,
+      "en": "Huh? Where are you going, Master?",
+      "pl": "Co? Dokąd idziesz, Mistrzu?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 9,
+      "start_frame": 1243,
+      "end_frame": 1271,
+      "en": "I'm gone.",
+      "pl": "Spadam."
+    },
+    {
+      "track_offset": 107564,
+      "index": 10,
+      "start_frame": 1271,
+      "end_frame": 1302,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 11,
+      "start_frame": 1303,
+      "end_frame": 1363,
+      "en": "I don't know that girl.",
+      "pl": "Nie znam tej dziewczynki."
+    },
+    {
+      "track_offset": 107564,
+      "index": 12,
+      "start_frame": 1376,
+      "end_frame": 1468,
+      "en": "Hang on a moment, please!\nMaster Kiryu!",
+      "pl": "Chwileczkę, proszę!\nMistrzu Kiryu!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 13,
+      "start_frame": 1588,
+      "end_frame": 1634,
+      "en": "Hey! Wait!",
+      "pl": "Hej! Zaczekaj!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 14,
+      "start_frame": 1690,
+      "end_frame": 1750,
+      "en": "Kiryu-san...?",
+      "pl": "Kiryu-san...?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 15,
+      "start_frame": 1822,
+      "end_frame": 1906,
+      "en": "Are you... Kiryu-san?",
+      "pl": "Czy pan jest Kiryu-san?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 16,
+      "start_frame": 1953,
+      "end_frame": 2001,
+      "en": "Yes, I am.",
+      "pl": "Tak, to ja."
+    },
+    {
+      "track_offset": 107564,
+      "index": 17,
+      "start_frame": 2010,
+      "end_frame": 2091,
+      "en": "Oh, thank goodness!",
+      "pl": "Och, na szczęście!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 18,
+      "start_frame": 2096,
+      "end_frame": 2183,
+      "en": "Who are you?\nWhat's your business with me?",
+      "pl": "Kim jesteś?\nCzego chcesz ode mnie?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 19,
+      "start_frame": 2218,
+      "end_frame": 2340,
+      "en": "Someone told me I should come and find you...",
+      "pl": "Ktoś mi powiedział, żebym odnalazła pana..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 20,
+      "start_frame": 2342,
+      "end_frame": 2408,
+      "en": "Someone? Who?",
+      "pl": "Ktoś? Kto takiego?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 21,
+      "start_frame": 2409,
+      "end_frame": 2459,
+      "en": "I don't know.",
+      "pl": "Nie wiem."
+    },
+    {
+      "track_offset": 107564,
+      "index": 22,
+      "start_frame": 2460,
+      "end_frame": 2486,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 23,
+      "start_frame": 2498,
+      "end_frame": 2554,
+      "en": "I didn't ask for his name.",
+      "pl": "Nie pytałam go o imię."
+    },
+    {
+      "track_offset": 107564,
+      "index": 24,
+      "start_frame": 2554,
+      "end_frame": 2673,
+      "en": "But he said that if I found someone called\nKiryu, everything would be okay...",
+      "pl": "Ale powiedział, że jeśli znajdę kogoś o imieniu Kiryu, wszystko\nbędzie dobrze..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 25,
+      "start_frame": 2677,
+      "end_frame": 2810,
+      "en": "...I have no idea what you're talking about.",
+      "pl": "...Nie mam pojęcia, o czym mówisz."
+    },
+    {
+      "track_offset": 107564,
+      "index": 26,
+      "start_frame": 2816,
+      "end_frame": 2890,
+      "en": "That's it! I've got it!",
+      "pl": "Już wiem! Wiem, o co chodzi!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 27,
+      "start_frame": 2890,
+      "end_frame": 3007,
+      "en": "She must be the illegitimate child of\nsome yujo you knocked up years ago!",
+      "pl": "To na pewno nieślubne dziecko jakiejś yujo, którą kiedyś\nskrzywdziłeś!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 28,
+      "start_frame": 3133,
+      "end_frame": 3235,
+      "en": "As I said before, I don't know this girl.\nI'm leaving.",
+      "pl": "Jak już mówiłem, nie znam tej dziewczyny.\nWychodzę."
+    },
+    {
+      "track_offset": 107564,
+      "index": 29,
+      "start_frame": 3235,
+      "end_frame": 3298,
+      "en": "Hey, hold on a second!",
+      "pl": "Hej, poczekaj chwilę!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 30,
+      "start_frame": 3298,
+      "end_frame": 3358,
+      "en": "You've gotta help me out here!",
+      "pl": "Musisz mi jakoś pomóc!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 31,
+      "start_frame": 3382,
+      "end_frame": 3407,
+      "en": "Huh?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 32,
+      "start_frame": 3424,
+      "end_frame": 3483,
+      "en": "Then pay up.",
+      "pl": "To zapłać."
+    },
+    {
+      "track_offset": 107564,
+      "index": 33,
+      "start_frame": 3494,
+      "end_frame": 3514,
+      "en": "Huh!?",
+      "pl": "Co!?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 34,
+      "start_frame": 3529,
+      "end_frame": 3600,
+      "en": "You know what kind of man I am.",
+      "pl": "Wiesz, jaki jestem."
+    },
+    {
+      "track_offset": 107564,
+      "index": 35,
+      "start_frame": 3613,
+      "end_frame": 3712,
+      "en": "It's going to take a little money to convince me.",
+      "pl": "Żeby mnie przekonać, potrzeba trochę pieniędzy."
+    },
+    {
+      "track_offset": 107564,
+      "index": 36,
+      "start_frame": 3717,
+      "end_frame": 3819,
+      "en": "What!? That's ridiculous!",
+      "pl": "Co!? To niedorzeczne!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 37,
+      "start_frame": 3824,
+      "end_frame": 3874,
+      "en": "She's your visitor, isn't she!?",
+      "pl": "Przecież ona do ciebie przyszła, nieprawda?!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 38,
+      "start_frame": 3875,
+      "end_frame": 4085,
+      "en": "You should know well the Tatsuya\ndoesn't take on jobs for nothing.",
+      "pl": "Powinieneś wiedzieć, że Tatsuya\nnie podejmuje się zleceń za darmo."
+    },
+    {
+      "track_offset": 107564,
+      "index": 39,
+      "start_frame": 4096,
+      "end_frame": 4215,
+      "en": "If I'm not getting paid, then I'm finished talking.",
+      "pl": "Jeśli nie zapłacisz, to koniec rozmowy."
+    },
+    {
+      "track_offset": 107564,
+      "index": 40,
+      "start_frame": 4221,
+      "end_frame": 4293,
+      "en": "But this isn't about work!",
+      "pl": "Ale tu nie chodzi o zlecenie!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 41,
+      "start_frame": 4299,
+      "end_frame": 4337,
+      "en": "Yes, it is.",
+      "pl": "Właśnie o to chodzi."
+    },
+    {
+      "track_offset": 107564,
+      "index": 42,
+      "start_frame": 4378,
+      "end_frame": 4528,
+      "en": "If there's money in it for me, then\nI'd be happy to take care of the child.",
+      "pl": "Jeśli za to zapłacisz, chętnie\nzajmę się tym dzieckiem."
+    },
+    {
+      "track_offset": 107564,
+      "index": 43,
+      "start_frame": 4536,
+      "end_frame": 4569,
+      "en": "What do you say?",
+      "pl": "Co ty na to?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 44,
+      "start_frame": 4648,
+      "end_frame": 4683,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 45,
+      "start_frame": 4710,
+      "end_frame": 4776,
+      "en": "In that case, I'll be on my way.",
+      "pl": "W takim razie spadam."
+    },
+    {
+      "track_offset": 107564,
+      "index": 46,
+      "start_frame": 4799,
+      "end_frame": 4908,
+      "en": "You guys are well used to dealing with\nwomen and children, right?",
+      "pl": "Wy jesteście przyzwyczajeni do\nradzenia sobie z kobietami i dziećmi, prawda?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 47,
+      "start_frame": 4927,
+      "end_frame": 5067,
+      "en": "If you won't pay up, you'll have to\nfigure it out yourselves.",
+      "pl": "Skoro nie zapłacicie, będziecie\nmusieli sami sobie z tym poradzić."
+    },
+    {
+      "track_offset": 107564,
+      "index": 48,
+      "start_frame": 5093,
+      "end_frame": 5210,
+      "en": "If I pay you, will you do anything I ask?",
+      "pl": "Jeśli panu zapłacę, zrobi pan wszystko, o co poproszę?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 49,
+      "start_frame": 5213,
+      "end_frame": 5261,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 50,
+      "start_frame": 5316,
+      "end_frame": 5478,
+      "en": "If I pay you, will you really do\nwhatever I want you to do?",
+      "pl": "Jeśli panu zapłacę, to naprawdę zrobi pan\nwszystko, czego będę chciała?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 51,
+      "start_frame": 5524,
+      "end_frame": 5594,
+      "en": "Yeah, that's right.",
+      "pl": "Tak, zgadza się."
+    },
+    {
+      "track_offset": 107564,
+      "index": 52,
+      "start_frame": 5660,
+      "end_frame": 5759,
+      "en": "If you can pay, I'll do whatever you ask.",
+      "pl": "Jeśli zapłacisz, zrobię wszystko, o co poprosisz."
+    },
+    {
+      "track_offset": 107564,
+      "index": 53,
+      "start_frame": 6144,
+      "end_frame": 6204,
+      "en": "What's wrong, Master?",
+      "pl": "Co się stało, Mistrzu?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 54,
+      "start_frame": 6240,
+      "end_frame": 6264,
+      "en": "Master?",
+      "pl": "Mistrzu?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 55,
+      "start_frame": 6286,
+      "end_frame": 6347,
+      "en": "...Leave the girl to me.",
+      "pl": "...Zostawcie mi tę dziewczynkę."
+    },
+    {
+      "track_offset": 107564,
+      "index": 56,
+      "start_frame": 6355,
+      "end_frame": 6452,
+      "en": "Huh? What's going on?",
+      "pl": "Co? O co tu chodzi?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 57,
+      "start_frame": 6469,
+      "end_frame": 6536,
+      "en": "I said I'll take care of her.",
+      "pl": "Powiedziałem, że się nią zajmę."
+    },
+    {
+      "track_offset": 107564,
+      "index": 58,
+      "start_frame": 6545,
+      "end_frame": 6639,
+      "en": "That's what you wanted, wasn't it?",
+      "pl": "Właśnie tego chcieliście, prawda?"
+    },
+    {
+      "track_offset": 107564,
+      "index": 59,
+      "start_frame": 6645,
+      "end_frame": 6720,
+      "en": "Well, yes...",
+      "pl": "No, tak..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 60,
+      "start_frame": 6797,
+      "end_frame": 6844,
+      "en": "Ah!",
+      "pl": "Ach!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 61,
+      "start_frame": 6844,
+      "end_frame": 6926,
+      "en": "Look what she's carrying!",
+      "pl": "Zobacz, co ona ma przy sobie!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 62,
+      "start_frame": 6933,
+      "end_frame": 7027,
+      "en": "Why the hell do you have something like that!?",
+      "pl": "Skąd ty, do diabła, masz coś takiego?!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 63,
+      "start_frame": 7027,
+      "end_frame": 7104,
+      "en": "What do you plan to do with it!?",
+      "pl": "Co z tym zamierzasz zrobić?!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 64,
+      "start_frame": 7105,
+      "end_frame": 7165,
+      "en": "You little!",
+      "pl": "Ty smarkaczu!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 65,
+      "start_frame": 7200,
+      "end_frame": 7227,
+      "en": "Master!",
+      "pl": "Mistrzu!"
+    },
+    {
+      "track_offset": 107564,
+      "index": 66,
+      "start_frame": 7227,
+      "end_frame": 7253,
+      "en": "That's enough.",
+      "pl": "Wystarczy."
+    },
+    {
+      "track_offset": 107564,
+      "index": 67,
+      "start_frame": 7303,
+      "end_frame": 7400,
+      "en": "I'll take care of the girl.",
+      "pl": "Ja się nią zajmę."
+    },
+    {
+      "track_offset": 107564,
+      "index": 68,
+      "start_frame": 7414,
+      "end_frame": 7465,
+      "en": "But...",
+      "pl": "Ale..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 69,
+      "start_frame": 7473,
+      "end_frame": 7580,
+      "en": "You were right.\n...I think she might be mine after all.",
+      "pl": "Miałeś rację.\n...Wydaje mi się, że jednak będzie moja."
+    },
+    {
+      "track_offset": 107564,
+      "index": 70,
+      "start_frame": 7590,
+      "end_frame": 7676,
+      "en": "Eh? Master...",
+      "pl": "E? Mistrzu..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 71,
+      "start_frame": 7682,
+      "end_frame": 7772,
+      "en": "Don't worry, she's in safe hands.",
+      "pl": "Nie martw się, jest w dobrych rękach."
+    },
+    {
+      "track_offset": 107564,
+      "index": 72,
+      "start_frame": 7784,
+      "end_frame": 7844,
+      "en": "Good grief...",
+      "pl": "No nie wierzę..."
+    },
+    {
+      "track_offset": 107564,
+      "index": 73,
+      "start_frame": 7844,
+      "end_frame": 7981,
+      "en": "All right, come back to my shop and we'll talk.",
+      "pl": "Dobra, wróć do mojego warsztatu, tam pogadamy."
+    },
+    {
+      "track_offset": 107564,
+      "index": 74,
+      "start_frame": 7985,
+      "end_frame": 8039,
+      "en": "Yes, sir.",
+      "pl": "Tak, proszę pana."
+    }
+  ]
+}

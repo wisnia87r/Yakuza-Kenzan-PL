@@ -1,0 +1,558 @@
+{
+  "file": "uid00b0017c.msg",
+  "speakers_hint": [
+    "Momochika",
+    "Kiryu",
+    "Shirayuki"
+  ],
+  "line_count": 78,
+  "word_count": 548,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, let's head in.",
+      "pl": "Dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nI think I'm running a bit low on money...",
+      "pl": "Zaczekaj chwilę...\nWygląda na to, że trochę brakuje mi pieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Eh?\nYou've really got no money, Kiryu-han?",
+      "pl": "Ech?\nNaprawdę nie masz grosza, Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I can't believe it.\nWhy'd ya even take me here at all?",
+      "pl": "Nie mogę w to uwierzyć.\nPo co w ogóle mnie tu przyprowadziłeś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Well, I'll be headin' home now.",
+      "pl": "No to wracam do domu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "(Guess you really can't do anything without money...)",
+      "pl": "(Wygląda na to, że bez pieniędzy daleko nie zajdziesz...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Thank you so much, Kiryu-han ⑮\nI really, really wanted this~⑮",
+      "pl": "Dziękuję bardzo, Kiryu-han ⑮\nNaprawdę, naprawdę tego chciałam~⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's good to hear...",
+      "pl": "Cieszę się, że to słyszę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'll keep this as a memento of our time together, Kiryu-han.",
+      "pl": "Zachowam to jako pamiątkę z naszego spotkania, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, to może wracajmy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thanks, Kiryu-han.\nI'll hold on to it.",
+      "pl": "Dziękuję, Kiryu-han.\nDobrze to przechowam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Okay...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "No dobrze, to może wracajmy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Kiryu-han...\nI could really do without that...",
+      "pl": "Kiryu-han...\nWolałabym tego uniknąć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Huh? Is that so?",
+      "pl": "Hmm? Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "It's not what I was expecting.\nPlease pick something better next time.",
+      "pl": "To nie to, czego się spodziewałam.\nProszę, wybierz coś lepszego następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "I'm headin' home now.",
+      "pl": "Wracam do domu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "(She didn't like my gift...)",
+      "pl": "(Nie spodobał jej się mój prezent...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Well, well, if it isn't Kiryu-han!",
+      "pl": "No, no, spójrzmy, kto tu przyszedł – Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "What are ya doin' here?",
+      "pl": "Co ty tu robisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...Just who is this, Kiryu-han?",
+      "pl": "...Kim ona jest, Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Kiryu-han, don't ya know I've been waitin' ever so long for ya to\ncome back and visit?",
+      "pl": "Kiryu-han, czyż nie wiesz, że tak długo na ciebie\nczekałam, wypatrując twojego powrotu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "You've got some nerve, keepin' the tenjin of Azamiya waiting.",
+      "pl": "Masz tupet, trzymać tenjin z Azamiyi w niepewności."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Huh?\nCould ya please explain what's going on here, Kiryu-han?",
+      "pl": "Co? \nCzy mógłby mi wyjaśnić, co się tutaj dzieje, Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "(This is bad...)",
+      "pl": "(To nie wygląda dobrze...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "It's so difficult being a ladies' man.",
+      "pl": "Ciężko być kobieciarzem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Kiryu-han!\nWhat kind of joke was that?",
+      "pl": "Kiryu-han!\nCo to za żart?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "You. Aren't you a yujo from Yumejiya?",
+      "pl": "Ty. Nie jesteś przypadkiem yujo z Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "So what if I am?",
+      "pl": "A co z tego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "What business could a woman from that old worn-out shop\npossibly have with my Kiryu-han?",
+      "pl": "Jaka sprawa może łączyć kobietę z tak zaniedbanego\nprzybytku\n z moim Kiryu-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Hmph!\nThe two of us are enjoying ourselves together!",
+      "pl": "Hmph!\nMy oboje dobrze się bawimy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Now that you get it, would ya mind leavin' us alone?",
+      "pl": "Skoro już rozumiesz, to może zejdź nam z drogi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "Hahahaha.\nWhat a funny girl.",
+      "pl": "Hahahaha.\nAleż to zabawna dziewczyna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "You don't seem to realize that Kiryu-han here's just toyin' with ya.",
+      "pl": "Wydaje się, że nie zdajesz sobie sprawy, iż Kiryu-han po\nprostu\n się z tobą droczy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Well, that's fine by me.\nI'm also busy at the moment, so I'll be on my way now.",
+      "pl": "W porządku. \nJa też jestem zajęta, więc ruszam w swoją stronę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "But don't tease me too much... Kiryu-han ⑮",
+      "pl": "Ale nie zadręczaj mnie za bardzo... Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Otherwise I'll make ya regret it.\nBye now.",
+      "pl": "Bo inaczej pożałujesz.\nDo widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Who was that woman?",
+      "pl": "Kim była ta kobieta?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Just an acquaintance.",
+      "pl": "Tylko znajoma."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Hmm...\nYou can fill me in later.",
+      "pl": "Hmm...\nOpowiedz mi o tym później."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "W takim razie, może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "I'm going to visit you soon, Shirayuki.",
+      "pl": "Niedługo cię odwiedzę, Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "Oh, really?\nIf that's the case, you could've let me know in advance ⑮",
+      "pl": "O, naprawdę?\nW takim razie mógłbyś mnie o tym wcześniej poinformować\n⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "Kiryu-han!\nIs that really true!?",
+      "pl": "Kiryu-han!\nCzy to naprawdę prawda?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Ah, um...",
+      "pl": "A-no..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "You've been seein' this woman on the side, haven't ya?",
+      "pl": "Widzę, że kręcisz z tą kobietą na boku, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "What kind of yujo does this trashy little girl take me for?",
+      "pl": "Za jaką yujo ta brudaska mnie ma?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Well, with all her forced charm and sex appeal...\nIt's no wonder why she can't win anyone over~",
+      "pl": "No cóż, z tą wymuszoną słodyczą i seksapilem...\nNie dziwota, że nie potrafi nikogo oczarować~"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "I've got somewhere to be, so I'll be takin' my leave now.",
+      "pl": "Mam coś na głowie, więc się żegnam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "Please keep in touch, Kiryu-han ⑮",
+      "pl": "Proszę, utrzymuj ze mną kontakt, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "...We're done.",
+      "pl": "...Skończyliśmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "Honestly... I thought better of you.\nGoodbye.",
+      "pl": "Szczerze mówiąc... spodziewałem się po tobie więcej.\nŻegnaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "(That was a huge mistake...)",
+      "pl": "(To był ogromny błąd...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "Stay out of our way.",
+      "pl": "Zejdź mi z drogi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "What!?\nI'm getting in the way!?",
+      "pl": "Co!?\nPrzeszkadzam wam!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "That's right...\nPlease leave Momochika and me alone for now...",
+      "pl": "Dokładnie...\nProszę, zostawcie mnie i Momochikę w spokoju..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "Hmph! Treatin' the tenjin of Azamiya like a nuisance...\nYou've got some nerve.",
+      "pl": "Hmph! Traktowanie tenjin Azamiyi jak natręta...\nMasz czelność."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "Well, that's fine by me.\nI'm also busy at the moment, so I'll be on my way now.",
+      "pl": "No cóż, nie mam nic przeciwko.\nJa też jestem teraz zajęta, więc się zbieram."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Bye now.",
+      "pl": "Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 87,
+      "en": "Kiryu-han...\nTell me what just happened.",
+      "pl": "Kiryu-han...\nPowiedz mi, co się przed chwilą stało."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "She's just an acquaintance...",
+      "pl": "To tylko znajoma..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 89,
+      "en": "Didn't she say she was the tenjin of Azamiya?",
+      "pl": "Czyż nie powiedziała, że jest *tenjin* Azamiyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 90,
+      "en": "I was hired to escort her once, and we spoke a little...",
+      "pl": "Raz zostałem zatrudniony, by ją eskortować i wtedy\ntrochę porozmawialiśmy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 91,
+      "en": "Really?",
+      "pl": "Naprawdę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 92,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 93,
+      "en": "Okay, I'll believe ya, Kiryu-han.",
+      "pl": "Dobrze, uwierzę ci, Kiryu-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 94,
+      "en": "Well then, shall we head back to Yumejiya?",
+      "pl": "W takim razie, może wrócimy do Yumejiya?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 95,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "It's so difficult being a ladies' man.",
+      "pl": "Ciężko być kobieciarzem."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'm going to visit Shirayuki soon.",
+      "pl": "Wkrótce odwiedzę Shirayuki."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Stay out of our way.",
+      "pl": "Zejdź nam z drogi."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "uid008302d9.msg",
+  "speakers_hint": [
+    "Cat-Loving Girl"
+  ],
+  "line_count": 2,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Cats are the cutest things ever.\nWe have a cat, but she's out for a walk right now.",
+      "pl": "Koty to najsłodsze stworzenia na świecie.\nMy też mamy kotkę, ale właśnie wyszła na spacer."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "She likes being independent, but she's still a cherished member\nof our family. I wonder when she's coming home.",
+      "pl": "Lubi niezależność, ale i tak jest drogocennym członkiem\nrodziny. Zastanawiam się, kiedy wróci do domu."
+    }
+  ]
+}

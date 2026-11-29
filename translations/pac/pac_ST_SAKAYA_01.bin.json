@@ -1,0 +1,62 @@
+{
+  "file": "pac_ST_SAKAYA_01.bin",
+  "count": 7,
+  "entries": [
+    {
+      "entry_idx": 3,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "You can sure hold your liquor, can't ya~",
+      "pl": "Masz mocny żołądek, co~"
+    },
+    {
+      "entry_idx": 9,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Wahaha!",
+      "pl": "Wahaha!"
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "This place is always full at night.",
+      "pl": "Tu zawsze pełno wieczorem."
+    },
+    {
+      "entry_idx": 17,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Bring me more sake!",
+      "pl": "Nalej mi więcej sake!"
+    },
+    {
+      "entry_idx": 18,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "This is some good sake!",
+      "pl": "To naprawdę dobre sake!"
+    },
+    {
+      "entry_idx": 44,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Just to be turned away at the gates...",
+      "pl": "Po co się starać, skoro i tak nas wygonią..."
+    },
+    {
+      "entry_idx": 44,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 1,
+      "en": "Guess we ain't got enough money...",
+      "pl": "Wygląda na to, że nie mamy dość pieniędzy..."
+    }
+  ]
+}

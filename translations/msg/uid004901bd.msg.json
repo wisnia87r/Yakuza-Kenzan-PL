@@ -1,0 +1,46 @@
+{
+  "file": "uid004901bd.msg",
+  "speakers_hint": [
+    "Kind Monk",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 55,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Is this your first time fighting in the tournament?",
+      "pl": "Czy to twój pierwszy pojedynek na turnieju?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "The tournament has several rules.\nFor instance, changing your weapon mid-match is strictly forbidden.",
+      "pl": "Turniej ma kilka zasad.\nNa przykład, zmiana broni w trakcie walki jest ściśle\nzabroniona."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "If you register as a single sword fighter, you'll have to keep\nfighting that way all the way through to the finals.",
+      "pl": "Jeśli zgłosisz się jako szermierz posługujący się jednym\nmieczem, będziesz musiał\nwalczyć w ten sposób aż do finału."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(So I can't change my weapon during the match...)",
+      "pl": "(Czyli nie mogę zmienić broni w trakcie pojedynku...)"
+    }
+  ]
+}

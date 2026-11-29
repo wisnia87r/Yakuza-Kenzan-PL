@@ -1,0 +1,57 @@
+{
+  "file": "uid004c000e.msg",
+  "speakers_hint": [],
+  "line_count": 7,
+  "word_count": 7,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000e.msgどうします？",
+      "pl": "Co robisz?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "uid004c000e.msgHP10％増↑",
+      "pl": "HP wzrasta o 10%↑"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000e.msgHP30％増↑",
+      "pl": "HP wzrasta o 30%↑"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "uid004c000e.msgHP50％増↑",
+      "pl": "HP wzrasta o 50%↑"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "uid004c000e.msgHP10％減↓",
+      "pl": "HP spada o 10%↓"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "uid004c000e.msgHP30％減↓",
+      "pl": "HP spada o 30%↓"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "uid004c000e.msgHP50％減↓",
+      "pl": "HP spada o 50%↓"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid004900e3.msg",
+  "speakers_hint": [
+    "Troubled Man",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 77,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "East of the Kamo River is Rakugai, and west of it is Kawaramachi.\nIn order to get to Kawaramachi, you have to cross Shijo Bridge,\nbut they won't let you through the checkpoint without a permit.",
+      "pl": "Na wschód od rzeki Kamo rozciąga się Rakugai, a na zachód\nKawaramachi. Żeby dostać się do Kawaramachi, trzeba\nprzekroczyć most Shijo, alec nie wpuszczą bez przepustki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "A permit, huh......\nThey're certainly letting only a select few pass through.",
+      "pl": "Przepustka, co...? \nWygląda na to, że przepuszczają tylko wybrańców."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Seriously, they're blocking roads all over the place.\nGuess an ofure must've come from the authorities or something.\nI've got no idea where I can and can't go now.",
+      "pl": "Poważnie, zablokowali drogi na każdym kroku.\nMusiało coś się wydarzyć, jakiś rozkaz od władz.\nNie mam pojęcia, gdzie mogę, a gdzie nie mogę teraz iść."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "file": "uid00250020.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 20,
+  "word_count": 190,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Press <Sign:21> to open the pause menu.",
+      "pl": "Naciśnij <Sign:21>, aby otworzyć menu pauzy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Use <Sign:32> to move the cursor.",
+      "pl": "Użyj <Sign:32>, aby przesuwać kursor."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Press <Sign:D> to open the map.",
+      "pl": "Naciśnij <Sign:D>, aby otworzyć mapę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "When you open the map, the area where the player is currently\nlocated is displayed.",
+      "pl": "Po otwarciu mapy wyświetlany jest obszar, w którym obecnie\nznajduje się gracz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "The objective location you need to head towards will flash red\non this map.",
+      "pl": "Cel, do którego musisz się udać, będzie migać na czerwono\nna tej mapie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Press <Sign:D> to zoom in.",
+      "pl": "Naciśnij <Sign:D>, aby przybliżyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Hovering over a shop's location will display its name.",
+      "pl": "Najechanie kursorem na lokalizację sklepu wyświetli jego\nnazwę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Press <Sign:1> to display the location list.",
+      "pl": "Naciśnij <Sign:1>, aby wyświetlić listę lokacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Moving the cursor over an item on this list will display its location\non the map.",
+      "pl": "Przesunięcie kursora na element z listy pokaże jego\npołożenie na mapie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Press <Sign:1> to close the location list.",
+      "pl": "Naciśnij <Sign:1>, aby zamknąć listę lokacji."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Press <Sign:2> to zoom out and view the full map.",
+      "pl": "Naciśnij <Sign:2>, aby oddalić i zobaczyć całą mapę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Gion is currently the only location available, but as you progress\nthrough the game, you will be able to view maps of places\nyou have previously visited.",
+      "pl": "Obecnie dostępny jest tylko Gion, ale w miarę postępów\nw grze będziesz mógł przeglądać mapy wcześniej\nodwiedzonych miejsc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "Zooming out will return you to the map of Gion.\nThis concludes the map tutorial.\nTry opening the pause menu and giving it a go yourself.",
+      "pl": "Oddalenie przywróci cię do mapy Gion.\nTo kończy samouczek mapy.\nSpróbuj otworzyć menu pauzy i sam to sprawdź."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Well? Do you understand now?",
+      "pl": "I co? Wszystko jasne?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Let's hear it one more time.",
+      "pl": "Powtórz to jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "All right, listen carefully.",
+      "pl": "Dobrze, słuchaj uważnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Yeah, I got it.",
+      "pl": "Tak, rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "All right then, I'm counting on you!",
+      "pl": "Świetnie, liczę na ciebie!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Let's hear it one more time.",
+      "pl": "Powtórz to."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I got it.",
+      "pl": "Zrozumiałem."
+    }
+  ]
+}

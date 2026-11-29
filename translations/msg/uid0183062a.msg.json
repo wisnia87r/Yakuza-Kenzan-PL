@@ -1,0 +1,33 @@
+{
+  "file": "uid0183062a.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "Yamanba"
+  ],
+  "line_count": 3,
+  "word_count": 8,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "H-Help meeeeee!!!",
+      "pl": "H-Pomóżcieeeeee!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, hold it right there!",
+      "pl": "Hej, stój!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "............",
+      "pl": "............"
+    }
+  ]
+}

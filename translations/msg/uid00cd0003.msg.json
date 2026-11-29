@@ -1,0 +1,67 @@
+{
+  "file": "uid00cd0003.msg",
+  "speakers_hint": [
+    "Surprised Man",
+    "Delighted Man"
+  ],
+  "line_count": 8,
+  "word_count": 81,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, did ya hear Miyamoto Musashi sent a challenge to the\nYoshioka!?",
+      "pl": "Hej, słyszałeś, że Miyamoto Musashi rzucił wyzwanie\nrodzinie Yoshioka?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That's a big deal!\n...So, when's the duel gonna happen?",
+      "pl": "To poważna sprawa!\n...Kiedy ma się odbyć ten pojedynek?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Believe it or not, it's tomorrow!\nI'm gettin' excited just thinkin' about it.",
+      "pl": "Niewiarygodne, ale ponoć już jutro!\nSam się nie mogę doczekać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "We can't miss it!\n...So, where's the duel taking place?",
+      "pl": "Nie możemy tego przegapić!\n...Gdzie właściwie się to odbędzie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...Dunno.",
+      "pl": "Nie wiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "\"Dunno\"...? What's that supposed to mean?",
+      "pl": "\"Nie wiesz\"...? Co to ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "The kawaraban didn't mention the location......",
+      "pl": "Kawaraban nie podał miejsca......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Then how are we supposed to go see it!\nWhat good is a kawaraban if it doesn't tell you the most important\ndetails!?",
+      "pl": "W takim razie jak mamy to zobaczyć!\nPo co kawaraban, jeśli nie podaje najważniejszych\nszczegółów?!"
+    }
+  ]
+}

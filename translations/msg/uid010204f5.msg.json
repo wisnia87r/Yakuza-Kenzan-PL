@@ -1,0 +1,24 @@
+{
+  "file": "uid010204f5.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(Hm...? Looks like the banya's empty.)",
+      "pl": "(Hm...? Wygląda na to, że łaźnia jest pusta.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(A letter asking to meet...\n He wants me to come to Shijo Bridge in Kawaramachi at night...)",
+      "pl": "(List z prośbą o spotkanie...\nChce, żebym przyszedł na Most Shijo w Kawaramachi nocą...)"
+    }
+  ]
+}

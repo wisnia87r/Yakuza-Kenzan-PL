@@ -1,0 +1,40 @@
+{
+  "file": "uid00fa01d2.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c06d4"
+  ],
+  "line_count": 4,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "That was a close one.",
+      "pl": "O mało co nie poszło źle."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oh my...\nYa really saved me...",
+      "pl": "Och, mój... \nNaprawdę mnie uratowałeś..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Here, please take this.",
+      "pl": "Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Millennium Ice Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Milenijnego Lodu<Color:Default>."
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "file": "uid0049005f.msg",
+  "speakers_hint": [
+    "Tasuke",
+    "Kiryu",
+    "Okiku",
+    "Okiku's Father",
+    "dummy",
+    "?"
+  ],
+  "line_count": 66,
+  "word_count": 527,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "*pant*... *pant*...\nI did it!!",
+      "pl": "*sap*... *sap*...\nUdało się!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Oh!?\nMaybe you really are strong...!",
+      "pl": "Och!?\nMoże jednak jesteś silny...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "*huff*... *huff*...\nWell, as they say. \"A clever hawk hides its claws\"...",
+      "pl": "*dyszy*... *dyszy*...\nJak to mówią: „Mądry jastrząb skrywa szpony”..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...Don't get ahead of yourself.",
+      "pl": "...Nie wyprzedzajmy faktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I-I've trained so hard...\nOkiku... I'll always protect you.\nWill you marry me...?",
+      "pl": "T-Trenowałem tak ciężko...\nOkiku... Zawsze cię ochronię.\nCzy wyjdziesz za mnie...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Oh, um... Why don't we try being friends first?",
+      "pl": "Och, no... Może najpierw zostańmy przyjaciółmi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "What!?",
+      "pl": "Co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "...You lost to him on purpose, didn't you?",
+      "pl": "...Przegrałeś z nim specjalnie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...",
+      "pl": "..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "That was a brilliant performance.\nThank you, mister.",
+      "pl": "To był wspaniały występ.\nDziękuję, panie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...Oh well, it doesn't matter.\nYou know, I never really hated Tasuke.",
+      "pl": "...No cóż, nie ma to znaczenia.\nWiesz, nigdy tak naprawdę nie nienawidziłam Tasuke."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Come to think of it, he does have some good qualities.\nI really admire his determination.",
+      "pl": "Zastanawiając się, ma on kilka dobrych cech.\nNaprawdę podziwiam jego determinację."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Glad to hear it.",
+      "pl": "Cieszę się, że to słyszę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "I need some time to think things over.\nI'm sorry, but you'll have to give up on me.\nForgive me.",
+      "pl": "Potrzebuję trochę czasu, żeby się zastanowić.\nPrzykro mi, ale będziesz musiał zrezygnować.\nWybacz mi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Here, take this.",
+      "pl": "Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got a <Color:255,255,200,255>Tortoiseshell Hairpin<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Spinkę do włosów z żółwia<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You can keep this to remember me by.",
+      "pl": "Możesz ją zachować, żeby o mnie pamiętać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "*pant*... *pant*...\nDamn it...",
+      "pl": "*sapnięcie*... *sapnięcie*...\nCholera..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Mm-hmm, I told ya so.\nYou're all bark, no bite.",
+      "pl": "Mówiłam ci. Same słowa, żadnych czynów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Looks like I'll be marrying this man after all!\nI love strong men!",
+      "pl": "Wygląda na to, że jednak wyjdę za tego mężczyznę!\nUwielbiam silnych mężczyzn!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's not happening.",
+      "pl": "Na to się nie zgadzam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "What are you talking about!?\nYou're already mine...!",
+      "pl": "O czym ty mówisz!?\nJuż i tak jesteś mój...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Enough, Okiku...!",
+      "pl": "Dosyć, Okiku...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "WUAAHHHHH!!! I-It's not over yet!",
+      "pl": "WUAAHHHHH!!! N-jeszcze nie koniec!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "My, what's this?\nYou're not giving up?",
+      "pl": "Ciekawe, ciekawe... Nie poddajesz się?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I-I wasn't warmed up that time!\nBut this time, he's going down!",
+      "pl": "J-jeszcze się nie rozgrzałem!\nAle tym razem cię pokonam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "(This guy's not going to stop until he wins.\n I've no choice but to pretend to be weak...)",
+      "pl": "(Ten człowiek nie przestanie, dopóki nie wygra.\nMuszę udawać słabszego...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "You pretend to be weak.",
+      "pl": "Udajesz słabość."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "You'll just lose again... Idiot...",
+      "pl": "Znowu przegrasz... Idioto..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Come on, mister, do me a favor here and just <Color:255,200,200,255>lose the fight<Color:Default>.",
+      "pl": "No proszę, panie, zrób mi przysługę i po prostu <Color:255,200,200,255>przegraj\ntę walkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Aaah!",
+      "pl": "Aaa!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Are you all right?",
+      "pl": "Wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Oh...!?\nMy, aren't you a fine-looking man...",
+      "pl": "Och...!?\nJakiż pan jest przystojny..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Listen, Okiku, just drop it, will ya?",
+      "pl": "Posłuchaj, Okiku, daj już spokój, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "I won't! No way!\nI'm not marrying that pathetic man!\nI want a strong, dependable man... Like this one here...!",
+      "pl": "Nigdy! W żadnym wypadku! Nie wyjdę za tego żałosnego\nmężczyznę! Chcę silnego, godnego zaufania mężczyznę...\nTakiego jak ten tutaj...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "...Be that as it may, it's not like this man's gonna marry ya, is it?",
+      "pl": "...Nieważne, i tak ten mężczyzna cię nie weźmie za żonę,\nprawda?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "How about it, handsome? Am I to your liking?",
+      "pl": "No co, przystojny? Podobam ci się?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Look, you're embarrassing him.\nWhy are ya acting like this?",
+      "pl": "Przestań go zawstydzać.\nCo ty wyprawiasz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Tasuke's a dependable young man, despite his appearance.\nYou two used to get on well, remember?\nTrust me, he's gonna take good care of ya.",
+      "pl": "Tasuke to porządny młodzieniec, mimo wyglądu.\nPrzecież kiedyś się dogadywaliście, prawda?\nUfaj mi, dobrze cię potraktuje."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "That's not the point!\nI don't wanna marry a weak, effeminate man!",
+      "pl": "Nie o to chodzi!\nNie chcę wychodzić za mąż za słabeusza i ciotę!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Ah! Speak of the devil...",
+      "pl": "Aha! Mówiąc o diabłach..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Ah! Okiku!",
+      "pl": "Aha! Okiku!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Eek! Tasuke-san!",
+      "pl": "Och! Tasuke-san!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Wait... Who's this guy!?",
+      "pl": "Poczekaj... Kim jest ten facet?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "This gentleman is my fiance.\nNow get lost, will you!?",
+      "pl": "To mój narzeczony.\nA teraz zmykaj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "W-What!?\nBut you said you were going to marry me...!",
+      "pl": "C-Co!?\nPrzecież mówiłaś, że wyjdziesz za mnie...!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "I never said that!\nI hate spineless, effeminate men like you!",
+      "pl": "Nigdy czegoś takiego nie mówiłam!\nNienawidzę takich bezkręgosłupców i ciot."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Y-You... You stole Okiku from me!!",
+      "pl": "T-Ty... Ty mi Okiku wykradłeś!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "...You're mistaken.",
+      "pl": "...Pomyliłeś się."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "Okiku's making all of this up, Tasuke-san...",
+      "pl": "Okiku wszystko sobie wymyśla, Tasuke-san..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "Gah... Damn it!!\nI-I-I can be tough too when push comes to shove~!",
+      "pl": "Gah... Cholera!!\nN-N-Nawet ja potrafię być twardy, jak mnie\nsprowokujesz~!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "I'll show you how strong I can be, Okiku!\nKeep your eyes on me!!",
+      "pl": "Pokażę ci, na co mnie stać, Okiku!\nPatrz uważnie!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "Hmph, go ahead, if you think you can.\nYa don't have the guts to fight anyone.",
+      "pl": "Hmph, próbuj, jeśli masz odwagę.\nNie masz odwagi walczyć z kimkolwiek."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "YAAAAAAGHHHH!! I'll show you!!\nHey! You!! Bring it on!!!",
+      "pl": "YAAAAAAGHHHH!! Pokażę ci, co potrafię!!\nHej! Ty!! No, dawaj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "Oh, no...\nMister, can ya let Tasuke save face here by <Color:255,200,200,255>losing the fight on\npurpose<Color:Default>?",
+      "pl": "Och, nie...\nPanie, czy mógłby pan pozwolić Tasukemu przegrać celowo,\nżeby zachować twarz<Color:255,200,200,255><Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "What are you talking about?\nI have no intention of fighting this man...",
+      "pl": "O czym ty mówisz?\nNie mam zamiaru walczyć z tym człowiekiem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "What are you two whispering about!?\nCome on, let's go right now!",
+      "pl": "Co tam szepczecie!?\nNo, chodźmy już, natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "My... Are you actually going to fight...?",
+      "pl": "Mój... Czy ty naprawdę chcesz walczyć...?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "*sigh*...\nPlease, mister, just <Color:255,200,200,255>lose the fight<Color:Default>...",
+      "pl": "*wzdycha*...\nPanie, proszę, po prostu <Color:255,200,200,255>przegraj tę walkę<Color:Default>..."
+    }
+  ]
+}

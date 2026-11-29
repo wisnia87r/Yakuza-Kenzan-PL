@@ -1,0 +1,67 @@
+{
+  "file": "uid00c001fb.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 114,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Some bandit-lookin' guy cut down this road not too long ago\nwith a little girl in tow.",
+      "pl": "Niedawno przejechał tędy jakiś bandyta z małą dziewczynką."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "He should've been heading to Kiyomizudera.\nThis is the way to Kiyomizudera, right?",
+      "pl": "Miał zmierzać w stronę Kiyomizudery.\nTo jest droga do Kiyomizudery, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yep. Go straight down this road and you'll reach Kiyomizudera.\nIt's dark out, so be careful.",
+      "pl": "Tak. Jedź prosto tą drogą, a dotrzesz do Kiyomizudery.\nJest ciemno, więc uważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I see. Thank you.",
+      "pl": "Rozumiem. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "But once ya reach the entrance, you've still gotta climb uphill for\na while to get to the main hall.",
+      "pl": "Ale nawet jak dojdziesz do bramy, czeka cię jeszcze długa\nwspinaczka\ndo głównej sali."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "There's a reason \"to jump off the stage at Kiyomizu\" is a common\nsaying. It's so high up, you'll get scared just lookin' over the edge.",
+      "pl": "Nie bez powodu mówi się \"skoczyć ze sceny w Kiyomizu\".\nJest tak wysoko,\nże sam widok z krawędzi może przyprawić o dreszcze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You'd better prepare yourself properly before you start climbin',\nor ya might tire out halfway up.",
+      "pl": "Lepiej się odpowiednio przygotuj, zanim zaczniesz się\nwspinać,\ninaczej możesz się zmęczyć w połowie drogi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    }
+  ]
+}

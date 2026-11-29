@@ -1,0 +1,67 @@
+{
+  "file": "uid007c006e.msg",
+  "speakers_hint": [
+    "Servant",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 97,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That boy from the pharmacy might be at the shrine.\nHe seems to like hanging around there.",
+      "pl": "Ten chłopak z apteki może być w pobliżu świątyni.\nWygląda na to, że lubi tam bywać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "<Color:255,200,200,255>Suiten Inari Shrine<Color:Default>, huh?",
+      "pl": "<Color:255,200,200,255>Świątynia Suiten Inari<Color:Default>, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did you see a boy from the pharmacy around here?",
+      "pl": "Widziałeś tu może chłopaka z apteki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oh, Tatsuya-han.",
+      "pl": "Och, Tatsuya-han."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "He came 'round earlier, I think he finished collecting payments\nand went back home...\nDid ya try the pharmacy?",
+      "pl": "Był tu wcześniej, chyba skończył zbierać płatności\ni wrócił do domu...\nSprawdzałeś w aptece?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Yeah.\nI didn't see him on the way here from the pharmacy either.\nDo you have any idea where he might be?",
+      "pl": "Tak.\nNie widziałem go też po drodze z apteki.\nMasz jakieś pojęcie, gdzie może być?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Maybe he's resting at the shrine in the back?\nHe seems to like hanging around there.",
+      "pl": "Może odpoczywa przy świątyni z tyłu?\nWygląda na to, że lubi tam przesiadywać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "<Color:255,200,200,255>Suiten Inari Shrine<Color:Default>, huh?\nAll right, thanks.",
+      "pl": "<Color:255,200,200,255>Świątynia Suiten Inari<Color:Default>, co?\nDobrze, dziękuję."
+    }
+  ]
+}

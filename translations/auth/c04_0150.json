@@ -1,0 +1,121 @@
+{
+  "cutscene": "c04_0150",
+  "par_file": "USRDIR/bin/auth/c04_0150/c04_0150.par",
+  "cmn_par": "C04_0150_cmn.par",
+  "line_count": 14,
+  "word_count": 73,
+  "entries": [
+    {
+      "track_offset": 29084,
+      "index": 0,
+      "start_frame": 205,
+      "end_frame": 250,
+      "en": "What's this?",
+      "pl": "Co to jest?"
+    },
+    {
+      "track_offset": 29084,
+      "index": 1,
+      "start_frame": 255,
+      "end_frame": 361,
+      "en": "A parting gift. Please, take it.",
+      "pl": "Darunek na pożegnanie. Proszę, przyjmij go."
+    },
+    {
+      "track_offset": 29084,
+      "index": 2,
+      "start_frame": 448,
+      "end_frame": 543,
+      "en": "I heard you named your shop \"Tatsuya.\"",
+      "pl": "Słyszałem, że nazwałeś swój sklep „Tatsuya”."
+    },
+    {
+      "track_offset": 29084,
+      "index": 3,
+      "start_frame": 545,
+      "end_frame": 664,
+      "en": "So, I had this tailored for you.\nGo ahead and try it on.",
+      "pl": "Dlatego zleciłem uszycie tego dla ciebie.\nSpróbuj, pasuje."
+    },
+    {
+      "track_offset": 29084,
+      "index": 4,
+      "start_frame": 1210,
+      "end_frame": 1301,
+      "en": "It suits you.",
+      "pl": "Dobrze ci w nim."
+    },
+    {
+      "track_offset": 29084,
+      "index": 5,
+      "start_frame": 1302,
+      "end_frame": 1378,
+      "en": "...Well? Do you like it?",
+      "pl": "...No? Podoba ci się?"
+    },
+    {
+      "track_offset": 29084,
+      "index": 6,
+      "start_frame": 1401,
+      "end_frame": 1446,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 29084,
+      "index": 7,
+      "start_frame": 1473,
+      "end_frame": 1531,
+      "en": "Glad to hear it.",
+      "pl": "Cieszę się."
+    },
+    {
+      "track_offset": 29084,
+      "index": 8,
+      "start_frame": 1534,
+      "end_frame": 1757,
+      "en": "Since you've decided to stay in Gion,\nyou might as well do it in style.",
+      "pl": "Skoro już postanowiłeś zostać w Gion,\nmożesz to zrobić z klasą."
+    },
+    {
+      "track_offset": 29084,
+      "index": 9,
+      "start_frame": 1920,
+      "end_frame": 2061,
+      "en": "That's a lot of baggage.\nAre you heading somewhere?",
+      "pl": "Niezły bagaż.\nWyruszasz gdzieś?"
+    },
+    {
+      "track_offset": 29084,
+      "index": 10,
+      "start_frame": 2062,
+      "end_frame": 2155,
+      "en": "Hm? Oh, yes.",
+      "pl": "Hm? O tak."
+    },
+    {
+      "track_offset": 29084,
+      "index": 11,
+      "start_frame": 2156,
+      "end_frame": 2197,
+      "en": "Where?",
+      "pl": "Gdzie?"
+    },
+    {
+      "track_offset": 29084,
+      "index": 12,
+      "start_frame": 2198,
+      "end_frame": 2254,
+      "en": "I'm going home.",
+      "pl": "Wracam do domu."
+    },
+    {
+      "track_offset": 29084,
+      "index": 13,
+      "start_frame": 2263,
+      "end_frame": 2308,
+      "en": "Eh?",
+      "pl": "E?"
+    }
+  ]
+}

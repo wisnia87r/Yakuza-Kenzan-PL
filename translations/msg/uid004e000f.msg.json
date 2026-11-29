@@ -1,0 +1,115 @@
+{
+  "file": "uid004e000f.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 15,
+  "word_count": 78,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(...Should I give a gift?)",
+      "pl": "(Czy powinienem kupić prezent?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(...How about this?)",
+      "pl": "(A może ten?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...Maybe not.)",
+      "pl": "(Może nie.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(This is a good place to stop, but I've still got plenty of money.\n Should we keep going?)",
+      "pl": "(To dobry moment na przerwę, ale jeszcze mam sporo\npieniędzy.\nMoże pójdziemy dalej?)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(...I'll stay a little longer.)",
+      "pl": "(...Pozostanę jeszcze chwilę.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(...Maybe not.)",
+      "pl": "(...Może jednak nie.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(Now that the game's over, this could be a good place to stop.\n But I've still got plenty of money. Should we keep going?)",
+      "pl": "(Teraz, kiedy gra się skończyła, to mógłby być dobry\nmoment na przerwę.\nAle wciąż mam sporo pieniędzy. Może pójdziemy dalej?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "(...I'll stay a little longer.)",
+      "pl": "(...Pozostanę jeszcze chwilę.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "(...Maybe not.)",
+      "pl": "(...Może jednak nie.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Extend Session",
+      "pl": "Przedłuż grę"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Call It Quits",
+      "pl": "Skończ"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Extend Session",
+      "pl": "Przedłuż grę"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Call It Quits",
+      "pl": "Skończ"
+    }
+  ]
+}

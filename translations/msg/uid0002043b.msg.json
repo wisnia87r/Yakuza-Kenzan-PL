@@ -1,0 +1,508 @@
+{
+  "file": "uid0002043b.msg",
+  "speakers_hint": [
+    "Old Enchanted Swordsmith",
+    "Kiryu"
+  ],
+  "line_count": 71,
+  "word_count": 581,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey.\nSo? Did ya find any enchanted swords?",
+      "pl": "Hej.\nNo co? Znalazłeś jakieś zaczarowane miecze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I only wanna see the enchanted swords I'm lookin' for.\nDon't bother me with anythin' else.",
+      "pl": "Interesują mnie tylko zaczarowane miecze, których\nszukam.\nNie zawracaj mi głowy czymkolwiek innym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Here...",
+      "pl": "Proszę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "The hell's this?\nI'm only interested in enchanted swords, y'know?",
+      "pl": "Co to ma być, do cholery?\nSzukam tylko zaczarowanych mieczy, wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Oh, this is the <Color:255,255,200,255>Drunken Blade<Color:Default>, ain't it?",
+      "pl": "O, to <Color:255,255,200,255>Pijacki Ostrz<Color:Default>, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Drunken Blade?",
+      "pl": "Pijacki Ostrz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "That's right.\nThis sword gets sharper the more you drink.",
+      "pl": "Dokładnie.\nTen miecz staje się ostrzejszy, im więcej wypijesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I drank like a fish when I was makin' this thing...",
+      "pl": "Napiłem się niemało, kiedy go robiłem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Oh, this is the <Color:255,255,200,255>Beckoning Sword<Color:Default>, ain't it?",
+      "pl": "O, to <Color:255,255,200,255>Wzywający Miecz<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Beckoning Sword?",
+      "pl": "Wzywający Miecz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "That's right.\nThis sword has the power to draw evil people toward its owner.",
+      "pl": "Dokładnie.\nTen miecz ma moc przyciągania złych ludzi do swego\nwłaściciela."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "I made it to lure out criminals...\nBut things didn't really go as planned...",
+      "pl": "Stworzyłem go, żeby zwabić przestępców...\nAle sprawy nie poszły po myśli..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Oh, this is the <Color:255,255,200,255>Greedy Katana<Color:Default>, ain't it?",
+      "pl": "O, to <Color:255,255,200,255>Chciwy Katana<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Greedy Katana?",
+      "pl": "Chciwy Katana?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "That's right.\nThis sword gets sharper in exchange for your money.",
+      "pl": "Dokładnie.\nTen miecz staje się ostrzejszy w zamian za twoje\npieniądze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "I made it so even weak people could protect themselves...\nBut in the end, it was abused by a few rich folks...",
+      "pl": "Stworzyłem go, żeby nawet słabeusze mogli się bronić...\nAle ostatecznie został wykorzystany przez kilku\nbogaczy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Oh, this is the <Color:255,255,200,255>Mortal Blade<Color:Default>, ain't it?",
+      "pl": "Oho, to <Color:255,255,200,255>Śmiertelny Ostrz<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Mortal Blade?",
+      "pl": "Śmiertelny Ostrz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "That's right.\nThis sword gets sharper when its owner is in a weakened state.",
+      "pl": "Tak jest.\nTen miecz staje się ostrzejszy, gdy jego właściciel jest\nosłabiony."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Oh, this is the <Color:255,255,200,255>Bassarimaru<Color:Default>, ain't it?",
+      "pl": "Oho, to <Color:255,255,200,255>Bassarimaru<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Bassarimaru?",
+      "pl": "Bassarimaru?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "That's right.\nThis one embodies the idea that the best defense is a good\noffense.",
+      "pl": "Tak jest.\nTen miecz uosabia zasadę, że najlepszą obroną jest atak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "The one who wields it forgets all about defending.\nAll they can do is attack.",
+      "pl": "Kto go dzierży, zapomina o obronie.\nMoże tylko atakować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "There's five enchanted swords in total.\nI'm countin' on ya.",
+      "pl": "Jest w sumie pięć zaczarowanych mieczy.\nLiczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "If you gather 'em all, I'll forge the strongest sword for you in\nexchange.",
+      "pl": "Jeśli je wszystkie zbierzesz, wykuję dla ciebie\nnajpotężniejszy miecz w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "That leaves... four more, then.\nI'm countin' on ya.",
+      "pl": "Zostają więc... cztery.\nLiczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Bring me all five, and I'll forge the strongest sword for you in\nreturn.",
+      "pl": "Przynieś mi wszystkie pięć, a wykuję dla ciebie\nnajpotężniejszy miecz w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "That leaves... three more, then.\nI'm countin' on ya.",
+      "pl": "Zostają więc... trzy.\nLiczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Bring me all five, and I'll forge the strongest sword for you in\nreturn.",
+      "pl": "Przynieś mi wszystkie pięć, a wykuję dla ciebie\nnajpotężniejszy miecz w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "That leaves... two more, then.\nI'm countin' on ya.",
+      "pl": "Zostają więc... dwa.\nLiczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "Bring me all five, and I'll forge the strongest sword for you in\nreturn.",
+      "pl": "Przynieś mi wszystkie pięć, a wykuję dla ciebie\nnajpotężniejszy miecz w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "That leaves... one more, then.\nI'm countin' on ya.",
+      "pl": "Zostaje... jeszcze jeden, zatem.\nLiczę na ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "Bring me all five, and I'll forge the strongest sword for you in\nreturn.",
+      "pl": "Przynieś mi wszystkie pięć, a wykuję dla ciebie\nnajpotężniejszy miecz w zamian."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Right.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "With this, I've finally gathered all hundred swords.\nI'm truly in your debt.",
+      "pl": "Dzięki temu zebrałem wreszcie wszystkie sto mieczy.\nJestem ci naprawdę wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "Once I get rid of these, I can finally close this chapter as a\nblacksmith.",
+      "pl": "Kiedy się ich pozbędę, będę mógł zamknąć ten rozdział jako\nkowal."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "Glad to hear it, old man.",
+      "pl": "Cieszę się, staruszku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "Mhm.\n...Ah, that's right. I owe you my thanks.\nHere, take this.",
+      "pl": "Mhm.\n...Ach, tak. Jestem ci winien podziękowania.\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "You got the <Color:255,255,200,255>Blood Storm<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Krwawą Burzę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "What's this...?",
+      "pl": "Co to...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "It's the last enchanted sword I ever made.",
+      "pl": "To ostatni zaczarowany miecz, jaki kiedykolwiek\nstworzyłem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "I thought you wanted to get rid of all of them...\nYou sure about this, old man?",
+      "pl": "Myślałem, że chcesz się ich wszystkich pozbyć...\nJesteś pewien, staruszku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Yeah, it's fine.\nIf it's you, I know it'll be in good hands.",
+      "pl": "Tak, nie ma problemu.\nJeśli to ty, wiem, że będzie w dobrych rękach."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "So I'm entrustin' you with my final masterpiece.",
+      "pl": "Zatem powierzam ci moje ostatnie arcydzieło."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "...All right.\nI'll gladly accept it.",
+      "pl": "...Dobrze.\nZ przyjemnością je przyjmę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "Well then... I'm headin' back to my hometown.",
+      "pl": "No dobrze... wracam do rodzinnego miasta."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "Feel free to look me up anytime, if you ever come to Obama.\nYou'll be welcome.",
+      "pl": "Jeśli kiedyś zawitasz do Obamy, śmiało mnie odwiedź.\nZawsze będziesz mile widziany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "I will, thanks.\nTake care.",
+      "pl": "Odwiedzę, dziękuję.\nŻegnaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "Well then, this is goodbye.\n'Til next time!",
+      "pl": "No cóż, to na razie.\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 89,
+      "en": "Oh, this is the <Color:255,255,200,255>Nue Slayer<Color:Default>, ain't it?",
+      "pl": "Oho, to <Color:255,255,200,255>Niszczyciel Nue<Color:Default>, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 90,
+      "en": "...Nue Slayer?",
+      "pl": "...Niszczyciel Nue?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 91,
+      "en": "That's right.\nSome people say this sword's enchanted, but it isn't.",
+      "pl": "Tak jest.\nNiektórzy mówią, że ten miecz jest zaczarowany, ale tak\nnie jest."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 92,
+      "en": "I'm afraid I'll have to give this back to you.\nDo you have any other swords to show me?",
+      "pl": "Obawiam się, że będę musiał go panu zwrócić.\nCzy ma pan może inne miecze do pokazania?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 93,
+      "en": "You retrieved the <Color:255,255,200,255>Nue Slayer<Color:Default>.",
+      "pl": "Odzyskałeś <Color:255,255,200,255>Niszczyciel Nue<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 99,
+      "en": "Here.",
+      "pl": "Proszę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 100,
+      "en": "Oh, this is the <Color:255,255,200,255>Blood Storm<Color:Default>, ain't it?",
+      "pl": "Oho, to <Color:255,255,200,255>Burza Krwi<Color:Default>, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 101,
+      "en": "...Blood Storm?",
+      "pl": "...Burza Krwi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 102,
+      "en": "That's right.\nWell, it's a long story, this is an enchanted sword but it's not\nwhat I'm looking for.",
+      "pl": "Tak jest.\nNo cóż, to długa historia. Miecz jest zaczarowany, ale nie\nto, czego szukam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 103,
+      "en": "I'm afraid I'll have to give this back to you.\nDo you have any other swords to show me?",
+      "pl": "Będę musiał go panu zwrócić.\nCzy ma pan może inne miecze do pokazania?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 104,
+      "en": "You retrieved the <Color:255,255,200,255>Blood Storm<Color:Default>.",
+      "pl": "Odzyskałeś <Color:255,255,200,255>Burzę Krwi<Color:Default>."
+    }
+  ]
+}

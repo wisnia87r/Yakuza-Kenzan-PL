@@ -1,0 +1,254 @@
+{
+  "file": "uid000203b2.msg",
+  "speakers_hint": [
+    "Togarashi Girl",
+    "Togarashi Girl's Father",
+    "Kiryu",
+    "0",
+    "Customer",
+    "010203ae",
+    "dummy"
+  ],
+  "line_count": 34,
+  "word_count": 445,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Super hot and spicy togarashi~♪\nThey're so yummy~ Come and buy some~♪",
+      "pl": "Ostre jak diabli togarashi~♪\nTak pyszne~ Chodźcie, kupujcie~♪"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "We're selling a new and improved togarashi poultice!\nIt warms ya up and helps relieve all kinds of body pain,\nthanks to the power of togarashi!",
+      "pl": "Mamy nowy, ulepszony okład z togarashi!\nRozgrzewa i pomaga złagodzić wszelki ból ciała,\ndzięki mocy togarashi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Well, if it isn't the togarashi-selling father and daughter.\nHow's your back? Looks to me like you're all healed up.",
+      "pl": "...O, witajcie, ojciec z córką, handlujący togarashi.\nJak tam twój kręgosłup? Wygląda na to, że już\ncałkowicie wyzdrowiał."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Heya! We really owe you for everythin' you've done.\nThanks to that togarashi poultice, my back's good as new.\nI've made a full recovery, so now I'm back sellin'.",
+      "pl": "Hej! Jesteśmy ci bardzo wdzięczni za wszystko, co dla nas\nzrobiłeś. Dzięki temu okładowi z togarashi mój kręgosłup jest\njak nowy. Całkowicie wyzdrowiałem i znów mogę handlować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "What's more, we learned how to make 'em from that inventor fella.\nAnd I gotta say, they're sellin' like crazy!",
+      "pl": "Co więcej, nauczyliśmy się robić je od tego wynalazcy.\nI muszę powiedzieć, że rozchodzą się w mgnieniu oka!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Mister, this is for you, as a thank-you.\nIf you're ever sore, just put it on and you'll feel better in no time.",
+      "pl": "Panie, to dla pana, jako podziękowanie.\nJeśli kiedykolwiek będzie pan obolały, wystarczy go\nprzyłożyć, a poczuje się pan lepiej w mgnieniu oka."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Togarashi Poultice<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Okład z Togarashi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "We're so grateful for your help, Samurai-han.\nThanks to those togarashi poultices, I've not only gotten rid of\nmy back pain, but I've earned some money too!",
+      "pl": "Jesteśmy tak wdzięczni za twoją pomoc, Samuraju-han.\nDzięki tym okładom z togarashi nie tylko pozbyłem się\nbólu kręgosłupa, ale i zarobiłem trochę pieniędzy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "My dad's back got all better thanks to you, Mister.\nThank ya so much!",
+      "pl": "Mój ojciec wyzdrowiał dzięki tobie, panie.\nBardzo ci dziękujemy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Thanks for savin' me the other day!\nMy dad said he wants to thank ya proper.",
+      "pl": "Dziękujemy, że uratowałeś nas kilka dni temu!\nMój ojciec powiedział, że chce ci porządnie podziękować."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "So, will ya come to our house?",
+      "pl": "Więc, czy przyjdziesz do naszego domu?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Ah! You're the man who saved me from those scary men the\nother day!",
+      "pl": "Ach! To ty jesteś tym mężczyzną, który uratował mnie\nprzed\ntymi strasznymi ludźmi kilka dni temu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "You look like you're doing well.\nIs business going all right?",
+      "pl": "Wyglądasz na osobę dobrze się mającą.\nCzy interesy idą dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Hmm... I dunno. My sales skills are still kinda rough, so they\nain't sellin' like I want 'em to.",
+      "pl": "Hmm... Nie wiem. Moje umiejętności sprzedażowe są jeszcze\ntrochę słabe, więc nie sprzedają się tak, jak bym chciała."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "By the way, don't you have any parents?",
+      "pl": "A czy masz rodzinę?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Mm-hm, I do.\nMy mom's gone, she died. But my dad's still around.",
+      "pl": "Tak, mam.\nMoja mama już nie żyła. Ale mój ojciec jeszcze żyje."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "You have a dad...?\nBut you're the only one working here. Where is he?",
+      "pl": "Masz ojca...?\nA ty pracujesz tutaj sama. Gdzie on jest?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "My dad hurt his back real bad, so he can't stand up.\nHe's stuck in bed, so I'm workin' in his place.",
+      "pl": "Mój ojciec poważnie uszkodził sobie kręgosłup i nie może\nwstać. Jest przykuty do łóżka, więc pracuję za niego."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "I see. That's tough.\nI hope your dad gets better soon.",
+      "pl": "Rozumiem. To trudne.\nMam nadzieję, że twój ojciec szybko wyzdrowieje."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "...Oh yeah! Hey, listen! I told my dad about how ya helped me.\nAnd he said he wants to thank ya proper.",
+      "pl": "...O tak! Słuchaj! Powiedziałam ojcu, jak mi pan pomógł.\nI on chce panu porządnie podziękować."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "So, Mister, will ya come to our house?",
+      "pl": "Więc, panie, czy zechce pan odwiedzić nasz dom?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "...Sorry, but I'll have to pass.",
+      "pl": "...Przepraszam, ale nie mogę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Huh~!? Aww, really? That's too bad...\nIt'd be rude to keep askin' ya, so I'll give up for now.\nBut if ya change your mind, come talk to me again!",
+      "pl": "Hu?! Naprawdę? To szkoda...\nNie będę pana więcej namawiała, więc na razie odpuszczam.\nAle jeśli zmieni pan zdanie, proszę do mnie wrócić!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "...Sure. Take me to your house.",
+      "pl": "...Dobrze. Zaprowadź mnie do swojego domu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Really~? I'm so happy!\nOkay, follow me~!",
+      "pl": "Naprawdę~? Jestem taka szczęśliwa!\nDobrze, proszę za mną~!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Super tingly and spicy togarashi~♪\nThey're so yummy~ Come and buy some~♪",
+      "pl": "Pikantne, rozgrzewające togarashi~♪\nSą takie pyszne~ Kupcie trochę~♪"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Gimme some of those togarashi, would ya?\nThis spiciness gets my appetite goin', so I use 'em all the time\nas a secret ingredient in my cookin'.",
+      "pl": "Daj mi trochę tego togarashi, proszę.\nTa ostrość rozbudza apetyt, więc często używam go\njako sekretnego składnika w moich potrawach."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Here ya go!",
+      "pl": "Proszę bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Come back soon!",
+      "pl": "Wracajcie wkrótce!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Go",
+      "pl": "Idź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Go",
+      "pl": "Nie odchodź"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Go",
+      "pl": "Idź"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Go",
+      "pl": "Nie idź"
+    }
+  ]
+}

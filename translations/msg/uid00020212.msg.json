@@ -1,0 +1,499 @@
+{
+  "file": "uid00020212.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "010204ea",
+    "Omayu",
+    "Waseya Okami",
+    "010202d0",
+    "dummy",
+    "Kamuro"
+  ],
+  "line_count": 69,
+  "word_count": 739,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I got it. Is this what you wanted?",
+      "pl": "Rozumiem. Czy o to chodziło?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You handed over the <Color:255,255,200,255>Red Hairpiece<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Czerwoną Ozdobę do Włosów<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Wow! Thank you so much!\nThe okami is gonna love this!",
+      "pl": "Och! Bardzo dziękuję!\nOkami będzie zachwycona!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Oh, Omayu. What're you doing here?\nYer not skipping your lessons, are ya?",
+      "pl": "Oho, Omayu. Co ty tu robisz?\nNie opuszczasz lekcji, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Ah! Okami!\nUmm... Happy birthday!\nHere, this is for you!",
+      "pl": "Ach! Okami!\nUmm... Wszystkiego najlepszego!\nProszę, to dla ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Eh! R-Really!?\n...You remembered?\nI'm so happy... Thank you.",
+      "pl": "Ech! N-Naprawdę!?\n...Pamiętałaś?\nJestem taka szczęśliwa... Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Wow, such a cute hairpiece!\n...It's been a while since I've felt this happy.",
+      "pl": "Wow, jaka urocza ozdoba do włosów!\n...Dawno nie czułam takiej radości."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Ehehe. Yes! She likes it!",
+      "pl": "Ehehe. Tak! Jej się podoba!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Glad to hear it.",
+      "pl": "Cieszę się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Omayu... who's this gentleman?",
+      "pl": "Omayu... a kto to jest ten pan?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Ehehe. This guy here went all the way to Rakugai to buy that\nhairpiece for you!",
+      "pl": "Ehehe. Ten pan specjalnie pojechał do Rakugai, żeby kupić\ntę ozdobę dla ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "My! All the way to Rakugai...\nI'm sorry this girl caused ya so much trouble...",
+      "pl": "Mój! Aż do Rakugai...\nPrzepraszam, że ta dziewczyna sprawiła ci tyle\nkłopotów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "No, don't worry about it.",
+      "pl": "Nie martw się o to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "No, no, you've made me so happy today.\nI can't let ya go away empty-handed.\nHere, take this.",
+      "pl": "Nie, nie, dziś mnie bardzo uszczęśliwiłeś.\nNie mogę pozwolić, żebyś odszedł z pustymi rękami.\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got a <Color:255,255,200,255>Gold Plate<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Złotą Talerz<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Really, thank ya so much.\nNow, Omayu. Thank this man properly, too.",
+      "pl": "Naprawdę, bardzo dziękuję.\nTeraz, Omayu, też podziękuj temu panu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Yes. Thank you for buying that hairpiece and for reading\nher diary and^",
+      "pl": "Tak. Dziękuję za zakup tej ozdoby do włosów i za\nprzeczytanie jej pamiętnika i^"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "...Ya read my diary?\n...Omayu ...What do ya mean by that?",
+      "pl": "...Przeczytałaś mój pamiętnik?\n...Omayu... Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Eh... Uh, well, um...\nS-Sorry!!",
+      "pl": "Ech... Umm, no cóż, um...\nPrzepraszam!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "H-Hey! Get back here! Omayuuu!!",
+      "pl": "H-Hej! Wróć tutaj! Omayuuu!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "You got 1,500 EXP.",
+      "pl": "Zyskałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, you work at this place, right?\nEver seen this book before?\nI found it lying on the ground earlier...",
+      "pl": "Hej, pracujesz w tym miejscu, prawda?\nWidziałaś kiedyś tę książkę?\nZnalazłem ją leżącą na ziemi wcześniej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Ah! That's the okami's diary!\nShe was freaking out when she lost it the other day, it's definitely\nhers!",
+      "pl": "Ach! To pamiętnik okami!\nBardzo się martwiła, kiedy go zgubiła, na pewno jej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I see.\nWell, you can go give it back to her now.",
+      "pl": "Rozumiem.\nNo to możesz ją teraz oddać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You handed over the <Color:255,255,200,255>Red Book<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Czerwoną Księgę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Okay.\n...Hey, mister. Did you read it?",
+      "pl": "Dobrze.\n...Hej, panie. Przeczytał pan ją?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I-I didn't... I mean, I skimmed through it, but not a lot.\nI don't know any details.",
+      "pl": "Ja... nie... To znaczy, przejrzałem ją pobieżnie, ale\nniewiele zrozumiałem.\nNie znam żadnych szczegółów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Oh... Then...\nSay... could you read it for me?\nI... can't really read well yet...",
+      "pl": "Och... W takim razie...\nPowiedz... mógłbyś przeczytać ją dla mnie?\nJa... jeszcze nie potrafię zbyt dobrze czytać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "But... reading someone's diary without permission is...",
+      "pl": "Ale... czytanie czyjegoś pamiętnika bez pozwolenia to..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Please! I love the okami, but she's been super strict lately...\nI'm scared she might hate me now...",
+      "pl": "Proszę! Kocham okami, ale ostatnio jest bardzo surowa...\nBoję się, że może mnie teraz nienawidzić..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "That's why I wanna know how she really feels...\nC'mon, please!",
+      "pl": "Dlatego chcę wiedzieć, co naprawdę czuje...\nNo proszę, przeczytaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "No matter the reason, you shouldn't read someone's diary.",
+      "pl": "Niezależnie od powodu, nie powinieneś czytać czyjegoś\npamiętnika."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "...I see. ...You're right.\nSorry. I'll go and give it back to her.\n...Bye.",
+      "pl": "...Rozumiem. ...Masz rację.\nPrzepraszam. Oddam to jej.\n...Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Fine. I'll read it for you.",
+      "pl": "Dobrze. Przeczytam ją dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Thank you! My name is Omayu, by the way...\nIs there anything about me in it?",
+      "pl": "Dziękuję! Nazywam się Omayu, nawiasem mówiąc...\nCzy jest w niej coś na mój temat?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "Omayu, Omayu...\n...Found it. The other day... [Regarding Omayu]",
+      "pl": "Omayu, Omayu...\n...Znalazłem. Ostatnio... [Dotyczy Omayu]"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Huh!? Read it, read it!\n...I knew it, she's probably mad at me.",
+      "pl": "Co!? Czytaj, czytaj!\n...Wiedziałam, pewnie na mnie zła."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "\"Today was practice day.\nOmayu's movements were sloppy, so I scolded her harshly.\"",
+      "pl": "\"Dziś były ćwiczenia.\nRuchy Omayu były niedbałe, więc ją surowo upomniałem.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "\"She still has a long way to go.\nWho knows when she'll finally be ready to stand on her own...\nJust thinking about it gives me a headache.\"",
+      "pl": "\"Ma jeszcze długą drogę do przebycia. Kto wie, kiedy wreszcie\nbędzie potrafiła stanąć na własnych nogach... Samo o tym\npomyślenie powoduje ból głowy.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "...I knew it, I... I'm just a burden after all...",
+      "pl": "...Wiedziałam, jestem tylko ciężarem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "\"But I believe that girl has what it takes to make it big in the future.\"",
+      "pl": "\"Lecz wierzę, że ta dziewczyna ma zadatki na wielką\nprzyszłość.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Huh...?",
+      "pl": "Hmm...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "\"I expect so much from her, because of that I end up being\nharder on her than the others.\"",
+      "pl": "\"Spodziewam się po niej wiele, dlatego też bywam dla niej\nsurowszy niż dla innych.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "\"I might've gone too far today.\nI hope she isn't too discouraged.\"",
+      "pl": "\"Może dziś przesadziłem.\nMam nadzieję, że się nie zniechęci.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "Sounds like your okami has high hopes for you.\n...Better step up your game, kid.",
+      "pl": "Wygląda na to, że twoja okami pokłada w tobie duże\nnadzieje.\n...Lepiej się postaraj, dziewczyno."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "...Yeah! I'll work hard, for her sake!",
+      "pl": "...Tak! Będę ciężko pracować dla niej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "...Hm? Wait, there's more.",
+      "pl": "...Hm? Poczekaj, jest jeszcze coś."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "\"While that girl grows stronger each day, I just keep getting older.\nAnd my birthday is coming up soon too...\"",
+      "pl": "\"Podczas gdy ta dziewczyna z dnia na dzień staje się\nsilniejsza, ja tylko się starzeję. I zbliża się też niedługo\ndzień moich urodzin...\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Yeah. Today is actually her birthday.",
+      "pl": "Tak. Dzisiaj właśnie są jej urodziny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Oh. Are you planning to give her something?",
+      "pl": "Och. Masz coś dla niej w planach?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "...I really wanna get her a <Color:255,200,200,255>Red Hairpiece<Color:Default>.\nPeople say it was made by a really famous artisan.",
+      "pl": "...Naprawdę chciałabym kupić jej <Color:255,200,200,255>Czerwoną Ozdobę do\nWłosów<Color:Default>.\nMówią, że wykonał ją bardzo słynny rzemieślnik."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "She loves red, so I'm sure she'd be really happy about it...",
+      "pl": "Ona uwielbia czerwień, więc jestem pewna, że będzie\nz niej bardzo zadowolona..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "But they only sell it at the <Color:255,200,200,255>Arigataya<Color:Default> in Rakugai.",
+      "pl": "Ale sprzedają ją tylko w <Color:255,200,200,255>Arigataya<Color:Default> w Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "<Color:255,200,200,255>The Arigataya<Color:Default> in Rakugai...\n...There's no way a little kamuro like you could just go and buy it.",
+      "pl": "<Color:255,200,200,255>Arigataya<Color:Default> w Rakugai...\n...Nie ma mowy, żeby taki urwis jak ty mógł tam po prostu\npójść i coś kupić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Yeah... I've been saving up my allowance bit by bit.\nI think I have enough money now...",
+      "pl": "Tak... Odłożyłam trochę kieszonkowego.\nMyślę, że mam już wystarczająco..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "(What should I do... Maybe I should go buy it for her...?)",
+      "pl": "(Co powinienem zrobić... Może powinienem kupić to dla\nniej...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "*sigh*... If only I could go to Rakugai myself...\nOh well, I'll just have to think of another gift.\nThanks for reading the diary. See ya!",
+      "pl": "*wzdycha*... Gdybym tylko mogła sama pójść do Rakugai...\nNo cóż, będę musiała pomyśleć o innym prezencie.\nDziękuję za przeczytanie pamiętnika. Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Guess I have no choice. I'll go buy it for you.",
+      "pl": "Wygląda na to, że nie mam wyboru. Kupię to dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Really!? Thank you!! Yay!\nHere, it's all the money I've saved up.",
+      "pl": "Naprawdę!? Dziękuję ci bardzo!! Juhu!\nProszę, to wszystkie pieniądze, które odłożyłam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "You got <Color:255,255,200,255>3000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>3000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Use that to buy the <Color:255,200,200,255>Red Hairpiece<Color:Default>.\nI think it's sold at the <Color:255,200,200,255>Arigataya<Color:Default> in Rakugai.",
+      "pl": "Wykorzystaj to na zakup <Color:255,200,200,255>Czerwonej Spinki do Włosów<Color:Default>.\nMyślę, że jest sprzedawana w <Color:255,200,200,255>Arigataya<Color:Default> w Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "The <Color:255,200,200,255>Arigataya<Color:Default>. Got it.",
+      "pl": "<Color:255,200,200,255>Arigataya<Color:Default>. Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Thank you so much! I'll wait for you here!",
+      "pl": "Dziękuję bardzo! Poczekam tutaj na pana!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "The <Color:255,200,200,255>Red Hairpiece<Color:Default> is sold at the <Color:255,200,200,255>Arigataya<Color:Default> in Rakugai.\nGood luck!",
+      "pl": "<Color:255,200,200,255>Czerwona Spinka do Włosów<Color:Default> jest sprzedawana w <Color:255,200,200,255>Arigataya<Color:Default>\nw Rakugai.\nPowodzenia!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Read It",
+      "pl": "Przeczytaj to"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy It",
+      "pl": "Kup to"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No way.",
+      "pl": "Nie ma mowy."
+    }
+  ]
+}

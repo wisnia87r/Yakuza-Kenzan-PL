@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000002.msg",
+  "speakers_hint": [
+    "Foul-Mouthed Bushi"
+  ],
+  "line_count": 6,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The hell are you looking at!?\nHuh, asshole!?",
+      "pl": "Na co się gapisz!?\nCo, śmiałek?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'll bring you to justice for that rude stare!!!!!",
+      "pl": "Zapłacisz za ten bezczelny wzrok!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "S-Shit! I lost...",
+      "pl": "K-Kichy! Przegrałem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Well, I'll be taking my leave now...!!",
+      "pl": "No to spadam...!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I lost...",
+      "pl": "Przegrałem..."
+    }
+  ]
+}

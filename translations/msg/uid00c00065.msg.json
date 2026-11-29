@@ -1,0 +1,222 @@
+{
+  "file": "uid00c00065.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Monk",
+    "Man"
+  ],
+  "line_count": 30,
+  "word_count": 180,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I got your things back.",
+      "pl": "Odzyskałem twoje rzeczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You handed over the <Color:255,255,200,255>Monk's Bag<Color:Default>.",
+      "pl": "Przekazałem ci <Color:255,255,200,255>Torba Mnicha<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Oh, thank you very much!",
+      "pl": "Och, bardzo ci dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hm? Agh, the bag's been opened.\nThe thief must've rummaged through it.\n...Um...",
+      "pl": "Hm? Ojej, torba jest otwarta.\nZłodziej musiał w niej przeszukać.\n...Ech..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...What's inside it is...",
+      "pl": "...A w środku znajdowało się..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Right... it's hair that belonged to renowned monks before they\nfirst shaved their heads and entered the faith.",
+      "pl": "Tak... to włosy słynnych mnichów, które strzygli przed\nprzystąpieniem do zakonu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "So, it's not a wig?",
+      "pl": "Czyli to nie peruka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Hahaha!\nCome on, of course not. No way!",
+      "pl": "Hahaha!\nNo co ty! Oczywiście, że nie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Anyway, let me thank you properly with this.",
+      "pl": "W każdym razie, pozwól, że ci to jakoś wynagrodzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You got a <Color:255,255,200,255>Wizard Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Mędrca<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Well, goodbye for now...",
+      "pl": "No dobrze, na razie do widzenia..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Get that thief!\nHe's wearing a black hood and black clothes!",
+      "pl": "Dogoń tego złodzieja!\nMa czarny kaptur i czarne ubrania!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey, can you catch the man who stole my bag?\nHe's wearing a black hood and black clothes!",
+      "pl": "Hej, czy możesz złapać człowieka, który ukradł moją\ntorbę?\nMa czarny kaptur i czarne ubrania!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Great, thank you so much!",
+      "pl": "Świetnie, bardzo ci dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Sorry, but I don't have time to help you.",
+      "pl": "Przepraszam, ale nie mam czasu ci pomagać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Oh, I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Oof!",
+      "pl": "Auu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "S-Someone!\nStop that man!",
+      "pl": "Pomocy!\nZłapcie tego człowieka!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "...Tch.",
+      "pl": "Tfu."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "You there! Please catch that man! He stole my bag!\nHe's wearing a black hood and black clothes!",
+      "pl": "Hej ty! Proszę, dogoń tego człowieka! Skradł mi torbę!\nMa czarny kaptur i czarne ubrania!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Great, thank you so much!",
+      "pl": "Wspaniale, bardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Sorry, but I don't have time to help you.",
+      "pl": "Przepraszam, ale nie mam czasu ci pomagać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Oh, I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    }
+  ]
+}

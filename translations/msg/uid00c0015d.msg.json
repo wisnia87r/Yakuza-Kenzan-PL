@@ -1,0 +1,81 @@
+{
+  "file": "uid00c0015d.msg",
+  "speakers_hint": [
+    "Musashi",
+    "Poor Man"
+  ],
+  "line_count": 10,
+  "word_count": 126,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Excuse me. Which way is it to the main gate of Gion?",
+      "pl": "Przepraszam, którędy jest brama główna Gion?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Huh? You plan on going to Gion?",
+      "pl": "Co? Zamierzasz iść do Gion?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "If you follow this path straight ahead, you'll reach Rakugai.\nAt the very north of Rakugai, there's a street called Shijo Avenue.\nWalk along that street, and you'll find the main gate of Gion.",
+      "pl": "Idź prosto tą ścieżką, a dotrzesz do Rakugai. W samym\npółnocnym krańcu Rakugai znajduje się ulica Shijo-dori.\nPodążaj nią, a znajdziesz główną bramę Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Gion's surrounded by a moat and high walls.\nYou can't get in or out except through that gate.",
+      "pl": "Gion jest otoczony fosą i wysokimi murami.\nNie da się tam wejść ani wyjść inaczej niż przez tę\nbramę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Got it. Thank you.",
+      "pl": "Rozumiem. Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...But, do you have enough money?",
+      "pl": "...Ale czy masz wystarczająco pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Huh? What does money have to do with it?",
+      "pl": "Co? Co pieniądze mają do tego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Money is everything in Gion.\nThe guards won't even let you in without it.",
+      "pl": "Pieniądze to podstawa w Gion.\nStrażnicy nawet cię nie wpuszczą bez nich."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Even if we dream of going to Gion someday, it's a place poor folks\nlike us will never get to experience.",
+      "pl": "Nawet jeśli marzymy o odwiedzeniu Gion kiedyś, to jest to\nmiejsce, którego\nmy, ubodzy ludzie, nigdy nie doświadczymy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

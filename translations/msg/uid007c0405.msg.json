@@ -1,0 +1,46 @@
+{
+  "file": "uid007c0405.msg",
+  "speakers_hint": [
+    "Mysterious Assassin",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 58,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "We've come to take your life...",
+      "pl": "Przyszliśmy po twoje życie…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Who the hell are you guys?\nYou think you can make a name for yourselves by killing me?",
+      "pl": "Kim jesteście do diabła?\nMyślicie, że zyskacie sławę, zabijając mnie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "We have business with the likes of you.\nNow get out of our way, or we'll show you no mercy!",
+      "pl": "Mamy z wami interesy.\nZejdźcie nam z drogi, albo nie będziecie mieli litości!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What!?\nDon't tell me you're going after this old man...?",
+      "pl": "Co!?\nNie powiadajcie, że chcecie się pozbyć tego starca…?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Enough questions!\nNow die!",
+      "pl": "Dosyć pytań!\nUmieraj!"
+    }
+  ]
+}

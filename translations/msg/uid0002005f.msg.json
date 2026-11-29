@@ -1,0 +1,155 @@
+{
+  "file": "uid0002005f.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Concerned Man",
+    "Wakamatsu",
+    "Ageya Master",
+    "Okami",
+    "dummy"
+  ],
+  "line_count": 20,
+  "word_count": 226,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, what's all the commotion about?",
+      "pl": "Hej, co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ah, it's you, Tatsuya-san.\nIt seems one of the yujo here has taken ill.",
+      "pl": "Ach, to ty, Tatsuya-san.\nWygląda na to, że jedna z yujo tu zachorowała."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A yujo's sick, is that it...?\nWhy are there so many people here then?",
+      "pl": "Yujo jest chora, tak...? \nCzemu jest tu tyle ludzi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's the thing... apparently the illness is the result of some kind\nof mysterious, rare disease...",
+      "pl": "Właśnie o to chodzi... najwyraźniej choroba jest wynikiem\njakiejś\ndziwnej, rzadkiej choroby..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Rare disease?",
+      "pl": "Rzadkiej choroby?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yeah.\nThat's what Wakamatsu, the doctor they call the best in all of\nGion, told us. If he says it, it's true.",
+      "pl": "Tak. Tak powiedział Wakamatsu, lekarz, którego uważają za\nnajlepszego we wszystkim Gion. Jeśli on tak mówi, to prawda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "What? Wakamatsu...?",
+      "pl": "Co? Wakamatsu...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "If ya listen real carefully, you can make out what they're saying\ninside. Try it yourself.",
+      "pl": "Jeśli dobrze posłuchasz, możesz usłyszeć, co mówią\nw środku. Spróbuj sam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "(...I actually can hear them.)",
+      "pl": "(...Rzeczywiście, coś słyszę.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...Ah... W'ahhhhh...!",
+      "pl": "...Ach... W'ahhhhh...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Hey! We've paid a fortune for your services!\nHurry up and do something about this!",
+      "pl": "Hej! Zapłaciliśmy krocie za twoje usługi!\nPosuwaj się i zrób coś z tym!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "P-Please, talking like that won't help anything...\nI have no idea what to do...\nT-This must be some kind of rare disease...!",
+      "pl": "P-Proszę, takie słowa nic nie pomogą...\nNie mam pojęcia, co robić...\nT-To musi być jakaś rzadka choroba...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "If anything happens to this girl, you'll have to answer to me!\n...She's the pride and joy of our ageya, I'll have ya know!",
+      "pl": "Jeśli coś się stanie z tą dziewczyną, będziesz mi za to\nodpowiadał!\n...Jest dumą i radością naszego ageya, wiesz to!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Y-Yes Maaaaaaaaaaaa'am...!",
+      "pl": "T-Tak, Pani...!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "(...Sounds like Wakamatsu's in over his head.\n But maybe Ken-san would be able to cure her...!)",
+      "pl": "(...Wygląda na to, że Wakamatsu jest przerażony.\n Ale może Ken-san byłby w stanie ją wyleczyć...!)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "(I wonder if Ken-san has already left Gion...\n What should I do...?)",
+      "pl": "(Zastanawiam się, czy Ken-san już opuścił Gion...\nCo powinienem zrobić...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "(Ken-san has probably already left Gion...\n Besides, it's not my place to get involved...)",
+      "pl": "(Ken-san prawdopodobnie już opuścił Gion...\nPoza tym, nie ma mnie w tym nic do rzeczy...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "(Where could Ken-san be...?\n I'll start at the sushiya where I first found him...)",
+      "pl": "(Gdzie może być Ken-san...?\nZacznę od sushiya, gdzie go po raz pierwszy\nspotkałem...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Look For Ken-san",
+      "pl": "Szukaj Ken-san"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Look, Just Leave It",
+      "pl": "Nie szukaj, zostaw to."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "file": "uid004c000a.msg",
+  "speakers_hint": [],
+  "line_count": 23,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000a.msg選択肢です。",
+      "pl": "To jest opcja."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "uid004c000a.msg選択肢２です。",
+      "pl": "To jest opcja 2."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "uid004c000a.msg選択肢３です。",
+      "pl": "To jest opcja 3."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "uid004c000a.msg選択肢４です。",
+      "pl": "To jest opcja 4."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "uid004c000a.msgりんご",
+      "pl": "Jabłko"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000a.msgバナナ",
+      "pl": "Banan"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "uid004c000a.msgアップルジュース",
+      "pl": "Sok jabłkowy"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000a.msgババナジュース",
+      "pl": "Sok bananowy"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "uid004c000a.msgミックスジュース",
+      "pl": "Sok mieszany"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "uid004c000a.msgとりあえず選択肢のテストです",
+      "pl": "Na razie to tylko test opcji."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000a.msgこの位の文字数のものはでるでしょう",
+      "pl": "Taka ilość tekstu powinna się zmieścić."
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "uid004c000a.msgまぁひとまずこんなかんじで",
+      "pl": "Na razie tyle, zobaczymy, jak to wygląda."
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "uid004c000a.msgみてみましょうか",
+      "pl": "Przyjrzyjmy się."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "uid004c000a.msg１行目",
+      "pl": "Pierwszy wiersz"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000a.msg２行目",
+      "pl": "Drugi wiersz"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "uid004c000a.msg３行目",
+      "pl": "Trzeci wiersz"
+    },
+    {
+      "g": 4,
+      "s": 3,
+      "m": 0,
+      "en": "uid004c000a.msg４行目",
+      "pl": "Czwarty wiersz"
+    },
+    {
+      "g": 4,
+      "s": 4,
+      "m": 0,
+      "en": "uid004c000a.msg５行目",
+      "pl": "Piąty wiersz"
+    },
+    {
+      "g": 4,
+      "s": 5,
+      "m": 0,
+      "en": "uid004c000a.msg６行目",
+      "pl": "Szósty wiersz"
+    },
+    {
+      "g": 4,
+      "s": 6,
+      "m": 0,
+      "en": "uid004c000a.msg７行目",
+      "pl": "Siódmy wiersz"
+    },
+    {
+      "g": 4,
+      "s": 7,
+      "m": 0,
+      "en": "uid004c000a.msg８行目",
+      "pl": "Ósmy wiersz"
+    },
+    {
+      "g": 4,
+      "s": 8,
+      "m": 0,
+      "en": "uid004c000a.msg９行目",
+      "pl": "Dziewiąty wiersz"
+    },
+    {
+      "g": 4,
+      "s": 9,
+      "m": 0,
+      "en": "uid004c000a.msg１０行目",
+      "pl": "Dziesiąty wiersz"
+    }
+  ]
+}

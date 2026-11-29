@@ -1,0 +1,32 @@
+{
+  "file": "uid01b00101.msg",
+  "speakers_hint": [
+    "Yujo's Father",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hahaha... Who knew that selling my daughter to a yukaku\nwould pay so well?",
+      "pl": "Hahaha... Kto by pomyślał, że sprzedaż córki do domu\nrozrywki\nprzyniesie aż tyle pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Haha, nothing beats havin' a dutiful daughter!\nWho needs to break their back farmin' like some fool!?",
+      "pl": "Haha, nie ma nic lepszego niż posłuszna córka!\nPo co się spocić na roli jak jakiś dureń?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(.........)",
+      "pl": "(.........)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000011.msg",
+  "speakers_hint": [
+    "Lethargic Man"
+  ],
+  "line_count": 6,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I've been sleepin' all the time lately, and now my body's gone soft.",
+      "pl": "Ostatnio tylko śpię i przez to ciało mi się rozleniwiło."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A man's gotta take care of his body...\nI need to train myself back up.\nLet's spar for a little while, mister!!",
+      "pl": "Człowiek musi dbać o kondycję...\nMuszę się znowu porządnie wdrożyć.\nPanie, może trochę się zmierzymy?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You're pretty strong, mister!\nI can't compete with ya at my age.",
+      "pl": "Pan jest całkiem silny, panie!\nNa mój wiek nie dorównam panu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Sorry for draggin' ya into my training.\nPlease take this.",
+      "pl": "Przepraszam, że wciągnąłem pana w mój trening.\nProszę, niech pan to przyjmie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I can't compete with ya at my age.",
+      "pl": "Na mój wiek nie dorównam panu."
+    }
+  ]
+}

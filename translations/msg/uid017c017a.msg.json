@@ -1,0 +1,32 @@
+{
+  "file": "uid017c017a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ito"
+  ],
+  "line_count": 3,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I'll have to sneak around better next time so I don't get caught...)",
+      "pl": "(Następnym razem będę musiał się lepiej skradać, żeby nie\nwpaść.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Looks like those officials are on guard duty.",
+      "pl": "Wygląda na to, że ci urzędnicy pełnią wartę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "We have to get to Tsuruya's back entrance without letting them\nspot us, Kiryu.",
+      "pl": "Musimy dostać się do tylnego wejścia Tsuruyi, nie dając\nsię zauważyć, Kiryu."
+    }
+  ]
+}

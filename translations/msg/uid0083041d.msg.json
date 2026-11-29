@@ -1,0 +1,67 @@
+{
+  "file": "uid0083041d.msg",
+  "speakers_hint": [
+    "Mahjong Player",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 66,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey mister! Are ya up for a game of mahjong?\nYou'll need at least 2萬5000 points to play.\nBuy some sticks at reception, then come back.",
+      "pl": "Hej, panie! Masz ochotę na partyjkę mahjonga?\nPotrzebujesz przynajmniej 2萬5000 mon, żeby zagrać.\nKup żetony w recepcji, a potem wróć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Up for a game of mahjong, Samurai-han?\nWe're quite good at it, I have to say.",
+      "pl": "Chcesz zagrać w mahjonga, Samuraju-han?\nMuszę przyznać, całkiem nieźle nam to wychodzi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Sure, I'm feeling lucky today.",
+      "pl": "Jasne, czuję dziś szczęście."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Great!\nLet's get started, then!",
+      "pl": "Świetnie!\nZaczynamy, więc?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Oh, okay...\nPerhaps some other time, then.",
+      "pl": "Och, rozumiem...\nMoże innym razem, panie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Not Now",
+      "pl": "Nie teraz"
+    }
+  ]
+}

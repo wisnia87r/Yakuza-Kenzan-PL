@@ -1,0 +1,313 @@
+{
+  "file": "uid00b000fe.msg",
+  "speakers_hint": [
+    "Yujo",
+    "Kiryu",
+    "Suisen"
+  ],
+  "line_count": 43,
+  "word_count": 401,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Um... Yer Kiryu-san, right?\nThe kakemawari...?",
+      "pl": "Ehm... Pan Kiryu Kazumanosuke, prawda?\nTen... kakemawari?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yes...?",
+      "pl": "Tak...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Do ya mind hearing me out for a sec?\nIt won't take but a moment.",
+      "pl": "Czy zechce mnie pan wysłuchać przez chwilę?\nNie zajmie to wiele czasu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'll hear you out.",
+      "pl": "Wysłucham pana."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Name's Suisen. I came from a village way out past the capital.\nMy family are just small-time farmers, y'know?",
+      "pl": "Nazywam się Suisen. Przybyłam z wioski daleko poza Kioto.\nMoja rodzina to zwykłe chłopskie gospodarstwo, wie pan?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Yeah, I've heard that one before...",
+      "pl": "Tak, słyszałem to już nie raz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I don't hold any grudge against my Pa'.\nThis here's a flashy place, get to wear pretty silks an' all.\nTruth be told, I'm downright grateful.",
+      "pl": "Nie mam żalu do ojca. Tu, w tym miejscu, można się wystroić\nw piękne jedwabie i takie tam. Szczerze mówiąc, jestem mu za\nto wdzięczna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "But he's gettin' on in years, and Ma's back's been actin' up lately...\nGot me worried is all.",
+      "pl": "Ale on się już zestarzał, a matka ostatnio ma problemy\nz kręgosłupem...\nMartwię się o nich."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Sorry, Kiryu-dear.\nWould you mind checking on 'em for me?\nJust a small peek if you're passin' by.",
+      "pl": "Przepraszam, panie Kiryu. Czy mógłby pan ich sprawdzić dla\nmnie? Po prostu rzucić okiem, jeśli pan będzie przechodził\nobok."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Sure, I can do that.\nIt's not usual kakemawari business, but I'll still do it.",
+      "pl": "Oczywiście, mogę to zrobić.\nTo nie jest typowy interes dla kakemawari, ale się za to\nwezmę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Really? Thanks a lot!\nThey live out past the Yoshioka Dojo, out where the rice paddies start.",
+      "pl": "Naprawdę? Bardzo dziękuję!\nMieszkają za dojo Yoshioka, tam, gdzie zaczynają się pola\nryżowe."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I'll make sure to reward ya for this.\nBe back soon!",
+      "pl": "Na pewno się panu odwdzięczę.\nWracajcie szybko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Sorry, you'd best ask someone else.",
+      "pl": "Przepraszam, lepiej zapytaj kogoś innego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "I see. That's too bad.\nUs yujo ain't allowed to leave the yukaku.",
+      "pl": "Rozumiem. Szkoda.\nMy, yujo, nie możemy opuszczać yukaku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Mmm. Guess I'll ask 'round some more then...",
+      "pl": "Mmm. Chyba popytam jeszcze kogoś..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Oh! Kiryu honey.\nChanged yer mind after all?",
+      "pl": "Och! Panie Kiryu, kochanie.\nZmienił pan zdanie po wszystkim?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "My folks' place is past the Yoshioka Dojo, out where the rice\npaddies stretch as far as the eye can see.",
+      "pl": "Dom moich rodziców jest za dojo Yoshioka, na obrzeżach, gdzie\npola ryżowe ciągną się aż po horyzont."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I'll be waiting here for ya.",
+      "pl": "Będę tutaj pana czekać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ah, Kiryu-san.\nHow's my family doin'?",
+      "pl": "Ach, panie Kiryu. Jak się mają moi rodzice?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "...R-Right.\nThey were working the fields, healthy as can be.",
+      "pl": "...T-Tak. Pracowali na polach, zdrowi jak dęby."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Really? I see.\nThat's a load off my mind.",
+      "pl": "Naprawdę? Rozumiem. To mnie bardzo cieszy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "......\nRight, I'm off then.",
+      "pl": "...... No dobrze, ruszam."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Ah, I almost forgot!\nIt ain't much, but here, take this.",
+      "pl": "A, prawie zapomniałam! To niewiele, ale proszę, niech pan to\nprzyjmie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Are you sure? This much for a small favor?",
+      "pl": "Czy pan jest pewien? Tyle za tak małą przysługę?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "'Course I am.\nI haven't felt this relieved in ages.",
+      "pl": "Oczywiście. Nie czułam się tak od dawna."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Though... what you said was different from the others.\n...You're... a real kind soul, ain'tcha?\nHehehe.",
+      "pl": "Choć... to, co pan powiedział, różniło się od tego, co\nsłyszałam od innych. ...Pan jest naprawdę dobrym\nczłowiekiem, co? Hehehe."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Sorry to say this, but... your parents aren't exactly good people.",
+      "pl": "Przykro mi to mówić, ale... pańscy rodzice nie są ludźmi,\nktórym można ufać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...I see.\nFigured as much...",
+      "pl": "...Rozumiem. Już się tego spodziewałam..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Truth is, I had others check on 'em too.\nHeard the same story every time.",
+      "pl": "Prawdę mówiąc, zleciłam to sprawdzić innym. I za każdym\nrazem słyszałam to samo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "But I still have hope, y'know?\nThat one day they'll wake up an' change.",
+      "pl": "Ale wciąż mam nadzieję, wie pan? Że pewnego dnia się\nopamiętają i zmienią."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "It might seem hopeless, but they're still my flesh an' blood.\nAnd way back when... they did dote on me.",
+      "pl": "Może się to wydawać beznadziejne, ale wciąż są moimi\nrodzicami.\nA kiedyś... bardzo mnie rozpieszczali."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "...Sorry, gettin' all weepy on ya.\nAlmost forgot my manners again.",
+      "pl": "...Przepraszam, rozemocjonowałam się.\nZnów zapomniałam o manierach."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Thank you, Kiryu-san.\nLet's meet again, yeah?",
+      "pl": "Dziękuję, Kiryu-san.\nSpotkamy się ponownie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odmów"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odmówić."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "They live honest lives.",
+      "pl": "Żyją uczciwie."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "They're awful.",
+      "pl": "Są okropni."
+    }
+  ]
+}

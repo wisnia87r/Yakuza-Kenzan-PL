@@ -1,0 +1,80 @@
+{
+  "file": "uid017c0061.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 10,
+  "word_count": 59,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I'm setting out for Yagyu Village tomorrow.\n I should get some rest.)",
+      "pl": "(Wyruszam do wioski Yagyu jutro.\nPowinienem się wyspać.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Do you want to rest instead of going out?",
+      "pl": "Wolisz odpocząć zamiast gdzieś wychodzić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I'll skip going out and get some rest.)",
+      "pl": "(Zrezygnuję z wyjścia i odpocznę.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(The duel is tomorrow.\n I should get some rest.)",
+      "pl": "(Jutro czeka mnie pojedynek.\nPowinienem się wyspać.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Do you want to rest instead of going out?",
+      "pl": "Wolisz odpocząć zamiast gdzieś wychodzić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I'll skip going out and get some rest.)",
+      "pl": "(Zrezygnuję z wyjścia i odpocznę.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

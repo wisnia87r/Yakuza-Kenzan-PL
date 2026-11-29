@@ -1,0 +1,544 @@
+{
+  "file": "uid00b001a7.msg",
+  "speakers_hint": [
+    "Hinagiku",
+    "Kiryu",
+    "Shirayuki"
+  ],
+  "line_count": 76,
+  "word_count": 440,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, shall we go inside?",
+      "pl": "No dobrze, to może wejdziemy do środka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nNow that I think of it, I'm a bit short on money...",
+      "pl": "Zaczekaj chwilę...\nTeraz, kiedy się nad tym zastanawiam, trochę brakuje mi\npieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huuuh~~!\nMister, you don't have any money?",
+      "pl": "Huuh~~!\nPanie, nie ma pan grosza?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I can't believe this~\nWhat are we going to do now?",
+      "pl": "Nie mogę w to uwierzyć~\nCo teraz zrobimy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Ugh!\nI'm leaving!",
+      "pl": "Ugh!\nOdszedłem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "See ya!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(I need to have more money on me next time...)",
+      "pl": "(Następnym razem muszę mieć więcej pieniędzy przy\nsobie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That was just what I wanted ⑮",
+      "pl": "Właśnie tego chciałem ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's great...",
+      "pl": "Świetnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thank you, mister ⑮",
+      "pl": "Dziękuję, panie ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "It's about time we got back to Azamiya.",
+      "pl": "Czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thank you, Kiryu-han.\nI'll gladly take it.",
+      "pl": "Dziękuję, Kiryu-han.\nZ przyjemnością to przyjmę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Good...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "It's about time we got back to Azamiya.",
+      "pl": "Czas wrócić do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Mister...\nSomething like this doesn't really fit me...",
+      "pl": "Panie...\nCoś takiego mi nie pasuje..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Huh? Is that so?\nWell, don't mind it, just take it.",
+      "pl": "Hmm? Naprawdę?\nNo cóż, nie przejmuj się, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "All right, I'll take it.\nBut I'm going home now.\nSee you.",
+      "pl": "Dobrze, wezmę to.\nAle wracam już do domu.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "(I messed up making her eat something she hates...)",
+      "pl": "(Znowu dałem jej coś, czego nie lubi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Well, well, if it isn't Kiryu-han!",
+      "pl": "Oho, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "...!?",
+      "pl": "...?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "What are you doing in a place like this?",
+      "pl": "Co ty tu robisz w takim miejscu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Huh?\nHinagiku, you're here too?",
+      "pl": "Hmm?\nHinagiku, ty też tu jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Y-Yeah...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "I haven't introduced you, have I, Shirayuki-neesan?\nThis is Kiryu-han, my regular.",
+      "pl": "Jeszcze wam się nie przedstawiłem, prawda,\nShirayuki-neesan?\nTo jest Kiryu-han, mój stały bywalec."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Hinagiku!\nDon't say something like that!",
+      "pl": "Hinagiku!\nNie mów takich rzeczy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "But it's true!\nKiryu-han's my regular!",
+      "pl": "Ale to prawda!\nKiryu-han jest moim stałym bywalcem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "What is the meaning of this?\nKiryu-han!",
+      "pl": "Co to ma znaczyć?\nKiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "(This is bad...)",
+      "pl": "(Źle się dzieje...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "This is all Hinagiku's fault.",
+      "pl": "To wszystko wina Hinagiku."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "...My fault?\nMister, why would you say that?",
+      "pl": "...Moja wina?\nPanie, dlaczego pan tak mówi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Now, Hinagiku.\nKiryu-han's my best customer.",
+      "pl": "No już, Hinagiku.\nKiryu-han jest moim najlepszym klientem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "You mustn't cause him trouble!",
+      "pl": "Nie możesz mu sprawiać kłopotów!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Mister, you...\nI thought what we had was special...",
+      "pl": "Panie, ty...\nMyślałam, że mamy coś wyjątkowego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "That's enough already.\nIt's time for you to go home!",
+      "pl": "Dosyć tego.\nCzas wracać do domu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Well then, Kiryu-han ⑮\nPlease come see me again soon ⑮",
+      "pl": "Dobrze, Kiryu-han ⑮\nProszę, odwiedź mnie ponownie wkrótce ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "All right, see you.",
+      "pl": "Dobrze, do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Mister...\nWere you seeing Shirayuki-neesan too?",
+      "pl": "Panie...\nCzy pan również widywał Shirayuki-neesan?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Ah, that's...",
+      "pl": "Ach, to..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "How cruel...\nYou were just playing with my heart, weren't you...",
+      "pl": "Jak okrutnie...\nPan tylko się ze mną bawił, prawda...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "I don't care anymore!",
+      "pl": "Już mnie to nie obchodzi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "(That was terrible...)",
+      "pl": "(To było straszne...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "What Hinagiku is saying is true.",
+      "pl": "To, co mówi Hinagiku, jest prawdą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "There you go again making jokes...",
+      "pl": "Znowu robisz sobie żarty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "I'm not joking...\nHinagiku and I regularly see each other...",
+      "pl": "Nie żartuję...\nHinagiku i ja regularnie się spotykamy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "Wha-!?\nThere's no way! This can't be true!",
+      "pl": "Co-!?\nTo niemożliwe! Nie wierzę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "But it's true.",
+      "pl": "Ale to prawda."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "To deceive a tenjin like this...\nI can't believe it!",
+      "pl": "Oszukać w ten sposób tenjin...\nNie mogę w to uwierzyć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Kiryu-han!\nI was wrong about you!",
+      "pl": "Kiryu-han!\nMyliłam się co do ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "...She got angry, huh.",
+      "pl": "...Rozzłościła się, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "Ah, yeah...",
+      "pl": "Tak, no..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "It can't be helped.\nBecause Kiryu-han's my regular.",
+      "pl": "Nie da się tego uniknąć.\nBo Kiryu-han jest moim stałym gościem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "That's right...",
+      "pl": "Masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "It's about time we got back to Azamiya.",
+      "pl": "Czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "You're as beautiful as ever, Shirayuki.",
+      "pl": "Nadal jesteś piękna jak nigdy, Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "Hey!\nI've had enough of your jokes!",
+      "pl": "Hej!\nDość tych żartów!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "...I'm not joking.\n...You're truly beautiful.",
+      "pl": "...Nie żartuję.\n...Naprawdę jesteś piękna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "Uuuugh!\nAren't I beautiful too?",
+      "pl": "Uuuugh!\nA ja niby nie jestem?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "*sigh*...\nYou'll explain this to me later.",
+      "pl": "*wzdycha*...\nWyjaśnisz mi to później."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "I have to get back now, so I'll excuse myself here.",
+      "pl": "Muszę już wracać, więc wybacz, że się zrywam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "Hinagiku!\nDon't cause Kiryu-han any trouble.",
+      "pl": "Hinagiku!\nNie rób Kiryu-han kłopotów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Well then, see you.",
+      "pl": "W takim razie, do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 87,
+      "en": "I haven't caused any trouble!",
+      "pl": "Ja nie sprawiłam żadnych kłopotów!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 89,
+      "en": "I think Shirayuki-neesan is misunderstanding something...",
+      "pl": "Wydaje mi się, że Shirayuki-neesan coś źle zrozumiała..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 90,
+      "en": "It's about time we got back to Azamiya.",
+      "pl": "Czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 91,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "This is all Hinagiku's fault.",
+      "pl": "To wszystko przez Hinagiku."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "What Hinagiku is saying is true.",
+      "pl": "Hinagiku ma rację."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "You're as beautiful as ever.",
+      "pl": "Nadal jesteś piękna."
+    }
+  ]
+}

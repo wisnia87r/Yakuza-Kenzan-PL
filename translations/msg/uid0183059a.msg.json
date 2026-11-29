@@ -1,0 +1,117 @@
+{
+  "file": "uid0183059a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 15,
+  "word_count": 116,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...I wasn't able to capture him alive...)",
+      "pl": "(...Nie udało mi się schwytać go żywego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(...All right, I managed to capture him alive.)",
+      "pl": "(...Dobrze, udało mi się go schwytać żywego.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Aha!\nThat's definitely \"Matsu the Connoisseur\"!",
+      "pl": "Aha!\nTo na pewno \"Matsu, znawca pięknych rzeczy\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "However, you failed to capture him alive...\nAh well, I suppose it can't be helped.",
+      "pl": "Jednak nie udało ci się schwytać go żywego...\nNo cóż, trudno, nie można mieć wszystkiego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got the <Color:255,255,200,255>Story of the Celestial Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opowieść o Niebiańskiej Stali<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "And you even managed to capture him alive!\nGreat work!",
+      "pl": "I udało ci się go schwytać żywego!\nŚwietna robota!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got the <Color:255,255,200,255>Story of the Celestial Steel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Opowieść o Niebiańskiej Stali<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

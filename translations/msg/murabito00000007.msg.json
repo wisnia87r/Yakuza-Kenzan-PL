@@ -1,0 +1,45 @@
+{
+  "file": "murabito00000007.msg",
+  "speakers_hint": [
+    "Pickpocketed Drinker"
+  ],
+  "line_count": 5,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Were you the one who stole my coin pouch at the sakaya!?\nGive it back, ya son of a bitch!!!!",
+      "pl": "Czy to ty ukradłeś mi sakiewkę w szynku!?\nOddaj ją, ty łajdaku!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I'm real sorry 'bout that!!\nU-Um, it must've been someone else.",
+      "pl": "P-przepraszam, panie! Bardzo mi przykro!!\nN-najwyraźniej to był ktoś inny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Don't let the drink get the better of ya!\nLesson learned for next time!",
+      "pl": "Nie daj się ponieść pijaństwu!\nZapamiętaj to na przyszłość!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "It must've been someone else.",
+      "pl": "To na pewno był ktoś inny."
+    }
+  ]
+}

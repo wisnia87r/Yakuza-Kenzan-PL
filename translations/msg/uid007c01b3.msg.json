@@ -1,0 +1,38 @@
+{
+  "file": "uid007c01b3.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 42,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hmm...\n I've nearly got it, but I just can't finish the thought.)",
+      "pl": "(Hmm...\n Prawie mam to, ale nie mogę sformułować myśli.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Perhaps taking a walk will help clear my mind...)",
+      "pl": "(Może spacer pomoże mi się uspokoić...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(It seems like this could serve as <Color:109,193,240,255>inspiration for my\n swordsmanship<Color:Default>...)",
+      "pl": "(Wygląda na to, że to może posłużyć jako <Color:109,193,240,255>inspiracja dla\nmojego\nfechtunku<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "(...But it's no use. I feel like I'm missing something...)",
+      "pl": "(...Ale to nic nie daje. Czuję, że czegoś mi brakuje...)"
+    }
+  ]
+}

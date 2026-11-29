@@ -1,0 +1,851 @@
+{
+  "file": "uid004e0002.msg",
+  "speakers_hint": [
+    "Yumejiya Okami",
+    "Kiryu"
+  ],
+  "line_count": 120,
+  "word_count": 758,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "How about a night of dreams with our fines yujo?",
+      "pl": "Co powiesz na noc rozkoszy w towarzystwie naszych\nnajpiękniejszych yujo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "How about a night of dreams with our finest yujo?",
+      "pl": "Co powiesz na noc rozkoszy w towarzystwie naszych\nnajpiękniejszych yujo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "Cholera, nie mam teraz przy sobie wystarczająco\npieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Wait a second!",
+      "pl": "Zaczekaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "What is it?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Sorry, I'll come back later...",
+      "pl": "Przepraszam, wrócę później..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Welcome to Yumejiya.\nLet me guide you into a world of dreams.",
+      "pl": "Witaj w Yumejiya.\nPozwól, że wprowadzę cię w świat marzeń."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Did you want to request a specific yujo?",
+      "pl": "Czy chciałbyś poprosić o konkretną yujo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Tak? Szkoda to słyszeć.\nCzekamy na ciebie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Suzukaze, then?\nSpending time with her will cool your heart like a gentle breeze.",
+      "pl": "Suzukaze, zatem?\nSpędzając z nią czas, poczujesz chłód kojący jak delikatny\nwiatr."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "My apologies, but Suzukaze's out at the moment.",
+      "pl": "Przykro mi, ale Suzukaze jest obecnie zajęta."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Wspominała o spotkaniu z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Momochika, then?\nEnjoy a blissful time filled with a sweet aroma.",
+      "pl": "Momochika, zatem?\nCiesz się błogim czasem wypełnionym słodkim aromatem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "My apologies, but Momochika's out at the moment.",
+      "pl": "Przykro mi, ale Momochika jest obecnie zajęta."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Wspominała o spotkaniu z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Would you prefer someone else?",
+      "pl": "Wolisz kogoś innego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "(Cholera, nie mam przy sobie wystarczająco pieniędzy...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Wait a second!",
+      "pl": "Zaczekaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "What is it?\nHave ya changed your mind?",
+      "pl": "Co się dzieje?\nZmieniłaś zdanie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "We look forward to serving you again.\nWe're terribly sorry 'bout this.",
+      "pl": "Będzie nam miło pana ponownie ugościć.\nPrzepraszamy za niedogodności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Tak? Szkoda to słyszeć.\nCzekamy na pana ponowną wizytę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "How about a night of dreams with our finest yujo?",
+      "pl": "A co powie pan na noc marzeń z naszą najpiękniejszą yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "How about a night of dreams with our finest yujo?",
+      "pl": "A co powie pan na noc marzeń z naszą najpiękniejszą yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "(Cholera, nie mam przy sobie wystarczająco gotówki...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Wait a second!",
+      "pl": "Poczekaj chwilę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Sorry, I'll come back later...",
+      "pl": "Przepraszam, wrócę później..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Welcome to Yumejiya.\nLet me guide you into a world of dreams.",
+      "pl": "Witaj w Yumejiya.\nPozwól, że wprowadzę pana w świat marzeń."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Did you want to request a specific yujo?",
+      "pl": "Czy chciałby pan poprosić o konkretną yujo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Tak? Szkoda to słyszeć.\nCzekamy na pana ponowną wizytę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Suzukaze, then?\nSpending time with her will cool your heart like a gentle breeze.",
+      "pl": "Może Suzukaze?\nSpędzając z nią czas, poczujesz chłodny powiew na sercu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Momochika, then?\nEnjoy a blissful time filled with a sweet aroma.",
+      "pl": "Może Momochika?\nCiesz się błogim czasem wypełnionym słodkim aromatem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Kinuyo, then?\nHer silky soft skin would never suggest she was once married.",
+      "pl": "Może Kinuyo?\nJej jedwabista skóra nie zdradza, że była już mężatką."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Asagiri, then?\nShe's the second most sought-after yujo in all of Gion, second\nonly to the great Tayu Yoshino herself.",
+      "pl": "Może Asagiri?\nJest drugą najpopularniejszą yujo w całym Gion, zaraz po\nniezrównanej Tayu Yoshino."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "My apologies, but Asagiri's out at the moment.",
+      "pl": "Przepraszam, ale Asagiri jest obecnie nieobecna."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Słyszałem, że spotkała się z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "(Cholera, nie mam wystarczająco gotówki...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Wait a second!",
+      "pl": "Poczekaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "What is it?\nHave ya changed your mind?",
+      "pl": "Co się stało?\nZmieniłeś zdanie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "We look forward to serving you again.\nWe're terribly sorry 'bout this.",
+      "pl": "Będzie nam miło, jeśli jeszcze do nas wrócisz.\nPrzepraszamy za niedogodności."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Tak? Szkoda to słyszeć.\nCzekamy na ponowne spotkanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "How about a night of dreams with our finest yujo?",
+      "pl": "Może spędzić noc marzeń z naszą najpiękniejszą yujo?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "How about a night of dreams with our finest yujo?",
+      "pl": "Może spędzić noc marzeń z naszą najpiękniejszą yujo?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "(Cholera, nie mam wystarczająco pieniędzy...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Wait a second.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Sorry, I'll come back later...",
+      "pl": "Przepraszam, wrócę później..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Welcome to Yumejiya.\nLet me guide you into a world of dreams.",
+      "pl": "Witaj w Yumejiya.\nPozwól, że wprowadzę cię w świat marzeń."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Did you want to request a specific yujo?",
+      "pl": "Czy chciałbyś poprosić o konkretną yujo?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Tak? Szkoda to słyszeć.\nCzekamy na ponowne spotkanie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "Suzukaze, then?\nSpending time with her will cool your heart like a gentle breeze.",
+      "pl": "Może Suzukaze?\nSpędzając z nią czas, poczujesz chłodny powiew na sercu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "My apologies, but Suzukaze's out at the moment.",
+      "pl": "Przykro mi, ale Suzukaze jest obecnie nieobecna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Wspominała, że spotyka się z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Momochika, then?\nEnjoy a blissful time filled with a sweet aroma.",
+      "pl": "Może Momochika?\nCiesz się błogim czasem wypełnionym słodkim aromatem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "My apologies, but Momochika's out at the moment.",
+      "pl": "Przykro mi, ale Momochika jest obecnie nieobecna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Wspominała, że spotyka się z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "Kinuyo, then?\nHer silky soft skin would never suggest she was once married.",
+      "pl": "Może Kinuyo?\nJej jedwabista skóra nie zdradza, że była kiedyś zamężna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "My apologies, but Kinuyo's out at the moment.",
+      "pl": "Przepraszam, ale Kinuyo jest obecnie nieobecna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "She mentioned she was meeting someone...",
+      "pl": "Wspominała, że spotyka się z kimś..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Asagiri, then?\nWe're terribly sorry 'bout this, but Asagiri is our most popular\nyujo, so we're fully booked with reservations.",
+      "pl": "Asagiri, więc?\nBardzo przepraszamy, ale Asagiri to nasza\nnajpopularniejsza yujo, więc mamy pełną rezerwację."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "Would you prefer someone else?",
+      "pl": "Wolisz kogoś innego?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "(Damn, I don't have enough cash on me...)",
+      "pl": "(Cholera, nie mam przy sobie wystarczająco pieniędzy...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "Wait a second.",
+      "pl": "Zaczekaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "What is it?\nHave ya changed your mind?",
+      "pl": "Co się stało?\nZmieniłaś zdanie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "Hm...",
+      "pl": "Hm..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "We look forward to serving you again.\nWe're terribly sorry 'bout this.",
+      "pl": "Będziemy wdzięczni za kolejną wizytę.\nPrzepraszamy za niedogodności."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 49,
+      "en": "Is that so? That's a shame.\nWe look forward to seeing you again.",
+      "pl": "Naprawdę? Szkoda to słyszeć.\nCzekamy na ciebie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Thank you very much for visiting Yumejiya.\nNow then, here's your bill, sir.",
+      "pl": "Dziękujemy bardzo za wizytę w Yumejiya.\nNo dobrze, oto twój rachunek, panie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Many, many thanks.\nLet me take you to the entrance.",
+      "pl": "Serdecznie dziękuję.\nPozwól, że zaprowadzę cię do wyjścia."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Thank you very much for visiting Yumejiya.\nNow then, here's your bill, sir.",
+      "pl": "Dziękujemy bardzo za wizytę w Yumejiya.\nNo dobrze, oto twój rachunek, panie."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "However, it seems the yujo has covered her fee for you today.\nWe'll only be charging you for food and drinks this time.",
+      "pl": "Wygląda na to, że yujo pokryła dziś twój koszt.\nObciążymy cię tylko za jedzenie i napoje."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Many thanks.\nLet me take you to the entrance.",
+      "pl": "Serdecznie dziękuję.\nPozwól, że zaprowadzę cię do wyjścia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Thank you very much for visiting Yumejiya.\nNow then, here's your bill, sir.",
+      "pl": "Dziękujemy bardzo za wizytę w Yumejiya.\nNo dobrze, oto twój rachunek, panie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Let me take you to the entrance.",
+      "pl": "Pozwól, że zaprowadzę cię do wyjścia."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Please come again.",
+      "pl": "Proszę nas ponownie odwiedzić."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "For debugging: Unlock end of yujo play.",
+      "pl": "Do celów debugowania: odblokuj zakończenie zabawy\nz yujo."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Wyjdź"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Wyjdź"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momochika"
+    },
+    {
+      "g": 6,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 6,
+      "s": 4,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 7,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "g": 7,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 7,
+      "s": 4,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, zrezygnuję."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Leave",
+      "pl": "Wyjdź"
+    },
+    {
+      "g": 9,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 9,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 9,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "g": 9,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 9,
+      "s": 4,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, zrezygnuję."
+    },
+    {
+      "g": 10,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 10,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 10,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "g": 10,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 10,
+      "s": 4,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    },
+    {
+      "g": 11,
+      "s": 0,
+      "m": 0,
+      "en": "Kinuyo",
+      "pl": "Kinuyo"
+    },
+    {
+      "g": 11,
+      "s": 1,
+      "m": 0,
+      "en": "Suzukaze",
+      "pl": "Suzukaze"
+    },
+    {
+      "g": 11,
+      "s": 2,
+      "m": 0,
+      "en": "Momochika",
+      "pl": "Momocika"
+    },
+    {
+      "g": 11,
+      "s": 3,
+      "m": 0,
+      "en": "Asagiri",
+      "pl": "Asagiri"
+    },
+    {
+      "g": 11,
+      "s": 4,
+      "m": 0,
+      "en": "On second thought, no thanks.",
+      "pl": "Nie, dziękuję."
+    }
+  ]
+}

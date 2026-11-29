@@ -1,0 +1,118 @@
+{
+  "file": "uid018302c0.msg",
+  "speakers_hint": [
+    "Matasaburo",
+    "Kiryu",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 15,
+  "word_count": 190,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ahh... *snore*...",
+      "pl": "Ahh... *chrapnięcie*..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Aha!\nThat's \"Arashiyama Matasaburo,\" all right!\nThanks for bringing him in.",
+      "pl": "Aha!\nTo na pewno \"Arashiyama Matasaburo\"!\nDziękuję, że go przyprowadziłeś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Hey... Is he going to be beheaded?",
+      "pl": "Ej... Czy go stracą?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Hm? ...No, he'll be fine.\nHe just has to pay for the damage he caused at the sakaya...\nIt'll be settled with a hundred lashes at most.",
+      "pl": "Hm? ...Nie, będzie dobrze. Po prostu musi zapłacić za szkody,\nktóre narobił w sakeya... Sprawa zakończy się co najwyżej stu\nchłostami."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...? What are you saying?",
+      "pl": "...? Co masz na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I was trying to teach Arashiyama here a lesson about drinking,\nso after he recently went wild at a sakaya and blacked out, \nI issued the wanted poster you saw.",
+      "pl": "Próbowałem dać Arashiyamie nauczkę za pijaństwo, więc po tym,\njak ostatnio rozszalał się w sakeya i stracił przytomność,\nwywiesiłem list gończy, który widziałeś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I also wrote that he \"killed someone in a drunken rampage.\"\nI spoke with his kobun, and they agreed to back up my story.\nThey were a little fed up with Arashiyama's drinking too.",
+      "pl": "Napisałem też, że \"zabił kogoś w pijanym amoku\". Porozmawiałem\nz jego kobun, i zgodzili się potwierdzić moją wersję. Oni też\nmieli już dość pijaństwa Arashiyamy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...And he took it seriously and went into hiding...",
+      "pl": "...I on to potraktował poważnie i ukrył się..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "I didn't think he'd go into hiding without talking to his men first...\nPerhaps I took it a bit too far this time.",
+      "pl": "Nie spodziewałem się, że ukryje się, nie konsultując się\nnajpierw ze swoimi ludźmi...\nMoże posunąłem się za daleko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "...Anyway, thanks for your cooperation! Please accept this!\nIt includes a bonus from his kobun to show their thanks!",
+      "pl": "...W każdym razie, dziękuję za współpracę! Proszę,\nprzyjmij to!\nZawiera premię od jego kobun, jako wyraz wdzięczności!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A tutaj jest przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got an <Color:255,255,200,255>Oni Bone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kość Oniego<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1,500 EXP."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "file": "uid018305c8.msg",
+  "speakers_hint": [
+    "Man About Town",
+    "0",
+    "Kiryu",
+    "018305ce",
+    "Noble Lady",
+    "Old Man",
+    "dummy"
+  ],
+  "line_count": 19,
+  "word_count": 210,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Here to see the sights, Samurai-san?\nThe view of the temple from here is exceptional, isn't it?",
+      "pl": "Przybyłeś tu, by podziwiać widoki, Samuraju?\nWidok świątyni stąd jest wyjątkowy, prawdaż?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Whatcha think? Such a tantalizing view, isn't it? What a tease!\nSo tasteful... It took me twenty years before I finally learned\nto appreciate this kind of elegance...",
+      "pl": "I jak, podoba się? Ach, ten widok jest tak kuszący...\nMinęło dwadzieścia lat, zanim wreszcie nauczyłem się\ndoceniać tego rodzaju elegancję..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Heheheh. I guess a samurai like you wouldn't get it.\nMm, it seems only those born into nobility, surrounded by the\nfiner things in life, can truly understand.",
+      "pl": "Heheheh. Pewnie samurajowi takiego jak ty to nie do głowy. Mm,\nwydaje się, że tylko ci, którzy urodzili się w szlacheckich\nrodzinach, otoczeni pięknem, mogą to naprawdę zrozumieć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(...Should I tell the girl about this place?)",
+      "pl": "(...Czy mam powiedzieć tej dziewczynie o tym miejscu?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(...There might be a better spot than this.\n I'll look around some more.)",
+      "pl": "(...Może znajdę lepsze miejsce.\nPopatrzę jeszcze trochę.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "(All right, I'll tell the girl about this spot.)",
+      "pl": "(Dobrze, powiem dziewczynie o tym miejscu.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Wahaha! Do ya feel more enlightened now, Samurai-san!?\nNow then, I'm off to seek out the next elegant scene.",
+      "pl": "Wahaha! Czy teraz czujesz się oświecony, Samuraju!?\nNo dobrze, ruszam w poszukiwaniu kolejnej eleganckiej\nsceny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "So, what do you think of the view?",
+      "pl": "Więc, jak ci się podoba widok?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "...What is this?",
+      "pl": "...Co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Shall I cut him down, m'lady?",
+      "pl": "Czy mam go zabić, moja pani?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "......",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "No, there's no call for that.\nHe went to the trouble of looking around for me, after all.\nSir, give this man his reward.",
+      "pl": "Nie, nie ma takiej potrzeby.\nPrzecież się postarał i popatrzył dla mnie.\nPanie, daj temu człowiekowi jego nagrodę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Are you sure I shouldn't cut him down...? *grumbles*...\nVery well. This is a courtesy from the young lady.\nYou may accept it.",
+      "pl": "Czy jesteś pewna, że nie powinienem go zabić...? *mruczy*...\nDobrze. To uprzejmość od młodej damy. Możesz ją przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>Hariti's Amulet<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Hariti<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Well, the time has come for us to depart.\nFarewell.",
+      "pl": "No dobrze, nadszedł czas, byśmy się rozstali.\nŻegnaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell Her",
+      "pl": "Powiedz jej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Keep Looking",
+      "pl": "Kontynuuj poszukiwania"
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "file": "uid008302d5.msg",
+  "speakers_hint": [
+    "Tsuchiura Keibun",
+    "dummy",
+    "Kiryu"
+  ],
+  "line_count": 93,
+  "word_count": 915,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Nyu couldn't even bring me a single cat... That's nyawful.\nI shouldn'ta hired nyu, nyot in a millnyan nyears.\nWell, sayo-nyara.",
+      "pl": "Nyu nie potrafiła nawet przynieść mi jednego kota... To\nokropne. Należało mi było nie zatrudniać nyu, nawet przez\nwszystkie lata. No cóż, sayo-nyara."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thanks for nyor hard work, nya. Time for nyor reward.",
+      "pl": "Dziękuję za ciężką pracę, nya. Czas na twoją nagrodę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Nyu brought me four cats in total...\nSo I'll give nyu <Color:255,255,200,255>2両<Color:Default>, nya.",
+      "pl": "Nyu przyniosła mi w sumie cztery koty...\nDam ci więc <Color:255,255,200,255>2両<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zyskałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Nyu brought me three cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniosła mi w sumie trzy koty...\nDam ci więc <Color:255,255,200,255>1両5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got <Color:255,255,200,255>1両5,000文<Color:Default>.",
+      "pl": "Zyskałeś <Color:255,255,200,255>1両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Nyu brought me two cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両<Color:Default>, nya.",
+      "pl": "Nyu przyniosła mi w sumie dwa koty...\nDam ci więc <Color:255,255,200,255>1両<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Zyskałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Nyu brought me one cat...\nSo I'll give nyu <Color:255,255,200,255>5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniosła mi jednego kota...\nDam ci więc <Color:255,255,200,255>5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Zyskałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Nyu couldn't even bring me a single cat... That's nyawful.\nI shouldn'ta hired nyu, nyot in a millnyan nyears.\nWell, sayo-nyara.",
+      "pl": "Nyu nie potrafiła nawet przynieść mi jednego kota... To\nokropne. Należało mi było nie zatrudniać nyu, nawet przez\nwszystkie lata. No cóż, sayo-nyara."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Nyu managed to find so many cats...\nI think that's nyenough for nyow.",
+      "pl": "Nyu znalazła tak wiele kotów...\nMyślę, że to wystarczy na razie, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "All right, I'll pay nyu for all the work ya did, nya.",
+      "pl": "Dobrze, zapłacę ci za całą pracę, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Nyu brought me five cats in total...\nSo I'll give nyu <Color:255,255,200,255>2両5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniosła mi w sumie pięć kotów...\nDam ci więc <Color:255,255,200,255>2両5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "You got <Color:255,255,200,255>2両5,000文<Color:Default>.",
+      "pl": "Zyskałeś <Color:255,255,200,255>2両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Hey, so is one of these cats your lost pet?",
+      "pl": "Hej, czy któryś z tych kotów to twój zgubiony pupil?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "...Nyaa!? Oh, right, my pet cat is... this one! The one with this\nnyice little collar. I'm so grateful nyu found... her, nyaaa.",
+      "pl": "...Nyaa!? O, racja, mój kot... to ten! Ten z tą\nładną obrożą. Jestem bardzo wdzięczna, że go znalazłaś,\nnyaaa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Well, see nyu around, nya.",
+      "pl": "No to do zobaczenia, nya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Nyu found me anyather cat! I'll take care of it for now, nya.",
+      "pl": "Nyu znalazł mi kolejnego kotka! Na razie zajmę się nim,\nnya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Well, do nyu want to keep looking for cats, nya?",
+      "pl": "A więc, chcesz dalej szukać kotów, nya?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Yes, I'm going to keep looking.",
+      "pl": "Tak, będę dalej szukać."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Great, please continyu finding those cats, nya.",
+      "pl": "Świetnie, proszę, kontynuuj poszukiwania tych kotów,\nnya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Sorry, but I'm done with this.",
+      "pl": "Przepraszam, ale to już wszystko."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "All right, then I'll pay nyu for nyor work, nya.",
+      "pl": "Dobrze, to zapłacę ci za twoją pracę, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "Nyu brought me four cats in total...\nSo I'll give nyu <Color:255,255,200,255>2両<Color:Default>, nya.",
+      "pl": "Nyu przyniósł mi w sumie cztery koty...\nWięc dam ci <Color:255,255,200,255>2両<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Nyu brought me three cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniósł mi w sumie trzy koty...\nWięc dam ci <Color:255,255,200,255>1両5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>1両5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Nyu brought me two cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両<Color:Default>, nya.",
+      "pl": "Nyu przyniósł mi w sumie dwa koty...\nWięc dam ci <Color:255,255,200,255>1両<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Nyu brought me one cat...\nSo I'll give nyu <Color:255,255,200,255>5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniósł mi jednego kota...\nWięc dam nyu <Color:255,255,200,255>5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Nyu couldn't even bring me a single cat... That's nyawful.\nI shouldn'ta hired nyu, nyot in a millnyan nyears.\nWell, sayo-nyara.",
+      "pl": "Nyu nie potrafił nawet przynieść mi jednego kota... To\nokropne. Nie powinienem był go zatrudniać, przez wiele lat. No\ncóż, sayo-nyara."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Nyu managed to find so many cats...\nI think that's nyenough for nyow.",
+      "pl": "Nyu znalazł tak wiele kotów...\nMyślę, że to wystarczy na razie, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "All right, I'll pay nyu for all the work ya did, nya.",
+      "pl": "Dobrze, zapłacę ci za całą wykonaną pracę, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "Nyu brought me five cats in total...\nSo I'll give nyu <Color:255,255,200,255>2両5,000文<Color:Default>, nya.",
+      "pl": "Nyu przyniósł mi w sumie pięć kotów...\nWięc dam nyu <Color:255,255,200,255>2両5,000文<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "You got <Color:255,255,200,255>2両5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "Hey, so is one of these cats your lost pet?",
+      "pl": "Hej, któryś z tych kotów to twój zgubiony pupil?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "...Nyaa!? Oh, right, my pet cat is... this one! The one with this\nnyice little collar. I'm so grateful nyu found... her, nyaaa.",
+      "pl": "...Niaa!? Ach, tak, mój kot... to ten! Ten z tą\nładną obrożą. Jestem wdzięczna, że go... znalazłeś, niaaa."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "Well, see nyu around, nya.",
+      "pl": "No to do zobaczenia, nia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "You got 10,000 EXP.",
+      "pl": "Otrzymałeś 10 000 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Nyu found one! Nyice work!\nKeep it up just like that, nya!",
+      "pl": "Znalazłeś jednego! Świetna robota!\nTak dalej, nya!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Please hurry and the gather the cats before the nyaffect of the\n\"Strong Catnip\" wears off. The more cats nyu nyanage to collect,\nthe more I'll pay nyu.",
+      "pl": "Pospiesz się i zbierz koty, zanim minie działanie\n„Silnej Kocimiętki”. Im więcej kotów uda ci się złapać,\ntym więcej ci zapłacę, nya."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Hmmm?\nNyu want to finyish early, nya?",
+      "pl": "Hmm?\nChcesz skończyć wcześniej, nya?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "No, I'm going to keep looking.",
+      "pl": "Nie, będę dalej szukał."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "Great, please continyu finding those cats, nya.",
+      "pl": "Świetnie, proszę, kontynuuj poszukiwania kotów."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Sorry, but I'm done with this.",
+      "pl": "Przepraszam, ale to już wszystko."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "All right, then I'll pay nyu for nyor work, nya.",
+      "pl": "Dobrze, to zapłacę ci za twoją pracę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "Nyu brought me four cats in total...\nSo I'll give nyu <Color:255,255,200,255>2両<Color:Default>, nya.",
+      "pl": "Przyniosłeś mi w sumie cztery koty...\nWięc dam ci <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Nyu brought me three cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両5,000文<Color:Default>, nya.",
+      "pl": "Przyniosłeś mi w sumie trzy koty...\nWięc dam ci <Color:255,255,200,255>1両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "You got <Color:255,255,200,255>1両5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Nyu brought me two cats in total...\nSo I'll give nyu <Color:255,255,200,255>1両<Color:Default>, nya.",
+      "pl": "Przyniosłeś mi w sumie dwa koty...\nWięc dam ci <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "Nyu brought me one cat...\nSo I'll give nyu <Color:255,255,200,255>5,000文<Color:Default>, nya.",
+      "pl": "Przyniosłeś mi jednego kota...\nWięc dam ci <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "Nyu couldn't even bring me a single cat... That's nyawful.\nI shouldn'ta hired nyu, nyot in a millnyan nyears.\nWell, sayo-nyara.",
+      "pl": "Nyu nie potrafiła mi przynieść nawet jednego kota... To\nokropne. Nie powinienem był zatrudniać cię, nigdy więcej\nw życiu. No cóż, sayo-nyara."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 17,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 20,
+      "en": "Hey, so is one of these cats your lost pet?",
+      "pl": "Hej, czy któryś z tych kotów to twój zgubiony pupil?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 21,
+      "en": "...Nyaa!? Oh, right, my pet cat is... this one! The one with this\nnyice little collar. I'm so grateful nyu found... her, nyaaa.",
+      "pl": "...Nyaa!? Ach tak, mój kot... to ten! Ten z tą\nładną, maleńką obrożą. Jestem tak wdzięczny, że go\nznalazłeś... nyaaa."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 22,
+      "en": "Well, see nyu around, nya.",
+      "pl": "No to do zobaczenia, nya."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 24,
+      "en": "You got 10,000 EXP.",
+      "pl": "Zyskałeś 10 000 punktów doświadczenia."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Hi, my nyame's Tsuchiura Keibun, and I'm fairly well knyown as a\ncraftsnyan nyaround here.",
+      "pl": "Witaj, nazywam się Tsuchiura Keibun i jestem całkiem\nznanym rękodzielnikiem w okolicy, nya."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 1,
+      "en": "I've got a job for nyu as long as nyor not a cat-hater.\nI'll pay for it, too... So? Whadda-nya say?",
+      "pl": "Mam dla ciebie robotę, jeśli nie jesteś kociarożercą.\nZapłacę za to, oczywiście... No co na to, nya?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 2,
+      "en": "No, I don't have time for any side jobs right now.",
+      "pl": "Nie, nie mam teraz czasu na dodatkowe zlecenia."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 3,
+      "en": "Oh... That's too bad, nya.",
+      "pl": "Och... Szkoda, nya."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "I'll do it as long as you're paying.",
+      "pl": "Zrobię to, jeśli zapłacisz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 6,
+      "en": "...Thanks for nyagreeing to help me. I'm really grateful, nya.",
+      "pl": "...Dziękuję, że się zgodziłeś mi pomóc. Jestem naprawdę\nwdzięczny, nya."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "...Nyu see, my pet cat has run away, nya. I've collected all these\nother cats, but I still cannyat find it.",
+      "pl": "...Wiesz, mój kot uciekł, nya. Zebrałem wszystkie te inne\nkoty, ale nadal nie mogę go znaleźć, nya."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "I'm all out of nyanergy from searching.\nCould nyu look for my cat instead, nya?",
+      "pl": "Wykończyłem się szukając.\nCzy mógłbyś poszukać mojego kota, nya?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 9,
+      "en": "Take this, nya. This plant nyattracts cats like nyagic.\nHere's nyor... strooonnng caaaattttnyyyyiiip~!",
+      "pl": "Proszę, weź to, nya. Ta roślina przyciąga koty jak\nmagia.\nOto twój... mocny kociknyyyyyp~!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "You got some <Color:255,255,200,255>Strong Catnip<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Mocny Kocik<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "All these cats nyu see right nyow were lured in with the same\n\"Strong Catnip\" I just gave nyu.\nBut I still have nyot been able to find my own cat, nya...",
+      "pl": "Wszystkie te koty, które widzisz teraz, zostały zwabione\ntym samym \"Mocnym Kociknym\", które ci dałem, nya.\nAle nadal nie mogę znaleźć swojego kota, nya..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "Sprinkle some on nyorself and then <Color:255,200,200,255>approach a cat<Color:Default>.\nThanks to the smell, <Color:255,200,200,255>the cat will start following nyu<Color:Default>, nya.",
+      "pl": "Posyp się nim, a następnie <Color:255,200,200,255>podejdź do kota<Color:Default>.\nDzięki zapachowi <Color:255,200,200,255>kot zacznie cię podążać<Color:Default>, nya."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 13,
+      "en": "This is the last I've got, so make it count, nya.\n<Color:255,200,200,255>The scent won't last fornyaver<Color:Default>, so nyu should hurry.",
+      "pl": "To wszystko, co mam, więc wykorzystaj to, nya.\n<Color:255,200,200,255>Zapach nie będzie trwał wiecznie<Color:Default>, więc pospiesz się."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 14,
+      "en": "Nyafter nyu find a cat, be sure to bring it back here, nya!",
+      "pl": "Po znalezieniu kota, koniecznie przyprowadź go tutaj, nya!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 15,
+      "en": "The more cats nyu find, the more I'll pay nyu.\nNyu got all that, nya?",
+      "pl": "Im więcej kotów znajdziesz, tym więcej ci zapłacę.\nRozumiesz, miau?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 16,
+      "en": "No, please explain it again.",
+      "pl": "Nie, proszę, wytłumacz to jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 17,
+      "en": "Got it.\nI'm supposed to gather all the cats in this area before the scent\nof the \"Strong Catnip\" wears off.",
+      "pl": "Rozumiem.\nMam zebrać wszystkie koty w tej okolicy, zanim zapach\n„Silnej Kocimiętki” przeminie."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 18,
+      "en": "Nyaxactly.\nTo start with, could nyu bring me just one cat, nya?",
+      "pl": "Dokładnie.\nNa początek, czy mógłbyś przynieść mi jednego kota,\nmiau?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 19,
+      "en": "Nyow then, good luck out there, nya.",
+      "pl": "W takim razie, powodzenia, miau."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Continue Looking",
+      "pl": "Kontynuuj poszukiwania"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Quit",
+      "pl": "Zrezygnuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Continue Looking",
+      "pl": "Kontynuuj poszukiwania"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Quit",
+      "pl": "Zrezygnuj"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Please explain it again.",
+      "pl": "Proszę, wytłumacz to jeszcze raz."
+    }
+  ]
+}

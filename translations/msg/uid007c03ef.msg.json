@@ -1,0 +1,46 @@
+{
+  "file": "uid007c03ef.msg",
+  "speakers_hint": [
+    "Tsuruya Wakashu",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah! Master Kiryu!\nEveryone's waitin' for ya inside!!",
+      "pl": "Ach! Panie Kiryu!\nWszyscy na pana czekają w środku!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Enter Tsuruya?",
+      "pl": "Wejść do Tsuruya?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Sorry. I just remembered something I have to take care of.\nPlease wait for me a little longer.",
+      "pl": "Przepraszam. Właśnie sobie przypomniałem o czymś ważnym.\nProszę poczekać chwilę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

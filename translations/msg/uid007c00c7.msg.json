@@ -1,0 +1,81 @@
+{
+  "file": "uid007c00c7.msg",
+  "speakers_hint": [
+    "Musashi",
+    "Mysterious Monk"
+  ],
+  "line_count": 10,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "That right there's a \"tenjin.\"",
+      "pl": "To tam jest \"tenjin\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Tenjin?",
+      "pl": "Tenjin?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Yeah. It's a title indicating a yujo's rank.\nA tenjin is a high-ranking yujo, just below a \"tayu.\"",
+      "pl": "Tak. To tytuł określający rangę yujo.\nTenjin to yujo wysokiej rangi, tuż poniżej \"tayu\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You really know your stuff.",
+      "pl": "Widzę, że się na tym znasz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I suppose......\nSee that? Only tenjin are allowed to walk around flanked by two\napprentice yujo, who are called \"kamuro.\"",
+      "pl": "Przypuszczam......\nWidzisz? Tylko tenjin mogą spacerować w towarzystwie dwóch\npoczątkujących yujo, zwanych \"kamuro\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Hm? Something wrong?\n...Does that woman over there interest you that much?",
+      "pl": "Hm? Coś cię trapi?\n...Czy ta kobieta tam cię interesuje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "No, it's nothing like that...",
+      "pl": "Nie, nic takiego..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Whatever....\nWell then, let's get going!",
+      "pl": "Cokolwiek....\nNo dobrze, ruszajmy!"
+    }
+  ]
+}

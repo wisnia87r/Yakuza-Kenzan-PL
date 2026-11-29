@@ -1,0 +1,38 @@
+{
+  "file": "uid01b70101.msg",
+  "speakers_hint": [
+    "Iaigiri Spirit Tempering"
+  ],
+  "line_count": 4,
+  "word_count": 214,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Iaigiri Spirit Tempering is a specialized training exercise where\nyou cut through watermelons thrown at you by a shugenja.\n\nUsing <Sign:37> to control your view, time your swings\ncarefully to slice the watermelons flying at you from the\nfront, left, right, and above.",
+      "pl": "Hartowanie Ducha Iaigiri to specjalne ćwiczenie, w którym\nrozcinasz rzucane w ciebie melony przez shugenję.\n\nUżywając <Sign:37> do kontrolowania widoku, precyzyjnie\ntiminguj zamachy, aby rozcinać melony lecące od przodu,\nlewej strony, prawej strony i z góry."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Each successful slice earns you points and fills the gauge on\nthe left side of the screen. Missed swings cause it to decrease.\n\nIf you have filled the gauge above a certain mark before the\nend of a stage, you will pass.\n\nThe extent to which the gauge is filled and points awarded\nvaries depending on how well-timed your swings are.",
+      "pl": "Każde udane rozcięcie nagradza cię punktami i wypełnia\nwskaźnik po lewej stronie ekranu. Nietrafione zamachy\npowodują\njej spadek.\n\nJeśli wypełnisz wskaźnik powyżej określonego poziomu przed\nkońcem etapu, zaliczysz ćwiczenie.\n\nWielkość wypełnienia wskaźnika i liczba przyznanych\npunktów\nzależą od precyzji twoich zamachów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Beware, the shugenja will sometimes throw other objects\nsuch as iron balls, tokkuri, and confetti balls at you.\n\nIron balls can only be cut with a perfectly timed slice.\nFailure to cut a confetti ball causes the gauge to decrease\nsignificantly.\nFailure to cut a tokkuri causes it to hit you and leave you\ntemporarily stunned.",
+      "pl": "Uważaj, shugenja czasami rzuca innymi przedmiotami,\ntakimi jak żelazne kule, tokkuri i kulki konfetti.\n\nŻelazne kule można rozciąć tylko idealnie wyczonym\nzamachem. Niedokładne rozcięcie kulki konfetti powoduje\nznaczny spadek wskaźnika. Niedokładne rozcięcie tokkuri\npowoduje, że uderzy cię i na chwilę cię ogłuszy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "In tougher stages, iron balls and tokkuri will be thrown at you.\n\nGetting hit by one will stun you for an extended period of time.\nIf you get hit, you can shake your controller to shorten the\nstun duration.\n\nMaintain absolute focus and deal with the objects thrown\nat you to complete your training.",
+      "pl": "W trudniejszych etapach rzucane będą żelazne kule\ni tokkuri.\n\nUderzenie spowoduje dłuższe ogłuszenie. Jeśli zostaniesz\nuderzony, możesz potrząsnąć kontrolerem, aby skrócić czas\nogłuszenia.\n\nUtrzymuj absolutną koncentrację i radź sobie z rzucanymi\nprzedmiotami, aby ukończyć trening."
+    }
+  ]
+}

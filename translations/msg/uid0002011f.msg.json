@@ -1,0 +1,25 @@
+{
+  "file": "uid0002011f.msg",
+  "speakers_hint": [
+    "Grinning Man",
+    "Man in Love with a Yujo"
+  ],
+  "line_count": 2,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You got your eye on a certain tayu, bro?\nIs that why you're here in Gion?\nHahaha... You're into that stuff too, I see.",
+      "pl": "Zapatrzyłeś się na jakąś tayu, bracie?\nTo dlatego zawitałeś do Gion?\nHa ha ha... Widzę, że i ciebie to kręci."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ah... Will I be able to meet that yujo again tonight?",
+      "pl": "Ach... Czy uda mi się dziś wieczorem znowu spotkać tę\nyujo?"
+    }
+  ]
+}

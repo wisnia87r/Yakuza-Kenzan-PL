@@ -1,0 +1,39 @@
+{
+  "file": "uid004900a4.msg",
+  "speakers_hint": [
+    "High-Pitched Zegen",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "We've been waitin' for ya.\nYou're the kakemawari they sent to shut us down, right?",
+      "pl": "Czekaliśmy na ciebie.\nTo ty jesteś tym kakemawari, którego wysłali, żeby nas\nzamknąć, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...!",
+      "pl": "...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You're a real dumbass, you know that...?\nYou coulda lived a long life if ya didn't take this job.\nWell, goodbye.",
+      "pl": "Wiesz, jesteś niezłym głupcem…\nMógłbyś długo żyć, gdybyś nie wziął tej roboty.\nNo cóż, żegnaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...How did they know I was coming!?)",
+      "pl": "(…Jak wiedzieli, że przyjdę!?)"
+    }
+  ]
+}

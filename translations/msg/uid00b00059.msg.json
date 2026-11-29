@@ -1,0 +1,52 @@
+{
+  "file": "uid00b00059.msg",
+  "speakers_hint": [
+    "Exchanger"
+  ],
+  "line_count": 6,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I'll exchange your tags for ya.\nYou can convert them back to money too.",
+      "pl": "Wymienię twoje znaczki, jeśli chcesz.\nMożesz też zamienić je z powrotem na pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "All right then.\nCome by again.",
+      "pl": "Dobrze zatem.\nOdwiedź mnie ponownie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Of course.\nI'll exchange your 1000 points for 1両.",
+      "pl": "Oczywiście.\nWymienię twoje 1000 punktów na 1 ryo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że wkrótce znowu się zobaczymy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Of course.\nI'll exchange your 1萬0000 points for 10両.",
+      "pl": "Oczywiście.\nWymienię twoje 10000 punktów na 10 ryo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Here you are.\nHope to see ya again soon.",
+      "pl": "Proszę bardzo.\nMam nadzieję, że wkrótce znowu się zobaczymy."
+    }
+  ]
+}

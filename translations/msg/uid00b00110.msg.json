@@ -1,0 +1,200 @@
+{
+  "file": "uid00b00110.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Shopkeeper"
+  ],
+  "line_count": 27,
+  "word_count": 373,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Something wrong?",
+      "pl": "Coś nie tak?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Welcome, Master!\nWhat'll it be today?",
+      "pl": "Witaj, panie!\nCo dziś podać?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Nah, I'm not here for that.\nI just thought you looked kinda troubled...",
+      "pl": "Nie, nie o to chodzi.\nPo prostu zauważyłem, że coś cię trapi..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Aw, ya caught me at a bad time...\nYeah, I've been a bit stuck lately...",
+      "pl": "Och, przyłapałeś mnie w złym momencie...\nTak, ostatnio trochę utknąłem..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "I've been makin' udon for ten years now, every day I try to\ncome up with somethin' new.",
+      "pl": "Od dziesięciu lat robię udon, każdego dnia staram się\nwymyślić coś nowego."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "But lately, all I've been doin' is tweakin' the toppings, and I've\nhit a wall.",
+      "pl": "Ale ostatnio zajmuję się tylko doprawianiem i dotarłem do\nściany."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Hey!\nHow 'bout tryin' some of my experimental udon?\nI'd love to hear your thoughts.",
+      "pl": "Hej!\nMoże spróbujesz mojego eksperymentalnego udon?\nChętnie usłyszę, co o nim myślisz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "I just whipped these up.\nWhich one d'ya wanna try?",
+      "pl": "Właśnie je ugotowałem.\nKtóre chcesz spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Is that so?\nWell, maybe next time.",
+      "pl": "Naprawdę?\nNo cóż, może następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "(The sweet red bean paste is cloying and sticking to my mouth,\n it's kinda gross, honestly...\n This is... not good.)",
+      "pl": "(Słodka pasta z czerwonej fasoli jest mdła i przykleja się\ndo moich ust, szczerze mówiąc... To... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "(It's udon marinated in soy sauce, but all I taste is salt...\n Way too salty.\n This is... not good.)",
+      "pl": "(Udon marynowane w sosie sojowym, ale czuję tylko sól...\nZa słone.\nTo... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "(The idea might be okay, but it's fried so hard I can't even bite\n through it... and it's way too greasy.\n This is... not good.)",
+      "pl": "(Pomysł może i niezły, ale smażone tak mocno, że nie mogę\nprzez nie przegryźć... i jest zbyt tłuste.\nTo... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "(The broth is just sake mixed with dashi and salt...\n Tastes pretty awful.\n This is... not good.)",
+      "pl": "(Bulion to po prostu sake wymieszane z dashi i solą...\nSmakuje okropnie.\nTo... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "(Green udon... The grassy smell is so strong,\n it's making me queasy...\n This is... not good.)",
+      "pl": "(Zielone udon... Zapach trawy jest tak silny,\nże zaczyna mnie mdlić...\nTo... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "(It's not chewy, it's downright rubbery...\n My jaw's tired just from biting into it.\n This is... not good.)",
+      "pl": "(Nie jest elastyczne, wręcz gumowate...\nBoli mnie żuchwa od samego gryzienia.\nTo... nie jest dobre.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "(The sauces create a rich flavor,\n and grilling it really brings out the aroma.\n The togarashi heat also kicks the appetite up a notch.)",
+      "pl": "(Sos tworzy bogaty smak,\na grillowanie naprawdę wydobywa aromat.\nOstra papryczka togarashi również pobudza apetyt.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "(This one's... delicious.)",
+      "pl": "(To... przepyszne.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "I can tell from your face without ya sayin' a word.\nNo good, huh?",
+      "pl": "Widzę to po twojej twarzy, nie musisz mówić.\nNie wyszło, co?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "Nah, next time I'll nail it!\nCome back and try again, all right? I'll be waitin'!",
+      "pl": "Nie, następnym razem mi się uda!\nWróć i spróbuj jeszcze raz, dobrze? Będę czekał!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 32,
+      "en": "Welcome, Master!\nWhich one would ya like to try next?",
+      "pl": "Witaj, panie!\nKtóre chciałbyś spróbować następnym razem?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 33,
+      "en": "Sorry, Master...\nI'm feelin' a bit down right now...\nCome back later...",
+      "pl": "Przepraszam, panie...\nCzuję się dziś jakoś niedobrze...\nWróć później..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "Oh! That look on your face!\nThat's exactly what I've been lookin' for!\nThe face of someone who just tasted somethin' truly delicious!",
+      "pl": "Och! Ten wyraz twarzy! Właśnie tego szukałem! Twarzy kogoś,\nkto przed chwilą skosztował czegoś naprawdę pysznego!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "Thank ya so much!\nThanks to you, I've finally made an incredible udon!\nReally, thank ya!",
+      "pl": "Dziękuję bardzo! Dzięki tobie udało mi się w końcu ugotować\nniesamowity udon! Naprawdę, dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "This is for you.\nIt's not much, but please take it.",
+      "pl": "To dla ciebie.\nTo niewiele, ale proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 37,
+      "en": "You got <Color:255,255,200,255>1,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 38,
+      "en": "From now on, this will be this shop's signature dish!\nCome back anytime if ya wanna have some more, all right?",
+      "pl": "Od teraz to będzie popisowe danie tego lokalu!\nWpadaj kiedy chcesz, jeśli będziesz miał ochotę na\nwięcej, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 40,
+      "en": "You got 3,000 EXP.",
+      "pl": "Otrzymałeś 3,000 EXP."
+    }
+  ]
+}

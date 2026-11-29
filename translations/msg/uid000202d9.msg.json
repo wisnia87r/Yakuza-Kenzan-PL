@@ -1,0 +1,104 @@
+{
+  "file": "uid000202d9.msg",
+  "speakers_hint": [
+    "Troublemaker",
+    "Elderly Lady",
+    "Kiryu",
+    "Old Man"
+  ],
+  "line_count": 13,
+  "word_count": 128,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I-I'm really sorry...",
+      "pl": "P-Przepraszam... Bardzo przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Oh my? You're here to see me naked too!?",
+      "pl": "Och, pan też przyszedł, żeby mnie zobaczyć nago?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Aaaaaah!!!",
+      "pl": "Aaaaaah!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Why did you spread those rumors?",
+      "pl": "Dlaczego rozpuściłeś te plotki?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "W-Well... I'm a shoji repairman you see...\nBut business has been slow lately...\nI thought spreadin' that rumor might drum up customers...",
+      "pl": "N-No więc... Jestem cieślą od shoji, rozumie pan... Ale\nostatnio praca trochę zamarła... Pomyślałem, że\nrozpuszczenie plotki może przyciągnąć klientów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...You're going to pay back all the repair fees.",
+      "pl": "...Oddasz wszystkie koszty napraw."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Y-Yes...\nI'm really sorry about this...",
+      "pl": "T-Tak...\nNaprawdę przepraszam za to wszystko..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I'm sorry about all this, sir...",
+      "pl": "Przepraszam za te kłopoty, panie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "This here's my thanks. It's been in my family forever.\nIt's no use to me, so you can have it.",
+      "pl": "To jest podziękowanie. Przechodziło w mojej rodzinie od\npokoleń.\nNie mam z tego żadnego pożytku, więc może pan to wziąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got an <Color:255,255,200,255>Incense Burner<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kadzielnicę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Really... I appreciate it... I'll be off now.\nHahaha! Now I won't need to fix no more shoji screens.",
+      "pl": "Naprawdę... Jestem wdzięczny... Odchodzę teraz.\nHahaha! Już nie będę musiał naprawiać żadnych shoji."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I beg you... Please catch the person who spread those\nnasty rumors and avenge my poor shoji screens...",
+      "pl": "Błagam... Złap osobę, która rozpuściła te okropne plotki\ni pomści moje biedne shoji..."
+    }
+  ]
+}

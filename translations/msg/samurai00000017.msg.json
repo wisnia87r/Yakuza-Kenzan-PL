@@ -1,0 +1,38 @@
+{
+  "file": "samurai00000017.msg",
+  "speakers_hint": [
+    "Underhanded Swordsman"
+  ],
+  "line_count": 4,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "D-Damn it...\nI couldn't even win with a surprise attack...",
+      "pl": "P-Cholera...\nNawet z zaskoczenia nie mogłem zwyciężyć..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I-I'm sorry, please take this.",
+      "pl": "P-Przepraszam, proszę, przyjmij to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobądź <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Sorry for attacking you out of nowhere.",
+      "pl": "Przepraszam za nagły atak."
+    }
+  ]
+}

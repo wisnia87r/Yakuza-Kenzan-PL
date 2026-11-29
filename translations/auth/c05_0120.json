@@ -1,0 +1,193 @@
+{
+  "cutscene": "c05_0120",
+  "par_file": "USRDIR/bin/auth/c05_0120/c05_0120.par",
+  "cmn_par": "C05_0120_cmn.par",
+  "line_count": 23,
+  "word_count": 74,
+  "entries": [
+    {
+      "track_offset": 50856,
+      "index": 0,
+      "start_frame": 954,
+      "end_frame": 1008,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 1,
+      "start_frame": 1013,
+      "end_frame": 1084,
+      "en": "That was pretty good...",
+      "pl": "To było całkiem niezłe..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 2,
+      "start_frame": 1104,
+      "end_frame": 1166,
+      "en": "Who are ya?",
+      "pl": "Kim jesteś?"
+    },
+    {
+      "track_offset": 50856,
+      "index": 3,
+      "start_frame": 1170,
+      "end_frame": 1262,
+      "en": "You must be Shishido Baiken...",
+      "pl": "Musisz być Shishido Baiken..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 4,
+      "start_frame": 1283,
+      "end_frame": 1345,
+      "en": "That's me.",
+      "pl": "To ja."
+    },
+    {
+      "track_offset": 50856,
+      "index": 5,
+      "start_frame": 1367,
+      "end_frame": 1415,
+      "en": "You're...",
+      "pl": "Ty jesteś..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 6,
+      "start_frame": 1428,
+      "end_frame": 1470,
+      "en": "It can't be...!",
+      "pl": "Niemożliwe...!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 7,
+      "start_frame": 1471,
+      "end_frame": 1516,
+      "en": "Huh!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 8,
+      "start_frame": 1524,
+      "end_frame": 1572,
+      "en": "Majima!",
+      "pl": "Majima!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 9,
+      "start_frame": 1585,
+      "end_frame": 1636,
+      "en": "Majima...",
+      "pl": "Majima..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 10,
+      "start_frame": 1651,
+      "end_frame": 1699,
+      "en": "You're alive!",
+      "pl": "Żyjesz!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 11,
+      "start_frame": 1706,
+      "end_frame": 1769,
+      "en": "Who?",
+      "pl": "Kto?"
+    },
+    {
+      "track_offset": 50856,
+      "index": 12,
+      "start_frame": 1845,
+      "end_frame": 1912,
+      "en": "You talkin' to me?",
+      "pl": "Do mnie mówisz?"
+    },
+    {
+      "track_offset": 50856,
+      "index": 13,
+      "start_frame": 1930,
+      "end_frame": 1977,
+      "en": "Aren't you Majima!?",
+      "pl": "Nie jesteś Majimą?!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 14,
+      "start_frame": 1980,
+      "end_frame": 2032,
+      "en": "Nope!",
+      "pl": "Wcale!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 15,
+      "start_frame": 2038,
+      "end_frame": 2094,
+      "en": "Don't you remember me!?",
+      "pl": "Nie pamiętasz mnie?!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 16,
+      "start_frame": 2104,
+      "end_frame": 2167,
+      "en": "I'm^",
+      "pl": "Ja jestem^"
+    },
+    {
+      "track_offset": 50856,
+      "index": 17,
+      "start_frame": 2235,
+      "end_frame": 2332,
+      "en": "I don't give a damn who ya are.",
+      "pl": "Nie obchodzi mnie, kim jesteś."
+    },
+    {
+      "track_offset": 50856,
+      "index": 18,
+      "start_frame": 2356,
+      "end_frame": 2464,
+      "en": "You came for my treasure, didn't ya?",
+      "pl": "Przyszedłeś po mój skarb, prawda?"
+    },
+    {
+      "track_offset": 50856,
+      "index": 19,
+      "start_frame": 2480,
+      "end_frame": 2592,
+      "en": "Well? Quit stallin' and bring it on!",
+      "pl": "No? Przestań się ociągać i ruszaj!"
+    },
+    {
+      "track_offset": 50856,
+      "index": 20,
+      "start_frame": 2599,
+      "end_frame": 2636,
+      "en": "Majima...",
+      "pl": "Majima..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 21,
+      "start_frame": 2651,
+      "end_frame": 2681,
+      "en": "You...",
+      "pl": "Ty..."
+    },
+    {
+      "track_offset": 50856,
+      "index": 22,
+      "start_frame": 2773,
+      "end_frame": 2917,
+      "en": "If yer gonna stay outta the fight...\nI'm bringin' it to ya!",
+      "pl": "Jeśli nie chcesz brać udziału w walce...\nSam cię do niej doprowadzę!"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000013.msg",
+  "speakers_hint": [
+    "Self-Assured Swordsman"
+  ],
+  "line_count": 5,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I have some confidence in my sword arm.\nI humbly request a match!",
+      "pl": "Ufam w swoje umiejętności szermierskie.\nPokornie proszę o pojedynek!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-Impressive...\nYou're pretty good...",
+      "pl": "I-Imponujące...\nNiezły z ciebie szermierz..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Take this as an apology. Forgive me!",
+      "pl": "Przyjmij to jako przeprosiny. Wybacz mi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I-Impressive...",
+      "pl": "I-Imponujące..."
+    }
+  ]
+}

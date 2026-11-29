@@ -1,0 +1,38 @@
+{
+  "file": "murabito00000019.msg",
+  "speakers_hint": [
+    "Haphazard Assailant"
+  ],
+  "line_count": 4,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What?\nI could've sworn you were a bear, but you're actually a man!?\nMy eyes ain't what they used to be.",
+      "pl": "Co? Przysięgam, że wziąłem cię za niedźwiedzia, a tu\nczłowiek!? Wzrok już mnie nie dopieszcza."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Take this as my way of apologizin'.",
+      "pl": "Potraktuj to jako moje przeprosiny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "My eyes ain't what they used to be.",
+      "pl": "Wzrok już mnie nie dopieszcza."
+    }
+  ]
+}

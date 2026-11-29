@@ -1,0 +1,32 @@
+{
+  "file": "uid004901a7.msg",
+  "speakers_hint": [
+    "Grumpy Man",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 70,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Gion's crawling with officials and it's putting me on edge......\nI had such a good buzz going, but this has sobered me right up.",
+      "pl": "Gion aż roi się od urzędników i to mnie\nniepokoi... Byłem w świetnym nastroju, ale to\ncałkowicie mnie otrzeźwiło."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "So officials are patrolling all over Gion?\nThings around here definitely feel different from usual......",
+      "pl": "Czyli urzędnicy patrolują cały Gion?\nNa pewno coś się tutaj zmieniło..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "All the angry drunks who usually get into fights around here\nwere picked up by the doshin and hauled off somewhere else.\nThere's no need for the kakemawari with them around.",
+      "pl": "Wszyscy pijani awanturnicy, którzy zwykle wdawali się w bójki,\nzostali złapani przez doshin i zabrani gdzieś innego. Nie\npotrzeba nam kakemawari, kiedy oni tam są."
+    }
+  ]
+}

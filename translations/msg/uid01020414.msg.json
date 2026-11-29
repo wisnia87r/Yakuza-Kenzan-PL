@@ -1,0 +1,61 @@
+{
+  "file": "uid01020414.msg",
+  "speakers_hint": [
+    "Keisuke",
+    "Hanaoka",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome! Welcome!",
+      "pl": "Witaj! Witaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Welcome~ Welcome~",
+      "pl": "Witaj~ Witaj~"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(They need this sword more than I do...\n But who should I give it to?)",
+      "pl": "(Ten miecz bardziej przyda się komuś innemu...\nAle komu go dać?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(All right, I'll give it to Hanaoka.)",
+      "pl": "(Dobrze, oddam go Hanaoce.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(All right, I'll give it to Keisuke.)",
+      "pl": "(Dobrze, oddam go Keisukemu.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Hanaoka",
+      "pl": "Hanaoka"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Keisuke",
+      "pl": "Keisuke"
+    }
+  ]
+}

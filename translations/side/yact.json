@@ -1,0 +1,490 @@
+{
+  "kind": "yact",
+  "file": "USRDIR/bin/yact/yactplaydata.par",
+  "count": 54,
+  "entries": [
+    {
+      "off": 299444,
+      "ptrs": [
+        176912,
+        177596
+      ],
+      "en": "That fish would taste delicious salted and grilled... With some sake too, of course.",
+      "pl": "Ta ryba smakowałaby wybornie solona i grillowana... Oczywiście, z sake."
+    },
+    {
+      "off": 299529,
+      "ptrs": [
+        176916,
+        177600
+      ],
+      "en": "With its scales glistening in the sun, it has a beauty that ascends toward the heavens...",
+      "pl": "Z łuskami lśniącymi w słońcu emanuje pięknem, które wznosi się ku niebu..."
+    },
+    {
+      "off": 299619,
+      "ptrs": [
+        176920,
+        177604
+      ],
+      "en": "It hides under the water, then leaps out to strike at the perfect time... It's magnificent.",
+      "pl": "Czeka pod wodą, by w idealnym momencie wyskoczyć i zaatakować... To wspaniałe."
+    },
+    {
+      "off": 299711,
+      "ptrs": [
+        178280,
+        179116
+      ],
+      "en": "It lurks without a trace, then snatches its prey in an instant... What a precise maneuver...",
+      "pl": "Cichutko czai się, by w mgnieniu oka dopaść ofiarę... Co za precyzyjny manewr..."
+    },
+    {
+      "off": 299804,
+      "ptrs": [
+        178284,
+        179120
+      ],
+      "en": "A constantly contorting body is useful for seizing prey... It's difficult to predict, too...",
+      "pl": "Ciągle wijące się ciało przydaje się do chwytania zdobyczy... Trudno też przewidzieć jej ruchy..."
+    },
+    {
+      "off": 299897,
+      "ptrs": [
+        178288,
+        179124
+      ],
+      "en": "Coiling around the rat's neck and then strangling it could have also worked.",
+      "pl": "Oplot szyi szczura i uduszenie go również by się udało."
+    },
+    {
+      "off": 299974,
+      "ptrs": [
+        179952,
+        180940
+      ],
+      "en": "It's very difficult to keep track of a swallow flying quickly like that...",
+      "pl": "Trudno śledzić jaskółkę, która tak szybko lata..."
+    },
+    {
+      "off": 300049,
+      "ptrs": [
+        179956,
+        180944
+      ],
+      "en": "That flying style... It cuts through the air the same way the stroke of a sword does...",
+      "pl": "Ten styl lotu... Przecina powietrze niczym cios mieczem..."
+    },
+    {
+      "off": 300137,
+      "ptrs": [
+        179960,
+        180948
+      ],
+      "en": "Ascend, spin, then dive... It's not only beautiful, but very powerful as well...",
+      "pl": "Wznosi się, wiruje, a potem pikuje... To nie tylko piękne, ale i bardzo potężne."
+    },
+    {
+      "off": 300218,
+      "ptrs": [
+        181928,
+        182764
+      ],
+      "en": "Was anyone watching that...? Maybe if I just stand up casually...",
+      "pl": "Czy ktoś to widział...? Może jeśli po prostu wstanę, udając spokój..."
+    },
+    {
+      "off": 300284,
+      "ptrs": [
+        181932,
+        182768
+      ],
+      "en": "What a wondrous gliding ability... Could I fly like that by tailoring my clothes?",
+      "pl": "Co za cudowna zdolność szybowania... Czy mógłbym latać, gdybym odpowiednio uszył sobie szaty?"
+    },
+    {
+      "off": 300366,
+      "ptrs": [
+        181936,
+        182772
+      ],
+      "en": "I became distracted while it was flying... How careless of me...",
+      "pl": "Dałem się rozproszyć, gdy latała... Jakże byłem nieostrożny..."
+    },
+    {
+      "off": 300431,
+      "ptrs": [
+        183600,
+        184284,
+        184968
+      ],
+      "en": "Acting indifferent to the prey behind it, then making the kill... Now that's a clever cat.",
+      "pl": "Udaje obojętnego na widok ofiary, by nagle ją dopaść... To sprytny kot."
+    },
+    {
+      "off": 300522,
+      "ptrs": [
+        183604,
+        184288,
+        184972
+      ],
+      "en": "Poor rat... If it hadn't split off from its group, it'd still be alive...",
+      "pl": "Biedny szczur... Gdyby nie oddzielił się od stada, wciąż by żył..."
+    },
+    {
+      "off": 300596,
+      "ptrs": [
+        183608,
+        184292,
+        184976
+      ],
+      "en": "Cats and rats always seem to be at odds with one another...",
+      "pl": "Koty i szczury zdają się wiecznie zwaśnieni..."
+    },
+    {
+      "off": 300656,
+      "ptrs": [
+        185652,
+        186488
+      ],
+      "en": "The kite singled out a sparrow from its flock, then instantly went for the kill...",
+      "pl": "Jastrząb wycelował w jednego z ptaków w stadzie, by natychmiast go dopaść..."
+    },
+    {
+      "off": 300739,
+      "ptrs": [
+        185656,
+        186492
+      ],
+      "en": "Catching the sparrow with an enveloping motion... The poor thing had no way to escape...",
+      "pl": "Chwycił wróbla okrążającym ruchem... Biedactwo nie miało szans uciec..."
+    },
+    {
+      "off": 300828,
+      "ptrs": [
+        185660,
+        186496
+      ],
+      "en": "As a sparrow lover, this was a sad sight to behold. I guess that's the cruelty of the wild...",
+      "pl": "Jako miłośnik wróbli, widok ten był dla mnie bolesny. Przypuszczam, że taka jest okrutność natury..."
+    },
+    {
+      "off": 300922,
+      "ptrs": [
+        187324,
+        188312
+      ],
+      "en": "That red loincloth is rather long... Is it a new fashion trend among farmers? ",
+      "pl": "Ta czerwona przepaska jest dość długa... Czyżby to nowa moda wśród chłopów?"
+    },
+    {
+      "off": 301001,
+      "ptrs": [
+        187328,
+        188316
+      ],
+      "en": "He seems to be okay, despite his impromptu flight... The tilled soil must've cushioned his fall.",
+      "pl": "Wygląda na to, że jest cały, mimo nieplanowanego lotu... Spulchniona ziemia musiała zamortyzować upadek."
+    },
+    {
+      "off": 301098,
+      "ptrs": [
+        187332,
+        188320
+      ],
+      "en": "That bull stored all its power and released it in one burst, launching the farmer to great heights...",
+      "pl": "Ten byk zgromadził całą moc i wypuścił ją w jednym szaleńczym porywie, wystrzeliwując rolnika w górę..."
+    },
+    {
+      "off": 301200,
+      "ptrs": [
+        189300,
+        190288
+      ],
+      "en": "It's difficult to concentrate with something buzzing around...",
+      "pl": "Trudno się skupić, kiedy coś bzyczy wokół..."
+    },
+    {
+      "off": 301263,
+      "ptrs": [
+        189304,
+        190292
+      ],
+      "en": "What's that device he's holding...? Some sort of new weapon?",
+      "pl": "Co to za urządzenie trzyma? Nowa broń, może?"
+    },
+    {
+      "off": 301324,
+      "ptrs": [
+        189308,
+        190296
+      ],
+      "en": "The quick fly was easily squished after it landed on the wall... ",
+      "pl": "Szybka mucha została łatwo zmiażdżona, gdy wylądowała na ścianie..."
+    },
+    {
+      "off": 301390,
+      "ptrs": [
+        191276
+      ],
+      "en": "It's unbelievable how all that movement resulted from the dropping of a single ball...",
+      "pl": "Niewiarygodne, jak wiele ruchu powstało z upuszczenia jednej kuli..."
+    },
+    {
+      "off": 301477,
+      "ptrs": [
+        191280
+      ],
+      "en": "That gong was ear-splitting... Now I can't even think straight...",
+      "pl": "Ten gong był ogłuszający... Teraz nawet nie mogę myśleć..."
+    },
+    {
+      "off": 301543,
+      "ptrs": [
+        191284
+      ],
+      "en": "Utilizing different forms of leverage, this machine moves in remarkable ways...",
+      "pl": "Wykorzystując różne rodzaje dźwigni, ta maszyna porusza się w zadziwiający sposób..."
+    },
+    {
+      "off": 301623,
+      "ptrs": [
+        192568
+      ],
+      "en": "This place has quite the enthralling lineup of acts...",
+      "pl": "To miejsce ma naprawdę urzekający zestaw występów..."
+    },
+    {
+      "off": 301678,
+      "ptrs": [
+        192572
+      ],
+      "en": "Despite its small size, that monkey was able to soar to great heights using a long pole...",
+      "pl": "Pomimo niewielkich rozmiarów, ta małpa potrafiła wzbić się na dużą wysokość za pomocą długiego kija..."
+    },
+    {
+      "off": 301769,
+      "ptrs": [
+        192576
+      ],
+      "en": "The secret to controlling a monkey with ease... Of course, it's the drum!",
+      "pl": "Sekret łatwej kontroli nad małpą... Oczywiście, to bęben!"
+    },
+    {
+      "off": 301843,
+      "ptrs": [
+        193480,
+        194544
+      ],
+      "en": "With a fan in each hand, she performs such dazzling maneuvers...",
+      "pl": "Z wachlarzem w każdej dłoni wykonuje tak oszałamiające manewry..."
+    },
+    {
+      "off": 301908,
+      "ptrs": [
+        193484,
+        194548
+      ],
+      "en": "Using two fans so masterfully... She's no ordinary dancer!",
+      "pl": "Tak mistrzowskie posługiwanie się dwoma wachlarzami... To nie jest zwykła tancerka!"
+    },
+    {
+      "off": 301967,
+      "ptrs": [
+        193488,
+        194552
+      ],
+      "en": "I can't spot a single flaw... Her beautiful dance covers all angles...",
+      "pl": "Nie dostrzegam ani jednej skazy... Jej piękny taniec jest perfekcyjny..."
+    },
+    {
+      "off": 302038,
+      "ptrs": [
+        195608,
+        196444
+      ],
+      "en": "He needs to either lose the red loincloth, or give up that ferocious bull...",
+      "pl": "Albo zdejmie te czerwone przepołowienia, albo zaprzestanie tych szaleńczych ataków..."
+    },
+    {
+      "off": 302115,
+      "ptrs": [
+        195612,
+        196448
+      ],
+      "en": "The horns' separation spared him from being gored, but now he can't really move...",
+      "pl": "Rozdzielenie rogów uchroniło go przed poważnymi ranami, ale teraz jest bezradny..."
+    },
+    {
+      "off": 302198,
+      "ptrs": [
+        195616,
+        196452
+      ],
+      "en": "Look how fast the farmer ran off... People can move with incredible speed when they're in danger...",
+      "pl": "Zobacz, jak szybko uciekł ten rolnik... W niebezpieczeństwie ludzie potrafią poruszać się z niesamowitą prędkością..."
+    },
+    {
+      "off": 302298,
+      "ptrs": [
+        197280,
+        198116,
+        198952
+      ],
+      "en": "It's almost as if the cat was trying to tell me how safe it is on top of the wall...",
+      "pl": "Wyglądało, jakby kot chciał mi pokazać, jak bezpiecznie czuje się na murze..."
+    },
+    {
+      "off": 302383,
+      "ptrs": [
+        197284,
+        198120,
+        198956
+      ],
+      "en": "What a graceful leap, using the rock to effortlessly scale the wall like that...",
+      "pl": "Jaki wdzięczny skok! Wykorzystał skałę, by bez wysiłku wspiąć się na mur..."
+    },
+    {
+      "off": 302464,
+      "ptrs": [
+        197288,
+        198124,
+        198960
+      ],
+      "en": "That cat... was it toying with me...?",
+      "pl": "Ten kot... czy on się ze mnie droczy...?"
+    },
+    {
+      "off": 302502,
+      "ptrs": [
+        199788,
+        201080
+      ],
+      "en": "What a dodge... Has this dog mastered the art of dodging by a hair? ",
+      "pl": "Jaki uniki... Czy ten pies opanował sztukę unikania w ostatniej chwili?"
+    },
+    {
+      "off": 302571,
+      "ptrs": [
+        199792,
+        201084
+      ],
+      "en": "His stone rebounded off the wall and hit him instead... Serves him right...",
+      "pl": "Kamień odbił się od muru i trafił jego samego... Dobrze mu tak..."
+    },
+    {
+      "off": 302647,
+      "ptrs": [
+        199796,
+        201088
+      ],
+      "en": "That circle was the key to the dog's unyielding indifference...",
+      "pl": "To koło było kluczem do jego nieprzejednanego obojętności..."
+    },
+    {
+      "off": 302711,
+      "ptrs": [
+        202372,
+        203968
+      ],
+      "en": "I can really feel Susanoo's determination to win at all costs...",
+      "pl": "Czuję w nim determinację Susanoo, by zwyciężyć za wszelką cenę..."
+    },
+    {
+      "off": 302776,
+      "ptrs": [
+        202376,
+        203972
+      ],
+      "en": "He does a fantastic job conveying the ferocity of Orochi's attacks...",
+      "pl": "Doskonale oddaje wściekłość ataków Orochiego..."
+    },
+    {
+      "off": 302846,
+      "ptrs": [
+        202380,
+        203976
+      ],
+      "en": "The way the storyteller moves... He knows how to keep them completely enthralled...",
+      "pl": "Sposób, w jaki się porusza opowiadacz... Wie, jak całkowicie pochłonąć uwagę słuchaczy..."
+    },
+    {
+      "off": 302930,
+      "ptrs": [
+        205564,
+        206248
+      ],
+      "en": "They say that fighting strengthens a relationship... But that looked too violent.",
+      "pl": "Mówią, że walka wzmacnia relacje... Ale to wyglądało na zbyt brutalne."
+    },
+    {
+      "off": 303012,
+      "ptrs": [
+        205568,
+        206252
+      ],
+      "en": "She was trying to counter him with an attack of her own, but failed...",
+      "pl": "Próbowała go skontrować, ale jej się nie udało..."
+    },
+    {
+      "off": 303083,
+      "ptrs": [
+        205572,
+        206256
+      ],
+      "en": "By chance, she performed a superb judo throw... Her follow-up needs work though...",
+      "pl": "Przypadkiem wykonała wspaniały rzut judo... Ale jej kontynuacja wymaga jeszcze dopracowania..."
+    },
+    {
+      "off": 303166,
+      "ptrs": [
+        206932
+      ],
+      "en": "Wolves howl to announce their presence... That's how the dominant behave...",
+      "pl": "Wilki wyją, by dać znać o swojej obecności... Tak robią ci, którzy chcą pokazać swoją siłę..."
+    },
+    {
+      "off": 303242,
+      "ptrs": [
+        206936
+      ],
+      "en": "The wolf's magnificent body control enabled it to scale the sheer cliff...",
+      "pl": "Wspaniała kontrola ciała pozwoliła wilkowi wspiąć się po stromym klifie..."
+    },
+    {
+      "off": 303317,
+      "ptrs": [
+        206940
+      ],
+      "en": "A silver wolf bathed in the moonlight... Such a divine, untouchable image...",
+      "pl": "Srebrny wilk skąpany w blasku księżyca... Co za boski, niedostępny widok..."
+    },
+    {
+      "off": 303394,
+      "ptrs": [
+        208908,
+        209592
+      ],
+      "en": "Only a greedy dog would be able to catch that second bone.",
+      "pl": "Tylko chciwy pies złapie tę drugą kość."
+    },
+    {
+      "off": 303453,
+      "ptrs": [
+        208912,
+        209596
+      ],
+      "en": "Look at that jumping strength... It must've been honed through practice...",
+      "pl": "Spójrz na tę siłę skoku... Musiała być hartowana przez lata..."
+    },
+    {
+      "off": 303528,
+      "ptrs": [
+        208916,
+        209600
+      ],
+      "en": "Two bones are better than one, huh... That's the same idea as my dual swords...",
+      "pl": "Dwie kości lepsze niż jedna, prawda...? To jak z moimi dwoma mieczami..."
+    }
+  ]
+}

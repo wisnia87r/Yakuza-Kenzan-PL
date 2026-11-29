@@ -1,0 +1,81 @@
+{
+  "file": "uid008302aa.msg",
+  "speakers_hint": [
+    "Old Woman",
+    "Kiryu"
+  ],
+  "line_count": 10,
+  "word_count": 170,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Excuse me, sir!\nYou can barely even stand up!\nIt's dangerous for you to be walking around like that!",
+      "pl": "Przepraszam pana!\nLedwo pan stoisz na nogach!\nNiebezpiecznie jest tak się paść."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I appreciate the concern, but...\n...What do you mean by \"dangerous\"?",
+      "pl": "Doceniam troskę, ale...\n...Co pan ma na myśli, mówiąc \"niebezpiecznie\"?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You see, there's been a new kind of thief around here lately...\nHe approaches anyone who looks <Color:255,200,200,255>weak or tired<Color:Default> and robs them\nof everything they've got...",
+      "pl": "Ostatnio pojawił się tu nowy rodzaj złodzieja...\nPodchodzi do każdego, kto wygląda na <Color:255,200,200,255>słabego lub\nzmęczonego<Color:Default> i obiera z niego wszystko, co ma..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You may be young, but if you get into a fight which leaves you\n<Color:255,200,200,255>on the verge of death<Color:Default>, you might be his next target!\nWatch yourself out there!",
+      "pl": "Może pan jest jeszcze młody, ale jeśli wplącze się pan\nw bójkę, która zostawi pana <Color:255,200,200,255>na granicy śmierci<Color:Default>, może stać się\npan jego następną ofiarą! Uważaj na siebie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...All right, thanks for the heads up.",
+      "pl": "...Dobrze, dziękuję za ostrzeżenie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Excuse me, sir!\nYou're not feeling weak, are you?",
+      "pl": "Przepraszam pana!\nCzy pan się nie czuje osłabiony?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hm?\n...Why do you ask?",
+      "pl": "Hm?\n...Co pani ma na myśli?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You see, there's been a new kind of thief around here lately...\nHe approaches anyone who looks <Color:255,200,200,255>weak or tired<Color:Default> and robs them\nof everything they've got...",
+      "pl": "Ostatnio pojawił się tu nowy rodzaj złodzieja...\nPodchodzi do każdego, kto wygląda na <Color:255,200,200,255>słabego lub\nzmęczonego<Color:Default> i obiera z niego wszystko, co ma..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "You may be young, but if you get into a fight which leaves you\n<Color:255,200,200,255>on the verge of death<Color:Default>, you might be his next target!\nWatch yourself out there!",
+      "pl": "Może pan jest jeszcze młody, ale jeśli wplącze się pan\nw bójkę, która zostawi pana <Color:255,200,200,255>na granicy śmierci<Color:Default>, może stać się\npan jego następną ofiarą! Uważaj na siebie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "...All right, thanks for the heads up.",
+      "pl": "...Dobrze, dziękuję za ostrzeżenie."
+    }
+  ]
+}

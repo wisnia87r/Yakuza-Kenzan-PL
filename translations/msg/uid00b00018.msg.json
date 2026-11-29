@@ -1,0 +1,89 @@
+{
+  "file": "uid00b00018.msg",
+  "speakers_hint": [
+    "Sakaya Owner",
+    "Kiryu",
+    "Sakaya Owner"
+  ],
+  "line_count": 11,
+  "word_count": 58,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I don't need to eat right now...)",
+      "pl": "(Na razie nie jestem głodny...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZajrzyj do nas ponownie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I see.\nUntil next time then.",
+      "pl": "Rozumiem.\nDo zobaczenia następnym razem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Thanks for your continued patronage.\nHere, take this misemono show ticket.",
+      "pl": "Dziękuję za ponowne skorzystanie z naszych usług.\nProszę, weź ten bilet na występ misemono."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got a <Color:255,255,200,255>Ticket (Snake-Eating Woman)<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Bilet (Kobieta Połykająca Węża)<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Hello there.\nWhat'll it be?",
+      "pl": "Witaj.\nCzym mogę służyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Thanks as always.\nCome again soon.",
+      "pl": "Dziękuję jak zwykle.\nZajrzyj do nas ponownie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Drink",
+      "pl": "Napoje"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Buy to Go",
+      "pl": "Na wynos"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Never mind.",
+      "pl": "Nic."
+    }
+  ]
+}

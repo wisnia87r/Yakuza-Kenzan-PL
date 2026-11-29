@@ -1,0 +1,64 @@
+{
+  "file": "uid00100013.msg",
+  "speakers_hint": [],
+  "line_count": 8,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What do you want to do?",
+      "pl": "Czego sobie życzysz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I want to look at the turtles.",
+      "pl": "Chcę popatrzeć na żółwie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "%s",
+      "pl": "%s"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I want to look at the turtles.",
+      "pl": "Chcę popatrzeć na żółwie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Nothing",
+      "pl": "Nic."
+    }
+  ]
+}

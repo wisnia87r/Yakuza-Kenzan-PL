@@ -1,0 +1,54 @@
+{
+  "file": "pac_ST_KAWA_JNT.bin",
+  "count": 6,
+  "entries": [
+    {
+      "entry_idx": 40,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Sesame seed-based sweets...",
+      "pl": "Słodycze sezamowe..."
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 0,
+      "en": "Are you okay?",
+      "pl": "Wszystko w porządku?"
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 1,
+      "en": "What now...",
+      "pl": "Co dalej..."
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 2,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 3,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "entry_idx": 42,
+      "group": 0,
+      "subgroup": 3,
+      "msg": 4,
+      "en": "Is there anything we can do...?",
+      "pl": "Czy możemy jakoś pomóc...?"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "cutscene": "c08_0040",
+  "par_file": "USRDIR/bin/auth/c08_0040/c08_0040.par",
+  "cmn_par": "C08_0040_cmn.par",
+  "line_count": 10,
+  "word_count": 51,
+  "entries": [
+    {
+      "track_offset": 26840,
+      "index": 0,
+      "start_frame": 194,
+      "end_frame": 239,
+      "en": "What's this?",
+      "pl": "Co to jest?"
+    },
+    {
+      "track_offset": 26840,
+      "index": 1,
+      "start_frame": 290,
+      "end_frame": 356,
+      "en": "It's my home...",
+      "pl": "To mój dom..."
+    },
+    {
+      "track_offset": 26840,
+      "index": 2,
+      "start_frame": 357,
+      "end_frame": 438,
+      "en": "Wait here just a moment.",
+      "pl": "Poczekaj tu chwilę."
+    },
+    {
+      "track_offset": 26840,
+      "index": 3,
+      "start_frame": 1163,
+      "end_frame": 1346,
+      "en": "Now then, let's see what you're made of.",
+      "pl": "No dobrze, pokażmy, co potrafisz."
+    },
+    {
+      "track_offset": 26840,
+      "index": 4,
+      "start_frame": 1392,
+      "end_frame": 1446,
+      "en": "Who the hell are you...!?",
+      "pl": "Kim, do cholery, jesteś?!"
+    },
+    {
+      "track_offset": 26840,
+      "index": 5,
+      "start_frame": 1447,
+      "end_frame": 1550,
+      "en": "The former head of the Hozoin.",
+      "pl": "Były przełożony Hozoin."
+    },
+    {
+      "track_offset": 26840,
+      "index": 6,
+      "start_frame": 1551,
+      "end_frame": 1643,
+      "en": "Hozoin In'ei!",
+      "pl": "Hozoin In'ei!"
+    },
+    {
+      "track_offset": 26840,
+      "index": 7,
+      "start_frame": 1646,
+      "end_frame": 1691,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 26840,
+      "index": 8,
+      "start_frame": 1692,
+      "end_frame": 1914,
+      "en": "Let's see if you can hold your own\nagainst the power of Hozoin-ryu sojutsu...",
+      "pl": "Sprawdźmy, czy podołasz potędze Hozoin-ryu sojutsu..."
+    },
+    {
+      "track_offset": 26840,
+      "index": 9,
+      "start_frame": 2091,
+      "end_frame": 2182,
+      "en": "Show me what you've got!",
+      "pl": "Pokaż, co potrafisz!"
+    }
+  ]
+}

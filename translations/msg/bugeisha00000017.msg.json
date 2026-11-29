@@ -1,0 +1,38 @@
+{
+  "file": "bugeisha00000017.msg",
+  "speakers_hint": [
+    "Assailant"
+  ],
+  "line_count": 4,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Damn it, I thought I could beat you if I caught you off guard...",
+      "pl": "Cholera jasna, myślałem, że dam radę cię pokonać, jeśli\ncię zaskoczę..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Next time I'll fight you fair and square, so be ready!",
+      "pl": "Następnym razem walczymy uczciwie, więc się przygotuj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Next time I'll fight you fair and square, so be ready!",
+      "pl": "Następnym razem walczymy uczciwie, więc się przygotuj!"
+    }
+  ]
+}

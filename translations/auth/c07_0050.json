@@ -1,0 +1,65 @@
+{
+  "cutscene": "c07_0050",
+  "par_file": "USRDIR/bin/auth/c07_0050/c07_0050.par",
+  "cmn_par": "C07_0050_cmn.par",
+  "line_count": 7,
+  "word_count": 41,
+  "entries": [
+    {
+      "track_offset": 21244,
+      "index": 0,
+      "start_frame": 278,
+      "end_frame": 343,
+      "en": "I've gotten old...",
+      "pl": "Zestarzałem się..."
+    },
+    {
+      "track_offset": 21244,
+      "index": 1,
+      "start_frame": 425,
+      "end_frame": 581,
+      "en": "Hard to believe I actually lost a duel...",
+      "pl": "Nie mogę uwierzyć, że przegrałem pojedynek..."
+    },
+    {
+      "track_offset": 21244,
+      "index": 2,
+      "start_frame": 683,
+      "end_frame": 742,
+      "en": "Ito-san...",
+      "pl": "Ito-san..."
+    },
+    {
+      "track_offset": 21244,
+      "index": 3,
+      "start_frame": 786,
+      "end_frame": 877,
+      "en": "Why do all of this?",
+      "pl": "Po co to wszystko?"
+    },
+    {
+      "track_offset": 21244,
+      "index": 4,
+      "start_frame": 1385,
+      "end_frame": 1540,
+      "en": "...Believe it or not, I used to be a famous swordsman.",
+      "pl": "...Niewiarygodne, ale kiedyś byłem znanym mistrzem miecza."
+    },
+    {
+      "track_offset": 21244,
+      "index": 5,
+      "start_frame": 1567,
+      "end_frame": 1673,
+      "en": "Have you ever heard the name \"Ito Ittosai\"?",
+      "pl": "Czy słyszałeś kiedyś o Ito Ittosai?"
+    },
+    {
+      "track_offset": 21244,
+      "index": 6,
+      "start_frame": 1708,
+      "end_frame": 1802,
+      "en": "...You're the real Ito Ittosai!?",
+      "pl": "...To ty jesteś prawdziwym Ito Ittosai?!"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file": "uid0083024e.msg",
+  "speakers_hint": [
+    "Young Girl",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 3,
+  "word_count": 16,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "U-Um...",
+      "pl": "U-Umm..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...You'd better hurry on home.\nYour parents are probably worried about you.",
+      "pl": "...Lepiej już wracaj do domu.\nTwoi rodzice pewnie się o ciebie martwią."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yes, sir! Thanks!",
+      "pl": "Tak, panie! Dziękuję!"
+    }
+  ]
+}

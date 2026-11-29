@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000010.msg",
+  "speakers_hint": [
+    "Fanatical Bushi"
+  ],
+  "line_count": 6,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Divine punishment!\nDivine punishment!!",
+      "pl": "Boska kara!\nBoska kara!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "HERE'S YOUR DIVINE PUNISHMENT!!!!!",
+      "pl": "Oto boska kara!!!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh, it seems I mistook you for someone else...",
+      "pl": "Och, widzę, że pomyliłem pana z kimś innym..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Please forgive me for that!",
+      "pl": "Proszę mi to wybaczyć!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Please forgive me!",
+      "pl": "Proszę mi wybaczyć!"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid007c0185.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 15,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh, you're here.",
+      "pl": "Oho, już pan tu jest."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah.\nSo, what did you want to talk about?",
+      "pl": "Tak.\nWięc, o co chodzi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Right, about that...",
+      "pl": "Właśnie o to..."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "cutscene": "c10_0050",
+  "par_file": "USRDIR/bin/auth/c10_0050/c10_0050.par",
+  "cmn_par": "C10_0050_cmn.par",
+  "line_count": 18,
+  "word_count": 107,
+  "entries": [
+    {
+      "track_offset": 100916,
+      "index": 0,
+      "start_frame": 977,
+      "end_frame": 1067,
+      "en": "What was that? What happened!?",
+      "pl": "Co to było? Co się stało?!"
+    },
+    {
+      "track_offset": 100916,
+      "index": 1,
+      "start_frame": 1316,
+      "end_frame": 1410,
+      "en": "Hurry! Everyone, get out of here!",
+      "pl": "Pośpieszcie! Wszyscy, wynoście się stąd!"
+    },
+    {
+      "track_offset": 100916,
+      "index": 2,
+      "start_frame": 3739,
+      "end_frame": 3824,
+      "en": "I need to know who this sword belongs to.",
+      "pl": "Muszę dowiedzieć się, do kogo należy ten miecz."
+    },
+    {
+      "track_offset": 100916,
+      "index": 3,
+      "start_frame": 3853,
+      "end_frame": 3922,
+      "en": "T-That's...",
+      "pl": "T-To..."
+    },
+    {
+      "track_offset": 100916,
+      "index": 4,
+      "start_frame": 3933,
+      "end_frame": 4013,
+      "en": "That murderer, Miyamoto!",
+      "pl": "Ten morderca, Miyamoto!"
+    },
+    {
+      "track_offset": 100916,
+      "index": 5,
+      "start_frame": 4013,
+      "end_frame": 4093,
+      "en": "That's Miyamoto Musashi's sword!",
+      "pl": "To miecz Miyamoto Musashiego!"
+    },
+    {
+      "track_offset": 100916,
+      "index": 6,
+      "start_frame": 4769,
+      "end_frame": 4838,
+      "en": "Are you going to kill him?",
+      "pl": "Czy zamierzasz go zabić?"
+    },
+    {
+      "track_offset": 100916,
+      "index": 7,
+      "start_frame": 4947,
+      "end_frame": 5000,
+      "en": "...Yoshino-san.",
+      "pl": "…Pani Yoshino."
+    },
+    {
+      "track_offset": 100916,
+      "index": 8,
+      "start_frame": 5045,
+      "end_frame": 5116,
+      "en": "I won't stop ya.",
+      "pl": "Nie powstrzymam cię."
+    },
+    {
+      "track_offset": 100916,
+      "index": 9,
+      "start_frame": 5120,
+      "end_frame": 5228,
+      "en": "Assuming ya won't regret it later, of course.",
+      "pl": "O ile później tego nie pożałujesz, rzecz jasna."
+    },
+    {
+      "track_offset": 100916,
+      "index": 10,
+      "start_frame": 5712,
+      "end_frame": 5830,
+      "en": "I don't know what happened between the two of you...",
+      "pl": "Nie wiem, co się między wami wydarzyło…"
+    },
+    {
+      "track_offset": 100916,
+      "index": 11,
+      "start_frame": 5844,
+      "end_frame": 5986,
+      "en": "But if you're gonna kill him, wouldn't it be better to wait?",
+      "pl": "Ale jeśli zamierzasz go zabić, czy nie lepiej zaczekać?"
+    },
+    {
+      "track_offset": 100916,
+      "index": 12,
+      "start_frame": 5994,
+      "end_frame": 6023,
+      "en": "Eh...?",
+      "pl": "Ehh…?"
+    },
+    {
+      "track_offset": 100916,
+      "index": 13,
+      "start_frame": 6074,
+      "end_frame": 6277,
+      "en": "At least wait until you're sure he's really\nthe \"Miyamoto Musashi\" you think he is...",
+      "pl": "Przynajmniej poczekaj, aż upewnisz się, że to naprawdę\n„Miyamoto Musashi”, którego podejrzewasz…"
+    },
+    {
+      "track_offset": 100916,
+      "index": 14,
+      "start_frame": 7185,
+      "end_frame": 7276,
+      "en": "Ya not goin' after her, Master?",
+      "pl": "Nie idziesz za nią, Panie?"
+    },
+    {
+      "track_offset": 100916,
+      "index": 15,
+      "start_frame": 7386,
+      "end_frame": 7474,
+      "en": "Look at you, acting like you're asleep...",
+      "pl": "Popatrz na siebie, udajesz śpiącego…"
+    },
+    {
+      "track_offset": 100916,
+      "index": 16,
+      "start_frame": 7913,
+      "end_frame": 8051,
+      "en": "There's nothing I can say to her now.",
+      "pl": "Nic już do niej nie powiem."
+    },
+    {
+      "track_offset": 100916,
+      "index": 17,
+      "start_frame": 8093,
+      "end_frame": 8146,
+      "en": "Right...",
+      "pl": "Rozumiem..."
+    }
+  ]
+}

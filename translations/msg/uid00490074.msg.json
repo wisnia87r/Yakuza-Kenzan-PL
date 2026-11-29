@@ -1,0 +1,481 @@
+{
+  "file": "uid00490074.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Grandmother",
+    "Old Man"
+  ],
+  "line_count": 67,
+  "word_count": 465,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(...She looks really sick... Should I help her...?)",
+      "pl": "(Wygląda naprawdę słabo... Może powinnam jej pomóc...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(I'll leave her be...?)",
+      "pl": "(Może ją zostawić w spokoju...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey, eat this.",
+      "pl": "Proszę, zjedz to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "You handed over a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Wręczyłeś <Color:255,255,200,255>Gotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Ugh... a-an egg?",
+      "pl": "Ugh... jajko?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "...Munch munch.\n...Munch munch.",
+      "pl": "...Żuję, żuję.\n...Żuję, żuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "......*gulp*",
+      "pl": "......*łyk*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...Well?",
+      "pl": "...No?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "...Phew.\nEggs really are amazing.",
+      "pl": "...Uff.\nJajka to naprawdę coś wspaniałego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I thought I'd finally kick the bucket...\nEven though I lied earlier, you still helped me.\nThank you, darling.",
+      "pl": "Myślałam, że już umrę...\nNawet po moim kłamstwie, wciąż mi pomogłeś.\nDziękuję, kochanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Here, take this.",
+      "pl": "Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Ninigi Spirit Pearl<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Perłę Ducha Ninigi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "That egg sure was something...",
+      "pl": "To jajko było naprawdę wyjątkowe..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "But meeting a fine lad like you...\nThat's the real treasure I'll gladly carry to the other side.",
+      "pl": "Ale spotkanie tak przystojnego młodzieńca... To prawdziwy\nskarb, który z radością zabiorę ze sobą na tamten świat."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ma'am, what's wrong all of a sudden!?\nYou okay?",
+      "pl": "Pani, co się stało nagle?\nCzy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Ugh... E-Egg...\nI need an egg...",
+      "pl": "Ugh... J-Jajko...\nMuszę mieć jajko..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "An egg!? You need an egg!?",
+      "pl": "Jajko!? Potrzebujesz jajka!?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "...Hm? Oh! Perfect timing, lad!\nCould ya spare one of those eggs you got there!?",
+      "pl": "...Hm? O! Idealny moment, młody człowieku!\nCzy mógłbyś się podzielić jednym z tych jajek?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Sorry, I can't give this one away.",
+      "pl": "Przykro mi, nie mogę go oddać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Don't be so heartless!\nCan't ya see how much pain she's in?\nPlease, give her that egg!",
+      "pl": "Nie bądź taki bezlitosny!\nCzy nie widzisz, jak bardzo cierpi?\nProszę, daj jej to jajko!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Fine. Here you go.",
+      "pl": "Dobrze. Proszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "You handed over a <Color:255,255,200,255>Boiled Egg<Color:Default>.",
+      "pl": "Wręczyłeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...Munch munch.\n...Munch munch.",
+      "pl": "...Żuję, żuję.\n...Żuję, żuję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Aah. As expected, eggs sure are amazing!\nI feel so young again!",
+      "pl": "Ach. Jak się spodziewałem, jajka to prawdziwa rozkosz!\nCzuję się znów młody!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Whoa there, ma'am. Glad you're feelin' better!\nThanks, lad!",
+      "pl": "Uff, kobieto, cieszę się, że się lepiej czujesz!\nDzięki, młody!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "You sure saved me, sonny.\nThanks a ton!",
+      "pl": "Naprawdę mnie uratowałeś, synu.\nSerdecznie dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Are you really feeling sick, lady?",
+      "pl": "Czy naprawdę źle się czujesz, pani?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Hm?",
+      "pl": "Hm?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "What's this, lad?\nYou doubtin' her when she's clearly in pain?",
+      "pl": "Co ty na to, chłopcze?\nCzy kwestionujesz jej cierpienie?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "...That's right.",
+      "pl": "...Masz rację."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 21,
+      "en": "Before I went to get the egg, she was in pain.\nBut just now, she was talking to you normally, right?",
+      "pl": "Zanim poszedłem po jajko, cierpiała.\nAle przed chwilą rozmawiała z tobą normalnie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "Hm? When I saw her, she seemed fine!",
+      "pl": "Hm? Kiedy ją zobaczyłem, wydawała się w porządku!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "No, before that. I was asked by a collapsed, suffering old woman\nto go fetch an egg for her.",
+      "pl": "Nie, wcześniej. Zapadająca w mdłości, cierpiąca staruszka\npoprosiła mnie,\nżeby przyniósł jej jajko."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 24,
+      "en": "The moment she made eye contact with me, she started being\nin pain again...\nDon't you think that's strange?",
+      "pl": "W momencie, gdy nasze spojrzenia się spotkały, znów zaczęła\nodczuwać ból... Czy nie uważasz, że to dziwne?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 25,
+      "en": "Well, it was pretty sudden... and it did startle me...",
+      "pl": "No cóż, to było dość nagłe... i mnie to zaskoczyło..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 26,
+      "en": "Ma'am?",
+      "pl": "Pani?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 27,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 28,
+      "en": "...All right. Truth is, I wasn't in pain at all.\nI just really wanted an egg...",
+      "pl": "...Dobrze. Szczerze mówiąc, wcale mnie nie bolało.\nPo prostu bardzo chciałam jajko..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 29,
+      "en": "What!? This was all an act?\nI've been worrying for nothing!",
+      "pl": "Co!? To wszystko była ściema?\nMartwiłem się na darmo!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 30,
+      "en": "Ah, this is ridiculous.\nI'm goin' home!",
+      "pl": "Ach, to absurdalne.\nIdę do domu!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 34,
+      "en": "I do feel bad about fakin' it today.\nBut...",
+      "pl": "Czuję się źle, że dziś udawałam.\nAle..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 35,
+      "en": "...You might not believe me, but I really was in pain.\nThat egg fixed me right up, though.",
+      "pl": "...Może mi nie uwierzysz, ale naprawdę mnie bolało.\nTo jajko mnie jednak wyleczyło."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 36,
+      "en": "That part's true.\nSo please, please... believe... me...",
+      "pl": "To prawda.\nProszę, proszę... uwierz... mi..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 39,
+      "en": "U-Ugh...",
+      "pl": "U-Och..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 40,
+      "en": "Ma'am, what's wrong?",
+      "pl": "Pani, co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 41,
+      "en": "(...?)",
+      "pl": "(...?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 42,
+      "en": "(She's completely pale... Something's off.\n Now she seems genuinely sick...)",
+      "pl": "(Cała pobladła... Coś jest nie tak.\nTeraz wydaje się naprawdę chora...)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "(...Hm? She seems lively, maybe she's feeling better?)",
+      "pl": "(...Hm? Wygląda na rozweseloną, może się poczuła lepiej?)"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Hahaha...!",
+      "pl": "Hahaha...!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Are you feeling sick again?",
+      "pl": "Znowu źle się czujesz?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "...E-Egg...",
+      "pl": "...J-Jajko..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "Huh?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "...T-That egg from before...\nI-I bet if I eat one, I'll feel better again...\n...P-Please, bring me an egg again...",
+      "pl": "...T-To jajko sprzed chwili... S-Stawiam, że jak zjem takie,\nto znowu poczuję się lepiej... ...P-Proszę, przynieś mi\njeszcze raz jajko..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "All right. Hang in there.",
+      "pl": "Dobrze. Wytrzymaj."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 8,
+      "en": "...T-That egg from before...\nI-I bet if I eat one, I'll feel better again...\n...P-Please, bring me an egg...",
+      "pl": "...T-To jajko sprzed chwili... S-Stawiam, że jak zjem takie,\nto znowu poczuję się lepiej... ...P-Proszę, przynieś mi\njajko..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over Egg",
+      "pl": "Przekaż jajko"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Leave Her Be",
+      "pl": "Zostaw ją w spokoju"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over Egg",
+      "pl": "Oddaj jajko"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odmów"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Are you really feeling sick, lady?",
+      "pl": "Czy naprawdę źle się pani czuje?"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Hand Over Egg",
+      "pl": "Oddaj jajko"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odmów"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Are you really feeling sick, lady?",
+      "pl": "Czy naprawdę źle się pani czuje?"
+    }
+  ]
+}

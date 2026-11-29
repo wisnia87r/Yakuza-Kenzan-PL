@@ -1,0 +1,38 @@
+{
+  "file": "gion00000009.msg",
+  "speakers_hint": [
+    "Title-Chasing Playboy"
+  ],
+  "line_count": 4,
+  "word_count": 51,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "So you're the Dragon of Gion, huh?\nOnce I defeat you, I'll be known as the strongest in Gion!\nLet's do this!",
+      "pl": "Więc jesteś Smokiem z Gion, co?\nJak cię pokonam, zostanę najsilniejszym w Gion!\nZaczynajmy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I guess I bit off more than I could chew...\nI'll try again later. For now, please accept this as my apology.",
+      "pl": "N-Nie spodziewałem się, że to będzie takie trudne...\nSpróbuję jeszcze raz później. Na razie przyjmij to jako\nprzeprosiny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'll try again later.",
+      "pl": "Spróbuję jeszcze raz później."
+    }
+  ]
+}

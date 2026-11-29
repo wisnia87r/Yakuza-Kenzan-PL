@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000002.msg",
+  "speakers_hint": [
+    "Impatient Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ho ho...\nYa best hand over anything valuable you've got.",
+      "pl": "Ho ho...\nLepiej oddaj wszystko, co masz cennego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Get on with it, or I'll be takin' yer life too!",
+      "pl": "Szybko, albo zabiorę ci życie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "P-Please don't kill me!! Help!",
+      "pl": "P-Proszę, nie zabijaj mnie!! Pomocy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "P-Please don't kill me!! Help!",
+      "pl": "P-Proszę, nie zabijaj mnie!! Pomocy!"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "file": "uid000203b8.msg",
+  "speakers_hint": [
+    "Inexperienced Sushi Chef",
+    "Kiryu"
+  ],
+  "line_count": 41,
+  "word_count": 429,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "If ya want some ginger, I'll sell it to ya for <Color:255,255,200,255>20文<Color:Default>.",
+      "pl": "Jeśli chcesz imbiru, sprzedam ci go za <Color:255,255,200,255>20 mon<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Never mind, I don't want any ginger.",
+      "pl": "Nie, dziękuję, nie chcę imbiru."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "What a shame.\nJust talk to me if ya change your mind.",
+      "pl": "Szkoda.\nDaj znać, jeśli zmienisz zdanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "It seems I don't have enough money to buy ginger right now.",
+      "pl": "Wygląda na to, że nie mam teraz dość pieniędzy na imbir."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "No money? Well, can't be helped then.\nCome back and buy some when ya have enough.",
+      "pl": "Bez pieniędzy? Cóż, nic na to nie poradzę.\nWróć, kiedy będziesz miał wystarczająco."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I'll buy the ginger.",
+      "pl": "Kupuję imbir."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "You bought <Color:255,255,200,255>Ginger<Color:Default>.",
+      "pl": "Kupiłeś <Color:255,255,200,255>Imbir<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Talk to me if ya want more ginger later.\nI plan to keep sellin' it for pocket money for the rest of my life.",
+      "pl": "Daj znać, jeśli później będziesz chciał więcej imbiru.\nZamierzam go sprzedawać do końca życia, żeby zarobić na\ndrobne."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "In sushi restaurant slang, tea is called \"agari,\" which \ncomes from the agari flower served to guests in yukaku.",
+      "pl": "W slangu restauracji sushi herbatę nazywa się \"agari\",\nco\npochodzi od kwiatu agari podawanego gościom w yukaku."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "I'm just a rookie who's still trainin', but since you've eaten every\ntype of sushi here, I've got a quiz on sushi slang for ya.",
+      "pl": "Jestem jeszcze nowicjuszem, który się szkoli, ale skoro\npróbowałeś już wszystkich rodzajów sushi tutaj, mam dla ciebie\nquiz ze słownictwa sushi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "I've got three questions.\nIf you get 'em all right, I'll give ya something.\nAll right, here's the first one.",
+      "pl": "Mam trzy pytania.\nJeśli odpowiesz na wszystkie poprawnie, coś ci dam.\nDobrze, oto pierwsze."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "In a sushi restaurant, what does \"<Color:255,200,200,255>nami da<Color:Default>\" mean?",
+      "pl": "W restauracji sushi, co oznacza \"<Color:255,200,200,255>nami da<Color:Default>\"?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "\"<Color:255,200,200,255>Nami da<Color:Default>\" means the chef's skills are just average,\n\"nami\" as in ordinary.",
+      "pl": "\"<Color:255,200,200,255>Nami da<Color:Default>\" oznacza, że umiejętności kucharza są\nprzeciętne, \"nami\" czyli zwyczajne."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "\"<Color:255,200,200,255>Nami da<Color:Default>\" means saltwater.\nBecause you taste tears... they're salty, right?",
+      "pl": "\"<Color:255,200,200,255>Nami da<Color:Default>\" oznacza wodę morską.\nBo łzy smakują słono, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "\"<Color:255,200,200,255>Nami da<Color:Default>\" refers to wasabi.\nIt's super spicy, it makes your nose sting and sometimes can bring\ntears to your eyes.",
+      "pl": "\"<Color:255,200,200,255>Nami da<Color:Default>\" odnosi się do wasabi.\nJest bardzo pikantne, pali w nos i czasem wywołuje\nłzy w oczach."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Spot on, that's right.\nAll right, here comes the next one.",
+      "pl": "Trafna odpowiedź, masz rację.\nDobrze, oto następne pytanie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "In a sushi restaurant, what do they call <Color:255,200,200,255>soy sauce<Color:Default>?",
+      "pl": "W restauracji sushi, jak nazywa się <Color:255,200,200,255>sos sojowy<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "<Color:255,200,200,255>Soy sauce<Color:Default> is called \"<Color:255,200,200,255>kurosumi<Color:Default>\" because it's black like ink.",
+      "pl": "<Color:255,200,200,255>Sos sojowy<Color:Default> nazywa się \"<Color:255,200,200,255>kurosumi<Color:Default>\", ponieważ jest czarny jak\natrament."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "<Color:255,200,200,255>Soy sauce<Color:Default> is called \"<Color:255,200,200,255>sannen<Color:Default>\" because it takes about three years to make.",
+      "pl": "<Color:255,200,200,255>Sos sojowy<Color:Default> nazywa się \"<Color:255,200,200,255>sannen<Color:Default>\", ponieważ jego produkcja\ntrwa około trzy lata."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "<Color:255,200,200,255>Soy sauce<Color:Default> is called \"<Color:255,200,200,255>murasaki<Color:Default>\" because it's expensive and has a noble color.",
+      "pl": "<Color:255,200,200,255>Sos sojowy<Color:Default> nazywa się \"<Color:255,200,200,255>murasaki<Color:Default>\", ponieważ jest drogi i ma\nszlachetny kolor."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Right again!\nNow, last question.",
+      "pl": "Zgadza się! \nTeraz ostatnie pytanie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "In a sushi restaurant, what does \"<Color:255,200,200,255>gari<Color:Default>\" mean?",
+      "pl": "W restauracji serwującej sushi, co oznacza słowo \"<Color:255,200,200,255>gari<Color:Default>\"?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "<Color:255,200,200,255>Gari<Color:Default> is a sweet-salty simmered sauce brushed on mild neta.\nThe name comes from the \"gari-gari\" sound it makes while boiling.",
+      "pl": "<Color:255,200,200,255>Gari<Color:Default> to słodko-słony sos, którym smaruje się delikatne ryby.\nNazwa pochodzi od dźwięku „gari-gari”, który wydaje podczas\ngotowania."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "<Color:255,200,200,255>Gari<Color:Default> is vinegared rice.\nWhen mixing together vinegar and rice, it makes a \"gari-gari\" sound.",
+      "pl": "<Color:255,200,200,255>Gari<Color:Default> to ocet ryżowy.\nPodczas mieszania octu z ryżem wydaje dźwięk „gari-gari”."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "<Color:255,200,200,255>Gari<Color:Default> is thinly sliced ginger, pickled in sweet vinegar.\nIt comes from the crunchy \"gari-gari\" sound it makes when you eat it.",
+      "pl": "<Color:255,200,200,255>Gari<Color:Default> to cienko pokrojony imbir marynowany w słodkim occie.\nNazwa pochodzi od chrupiącego dźwięku „gari-gari”, który\nwydaje podczas jedzenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "Congratulations, you got everything right.\nAs a reward, I'll give ya some ginger, which is the main\ningredient in <Color:255,200,200,255>gari<Color:Default>.",
+      "pl": "Gratulacje, odpowiedziałeś na wszystko poprawnie.\nJako nagrodę dam ci trochę imbiru, który jest głównym\nskładnikiem <Color:255,200,200,255>gari<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "By the way, though it's not part of sushi restaurant slang,\nginger is sometimes called <Color:255,200,200,255>Kureno Hajikami<Color:Default>.",
+      "pl": "Przy okazji, choć to nie jest slang z restauracji sushi,\nimbir czasami nazywa się <Color:255,200,200,255>Kureno Hajikami<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>Ginger<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Imbir<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 22,
+      "en": "If ya want more later, just talk to me.\nI'll sell it to ya cheap.",
+      "pl": "Jeśli będziesz chciał więcej później, po prostu do mnie\npodejdź.\nSprzedam ci go tanio."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 23,
+      "en": "Sorry, that's a miss.\nBetter luck next time. I'll be waitin' for ya.",
+      "pl": "Przykro mi, odpowiedź jest błędna.\nPowodzenia następnym razem. Będę na ciebie czekał."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie Kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Unskilled Chef",
+      "pl": "Niedouczony Kucharz"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Too Much Salt",
+      "pl": "Za dużo soli"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Too Much Wasabi",
+      "pl": "Za dużo wasabi"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Murasaki",
+      "pl": "Murasaki"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Kurosumi",
+      "pl": "Kurosumi"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Sannen",
+      "pl": "Sannen"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Sweet and Salty Broth",
+      "pl": "Słodko-słony bulion"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Ginger Pickled in Sweet Vinegar",
+      "pl": "Imbir marynowany w słodkim occie"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Vinegared Rice",
+      "pl": "Ryż z octem"
+    }
+  ]
+}

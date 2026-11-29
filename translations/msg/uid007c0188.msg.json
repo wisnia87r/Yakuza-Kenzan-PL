@@ -1,0 +1,60 @@
+{
+  "file": "uid007c0188.msg",
+  "speakers_hint": [
+    "Koetsu",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 61,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "The Hozoin's past the end of the Riverside Path as you travel\nfrom Rakugai.",
+      "pl": "Hozoin znajduje się na końcu Ścieżki Nadbrzeżnej, jadąc\nz Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh! You're back.\nI let myself in, hope you don't mind.",
+      "pl": "Och! Już wróciłeś.\nWkradłem się bez zapowiedzi, mam nadzieję, że nie masz\nnic przeciwko."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I thought I'd give you directions to the Hozoin.",
+      "pl": "Pomyślałem, że mogę ci wskazać drogę do Hozoin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Right. Please do.",
+      "pl": "Dobrze. Proszę, to zrób."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Head from Rakugai onto Riverside Path.\nFollow the path to the end, and you'll arrive at the Hozoin.",
+      "pl": "Z Rakugai skieruj się na Ścieżkę Nadbrzeżną.\nPodążaj nią aż do końca, a dotrzesz do Hozoin."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Got it, thank you.",
+      "pl": "Rozumiem, dziękuję."
+    }
+  ]
+}

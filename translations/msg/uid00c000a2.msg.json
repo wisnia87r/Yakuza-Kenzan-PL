@@ -1,0 +1,137 @@
+{
+  "file": "uid00c000a2.msg",
+  "speakers_hint": [
+    "Elderly Man",
+    "Kiryu"
+  ],
+  "line_count": 18,
+  "word_count": 112,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hmph... It was around here...",
+      "pl": "Hm... Tu gdzieś było..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Something wrong?",
+      "pl": "Coś nie tak?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Ah, well... a small crystal fell out of my pouch.\nI'm certain it's somewhere around here...",
+      "pl": "Ach, no cóż... wypadł mi z torby mały kryształ.\nJestem pewien, że gdzieś tu leży..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(...Hm? What's that sparkling over there...?)",
+      "pl": "(...Hm? Co tam błyszczy...?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Hey, is this it?",
+      "pl": "Hej, czy to to?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Ah! Yes, that's the one!\nThank you so much!",
+      "pl": "Ach! Tak, to ten!\nBardzo dziękuję!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Oh, I know!\nSince fate's brought us together, how about a drink as thanks?",
+      "pl": "O, wiem!\nSkoro los nas ze sobą połączył, to może kieliszek na\npodziękowanie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Well? Are you free now?\nCare to join me for a quick one?",
+      "pl": "No? Masz teraz chwilę?\nMoże zajdziesz na jednego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Sure, why not.",
+      "pl": "Jasne, czemu nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Then please, come to my place. It's right this way!",
+      "pl": "W takim razie, proszę, chodź ze mną. To tuż stąd!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "No, sorry. I've got places to be.",
+      "pl": "Nie, przepraszam. Mam inne sprawy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "I see. That's a shame.\nI'm usually around here, so do stop by again!",
+      "pl": "Rozumiem. Szkoda.\nZazwyczaj tu krążę, więc wpadaj, jeśli będziesz miał\nczas!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Let's drink another time.",
+      "pl": "Napijemy się kiedy indziej."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Sure.",
+      "pl": "Jasne."
+    }
+  ]
+}

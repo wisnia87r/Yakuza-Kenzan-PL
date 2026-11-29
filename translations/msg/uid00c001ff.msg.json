@@ -1,0 +1,46 @@
+{
+  "file": "uid00c001ff.msg",
+  "speakers_hint": [
+    "Head Clerk",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 69,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Heard ya bought Yoshino's contract! Congratulations!",
+      "pl": "Słyszałem, że kupiłeś kontrakt na Yoshino! Gratulacje!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "That's right. And thank you.",
+      "pl": "Tak, to prawda. I dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Tsuruya's hostin' a banquet to celebrate it, right? How splendid.\nA town like Gion is a perfect match for a man such as yourself.",
+      "pl": "Tsuruya urządza ucztę z okazji tego nabytku, prawda? Jak\nwspaniale. Miejscowość taka jak Gion idealnie pasuje do\nczłowieka takiego jak ty."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "But please keep comin' back to our establishment.\nJust 'cause ya bought her freedom doesn't mean you should\nquit havin' fun altogether. That wouldn't be like you, sir!",
+      "pl": "Ale proszę, nie przestawaj do nas zaglądać. Sam fakt, że\nwykupiłeś jej wolność, nie oznacza, że powinieneś przestać się\nbawić. Nie byłoby to w twoim stylu, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Well...... that's for Yoshino to decide......",
+      "pl": "No cóż... to Yoshino musi sama zdecydować..."
+    }
+  ]
+}

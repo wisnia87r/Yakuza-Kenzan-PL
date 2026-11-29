@@ -1,0 +1,193 @@
+{
+  "cutscene": "c10_0090",
+  "par_file": "USRDIR/bin/auth/c10_0090/c10_0090.par",
+  "cmn_par": "C10_0090_cmn.par",
+  "line_count": 23,
+  "word_count": 154,
+  "entries": [
+    {
+      "track_offset": 47816,
+      "index": 0,
+      "start_frame": 500,
+      "end_frame": 574,
+      "en": "Oh, thank you.",
+      "pl": "Och, dziękuję."
+    },
+    {
+      "track_offset": 47816,
+      "index": 1,
+      "start_frame": 575,
+      "end_frame": 666,
+      "en": "You're a strange old bird, aren't ya Gramps?",
+      "pl": "Jesteś dziwnym ptakiem, staruszku, co?"
+    },
+    {
+      "track_offset": 47816,
+      "index": 2,
+      "start_frame": 667,
+      "end_frame": 815,
+      "en": "To think ya came all the way to Kyo just to visit a yukaku.",
+      "pl": "Żeby tak przyjechać aż do Kioto tylko po to, by odwiedzić yukaku…"
+    },
+    {
+      "track_offset": 47816,
+      "index": 3,
+      "start_frame": 816,
+      "end_frame": 933,
+      "en": "What, aren't you enjoying yourself?",
+      "pl": "Co, nie dobrze się bawisz?"
+    },
+    {
+      "track_offset": 47816,
+      "index": 4,
+      "start_frame": 940,
+      "end_frame": 1030,
+      "en": "Honestly, it's a bit of a letdown.",
+      "pl": "Szczerze mówiąc, trochę się zawiodłem."
+    },
+    {
+      "track_offset": 47816,
+      "index": 5,
+      "start_frame": 1031,
+      "end_frame": 1131,
+      "en": "It's more fun just drinkin' with the boys, y'know?",
+      "pl": "Wiele więcej radości sprawia popijanie z kumplami, wiesz?"
+    },
+    {
+      "track_offset": 47816,
+      "index": 6,
+      "start_frame": 1132,
+      "end_frame": 1278,
+      "en": "This is a bit too formal for my likin'.\nI can't relax.",
+      "pl": "To wszystko zbyt oficjalne jak dla mnie.\nNie mogę się rozluźnić."
+    },
+    {
+      "track_offset": 47816,
+      "index": 7,
+      "start_frame": 1293,
+      "end_frame": 1442,
+      "en": "I know what you mean. When I was a young lad, there\nwas nothing better than a drink on the battlefield.",
+      "pl": "Rozumiem, co masz na myśli. Kiedy byłem młody, nic nie było\nlepszego niż kufel na polu bitwy."
+    },
+    {
+      "track_offset": 47816,
+      "index": 8,
+      "start_frame": 1442,
+      "end_frame": 1547,
+      "en": "Oh! Were you a soldier, Gramps!?",
+      "pl": "Och! Byłeś żołnierzem, dziadku?!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 9,
+      "start_frame": 1550,
+      "end_frame": 1601,
+      "en": "You bet I was!",
+      "pl": "Jasne, że byłem!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 10,
+      "start_frame": 1602,
+      "end_frame": 1737,
+      "en": "I may not look it, but back in the day\nI used to charge headfirst into enemy lines!",
+      "pl": "Może nie wyglądam na to, ale kiedyś rzucałem się w wir walki!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 11,
+      "start_frame": 1738,
+      "end_frame": 1854,
+      "en": "No kiddin'! I bet ya got some great stories!",
+      "pl": "No nie powiem, pewnie masz wspaniałe historie!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 12,
+      "start_frame": 1855,
+      "end_frame": 1923,
+      "en": "C'mon, tell me more!",
+      "pl": "No dalej, opowiedz mi coś więcej!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 13,
+      "start_frame": 2285,
+      "end_frame": 2369,
+      "en": "Majima...",
+      "pl": "Majima…"
+    },
+    {
+      "track_offset": 47816,
+      "index": 14,
+      "start_frame": 2835,
+      "end_frame": 2917,
+      "en": "Neesan! Yoshino-neesan!",
+      "pl": "Neesan! Yoshino-neesan!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 15,
+      "start_frame": 2940,
+      "end_frame": 3032,
+      "en": "...M-My apologies.",
+      "pl": "...Przepraszam."
+    },
+    {
+      "track_offset": 47816,
+      "index": 16,
+      "start_frame": 3189,
+      "end_frame": 3285,
+      "en": "Hey, what's wrong? Are you listening?",
+      "pl": "Hej, co się dzieje? Słuchasz mnie?"
+    },
+    {
+      "track_offset": 47816,
+      "index": 17,
+      "start_frame": 3287,
+      "end_frame": 3393,
+      "en": "Huh? Y-Yeah...",
+      "pl": "Hm? T-Tak…"
+    },
+    {
+      "track_offset": 47816,
+      "index": 18,
+      "start_frame": 3524,
+      "end_frame": 3589,
+      "en": "I-I'm not feeling very well...",
+      "pl": "Źle się czuję…"
+    },
+    {
+      "track_offset": 47816,
+      "index": 19,
+      "start_frame": 3590,
+      "end_frame": 3652,
+      "en": "Neesan? Neesan!",
+      "pl": "Neesan? Neesan!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 20,
+      "start_frame": 3653,
+      "end_frame": 3722,
+      "en": "We're in the middle of a performance!",
+      "pl": "Trwa przedstawienie!"
+    },
+    {
+      "track_offset": 47816,
+      "index": 21,
+      "start_frame": 3723,
+      "end_frame": 3787,
+      "en": "Please excuse us for a moment.",
+      "pl": "Proszę nas wybaczyć na chwilę."
+    },
+    {
+      "track_offset": 47816,
+      "index": 22,
+      "start_frame": 3803,
+      "end_frame": 3863,
+      "en": "Neesan!",
+      "pl": "Neesan!"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "file": "pac_ST_KAIDO_YAMA.bin",
+  "count": 5,
+  "entries": [
+    {
+      "entry_idx": 47,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "*sigh*...",
+      "pl": "*westchnienie*..."
+    },
+    {
+      "entry_idx": 73,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What a magnificent view...\nI can feel the fatigue just melting away...",
+      "pl": "Jakiż to wspaniały widok...\nCzuję, jak zmęczenie mnie opuszcza..."
+    },
+    {
+      "entry_idx": 77,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I can't go any further~",
+      "pl": "Nie dam już rady~"
+    },
+    {
+      "entry_idx": 81,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Almost there...",
+      "pl": "Jeszcze tylko trochę..."
+    },
+    {
+      "entry_idx": 86,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "There ya are!",
+      "pl": "Mam cię!"
+    }
+  ]
+}

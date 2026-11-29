@@ -1,0 +1,76 @@
+{
+  "file": "uid017c014c.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yakuza",
+    "dummy",
+    "Yojimbo"
+  ],
+  "line_count": 9,
+  "word_count": 57,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hmph. Too easy.",
+      "pl": "Hmph. Zbyt łatwe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Eeek! Y-You'll pay for this!",
+      "pl": "Eeeek! Z-Zapłacisz za to!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, ya dumb fuck!\nYa really did a number on us back there!",
+      "pl": "Hej, ty głupi niedorajdo!\nNaprawdę nam napsuł życia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But things're gonna go differently this time!",
+      "pl": "Ale tym razem potoczy się inaczej!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...He's all yours, Sensei.",
+      "pl": "...On jest teraz w twoich rękach, Sensei."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Heh.",
+      "pl": "Heh."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You let a little brat like this make a fool outta ya?\nHow pathetic...",
+      "pl": "Dałeś się spławić małolatowi?\nŻałosne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Let's go, boy!\nYou're up against me this time!",
+      "pl": "No dalej, chłopcze!\nTym razem zmierzysz się ze mną!"
+    }
+  ]
+}

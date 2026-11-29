@@ -1,0 +1,45 @@
+{
+  "file": "uid004900bf.msg",
+  "speakers_hint": [
+    "Formerly Anxious Man"
+  ],
+  "line_count": 5,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thanks a bunch! \nWhen my wife gets mad, she starts chuckin' hot coals from the\nhearth at me... It's scary as hell! Ya really saved me back there!!",
+      "pl": "Och, wielkie dzięki! Kiedy żona się wścieka, zaczyna rzucać we\nmnie rozżarzonymi węgielkami z paleniska... Strasznie się\nboję! Naprawdę mi dziś pomogłeś!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I owe ya one for comin' through for me, bro!!!\nHere, please take this!",
+      "pl": "Jestem ci winien przysługę za pomoc, bracie!!!\nProszę, weź to!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>Quartz<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Krzemień<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "See ya 'round!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    }
+  ]
+}

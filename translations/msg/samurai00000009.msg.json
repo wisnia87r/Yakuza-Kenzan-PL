@@ -1,0 +1,52 @@
+{
+  "file": "samurai00000009.msg",
+  "speakers_hint": [
+    "Traveling Samurai"
+  ],
+  "line_count": 6,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I've been traveling the provinces in search of a swordsman\nworthy of becoming my clan's shihandai of swordsmanship.",
+      "pl": "Od dawna wędruję po prowincjach w poszukiwaniu szermierza,\ngodnego zostania mistrzem szermierki w moim klanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Allow me to test your skills!",
+      "pl": "Pozwól, że sprawdzę twoje umiejętności!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hmm... You certainly are strong. But you're disqualified.\nMy clan has no need for a swordsman stronger than me.",
+      "pl": "Hmm... Niewątpliwie jesteś silny, lecz odpada. \nMój klan nie potrzebuje szermierza potężniejszego ode\nmnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "This is my apology for wasting your time.\nPlease accept it.",
+      "pl": "To moje przeprosiny za zmarnowany czas. \nProszę, przyjmij je."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Frustrating as it is, a loss is still a loss...",
+      "pl": "Choć frustrująca, porażka to porażka..."
+    }
+  ]
+}

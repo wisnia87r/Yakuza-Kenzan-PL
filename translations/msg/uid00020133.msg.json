@@ -1,0 +1,33 @@
+{
+  "file": "uid00020133.msg",
+  "speakers_hint": [
+    "Teasing Man",
+    "Worried-Looking Man",
+    "Desperate Man"
+  ],
+  "line_count": 3,
+  "word_count": 45,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "You've been going to that shop every night lately.\nYour wife's gonna get sick of it eventually.",
+      "pl": "Ostatnio codziennie chodzisz do tej knajpy.\nTwoja żona w końcu cię znienawidzi."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "He's right, you know.\nYou've gotta know when to pull back from womanizin'.",
+      "pl": "Ma rację, wiesz?\nTrzeba wiedzieć, kiedy odpuścić z kobietami."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Leave me alone!\nWhy bring that up here in all places!? You're killing the mood!",
+      "pl": "Daj mi spokój!\nCo ty wypisujesz w takim miejscu!? Psujesz mi humor!"
+    }
+  ]
+}

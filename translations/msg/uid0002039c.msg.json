@@ -1,0 +1,60 @@
+{
+  "file": "uid0002039c.msg",
+  "speakers_hint": [
+    "Thief",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "All right, I give up! You can have it back!",
+      "pl": "Dobrze, poddaję się! Możesz to zabrać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You retrieved the <Color:255,255,200,255>Dull Iron Sword<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Zardzewiały Miecz Żelazny<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "No more scams. Got it?",
+      "pl": "Koniec z oszustwami. Rozumiesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Y-Yes! Here, take these too!\nPlease, just spare us!",
+      "pl": "T-Tak! Proszę, weźcie to też!\nBłagam, darujcie nas!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got a <Color:255,255,200,255>Golden Tachi<Color:Default> and a <Color:255,255,200,255>Silver Tachi<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Złoty Tachi<Color:Default> i <Color:255,255,200,255>Srebrny Tachi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "U-Um, see ya!!",
+      "pl": "U-Uhm, pa!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    }
+  ]
+}

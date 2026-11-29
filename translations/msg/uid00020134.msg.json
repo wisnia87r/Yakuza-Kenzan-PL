@@ -1,0 +1,46 @@
+{
+  "file": "uid00020134.msg",
+  "speakers_hint": [
+    "Belligerent Drunk",
+    "Drunkard's Companion"
+  ],
+  "line_count": 5,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wuzzat? Ya tryna show off, tough guy!?",
+      "pl": "Co tak patrzysz? Chcesz się popisać, osiłku?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hold on! ...Don'tcha know who this is?\nThis guy runs Tatsuya, Gion's number one kakemawari shop.\nThey call him the \"Dragon of Gion,\" haven't ya heard?",
+      "pl": "Zaczekaj! ...Nie wiesz, kim on jest? To właściciel Tatsuya,\nnajlepszego sklepu z usługami kakemawari w Gion. Mówią o nim\n„Smok Gion”, nie słyszałeś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "What? He dangerous or somethin'?",
+      "pl": "Co? Jest jakiś niebezpieczny?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "That's puttin' it lightly... You're absolutely no match for him...\nYou'd better just apologize while you still can.",
+      "pl": "To delikatne określenie... Nie masz z nim żadnych szans...\nLepiej przeproś, póki możesz."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I-I see... I'm sorry...\nAha, ahaha......",
+      "pl": "J-Ja rozumiem... Przepraszam...\nAha, ha ha ha......"
+    }
+  ]
+}

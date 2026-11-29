@@ -1,0 +1,38 @@
+{
+  "file": "gion00000014.msg",
+  "speakers_hint": [
+    "Egomaniac"
+  ],
+  "line_count": 4,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey! Just who do you think you're dealing with!?\nYou'd better show some respect before you walk away!",
+      "pl": "Ej! Myślisz, z kim zadajesz!?\nLepiej okaż szacunek, zanim stąd znikniesz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Well, um... I'll forgive you just this once...",
+      "pl": "No cóż... wybaczam ci tym razem..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'll introduce myself first next time...",
+      "pl": "Następnym razem najpierw się przedstawię..."
+    }
+  ]
+}

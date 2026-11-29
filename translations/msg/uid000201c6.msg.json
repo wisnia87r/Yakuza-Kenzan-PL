@@ -1,0 +1,47 @@
+{
+  "file": "uid000201c6.msg",
+  "speakers_hint": [
+    "Hungry Man",
+    "Alcoholic",
+    "Stingy Man"
+  ],
+  "line_count": 5,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Why don't we grab a bite to eat before we hit up the ageya?",
+      "pl": "Może coś zjemy, zanim pójdziemy do ageya?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Let's go for a drink!",
+      "pl": "Może napijemy się?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "Can't you just wait a little while before we start drinking?",
+      "pl": "Czy nie możesz trochę poczekać z piciem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Fine, how about we go to the ryotei?",
+      "pl": "Dobrze, może pójdziemy do ryotei?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "That place is a bit pricey...",
+      "pl": "To miejsce jest trochę drogie..."
+    }
+  ]
+}

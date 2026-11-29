@@ -1,0 +1,96 @@
+{
+  "file": "uid01830587.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy",
+    "Warden"
+  ],
+  "line_count": 12,
+  "word_count": 105,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...All right, I managed to recover the stolen money...)",
+      "pl": "(...Dobrze, udało mi się odzyskać skradzione\npieniądze...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(...I managed to subdue Tatsu, but I failed to recover the money\n his gang stole...)",
+      "pl": "(...Zdołałem obezwładnić Tatsu, ale nie udało mi się\nodzyskać pieniędzy, które ukradła jego banda...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Aha!\nThat's definitely \"Two-Faced Tatsu\"!",
+      "pl": "Aha!\nTo na pewno \"Dwa Twarze Tatsu\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "And you even managed to recover the money they stole!\nMagnificent work!",
+      "pl": "I udało ci się odzyskać skradzione pieniądze!\nWspaniała robota!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Thanks for your cooperation!\nAs promised, I'll give you a bonus this time!",
+      "pl": "Dziękuję za współpracę!\nJak obiecałem, tym razem dostaniesz premię!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "However, you failed to recover the gang's stolen money...\nThat's unfortunate, but I suppose it can't be helped.",
+      "pl": "Niestety, nie udało ci się odzyskać skradzionych\npieniędzy gangi... Szkoda, ale cóż, nie można mieć\nwszystkiego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "And here's a little bonus.\nPlease take it.",
+      "pl": "A to mała premia.\nProszę, weź ją."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got an <Color:255,255,200,255>Anger Charm<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet Gniewu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

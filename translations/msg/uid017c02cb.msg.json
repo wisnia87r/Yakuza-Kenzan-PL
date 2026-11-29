@@ -1,0 +1,36 @@
+{
+  "file": "uid017c02cb.msg",
+  "speakers_hint": [],
+  "line_count": 4,
+  "word_count": 58,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Certain Death - True Dual Sword Dance<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Pewną Śmierć - Prawdziwy Taniec Podwójnego\nMiecza<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A sword technique inspired by the brilliant performance of a\nyujo wielding two fans.\nIt can be performed when two enemies are nearby.",
+      "pl": "Technika miecza inspirowana błyskotliwym występem yujo\nposługującej się dwoma wachlarzami. Można ją wykonać, gdy\nw pobliżu znajdują się dwaj wrogowie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Oblivious Cat<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Ostrze - Niewzruszony Kot<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "A sword technique that catches an opponent off guard.\nIt can be performed when an enemy attacks from behind.",
+      "pl": "Technika miecza, która zaskakuje przeciwnika.\nMożna ją wykonać, gdy wróg atakuje od tyłu."
+    }
+  ]
+}

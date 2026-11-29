@@ -1,0 +1,38 @@
+{
+  "file": "uid06830288.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hmm...\n This could be useful for creating that flying machine.)",
+      "pl": "(Hmm...\n Może się to przydać przy budowie tej latającej\n maszyny.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>Bamboo Sticks<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pęki Bambusa<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(<Color:255,255,200,255>Bamboo Sticks<Color:Default>...)",
+      "pl": "(<Color:255,255,200,255>Pęki Bambusa<Color:Default>...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Didn't Gyotensai say he was looking for a <Color:125,125,255,255>bundle of several\n thin pieces of wood<Color:Default>...?)",
+      "pl": "(Czy Gyotensai nie mówił, że szuka <Color:125,125,255,255>pęczku kilku\ncienkich listewek drewna<Color:Default>?)"
+    }
+  ]
+}

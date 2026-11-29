@@ -1,0 +1,52 @@
+{
+  "file": "uid017c0402.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(It's locked and won't open... Guess I'll have to find another way.)",
+      "pl": "(Zamknięte na klucz... Chyba będę musiał znaleźć inny\nsposób.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Use the <Color:255,255,200,255>Red Oni's Key<Color:Default>?",
+      "pl": "Użyć <Color:255,255,200,255>Klucza Czerwonego Oniego<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(I think I'll leave it...)",
+      "pl": "(Wolałbym to zostawić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You unlocked the door.",
+      "pl": "Otworzyłeś drzwi."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Use",
+      "pl": "Nie używaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Use",
+      "pl": "Użyj"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid000202d5.msg",
+  "speakers_hint": [
+    "Troubled Old Man",
+    "Confused Man"
+  ],
+  "line_count": 3,
+  "word_count": 18,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh no... We're totally lost...",
+      "pl": "O nie... Całkowicie się zgubiliśmy..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Um...\nWasn't it over there?",
+      "pl": "Hmm...\nCzy to nie było gdzieś tutaj?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "No, we were there just a minute ago!",
+      "pl": "Nie, byliśmy tam jeszcze przed chwilą!"
+    }
+  ]
+}

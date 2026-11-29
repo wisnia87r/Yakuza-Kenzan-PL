@@ -1,0 +1,186 @@
+{
+  "file": "uid00490137.msg",
+  "speakers_hint": [
+    "Blacksmith",
+    "Kiryu"
+  ],
+  "line_count": 25,
+  "word_count": 359,
+  "entries": [
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "How's it goin'? Found yourself a nice sword?\nOr is there something ya wanna know?\nAsk me whatever ya want.",
+      "pl": "No co tam? Dobrałeś sobie jakąś katanę?\nCzy może chcesz o coś zapytać?\nPytaj, o co tylko chcesz."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Tell me about tempering.",
+      "pl": "Powiedz mi o hartowaniu."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Tempering, huh? When ya first temper a sword, it becomes \"<Color:255,255,0,255>+1<Color:Default>.\"\nThe second time, it becomes \"<Color:255,255,0,255>+2<Color:Default>,\" and so on.\nIf it's the <Color:255,255,0,255>final form<Color:Default>, it's inscribed with \"<Color:255,255,0,255>EX<Color:Default>.\"",
+      "pl": "Hartowanie, mówisz? Przy pierwszym hartowaniu ostrze uzyskuje\npoziom \"<Color:255,255,0,255>+1<Color:Default>\". Za drugim razem \"<Color:255,255,0,255>+2<Color:Default>\", i tak dalej. Jeśli osiągnie\n<Color:255,255,0,255>ostateczną formę<Color:Default>, zostaje naznaczone symbolem \"<Color:255,255,0,255>EX<Color:Default>\"."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "When a blade reaches its \"<Color:255,255,0,255>EX<Color:Default>\" form, <Color:255,255,0,255>it can't be tempered further<Color:Default>.\nSome swords may reach their \"<Color:255,255,0,255>EX<Color:Default>\" form after just one tempering.\nAlso, you'll have to pay a <Color:255,255,0,255>labor fee<Color:Default> to temper. Keep that in mind.",
+      "pl": "Gdy ostrze osiągnie formę \"<Color:255,255,0,255>EX<Color:Default>\", <Color:255,255,0,255>nie można go już hartować<Color:Default>.\nNiektóre miecze osiągają formę \"<Color:255,255,0,255>EX<Color:Default>\" już po jednym\nhartowaniu.\nPamiętaj też, że hartowanie wiąże się z <Color:255,255,0,255>opłatą za\nrobociznę<Color:Default>. Miej to na uwadze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "Tell me about forging.",
+      "pl": "Powiedz mi o kowaniu."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 5,
+      "en": "Once a weapon reaches its \"<Color:255,255,0,255>EX<Color:Default>\" form, there's nothing more a\nnormal blacksmith can do. But I'm different.",
+      "pl": "Gdy broń osiągnie formę \"<Color:255,255,0,255>EX<Color:Default>\", zwykły kowal nie może już\nnic zrobić.\nAle ja jestem inny."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 6,
+      "en": "If you provide me with <Color:255,255,0,255>written instructions<Color:Default> and the <Color:255,255,0,255>right materials<Color:Default>,\nI can turn a sword in its \"<Color:255,255,0,255>EX<Color:Default>\" form into a <Color:255,255,0,255>brand-new sword<Color:Default>.\nOf course, you'll still have to pay my <Color:255,255,0,255>labor fee<Color:Default>. Keep that in mind.",
+      "pl": "Jeśli dostarczysz mi <Color:255,255,0,255>pisemne instrukcje<Color:Default> i <Color:255,255,0,255>odpowiednie\nmateriały<Color:Default>,\npotrafię przerobić miecz w formie \"<Color:255,255,0,255>EX<Color:Default>\" na <Color:255,255,0,255>zupełnie nowy\nmiecz<Color:Default>.\nOczywiście, będziesz musiał zapłacić mi <Color:255,255,0,255>opłatę za\nrobociznę<Color:Default>. Miej to na uwadze."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 7,
+      "en": "For example, the <Color:255,255,0,255>Treasured Katana<Color:Default> from the book I gave ya earlier\ncan be <Color:255,255,0,255>forged<Color:Default> through the process I just described.",
+      "pl": "Na przykład, <Color:255,255,0,255>Skarbna Katana<Color:Default> z książki, którą ci dałem\nwcześniej, może zostać <Color:255,255,0,255>wykuta<Color:Default> w ten sposób, o którym właśnie\nwspomniałem."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 8,
+      "en": "Tell me how I can find materials.",
+      "pl": "Powiedz mi, jak mogę znaleźć materiały."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 9,
+      "en": "Honestly, you can find materials in <Color:255,255,0,255>all sorts of places<Color:Default>.\nThe ones <Color:255,255,0,255>sold at pawn shops<Color:Default> are just the beginning.\nYou'd be surprised! They turn up in the most ridiculous places!",
+      "pl": "Szczerze mówiąc, materiały można znaleźć <Color:255,255,0,255>w najróżniejszych\nmiejscach<Color:Default>. Te <Color:255,255,0,255>sprzedawane w lombardach<Color:Default> to dopiero początek.\nByłbyś zaskoczony! Pojawiają się w najdziwniejszych zakątkach!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 10,
+      "en": "Y'know, apparently the <Color:255,255,0,255>Storage Lockers<Color:Default> contain some exquisite,\none-of-a-kind materials. Once I heard that, I sent an apprentice\nout to search for those wooden tags they use as <Color:255,255,0,255>locker keys<Color:Default>.",
+      "pl": "Wiesz co, podobno w <Color:255,255,0,255>Szafkach Magazynowych<Color:Default> znajdują się\nwyśmienite,\nniepowtarzalne materiały. Kiedy to usłyszałem, wysłałem\nucznia,\naby poszukał drewnianych tabliczek, które służą jako\n<Color:255,255,0,255>klucze do szafek<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 11,
+      "en": "Also, some <Color:255,255,0,255>prize exchanges<Color:Default> are offerin' materials so precious\nthey'd make my eyes bulge out. Not knowin' the true value of\nsuch items is scary, let me tell ya.",
+      "pl": "Również niektóre <Color:255,255,0,255>wymiany nagród<Color:Default> oferują materiały tak cenne,\nże aż oczy by mi z orbit wybiły. Straszne, jak ludzie nie\nwiedzą, jaka jest ich prawdziwa wartość, powiem ci."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 12,
+      "en": "Even better... is findin' materials just lyin' by the side of the road.\nIf ya found somethin' valuable that way, you'd skip the anger\nand just burst out laughin'. I really do think you'd find it funny.",
+      "pl": "A jeszcze lepiej... to znaleźć materiały leżące sobie\ngdzieś przy drodze.\nJeśli znajdziesz coś cennego w ten sposób, pominiesz gniew\ni po prostu wybuchniesz śmiechem. Naprawdę myślę, że by ci\nsię to spodobało."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 13,
+      "en": "Materials can be found everywhere, so keep an eye out.",
+      "pl": "Materiały można znaleźć wszędzie, więc miej oczy szeroko\notwarte."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 14,
+      "en": "I'm good for now.",
+      "pl": "Na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 15,
+      "en": "All right. Don't be a stranger.",
+      "pl": "Dobrze. Nie bądź obcy."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 16,
+      "en": "Is there anything else ya wanna know?\nAsk me whatever ya want.",
+      "pl": "Czy jest coś jeszcze, o co chcesz zapytać?\nPytaj, o co tylko chcesz."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "About Tempering Swords",
+      "pl": "O Hartowaniu Mieczy"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "About Forging Swords",
+      "pl": "O Kowaniu Mieczy"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "About Finding Materials",
+      "pl": "O Znajdowaniu Materiałów"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "I'm good.",
+      "pl": "Wszystko w porządku."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "About Tempering Swords",
+      "pl": "O Hartowaniu Mieczy"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "About Forging Swords",
+      "pl": "O Kowaniu Mieczy"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "About Finding Materials",
+      "pl": "O zdobywaniu materiałów"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "I'm good.",
+      "pl": "Wszystko w porządku."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "cutscene": "c05_0040",
+  "par_file": "USRDIR/bin/auth/c05_0040/c05_0040.par",
+  "cmn_par": "C05_0040_cmn.par",
+  "line_count": 1,
+  "word_count": 1,
+  "entries": [
+    {
+      "track_offset": 13956,
+      "index": 0,
+      "start_frame": 1126,
+      "end_frame": 1175,
+      "en": "You...",
+      "pl": "Ty..."
+    }
+  ]
+}

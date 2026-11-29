@@ -1,0 +1,134 @@
+{
+  "file": "pac_ST_YOSHIOKA_JNT.bin",
+  "count": 16,
+  "entries": [
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 1,
+      "en": "It hurts...",
+      "pl": "Boli..."
+    },
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 2,
+      "en": "Ngh!",
+      "pl": "Ngh!"
+    },
+    {
+      "entry_idx": 0,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 3,
+      "en": "*pant*... *pant*...",
+      "pl": "*sapnięcie*... *sapnięcie*..."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Ugh...\nEgg...",
+      "pl": "Ugh...\nJajko..."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 1,
+      "en": "What about an egg!?\nGrandma, are you okay?",
+      "pl": "A co z tym jajkiem!?\nBabciu, wszystko w porządku?"
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 4,
+      "msg": 0,
+      "en": "Ahahah\nYeah, I think so.",
+      "pl": "Ahahaha\nTak, chyba tak."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 4,
+      "msg": 1,
+      "en": "What a mess~\nHahaha",
+      "pl": "Co za bałagan~\nHahaha"
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 4,
+      "msg": 2,
+      "en": "That's not good~",
+      "pl": "To nie wygląda dobrze~"
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 6,
+      "msg": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 6,
+      "msg": 1,
+      "en": "S-So much pain...",
+      "pl": "Aż tak boli..."
+    },
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 6,
+      "msg": 2,
+      "en": "I-I'm dying...",
+      "pl": "Umieram..."
+    },
+    {
+      "entry_idx": 3,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Grandma...\nI think she's sick.",
+      "pl": "Babciu...\nMyślę, że źle się czuje."
+    },
+    {
+      "entry_idx": 4,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Eh!?\nIs that so!?",
+      "pl": "Ej!?\nNaprawdę?"
+    },
+    {
+      "entry_idx": 31,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "I can't cut it after all...",
+      "pl": "Nie dam rady tego zrobić..."
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Huh?\nWhere did it go?",
+      "pl": "Hm?\nGdzie to się podziało?"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "file": "uid00b0002a.msg",
+  "speakers_hint": [
+    "Receptionist"
+  ],
+  "line_count": 7,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Welcome.\nDo you have business with our craftsman?",
+      "pl": "Witaj.\nCzy masz interesy z naszym rzemieślnikiem?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Welcome.\nWhat can I help you with?",
+      "pl": "Witaj.\nW czym mogę pomóc?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "It's still hot, be careful.",
+      "pl": "Nadal upalnie, uważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "I see.\nPlease come again soon.",
+      "pl": "Rozumiem.\nZwracaj do nas śmiało."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tempering & Forging",
+      "pl": "Hartowanie i Kucie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "View Crafting Books",
+      "pl": "Przegląd Ksiąg Rzemieślniczych"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Cancel",
+      "pl": "Anuluj"
+    }
+  ]
+}

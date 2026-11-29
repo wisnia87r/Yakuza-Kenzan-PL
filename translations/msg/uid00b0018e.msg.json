@@ -1,0 +1,509 @@
+{
+  "file": "uid00b0018e.msg",
+  "speakers_hint": [
+    "Kinuyo",
+    "Kiryu",
+    "Suzukaze"
+  ],
+  "line_count": 71,
+  "word_count": 476,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, shall we head inside?",
+      "pl": "No dobrze, to może wejdziemy do środka?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nI think I'm running a bit low on money...",
+      "pl": "Poczekaj chwilę...\nWygląda na to, że trochę brakuje mi gotówki..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You... don't have any money?",
+      "pl": "Ty... nie masz pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You weren't planning on making me pay the bill, were you?",
+      "pl": "Nie planowałeś przypadkiem, że to ja zapłacę, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "No, it's nothing like that...",
+      "pl": "Nie, wcale o to nie chodzi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You awful man!\nAfter all we've been through, you think you can pull a trick like\nthat on me now!?",
+      "pl": "Ty okropny człowieku!\nPo wszystkim, co przeszliśmy, śmiesz teraz mnie oszukać!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "You're a jerk, Kiryu-han!",
+      "pl": "Jesteś beznadziejny, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(Guess you really can't do anything without money...)",
+      "pl": "(Wygląda na to, że bez pieniędzy daleko nie zajdziesz...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Ahh~ That was delicious ⑮",
+      "pl": "Ahh~ To było przepyszne ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "That was quite good...",
+      "pl": "To było całkiem niezłe..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "It's been a while since I've had something that tasty.",
+      "pl": "Dawno nie jadłam czegoś tak smacznego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well, it's about time we got back to Yumejiya.",
+      "pl": "No, najwyższy czas wracać do Yumejiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thank you very much.\nThe food was okay.",
+      "pl": "Dziękuję bardzo.\nJedzenie było niezłe."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well, it's about time we got back to Yumejiya.",
+      "pl": "No, najwyższy czas wracać do Yumejiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Mm... that tasted a bit strange.\nMaybe an ingredient had gone bad?",
+      "pl": "Hm... smakowało to trochę dziwnie.\nMoże jakiś składnik był zepsuty?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "I see...",
+      "pl": "Rozumiem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "It doesn't matter, I'll still fondly remember our time walkin'\naround Gion together.",
+      "pl": "Nic z tego. Będę miło wspominał nasze wspólne spacery\npo Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Feel free to come visit me again at Yumejiya.\nWell then, goodbye for now.",
+      "pl": "Wpadaj do mnie do Yumeji, kiedy tylko zechcesz.\nNo dobrze, na razie do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "(I messed up making her eat something she hates...)",
+      "pl": "(Dałem jej coś, czego nienawidzi...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Huh?\nIs that you, Kiryu-san?",
+      "pl": "Hm?\nCzy to ty, Kiryu-san?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "What are ya doin' in a place like this?",
+      "pl": "Co ty tu robisz w takim miejscu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "I, um...",
+      "pl": "Ja, no..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "And how come Kinuyo-han's here?",
+      "pl": "A co Kinuyo-han robi w pobliżu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Well, I...",
+      "pl": "Wiesz, ja..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Don't tell me you're here on a date with Kinuyo-han, are ya?",
+      "pl": "Nie mów mi, że jesteś tu na randce z Kinuyo-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "(This is bad...)",
+      "pl": "(Źle się dzieje...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Huh!?\nWhat's the meaning of this?",
+      "pl": "Hm!?\nCo to ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "There's nothing to explain.\nI'm hanging out with Kinuyo right now.",
+      "pl": "Nie ma co tłumaczyć.\nSpędzam czas z Kinuyo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Y-You horrible man!\nI misjudged you, Kiryu-han!",
+      "pl": "Ty okrutniku!\nBardzo cię źle oceniłam, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Of all people, you chose Kinuyo-han over me...",
+      "pl": "Ze wszystkich kobiet wybrałeś Kinuyo-han, a nie mnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Good-bye!",
+      "pl": "Żegnaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "...How do you know Suzukaze-han?",
+      "pl": "...Skąd znasz Suzukaze-han?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Oh, um...\nWe just happened to be seated in the same tatami room...",
+      "pl": "Och, no... \nPo prostu trafiliśmy do tego samego pokoju tatami..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Is that so...",
+      "pl": "Tak mówisz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Well, it's about time we got back to Yumejiya.",
+      "pl": "No to najwyższy czas wracać do Yumejiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "That's not the case at all.",
+      "pl": "Wcale nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Eh?\nBut haven't we been enjoying ourselves this whole time?",
+      "pl": "Ehh?\nPrzecież dobrze się bawiliśmy przez cały czas?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Ahahahaha.\nI bet you were.",
+      "pl": "Aha ha ha.\nPewnie tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "There's no way Kiryu-han would fall for an older woman who\nwas married before.",
+      "pl": "Kiryu-han na pewno nie dałby się skusić starszej kobiecie,\nkiedyś już zamężnej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "T-That's awful...",
+      "pl": "O-Oszczędź mnie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Kinuyo-han!\nKiryu-han here's a treasured customer of mine.\nStop trying to steal him from me, okay?",
+      "pl": "Kinuyo-han!\nKiryu-han jest moim cenionym klientem.\nPrzestań go od siebie odciągać, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "Well then, Kiryu-han.\nPlease come see me again soon.",
+      "pl": "W takim razie, Kiryu-han.\nProszę, odwiedź mnie jeszcze niebawem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "I should get going...",
+      "pl": "Powinienem już iść..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Ugh...\nThis is terrible...",
+      "pl": "Ugh...\nTo straszne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "You made a fool out of me...\nThat's it for today. Goodbye.",
+      "pl": "Zrobiłaś ze mnie pośmiewisko...\nTo wszystko na dziś. Do widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "(That didn't go well...)",
+      "pl": "(Nie poszło po mojej myśli...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "It's got nothing to do with you.",
+      "pl": "To nie ma z tobą nic wspólnego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "Nothing to do with me?\nWhat's that supposed to mean!?",
+      "pl": "Nic wspólnego ze mną?\nCo ty przez to masz na myśli?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "...I'm free to date whoever I want, right?",
+      "pl": "...Mam prawo spotykać się z kim chcę, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 75,
+      "en": "Well, that's true, but...",
+      "pl": "No cóż, to prawda, ale..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "Do you really think I'd be satisfied with an answer like that?\n...What a simple man you are.\nI've lost any desire to be angry... Goodbye.",
+      "pl": "Naprawdę myślisz, że taka odpowiedź mnie usatysfakcjonuje?\n...Jesteś prostolinijny.\nStraciłam ochotę się złościć... Żegnaj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "I took care of Suzukaze as part of a job as a kakemawari...\nI have nothing to feel guilty about...",
+      "pl": "Zająłem się Suzukaze w ramach pracy jako kakemawari...\nNie mam się za co przepraszać..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "Is that true?",
+      "pl": "Czy to prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Okay, I'll let it slide for today.",
+      "pl": "Dobrze, tym razem ci wybaczę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "Well, it's about time we got back to Yumejiya.",
+      "pl": "No to czas wracać do Yumejiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 85,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "That's not the case at all.",
+      "pl": "Wcale nie."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "It's got nothing to do with you.",
+      "pl": "To cię nie obchodzi."
+    }
+  ]
+}

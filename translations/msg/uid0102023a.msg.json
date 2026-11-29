@@ -1,0 +1,530 @@
+{
+  "file": "uid0102023a.msg",
+  "speakers_hint": [
+    "010205b1",
+    "Kiryu",
+    "010205b0",
+    "Innkeeper's Daughter",
+    "Drenched Samurai",
+    "Arrogant Samurai",
+    "Innkeeper",
+    "010205b2",
+    "010205b3",
+    "dummy"
+  ],
+  "line_count": 73,
+  "word_count": 619,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hm......?\nIsn't that the innkeeper's daughter from earlier...?",
+      "pl": "Hm...? \nCzy to nie córka karczmarza z wcześniejszej sceny...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "La la la...",
+      "pl": "La la la..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Whoa!!",
+      "pl": "Ojej!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Ahh! I-I'm so sorry, sir!!",
+      "pl": "A-Ach, przepraszam pana!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Hey, hey!\nThe hell were ya thinkin', lady!?",
+      "pl": "Hej, hej!\nCo ty w ogóle kombinowałaś, kobieto?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "S-Sorry!! Sorry!!",
+      "pl": "P-Przepraszam!! Przepraszam!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Aww, you're soaked through.\nDidn't ya just buy that kimono, too?",
+      "pl": "Och, jesteś cała mokra.\nCzy dopiero co kupiłaś to kimono?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Damn right...\nAnd it cost me a looootta money...\nWhat're ya gonna do about it, huh!?",
+      "pl": "Jasne, że tak...\nI kosztowało mnie to niemało...\nCo z tym zrobisz, co!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "S-Sorry!! Sorry!!\nSorry!! Sorry!!",
+      "pl": "P-Przepraszam!! Przepraszam!!\nPrzepraszam!! Przepraszam!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "\"Sorry\" ain't gonna cut it!!\nGot that, ya stupid bitch!?",
+      "pl": "\"Przepraszam\" to za mało!!\nZrozumiano, ty wariatko?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "I-Is something the matter, sir!?",
+      "pl": "P-Czy coś się stało, panie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Oh! So you're her old man!\nWhat are ya going to do about this!?\nI'm completely drenched thanks to her!",
+      "pl": "O! Więc to pan jest jej ojcem!\nCo z tym zrobisz!?\nJestem przemoczony przez nią!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "M-My deepest apologies!!",
+      "pl": "M-Najgłębsze przeprosiny!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "...It's unsalvageable.\nYou're gonna have to buy a new kimono.",
+      "pl": "...To już nie do uratowania.\nBędziesz musiał kupić nowe kimono."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "...I suppose so... These two better compensate me...",
+      "pl": "...Rozumiem...\nCi dwaj lepiej mi to wynagrodzą..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "H-How much should I get for you?",
+      "pl": "I-Ile powinienem za ciebie wziąć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Let's see...\n...I guess 100両 should be enough for now.",
+      "pl": "Zastanówmy się...\n...Myślę, że 100 ryo na razie wystarczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "A-A hundred!?\nWe couldn't possibly afford that...",
+      "pl": "S-Sto!?\nNie możemy sobie na to pozwolić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Huh?\nYa really sayin' ya can't pay up?\nWasn't it your daughter who did this?",
+      "pl": "Co?\nNaprawdę nie możesz zapłacić?\nCzy to nie twoja córka to zrobiła?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "We're really sorry! We're really sorry!\nCould you find it in your heart to forgive us?",
+      "pl": "Bardzo przepraszamy! Bardzo przepraszamy!\nCzy mógłbyś nam wybaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "...Well, fine then.\nWe're generous men, after all.",
+      "pl": "...No cóż, niech będzie.\nJesteśmy przecież ludźmi honoru."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "R-Really...? Thank you so much.",
+      "pl": "Naprawdę...? Bardzo dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "But in return, I think we'll have ourselves a little fun with your\ndaughter over there...",
+      "pl": "Ale w zamian, pomyślmy, że trochę się pobawimy z twoją\ncórką..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Hee hee hee hee...",
+      "pl": "Hi hi hi hi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Eh...?",
+      "pl": "Ehh...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "A-Anything but that!!\nPlease have mercy, I'm beggin' ya!!",
+      "pl": "A-Proszę, nie róbcie tego!!\nBłagam, okażcie litość!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Shut the hell up!! Don't worry, we'll make it fun!!\nNow hurry up and come with us!!",
+      "pl": "Zamknij się!! Nie martw się, będzie wesoło!!\nA teraz pospiesz się i chodź z nami!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "Ahhhh!! Daaaadd!!",
+      "pl": "Aaaa!! Tato!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Omiyoooo!!",
+      "pl": "Omiyo!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "Hey! That's enough.",
+      "pl": "Dosyć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 41,
+      "en": "Huh? Who're you?",
+      "pl": "Huh? Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 42,
+      "en": "It doesn't matter who I am.\nThey've apologized plenty, so just forgive them already.",
+      "pl": "To nieważne, kim jestem.\nJuż wystarczająco przeprosili, więc po prostu im wybacz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 43,
+      "en": "This ain't none of your business, bro!\n...Or are ya willin' to pay 100両 for my kimono?",
+      "pl": "Nie wtrącaj się w to, brachu!\n...A może jesteś skłonny zapłacić 100 ryo za moje\nkimono?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 44,
+      "en": "Sure, fine by me.\nThat is... if it's even worth as much as you say.",
+      "pl": "Jasne, nie ma problemu.\nO ile w ogóle jest warte tyle, ile mówisz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 45,
+      "en": "The hell!?",
+      "pl": "Do cholery?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 46,
+      "en": "Stop trying to pick a fight.\nShe meant you no harm. Just let it go already.",
+      "pl": "Przestań szukać kłótni.\nNie chciała cię obrazić. Po prostu odpuść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 47,
+      "en": "Shut up!!",
+      "pl": "Zamknij się!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 48,
+      "en": "Agh... I can't stand it!\nGoody-goodies like him make me sick!",
+      "pl": "Agh... Nie mogę tego znieść!\nŚwiętoszki takie jak on mnie wkurzają!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 49,
+      "en": "Same here... Let's claim our emotional damages!!",
+      "pl": "Ja też... Zażądajmy odszkodowania za doznaną krzywdę!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 51,
+      "en": "Drop the act.\nThere's no way your kimono is worth that much.",
+      "pl": "Opuść tę maskaradę.\nNie wierzę, żeby twoje kimono było tyle warte."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 52,
+      "en": "The hell!?",
+      "pl": "Co do diabła?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 53,
+      "en": "Stop trying to pick a fight.\nShe meant you no harm. Just let it go already.",
+      "pl": "Przestań szukać kłótni.\nNie chciała ci zrobić żadnej krzywdy. Odpuść już."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 54,
+      "en": "Shut up!!",
+      "pl": "Zamknij się!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 55,
+      "en": "Agh... I can't stand it!\nGoody-goodies like him make me sick!",
+      "pl": "Agh... nie mogę tego znieść!\nCi świętoszki jak on doprowadzają mnie do szału!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 56,
+      "en": "Same here... Let's claim our emotional damages!!",
+      "pl": "Ja też... Zażądajmy odszkodowania za doznane\ncierpienie!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Eeeek! Please have mercy!!",
+      "pl": "Eeeek! Proszę, okaż mi litość!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "P-Please forgive us!",
+      "pl": "P-Proszę, wybaczyć nam!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "All right. I'll forgive you.\nSo you'll be forgiving this man and his daughter too, right?",
+      "pl": "Dobrze. Wybaczone.\nTo i im wybaczasz, temu mężczyźnie i jego córce, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "C-Come to think of it, they didn't even do anything wrong...",
+      "pl": "C-Chwila... oni w sumie nic złego nie zrobili..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "We were sayin', \"It sure is hot today\" for hours!",
+      "pl": "Mówiliśmy sobie przez godzinę: „Ale gorąco dzisiaj!”"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yeah, yeah!",
+      "pl": "Tak, tak!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "And... phew! That splash of water was really refreshing!\nTalk about hittin' the spot!!",
+      "pl": "I... uff! Ta bryzga wody była naprawdę orzeźwiająca!\nIdealnie trafiło!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "W-Well, now that we've cooled off, we'll be taking our leave...",
+      "pl": "W-No dobrze, skoro się ochłodziliśmy, to my już\nodchodzimy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...Ah-choo!!",
+      "pl": "...Apczychnąć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I don't even know how to thank ya...\nPlease accept my deepest gratitude.",
+      "pl": "Nie wiem, jak ci się odwdzięczyć...\nProszę, przyjmij moją najszczerszą wdzięczność."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Here, this isn't much, but...\nI want to thank you for helping us. Please take it.",
+      "pl": "Proszę, to niewiele, ale...\nChcę ci podziękować za pomoc. Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Hey, there's really no need.",
+      "pl": "Nie ma potrzeby."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "I insist! Had it not been for you, Samurai-sama, I dread to think\nwhat might've happened to my daughter and me!",
+      "pl": "Nalegam! Gdyby nie ty, Samurai-sama, boję się pomyśleć,\nco mogłoby się stać z moją córką i mną!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...It's a token of my gratitude!\nPlease, don't hesitate. Take it.",
+      "pl": "...To znak mojej wdzięczności!\nProszę, nie wahaj się. Weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You were forced to accept <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zmuszono cię do przyjęcia <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "...Come on, Omiyo...\nBe sure to thank him properly, too...",
+      "pl": "...No dalej, Omiyo...\nNie zapomnij mu też porządnie podziękować..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "*sob*... T-Thank you very much...\n*sob*... *sob*...",
+      "pl": "*szloch*... D-Dziękuję bardzo...\n*szloch*... *szloch*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Sure, it was no big deal.\n...Anyway, I get this was terrifying for you, but don't you think\nyou shouldn't be crying anymore?",
+      "pl": "Nie ma za co, to nic wielkiego. ...W każdym razie, rozumiem,\nże to było przerażające, ale czy nie sądzisz, że powinnaś już\nprzestać płakać?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "*sniff*... I'm not crying... because... they scared me...\n*hic*",
+      "pl": "*pociąga nosem*... Ja nie płaczę... bo... przestraszyły\nmnie... *hic*"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Then why?",
+      "pl": "W takim razie co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "I... I'm so pathetic...\n...No matter what I do, I always mess it up somehow...",
+      "pl": "Ja... jestem taka nieszczęsna...\n...Cokolwiek bym nie zrobiła, zawsze coś mi się nie udaje..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "I splashed water on a guest earlier...\nAnd today... the same thing happened again...",
+      "pl": "Wcześniej ochlapałam wodą gościa...\nA dzisiaj... znowu to samo się stało..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "I'm always causing trouble for others...\n*sniff* I... I...\n...I'm no use to anyone...",
+      "pl": "Zawsze sprawiam kłopoty innym...\n*pociąga nosem* Ja... ja...\n...Jestem do niczego..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Zapłać"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nie płacz"
+    }
+  ]
+}

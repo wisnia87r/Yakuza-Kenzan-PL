@@ -1,0 +1,17 @@
+{
+  "cutscene": "c08_0030",
+  "par_file": "USRDIR/bin/auth/c08_0030/c08_0030.par",
+  "cmn_par": "C08_0030_cmn.par",
+  "line_count": 1,
+  "word_count": 5,
+  "entries": [
+    {
+      "track_offset": 8428,
+      "index": 0,
+      "start_frame": 473,
+      "end_frame": 606,
+      "en": "So this is the Hozoin...",
+      "pl": "Więc to Hozoin..."
+    }
+  ]
+}

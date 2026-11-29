@@ -1,0 +1,109 @@
+{
+  "file": "uid0049005b.msg",
+  "speakers_hint": [
+    "Girl",
+    "Kiryu"
+  ],
+  "line_count": 14,
+  "word_count": 165,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey, mister.\nI want some candy.",
+      "pl": "Hej, panie.\nChcę cukierków."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I saw a boy with some just a moment ago.\nI want the same thing he had.\nPlease get me that candyyy!",
+      "pl": "Widziałam chłopca z cukierkami przed chwilą.\nChcę takie same jak on.\nProszę, kup mi te cukierki!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Are ya gonna give me any candy, mister?\nI'm not goin' home until I get the candy I want!",
+      "pl": "Dasz mi cukierki, panie?\nNie wrócę do domu, dopóki nie dostanę tych, których chcę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...What's that?\nThis isn't what I want!",
+      "pl": "...Co to jest?\nTo nie to, czego chcę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy that boy had.",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same cukierki, co u tego chłopca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy that boy had.",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same cukierki, co u tego chłopca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...Well, thank you, mister.\nBut this isn't the same candy that boy had.",
+      "pl": "...Dziękuję, panie.\nAle to nie są te same cukierki, co u tego chłopca."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Yes! Thanks, mister!\nThis is the same candy that the boy from earlier had!\nYay! I'm gonna show it to Grandpa!",
+      "pl": "Tak! Dziękuję, panie!\nTo są te same cukierki, co u chłopca wcześniej!\nSuper! Pokażę je dziadkowi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, mister.\nI want some candy.\nPlease get me candyyy!",
+      "pl": "Hej, panie.\nChcę cukierków.\nProszę, kup mi cukierki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey, mister.\nI want some candy.",
+      "pl": "Hej, panie.\nChcę cukierków."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I saw a boy with some just a moment ago.\nI want the same thing he had.\nPlease get me that candyyy!",
+      "pl": "Widziałam chłopca z cukierkami przed chwilą.\nChcę takie same jak on.\nProszę, kup mi te cukierki!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(Is this the doing of that candyman again...?)",
+      "pl": "(Czy to znowu sprawka tego cukiernika...? )"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Give Candy",
+      "pl": "Nie dawaj cukierków"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Give Candy",
+      "pl": "Daj cukierki"
+    }
+  ]
+}

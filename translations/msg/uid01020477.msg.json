@@ -1,0 +1,24 @@
+{
+  "file": "uid01020477.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 11,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hm, is that...)",
+      "pl": "(Hm, czy to...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(That's \"Gonza the Fraudster.\" No doubt about it.)",
+      "pl": "(To na pewno \"Gonza oszust\". Nie ma wątpliwości.)"
+    }
+  ]
+}

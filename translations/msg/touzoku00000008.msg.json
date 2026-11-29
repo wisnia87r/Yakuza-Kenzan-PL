@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000008.msg",
+  "speakers_hint": [
+    "Touchy Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 36,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, ya just took a peek at me, didn't ya!?\nC'mon, I know ya looked, yeah!?",
+      "pl": "Hej, spoglądałeś na mnie, prawda!?\nNo dalej, wiem, że zerkałeś, co?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Got somethin' to say 'bout me!? Go fuck yerself!!!",
+      "pl": "Masz coś do powiedzenia na mój temat!? Wynoś się!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I'm sorry-I'm sorry-I'm sorry...",
+      "pl": "Przepraszam... przepraszam... przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I'm sorry-I'm sorry-I'm sorry...",
+      "pl": "Przepraszam... przepraszam... przepraszam..."
+    }
+  ]
+}

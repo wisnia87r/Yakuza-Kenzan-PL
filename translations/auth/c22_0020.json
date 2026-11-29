@@ -1,0 +1,193 @@
+{
+  "cutscene": "c22_0020",
+  "par_file": "USRDIR/bin/auth/c22_0020/c22_0020.par",
+  "cmn_par": "C22_0020_cmn.par",
+  "line_count": 23,
+  "word_count": 153,
+  "entries": [
+    {
+      "track_offset": 50056,
+      "index": 0,
+      "start_frame": 91,
+      "end_frame": 249,
+      "en": "It all worked out in the end,\ndespite the little interruption.",
+      "pl": "Ostatecznie wszystko się udało,\n pomimo tej drobnej przeszkody."
+    },
+    {
+      "track_offset": 50056,
+      "index": 1,
+      "start_frame": 254,
+      "end_frame": 456,
+      "en": "And it's all thanks to you, Daikan-sama.",
+      "pl": "I to wszystko dzięki tobie, Daikan-sama."
+    },
+    {
+      "track_offset": 50056,
+      "index": 2,
+      "start_frame": 532,
+      "end_frame": 741,
+      "en": "As a token of my gratitude, I've\nprepared some special sweets for you.",
+      "pl": "Jako wyraz wdzięczności, przygotowałem\ndla ciebie specjalne słodkości."
+    },
+    {
+      "track_offset": 50056,
+      "index": 3,
+      "start_frame": 742,
+      "end_frame": 863,
+      "en": "Oh... special sweets, you say?",
+      "pl": "Och... specjalne słodkości, powiadasz?"
+    },
+    {
+      "track_offset": 50056,
+      "index": 4,
+      "start_frame": 987,
+      "end_frame": 1155,
+      "en": "Hm? They seem awfully heavy for sweets.",
+      "pl": "Hm? Wyglądają na dość ciężkie jak na słodkości."
+    },
+    {
+      "track_offset": 50056,
+      "index": 5,
+      "start_frame": 1339,
+      "end_frame": 1587,
+      "en": "I know the amber-colored sweets\nare your favorite, Daikan-sama.",
+      "pl": "Wiem, że słodkości w kolorze bursztynu\nsą twoimi ulubionymi, Daikan-sama."
+    },
+    {
+      "track_offset": 50056,
+      "index": 6,
+      "start_frame": 1713,
+      "end_frame": 1769,
+      "en": "Ho ho...",
+      "pl": "Ho ho..."
+    },
+    {
+      "track_offset": 50056,
+      "index": 7,
+      "start_frame": 1786,
+      "end_frame": 1930,
+      "en": "You're a real piece of work, Senryoya...",
+      "pl": "Jesteś niezłym spryciarzem, Senryoya..."
+    },
+    {
+      "track_offset": 50056,
+      "index": 8,
+      "start_frame": 1931,
+      "end_frame": 2091,
+      "en": "Not at all.\nI'm no match for you, Daikan-sama...",
+      "pl": "Wcale nie.\nNie dorównuję ci, Daikan-sama..."
+    },
+    {
+      "track_offset": 50056,
+      "index": 9,
+      "start_frame": 2296,
+      "end_frame": 2431,
+      "en": "But that's not all for today, Daikan-sama.",
+      "pl": "Ale to nie wszystko na dziś, Daikan-sama."
+    },
+    {
+      "track_offset": 50056,
+      "index": 10,
+      "start_frame": 2432,
+      "end_frame": 2601,
+      "en": "I have also brought another gift for you.",
+      "pl": "Przyniosłem ci również inny prezent."
+    },
+    {
+      "track_offset": 50056,
+      "index": 11,
+      "start_frame": 2604,
+      "end_frame": 2648,
+      "en": "What is it?",
+      "pl": "Jakiż to?"
+    },
+    {
+      "track_offset": 50056,
+      "index": 12,
+      "start_frame": 2716,
+      "end_frame": 2785,
+      "en": "Hey! Get in here!",
+      "pl": "Hej! Wejdź!"
+    },
+    {
+      "track_offset": 50056,
+      "index": 13,
+      "start_frame": 2936,
+      "end_frame": 3130,
+      "en": "I've brought you one of the finest yujo of Gion.",
+      "pl": "Przyniosłem ci jedną z najpiękniejszych yujo z Gion."
+    },
+    {
+      "track_offset": 50056,
+      "index": 14,
+      "start_frame": 3176,
+      "end_frame": 3358,
+      "en": "Ho ho! \nLook what we have here...",
+      "pl": "Ho ho! \nPopatrzmy, co tu mamy..."
+    },
+    {
+      "track_offset": 50056,
+      "index": 15,
+      "start_frame": 3462,
+      "end_frame": 3592,
+      "en": "Please enjoy yourself to your heart's content.",
+      "pl": "Baw się dobrze do woli."
+    },
+    {
+      "track_offset": 50056,
+      "index": 16,
+      "start_frame": 3687,
+      "end_frame": 3732,
+      "en": "Well now...",
+      "pl": "No cóż..."
+    },
+    {
+      "track_offset": 50056,
+      "index": 17,
+      "start_frame": 3827,
+      "end_frame": 3947,
+      "en": "I think I'll taste this \"sweet\" first!",
+      "pl": "Najpierw posmakuję tego \"słodkiego kąska\"!"
+    },
+    {
+      "track_offset": 50056,
+      "index": 18,
+      "start_frame": 3970,
+      "end_frame": 4055,
+      "en": "There's nothing to be scared of.",
+      "pl": "Nie ma się czego obawiać."
+    },
+    {
+      "track_offset": 50056,
+      "index": 19,
+      "start_frame": 4056,
+      "end_frame": 4109,
+      "en": "Here we go!",
+      "pl": "No to zaczynamy!"
+    },
+    {
+      "track_offset": 50056,
+      "index": 20,
+      "start_frame": 4137,
+      "end_frame": 4259,
+      "en": "You like that!? You like that!?",
+      "pl": "Podoba ci się to!? Podoba ci się!?"
+    },
+    {
+      "track_offset": 50056,
+      "index": 21,
+      "start_frame": 4282,
+      "end_frame": 4389,
+      "en": "If it's so much fun, why\ndon't you try it yourself?",
+      "pl": "Skoro to taka zabawa, to sam spróbuj!"
+    },
+    {
+      "track_offset": 50056,
+      "index": 22,
+      "start_frame": 4376,
+      "end_frame": 4436,
+      "en": "Who's there!?",
+      "pl": "Kto tam?!"
+    }
+  ]
+}

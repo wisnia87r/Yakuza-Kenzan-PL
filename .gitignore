@@ -1,0 +1,24 @@
+# Nigdy nie wrzucaj plików gry SEGA ani lokalnych backupów do repozytorium!
+backup/
+_kopia_oryginalu_Kenzan_PL/
+USRDIR/
+engine/
+game/
+*.par
+*.bin
+*.BIN
+*.elf
+*.sfd
+*.dds
+*.wav
+*.mp4
+*.png
+
+# Python cache i środowiska wirtualne
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db

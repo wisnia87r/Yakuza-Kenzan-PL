@@ -1,0 +1,68 @@
+{
+  "file": "uid00c000bf.msg",
+  "speakers_hint": [
+    "Shopkeeper",
+    "Rumored Master Swordsman",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 123,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hold on a minute!\nYa can't just walk away after damaging my goods!",
+      "pl": "Zaczekaj chwilę!\nNie możesz tak po prostu odejść po zniszczeniu moich\nrzeczy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "How am I responsible? It's your fault for leaving produce out in\nthe open like that. It's not like I can see, y'know?\nOf course I was going to kick them by mistake.",
+      "pl": "Jak to moja odpowiedzialność? To twoja wina, że wystawiłeś\ntowary na zewnątrz. Przecież nie widzę, prawda? Oczywiście, że\nkopnąłem je przez przypadek."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You're full of it!\nYou definitely kicked those hard on purpose!",
+      "pl": "Nie próbuj mnie nabrać!\nNa pewno kopałeś je celowo i z całej siły!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Don't be so heartless.\nI can't see, so there's no way I could've known.\nThere's no need to scold a blind man so harshly...",
+      "pl": "...Nie bądź taki bezwzględny.\nJestem niewidomy, więc nie mogłem wiedzieć.\nNie trzeba tak ostro strofować ślepego człowieka..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Well, um, no, that wasn't my intention...\nUmm...",
+      "pl": "No więc, um, nie, nie miałem takiego zamiaru...\nEee..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "So we're clear that I didn't kick your goods on purpose... right?\nRighhhht~?",
+      "pl": "Więc zgadzamy się, że nie kopałem twoich towarów celowo...\nprawda?\nPrawdaaa~?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Um, y-yes, that's right...",
+      "pl": "Um, t-tak, masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "So it was all just a misunderstanding after all!\nYou should pay more attention next time! Heheheh.",
+      "pl": "Więc to wszystko było nieporozumieniem! Następnym razem\nzwracaj większą uwagę! Heheheh."
+    }
+  ]
+}

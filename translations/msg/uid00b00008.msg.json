@@ -1,0 +1,194 @@
+{
+  "file": "uid00b00008.msg",
+  "speakers_hint": [
+    "Shop",
+    "Tanaka",
+    "Kiryu"
+  ],
+  "line_count": 26,
+  "word_count": 349,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hello, welcome, welcome!\nKyo's one-of-a-kind street vendor, <Color:255,50,50,255>Crazy Tanaka<Color:Default>, at your service!\nToday we have an <Color:255,50,50,255>extraordinary item<Color:Default> that's sure to stop the show!",
+      "pl": "Witaj, witaj! Jedynego w Kioto handlarza ulicznego,\n<Color:255,50,50,255>Wariackiego Tanaka<Color:Default>, masz przed sobą! Dziś mam coś <Color:255,50,50,255>wyjątkowego<Color:Default>,\nco z pewnością przyciągnie wzrok!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Consider this!\nThese days, more and more people are having a bit too much\nfun in Gion... and leaving with their wallets almost drained!",
+      "pl": "Zastanów się nad tym!\nOstatnio coraz więcej ludzi świetnie się bawi w Gion...\ni wychodzi stamtąd z prawie pustymi sakiewkami!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "But worry no longer! I've got the perfect solution!\nIntroducing the <Color:255,255,200,255>Magic Coin Purse<Color:Default>!\nThis isn't just any old purse, no, not at all...",
+      "pl": "Lecz nie martw się! Mam idealne rozwiązanie!\nPrzedstawiam <Color:255,255,200,255>Magiczny Portfel<Color:Default>!\nTo nie jest zwykła sakiewka, o nie, wcale nie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Using it couldn't be simpler.\nJust put money inside and prepare to be amazed!\nYour money will miraculously <Color:255,50,50,255>multiply tenfold<Color:Default>!",
+      "pl": "Obsługa jest dziecinnie prosta.\nWłóż do niego pieniądze i przygotuj się na zdumienie!\nTwoje bogactwo cudownie <Color:255,50,50,255>pomnoży się dziesięciokrotnie<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "We have an incredible discount for you, for a limited time only!\nThis purse can be yours for half price, only <Color:255,50,50,255>200文<Color:Default>!!\nYou're not going to find a deal like this anywhere else!",
+      "pl": "Mamy dla ciebie niesamowity rabat, tylko na krótką chwilę!\nTę sakiewkę możesz mieć za pół ceny, zaledwie <Color:255,50,50,255>200 mon<Color:Default>!!\nTakiej okazji nie znajdziesz nigdzie indziej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "And what good's a coin purse if you're not saving money to put in it?\nThat's why I'll also throw in this <Color:255,255,200,255>Polishing Cloth<Color:Default>... for free!\nDon't miss out on this limited-time offer!",
+      "pl": "A jaki sens ma portfel, jeśli nie masz co do niego wkładać?\nDlatego dorzucę ci również tę <Color:255,255,200,255>Szmatkę do Polerowania<Color:Default>... za\ndarmo! Nie przegap tej limitowanej oferty!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "This cloth can wipe any surface clean in the blink of an eye!\nJust wash it, and it's ready to use again and again!",
+      "pl": "Ta szmatka wyczyści każdą powierzchnię w mgnieniu oka!\nWystarczy ją wyprać, a będzie gotowa do ponownego użycia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "It's the perfect product for those who love to save money!\nBut wait! Buy now and I'll throw in <Color:255,50,50,255>a second<Color:Default> <Color:255,255,200,255>Polishing Cloth<Color:Default>,\ncompletely free of charge!",
+      "pl": "To idealny produkt dla tych, którzy lubią oszczędzać! Ale\npoczekaj! Kup teraz, a dorzucę <Color:255,50,50,255>drugą<Color:Default> <Color:255,255,200,255>Szmatkę do Polerowania<Color:Default>,\ncałkowicie za darmo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "This purse here is the <Color:255,50,50,255>last one left<Color:Default>, and it's first come, first served!\nYou won't want to miss out!",
+      "pl": "Ta sakiewka to <Color:255,50,50,255>ostatni egzemplarz<Color:Default>, a obowiązuje zasada:\nkto pierwszy, ten lepszy!\nNie możesz tego przegapić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Thank you very much!\nHere you are.",
+      "pl": "Dziękuję bardzo!\nProszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got a <Color:255,255,200,255>Magic Coin Purse<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Magiczny Portfel<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got two <Color:255,255,200,255>Polishing Cloths<Color:Default>.",
+      "pl": "Otrzymałeś dwie <Color:255,255,200,255>Szmatki do Polerowania<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Thanks again.\nPlease look forward to more one-of-a-kind products!\nSee you soon!",
+      "pl": "Jeszcze raz dziękuję.\nProszę, wypatruj kolejnych unikatowych produktów!\nDo zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "All right, I'll buy it!",
+      "pl": "Dobrze, kupuję ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "It seems you don't have enough money, sir...\nWhat a shame...",
+      "pl": "Wygląda na to, że nie masz wystarczająco pieniędzy,\npanie...\nJaka szkoda..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "No, I'll pass.",
+      "pl": "Nie, podziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "I see... How unfortunate!\nI'll be here until we run out of stock, so come back soon if you\nchange your mind!",
+      "pl": "Rozumiem... Szkoda! Będę tutaj, dopóki zapasy się nie\nwyczerpią, więc wracaj, jeśli zmienisz zdanie!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Hello, welcome, welcome!\nAre you interested in purchasing the <Color:255,255,200,255>Magic Coin Purse<Color:Default>?\nOr would you like to hear about it again?",
+      "pl": "Witaj, witaj!\nCzy interesuje cię zakup <Color:255,255,200,255>Magicznego Portfela<Color:Default>?\nCzy może chcesz, żebym opowiedział o nim jeszcze raz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Could you please tell me about it again?",
+      "pl": "Czy mógłbyś mi o nim jeszcze raz opowiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Of course.\nAllow me to explain!",
+      "pl": "Oczywiście.\nPozwól, że ci wyjaśnię!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Hear The Pitch",
+      "pl": "Posłuchaj oferty"
+    }
+  ]
+}

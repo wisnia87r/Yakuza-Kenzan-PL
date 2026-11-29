@@ -1,0 +1,26 @@
+{
+  "file": "uid00c00068.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Thief",
+    "087c073c"
+  ],
+  "line_count": 2,
+  "word_count": 13,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, you. I know you stole that monk's bag.\nHand it over.",
+      "pl": "Hej, ty. Wiem, że ukradłeś torbę temu mnichowi.\nOddaj ją."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ahh!",
+      "pl": "Aaa!"
+    }
+  ]
+}

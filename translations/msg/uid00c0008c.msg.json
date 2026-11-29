@@ -1,0 +1,137 @@
+{
+  "file": "uid00c0008c.msg",
+  "speakers_hint": [
+    "Kumagoro",
+    "Kiryu"
+  ],
+  "line_count": 18,
+  "word_count": 137,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "S-Shit...",
+      "pl": "K-Kich..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Glad that's settled.\nI'll be crossing now.",
+      "pl": "Dobrze, że to załatwione.\nPrzejdę już."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hold it right there... This bridge right here is closed!!\nNo one gets past me, the great Kumagoro-sama.",
+      "pl": "Stój! Ten most jest zamknięty!!\nNikt nie przejdzie, bo ja, wielki Kumagoro-sama, na to\nnie pozwolę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey, ya trying to get across?",
+      "pl": "Hej, próbujesz przejść?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Hey. Have I seen ya before...?\nSo, ya trying to get across?",
+      "pl": "Hej. Czy cię już kiedyś widziałem...? \nCzyli próbujesz przejść?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...No, I'm just looking.",
+      "pl": "...Nie, tylko się rozglądam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "What, ya came all the way to this bridge just to turn back!?",
+      "pl": "Co, specjalnie przyszedłeś aż tutaj, żeby zawrócić!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Eh, whatever. I'm over it now...\nJust turn around, I ain't gonna hurt ya.",
+      "pl": "Ech, nieważne. Już mi to przeszło...\nPo prostu się obróć, nie zrobię ci krzywdy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "...You're in the way. Let me through.",
+      "pl": "...Stajesz mi na drodze. Puść mnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Ah ah ah!\nNot so fast!",
+      "pl": "Ha ha ha!\nNie tak szybko!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Who told ya that you could just pass on through!?\nBut if ya really wanna cross, how about lettin' me hold onto your\nbelongings?",
+      "pl": "Kto ci powiedział, że możesz sobie tak swobodnie przejść!? Ale\njeśli naprawdę chcesz przejść, to może pozwolisz mi potrzymać\ntwoje dobytki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You must be insane.\nNot on your life.",
+      "pl": "Musisz być szalony.\nNigdy w życiu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Wrong answer, pal.\nNow quit yappin' and hand everything over!!",
+      "pl": "Źle odpowiedziałeś, kolego.\nPrzestań gadać i oddaj wszystko!!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Proceed",
+      "pl": "Idź dalej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Back",
+      "pl": "Zawróć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Proceed",
+      "pl": "Idź dalej"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Turn Back",
+      "pl": "Zawróć"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "file": "touzoku00000015.msg",
+  "speakers_hint": [
+    "Road-Claiming Bandit"
+  ],
+  "line_count": 6,
+  "word_count": 42,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Don'tcha know there's a toll for passin' through here?\nThis road ain't yours to use for free, y'know...",
+      "pl": "Nie wiesz, że trzeba zapłacić za przejazd?\nTa droga nie jest twoja, żeby z niej korzystać za darmo,\nwiesz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So hurry up and gimme your money!\nAnd if yer not gonna, then die!!",
+      "pl": "Więc pospiesz się i wyciągnij sakiewkę!\nA jeśli nie chcesz, to cię zabiję!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I'm sorry.",
+      "pl": "P-przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Please take this.",
+      "pl": "Proszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I-I'm sorry.",
+      "pl": "P-przepraszam."
+    }
+  ]
+}

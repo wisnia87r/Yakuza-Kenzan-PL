@@ -1,0 +1,29 @@
+{
+  "file": "uid004c000f.msg",
+  "speakers_hint": [],
+  "line_count": 3,
+  "word_count": 7,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid004c000f.msgお尋ね者テストです。\r\nお尋ね者お尋ね者お尋ね者お尋ね者お尋ね者お尋ね者\r\nお尋ね者お尋ね者お尋ね者お尋ね者お尋ね者お尋ね者",
+      "pl": "To test poszukiwanych. Poszukiwany, poszukiwany, poszukiwany,\nposzukiwany, poszukiwany, poszukiwany Poszukiwany, poszukiwany,\nposzukiwany, poszukiwany, poszukiwany, poszukiwany"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "uid004c000f.msg駆け回りテストです。\r\n駆け回り駆け回り駆け回り駆け回り駆け回り駆け回り\r\n駆け回り駆け回り駆け回り駆け回り駆け回り駆け回り",
+      "pl": "To test kakemawari. Kakemawari, kakemawari, kakemawari,\nkakemawari, kakemawari, kakemawari Kakemawari, kakemawari,\nkakemawari, kakemawari, kakemawari, kakemawari"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "uid004c000f.msgどうでしたか？",
+      "pl": "Jak poszło?"
+    }
+  ]
+}

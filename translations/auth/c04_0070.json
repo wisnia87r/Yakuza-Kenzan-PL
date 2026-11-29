@@ -1,0 +1,161 @@
+{
+  "cutscene": "c04_0070",
+  "par_file": "USRDIR/bin/auth/c04_0070/c04_0070.par",
+  "cmn_par": "C04_0070_cmn.par",
+  "line_count": 19,
+  "word_count": 95,
+  "entries": [
+    {
+      "track_offset": 33604,
+      "index": 0,
+      "start_frame": 141,
+      "end_frame": 186,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 33604,
+      "index": 1,
+      "start_frame": 233,
+      "end_frame": 289,
+      "en": "...Kiryu-han.",
+      "pl": "Panie Kiryu."
+    },
+    {
+      "track_offset": 33604,
+      "index": 2,
+      "start_frame": 303,
+      "end_frame": 463,
+      "en": "The women of this town... don't have a \"past.\"",
+      "pl": "Kobiety w tym mieście... nie mają przeszłości."
+    },
+    {
+      "track_offset": 33604,
+      "index": 3,
+      "start_frame": 477,
+      "end_frame": 522,
+      "en": "Eh?",
+      "pl": "Ehh?"
+    },
+    {
+      "track_offset": 33604,
+      "index": 4,
+      "start_frame": 525,
+      "end_frame": 625,
+      "en": "In this town, the present is all that matters...",
+      "pl": "W tym mieście liczy się tylko teraźniejszość..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 5,
+      "start_frame": 631,
+      "end_frame": 754,
+      "en": "It's rude to pry into someone else's past.",
+      "pl": "Nie wypada pytać o czyjąś przeszłość."
+    },
+    {
+      "track_offset": 33604,
+      "index": 6,
+      "start_frame": 755,
+      "end_frame": 838,
+      "en": "So you're saying it was a stupid question.",
+      "pl": "Czyli mówisz, że zadałem głupie pytanie?"
+    },
+    {
+      "track_offset": 33604,
+      "index": 7,
+      "start_frame": 839,
+      "end_frame": 888,
+      "en": "Yes...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 8,
+      "start_frame": 911,
+      "end_frame": 1076,
+      "en": "But, if you really want to know all about me...",
+      "pl": "Ale jeśli naprawdę chcesz o mnie wszystko wiedzieć..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 9,
+      "start_frame": 1147,
+      "end_frame": 1246,
+      "en": "The only way is to buy my freedom.",
+      "pl": "Jedyny sposób to wykupienie mnie."
+    },
+    {
+      "track_offset": 33604,
+      "index": 10,
+      "start_frame": 1377,
+      "end_frame": 1443,
+      "en": "Kiryu-han...",
+      "pl": "Panie Kiryu..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 11,
+      "start_frame": 1480,
+      "end_frame": 1555,
+      "en": "Do you think ya could do that...?",
+      "pl": "Myślisz, że byłbyś w stanie...?"
+    },
+    {
+      "track_offset": 33604,
+      "index": 12,
+      "start_frame": 1617,
+      "end_frame": 1703,
+      "en": "How much would it take...?",
+      "pl": "Ile by to kosztowało...?"
+    },
+    {
+      "track_offset": 33604,
+      "index": 13,
+      "start_frame": 1746,
+      "end_frame": 1807,
+      "en": "Five hundred ryo.",
+      "pl": "Pięćset ryo."
+    },
+    {
+      "track_offset": 33604,
+      "index": 14,
+      "start_frame": 1823,
+      "end_frame": 1875,
+      "en": "Five hundred...",
+      "pl": "Pięćset..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 15,
+      "start_frame": 1897,
+      "end_frame": 1973,
+      "en": "Yes, five hundred...",
+      "pl": "Tak, pięćset..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 16,
+      "start_frame": 1976,
+      "end_frame": 2133,
+      "en": "Kiryu-han, if ya buy my contract and set me free...",
+      "pl": "Panie Kiryu, jeśli wykupisz mój kontrakt i mnie uwolnisz..."
+    },
+    {
+      "track_offset": 33604,
+      "index": 17,
+      "start_frame": 2304,
+      "end_frame": 2407,
+      "en": "...I'll tell ya everything about me.",
+      "pl": "...opowiem ci wszystko, co wiem."
+    },
+    {
+      "track_offset": 33604,
+      "index": 18,
+      "start_frame": 2540,
+      "end_frame": 2585,
+      "en": "Ah!!",
+      "pl": "Ach!!"
+    }
+  ]
+}

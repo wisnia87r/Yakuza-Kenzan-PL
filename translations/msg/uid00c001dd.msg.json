@@ -1,0 +1,74 @@
+{
+  "file": "uid00c001dd.msg",
+  "speakers_hint": [
+    "Man on Main Street",
+    "Musashi"
+  ],
+  "line_count": 9,
+  "word_count": 90,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did you see her too?\nAs beautiful as ever!",
+      "pl": "Widziałeś ją również?\nNadal tak piękna!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Who are you talking about?",
+      "pl": "O kim mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "The tenjin who walked by just now.\nHer reputation's soaring these days.",
+      "pl": "O tenjin, która przed chwilą przechodziła.\nJej sława wciąż rośnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "She's so beautiful, talented, and smart!\nShe'll become a tayu one of these days.",
+      "pl": "Jest taka piękna, utalentowana i inteligentna!\nNiedługo zostanie tayu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Where does she work?",
+      "pl": "Gdzie ona pracuje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Oh? You're interested too, bro?\nSorry, but I can't tell you.",
+      "pl": "Oho? Ty też jesteś zainteresowany, bracie?\nPrzykro mi, ale nie mogę ci powiedzieć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Why not?",
+      "pl": "Dlaczego nie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "She's already a popular yujo as it is.\nIt'll cause problems if she gets requested any more.",
+      "pl": "Już teraz jest popularną yujo.\nDalsze prośby o nią przyniosą problemy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "She'll be out of reach before long.\nIf you're going to book her, now's the time.",
+      "pl": "Niedługo będzie poza zasięgiem.\nJeśli chcesz ją zatrudnić, teraz jest czas."
+    }
+  ]
+}

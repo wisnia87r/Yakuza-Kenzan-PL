@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000006.msg",
+  "speakers_hint": [
+    "Martial Arts Zealot"
+  ],
+  "line_count": 6,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I spent thirty years devoting myself to the martial arts.\nMy only joy in life is facing off against other worthy fighters...",
+      "pl": "Poświęciłem trzydzieści lat doskonaleniu sztuk walki.\nJedyną radością w moim życiu jest zmierzenie się z godnymi\nprzeciwnikami..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "It seems like you're just the kind of guy I'm looking for.\nLet's see how you measure up to my life's true purpose!",
+      "pl": "Wygląda na to, że jesteś dokładnie takim człowiekiem,\njakiego szukałem.\nSprawdźmy, czy jesteś godzien mojego celu!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You're... really something else.",
+      "pl": "Jesteś... naprawdę kimś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "I suppose this means I must humbly continue my training...\nFarewell!",
+      "pl": "Wygląda na to, że muszę pokornie kontynuować trening...\nŻegnam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I suppose this means I must humbly continue my training......",
+      "pl": "Wygląda na to, że muszę pokornie kontynuować trening..."
+    }
+  ]
+}

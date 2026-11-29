@@ -1,0 +1,209 @@
+{
+  "cutscene": "c12_0100",
+  "par_file": "USRDIR/bin/auth/c12_0100/c12_0100.par",
+  "cmn_par": "C12_0100_cmn.par",
+  "line_count": 25,
+  "word_count": 178,
+  "entries": [
+    {
+      "track_offset": 9488,
+      "index": 0,
+      "start_frame": 1019,
+      "end_frame": 1127,
+      "en": "So you came... Miyamoto Musashi.",
+      "pl": "Więc przyszedłeś... Miyamoto Musashi."
+    },
+    {
+      "track_offset": 9488,
+      "index": 1,
+      "start_frame": 1366,
+      "end_frame": 1418,
+      "en": "I've been waiting for you.",
+      "pl": "Czekałem na ciebie."
+    },
+    {
+      "track_offset": 9488,
+      "index": 2,
+      "start_frame": 1447,
+      "end_frame": 1527,
+      "en": "If you're wondering where Haruka is...",
+      "pl": "Jeśli zastanawiasz się, gdzie jest Haruka..."
+    },
+    {
+      "track_offset": 9488,
+      "index": 3,
+      "start_frame": 1573,
+      "end_frame": 1625,
+      "en": "She's inside.",
+      "pl": "Jest w środku."
+    },
+    {
+      "track_offset": 9488,
+      "index": 4,
+      "start_frame": 1745,
+      "end_frame": 1806,
+      "en": "Don't worry.",
+      "pl": "Nie martw się."
+    },
+    {
+      "track_offset": 9488,
+      "index": 5,
+      "start_frame": 1825,
+      "end_frame": 1965,
+      "en": "That girl is our leverage. No harm will come to her.",
+      "pl": "Ta dziewczyna jest naszym kartą przetargową. Nie stanie jej się\nkrzywda."
+    },
+    {
+      "track_offset": 9488,
+      "index": 6,
+      "start_frame": 2002,
+      "end_frame": 2149,
+      "en": "If you defeat me... you might be able to save her.",
+      "pl": "Jeśli mnie pokonasz... być może uda ci się ją uratować."
+    },
+    {
+      "track_offset": 9488,
+      "index": 7,
+      "start_frame": 2469,
+      "end_frame": 2525,
+      "en": "...What are you doing?",
+      "pl": "...Co robisz?"
+    },
+    {
+      "track_offset": 9488,
+      "index": 8,
+      "start_frame": 2561,
+      "end_frame": 2628,
+      "en": "Hurry up and draw your sword.",
+      "pl": "Pośpiesz się i wydobądź miecz."
+    },
+    {
+      "track_offset": 9488,
+      "index": 9,
+      "start_frame": 2646,
+      "end_frame": 2710,
+      "en": "You know, Kojiro...",
+      "pl": "Wiesz, Kojiro..."
+    },
+    {
+      "track_offset": 9488,
+      "index": 10,
+      "start_frame": 2761,
+      "end_frame": 2864,
+      "en": "I didn't come here just for Haruka.",
+      "pl": "Nie przyszedłem tutaj tylko po Harukę."
+    },
+    {
+      "track_offset": 9488,
+      "index": 11,
+      "start_frame": 2873,
+      "end_frame": 3051,
+      "en": "You and I stand on this island as swordsmen.",
+      "pl": "My obaj stoimy na tej wyspie jako szermierze."
+    },
+    {
+      "track_offset": 9488,
+      "index": 12,
+      "start_frame": 3065,
+      "end_frame": 3124,
+      "en": "What's your point?",
+      "pl": "Do czego pijesz?"
+    },
+    {
+      "track_offset": 9488,
+      "index": 13,
+      "start_frame": 3136,
+      "end_frame": 3373,
+      "en": "You said you wanted to defeat me and bring an end\nto the life of Sasaki Kojiro the swordsman, right?",
+      "pl": "Mówiłeś, że chcesz mnie pokonać i położyć kres życiu\nSasaki Kojiro, mistrza miecza, prawda?"
+    },
+    {
+      "track_offset": 9488,
+      "index": 14,
+      "start_frame": 3390,
+      "end_frame": 3435,
+      "en": "That's right.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 9488,
+      "index": 15,
+      "start_frame": 3442,
+      "end_frame": 3594,
+      "en": "I came here to end a life of my own as well.",
+      "pl": "Ja również przybyłem, by zakończyć czyjeś życie."
+    },
+    {
+      "track_offset": 9488,
+      "index": 16,
+      "start_frame": 3627,
+      "end_frame": 3825,
+      "en": "I will defeat you... and bring an end to\nthe life of Miyamoto Musashi the swordsman.",
+      "pl": "Zwyciężę cię... i położyć kres życiu\nMiyamoto Musashiego, mistrza miecza."
+    },
+    {
+      "track_offset": 9488,
+      "index": 17,
+      "start_frame": 3841,
+      "end_frame": 3886,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 9488,
+      "index": 18,
+      "start_frame": 3900,
+      "end_frame": 4119,
+      "en": "Then, as the man named Kiryu, I will save Haruka.",
+      "pl": "W takim razie, jako Kiryu, uratuję Harukę."
+    },
+    {
+      "track_offset": 9488,
+      "index": 19,
+      "start_frame": 4175,
+      "end_frame": 4297,
+      "en": "That girl... why do all this for her...?",
+      "pl": "Ta dziewczyna... dlaczego robisz to wszystko dla niej...?"
+    },
+    {
+      "track_offset": 9488,
+      "index": 20,
+      "start_frame": 4343,
+      "end_frame": 4501,
+      "en": "Haruka... showed me a new path in life.",
+      "pl": "Haruka... pokazała mi nową drogę w życiu."
+    },
+    {
+      "track_offset": 9488,
+      "index": 21,
+      "start_frame": 4542,
+      "end_frame": 4683,
+      "en": "Without her... I wouldn't be the man I am today.",
+      "pl": "Bez niej... nie byłbym tym, kim jestem dzisiaj."
+    },
+    {
+      "track_offset": 9488,
+      "index": 22,
+      "start_frame": 5240,
+      "end_frame": 5350,
+      "en": "It's time to end this...",
+      "pl": "Czas to zakończyć..."
+    },
+    {
+      "track_offset": 9488,
+      "index": 23,
+      "start_frame": 6058,
+      "end_frame": 6212,
+      "en": "Sekigahara... our own battle... once and for all!",
+      "pl": "Sekigahara... nasza bitwa... raz na zawsze!"
+    },
+    {
+      "track_offset": 9488,
+      "index": 24,
+      "start_frame": 6245,
+      "end_frame": 6330,
+      "en": "Come on! Miyamoto Musashi!",
+      "pl": "No dalej! Miyamoto Musashi!"
+    }
+  ]
+}

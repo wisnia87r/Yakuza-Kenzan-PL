@@ -1,0 +1,117 @@
+{
+  "file": "uid008302c3.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Traveler",
+    "dummy"
+  ],
+  "line_count": 15,
+  "word_count": 143,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, I hear there's a wanted man around this area.\nDid you see any suspicious men around?",
+      "pl": "Słyszałem, że w okolicy kręci się poszukiwany.\nWidziałeś jakichś podejrzanych osobników?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Hmm. Can't say I did.\nIf I had crossed paths with him, I'd be dead meat by now.\nWouldn't be standing around here then, would I?",
+      "pl": "...Hmm. Szczerze mówiąc, nie przypominam sobie.\nGdybym go spotkał, już dawno by mnie nie było.\nNie stałbym tu teraz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Good point. Have a safe journey.",
+      "pl": "Słusznie powiedziane. Szerokiej drogi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thank you.",
+      "pl": "Dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...I know I said he was a wanted man, but I never said he was\na murderer.",
+      "pl": "...Mówiłem, że jest poszukiwany, ale nie wspomniałem,\nże jest mordercą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Huh?\nA bounty's usually placed on someone who's wanted for murder, no?\nThere's no need to start an argument.",
+      "pl": "Co? \nZazwyczaj nagrodę oferuje się za głowę mordercy, nie?\nNie ma potrzeby się spierać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "......",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "By the way, where are you from?",
+      "pl": "A skąd pochodzisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...Edo.",
+      "pl": "...Z Edo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Ever since Tokugawa Ieyasu took power, Edo's been growing\nat an incredible rate.\nYou should go and see it for yourself sometime.",
+      "pl": "Odkąd Tokugawa Ieyasu przejął władzę, Edo rozwija się\nv niesamowitym tempie.\nPowinieneś kiedyś sam to zobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "...Right, I will if I get the chance.",
+      "pl": "...Dobrze, jeśli nadarzy się okazja."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Good point.",
+      "pl": "Słusznie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Why did you think you were going to be killed?",
+      "pl": "Dlaczego myślałeś, że cię zabiją?"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Where are you from?",
+      "pl": "Skąd pochodzisz?"
+    }
+  ]
+}

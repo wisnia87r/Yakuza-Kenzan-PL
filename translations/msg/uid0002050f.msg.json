@@ -1,0 +1,32 @@
+{
+  "file": "uid0002050f.msg",
+  "speakers_hint": [
+    "Mochizukiya Head Clerk",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 27,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ah! I've been waitin' for ya, Tatsuya-han!",
+      "pl": "A! Czekałem na ciebie, Tatsuya-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What's going on?\nYour letter said a yujo's about to be kidnapped...",
+      "pl": "Co się dzieje?\nTwój list wspominał o planowanym porwaniu yujo..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Shhh! ...Keep your voice down!\nLet's talk inside...",
+      "pl": "Psst! ...Mów ciszej!\nPorozmawiajmy w środku..."
+    }
+  ]
+}

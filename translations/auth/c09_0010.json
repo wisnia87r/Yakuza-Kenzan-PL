@@ -1,0 +1,73 @@
+{
+  "cutscene": "c09_0010",
+  "par_file": "USRDIR/bin/auth/c09_0010/c09_0010.par",
+  "cmn_par": "C09_0010_cmn.par",
+  "line_count": 8,
+  "word_count": 61,
+  "entries": [
+    {
+      "track_offset": 16476,
+      "index": 0,
+      "start_frame": 48,
+      "end_frame": 108,
+      "en": "Hey, big news!",
+      "pl": "Hej, mam gorące wieści!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 1,
+      "start_frame": 109,
+      "end_frame": 273,
+      "en": "Miyamoto Musashi has finally made a\nformal challenge to the Yoshioka Dojo!",
+      "pl": "Miyamoto Musashi w końcu rzucił formalne wyzwanie szkole Yoshioka\nDojo!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 2,
+      "start_frame": 274,
+      "end_frame": 351,
+      "en": "The showdown takes place in three days!",
+      "pl": "Starcie odbędzie się za trzy dni!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 3,
+      "start_frame": 352,
+      "end_frame": 476,
+      "en": "Eh? Miyamoto Musashi's going after\nthe Yoshioka!? Are you serious!?",
+      "pl": "Co? Miyamoto Musashi zamierza walczyć z Yoshioką!? Mówisz\npoważnie?!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 4,
+      "start_frame": 477,
+      "end_frame": 567,
+      "en": "Miyamoto Musashi's gonna fight the Yoshioka?",
+      "pl": "Miyamoto Musashi będzie walczył z Yoshioką?"
+    },
+    {
+      "track_offset": 16476,
+      "index": 5,
+      "start_frame": 568,
+      "end_frame": 648,
+      "en": "Hey, give me one too!",
+      "pl": "Dajcie i mnie jednego!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 6,
+      "start_frame": 694,
+      "end_frame": 853,
+      "en": "It's a once-in-a-lifetime showdown to decide\nwho is truly unrivaled under the heavens!",
+      "pl": "To jedyna w swoim rodzaju szansa, by rozstrzygnąć, kto naprawdę\nnie ma sobie równych pod niebem!"
+    },
+    {
+      "track_offset": 16476,
+      "index": 7,
+      "start_frame": 854,
+      "end_frame": 949,
+      "en": "Hey, big news! Big news!",
+      "pl": "Hej, mam gorące wieści! Gorące wieści!"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "cutscene": "c04_0065",
+  "par_file": "USRDIR/bin/auth/c04_0065/c04_0065.par",
+  "cmn_par": "C04_0065_cmn.par",
+  "line_count": 23,
+  "word_count": 162,
+  "entries": [
+    {
+      "track_offset": 35384,
+      "index": 0,
+      "start_frame": 131,
+      "end_frame": 254,
+      "en": "Sensei... thank ya so much for comin'.",
+      "pl": "Nauczycielu... bardzo dziękuję, że pan przyszedł."
+    },
+    {
+      "track_offset": 35384,
+      "index": 1,
+      "start_frame": 460,
+      "end_frame": 551,
+      "en": "Mmm... delicious!",
+      "pl": "Mmm... wyborne!"
+    },
+    {
+      "track_offset": 35384,
+      "index": 2,
+      "start_frame": 563,
+      "end_frame": 688,
+      "en": "Sake served by a beautiful woman is something special!",
+      "pl": "Sake podane przez piękną kobietę to coś wyjątkowego!"
+    },
+    {
+      "track_offset": 35384,
+      "index": 3,
+      "start_frame": 713,
+      "end_frame": 767,
+      "en": "Such flattery!",
+      "pl": "Ach, jakież komplementy!"
+    },
+    {
+      "track_offset": 35384,
+      "index": 4,
+      "start_frame": 768,
+      "end_frame": 878,
+      "en": "Have you been in this town long?",
+      "pl": "Od dawna już jesteś w tym mieście?"
+    },
+    {
+      "track_offset": 35384,
+      "index": 5,
+      "start_frame": 879,
+      "end_frame": 1033,
+      "en": "Yes... It's been ten years now.",
+      "pl": "Tak... Minęło już dziesięć lat."
+    },
+    {
+      "track_offset": 35384,
+      "index": 6,
+      "start_frame": 1050,
+      "end_frame": 1184,
+      "en": "You became a tenjin in only ten years?\nThat's quite a feat.",
+      "pl": "Zostałeś tenjinem zaledwie w dziesięć lat?\nTo całkiem wyczyn."
+    },
+    {
+      "track_offset": 35384,
+      "index": 7,
+      "start_frame": 1185,
+      "end_frame": 1309,
+      "en": "Not at all. I've a long way to go yet.",
+      "pl": "Wcale nie. Jeszcze długa droga przede mną."
+    },
+    {
+      "track_offset": 35384,
+      "index": 8,
+      "start_frame": 1310,
+      "end_frame": 1420,
+      "en": "At least when compared to the tayu...",
+      "pl": "Przynajmniej w porównaniu z tayu..."
+    },
+    {
+      "track_offset": 35384,
+      "index": 9,
+      "start_frame": 1440,
+      "end_frame": 1524,
+      "en": "Here ya go, Sensei...",
+      "pl": "Proszę, Nauczycielu..."
+    },
+    {
+      "track_offset": 35384,
+      "index": 10,
+      "start_frame": 1525,
+      "end_frame": 1640,
+      "en": "No, I'm not important enough to be called \"Sensei.\"",
+      "pl": "Nie, nie jestem na tyle ważny, by zwracać się do mnie\n\"Nauczycielu\"."
+    },
+    {
+      "track_offset": 35384,
+      "index": 11,
+      "start_frame": 1664,
+      "end_frame": 1735,
+      "en": "What are you talking about!?",
+      "pl": "O czym pan mówi?!"
+    },
+    {
+      "track_offset": 35384,
+      "index": 12,
+      "start_frame": 1736,
+      "end_frame": 1899,
+      "en": "Don't worry.\nIn this place anyone who has money is \"Sensei.\"",
+      "pl": "Nie martw się.\nW tym miejscu każdy, kto ma pieniądze, jest \"nauczycielem\"."
+    },
+    {
+      "track_offset": 35384,
+      "index": 13,
+      "start_frame": 1901,
+      "end_frame": 1965,
+      "en": "That's right.",
+      "pl": "Masz rację."
+    },
+    {
+      "track_offset": 35384,
+      "index": 14,
+      "start_frame": 1972,
+      "end_frame": 2118,
+      "en": "...In this town, every customer is \"Sensei.\"",
+      "pl": "...W tym mieście każdy klient to \"nauczyciel\"."
+    },
+    {
+      "track_offset": 35384,
+      "index": 15,
+      "start_frame": 2121,
+      "end_frame": 2205,
+      "en": "I-I see...",
+      "pl": "R-rozumiem..."
+    },
+    {
+      "track_offset": 35384,
+      "index": 16,
+      "start_frame": 2431,
+      "end_frame": 2590,
+      "en": "I think I've had a little too much.\nI need to take a leak...",
+      "pl": "Wypiłem chyba trochę za dużo.\nMuszę się gdzieś ulżyć..."
+    },
+    {
+      "track_offset": 35384,
+      "index": 17,
+      "start_frame": 2606,
+      "end_frame": 2673,
+      "en": "Oh, let me fetch someone to show ya the way.",
+      "pl": "Och, pozwól, że znajdę kogoś, kto cię poprowadzi."
+    },
+    {
+      "track_offset": 35384,
+      "index": 18,
+      "start_frame": 2675,
+      "end_frame": 2730,
+      "en": "Don't worry.",
+      "pl": "Nie martw się."
+    },
+    {
+      "track_offset": 35384,
+      "index": 19,
+      "start_frame": 2745,
+      "end_frame": 2876,
+      "en": "You just stay here and keep my friend company.",
+      "pl": "Zostań tutaj i rób mojemu przyjacielowi towarzystwo."
+    },
+    {
+      "track_offset": 35384,
+      "index": 20,
+      "start_frame": 2877,
+      "end_frame": 2911,
+      "en": "Eh?",
+      "pl": "Hmm?"
+    },
+    {
+      "track_offset": 35384,
+      "index": 21,
+      "start_frame": 2912,
+      "end_frame": 3022,
+      "en": "He's the one who wanted to request you, after all.",
+      "pl": "To on cię prosił, w końcu."
+    },
+    {
+      "track_offset": 35384,
+      "index": 22,
+      "start_frame": 3029,
+      "end_frame": 3230,
+      "en": "I'm going to get some fresh air.\nYou two just relax and enjoy yourselves.",
+      "pl": "Ja sobie wyjdę, żeby się przewietrzyć.\nWy się zrelaksujcie i miło spędźcie czas."
+    }
+  ]
+}

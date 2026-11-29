@@ -1,0 +1,363 @@
+{
+  "file": "uid01c0005a.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "dummy",
+    "Jizo?",
+    "018301de"
+  ],
+  "line_count": 50,
+  "word_count": 406,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Offer an <Color:255,255,200,255>Ohagi<Color:Default>?",
+      "pl": "Złożyć w ofierze <Color:255,255,200,255>Ohagi<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(No, I won't bother...)",
+      "pl": "(Nie, nie będę się trudzić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You offered an <Color:255,255,200,255>Ohagi<Color:Default>.",
+      "pl": "Złożyłeś w ofierze <Color:255,255,200,255>Ohagi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...I offered an ohagi, but nothing happened.\n Was I being tricked by someone all along!?)",
+      "pl": "(...Złożyłem ohagi, ale nic się nie stało.\nCzy ktoś mnie od początku oszukiwał!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Did the oracle really come from those Jizo statues...?)",
+      "pl": "(Czy przepowiednia naprawdę pochodziła od tych posągów\nJizo...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "After this incident, no one has claimed to have received any\noracles from these Jizo statues ever again...",
+      "pl": "Po tym incydencie nikt już nigdy nie twierdził, że\notrzymał jakąkolwiek przepowiednię od tych posągów Jizo..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Offer an <Color:255,255,200,255>Ohagi<Color:Default>?",
+      "pl": "Złożyć w ofierze <Color:255,255,200,255>Ohagi<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(No, I won't bother...)",
+      "pl": "(Nie, nie będę się trudzić...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You offered an <Color:255,255,200,255>Ohagi<Color:Default>.",
+      "pl": "Złożyłeś w ofierze <Color:255,255,200,255>Ohagi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(...I hear a voice coming from somewhere...)",
+      "pl": "(...Słyszę głos dochodzący skądś...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...*cough*... *cough*. Ah, it's you.\nMm. Your offering pleases me greatly.\nYou seek a continuation of the oracle, correct?",
+      "pl": "...*kaszel*... *kaszel*. Ach, to ty.\nMm. Twoja ofiara bardzo mnie uszczęśliwia.\nPragniesz kontynuacji przepowiedni, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Now, close your eyes...\nPeek not, lest the mystic energy disperse...",
+      "pl": "Teraz zamknij oczy...\nNie podglądaj, by mistyczna energia się nie\nrozproszyła..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Hey! You must keep your eyes closed.\nIf you don't close them, our spiritual energy will not be able to\ncoalesce.",
+      "pl": "Hej! Musisz trzymać oczy zamknięte.\nJeśli tego nie zrobisz, nasza energia duchowa nie będzie\nmogła się skoncentrować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Hmm... mmmmmm! Pfwoosh......!\nHah! Mmm! ...Aha!\nI see it clearly now... your future...",
+      "pl": "Hmm... mmmmmm! Pfwoosh......!\nHa! Mmm! ...Aha!\nWidzę to teraz wyraźnie... twoją przyszłość..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Good heavens!!!\nThe disaster that is about to befall you is...\nMmm!",
+      "pl": "O niebiosa!!!\nKataklizm, który cię spotka, to...\nMmm!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "This is... *gasp*...\n*gasp*...... *pant*...",
+      "pl": "To jest... *gasp*...\n*gasp*...... *sapnięcie*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Alas, my spiritual energy wanes.\nBring me some more ohagi at once.\nOnly then shall the prophecy continue.",
+      "pl": "Niestety, moja energia duchowa słabnie.\nPrzynieś mi więcej ohagi natychmiast.\nTylko wtedy przepowiednia zostanie dokończona."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "(This is getting suspicious...)",
+      "pl": "(To staje się podejrzane...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Do you want to open your eyes?",
+      "pl": "Czy chcesz otworzyć oczy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "(Huh...! I knew it. Someone's behind this.)",
+      "pl": "(Hę...! Wiedziałem to. Ktoś za tym stoi.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "That will be all for now...",
+      "pl": "To wszystko na razie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "(...The voice stopped.\n Looks like that's the end of the oracle too.\n Wait... my offering's gone...!)",
+      "pl": "(...Głos umilkł.\n Wygląda na to, że to koniec przepowiedni.\n Poczekaj... moja ofiara zniknęła...!)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Offer an <Color:255,255,200,255>Ohagi<Color:Default>?",
+      "pl": "Złożyć w ofierze <Color:255,255,200,255>Ohagi<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(No, I won't bother...)",
+      "pl": "(Nie, nie będę się tym przejmował...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You offered an <Color:255,255,200,255>Ohagi<Color:Default>.",
+      "pl": "Złożyłeś w ofierze <Color:255,255,200,255>Ohagi<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "(...I hear a voice coming from somewhere...)",
+      "pl": "(...Słyszę głos dochodzący skądś...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "...*cough*... *cough*.\nMm. Your offering pleases me greatly.\nI shall now bestow an oracle upon you.",
+      "pl": "...*kaszel*... *kaszel*.\n Mm. Twoja ofiara bardzo mnie uszczęśliwia.\n Teraz udzielę ci przepowiedni."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Now, close your eyes...\nPeek not, lest the mystic energy disperse...",
+      "pl": "Teraz zamknij oczy...\n Nie podglądaj, by mistyczna energia się nie\n rozproszyła..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Hey! You must keep your eyes closed.\nIf you don't close them, our spiritual energy will not be able to\ncoalesce.",
+      "pl": "Hej! Musisz trzymać oczy zamknięte.\n Jeśli tego nie zrobisz, nasza energia duchowa nie będzie\n w stanie się skumulować."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Hmm... mmmmmm! Pfwoosh......!\nHah! Mmm! ...Aha!\nI see it clearly now... your future...",
+      "pl": "Hmm... mmmmmm! Pfuuush......!\nHa! Mmm! ...Aha!\nWidzę to teraz wyraźnie... twoją przyszłość..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "Oh, my!!!!\nA grave and terrible misfortune is about to befall you...\nMmm!",
+      "pl": "Och, Boże!!!!\n Nadciąga groźna i straszliwa katastrofa...\n Mmm!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "This approaching calamity is...\n*gasp*...... *pant*...",
+      "pl": "To nadchodzące nieszczęście to...\n*gasp*... *sapnięcie*..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "Alas, my divine energy has waned.\nBring me another ohagi, and I shall reveal the rest of your fate.",
+      "pl": "Niestety, moja boska energia słabnie.\nPrzynieś mi kolejne ohagi, a objawię ci resztę twojego\nlosu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "That will be all for now...",
+      "pl": "To wszystko na razie..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "(...The voice stopped.\n Looks like that's the end of the oracle too.\n Wait... my offering's gone...!)",
+      "pl": "(...Głos umilkł.\nWygląda na to, że to koniec przepowiedni.\nPoczekaj... moja ofiara zniknęła...!)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(I don't have any <Color:255,255,200,255>Ohagi <Color:Default>on me...\n I'm pretty sure the teahouse sells them. Guess I'll go buy one,)",
+      "pl": "(Nie mam przy sobie <Color:255,255,200,255>ohagi<Color:Default>...\nJestem pewien, że w herbaciarni je sprzedają. Chyba pójdę\npo nie.)"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "(Are these the oracle-giving Jizo statues the old man was talking\nabout...?)",
+      "pl": "(Czy to te posągi Jizo, o których mówił staruszek...?)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Close Your Eyes",
+      "pl": "Zamknij oczy"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Close Your Eyes",
+      "pl": "Nie zamykaj oczu"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Close Your Eyes",
+      "pl": "Zamknij oczy"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Close Your Eyes",
+      "pl": "Nie zamykaj oczu"
+    }
+  ]
+}

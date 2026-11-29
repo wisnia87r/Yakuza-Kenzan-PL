@@ -1,0 +1,17 @@
+{
+  "cutscene": "c09_0030",
+  "par_file": "USRDIR/bin/auth/c09_0030/c09_0030.par",
+  "cmn_par": "C09_0030_cmn.par",
+  "line_count": 1,
+  "word_count": 6,
+  "entries": [
+    {
+      "track_offset": 7304,
+      "index": 0,
+      "start_frame": 120,
+      "end_frame": 289,
+      "en": "Ah, Master Kiryu... you're finally home.",
+      "pl": "Ach, panie Kiryu... wreszcie wrócił pan do domu."
+    }
+  ]
+}

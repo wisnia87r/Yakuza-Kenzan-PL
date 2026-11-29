@@ -1,0 +1,31 @@
+{
+  "file": "uid007c01df.msg",
+  "speakers_hint": [
+    "Man"
+  ],
+  "line_count": 3,
+  "word_count": 54,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey Tatsuya-san, ya lookin' to train?",
+      "pl": "Hej, Tatsuya-san, szukasz kogoś do treningu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "How much stronger do ya plan on gettin'?\nYou'll end up scarin' off all the customers and nobody will wanna\ncome to Gion to play around anymore.",
+      "pl": "Jak bardzo chcesz się jeszcze wzmocnić?\nPrzestraszysz wszystkich klientów i nikt nie będzie chciał\nprzypadkowo zawitać do Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I speak in jest, of course.\nYou should check out the \"Gion Martial Arts Dojo,\" it's over by\nthe Storage Lockers!",
+      "pl": "Żartuję, rzecz jasna. Powinieneś zajrzeć do \"Dojo Sztuk Walki\nGion\", jest niedaleko Magazynów!"
+    }
+  ]
+}

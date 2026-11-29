@@ -1,0 +1,117 @@
+{
+  "file": "uid007c01fb.msg",
+  "speakers_hint": [
+    "Palanquin Carrier Yoshinosuke",
+    "Palanquin Carrier Tetsutaro",
+    "Kiryu"
+  ],
+  "line_count": 15,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wanna hop on, Master Samurai?",
+      "pl": "Chcesz się podwieźć, panie Samuraju?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Um, this palanquin won't hold two people...\nSorry about that.",
+      "pl": "...Ech, ta palank nie pomieści dwóch osób...\nPrzepraszam."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hey, Master Samurai.\nAren't ya tired of runnin' around?",
+      "pl": "Hej, panie Samuraju.\nCzy pan się nie zmęczył ciągłym lataniem?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Base fare's 71文. Wanna hop on?",
+      "pl": "Podstawowa opłata to 71 mon. Chcesz się podwieźć?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "All right.\nUntil next time!!",
+      "pl": "Dobrze.\nDo zobaczenia!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Great!\n...Wait, Master, you don't have any money, do you?",
+      "pl": "Świetnie!\n...Czekaj, panie, czy pan w ogóle ma pieniądze?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "...Well, we're always here.\nCome back anytime.",
+      "pl": "...No cóż, zawsze służymy.\nWracaj śmiało, kiedy chcesz."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Sure.",
+      "pl": "Jasne."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Where are we headed?",
+      "pl": "Dokąd pojedziemy?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Got it, that'll be 71文.",
+      "pl": "Rozumiem, będzie 71 mon."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "Off we go!",
+      "pl": "W drogę!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hop On",
+      "pl": "Podwieź"
+    }
+  ]
+}

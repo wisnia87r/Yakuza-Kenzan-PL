@@ -1,0 +1,40 @@
+{
+  "file": "uid017c0175.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu",
+    "017c0175"
+  ],
+  "line_count": 4,
+  "word_count": 35,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, I'm counting on you to handle things with the Okami.",
+      "pl": "Dobrze, liczę na ciebie w sprawie Okami."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Sure. Leave it to me.",
+      "pl": "Jasne. Zostaw to mnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I'm going to get my sword tempered at the blacksmith.\nI'll meet you at Tatsuya later.",
+      "pl": "Idę zatoczyć ostrze w kuźni.\nSpotkamy się później w Tatsuya."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Got it.",
+      "pl": "Rozumiem."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "file": "uid004900f3.msg",
+  "speakers_hint": [
+    "Lucky Man",
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hahaha, I just hit the jackpot in cho-han!\nNow I can wipe my 5両 debt clean!",
+      "pl": "Hahaha, trafiłem jackpot w cho-han!\nTeraz mogę spłacić długi, które wynoszą aż 5 ryo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hmph... Aren't you lucky?",
+      "pl": "Hmph... Masz szczęście."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Just between us, there's a secret to winning at gambling.\nListen to what the winners say. If you copy the good players,\nyour chances of winning will be higher.",
+      "pl": "Mówiąc między nami, istnieje pewien sekret wygrywania\nw hazardzie. Posłuchaj, co mówią ci, którym się udaje. Jeśli\nskopiujesz dobrych graczy, twoje szanse na wygraną wzrosną."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "(...Listen to what the winner's say, huh?)",
+      "pl": "(...Mówią, że trzeba słuchać zwycięzców, prawda?)"
+    }
+  ]
+}

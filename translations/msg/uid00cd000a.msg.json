@@ -1,0 +1,39 @@
+{
+  "file": "uid00cd000a.msg",
+  "speakers_hint": [
+    "Impressed Man",
+    "Worried Man"
+  ],
+  "line_count": 4,
+  "word_count": 74,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, I heard the Tsuruya reopened today.\nTo bounce back that quickly after all that went down......\nThat's why they're the best around!",
+      "pl": "Słyszałem, że Tsuruya otworzyła się dziś ponownie.\nTak szybko się podnieść po wszystkim, co się wydarzyło...\nTo dlatego są najlepsi w okolicy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Maybe so, but even if the building's repaired, a person's heart\nain't so easy to fix.",
+      "pl": "Może i tak, ale nawet jeśli budynek jest naprawiony, serce\nczłowieka\nnie da się tak łatwo poskładać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I hear some of the yujo are still so traumatized by the fire that\nthey can't focus on their work.",
+      "pl": "Słyszałem, że niektóre z yujo wciąż są potwornie\nwstrząśnięte pożarem,\nże nie mogą się skupić na pracy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I don't blame 'em......\nIt might take a while before things are back to normal......",
+      "pl": "Rozumiem je...\nMinie trochę czasu, zanim wszystko wróci do normy..."
+    }
+  ]
+}

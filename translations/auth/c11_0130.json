@@ -1,0 +1,17 @@
+{
+  "cutscene": "c11_0130",
+  "par_file": "USRDIR/bin/auth/c11_0130/c11_0130.par",
+  "cmn_par": "C11_0130_cmn.par",
+  "line_count": 1,
+  "word_count": 4,
+  "entries": [
+    {
+      "track_offset": 15120,
+      "index": 0,
+      "start_frame": 179,
+      "end_frame": 310,
+      "en": "Victory is yours... Miyamoto-dono...",
+      "pl": "Zwycięstwo jest twoje... Panie Miyamoto..."
+    }
+  ]
+}

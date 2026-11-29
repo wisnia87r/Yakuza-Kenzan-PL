@@ -1,0 +1,131 @@
+{
+  "file": "uid00c000d7.msg",
+  "speakers_hint": [
+    "Farmer",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 17,
+  "word_count": 237,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "The \"heg\" you're searching for in order to make the foreign\ndessert \"castella\" is most certainly an \"egg.\"\nDo ya want one of my eggs?",
+      "pl": "To \"jajo\", którego szukasz, by zrobić zagraniczny\ndeser \"castella\", to na pewno \"jajko\".\nChcesz jedno z moich?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yes, I'd really appreciate it.",
+      "pl": "Tak, byłbym bardzo wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Whaddya want?\nCan't ya see I'm tryna raise chickens here?",
+      "pl": "Czego chcesz?\nNie widzisz, że staram się wychować tu kurczaki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella.\"\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego \"castella\".\nCzy wiesz coś o składnikach takich jak \"cukier\", \"syrop\",\n\"jaja\" czy \"aromat\"?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" or \"flawa\"...?\nWhat strange ingredients. Never heard of a single one.\nHm!? Wait, could it be...",
+      "pl": "\"Cukier\", \"syrop\", \"jaja\", \"aromat\"...?\nJakie dziwne składniki. Nigdy o takich nie słyszałem.\nHm!? Poczekaj, czyżby...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "When ya said \"heg\" just now, are you sure ya didn't mean \"egg\"?\nIn that case, I've got some eggs with me I could give ya.",
+      "pl": "Kiedy przed chwilą powiedziałeś \"heg\", czy jesteś pewien, że\nnie miałeś na myśli \"jajka\"? W takim razie mam przy sobie\nkilka jajek, które mogę ci dać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I'd really appreciate it.",
+      "pl": "Byłbym bardzo wdzięczny."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "You've already got a boiled egg, don't ya?\nWell, if you're gonna use it for makin' sweets, then a raw egg\nwould be much more convenient. Here, let me trade ya.",
+      "pl": "Masz już ugotowane jajko, prawda? No cóż, jeśli chcesz użyć go\ndo robienia słodyczy, to surowe jajko byłoby o wiele\nwygodniejsze. Pozwól, że się wymienimy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "You exchanged a <Color:255,255,200,255>Boiled Egg<Color:Default> for an <Color:255,255,200,255>Egg<Color:Default>.",
+      "pl": "Wymieniłeś <Color:255,255,200,255>Ugotowane Jajko<Color:Default> na <Color:255,255,200,255>Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I don't mind sparin' ya an egg, but I can't do it for free.\nSince it's a raw egg ya want, how does 700文 sound?",
+      "pl": "Nie mam nic przeciwko oddaniu ci jajka, ale nie za darmo.\nSkoro chcesz surowe, to jak brzmi 700文?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "...Sorry, but I'll have to pass.",
+      "pl": "...Przykro mi, ale muszę odmówić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "I'll be here if ya change your mind about buyin' raw eggs.\nBut if ya wait too long, they may just hatch into chicks.",
+      "pl": "Będę tutaj, jeśli zmienisz zdanie w sprawie kupna surowych\njajek. Ale jeśli poczekasz zbyt długo, mogą się wykluć\nw kurczaki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "...I'll take one.",
+      "pl": "...Wezmę jedno."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "You got an <Color:255,255,200,255>Egg<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Jajko<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "All right, there's your raw egg, just like I promised.\nNow I gotta take these chickens back to the coop.\nSee ya.",
+      "pl": "Dobrze, masz swoje surowe jajko, tak jak obiecałem. Teraz\nmuszę z powrotem zaprowadzić te kurczaki do kurnika. Do\nzobaczenia."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nic nie kupuj"
+    }
+  ]
+}

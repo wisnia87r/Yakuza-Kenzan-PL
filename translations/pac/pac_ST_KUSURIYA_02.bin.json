@@ -1,0 +1,46 @@
+{
+  "file": "pac_ST_KUSURIYA_02.bin",
+  "count": 5,
+  "entries": [
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Uh...\nWhat was I supposed to buy again?",
+      "pl": "Ech...\nCo właściwie miałem kupić?"
+    },
+    {
+      "entry_idx": 14,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I'll take one of those too...",
+      "pl": "Wezmę też takie jedno..."
+    },
+    {
+      "entry_idx": 17,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Thank goodness this place is open at night...",
+      "pl": "Dzięki Bogu, że to miejsce jest otwarte w nocy..."
+    },
+    {
+      "entry_idx": 19,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "I took a fall out on the street...",
+      "pl": "Upadłem na ulicy..."
+    },
+    {
+      "entry_idx": 20,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "What brings you here today?",
+      "pl": "Co cię dziś sprowadza?"
+    }
+  ]
+}

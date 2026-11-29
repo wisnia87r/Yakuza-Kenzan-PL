@@ -1,0 +1,32 @@
+{
+  "file": "uid007c0397.msg",
+  "speakers_hint": [
+    "Toji",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 13,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ah, there you are.",
+      "pl": "A, już cię widzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah. Sorry to keep you waiting.",
+      "pl": "Tak. Przepraszam, że każe ci czekać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Let's go inside.",
+      "pl": "Chodźmy do środka."
+    }
+  ]
+}

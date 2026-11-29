@@ -1,0 +1,25 @@
+{
+  "cutscene": "c09_0020",
+  "par_file": "USRDIR/bin/auth/c09_0020/c09_0020.par",
+  "cmn_par": "C09_0020_cmn.par",
+  "line_count": 2,
+  "word_count": 7,
+  "entries": [
+    {
+      "track_offset": 8260,
+      "index": 0,
+      "start_frame": 287,
+      "end_frame": 401,
+      "en": "Are you heading back to Kyo?",
+      "pl": "Wracasz do Kioto?"
+    },
+    {
+      "track_offset": 8260,
+      "index": 1,
+      "start_frame": 402,
+      "end_frame": 447,
+      "en": "Yeah.",
+      "pl": "Tak."
+    }
+  ]
+}

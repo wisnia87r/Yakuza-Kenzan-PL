@@ -1,0 +1,39 @@
+{
+  "file": "uid000203be.msg",
+  "speakers_hint": [
+    "Udon Shop Clerk",
+    "dummy"
+  ],
+  "line_count": 4,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Thank you kindly for introducing me to the togarashi seller.",
+      "pl": "Dziękuję uprzejmie za polecenie sprzedawcy togarashi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Thanks to you, I managed to stock up plenty before any other\nshop could beat me to it.\nHere, take this as a token of my appreciation.",
+      "pl": "Dzięki tobie udało mi się zrobić zapasy, zanim ktokolwiek\nzdążył mnie ubiec.\nProszę, przyjmij to jako podziękowanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You got a <Color:255,255,200,255>Copper Plate<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Miedzianą Płytkę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

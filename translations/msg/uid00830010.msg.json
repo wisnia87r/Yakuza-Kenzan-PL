@@ -1,0 +1,598 @@
+{
+  "file": "uid00830010.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "Sumo Wrestler",
+    "Okiku",
+    "Osaki",
+    "Osumi",
+    "Sumo Wrestlers",
+    "Sumo Wrestler"
+  ],
+  "line_count": 83,
+  "word_count": 921,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... Y-You're too strong...",
+      "pl": "Ugh... J-Jesteś zbyt silny..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Take this as your lesson to stop ripping people off!",
+      "pl": "...Niech to będzie dla ciebie nauka, żebyś przestał\nludzi oszukiwać!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I-I'm sorry...\nI'll stop ripping people off, I swear...\nFrom now on, we'll only run as a legitimate business...",
+      "pl": "P-Przepraszam...\nPrzysięgam, że przestanę oszukiwać ludzi...\nOd teraz będziemy prowadzić uczciwy interes..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...! You mean you're not shutting down!?",
+      "pl": "...! Czyli nie zamykasz interesu?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yeah. It may not seem like it, but there's a pretty strong demand\nfor our services.",
+      "pl": "Tak. Może się nie wydaje, ale jest spore zapotrzebowanie\nna nasze usługi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "When business is slow, we pull tricks like the one you saw today.\nBut we normally operate as a \"Sumo Lovers' Ageya.\"",
+      "pl": "Kiedy interesy idą słabo, stosujemy takie sztuczki, jak\nta, którą widziałeś dzisiaj.\nZazwyczaj działamy jako \"Ageya dla miłośników sumo\"."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "We even have a few regulars.\nThere's a surprising number of men who are fond of\nsoft-skinned sumo wrestlers.",
+      "pl": "Mamy nawet kilku stałych klientów.\nOkazuje się, że wielu mężczyzn pała słabością do\nsumoistów o delikatnej skórze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Lots of them are burly guys like you, too...",
+      "pl": "Wielu z nich to też tacy postawni mężczyźni jak ty..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Anyway... I'm really sorry about today!\nTo make it up to ya, how about a special service, for free?",
+      "pl": "W każdym razie... Bardzo przepraszam za dzisiaj!\nNa zadośćuczynienie, co powiesz na specjalną usługę,\ngratis?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Y-Yo... I'm so sorry! I'll take care of you for free!\nLet's have a hot and steamy night!",
+      "pl": "Y-Y-Tak... Przepraszam! Zapewnię ci rozkosz za darmo!\nSpędźmy gorącą i zmysłową noc!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "No, uh... your apology is enough.",
+      "pl": "Nie, uh... twoje przeprosiny wystarczą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "O-Oh, all right then...\nBut let me give ya somethin' for my conscience!\nSo here... please at least take this.",
+      "pl": "O-Okej, dobrze...\nAle pozwól, że ci coś dam dla spokoju sumienia!\nProszę, weź to."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Tengu Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Tengu<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Again, we're really sorry about this!\nWe hope you'll visit us again sometime!",
+      "pl": "Jeszcze raz bardzo przepraszamy za to!\nMamy nadzieję, że jeszcze nas odwiedzisz!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Yo! Goodbye!",
+      "pl": "Yo! Do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 PD."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The inside's filthy too...\nDid you really spend money on this place?",
+      "pl": "W środku też panuje brud...\nNaprawdę wydałeś pieniądze na to miejsce?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Heh heh heh.\nIt's just what's in style these days.",
+      "pl": "Heh heh heh.\nTak po prostu jest teraz w modzie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Now then... We cater to all indulgences, so please choose whoever\nstrikes your fancy, and I'll introduce you two...",
+      "pl": "No dobrze... Zaspokajamy wszelkie zachcianki, więc wybierz\ntę, która ci się podoba, a ja was ze sobą zapoznam..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Who's your favorite out of these three?",
+      "pl": "Którą z tych trzech pan preferuje?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "The first one, I guess...",
+      "pl": "Hmm... chyba tę pierwszą..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Of course! That's our most proactive one!\nYa made a great choice. Not only will you be impressed by the\nvigor, but the technique on display is second to none!",
+      "pl": "Oczywiście! To nasza najbardziej zaradna! Świetny wybór.\nZdumie pana nie tylko witalność, ale i mistrzostwo w tym,\nco robi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Technique...?",
+      "pl": "Mistrzostwo...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "That's right! You'll find yourself dealing with advances from all sorts\nof positions! Truthfully, I'm jealous of the customers who get to be\ndominated like that!",
+      "pl": "Tak! Zmierzy się pan z zalotami w każdej możliwej pozycji!\nSzczerze mówiąc, zazdroszczę klientom, którym dane jest\ntakie poddaństwo!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "The second one, I suppose.",
+      "pl": "Tę drugą, chyba."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Of course! The most amazing figure our shop has to offer!\nYa made a great choice. And what a plentiful chest...",
+      "pl": "Oczywiście! Najwspanialsza ozdoba naszego sklepu!\nŚwietny wybór. A cóż za obfity biust..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "A plentiful chest, you say...?",
+      "pl": "Obfity biust, powiada pan?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "That's right! It's absolutely huge!\nIt's a rack worthy of representin' our shop.\nI'm sure you'll love it!",
+      "pl": "Tak! Absolutnie ogromny! Piękne kształty, godne\nreprezentowania naszego lokalu. Jestem pewien, że panu\nsię spodobają!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "I'll go with the third one...",
+      "pl": "Wezmę tę trzecią."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Of course! That one has such soft, supple skin, and is excellent\nat being on the receiving end. Ya made a great choice.",
+      "pl": "Oczywiście! Ma tak miękką i delikatną skórę i doskonale\nradzi sobie z byciem poddaną. Świetny wybór."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "No matter how daring your approach is, you'll be handled\nexpertly without even the slightest hint of discomfort.",
+      "pl": "Niezależnie od tego, jak śmiałe będą pańskie zapędy,\nzostanie sprawnie obsłużona i bez najmniejszego\ndyskomfortu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "I can use any approach I want...?",
+      "pl": "Mogę podejść z każdej strony...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "That's right! No matter what side you approach from, this\npartner can take it, no problem!",
+      "pl": "Tak! Niezależnie, z której strony się zbliżysz, ten\npartner to wytrzyma bez problemu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Heh heh heh. Is your imagination startin' to run wild?",
+      "pl": "He he he. Już ci się wyobraźnia rozbiega?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "The one you chose is really popular and usually fully booked,\nbut it just so happens we have an opening right now.\nYou're in luck.",
+      "pl": "Ta, którą wybrałeś, jest bardzo popularna i zwykle w pełni\nzajęta, ale akurat mamy wolne miejsce. Masz szczęście."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Please have a seat over there and wait just a moment!",
+      "pl": "Proszę usiąść tam i zaczekać chwilę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "Sorry for the wait.",
+      "pl": "Przepraszam za czekanie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Okay! Here ya are.\nPlease meet one of our shop's brightest stars, Okiku-chan!",
+      "pl": "Jasne! Proszę bardzo.\nPoznajcie jedną z naszych największych perełek,\nOkiku-chan!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "Yo! I'm Okiku!",
+      "pl": "Cześć! Jestem Okiku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "...What the hell is this?",
+      "pl": "...Co to ma być?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "What? Ya got a complaint?\nI never said they were \"girls,\" ya know.",
+      "pl": "Co? Masz coś do powiedzenia?\nNigdy nie mówiłem, że to \"dziewczyny\", wiesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "As you can see, his skin is plump, springy, and irresistibly soft.\nYou can't say I was lyin' to ya, right?",
+      "pl": "Jak widzisz, jego skóra jest pulchna, sprężysta\ni nieodparcie miękka.\nNie możesz powiedzieć, że cię okłamałem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "And not only that, Okiku is very aggressive, as promised.\nHe's quite good at slapping and pushing his opponents.\nSo? Isn't he just what ya wanted, \"Master\"? Heh heh heh.",
+      "pl": "I nie tylko to, Okiku jest bardzo agresywny, jak obiecałem.\nDoskonale radzi sobie z klepaniem i popychaniem przeciwników. No\nwięc? Czy to nie jest to, czego chciałeś, \"Panie\"? Heh heh heh."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Okay! Here ya are.\nPlease meet one of our shop's brightest stars, Osaki-chan!",
+      "pl": "Jasne! Proszę bardzo.\nPoznajcie jedną z naszych największych perełek,\nOsaki-chan!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "Yo! I'm Osaki!",
+      "pl": "Cześć! Jestem Osaki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "...What the hell is this?",
+      "pl": "...Co to, do diabła, jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "What? Ya got a complaint?\nI never said they were \"girls,\" ya know.",
+      "pl": "Co? Masz coś do powiedzenia?\nWiesz, nigdy nie mówiłem, że to \"dziewczyny\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "As you can see, his skin is plump, springy, and irresistibly soft.\nYou can't say I was lyin' to ya, right?",
+      "pl": "Jak widzisz, jego skóra jest pulchna, sprężysta\ni nieodparcie miękka.\nNie możesz powiedzieć, że cię okłamałem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "And not only that, Osaki has a nice figure, as promised.\nJust look at the size of his breasts! Didn't I say they'd be huge?",
+      "pl": "I nie tylko to, Osaki ma ładną figurę, jak obiecałem.\nSpójrz tylko na rozmiar jego piersi! Mówiłem, że będą\nduże?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "...Not as huge as his gut.",
+      "pl": "...Nie tak duże, jak jego brzuch."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "Hey, I never said anything about him being slender.\nHeh heh heh heh.",
+      "pl": "Hej, nie mówiłem nic o tym, że będzie szczupły.\nHeh heh heh heh."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Okay! Here ya are.\nPlease meet one of our shop's brightest stars, Osumi-chan!",
+      "pl": "Jasne! Oto i on.\nPoznajcie jedną z naszych największych perełek,\nOsumi-chan!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "Yo! I'm Osumi!",
+      "pl": "Cześć! Jestem Osumi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "...What the hell is this?",
+      "pl": "...Co to, do diabła, jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "What? Ya got a complaint?\nI never said they were \"girls,\" ya know.",
+      "pl": "Co? Masz coś do powiedzenia?\nWiesz, nigdy nie mówiłem, że to \"dziewczyny\"."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "As you can see, his skin is plump, springy, and irresistibly soft.\nYou can't say I was lyin' to ya, right?",
+      "pl": "Jak widzisz, jego skóra jest pulchna, sprężysta\ni nieodparcie miękka.\nNie możesz powiedzieć, że cię okłamałem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "And not only that, Osumi is an expert at defense, as promised.\nHe has the spirit and lower-body strength to handle even the\nstrongest thrusts without giving in.",
+      "pl": "I nie tylko to, Osumi jest ekspertem od obrony, jak obiecałem.\nMa ducha i siłę w nogach, by wytrzymać nawet najsilniejsze\npchnięcia bez ustępowania."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "What do ya think? Isn't he just what ya wanted, \"Master\"?\nHeh heh heh.",
+      "pl": "No i jak? Czyż nie jest taki, jakiego chciałeś, „Panie”?\nHeh heh heh."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Ridiculous. I'm leaving.",
+      "pl": "Absurd. Odchodzę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Hey now! It's not that simple.\nYa can't leave until ya pay our fee.",
+      "pl": "Ej! Nie tak łatwo.\nNie pójdziesz, dopóki nie zapłacisz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "...How much?",
+      "pl": "...Ile?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "Let's see... I guess 2両 oughta be enough to cover it.",
+      "pl": "Hmm... Dwa ryo powinny wystarczyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "I'm not paying you assholes anything!",
+      "pl": "Nie zamierzam wam płacić, szumowiny!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "If that's how it is...\nThen we'll hafta take it from ya!",
+      "pl": "Skoro tak...\nTo odbierzemy to na siłę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Hey! Get in here, all of ya!",
+      "pl": "Hej! Wszyscy tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "Wreck this guy!",
+      "pl": "Rozszarpcie go!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "Yo! You got it!",
+      "pl": "Jasne! Rozumiem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 66,
+      "en": "Let's see... Is this okay?",
+      "pl": "Hmm... Czy to dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 67,
+      "en": "You paid <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Zapłaciłeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "Huh? You're really going to pay...?\nYou... You're amazing, Master! The best in all of Japan!!",
+      "pl": "Co? Naprawdę zamierzasz zapłacić...?\nTy... Jesteś niesamowity, Panie! Najlepszy w całej\nJaponii!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "Then that settles it.\n...I'm leaving now!",
+      "pl": "W takim razie sprawa załatwiona.\n...Odchodzę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "Ah! Well, I'll make sure to see ya off properly!\nHey, you join in too!",
+      "pl": "A! Cóż, postaram się cię odpowiednio odprowadzić!\nHej, ty też się dołącz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "Yo! Thanks for coming!",
+      "pl": "No! Dzięki, że przyszedłeś!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "(Looks like I don't have enough money...)",
+      "pl": "(Wygląda na to, że nie mam wystarczająco pieniędzy...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Ya don't have enough?\nWe'll teach ya to carry more cash, the hard way.",
+      "pl": "Nie masz wystarczająco?\nNauczymy cię nosić więcej gotówki, po ciężkiemu."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "1. An energetic companion who actively takes the lead.",
+      "pl": "1. Energiczny towarzysz, który aktywnie przejmuje\ninicjatywę."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "2. A voluptuous figure with curves where you want them.",
+      "pl": "2. Krągła sylwetka o wdziękach w odpowiednich miejscach."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "3. The most passive and soft-skinned of them all.",
+      "pl": "3. Najłagodniejszy z nich i o najdelikatniejszej skórze."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nie zamawiaj."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Pay 2両",
+      "pl": "Płać 2 ryo."
+    }
+  ]
+}

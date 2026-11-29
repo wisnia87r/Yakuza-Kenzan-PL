@@ -1,0 +1,166 @@
+{
+  "file": "uid01b00112.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Man",
+    "Konkita"
+  ],
+  "line_count": 22,
+  "word_count": 122,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Is he on the other side of this shoji...?\n I'll try calling out to him...)",
+      "pl": "(Czy jest po drugiej stronie tego shoji...?\nSpróbuję go zawołać...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey! Are you in there?\nYou hired me?",
+      "pl": "Hej! Jest tam kto?\nZatrudniłeś mnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...hello.",
+      "pl": "...halo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "You're Konkita, the guy who sent me that letter, right?",
+      "pl": "Jesteś Konkita, ten, który przysłał mi ten list, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "...yes.",
+      "pl": "...tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Why are you locked in here?",
+      "pl": "Czemu jesteś zamknięty?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "You're not going to tell me?",
+      "pl": "Nie chcesz mi powiedzieć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Fine, whatever.\nYou asked me to bring you some food.",
+      "pl": "Dobrze, niech będzie.\nPoprosiłeś mnie, żebym przyniósł ci trochę jedzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "(Guess I should give him some food.)",
+      "pl": "(Wygląda na to, że powinienem mu dać trochę jedzenia.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "You gave him <Color:255,255,200,255>some food<Color:Default>.",
+      "pl": "Przekazałeś mu <Color:255,255,200,255>jedzenie<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "...mm.",
+      "pl": "...mm."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "Is that enough for you?",
+      "pl": "Czy to wystarczy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "...yes.",
+      "pl": "...tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "You got <Color:255,255,200,255>2,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "All right then, I'm leaving now.",
+      "pl": "W porządku, ruszam w drogę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "(......)",
+      "pl": "(......)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 EXP."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "(I'm supposed to give some food to the man locked in here...)",
+      "pl": "(Mam przynieść temu człowiekowi w środku trochę\njedzenia...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 26,
+      "en": "Sorry, but I don't have any food I can give you right now...\nI'll be back soon.",
+      "pl": "Przepraszam, ale chwilowo nie mam nic,\nco mógłbym panu dać... \nWkrótce wrócę."
+    }
+  ]
+}

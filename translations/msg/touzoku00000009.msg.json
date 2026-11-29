@@ -1,0 +1,52 @@
+{
+  "file": "touzoku00000009.msg",
+  "speakers_hint": [
+    "Cheeky Bandit"
+  ],
+  "line_count": 6,
+  "word_count": 47,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No one travels this road without my permission.\nUuuuuun-derrrrrr-stooooood!?!?!?",
+      "pl": "Nikt nie przejedzie tą drogą bez mojej zgody.\nUuuuuun-derrrrrr-stooooood!?!?!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Hey, did that get through your thick skull????",
+      "pl": "Hej, czy to w końcu do ciebie dotarło?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "S-Sorry... I shouldn't have treated ya like that...",
+      "pl": "P-Przepraszam... Nie powinienem cię tak traktować..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "It's all water under the bridge now. Here, please take this...",
+      "pl": "To już za nami. Proszę, weź to..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "S-Sorry... I shouldn't have treated ya like that...",
+      "pl": "P-Przepraszam... Nie powinienem cię tak traktować..."
+    }
+  ]
+}

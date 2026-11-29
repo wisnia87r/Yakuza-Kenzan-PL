@@ -1,0 +1,80 @@
+{
+  "file": "uid00b000af.msg",
+  "speakers_hint": [
+    "Shirayuki"
+  ],
+  "line_count": 10,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-han.\nAre you ready?",
+      "pl": "Kiryu-han.\nGotowy jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Karuta is my specialty.\nDon't underestimate me!",
+      "pl": "Karuta to moja specjalność.\nNie lekceważ mnie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "That's a shame...\nWon't ya play me again sometime?",
+      "pl": "Szkoda... \nMoże kiedyś jeszcze zagramy?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "How many rounds shall we play, Kiryu-han?",
+      "pl": "Ile rund chcesz rozegrać, Kiryu-han?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Check The Rules",
+      "pl": "Sprawdź zasady"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "15 Rounds",
+      "pl": "15 rund"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "23 Rounds",
+      "pl": "23 rundy"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "47 Rounds",
+      "pl": "47 rund"
+    }
+  ]
+}

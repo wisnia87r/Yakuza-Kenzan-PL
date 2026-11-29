@@ -1,0 +1,223 @@
+{
+  "file": "uid00c000b0.msg",
+  "speakers_hint": [
+    "Rough-Looking Man",
+    "Kiryu",
+    "Osaki",
+    "Menacing Man"
+  ],
+  "line_count": 30,
+  "word_count": 198,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Huh!? The hell you want now?\n...I told you to stay out of this!",
+      "pl": "Co?! Czego teraz chcesz?\n...Mówiłem ci, żebyś się nie mieszał!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That's right, mind your own business!",
+      "pl": "Zajmij się własnymi sprawami!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Help me...",
+      "pl": "Pomocy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "I can't stand by and watch scum like you treat a woman like this...",
+      "pl": "Nie mogę patrzeć, jak takie szumowiny traktują kobietę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "W-What'd you say!?",
+      "pl": "C-Co powiedziałeś?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Just let the girl go.",
+      "pl": "Puść tę dziewczynę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "...Guess ya really wanna suffer, huh...\nVery well! Get him!",
+      "pl": "...Wygląda na to, że naprawdę chcesz się potykać, co?\nDobrze! Zaatakuj go!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(Is that... Osaki?\n If I remember correctly, she's a daughter of a rich family...)",
+      "pl": "(Czy to... Osaki?\nJeśli dobrze pamiętam, jest córką bogatej rodziny...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Hey hey! Give it up already, little lady!\nDid ya really think you could shake us off that easily!?\nHow naive.",
+      "pl": "Ej, ej! Odpuść sobie już, dziewczynko!\nNaprawdę myślałaś, że tak łatwo nam uciekniesz!?\nJaka naiwność."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "No! Get away from me!",
+      "pl": "Nie! Zostaw mnie w spokoju!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Come on, we ain't here to kill ya.\nJust relax.",
+      "pl": "No już, nie chcemy cię zabijać.\nPo prostu się uspokój."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Ahhh~!",
+      "pl": "Ahhh~!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Hold it!",
+      "pl": "Stój!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "Huh? Who the hell're you?",
+      "pl": "Hę? Kim ty jesteś do cholery?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "It doesn't matter who I am.\nGet your hands off the girl.",
+      "pl": "To nieważne, kim jestem.\nZdejmij ręce z tej dziewczyny."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "We have business with this little lady here.\n...Stay out of it!!",
+      "pl": "Mamy interesy z tą dziewczyną.\n...Nie wtrącaj się!!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "Keep stickin' yer nose in and you'll regret it!",
+      "pl": "Wciąż wtykaj nos w nie swoje sprawy, a pożałujesz!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "H-Help me, please!",
+      "pl": "P-Pomocy, proszę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "That's right, mind your own business!",
+      "pl": "Właśnie! Nie mieszaj się w cudze sprawy!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Help me...",
+      "pl": "Pomocy..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "I can't stand by and watch scum like you treat a woman like this...",
+      "pl": "Nie mogę stać z boku i patrzeć, jak taki śmieć traktuje\nkobietę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 18,
+      "en": "W-What'd you say!?",
+      "pl": "C-Co powiedziałeś?!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 19,
+      "en": "Just let the girl go.",
+      "pl": "Puść ją."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 20,
+      "en": "...Guess ya really wanna suffer, huh...\nVery well! Get him!",
+      "pl": "...Wygląda na to, że naprawdę chcesz cierpieć, co?\nDobrze! Załatw go!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Leave Her",
+      "pl": "Zostaw ją"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Save Her",
+      "pl": "Uratuj ją"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Leave Her",
+      "pl": "Zostaw ją"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Save Her",
+      "pl": "Uratuj ją"
+    }
+  ]
+}

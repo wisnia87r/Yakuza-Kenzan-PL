@@ -1,0 +1,65 @@
+{
+  "cutscene": "c07_0020",
+  "par_file": "USRDIR/bin/auth/c07_0020/c07_0020.par",
+  "cmn_par": "C07_0020_cmn.par",
+  "line_count": 7,
+  "word_count": 19,
+  "entries": [
+    {
+      "track_offset": 13776,
+      "index": 0,
+      "start_frame": 171,
+      "end_frame": 219,
+      "en": "Just a second.",
+      "pl": "Zaraz."
+    },
+    {
+      "track_offset": 13776,
+      "index": 1,
+      "start_frame": 220,
+      "end_frame": 266,
+      "en": "What is it?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 13776,
+      "index": 2,
+      "start_frame": 283,
+      "end_frame": 348,
+      "en": "You have a visitor.",
+      "pl": "Masz gościa."
+    },
+    {
+      "track_offset": 13776,
+      "index": 3,
+      "start_frame": 386,
+      "end_frame": 431,
+      "en": "A visitor?",
+      "pl": "Gościa?"
+    },
+    {
+      "track_offset": 13776,
+      "index": 4,
+      "start_frame": 449,
+      "end_frame": 494,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 13776,
+      "index": 5,
+      "start_frame": 627,
+      "end_frame": 712,
+      "en": "...Ito-san?",
+      "pl": "...Ito-san?"
+    },
+    {
+      "track_offset": 13776,
+      "index": 6,
+      "start_frame": 726,
+      "end_frame": 827,
+      "en": "...Long time no see, Kiryu.",
+      "pl": "...Dawno nie widziałem cię, Kiryu."
+    }
+  ]
+}

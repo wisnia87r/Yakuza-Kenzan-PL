@@ -1,0 +1,233 @@
+{
+  "cutscene": "c03_0060",
+  "par_file": "USRDIR/bin/auth/c03_0060/c03_0060.par",
+  "cmn_par": "C03_0060_cmn.par",
+  "line_count": 28,
+  "word_count": 165,
+  "entries": [
+    {
+      "track_offset": 45848,
+      "index": 0,
+      "start_frame": 333,
+      "end_frame": 451,
+      "en": "I'm sorry that conversation took\nsuch a depressing turn.",
+      "pl": "Przepraszam, że rozmowa potoczyła się\ntak ponuro."
+    },
+    {
+      "track_offset": 45848,
+      "index": 1,
+      "start_frame": 461,
+      "end_frame": 521,
+      "en": "Don't worry about it.",
+      "pl": "Nie martw się o to."
+    },
+    {
+      "track_offset": 45848,
+      "index": 2,
+      "start_frame": 621,
+      "end_frame": 665,
+      "en": "What's the matter?",
+      "pl": "Co się stało?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 3,
+      "start_frame": 666,
+      "end_frame": 818,
+      "en": "I'll fetch us some sake.\nAfter a day like this, I feel like having a drink.",
+      "pl": "Przyniosę nam trochę sake.\nPo takim dniu aż mnie korci, żeby się napić."
+    },
+    {
+      "track_offset": 45848,
+      "index": 4,
+      "start_frame": 819,
+      "end_frame": 891,
+      "en": "You'll have a cup too, won't you?",
+      "pl": "Ty też weźmiesz, prawda?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 5,
+      "start_frame": 892,
+      "end_frame": 957,
+      "en": "Uh, no, I...",
+      "pl": "Ech, nie, ja…"
+    },
+    {
+      "track_offset": 45848,
+      "index": 6,
+      "start_frame": 1426,
+      "end_frame": 1478,
+      "en": "What's wrong?",
+      "pl": "Co jest nie tak?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 7,
+      "start_frame": 1479,
+      "end_frame": 1572,
+      "en": "W-Who are you...?",
+      "pl": "K-Kim jesteś…?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 8,
+      "start_frame": 1743,
+      "end_frame": 1808,
+      "en": "Is that Majima Gorohachi?",
+      "pl": "Czy to Majima Gorohachi?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 9,
+      "start_frame": 1809,
+      "end_frame": 1918,
+      "en": "T-There must be some mistake!\nThis young man is just a visitor from another village!",
+      "pl": "T-To na pewno pomyłka!\nTo młody człowiek, przybysz z innej wioski!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 10,
+      "start_frame": 1919,
+      "end_frame": 1973,
+      "en": "Shut your mouth!",
+      "pl": "Zamknij się!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 11,
+      "start_frame": 2017,
+      "end_frame": 2114,
+      "en": "He's a bit young to be Majima Gorohachi.",
+      "pl": "On jest jeszcze za młody, żeby być Majimą Gorohachim."
+    },
+    {
+      "track_offset": 45848,
+      "index": 12,
+      "start_frame": 2134,
+      "end_frame": 2229,
+      "en": "What is your name?",
+      "pl": "Jak masz na imię?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 13,
+      "start_frame": 2250,
+      "end_frame": 2301,
+      "en": "Well...",
+      "pl": "No cóż…"
+    },
+    {
+      "track_offset": 45848,
+      "index": 14,
+      "start_frame": 2302,
+      "end_frame": 2348,
+      "en": "Well what...?",
+      "pl": "No, co cóż…?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 15,
+      "start_frame": 2349,
+      "end_frame": 2476,
+      "en": "If you don't spit it out,\nyou're going to lose your head.",
+      "pl": "Jeśli nie powiesz, stracisz głowę."
+    },
+    {
+      "track_offset": 45848,
+      "index": 16,
+      "start_frame": 2480,
+      "end_frame": 2543,
+      "en": "So, let's hear it.",
+      "pl": "Więc mów."
+    },
+    {
+      "track_offset": 45848,
+      "index": 17,
+      "start_frame": 2590,
+      "end_frame": 2739,
+      "en": "If you really want to know,\nwhy don't you go ask Marume?",
+      "pl": "Jeśli tak bardzo chcesz wiedzieć,\npo co pytasz Marume?"
+    },
+    {
+      "track_offset": 45848,
+      "index": 18,
+      "start_frame": 2740,
+      "end_frame": 2795,
+      "en": "W-What!?",
+      "pl": "C-Co?!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 19,
+      "start_frame": 2890,
+      "end_frame": 2994,
+      "en": "What did you say, you bastard!?",
+      "pl": "Co powiedziałeś, łajdaku?!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 20,
+      "start_frame": 2995,
+      "end_frame": 3114,
+      "en": "Wait a minute! Are you Miyamoto Musashi!?",
+      "pl": "Zaczekajcie! Czy to Miyamoto Musashi?!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 21,
+      "start_frame": 3322,
+      "end_frame": 3371,
+      "en": "That's right.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 45848,
+      "index": 22,
+      "start_frame": 3392,
+      "end_frame": 3493,
+      "en": "I'm the other man you're looking for...",
+      "pl": "Jestem drugim człowiekiem, którego szukacie…"
+    },
+    {
+      "track_offset": 45848,
+      "index": 23,
+      "start_frame": 3500,
+      "end_frame": 3562,
+      "en": "Miyamoto Musashi.",
+      "pl": "Miyamoto Musashi."
+    },
+    {
+      "track_offset": 45848,
+      "index": 24,
+      "start_frame": 3616,
+      "end_frame": 3700,
+      "en": "W-Why is Musashi here...!?",
+      "pl": "C-Co Musashi robi w Kioto?!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 25,
+      "start_frame": 3764,
+      "end_frame": 3882,
+      "en": "I need to borrow your brother's sword for a moment...",
+      "pl": "Potrzebuję pożyczyć miecz twojego brata na chwilę…"
+    },
+    {
+      "track_offset": 45848,
+      "index": 26,
+      "start_frame": 4062,
+      "end_frame": 4187,
+      "en": "If you really are Miyamoto Musashi,\nwe're going to kill you as well!",
+      "pl": "Jeśli naprawdę jesteś Miyamoto Musashim,\nzabijemy cię razem z nim!"
+    },
+    {
+      "track_offset": 45848,
+      "index": 27,
+      "start_frame": 4204,
+      "end_frame": 4262,
+      "en": "Die!",
+      "pl": "Umrzyj!"
+    }
+  ]
+}

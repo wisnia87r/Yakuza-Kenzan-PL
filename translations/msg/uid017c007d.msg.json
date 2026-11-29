@@ -1,0 +1,362 @@
+{
+  "file": "uid017c007d.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "Blacksmith"
+  ],
+  "line_count": 50,
+  "word_count": 479,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Wait up!",
+      "pl": "Czekaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hm? Who're you?",
+      "pl": "Hm? Kim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Mmm. You're in good shape.",
+      "pl": "Mmm. Masz niezłą sylwetkę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Sorry, let me start over.\nI'm the blacksmith at that shop back there.\nYou might say I specialize in swordsmithing.",
+      "pl": "Przepraszam, zacznę od nowa.\nJestem kowalem w tym warsztacie. Można powiedzieć, że\nspecjalizuję się w wytwarzaniu mieczy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "What does a blacksmith want with me?",
+      "pl": "Czego chcesz po mnie, kowalu?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Thing is, I've always believed it was my calling as a blacksmith to\nforge a peerless greatsword. An odachi that could stand unrivaled\nunder the heavens.",
+      "pl": "Zawsze uważałem, że moim powołaniem jako kowala jest\nwykuwanie bezkonkurencyjnego, wielkiego miecza. Odachi,\nktóry górowałby nad wszystkimi pod niebem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...So I finally worked up the courage to make one, but even\nthough I managed to finish it, it ended up way too large.\nIt's so big I can't even try it out...",
+      "pl": "...Więc w końcu zebrałem się na odwagę, by go stworzyć, ale\nmimo że udało mi się go dokończyć, okazał się zbyt duży. Jest\ntak ogromny, że nie mogę go nawet wypróbować..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "And you want me to try it out instead?",
+      "pl": "I chcesz, żebym go wypróbował za ciebie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Mhm, ya catch on quick.\nThat's right.",
+      "pl": "Mhm, szybko łapiesz.\nDokładnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Sorry to disappoint you, but...\nI don't have time to help you with your hobbies.",
+      "pl": "Przykro mi, ale...\nNie mam czasu na twoje hobby."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Right now I'm busy trying to reach the hideout of a bandit\nnamed Shishido.",
+      "pl": "W tej chwili jestem zajęty poszukiwaniem kryjówki bandyty\nimieniem Shishido."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Hm? Shishido?",
+      "pl": "Hm? Shishido?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You know him?",
+      "pl": "Znasz go?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Yes, in a way.",
+      "pl": "Tak, w pewnym sensie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Then you know why I don't have time for this.\nWhy not let one of your younger apprentices test it out?",
+      "pl": "W takim razie wiesz, dlaczego nie mam na to czasu. Dlaczego\nnie poprosisz któregoś z młodszych czeladników, by go\nwypróbował?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "No, no, that's not happenin'.\nThis odachi I've made is absolutely enormous.\nIt's way too large for an ordinary man to wield properly.",
+      "pl": "Nie, nie, to w grę nie wchodzi.\nTo odachi, które stworzyłem, jest absolutnie ogromne.\nZbyt duże, by mógł nim porządnie władać zwykły człowiek."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Only someone as strong as you can truly make use of it.",
+      "pl": "Tylko ktoś tak silny jak ty może go w pełni wykorzystać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "But I'm not interested.\nSorry, maybe another time.",
+      "pl": "Ale nie jestem zainteresowany.\nPrzepraszam, może innym razem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "No, no, no!! Wait!!\nYou said you're gonna see Shishido, right?",
+      "pl": "Nie, nie, nie!! Zaczekaj!!\nMówiłeś, że idziesz spotkać Shishido, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "What of it?",
+      "pl": "Co z tego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "If you're goin' up against Shishido's gang, this sword I've got\nfor you is sure to come in handy!",
+      "pl": "Jeśli zamierzasz się zmierzyć z bandą Shishido, ten miecz,\nktóry mam,\nz pewnością ci się przyda!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "How so?",
+      "pl": "W jaki sposób?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Well, I'll explain later.\nFor now, won't you give my odachi a try?",
+      "pl": "No cóż, wyjaśnię ci to później.\nNa razie, nie chciałbyś wypróbować mojego odachi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "I'll try it.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Great! Follow me.\nIt's just over here.",
+      "pl": "Świetnie! Chodź za mną.\nJest tuż obok."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Find someone else.",
+      "pl": "Poszukaj kogoś innego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "What? I'm the best blacksmith in all of Kyoto, I'll have ya know.\nSwordsmen come here all the way from Edo to get their blades\ntempered by me. Sure ya won't regret turnin' me down?",
+      "pl": "Co? Jestem najlepszym kowalem w całym Kioto, wiesz to!\nSamurajowie przybywają tutaj aż z Edo, by zlecić mi hartowanie\nswoich ostrzy. Czy na pewno nie pożałujesz, że odmawiasz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Didn't I say no already?",
+      "pl": "Czyż nie powiedziałem już, że nie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Hmm...\nYou've got me all wrong, don't ya?",
+      "pl": "Hmm...Źle mnie oceniasz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "I'm not trying to sell ya this sword or anything.\nI just want ya to use it and tell me what ya think.\nCan't ya do me this one favor?",
+      "pl": "Nie chcę ci go sprzedać, wcale nie. Chcę tylko, żebyś go\nużył i powiedział, co o nim sądzisz. Czy nie możesz mi\nuczynić tej jednej przysługi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "How insistent.",
+      "pl": "Jak nalegasz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "What the-!?",
+      "pl": "Co za...?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "For your information, the sword beloved by the great swordsman\nand Shogun Ashikaga Yoshiteru was forged by my master.\nAnd I was his top disciple!",
+      "pl": "Wiedz, że miecz uwielbiany przez wielkiego mistrza miecza\ni Shoguna Ashikagę Yoshiteru został wykuty przez mojego\nmistrza. A ja byłem jego najlepszym uczniem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "So what?",
+      "pl": "I co z tego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "WHAT!? The nerve of you!!",
+      "pl": "CO!? Jak śmiesz!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "If you're gonna speak to me like this, then I will never,\nAND I MEAN ABSOLUTELY NEVER, forge a sword for you!!\nSo, are ya all right with that!?",
+      "pl": "Jeśli zamierzasz do mnie tak mówić, to nigdy, i to\nabsolutnie nigdy, nie wykuję dla ciebie miecza!! Czy to\nci odpowiada?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "That would be a problem...",
+      "pl": "To byłby problem..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 38,
+      "en": "Mm-hm. That's right, that's right.\nYou should've just agreed to try it from the beginning.",
+      "pl": "Mm-hm. Tak, tak. Powinieneś był od razu się zgodzić."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 39,
+      "en": "Now follow me. It's over here.",
+      "pl": "Chodź za mną. Jest tuż obok."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try it.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Find someone else.",
+      "pl": "Poszukaj kogoś innego."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try it.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Didn't I say no already?",
+      "pl": "Czyż nie powiedziałem już, że nie?"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try it.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "How insistent.",
+      "pl": "Jak nalegasz."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try it.",
+      "pl": "Spróbuję."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "So what?",
+      "pl": "I co z tego?"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "I'll try it after all.",
+      "pl": "W końcu spróbuję."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "That would be a problem.",
+      "pl": "To byłby kłopot."
+    }
+  ]
+}

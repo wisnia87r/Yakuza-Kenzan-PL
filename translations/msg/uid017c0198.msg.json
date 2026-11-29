@@ -1,0 +1,75 @@
+{
+  "file": "uid017c0198.msg",
+  "speakers_hint": [
+    "Man",
+    "Kiryu",
+    "Mametaro's Father"
+  ],
+  "line_count": 9,
+  "word_count": 83,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Excuse me.",
+      "pl": "Przepraszam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Nice to meet you.",
+      "pl": "Miło mi pana poznać."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Please pardon my sudden introduction.\nYou see, I'm Mametaro's father, Mugitaro.\nIt seems you've been helping my son a great deal...",
+      "pl": "Proszę wybaczyć moje nagłe przedstawienie się.\nJak widzi pan, jestem ojcem Mametaro, Mugitaro.\nWygląda na to, że bardzo pan pomaga mojemu synowi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Mametaro has always been rather difficult to handle, but lately\nhe's suddenly taken to his studies. I'm really happy to see how\nyou've turned things around for him.",
+      "pl": "Mametaro od zawsze sprawiał trochę kłopotów, ale ostatnio\npoświęcił się nauce. Bardzo się cieszę, widząc, jak pan\nzmienił go na lepsze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Here's a small token of my appreciation.\nI'd like you to have it.",
+      "pl": "Proszę przyjąć ten skromny upominek\njako wyraz mojej wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "You got a <Color:255,255,200,255>Glass Kiseru<Color:Default>.",
+      "pl": "Otrzymał pan <Color:255,255,200,255>Szklaną Kiseru<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Thank you so very much.",
+      "pl": "Dziękuję bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymał pan 1500 PD."
+    }
+  ]
+}

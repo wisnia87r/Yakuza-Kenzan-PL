@@ -1,0 +1,81 @@
+{
+  "file": "uid007c0094.msg",
+  "speakers_hint": [
+    "Marume",
+    "Musashi"
+  ],
+  "line_count": 10,
+  "word_count": 67,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "The test is simple.\n...A duel against me, here and now.",
+      "pl": "Próba jest prosta.\n...Pojedynek ze mną, tutaj i teraz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "No matter how you fare, I won't take your life.",
+      "pl": "Niezależnie od wyniku, nie odbiorę ci życia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Will you take this test, Miyamoto-dono?",
+      "pl": "Czy podejmiesz się tej próby, Miyamoto-dono?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "All right.\n...I'll take the test.",
+      "pl": "Dobrze.\n...Podejmę się próby."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "...I won't accept this.\nPlease make your exit.",
+      "pl": "...Nie mogę tego przyjąć.\nProszę, znikaj."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "This is a perfect opportunity to make a name for yourself as a\nswordsman.\n...Are you truly certain you want to refuse?",
+      "pl": "To doskonała okazja, by zasłynąć jako mistrz miecza.\n...Czy jesteś naprawdę pewien, że chcesz odmówić?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Decline",
+      "pl": "Odrzuć"
+    }
+  ]
+}

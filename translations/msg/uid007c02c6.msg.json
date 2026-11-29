@@ -1,0 +1,62 @@
+{
+  "file": "uid007c02c6.msg",
+  "speakers_hint": [
+    "Recovering Dog",
+    "Kiryu",
+    "Weak Dog",
+    "Dog"
+  ],
+  "line_count": 7,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "*whimper*... *whimper*",
+      "pl": "*szloch*... *szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Maybe I should feed him a little more...)",
+      "pl": "(Może powinienem go trochę dokarmić...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(No, I'd better not...)",
+      "pl": "(Nie, lepiej nie...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...Woof!!\n...*ptui*",
+      "pl": "...Hau!!\n...Pluć!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(...Guess that was a bit too much for him.)",
+      "pl": "(...Wygląda na to, że trochę za dużo mu dałem.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "...Woof...",
+      "pl": "...Hau..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(He's a lot better now, but he isn't fully recovered yet.)",
+      "pl": "(Już się trochę uspokoił, ale jeszcze nie doszedł do\nsiebie.)"
+    }
+  ]
+}

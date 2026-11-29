@@ -1,0 +1,103 @@
+{
+  "file": "uid007c013d.msg",
+  "speakers_hint": [
+    "Official",
+    "017c0141",
+    "Kiryu"
+  ],
+  "line_count": 13,
+  "word_count": 87,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "No one gets through here without a travel permit!",
+      "pl": "Nikt nie przejdzie bez przepustki podróżnej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Show him your permit?",
+      "pl": "Pokaż mu przepustkę?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A travel permit is required beyond this point.\nNow, off you go!",
+      "pl": "Przepustka podróżna jest wymagana od tego miejsca.\nTeraz zmykaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You showed your permit.",
+      "pl": "Pokazałeś przepustkę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "......All right, you may pass.",
+      "pl": "......Dobrze, możesz przechodzić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "No one gets through here without a travel permit!",
+      "pl": "Nikt nie przejdzie bez przepustki podróżnej!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "A travel permit is required beyond this point.\nNo one gets through here without one.",
+      "pl": "Przepustka podróżna jest wymagana od tego miejsca.\nNikt nie przejdzie bez niej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "(A permit, huh...\n I need to get one somehow.)",
+      "pl": "(Przepustka, hmm...\nMuszę jakoś ją zdobyć.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "In accordance with the ofure issued by the authorities, passage\nthrough here is currently forbidden.",
+      "pl": "Zgodnie z rozporządzeniem *ofure* wydanym przez władze,\nprzejście przez to miejsce jest obecnie zabronione."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Show",
+      "pl": "Pokaż"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Show",
+      "pl": "Nie pokazuj"
+    }
+  ]
+}

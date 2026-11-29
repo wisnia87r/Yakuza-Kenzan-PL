@@ -1,0 +1,46 @@
+{
+  "file": "uid007c03e9.msg",
+  "speakers_hint": [
+    "Ito",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Take <Color:255,200,200,255>the road to the side of Kiyomizudera<Color:Default> to get to Yagyu Village.\nDon't let your guard down, Kiryu.",
+      "pl": "Aby dotrzeć do wioski Yagyu, wybierz drogę w pobliżu\n<Color:255,200,200,255>świątyni Kiyomizudera<Color:Default>.\nNie bądź czujny, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Kiryu.\nTake <Color:255,200,200,255>the road to the side of Kiyomizudera<Color:Default> to get to Yagyu Village.",
+      "pl": "Kiryu.\nWybierz drogę w pobliżu <Color:255,200,200,255>świątyni Kiyomizudera<Color:Default>, aby dotrzeć\ndo wioski Yagyu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "<Color:255,200,200,255>The road to the side of Kiyomizudera<Color:Default>? Got it.",
+      "pl": "Droga w pobliżu <Color:255,200,200,255>świątyni Kiyomizudera<Color:Default>? Jasne."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Like I said before, don't let your guard down, Kiryu.",
+      "pl": "Jak już mówiłem, nie afiszuj się, Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Yes, I'll make sure.",
+      "pl": "Tak, postaram się."
+    }
+  ]
+}

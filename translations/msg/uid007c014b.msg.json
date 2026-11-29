@@ -1,0 +1,172 @@
+{
+  "file": "uid007c014b.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Master Forger"
+  ],
+  "line_count": 23,
+  "word_count": 145,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You're the master forger, aren't you?\nI'd like you to make me a travel permit.",
+      "pl": "Więc to ty jesteś mistrzem fałszerstw, prawda?\nChciałbym, żebyś mi wystawił przepustkę podróżną."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...I don't think I've seen ya before.",
+      "pl": "...Nie wydaje mi się, że kiedykolwiek cię widziałem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "I can't accept any work until my boss clears it first.",
+      "pl": "Nie mogę przyjąć żadnego zlecenia, dopóki nie zatwierdzi\ntego mój przełożony."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "It's fine. We've already worked it out.",
+      "pl": "Wszystko w porządku. Już to załatwiliśmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Really?\nYa don't look like a man with that kind of money...",
+      "pl": "Naprawdę?\nNie wyglądasz na człowieka, który ma tyle pieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Well, no matter.\nDo ya have the request form?",
+      "pl": "Nieważne.\nMasz wniosek?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Give him something?",
+      "pl": "Dać mu coś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Did ya bring the request form this time?",
+      "pl": "Przyniosłeś tym razem wniosek?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Ya don't have it?",
+      "pl": "Nie masz go?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "That's no good.\nCome back when you've got things in order.",
+      "pl": "To nie wchodzi w grę.\nWróć, jak wszystko uporządkujesz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Everything looks correct...\nAll right, wait just a moment.",
+      "pl": "Wygląda wszystko poprawnie...\nDobrze, poczekaj chwilę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "............",
+      "pl": "............"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "All right! It's done.",
+      "pl": "Gotowe! Jest."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got a <Color:255,255,200,255>Travel Permit<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Przepustkę Podróżną<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Will this really work?",
+      "pl": "Czy to na pewno zadziała?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Hm? Ya don't trust me?",
+      "pl": "Hm? Nie ufasz mi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Don't worry. I'm the best there is.\nNobody'll be able to tell it from the real thing.",
+      "pl": "Nie martw się. Jestem w tym najlepszy.\nNikt nie odróżni jej od oryginału."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "...Of course. I'm in your debt.",
+      "pl": "...Oczywiście. Jestem ci wdzięczny."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Give",
+      "pl": "Daj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Give",
+      "pl": "Nie dawaj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Give",
+      "pl": "Daj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Give",
+      "pl": "Nie dawaj"
+    }
+  ]
+}

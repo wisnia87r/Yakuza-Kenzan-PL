@@ -1,0 +1,49 @@
+{
+  "cutscene": "c08_0070",
+  "par_file": "USRDIR/bin/auth/c08_0070/c08_0070.par",
+  "cmn_par": "C08_0070_cmn.par",
+  "line_count": 5,
+  "word_count": 25,
+  "entries": [
+    {
+      "track_offset": 2000,
+      "index": 0,
+      "start_frame": 59,
+      "end_frame": 168,
+      "en": "The winner is... Kiryu Kazumanosuke!",
+      "pl": "Zwycięzcą jest… Kiryu Kazumanosuke!"
+    },
+    {
+      "track_offset": 2000,
+      "index": 1,
+      "start_frame": 330,
+      "end_frame": 512,
+      "en": "In the west... Nehan Mujin Style Shihan,\nYamatobo Gonzen!",
+      "pl": "Na zachodzie… Mistrz stylu Nehan Mujin, Yamatobo Gonzen!"
+    },
+    {
+      "track_offset": 2000,
+      "index": 2,
+      "start_frame": 598,
+      "end_frame": 733,
+      "en": "And now, the second round will commence.",
+      "pl": "A teraz rozpocznie się druga runda."
+    },
+    {
+      "track_offset": 2000,
+      "index": 3,
+      "start_frame": 737,
+      "end_frame": 803,
+      "en": "Fighters, face forward!",
+      "pl": "Wojownicy, stanąć w gotowości!"
+    },
+    {
+      "track_offset": 2000,
+      "index": 4,
+      "start_frame": 1138,
+      "end_frame": 1183,
+      "en": "Begin!",
+      "pl": "Zaczynamy!"
+    }
+  ]
+}

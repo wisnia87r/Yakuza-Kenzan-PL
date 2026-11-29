@@ -1,0 +1,125 @@
+{
+  "file": "uid01830594.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Kinta",
+    "Warden",
+    "dummy"
+  ],
+  "line_count": 16,
+  "word_count": 110,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(...I might've been able to capture him alive...)",
+      "pl": "(...Mógłbym go chyba wziąć żywego...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Guh...! S-So strong...!",
+      "pl": "Ugh...! J-Jest zbyt silny!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...Great, I managed to take him down alive.)",
+      "pl": "(...Świetnie, udało mi się go obezwładnić żywego.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Aha!\nThat's definitely \"Kinta the Brawler\"!",
+      "pl": "Aha!\nTo na pewno \"Kinta Bijak\"!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "However, you failed to capture him alive...\nThat's the only problem.",
+      "pl": "Niestety, nie udało ci się go wziąć żywego...\nTo jedyny problem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got an <Color:255,255,200,255>Ara-Mitama Jewel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Ara-Mitama<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "And you even managed to capture him alive!\nGreat work!",
+      "pl": "I udało ci się go wziąć żywego!\nŚwietna robota!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Thanks for your cooperation!\nHere's your reward! Please accept it!",
+      "pl": "Dziękuję za współpracę!\nOto twoja nagroda! Proszę, przyjmij ją!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "You got <Color:255,255,200,255>2両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>2 ryo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "And here's the item we promised you.\nPlease take it!",
+      "pl": "A oto przedmiot, który ci obiecaliśmy.\nProszę, weź go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "You got an <Color:255,255,200,255>Ara-Mitama Jewel<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Ara-Mitama<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

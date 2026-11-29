@@ -1,0 +1,545 @@
+{
+  "description": "Pierwsze menu (Title Menu), wybor poziomu trudnosci, Ustawienia, komunikaty zapisu/instalacji oraz Menu Pauzy (EBOOT.BIN / EBOOT RPCS3.BIN)",
+  "entries": [
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198c8"],
+      "en": "Title Menu",
+      "pl": "Menu główne"
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198a8"],
+      "en": "Start a new game from the beginning.",
+      "pl": "Rozpocznij nową grę od samego początku."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198ac"],
+      "en": "Continue from save data.",
+      "pl": "Kontynuuj od zapisanego stanu gry."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198b0"],
+      "en": "Start a new game from the beginning, retaining all items, money,\nand experience from clear data.",
+      "pl": "Rozpocznij nową grę od początku, zachowując przedmioty,\npieniądze i doświadczenie z ukończonej gry."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198b4"],
+      "en": "In this game mode, clear the specified battle missions.\nEarn a ranking depending on how well you clear the mission.",
+      "pl": "W tym trybie wykonuj wyznaczone misje bojowe.\nZdobywaj rangi zależnie od tego, jak dobrze je ukończysz."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198b8"],
+      "en": "Explore the game world without following the story.",
+      "pl": "Zwiedzaj świat gry bez podążania za fabułą."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198bc"],
+      "en": "View previously seen story events.",
+      "pl": "Obejrzyj wcześniej widziane sceny fabularne."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198c0"],
+      "en": "View and change settings.",
+      "pl": "Przeglądaj i zmieniaj ustawienia gry."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198c4"],
+      "en": "Install the game data to the HDD.\nIf playing from disc, installation will reduce loading times,\nallowing you to enjoy a smoother gaming experience.",
+      "pl": "Zainstaluj dane gry na dysku twardym.\nPodczas gry z płyty instalacja skróci czasy ładowania\ni zapewni płynniejszą rozgrywkę."
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198cc"],
+      "en": "Difficulty Select",
+      "pl": "Wybór poziomu trudności"
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198d0", "0xe189b0"],
+      "en": "Ultimate Match",
+      "pl": "Walki Mistrzów"
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198d4", "0xe196ec"],
+      "en": "Reminisce",
+      "pl": "Wspomnienia"
+    },
+    {
+      "group": "title_menu",
+      "ptrs": ["0xe198d8", "0xe1c76c"],
+      "en": "Settings",
+      "pl": "Ustawienia"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198e0", "0xe1972c"],
+      "en": "Easy",
+      "pl": "Łatwy"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198e4", "0xe19730"],
+      "en": "Normal",
+      "pl": "Normalny"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198e8", "0xe19734"],
+      "en": "Hard",
+      "pl": "Trudny"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198ec", "0xe19738"],
+      "en": "Legend",
+      "pl": "Legenda"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe19898"],
+      "en": "Recommended for players who are new to action games or the\nLike a Dragon series.",
+      "pl": "Zalecany dla graczy początkujących w grach akcji\nlub w serii Like a Dragon."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe1989c"],
+      "en": "This is the standard difficulty level.",
+      "pl": "Standardowy poziom trudności."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198a0"],
+      "en": "Recommended for players who are skilled at action games.",
+      "pl": "Zalecany dla graczy doświadczonych w grach akcji."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe198a4"],
+      "en": "Recommended for players who want to master the blade.\nIn this mode, you cannot continue after a game over.",
+      "pl": "Zalecany dla graczy chcących opanować miecz do perfekcji.\nW tym trybie nie można kontynuować po przegranej."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe19700"],
+      "en": "Kyoto Adventure mode has been added to the main menu.",
+      "pl": "Tryb Przygoda w Kioto został dodany do menu głównego."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe19704"],
+      "en": "Legend difficulty can now be selected.",
+      "pl": "Poziom trudności Legenda jest już dostępny."
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe19804"],
+      "en": "Do you want to temporarily set the difficulty to easy?",
+      "pl": "Czy chcesz tymczasowo zmienić poziom trudności na łatwy?"
+    },
+    {
+      "group": "difficulty",
+      "ptrs": ["0xe19808"],
+      "en": "Are you sure you want to set the difficulty to easy?",
+      "pl": "Czy na pewno chcesz ustawić poziom trudności na łatwy?"
+    },
+    {
+      "group": "common",
+      "ptrs": ["0xe18924", "0xe19810", "0xe19844", "0xe198f4"],
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "group": "common",
+      "ptrs": ["0xe18920", "0xe19814", "0xe19848", "0xe198f8"],
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a20"],
+      "en": "Camera Control (Vertical)",
+      "pl": "Sterowanie kamerą (pion)"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a24"],
+      "en": "Camera Control (Horizontal)",
+      "pl": "Sterowanie kamerą (poziom)"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a28"],
+      "en": "Minimap Rotation",
+      "pl": "Obrót minimapy"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a2c"],
+      "en": "Subtitles",
+      "pl": "Napisy"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a30"],
+      "en": "Event Skip",
+      "pl": "Pomijanie scen"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a34"],
+      "en": "Screen Brightness",
+      "pl": "Jasność ekranu"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a38"],
+      "en": "Font Type",
+      "pl": "Typ czcionki"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189fc"],
+      "en": "Auto",
+      "pl": "Automat."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a08"],
+      "en": "Off",
+      "pl": "Wył."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a0c"],
+      "en": "On",
+      "pl": "Wł."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a10"],
+      "en": "Fixed",
+      "pl": "Stała"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a14"],
+      "en": "Rotating",
+      "pl": "Obrotowa"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a18"],
+      "en": "Normal",
+      "pl": "Normalne"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe18a1c"],
+      "en": "Inverted",
+      "pl": "Odwrócone"
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189e0"],
+      "en": "Change how to move the camera vertically.\n\"Normal\" moves the camera in the direction you push <Sign:38>.\n\"Inverted\" moves the camera opposite the direction you push <Sign:38>.",
+      "pl": "Zmień sposób poruszania kamerą w pionie.\n\"Normalne\" przesuwa kamerę w kierunku wychylenia <Sign:38>.\n\"Odwrócone\" przesuwa kamerę w kierunku przeciwnym do <Sign:38>."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189e4"],
+      "en": "Change how to move the camera horizontally.\n\"Normal\" moves the camera in the direction you push <Sign:38>.\n\"Inverted\" moves the camera opposite the direction you push <Sign:38>.",
+      "pl": "Zmień sposób poruszania kamerą w poziomie.\n\"Normalne\" przesuwa kamerę w kierunku wychylenia <Sign:38>.\n\"Odwrócone\" przesuwa kamerę w kierunku przeciwnym do <Sign:38>."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189e8"],
+      "en": "Switch minimap rotation on/off.\nIf turned on, the minimap will rotate with the camera.",
+      "pl": "Włącz lub wyłącz obrót minimapy.\nGdy jest włączony, minimapa obraca się razem z kamerą."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189ec"],
+      "en": "Switch subtitles on/off for movie scenes.",
+      "pl": "Włącz lub wyłącz napisy w przerywnikach filmowych."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189f0"],
+      "en": "Turn the ability to skip movie scenes on/off.\nIf turned on, you can press <Sign:21> during a scene to skip it.",
+      "pl": "Włącz lub wyłącz możliwość pomijania scen filmowych.\nGdy włączone, naciśnij <Sign:21> podczas sceny, aby ją pominąć."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189f4"],
+      "en": "Adjust the screen brightness.",
+      "pl": "Dostosuj jasność ekranu."
+    },
+    {
+      "group": "settings",
+      "ptrs": ["0xe189f8"],
+      "en": "Change the font used during the game.\nSelecting \"Auto\" will display a font optimized for the current video\noutput method.",
+      "pl": "Zmień czcionkę używaną w grze.\nWybranie \"Automat.\" wyświetli czcionkę dostosowaną\ndo obecnego trybu obrazu."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17be8"],
+      "en": "Do you want to install the game data?\n(Do not switch off the console while the HDD access indicator is flashing)",
+      "pl": "Czy chcesz zainstalować dane gry?\n(Nie wyłączaj konsoli, gdy miga dioda dostępu do dysku)"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17be4"],
+      "en": "Installing game data.\n(Do not switch off the console until the installation is complete)",
+      "pl": "Instalowanie danych gry.\n(Nie wyłączaj konsoli do zakończenia instalacji)"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17be0"],
+      "en": "Game data installation completed.",
+      "pl": "Instalacja danych gry zakończona."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bdc"],
+      "en": "Game data installation failed.",
+      "pl": "Instalacja danych gry nie powiodła się."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bf4"],
+      "en": "Continue game without saving system data?\n(Game settings and clear data will not be saved)",
+      "pl": "Kontynuować grę bez zapisywania danych systemowych?\n(Ustawienia i dane ukończenia nie zostaną zapisane)"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bf0"],
+      "en": "Continue game without saving data?",
+      "pl": "Kontynuować grę bez zapisywania danych?"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bec"],
+      "en": "Return to title screen without saving clear data?",
+      "pl": "Wrócić do menu głównego bez zapisania danych ukończenia?"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bd4"],
+      "en": "Save data?",
+      "pl": "Zapisać dane?"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe17bd8"],
+      "en": "Overwrite save data?",
+      "pl": "Nadpisać zapis gry?"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187c4"],
+      "en": "No system data available.",
+      "pl": "Brak danych systemowych."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187c0"],
+      "en": "No clear data available.",
+      "pl": "Brak danych ukończenia gry."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187c8"],
+      "en": "No save data available.",
+      "pl": "Brak zapisanych stanów gry."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xb2aeb8"],
+      "en": "Creating new system data.",
+      "pl": "Tworzenie nowych danych systemowych."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xb2aea4"],
+      "en": "Creating new save data.",
+      "pl": "Tworzenie nowego zapisu gry."
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187ac"],
+      "en": "Play Time: %d:%02d:%02d\nSaves: %d\nContinues: %d\nDifficulty: %s\n%s",
+      "pl": "Czas gry: %d:%02d:%02d\nZapisy: %d\nKontynuacje: %d\nPoziom: %s\n%s"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187a8"],
+      "en": "Clear Time: %d:%02d:%02d\nSaves: %d\nContinues: %d\nDifficulty: %s",
+      "pl": "Czas ukończenia: %d:%02d:%02d\nZapisy: %d\nKontynuacje: %d\nPoziom: %s"
+    },
+    {
+      "group": "system_save",
+      "ptrs": ["0xe187a4"],
+      "en": "Play Time: %d:%02d:%02d\nSaves: %d\nContinues: %d\n%s",
+      "pl": "Czas gry: %d:%02d:%02d\nZapisy: %d\nKontynuacje: %d\n%s"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c748"],
+      "en": "Inventory",
+      "pl": "Przedmioty"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c74c"],
+      "en": "Equipment",
+      "pl": "Ekwipunek"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c750"],
+      "en": "Map",
+      "pl": "Mapa"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c754"],
+      "en": "View Abilities",
+      "pl": "Umiejętności"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c758"],
+      "en": "Letters",
+      "pl": "Listy"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c75c"],
+      "en": "Completion List",
+      "pl": "Lista ukończenia"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c760"],
+      "en": "Characters",
+      "pl": "Postacie"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c764", "0xe19754"],
+      "en": "Notebook",
+      "pl": "Notatnik"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1c768"],
+      "en": "Glossary",
+      "pl": "Słownik"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe196e4"],
+      "en": "Save",
+      "pl": "Zapisz"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe196e8"],
+      "en": "Item Box",
+      "pl": "Schowek"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19800"],
+      "en": "Do you want to save the game?",
+      "pl": "Czy chcesz zapisać grę?"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1982c"],
+      "en": "You can't pause the game right now.",
+      "pl": "Nie można teraz wstrzymać gry."
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19838"],
+      "en": "Are you sure you want to retry?",
+      "pl": "Czy na pewno chcesz spróbować ponownie?"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1983c"],
+      "en": "Are you sure you want to quit?",
+      "pl": "Czy na pewno chcesz wyjść?"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19840"],
+      "en": "Are you sure you want to return to the title screen?",
+      "pl": "Czy na pewno chcesz wrócić do menu głównego?"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe1984c"],
+      "en": "Quit",
+      "pl": "Wyjdź"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19850", "0xe1985c"],
+      "en": "Cancel",
+      "pl": "Anuluj"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19854"],
+      "en": "Retry",
+      "pl": "Ponów"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19858"],
+      "en": "To Title Menu",
+      "pl": "Do menu głównego"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19890"],
+      "en": "Load and retry",
+      "pl": "Wczytaj i ponów"
+    },
+    {
+      "group": "pause_menu",
+      "ptrs": ["0xe19894"],
+      "en": "Quit Game",
+      "pl": "Wyjdź z gry"
+    },
+    {
+      "group": "hud_map",
+      "ptrs": ["0xe18a3c", "0xe19878"],
+      "en": "Money",
+      "pl": "Pieniądze"
+    },
+    {
+      "group": "hud_map",
+      "ptrs": ["0xe1976c", "0xe19820"],
+      "en": "To Next Level",
+      "pl": "Do nast. poziomu"
+    },
+    {
+      "group": "hud_map",
+      "ptrs": ["0xe19538"],
+      "en": "Zoom in with <Sign:D>, <Sign:7>, or <Sign:5>.\nPress <Sign:2>, <Sign:6>, or <Sign:4> to display full map of Kyo.",
+      "pl": "Przybliż za pomocą <Sign:D>, <Sign:7> lub <Sign:5>.\nNaciśnij <Sign:2>, <Sign:6> lub <Sign:4>, aby zobaczyć pełną mapę Kyo."
+    }
+  ]
+}

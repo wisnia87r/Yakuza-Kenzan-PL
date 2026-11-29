@@ -1,0 +1,53 @@
+{
+  "file": "uid004900ec.msg",
+  "speakers_hint": [
+    "Well-Informed Bugeisha",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 108,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I've been told about a weapon called the kusarigama.\nApparently it's a sickle attached to a chain with an iron weight\non the other end.",
+      "pl": "Słyszałem o broni zwanej kusarigamą. Podobno to sierp\nprzymocowany łańcuchem z żelaznym ciężarkiem na drugim końcu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "A kusarigama, huh...\nJust what kind of weapon is that?",
+      "pl": "Kusarigama, hmm...\nCo to za broń?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You might think the sickle's the scariest part, but the real\ndanger is actually the iron weight.",
+      "pl": "Można by pomyśleć, że najgroźniejszy jest sierp, ale\nprawdziwe\nniebezpieczeństwo stanowi żelazny ciężarek."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "The weight? Why is that?",
+      "pl": "Ciężarek? Dlaczego?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Even if thrown at you from a distance, it's very difficult to\ndodge. Take a direct hit from that weight and you'll be critically\ninjured.",
+      "pl": "Nawet rzucony z dystansu, bardzo trudno go uniknąć.\nBezpośrednie trafienie tym ciężarkiem może spowodować poważne\nobrażenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "But from what I hear, it's an incredibly difficult weapon to master.\nI doubt there's anyone crazy enough to try using one in a real\nfight.",
+      "pl": "Ale słyszałem, że to niezwykle trudna broń do opanowania.\nWątpię, by ktoś był wystarczająco szalony, by użyć jej\nw prawdziwej walce."
+    }
+  ]
+}

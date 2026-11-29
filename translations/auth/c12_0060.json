@@ -1,0 +1,33 @@
+{
+  "cutscene": "c12_0060",
+  "par_file": "USRDIR/bin/auth/c12_0060/c12_0060.par",
+  "cmn_par": "C12_0060_cmn.par",
+  "line_count": 3,
+  "word_count": 10,
+  "entries": [
+    {
+      "track_offset": 6404,
+      "index": 0,
+      "start_frame": 245,
+      "end_frame": 304,
+      "en": "Miyamoto Musashi...",
+      "pl": "Miyamoto Musashi..."
+    },
+    {
+      "track_offset": 6404,
+      "index": 1,
+      "start_frame": 359,
+      "end_frame": 438,
+      "en": "I'll be waiting for you at Ganryujima.",
+      "pl": "Czekać będę na ciebie na Ganryujimie."
+    },
+    {
+      "track_offset": 6404,
+      "index": 2,
+      "start_frame": 460,
+      "end_frame": 509,
+      "en": "Farewell.",
+      "pl": "Żegnaj."
+    }
+  ]
+}

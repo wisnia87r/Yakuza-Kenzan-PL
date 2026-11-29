@@ -1,0 +1,488 @@
+{
+  "file": "uid00b001d0.msg",
+  "speakers_hint": [
+    "Shirayuki",
+    "Kiryu",
+    "Momochika"
+  ],
+  "line_count": 68,
+  "word_count": 513,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, let's go inside.",
+      "pl": "No dobrze, chodźmy do środka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nI think I'm running a bit low on money...",
+      "pl": "Zaczekaj chwilę...\nWygląda na to, że trochę brakuje mi gotówki..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Huh!?\nYa don't have enough money?",
+      "pl": "Co!?\nNie masz wystarczająco pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "What!?\nThere's no way you'll be allowed in.",
+      "pl": "Co!?\nNie wpuszczą cię."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "What a waste of time.\nNow then, I'll be headin' home.",
+      "pl": "Strata czasu.\nNo to wracam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "(I need to have more money on me next time...)",
+      "pl": "(Następnym razem muszę mieć więcej pieniędzy przy sobie...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "This is just what I wanted ⑮",
+      "pl": "Właśnie tego chciałem ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That's good to hear...",
+      "pl": "Cieszę się, że to słyszę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thank ya so much, Kiryu-han ⑮",
+      "pl": "Dziękuję bardzo, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well, it's about time we got back to Azamiya.",
+      "pl": "No, najwyższy czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thanks for buyin' that for me, Kiryu-han.\nI'll hold on to it.",
+      "pl": "Dziękuję, że to dla mnie kupiłeś, Kiryu-han.\nDobrze to przechowam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Okay...",
+      "pl": "Dobrze..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well, it's about time we got back to Azamiya.",
+      "pl": "No, najwyższy czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Kiryu-han...\nI'm not sure what to do with this...",
+      "pl": "Kiryu-han...\nNie wiem, co z tym zrobić..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Huh? Is that so?\nDon't worry about it, it's for you.",
+      "pl": "Co? Naprawdę?\nNie martw się, to dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...Oh, well, thanks.\nI'll be grateful and keep it.\nWell, I guess I'll be leavin' now.",
+      "pl": "Och, cóż, dziękuję.\nBędę wdzięczna i zatrzymam to.\nNo cóż, chyba się już żegnam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "(She didn't like my gift...)",
+      "pl": "(Nie spodobał jej się mój podarunek...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Looks like I've found ya, Kiryu-han ⑮",
+      "pl": "Wygląda na to, że cię znalazłem, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "What are ya doin' at a shop like this?\nAre ya plannin' somethin' special?",
+      "pl": "Co robisz w takim sklepie?\nCo knujesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "Just a moment!\nI'm not sure who this woman is exactly, but it seems you two are\nquite familiar already.",
+      "pl": "Chwileczkę!\nNie wiem, kim jest ta kobieta, ale widzę, że się znacie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Hm?\nAnd who's this?",
+      "pl": "Hm?\nKim ona jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "I'm Shirayuki, the tenjin of Azamiya.\nKiryu-han and I just finished shopping together.\nCould you please get out of our way?",
+      "pl": "Jestem Shirayuki, tenjin z Azamiyi.\nKiryu-han i ja właśnie skończyliśmy zakupy.\nCzy mogłabyś nam ustąpić drogi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "What!?\nKiryu-han!",
+      "pl": "Co!?\nKiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "You're spendin' time with such an uptight woman even though\nya have me?",
+      "pl": "Spędzasz czas z taką sztywną kobietą, mimo że mam cię?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "(This is bad...)",
+      "pl": "(Źle to wygląda...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "I'm sorry, but please stay out of our way.",
+      "pl": "Przepraszam, ale proszę, nie przeszkadzajcie nam."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "What are you...",
+      "pl": "Co ty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "I don't know what sort of woman you are, but did you really\nthink such vulgar sex appeal was going to attract Kiryu-han?",
+      "pl": "Nie wiem, kim jesteś, ale naprawdę myślałaś, że taki\nwulgarny urok osobisty przyciągnie Kiryu-hana?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "You're awful...\nKiryu-han, I thought y-you were...",
+      "pl": "Jesteś okropna...\nKiryu-han, myślałam, że ty..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "*sob*...",
+      "pl": "*szloch*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Kiryu-han!\nYou can't get tangled up with a woman like that.",
+      "pl": "Kiryu-han!\nNie możesz się wikłać z taką kobietą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "I hate women like her who just rely on sex appeal!",
+      "pl": "Nienawidzę kobiet takich jak ona, które liczą tylko na\nswój wdzięk!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "R-Right...",
+      "pl": "T-Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "Well, it's about time we got back to Azamiya.",
+      "pl": "No dobrze, najwyższy czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 49,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "Momochika, your sex appeal is unmatched.",
+      "pl": "Momochika, twoja uroda jest niezrównana."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Oh, you... ⑮\nYou shouldn't be seducin' me in public like this ⑮",
+      "pl": "Och, ty... ⑮\nNie powinnaś mnie tu, publicznie, uwodzić ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Come back to the shop and I'm all yours ⑮",
+      "pl": "Wróć do sklepu, a będziesz tylko moja ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Do ya have a preference for such vulgar women, Kiryu-han?",
+      "pl": "Czy Kiryu-han ma słabość do takich wulgarnych kobiet?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 55,
+      "en": "N-No...",
+      "pl": "N-Nie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "Looks like she's pretty mad now...\nWell, I'll be on my way.",
+      "pl": "Wygląda na to, że jest naprawdę wściekła...\nNo nic, ja już idę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "I'll be waitin' for ya, Kiryu-han ⑮",
+      "pl": "Będę na ciebie czekać, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "...I'm disappointed in ya.",
+      "pl": "...Jestem rozczarowana."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "I'll be headin' home for today.\nPlease don't come back to the shop again.",
+      "pl": "Idę dziś do domu.\nProszę, więcej nie wracaj do tego sklepu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Take care.",
+      "pl": "Życzę miłego dnia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 65,
+      "en": "(What a disaster...)",
+      "pl": "(Co za klops...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "Yes, I'm seeing Shirayuki.",
+      "pl": "Tak, spotykam się z Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "So that's what's goin' on...",
+      "pl": "Rozumiem, o co chodzi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 71,
+      "en": "Don't you have customers besides me, Momochika?\nI'm free to choose which women I have fun with.",
+      "pl": "Czy nie masz innych klientów poza mną, Momochika?\nSam decyduję, z kim spędzam czas."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "That's true, but...",
+      "pl": "To prawda, ale..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 73,
+      "en": "...I'm not sure what's happenin' here, but could ya please stay\nout of our way for the time being?",
+      "pl": "...Nie wiem, co tu się dzieje, ale poproszę, nie wtrącaj\nsię na razie do naszej sprawy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 74,
+      "en": "Yes, of course...\nGoodbye for now.",
+      "pl": "Tak, oczywiście...\nDo widzenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "...Kiryu-han, I'm gonna need ya to explain yourself!",
+      "pl": "...Kiryu-han, wytłumacz mi się!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "She just has the wrong impression about our relationship...\nI haven't done anything immoral...",
+      "pl": "Po prostu ma złe wrażenie na temat naszych relacji...\nNic niemoralnego się nie stało..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "You're obviously the one who matters most to me, Shirayuki.",
+      "pl": "To ty jesteś dla mnie najważniejsza, Shirayuki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "Well, all right...\nI'll forgive ya this time.",
+      "pl": "No dobrze... \nDaruję ci tym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "Well, it's about time we got back to Azamiya.",
+      "pl": "Wreszcie czas wracać do Azamiyi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "Sure...",
+      "pl": "Jasne..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'm sorry, but please stay out of our way.",
+      "pl": "Przepraszam, ale proszę, nie przeszkadzaj nam."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Momochika, your sex appeal is unmatched.",
+      "pl": "Momochiko, nie masz sobie równych w uroku."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Yes, I'm seeing Shirayuki.",
+      "pl": "Tak, widuję Shirayuki."
+    }
+  ]
+}

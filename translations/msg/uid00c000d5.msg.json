@@ -1,0 +1,68 @@
+{
+  "file": "uid00c000d5.msg",
+  "speakers_hint": [
+    "Kanmido Owner",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 148,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...Oh! It's you!\nThanks so much for your help the other day!\nWell, welcome to Kanmido! What would ya like?",
+      "pl": "Och! To ty!\nBardzo dziękuję za pomoc kilka dni temu!\nWitaj w Kanmido! Co mogę dla ciebie zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella.\"\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego „castella”.\nCzy wiesz coś o takich składnikach jak „cukier”, „syrop”,\n„jaja” albo „aromat”?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" and \"flawa\"...\nAre ya sure? I've never heard of any of those before.\nBut it seems like you're talkin' about a sweet, so maybe...",
+      "pl": "„Cukier”, „syrop”, „jaja” i „aromat”...\nCzy jesteś pewien? Nigdy o takich nie słyszałem.\nAle skoro mówisz o słodkościach, to może…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "\"Shoogar\" sounds a lot like \"sugar\" to me.\nIf that's the case, then I've got plenty of it here.\nWould ya like some?",
+      "pl": "„Cukier” brzmi znajomo.\nJeśli tak jest, to mam go tutaj w bród.\nChcesz trochę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Yeah, that'd be great.\nHow much do I owe you?",
+      "pl": "Tak, byłoby wspaniale.\nIle ci jestem winien?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You were such a big help earlier, so this one's on me.\nNow, here's your sugar. Please take as much as ya need.",
+      "pl": "Byłeś taki pomocny wcześniej, więc to ode mnie.\nProszę, oto cukier. Weź tyle, ile potrzebujesz."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "You got some <Color:255,255,200,255>Sugar<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Cukier<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Well then, I think I'd better get back inside the shop.\nPlease excuse me. Do come visit us again!",
+      "pl": "No dobrze, chyba wrócę do sklepu.\nPrzepraszam, do widzenia. Odwiedź nas jeszcze!"
+    }
+  ]
+}

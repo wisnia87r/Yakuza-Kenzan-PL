@@ -1,0 +1,80 @@
+{
+  "file": "uid00b000b0.msg",
+  "speakers_hint": [
+    "Asagiri"
+  ],
+  "line_count": 10,
+  "word_count": 50,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-han.\nAre you ready?",
+      "pl": "Kiryu-han.\nGotowy jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm quite good at karuta, you see.\nPlease play with me again sometime.",
+      "pl": "W karuta całkiem nieźle mi idzie, wiesz.\nZagrajmy kiedyś jeszcze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Just as I expected, Kiryu-han...\nI can't possibly compete with ya...",
+      "pl": "Tak jak się spodziewałem, Kiryu-han...\nNie mam z tobą szans..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "How many rounds do you want to play, Kiryu-han?",
+      "pl": "Ile rund chcesz rozegrać, Kiryu-han?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Check The Rules",
+      "pl": "Sprawdź zasady"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "15 Rounds",
+      "pl": "15 rund"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "23 Rounds",
+      "pl": "23 rund"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "47 Rounds",
+      "pl": "47 rund"
+    }
+  ]
+}

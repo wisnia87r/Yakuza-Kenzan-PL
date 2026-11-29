@@ -1,0 +1,199 @@
+{
+  "file": "uid00b0007c.msg",
+  "speakers_hint": [
+    "Receptionist",
+    "Kiryu",
+    "Turtle Racing: Introduction",
+    "Turtle Racing: Betting",
+    "Turtle Racing: Betting 2",
+    "Turtle Racing: Betting 3",
+    "Turtle Racing: Showtime",
+    "Turtle Racing: Payout",
+    "Turtle Racing: Acquisition",
+    "Turtle Racing: Care",
+    "Turtle Racing: Development",
+    "Turtle Racing: Evaluation",
+    "Turtle Racing: Feeding",
+    "Turtle Racing: Mood, Personality, and Desertion",
+    "Turtle Racing: Lifespan"
+  ],
+  "line_count": 25,
+  "word_count": 786,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Looks like ya don't have any wooden tags.\nAre ya fine with just watchin'?",
+      "pl": "Wygląda na to, że nie masz żadnych drewnianych znaczków.\nCzy chcesz tylko popatrzeć?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "This is the reception desk for turtle racing, boss.\nYou can bet on the outcomes of turtle races here.\nSo, how 'bout it? Wanna give it a try?",
+      "pl": "To biuro zakładów na wyścigi żółwi, szefie.\nMożesz obstawiać wyniki wyścigów żółwi tutaj.\nNo więc, jak leci? Chcesz spróbować?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Sure, count me in.",
+      "pl": "Jasne, liczę się."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "That's the spirit!\nNow then, take a look at the board and place your bet on the\nturtle that makes ya think, \"That's the one!\"",
+      "pl": "Świetnie!\nTeraz spójrz na tablicę i postaw na żółwia, który\npomyślisz sobie: „To on!”"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "No, I think I'll pass.",
+      "pl": "Nie, chyba zrezygnuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "All right then.\nSee ya 'round.",
+      "pl": "Dobrze zatem.\nDo zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Here you can bet on the outcomes of 5-turtle races.\n\nYou can also enter one of your own turtles in a race by choosing\nto play with at least one turtle in your inventory.\nA turtle must be given a name before it can enter a race.",
+      "pl": "Tutaj możesz obstawiać wyniki wyścigów pięciu żółwi.\n\nMożesz też zgłosić własnego żółwia do wyścigu, wybierając\njednego z żółwi w swoim ekwipunku.\nŻółw musi mieć imię, zanim będzie mógł wziąć udział\nw wyścigu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "The available bet types are as follows:\n\nWinner: The one turtle to win the race.\nQuinella: The two turtles placing 1st and 2nd, in any order.\nExacta: The exact placing of each turtle, up to a maximum of five.\n*The three options here are as follows: Double Exacta (1st-2nd),\n  Triple Exacta (1st-3rd), and Quintuple Exacta (1st-5th).",
+      "pl": "Dostępne rodzaje zakładów to:\n\nZwycięzca: Żółw, który wygra wyścig.\nDublet: Dwa żółwie, które zajmą 1. i 2. miejsce,\nw dowolnej kolejności.\nExacta: Dokładna kolejność zajęcia miejsc przez żółwie,\nmaksymalnie pięciu.\n*Dostępne są trzy opcje: Exacta podwójna (1.-2. miejsce),\n  Exacta potrójna (1.-3. miejsce) i Exacta pięciokrotna\n  (1.-5. miejsce)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "\"All Bet Choices\" on the main menu lets you review every possible\nbet option and the amount of points you have wagered on each.\n\nYou can set a wager of up to 1,000 points on each bet and undo\nprevious bets by setting your wager back to 0.",
+      "pl": "Opcja „Wszystkie rodzaje zakładów” w głównym menu pozwala\nprzejrzeć wszystkie możliwe opcje zakładów oraz kwotę,\njaką postawiłeś na każdy.\n\nMożesz postawić do 1000 punktów na każdy zakład i anulować\npoprzednie zakłady, ustawiając kwotę na 0."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Predictions can be made based on the length of the track, the\narrangement of Normal, Water, Sand, and Mud sections, and\nthe turtles' status and abilities (×: Fair) (○: Good) (◎: Excellent).\n\nA four-expert panel ranks the turtles, and the crowd's consensus\ndictates the odds, where lower odds are more favored to win.",
+      "pl": "Prognozy można opierać na długości toru, układzie odcinków\nNormalnych, Wodnych, Piaszczystych i Błotnych oraz\nstatusie i umiejętnościach żółwi (×: Słabo) (○: Dobrze)\n(◎: Doskonale).\n\nCzteroosobowy panel ekspertów ocenia żółwie, a konsensus\npubliczności wyznacza kursy, gdzie niższe kursy oznaczają\nwiększe szanse na wygraną."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Once you select \"Start Race,\" all that's left to do is watch.\n\nIf one of your own turtles is racing, you can encourage it\nto hurry along with <Sign:0>, at the expense of its stamina and\npotential effects on its mood.\n\nKeep an eye out for shocking events!",
+      "pl": "Po wybraniu opcji „Rozpocznij wyścig” pozostaje tylko\nobserwować.\n\nJeśli twój żółw bierze udział w wyścigu, możesz go\nzachęcać do przyspieszenia za pomocą <Sign:0>, kosztem jego\nwytrzymałości i możliwych skutków dla jego nastroju.\n\nUważaj na zaskakujące wydarzenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "At the conclusion of a race, all winning bets will be paid out.\n\nPayout Example: If a turtle's winning odds are 3.6, a 100-point\nwager on that turtle will pay out 360 points.",
+      "pl": "Po zakończeniu wyścigu wszystkie wygrane zakłady zostaną\nwypłacone.\n\nPrzykład wypłaty: Jeśli kurs na żółwia wynosi 3,6, zakład\n100-punktowy na tego żółwia da wypłatę 360 punktów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "The most common ways to acquire turtles are by picking them up\nin wet or damp areas, or by purchasing them from someone.\nTry searching just outside Gion for a merchant.",
+      "pl": "Najczęstszymi sposobami na zdobycie żółwi jest znalezienie ich\nna mokrych lub wilgotnych obszarach lub zakup od kogoś.\nSpróbuj poszukać handlarza tuż poza Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "To properly care for turtles, you'll need a bucket to house them.\nThe merchant will provide you with one as well as turtle food.\n\nAdditionally, a young fellow who knows a lot about turtles can\nbe found not too far from the merchant.",
+      "pl": "Aby odpowiednio zadbać o żółwie, będziesz potrzebować\nwiadra, aby je trzymać.\nHandlarz zapewni ci również wiadro oraz karmę dla żółwi.\n\nDodatkowo, młodego człowieka, który zna się na żółwiach,\nmożna znaleźć niedaleko handlarza."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "You can check a turtle's status in the bucket or in the menus here.\nThe statistics that most influence success on the track are:\nStamina, Leg Power, and proficiency on water, sand, and mud.\n\nFeed your turtle different foods to raise these stats and their limits.\nSome foods will be more effective than others.",
+      "pl": "Możesz sprawdzić status żółwia w wiadrze lub w menu.\nStatystyki, które mają największy wpływ na sukces na\ntorze, to: Wytrzymałość, Siła nóg oraz biegłość w wodzie,\npiasku i błocie.\n\nKarm żółwia różnymi pokarmami, aby podnieść te statystyki\ni ich limity.\nNiektóre pokarmy będą bardziej skuteczne niż inne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Turtles have a rating out of 100 that summarizes their condition.\nThis rating only changes under evaluation by the turtle master.\nYou should be able to find him at Sake Nakanokura.\n\nHe can also provide other insights into your turtles.",
+      "pl": "Żółwie mają ocenę w skali od 100, która podsumowuje ich\nstan.\nTa ocena zmienia się tylko podczas oceny przez mistrza\nżółwi.\nPowinieneś móc go znaleźć w Sake Nakanokura.\n\nMoże również udzielić innych informacji o twoich żółwiach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "A turtle's \"Fullness\" meter determines whether it is ready to eat.\nLike other stats, its upper limit can be raised with the proper diet.\nIf a turtle's stomach is full, wait a short while or take it out to race.",
+      "pl": "„Pełność” żółwia określa, czy jest gotowy do jedzenia.\nPodobnie jak inne statystyki, jej górny limit można\npodnieść odpowiednią dietą.\nJeśli żółw jest najedzony, poczekaj chwilę lub zabierz go\nna wyścig."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Turtles have their own moods and personalities.\nThese can affect what happens on the track.\n\nThey generally like winning and dislike being neglected and not\nreceiving proper rest.\n\nTurtles that feel abandoned may even choose to run away.",
+      "pl": "Żółwie mają własne nastroje i osobowości.\nMoże to wpływać na przebieg wyścigu.\n\nZazwyczaj lubią wygrywać i nie lubią, gdy są zaniedbywane\nlub nie\nmają odpowiedniego odpoczynku.\n\nŻółwie, które czują się opuszczone, mogą nawet uciec."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Death is a fact of life. After a turtle races enough times, it will pass on\nfrom this world. The turle master can give you an idea of each\nturtle's remaining lifespan.\n\nIf a turtle in your care passes away, you might just encounter turtles\nyou <Color:220,255,255,255>previously befriended<Color:Default>.",
+      "pl": "Śmierć jest nieunikniona. Po wystarczającej liczbie\nwyścigów żółw\nprzejdzie na tamten świat. Hodowca żółwi może dać ci\nwyobrażenie o\npozostałej długości życia każdego żółwia.\n\nJeśli żółw w twojej opiece umrze, możesz natknąć się na\nżółwie,\nktóre <Color:220,255,255,255>wcześniej poznałeś<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "The label beside your turtle's name is its rank.\nThere are 5 ranks total, with every turtle starting at the lowest one.\nThe races a turtle can enter are determined by its rank.\n\nWinning 3 ranked races will advance your turtle's rank.\nLosing 5 or more in a row results in a rank demotion.",
+      "pl": "Etykieta obok imienia żółwia wskazuje jego rangę.\nIstnieje 5 rang, a każdy żółw zaczyna od najniższej.\nRangi wyścigów, w których może wziąć udział żółw, są\nzależne od jego rangi.\n\nWygranie 3 wyścigów rangi podniesie rangę twojego żółwia.\nPrzegranie 5 lub więcej wyścigów z rzędu spowoduje\nobniżenie rangi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Moreover, there are also 13 \"Musabetsu\" (open-rank) races.\nSome of these races require special conditions to enter.\n\nEntry fees and prize money for each race are paid directly in\nmon (文), with entry fees increasing slightly for each rank.",
+      "pl": "Ponadto, odbywa się trzynaście wyścigów „Musabetsu”\n(otwartych).\nDo niektórych z nich wymagane są specjalne warunki.\n\nOpłaty startowe i nagrody pieniężne za każdy wyścig\nwypłacane są\nbezpośrednio w mon (文), przy czym opłaty startowe\nnieznacznie\nrosną wraz z rangą."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Not all turtles are created equal.\nSome can have their abilities pushed beyond normal limits.\nTrain your turtles so they become champions! Good luck!",
+      "pl": "Nie wszystkie żółwie są takie same. Niektóre można wytrenować,\nby przekroczyły swoje normalne możliwości. Trenuj swoje\nżółwie, by stały się mistrzami! Powodzenia!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Graj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about turtle racing.",
+      "pl": "Powiedz mi o wyścigach żółwi."
+    }
+  ]
+}

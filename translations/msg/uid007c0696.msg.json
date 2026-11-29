@@ -1,0 +1,26 @@
+{
+  "file": "uid007c0696.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c06ac"
+  ],
+  "line_count": 2,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "I'm here to rescue you.\nGet out of this place as fast as you can.",
+      "pl": "Przyszedłem cię uratować.\nWyjdź stąd jak najszybciej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Thanks so much...!\nYa really saved me.",
+      "pl": "Dziękuję bardzo...!\nNaprawdę mnie uratowałeś."
+    }
+  ]
+}

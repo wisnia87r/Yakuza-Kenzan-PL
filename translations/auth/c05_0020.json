@@ -1,0 +1,177 @@
+{
+  "cutscene": "c05_0020",
+  "par_file": "USRDIR/bin/auth/c05_0020/c05_0020.par",
+  "cmn_par": "C05_0020_cmn.par",
+  "line_count": 21,
+  "word_count": 132,
+  "entries": [
+    {
+      "track_offset": 24188,
+      "index": 0,
+      "start_frame": 44,
+      "end_frame": 101,
+      "en": "Haruka...",
+      "pl": "Haruka..."
+    },
+    {
+      "track_offset": 24188,
+      "index": 1,
+      "start_frame": 102,
+      "end_frame": 190,
+      "en": "The girl's name is Haruka.",
+      "pl": "Dziewczynka nazywa się Haruka."
+    },
+    {
+      "track_offset": 24188,
+      "index": 2,
+      "start_frame": 191,
+      "end_frame": 236,
+      "en": "Yoshino.",
+      "pl": "Yoshino."
+    },
+    {
+      "track_offset": 24188,
+      "index": 3,
+      "start_frame": 292,
+      "end_frame": 426,
+      "en": "That's what she said when the Okami asked her name.",
+      "pl": "Tak odpowiedziała, kiedy Okami zapytała ją o imię."
+    },
+    {
+      "track_offset": 24188,
+      "index": 4,
+      "start_frame": 427,
+      "end_frame": 551,
+      "en": "\"My name's not 'kid'. It's Haruka.\"",
+      "pl": "\"Nie nazywam się 'dzieciakiem'. Jestem Haruka.\""
+    },
+    {
+      "track_offset": 24188,
+      "index": 5,
+      "start_frame": 552,
+      "end_frame": 598,
+      "en": "Haruka, huh...",
+      "pl": "Haruka, powiadasz..."
+    },
+    {
+      "track_offset": 24188,
+      "index": 6,
+      "start_frame": 599,
+      "end_frame": 702,
+      "en": "I heard she caused quite a scene earlier at the gate.",
+      "pl": "Słyszałem, że wcześniej zrobiła niemałe zamieszanie przy bramie."
+    },
+    {
+      "track_offset": 24188,
+      "index": 7,
+      "start_frame": 703,
+      "end_frame": 797,
+      "en": "Wonder how far she'll make it here with that attitude...",
+      "pl": "Zastanawiam się, jak daleko z takim podejściem zajdzie..."
+    },
+    {
+      "track_offset": 24188,
+      "index": 8,
+      "start_frame": 797,
+      "end_frame": 1000,
+      "en": "About that...\nDoes she ^ does Haruka really intend to become a yujo?",
+      "pl": "Właściwie to...\nCzy ona ^ czy Haruka naprawdę zamierza zostać yujo?"
+    },
+    {
+      "track_offset": 24188,
+      "index": 9,
+      "start_frame": 1002,
+      "end_frame": 1070,
+      "en": "Seems like it.",
+      "pl": "Wygląda na to, że tak."
+    },
+    {
+      "track_offset": 24188,
+      "index": 10,
+      "start_frame": 1082,
+      "end_frame": 1175,
+      "en": "Thanks to her the Okami's in a very good mood today.",
+      "pl": "Dzięki niej Okami jest dziś w wyjątkowo dobrym nastroju."
+    },
+    {
+      "track_offset": 24188,
+      "index": 11,
+      "start_frame": 1177,
+      "end_frame": 1277,
+      "en": "Word is she picked her up for next to nothing.",
+      "pl": "Mówią, że kupił ją za bezcen."
+    },
+    {
+      "track_offset": 24188,
+      "index": 12,
+      "start_frame": 1285,
+      "end_frame": 1395,
+      "en": "I heard \"Oharu\" is gonna be her workin' name.",
+      "pl": "Słyszałem, że jej imię robocze to \"Oharu\"."
+    },
+    {
+      "track_offset": 24188,
+      "index": 13,
+      "start_frame": 1407,
+      "end_frame": 1515,
+      "en": "Oharu, huh... It's got a nice ring to it.",
+      "pl": "Oharu, hm... Brzmi całkiem nieźle."
+    },
+    {
+      "track_offset": 24188,
+      "index": 14,
+      "start_frame": 1541,
+      "end_frame": 1594,
+      "en": "Tell me, Yoshino...",
+      "pl": "Powiedz mi, Yoshino..."
+    },
+    {
+      "track_offset": 24188,
+      "index": 15,
+      "start_frame": 1605,
+      "end_frame": 1738,
+      "en": "Just how much did she sell herself to Tsuruya for?",
+      "pl": "Za ile dokładnie sprzedała się Tsuruya?"
+    },
+    {
+      "track_offset": 24188,
+      "index": 16,
+      "start_frame": 1790,
+      "end_frame": 1841,
+      "en": "One ryo.",
+      "pl": "Jeden ryo."
+    },
+    {
+      "track_offset": 24188,
+      "index": 17,
+      "start_frame": 1842,
+      "end_frame": 1883,
+      "en": "What...?",
+      "pl": "Co...?"
+    },
+    {
+      "track_offset": 24188,
+      "index": 18,
+      "start_frame": 1890,
+      "end_frame": 1950,
+      "en": "Only one ryo!?",
+      "pl": "Tylko jeden ryo?!"
+    },
+    {
+      "track_offset": 24188,
+      "index": 19,
+      "start_frame": 1951,
+      "end_frame": 2003,
+      "en": "That's right.",
+      "pl": "Właśnie tak."
+    },
+    {
+      "track_offset": 24188,
+      "index": 20,
+      "start_frame": 2012,
+      "end_frame": 2175,
+      "en": "The girl signed her life away for just one ryo.",
+      "pl": "Dziewczyna poświęciła życie za jedną ryo."
+    }
+  ]
+}

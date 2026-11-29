@@ -1,0 +1,161 @@
+{
+  "cutscene": "c05_0140",
+  "par_file": "USRDIR/bin/auth/c05_0140/c05_0140.par",
+  "cmn_par": "C05_0140_cmn.par",
+  "line_count": 19,
+  "word_count": 107,
+  "entries": [
+    {
+      "track_offset": 24228,
+      "index": 0,
+      "start_frame": 208,
+      "end_frame": 300,
+      "en": "Ya know, I get the feelin' we could get along.",
+      "pl": "Wiesz co, mam wrażenie, że moglibyśmy się\nzaprzyjaźnić."
+    },
+    {
+      "track_offset": 24228,
+      "index": 1,
+      "start_frame": 301,
+      "end_frame": 381,
+      "en": "It's like we're old pals or somethin'!",
+      "pl": "Jakbyśmy się znali od dawna, co?"
+    },
+    {
+      "track_offset": 24228,
+      "index": 2,
+      "start_frame": 383,
+      "end_frame": 426,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 24228,
+      "index": 3,
+      "start_frame": 439,
+      "end_frame": 548,
+      "en": "I have the same feeling.",
+      "pl": "Mam podobne przeczucie."
+    },
+    {
+      "track_offset": 24228,
+      "index": 4,
+      "start_frame": 614,
+      "end_frame": 663,
+      "en": "Oh, right.",
+      "pl": "Och, racja."
+    },
+    {
+      "track_offset": 24228,
+      "index": 5,
+      "start_frame": 668,
+      "end_frame": 766,
+      "en": "I didn't ask yer name, did I?",
+      "pl": "Jeszcze cię nie pytałem o imię, prawda?"
+    },
+    {
+      "track_offset": 24228,
+      "index": 6,
+      "start_frame": 783,
+      "end_frame": 936,
+      "en": "Now that we know each other, what should I call ya?",
+      "pl": "Teraz, kiedy już się znamy, jak mam cię\nwołać?"
+    },
+    {
+      "track_offset": 24228,
+      "index": 7,
+      "start_frame": 996,
+      "end_frame": 1042,
+      "en": "Kiryu...",
+      "pl": "Kiryu..."
+    },
+    {
+      "track_offset": 24228,
+      "index": 8,
+      "start_frame": 1066,
+      "end_frame": 1126,
+      "en": "Kiryu Kazumanosuke.",
+      "pl": "Kiryu Kazumanosuke."
+    },
+    {
+      "track_offset": 24228,
+      "index": 9,
+      "start_frame": 1146,
+      "end_frame": 1180,
+      "en": "Got it!",
+      "pl": "Rozumiem!"
+    },
+    {
+      "track_offset": 24228,
+      "index": 10,
+      "start_frame": 1180,
+      "end_frame": 1240,
+      "en": "I'll call ya Kiryu-chan!",
+      "pl": "Będę ci mówił Kiryu-chan!"
+    },
+    {
+      "track_offset": 24228,
+      "index": 11,
+      "start_frame": 1265,
+      "end_frame": 1345,
+      "en": "I hope we can meet again sometime...",
+      "pl": "Mam nadzieję, że jeszcze kiedyś się\nzobaczymy..."
+    },
+    {
+      "track_offset": 24228,
+      "index": 12,
+      "start_frame": 1388,
+      "end_frame": 1463,
+      "en": "I work as a kakemawari in Gion.",
+      "pl": "Pracuję jako kakemawari w Gion."
+    },
+    {
+      "track_offset": 24228,
+      "index": 13,
+      "start_frame": 1492,
+      "end_frame": 1557,
+      "en": "This must be fate.",
+      "pl": "To musi być przeznaczenie."
+    },
+    {
+      "track_offset": 24228,
+      "index": 14,
+      "start_frame": 1559,
+      "end_frame": 1675,
+      "en": "If you're ever in Gion, I could show you around.",
+      "pl": "Jeśli kiedyś będziesz w Gion, mogę ci\npokazać okolicę."
+    },
+    {
+      "track_offset": 24228,
+      "index": 15,
+      "start_frame": 1691,
+      "end_frame": 1767,
+      "en": "Gion, huh... that sounds great!",
+      "pl": "Gion, hmm... brzmi wspaniale!"
+    },
+    {
+      "track_offset": 24228,
+      "index": 16,
+      "start_frame": 1792,
+      "end_frame": 1939,
+      "en": "I'll hafta rob another rich guy and\nsave up some serious cash!",
+      "pl": "Będę musiał obrabować kolejnego bogacza i\nzaoszczędzić sporo pieniędzy!"
+    },
+    {
+      "track_offset": 24228,
+      "index": 17,
+      "start_frame": 1996,
+      "end_frame": 2145,
+      "en": "Expect a visit from me sometime!\nKiryu-chan!",
+      "pl": "Spodziewaj się mojej wizyty, Kiryu-chan!"
+    },
+    {
+      "track_offset": 24228,
+      "index": 18,
+      "start_frame": 2177,
+      "end_frame": 2237,
+      "en": "See you later.",
+      "pl": "Do zobaczenia."
+    }
+  ]
+}

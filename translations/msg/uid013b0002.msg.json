@@ -1,0 +1,106 @@
+{
+  "file": "uid013b0002.msg",
+  "speakers_hint": [],
+  "line_count": 14,
+  "word_count": 60,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ready? Here we go.",
+      "pl": "Gotowi? No to zaczynamy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What's it gonna be!?",
+      "pl": "No i co, pokaż co potrafisz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Now they fall.",
+      "pl": "Teraz padną."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Game on!",
+      "pl": "Rozpoczynamy zabawę!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hm, not bad.",
+      "pl": "Hm, całkiem nieźle."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Hm, that's the way it goes.",
+      "pl": "Hm, tak to już bywa."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "So, what'll it be?",
+      "pl": "No więc, co wybierasz?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Heh, try again next time.",
+      "pl": "Heh, spróbuj jeszcze raz."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "You're outta tags.\nGo buy some at the desk and come back.",
+      "pl": "Skończyły ci się znaczniki.\nKup nowe przy ladzie i wróć."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Congratulations!",
+      "pl": "Gratulacje!"
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "Carry over your winnings to play the house?",
+      "pl": "Przenieść wygraną, by zagrać z kasjerem?"
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "My apologies, sir.",
+      "pl": "Przepraszam pana."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "Now they fall.",
+      "pl": "Teraz padną."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 1,
+      "en": "Game on!",
+      "pl": "Rozpoczynamy zabawę!"
+    }
+  ]
+}

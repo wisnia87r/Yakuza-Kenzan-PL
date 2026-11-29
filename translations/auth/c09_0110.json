@@ -1,0 +1,217 @@
+{
+  "cutscene": "c09_0110",
+  "par_file": "USRDIR/bin/auth/c09_0110/c09_0110.par",
+  "cmn_par": "C09_0110_cmn.par",
+  "line_count": 26,
+  "word_count": 149,
+  "entries": [
+    {
+      "track_offset": 44836,
+      "index": 0,
+      "start_frame": 38,
+      "end_frame": 145,
+      "en": "Look, why don't we settle this like grown-ups?",
+      "pl": "Posłuchaj, czy nie możemy załatwić tego jak dorośli?"
+    },
+    {
+      "track_offset": 44836,
+      "index": 1,
+      "start_frame": 154,
+      "end_frame": 270,
+      "en": "You let this go and return to Gion.",
+      "pl": "Puść to w niepamięć i wróć do Gion."
+    },
+    {
+      "track_offset": 44836,
+      "index": 2,
+      "start_frame": 275,
+      "end_frame": 394,
+      "en": "I'll kill Denshichiro and take over the Yoshioka.",
+      "pl": "Zabiję Denshichiro i przejmę Yoshioka."
+    },
+    {
+      "track_offset": 44836,
+      "index": 3,
+      "start_frame": 431,
+      "end_frame": 553,
+      "en": "...Of course, I'll keep your true identity a secret.",
+      "pl": "...Oczywiście, zachowam twoją prawdziwą tożsamość w tajemnicy."
+    },
+    {
+      "track_offset": 44836,
+      "index": 4,
+      "start_frame": 554,
+      "end_frame": 650,
+      "en": "That's the best outcome, don't you think?",
+      "pl": "Czy to nie najlepsze rozwiązanie, jak sądzisz?"
+    },
+    {
+      "track_offset": 44836,
+      "index": 5,
+      "start_frame": 776,
+      "end_frame": 801,
+      "en": "What are you doing!?",
+      "pl": "Co robisz?!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 6,
+      "start_frame": 801,
+      "end_frame": 903,
+      "en": "I'd never let someone like you take over the Yoshioka!",
+      "pl": "Nigdy nie pozwolę ci przejąć Yoshioka!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 7,
+      "start_frame": 904,
+      "end_frame": 951,
+      "en": "Get off me!",
+      "pl": "Zejdź ze mnie!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 8,
+      "start_frame": 961,
+      "end_frame": 1010,
+      "en": "Get off me, you bastard!",
+      "pl": "Zejdź ze mnie, ty łajdaku!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 9,
+      "start_frame": 1012,
+      "end_frame": 1117,
+      "en": "My brother didn't protect this dojo just for you to have it!",
+      "pl": "Mój brat nie chronił tej dojo, żebyś ty ją przejął!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 10,
+      "start_frame": 1118,
+      "end_frame": 1194,
+      "en": "Shut up, you waste of a man!",
+      "pl": "Zamknij się, jesteś nikim!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 11,
+      "start_frame": 1257,
+      "end_frame": 1313,
+      "en": "Stay down!",
+      "pl": "Leżysz!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 12,
+      "start_frame": 1623,
+      "end_frame": 1705,
+      "en": "Hm? What are you doing...!?",
+      "pl": "Hm? Co ty robisz...?!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 13,
+      "start_frame": 1707,
+      "end_frame": 1774,
+      "en": "I've come to a realization...",
+      "pl": "Doszedłem do pewnego wniosku..."
+    },
+    {
+      "track_offset": 44836,
+      "index": 14,
+      "start_frame": 1781,
+      "end_frame": 1829,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 44836,
+      "index": 15,
+      "start_frame": 1851,
+      "end_frame": 1926,
+      "en": "I will defeat you.",
+      "pl": "Zwyciężę cię."
+    },
+    {
+      "track_offset": 44836,
+      "index": 16,
+      "start_frame": 1937,
+      "end_frame": 2082,
+      "en": "...That's what I must do.",
+      "pl": "...Tak muszę zrobić."
+    },
+    {
+      "track_offset": 44836,
+      "index": 17,
+      "start_frame": 2083,
+      "end_frame": 2128,
+      "en": "But, if I die, your^",
+      "pl": "Ale jeśli zginę, twoje^"
+    },
+    {
+      "track_offset": 44836,
+      "index": 18,
+      "start_frame": 2129,
+      "end_frame": 2201,
+      "en": "I don't care.",
+      "pl": "Nie obchodzi mnie to."
+    },
+    {
+      "track_offset": 44836,
+      "index": 19,
+      "start_frame": 2336,
+      "end_frame": 2433,
+      "en": "Seijuro made me realize something...",
+      "pl": "Seijuro uświadomił mi pewną rzecz..."
+    },
+    {
+      "track_offset": 44836,
+      "index": 20,
+      "start_frame": 2504,
+      "end_frame": 2616,
+      "en": "...This is a fight I can't run away from.",
+      "pl": "...To walka, z której nie mogę się wycofać."
+    },
+    {
+      "track_offset": 44836,
+      "index": 21,
+      "start_frame": 2734,
+      "end_frame": 2809,
+      "en": "I will kill you.",
+      "pl": "Zabiję cię."
+    },
+    {
+      "track_offset": 44836,
+      "index": 22,
+      "start_frame": 2843,
+      "end_frame": 2942,
+      "en": "...That's the path I believe in.",
+      "pl": "...To droga, w którą wierzę."
+    },
+    {
+      "track_offset": 44836,
+      "index": 23,
+      "start_frame": 3188,
+      "end_frame": 3276,
+      "en": "So that's your decision, huh?",
+      "pl": "Więc taka twoja decyzja, co?"
+    },
+    {
+      "track_offset": 44836,
+      "index": 24,
+      "start_frame": 3305,
+      "end_frame": 3393,
+      "en": "In that case, I'll kill you too.",
+      "pl": "W takim razie i ciebie zabiję."
+    },
+    {
+      "track_offset": 44836,
+      "index": 25,
+      "start_frame": 3408,
+      "end_frame": 3470,
+      "en": "...Miyamoto Musashi!",
+      "pl": "...Miyamoto Musashi!"
+    }
+  ]
+}

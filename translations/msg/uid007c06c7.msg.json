@@ -1,0 +1,33 @@
+{
+  "file": "uid007c06c7.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Yujo",
+    "087c06e0"
+  ],
+  "line_count": 3,
+  "word_count": 31,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "It's not safe here!\nHurry up and get out while you can!",
+      "pl": "Niebezpiecznie jest tutaj!\nPośpiesz się i uciekaj, póki możesz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "This kimono cost a fortune!\nLook, this part's singed...",
+      "pl": "To kimono kosztowało fortunę!\nPopatrz, ta część jest przypalona..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Your life's worth more than that kimono.\nJust get going!",
+      "pl": "Twoje życie jest cenniejsze niż to kimono.\nPo prostu ruszaj w drogę!"
+    }
+  ]
+}

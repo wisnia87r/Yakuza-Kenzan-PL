@@ -1,0 +1,49 @@
+{
+  "cutscene": "c08_0060",
+  "par_file": "USRDIR/bin/auth/c08_0060/c08_0060.par",
+  "cmn_par": "C08_0060_cmn.par",
+  "line_count": 5,
+  "word_count": 26,
+  "entries": [
+    {
+      "track_offset": 1872,
+      "index": 0,
+      "start_frame": 883,
+      "end_frame": 989,
+      "en": "In the east... Kiryu Kazumanosuke!",
+      "pl": "Na wschodzie... Kiryu Kazumanosuke!"
+    },
+    {
+      "track_offset": 1872,
+      "index": 1,
+      "start_frame": 1033,
+      "end_frame": 1194,
+      "en": "In the west... Heir to the Kyosui School,\nTachibana Benimaru!",
+      "pl": "Na zachodzie... Dziedzic szkoły Kyosui,\nTachibana Benimaru!"
+    },
+    {
+      "track_offset": 1872,
+      "index": 2,
+      "start_frame": 1252,
+      "end_frame": 1363,
+      "en": "And now, the first round will commence.",
+      "pl": "A teraz rozpocznie się pierwsza runda."
+    },
+    {
+      "track_offset": 1872,
+      "index": 3,
+      "start_frame": 1374,
+      "end_frame": 1437,
+      "en": "Fighters, face forward!",
+      "pl": "Zawodnicy, do walki!"
+    },
+    {
+      "track_offset": 1872,
+      "index": 4,
+      "start_frame": 1763,
+      "end_frame": 1808,
+      "en": "Begin!",
+      "pl": "Zaczynamy!"
+    }
+  ]
+}

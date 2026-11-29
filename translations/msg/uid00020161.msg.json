@@ -1,0 +1,33 @@
+{
+  "file": "uid00020161.msg",
+  "speakers_hint": [
+    "Generous Man",
+    "Easygoing Man",
+    "Friendly Man"
+  ],
+  "line_count": 3,
+  "word_count": 8,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Tonight's on me, boys!",
+      "pl": "Dzisiaj ja stawiam, chłopaki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Oi! Barkeep!",
+      "pl": "Hej! Barmanie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So generous!!",
+      "pl": "O, hojny jesteś!"
+    }
+  ]
+}

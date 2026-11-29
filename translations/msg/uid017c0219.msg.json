@@ -1,0 +1,40 @@
+{
+  "file": "uid017c0219.msg",
+  "speakers_hint": [
+    "Ito",
+    "0",
+    "Musashi"
+  ],
+  "line_count": 4,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, we're here. This is the Tsuruya!",
+      "pl": "Dobrze, jesteśmy na miejscu. To Tsuruya!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I've still got some more work to do.\nMake sure to have a good time, yeah?",
+      "pl": "Mam jeszcze trochę pracy do zrobienia.\nBaw się dobrze, dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yeah. Thanks for the help.",
+      "pl": "Tak. Dziękuję za pomoc."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "All right, see you.",
+      "pl": "Dobrze, do zobaczenia."
+    }
+  ]
+}

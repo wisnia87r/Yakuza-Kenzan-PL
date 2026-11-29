@@ -1,0 +1,223 @@
+{
+  "file": "uid0083033d.msg",
+  "speakers_hint": [
+    "Young Boy",
+    "Kiryu",
+    "0",
+    "dummy"
+  ],
+  "line_count": 30,
+  "word_count": 281,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hey, Master!\nPlease let me be your apprentice!",
+      "pl": "Hej, Mistrzu!\nProszę, przyjmij mnie jako ucznia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "...Sorry, but I don't have time to play kid's games with you.\nGo find someone else.",
+      "pl": "...Przepraszam, ale nie mam czasu na dziecięce zabawy.\nPoszukaj kogoś innego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I'm bein' serious! I wanna learn how to get stronger!\nPlease, I'm beggin' ya!",
+      "pl": "Mówię poważnie! Chcę nauczyć się, jak stać się\nsilniejszym!\nBłagam, proszę!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "C'mon! It's not like havin' a disciple will cost ya anything!\nWhat's wrong with doin' a good deed!?",
+      "pl": "No dalej! Przecież przyjęcie ucznia nic cię nie kosztuje!\nCo złego w zrobieniu dobrego uczynku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "(...Damn, he's persistent.\n I've got no choice... How can I make him go away?)",
+      "pl": "(...Cholera, uparty jak osioł.\nNie mam wyboru... Jak się go pozbyć?)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Look! There's a kappa over there!",
+      "pl": "Patrz! Tam jest kappa!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Look! There's a tengu over there!",
+      "pl": "Patrz! Tam jest tengu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Look! There's a ghost over there!",
+      "pl": "Patrz! Tam jest duch!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "...\nWhat are ya talkin' about, Master?\nAin't no way those things are real.",
+      "pl": "...\nO czym ty mówisz, Mistrzu?\nNie ma mowy, żeby takie rzeczy istniały."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "...You're right.",
+      "pl": "...Masz rację."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Please! Take me as your apprentice!\nI wanna become as strong as you, Master!",
+      "pl": "Proszę! Przyjmij mnie jako ucznia!\nChcę stać się tak silny jak ty, Mistrzu!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "If it's gonna make me strong, I'll take on any training ya give me!\nI'm pleadin' with ya, please accept me!",
+      "pl": "Jeśli to mnie wzmocni, podejmę się każdego treningu, jaki\nmi zadasz!\nBłagam, proszę, przyjmij mnie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "......\nAny training, you say?",
+      "pl": "......\nKażdy trening, powiadasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Y-Yeah! I'll do anything you ask, no problem!\nJust gimme the word!",
+      "pl": "T-Tak! Zrobię wszystko, o co poprosisz, bez problemu!\nTylko powiedz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "(Guess I've got no choice.\n ...I'll give him a good scare, and then he'll give up.)",
+      "pl": "(Wygląda na to, że nie mam wyboru.\n...Przestraszę go porządnie, a wtedy zrezygnuje.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "All right then...",
+      "pl": "Dobrze więc..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "I want you to jump off the stage at Kiyomizudera.",
+      "pl": "Chcę, żebyś skoczył ze sceny w Kiyomizudera."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "I want you to jump into the waterfall off the Mountain Path.",
+      "pl": "Chcę, żebyś skoczył do wodospadu na Ścieżce Górskiej."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "W-What!?",
+      "pl": "C-Co!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "What's wrong?\nDidn't you say you could handle any kind of training?",
+      "pl": "Co cię to obchodzi?\nPrzecież mówiłeś, że zniesiesz każdy trening?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "(...He'll surely give up now.)",
+      "pl": "(...Na pewno się podda.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Understood! I'll do it!",
+      "pl": "Rozumiem! Zrobię to!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Huh!?",
+      "pl": "Co?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "You'll make me your apprentice if I do what ya asked, right!?\nGreat! I'm on it!",
+      "pl": "Jeśli to zrobię, przyjmiesz mnie na ucznia, prawda!?\nŚwietnie! Zabieram się do roboty!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "(...Uh-oh. He actually took me seriously.\n I'd better go and check on him.)",
+      "pl": "(...Ojej. On to potraktował poważnie.\nLepiej pójdę to sprawdzić.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Look! There's a kappa over there!",
+      "pl": "Patrz! Tam jest kappa!"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Look! There's a tengu over there!",
+      "pl": "Patrz! Tam jest tengu!"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Look! There's a ghost over there!",
+      "pl": "Patrz! Tam jest duch!"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Jump off the stage at Kiyomizudera.",
+      "pl": "Skocz ze sceny w Kiyomizudera."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Jump into the waterfall off the Mountain Path.",
+      "pl": "Skocz do wodospadu na Ścieżce Górskiej."
+    }
+  ]
+}

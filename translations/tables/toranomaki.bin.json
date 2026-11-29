@@ -1,0 +1,454 @@
+{
+  "file": "toranomaki.bin",
+  "count": 56,
+  "entries": [
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 0,
+      "flg": 1,
+      "en": "Leveling Up",
+      "pl": "Podnoszenie Poziomu"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 1,
+      "flg": 1,
+      "en": "Using the Map",
+      "pl": "Korzystanie z Mapy"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 2,
+      "flg": 1,
+      "en": "Code of the Kakemawari",
+      "pl": "Kodeks Kakemawari"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 3,
+      "flg": 1,
+      "en": "Unarmed Attacks",
+      "pl": "Ataki Bez Broni"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 4,
+      "flg": 1,
+      "en": "Grappling Attacks",
+      "pl": "Ataki Chwytne"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 5,
+      "flg": 1,
+      "en": "Environmental Weapons",
+      "pl": "Broń Otoczenia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 6,
+      "flg": 1,
+      "en": "Heat and Heat Actions",
+      "pl": "Rozgrzewka i Ciosy Specjalne"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 7,
+      "flg": 1,
+      "en": "Items Carried by Enemies",
+      "pl": "Przedmioty Niesione przez Wrogów"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 8,
+      "flg": 1,
+      "en": "Guarding",
+      "pl": "Blokowanie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 9,
+      "flg": 1,
+      "en": "Advantages of Fighting Stance",
+      "pl": "Zalety Postawy Walki"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 10,
+      "flg": 1,
+      "en": "Evasion",
+      "pl": "Unikanie"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 11,
+      "flg": 1,
+      "en": "Force and Speed",
+      "pl": "Siła i Szybkość"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 12,
+      "flg": 1,
+      "en": "Drawing and Sheathing",
+      "pl": "Wyciąganie i Chowanie Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 13,
+      "flg": 1,
+      "en": "Sword Attacks",
+      "pl": "Ataki Mieczem"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 14,
+      "flg": 1,
+      "en": "Sword Defense",
+      "pl": "Obrona Mieczem"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 15,
+      "flg": 1,
+      "en": "Guard Breaking",
+      "pl": "Przełamywanie Gardy"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 16,
+      "flg": 1,
+      "en": "Zanshin",
+      "pl": "Zanshin"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 17,
+      "flg": 1,
+      "en": "Drawing Dual Swords",
+      "pl": "Ciosy Podwójną Kataną"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 18,
+      "flg": 1,
+      "en": "Dual Sword Attacks",
+      "pl": "Ataki Podwójną Kataną"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 19,
+      "flg": 1,
+      "en": "Dual Sword Defense",
+      "pl": "Obrona Podwójną Kataną"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 20,
+      "flg": 1,
+      "en": "Revelations",
+      "pl": "Odkrycia"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 21,
+      "flg": 1,
+      "en": "Wielding Odachi",
+      "pl": "Posługiwanie się Odachi"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 22,
+      "flg": 1,
+      "en": "Blacksmith Terminology",
+      "pl": "Terminologia Kowalska"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 23,
+      "flg": 1,
+      "en": "Dual Sword Combinations",
+      "pl": "Kombinacje Podwójnej Katany"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 24,
+      "flg": 1,
+      "en": "Flashing Objects in Battle",
+      "pl": "Błyski w Walce"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 25,
+      "flg": 1,
+      "en": "Hunting Wanted Men",
+      "pl": "Polowanie na Poszukiwanych"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 26,
+      "flg": 1,
+      "en": "Doshin",
+      "pl": "Doshin"
+    },
+    {
+      "col": 0,
+      "col_name": "題名",
+      "idx": 27,
+      "flg": 1,
+      "en": "Handling Bombs",
+      "pl": "Posługiwanie się Bombami"
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 0,
+      "flg": 0,
+      "en": "Defeating enemies, fulfilling requests, eating meals, charming women...\nThese daily activities grant <Color:255,255,0,255>Experience<Color:Default> that helps build one's strength.\n\n<Color:255,255,0,255>Experience<Color:Default> is measured in <Color:255,255,0,255>Experience Points<Color:Default> (EXP), and once certain\nthresholds of <Color:255,255,0,255>Experience Points<Color:Default> are reached, your level goes up.\n\nLeveling up brings many benefits.\n\"Health\", \"Heat Gauge\", \"Strength\", and \"Attack Speed\" are your innate\nattributes which may be enhanced upon each level-up.\n\nPrepare yourself well and take advantage of all of life's opportunities\nbefore doing battle with strong opponents, and the path to becoming\nunrivaled under the heavens will naturally reveal itself.",
+      "pl": "Pokonywanie wrogów, spełnianie próśb, spożywanie posiłków, zdobywanie serc kobiet...\nTe codzienne czynności nagradzają <Color:255,255,0,255>Doświadczeniem<Color:Default>, które pomaga zwiększyć siłę.\n\n<Color:255,255,0,255>Doświadczenie<Color:Default> mierzone jest w <Color:255,255,0,255>Punktach Doświadczenia<Color:Default> (PD), a po osiągnięciu\npewnych progów <Color:255,255,0,255>Punktów Doświadczenia<Color:Default> twój poziom wzrasta.\n\nWzrost poziomu przynosi wiele korzyści.\n\"Zdrowie\", \"Wskaźnik Ciepła\", \"Siła\" oraz \"Prędkość Ataku\" to twoje wrodzone\natrybuty, które mogą być ulepszane z każdym awansem.\n\nPrzygotuj się dobrze i wykorzystaj wszystkie szanse, jakie daje życie,\nprzed podjęciem walki z potężnymi przeciwnikami, a ścieżka do zostania\nniepokonanym pod niebem naturalnie się objawi."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 1,
+      "flg": 0,
+      "en": "Use the <Color:255,255,0,255>minimap<Color:Default> in the bottom-left corner of the screen to realign\nyourself if you ever lose your bearings. The <Color:255,255,0,255>minimap<Color:Default> can be zoomed,\ndisabled, and re-enabled with <Sign:39>.\n\nFollow the pink <Color:255,0,0,255>Quest Marker<Color:Default> and you will naturally find your way.\nConsider your options carefully when there are multiple markers.\n\nIf you ever find yourself at a loss, press <Sign:21> to open the pause menu.\nReading your <Color:255,255,0,255>soul's inner dialogue<Color:Default> at the bottom of the screen will surely\nopen the way forward.\n\nThe world is full of difficult challenges.\nFinding enjoyment in these is the mark of a true master of life.",
+      "pl": "Użyj <Color:255,255,0,255>minimapy<Color:Default> w lewym dolnym rogu ekranu, aby odzyskać orientację,\ngdy się zgubisz. <Color:255,255,0,255>Minimapa<Color:Default> może być powiększana,\nwyłączana i ponownie włączana za pomocą <Sign:39>.\n\nPodążaj za różowym <Color:255,0,0,255>Wskaźnikiem Zadania<Color:Default>, a naturalnie znajdziesz drogę.\nRozważ uważnie swoje opcje, gdy pojawi się kilka znaczników.\n\nGdy poczujesz się zagubiony, naciśnij <Sign:21>, aby otworzyć menu pauzy.\nPrzeczytanie <Color:255,255,0,255>wewnętrznego dialogu duszy<Color:Default> na dole ekranu z pewnością\npoprowadzi cię dalej.\n\nŚwiat pełen jest trudnych wyzwań.\nZnalezienie w nich radości jest znakiem prawdziwego mistrza życia."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 2,
+      "flg": 0,
+      "en": "Gion's iron rule is <Color:255,255,0,255>kakemawari are prohibited from carrying swords<Color:Default>.\nAll disputes and altercations must be settled hand-to-hand.\n\nAs an exception, you are permitted to seize and use an opponent's sword,\nbut only for the duration of that particular encounter.\n\nIf a nearby object happens to find a new purpose as a makeshift weapon,\nit's likely that will also be overlooked.",
+      "pl": "Żelazną zasadą Gion jest <Color:255,255,0,255>zakaz noszenia mieczy przez kakemawari<Color:Default>.\nWszelkie spory i bójki muszą być rozstrzygane w walce wręcz.\n\nZ wyjątkiem tego, możesz przejąć i użyć miecz przeciwnika,\nalbo tylko podczas tego starcia.\n\nJeśli pobliski przedmiot znajdzie nowe zastosowanie jako prowizoryczna broń,\nprawdopodobnie również zostanie to przymknięte oko."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 3,
+      "flg": 0,
+      "en": "Repeatedly press <Sign:2> for a series of unarmed strikes and press <Sign:1> to kick.\n\nAs these are the workhorse attacks of a kakemawari, you should\ncarefully judge the ideal timing and distance for each one.",
+      "pl": "Wielokrotnie naciskaj <Sign:2>, aby wyprowadzić serię ciosów, a <Sign:1>, aby kopnąć.\n\nPonieważ są to podstawowe ataki kakemawari, powinieneś\nstarannie ocenić idealny moment i dystans dla każdego z nich."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 4,
+      "flg": 0,
+      "en": "Press <Sign:0> while unarmed to grab a nearby enemy.\n\nWith an enemy in your grasp, press <Sign:2> repeatedly to punch them and\npress <Sign:1> to send them flying with a kick.\nPress <Sign:0> to throw the held enemy, though success is not guaranteed.",
+      "pl": "Naciśnij <Sign:0> podczas walki wręcz, aby złapać pobliskiego wroga.\n\nGdy wróg będzie w twoich rękach, wielokrotnie naciskaj <Sign:2>, aby go bić,\na <Sign:1>, aby posłać go w lot kopnięciem.\nNaciśnij <Sign:0>, aby rzucić schwytanym wrogiem, choć sukces nie jest gwarantowany."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 5,
+      "flg": 0,
+      "en": "Press <Sign:0> while unarmed to pick up a nearby object.\nYou can then attack with it using <Sign:2> and <Sign:1>, or throw it with <Sign:0>.",
+      "pl": "Naciśnij <Sign:0> podczas walki wręcz, aby podnieść pobliski przedmiot.\nNastępnie możesz atakować nim za pomocą <Sign:2> i <Sign:1>, lub rzucić nim za pomocą <Sign:0>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 6,
+      "flg": 0,
+      "en": "Attacking builds up your Heat.\nYou can see how much has accumulated by looking at the <Color:150,150,255,255>Heat Gauge<Color:Default> in\nthe top-left corner of the screen.\n\nOnce you have built up enough Heat, you can make the most of it in a\nvariety of ways. Try grabbing an enemy, leading them near a wall, and\npressing <Sign:1> when the <Color:85,195,195,255><Sign:9><Color:Default> symbol flashes at the top of the screen.\n\nOther Heat Actions can be performed on downed enemies, or while\nholding certain weapons.\nLearn to master these secret techniques through experience in combat.",
+      "pl": "Atakowanie napełnia twój Wskaźnik Ciepła.\nMożesz zobaczyć, ile się nagromadziło, patrząc na <Color:150,150,255,255>Wskaźnik Ciepła<Color:Default> w\nlewym górnym rogu ekranu.\n\nKiedy zgromadzisz wystarczająco dużo Ciepła, możesz w pełni je wykorzystać na wiele\nsposobów. Spróbuj złapać wroga, doprowadzić go blisko ściany i\nnacisnąć <Sign:1>, gdy na górze ekranu pojawi się migający <Color:85,195,195,255><Sign:9><Color:Default> symbol.\n\nInne Akcje Ciepła można wykonywać na powalonych wrogach lub podczas\ntrzymania pewnej broni.\nNaucz się opanować te tajne techniki poprzez doświadczenie w walce."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 7,
+      "flg": 0,
+      "en": "If an enemy has a glowing <Color:255,255,0,255>pouch<Color:Default> or <Color:255,255,0,255>gourd<Color:Default> on their waist, they will drop it\nwhen defeated.\nYou can collect the dropped item by touching it.\n\nHowever, you cannot collect anything from the last enemy defeated.",
+      "pl": "Jeśli wróg ma świecący <Color:255,255,0,255>worek<Color:Default> lub <Color:255,255,0,255>dynię<Color:Default> u pasa, upuści go,\ngdy zostanie pokonany.\nMożesz podnieść upuszczony przedmiot, dotykając go.\n\nNie możesz jednak zbierać niczego od ostatniego pokonanego wroga."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 8,
+      "flg": 0,
+      "en": "Hold <Sign:6> to block frontal attacks.\nThis will not block attacks from bladed weapons.\n\nHowever, if you hold <Sign:6> with a weapon in hand, you can successfully\nblock most frontal attacks, even bladed ones, at the cost of your\nweapon's durability.\n\nAs a kakemawari, you are bound to be at a disadvantage in fights.\nUsing your wits is essential if you wish to survive.",
+      "pl": "Przytrzymaj <Sign:6>, aby blokować frontalne ataki.\nNie zablokuje to ataków broni siecznej.\n\nJeśli jednak przytrzymasz <Sign:6> z bronią w ręku, możesz skutecznie\nblokować większość frontalnych ataków, nawet tych siecznych, kosztem\nwytrzymałości twojej broni.\n\nJako kakemawari, będziesz często w gorszej sytuacji podczas walki.\nUżycie sprytu jest niezbędne, jeśli chcesz przeżyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 9,
+      "flg": 0,
+      "en": "Hold <Sign:4> to assume a fighting stance.\nThis can be performed while unarmed or wielding a weapon.\n\nThe advantage of this stance is that it allows you to focus your movement\nand attacks on the nearest enemy in front of you.\n\nConversely, if you are facing a large group, it is not a good idea to use\nthis stance because you will not be able to freely turn around to attack\nenemies behind you.\n\nAssessing the situation and knowing when to vary your stance is essential\nfor survival.",
+      "pl": "Przytrzymaj <Sign:4>, aby przyjąć pozycję bojową.\nMożna to zrobić bez broni lub z bronią w ręku.\n\nZaletą tej pozycji jest to, że pozwala skupić ruch i ataki na najbliższym\nprzeciwniku przed tobą.\n\nZ drugiej strony, jeśli stajesz do walki z dużą grupą, nie jest dobrym pomysłem\nprzyjmować tę pozycję, ponieważ nie będziesz mógł swobodnie obracać się,\naby atakować wrogów za tobą.\n\nOcena sytuacji i wiedza, kiedy zmieniać pozycję, jest niezbędna\ndla przetrwania."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 10,
+      "flg": 0,
+      "en": "Press <Sign:3> once to perform a <Color:255,255,0,255>quickstep<Color:Default>.\nPress <Sign:3> again to perform a <Color:255,255,0,255>roll<Color:Default>.\n\nRolling away from your opponent can leave you too far away to follow up\nwhen an opening appears. It is best used in moderation.",
+      "pl": "Naciśnij <Sign:3> raz, aby wykonać <Color:255,255,0,255>szybki krok<Color:Default>.\nNaciśnij <Sign:3> ponownie, aby wykonać <Color:255,255,0,255>salto<Color:Default>.\n\nOdbicie się od przeciwnika może oddalić cię zbyt daleko, aby kontynuować\natak, gdy pojawi się okazja. Najlepiej używać go z umiarem."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 11,
+      "flg": 0,
+      "en": "Every weapon has a <Color:255,255,0,255>Force<Color:Default> value for its attacks and guards.\nIf opposing <Color:255,255,0,255>Force<Color:Default> values differ too greatly, the combatant with the lower\nvalue is repelled, whether attacking or defending.\n\nThe speed of one's unarmed and sword attacks is partially determined by an\ninnate physical attribute. The other factor that influences attack speed is a\nweapon's associated <Color:255,255,0,255>Speed<Color:Default> (<Color:255,255,0,255>Slow<Color:Default>, <Color:255,255,0,255>Normal<Color:Default>, <Color:255,255,0,255>Fast<Color:Default>, or <Color:255,255,0,255>Very Fast<Color:Default>).\n\n<Color:255,255,0,255>Speed varies from weapon to weapon<Color:Default>, so switching to a lighter, faster\nweapon may be an option if you dislike your current attack speed.\n\nIn general, weapons are either \"heavy,\" with great <Color:255,255,0,255>Force<Color:Default> and a slow <Color:255,255,0,255>Speed<Color:Default>,\nor \"light,\" with low <Color:255,255,0,255>Force<Color:Default> and a fast <Color:255,255,0,255>Speed<Color:Default>.\nA high <Color:255,255,0,255>Force<Color:Default> and an unencumbered <Color:255,255,0,255>Speed<Color:Default> are the qualities of a master blade.",
+      "pl": "Każda broń ma wartość <Color:255,255,0,255>Siły<Color:Default> dla swoich ataków i bloków.\nJeśli wartości <Color:255,255,0,255>Siły<Color:Default> przeciwników znacznie się różnią, walczący z niższą\nwartością zostanie odrzucony, zarówno podczas ataku, jak i obrony.\n\nPrędkość ataków bez broni i mieczem jest częściowo określona przez\nwrodzoną cechę fizyczną. Drugim czynnikiem wpływającym na prędkość ataku jest\nłączona z bronią <Color:255,255,0,255>Prędkość<Color:Default> (<Color:255,255,0,255>Wolna<Color:Default>, <Color:255,255,0,255>Normalna<Color:Default>, <Color:255,255,0,255>Szybka<Color:Default> lub <Color:255,255,0,255>Bardzo Szybka<Color:Default>).\n\n<Color:255,255,0,255>Prędkość różni się w zależności od broni<Color:Default>, więc przełączenie się na lżejszą,\nszybszą broń może być opcją, jeśli nie lubisz obecnej prędkości ataku.\n\nOgólnie rzecz biorąc, broń jest albo \"ciężka\", z dużą <Color:255,255,0,255>Siłą<Color:Default> i wolną <Color:255,255,0,255>Prędkością<Color:Default>,\nalbo \"lekka\", z niską <Color:255,255,0,255>Siłą<Color:Default> i szybką <Color:255,255,0,255>Prędkością<Color:Default>.\nDuża <Color:255,255,0,255>Siła<Color:Default> i nieograniczona <Color:255,255,0,255>Prędkość<Color:Default> to cechy mistrza miecza."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 12,
+      "flg": 0,
+      "en": "Press <Sign:34> to draw your sword.\nPress <Sign:35> to sheathe it and switch to unarmed combat.\n\nDrawing, sheathing, or switching weapons leaves you vulnerable for a\nshort time, so choose your moment carefully.\nWhen timed well, however, these actions can give you the upper hand.",
+      "pl": "Naciśnij <Sign:34>, aby dobyć miecz.\nNaciśnij <Sign:35>, aby go schować i wrócić do walki wręcz.\n\nDobywanie, chowanie lub zmiana broni sprawia, że jesteś bezbronny przez\nkrótki czas, więc wybierz odpowiedni moment.\nDobrze wyczuty moment może dać ci przewagę."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 13,
+      "flg": 0,
+      "en": "Repeatedly press <Sign:2> for a series of slashes and press <Sign:1> to deliver a\nthrust. Press <Sign:2> after a chain of <Sign:1> slashes to charge forward with a\nfinishing attack.\n\nThe finishing attack works well for escaping when surrounded.\nOverusing it, however, may land you in trouble.\n\n<Color:255,255,0,255>When tilting<Color:Default> <Sign:37> <Color:255,255,0,255>sideways or backward and not in Fighting Stance<Color:Default> (<Sign:4>),\nyou will attack in the direction currently being held.\n\nThis is called an <Color:255,255,0,255>Omni-Directional Attack<Color:Default>.",
+      "pl": "Wielokrotnie naciskaj <Sign:2>, aby wyprowadzić serię cięć, a <Sign:1>, aby zadać\npchnięcie. Naciśnij <Sign:2> po serii <Sign:1> cięć, aby ruszyć do przodu z\nkońcowym atakiem.\n\nKońcowy atak doskonale sprawdza się podczas ucieczki, gdy jesteś otoczony.\nJednak nadużywanie go może narazić cię na kłopoty.\n\n<Color:255,255,0,255>Podczas przechylania<Color:Default> <Sign:37> <Color:255,255,0,255>na boki lub do tyłu i nie będąc w Postawie Bojowej<Color:Default> (<Sign:4>),\nbędziesz atakować w kierunku, w którym trzymasz drążek.\n\nTo się nazywa <Color:255,255,0,255>Atak Wszechkierunkowy<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 14,
+      "flg": 0,
+      "en": "With a sword drawn, holding <Sign:6> automatically blocks attacks from the\n<Color:255,255,0,255>front<Color:Default>, <Color:255,255,0,255>left<Color:Default>, and <Color:255,255,0,255>right<Color:Default>.\n\nYou can block unarmed attacks as well as most sword, spear, and other\nweapon attacks.\nIf the <Color:255,255,0,255>Force<Color:Default> of your enemy's attack is too high you will not block it\neffectively, and your guard will break.\n\nHaving your guard broken leaves you vulnerable and wide open to attack.\nJudge your enemies and decide whether to guard with <Sign:6> or evade with <Sign:3>.",
+      "pl": "Przy dobrym mieczu, przytrzymanie <Sign:6> automatycznie blokuje ataki z\n<Color:255,255,0,255>przodu<Color:Default>, <Color:255,255,0,255>lewej<Color:Default> i <Color:255,255,0,255>prawej<Color:Default>.\n\nMożesz blokować ataki bez broni, a także większość ataków mieczem,\nwłócznią i inną bronią.\nJeśli <Color:255,255,0,255>Siła<Color:Default> ataku wroga jest zbyt wysoka, nie zablokujesz go\nskutecznie, a twoja garda zostanie złamana.\n\nZłamanie gardy sprawia, że jesteś bezbronny i narażony na atak.\nOceń swoich wrogów i zdecyduj, czy bronić się za pomocą <Sign:6>, czy unikać za pomocą <Sign:3>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 15,
+      "flg": 0,
+      "en": "Press <Sign:0> with a sword drawn to unleash a kick that breaks the enemy's\nguard.\n\nThis tactic is effective against enemies who use a defensive fighting style.\n\nUsing it against an enemy who is not guarding will inflict some damage,\nbut it is still far weaker than a sword attack.\nIt is therefore not particularly effective at anything beyond breaking an\nenemy's guard.",
+      "pl": "Naciśnij <Sign:0> z dobrym mieczem, aby wyprowadzić kopnięcie, które złamie gardę wroga.\n\nTa taktyka jest skuteczna przeciwko wrogom, którzy używają defensywnego stylu walki.\n\nUżycie jej przeciwko wrogowi, który się nie broni, spowoduje pewne obrażenia,\nalle jest to znacznie słabsze niż atak mieczem.\n\nDlatego nie jest szczególnie skuteczne w czymkolwiek poza złamaniem gardy wroga."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 16,
+      "flg": 0,
+      "en": "If you keep <Sign:1> held after performing a finishing attack, <Color:150,150,255,255>Zanshin<Color:Default> will\nactivate.\n\nThis restores Heat, granting an advantage in battle.\nHowever, you are highly vulnerable during <Color:150,150,255,255>Zanshin<Color:Default> and may be struck\nwhile holding your pose.\nRemember that the true essence of <Color:150,150,255,255>Zanshin<Color:Default> is never taking one's mind off\nthe fight.",
+      "pl": "Jeśli po wykonaniu ostatecznego ataku będziesz przytrzymywał\n<Sign:1>, aktywuje się <Color:150,150,255,255>Zanshin<Color:Default>.\n\nPrzywraca to energię Heat, dając przewagę w walce.\nJednak podczas <Color:150,150,255,255>Zanshin<Color:Default> jesteś wyjątkowo podatny na ataki\ni możesz zostać trafiony, utrzymując tę pozę.\nPamiętaj, że prawdziwa esencja <Color:150,150,255,255>Zanshin<Color:Default> to nieodrywanie\nmyśli od walki."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 17,
+      "flg": 0,
+      "en": "Press <Sign:36> to draw two swords.\nYou can then press <Sign:34> to draw one sword, or <Sign:35> to go unarmed.\n\nPress <Sign:21> and choose <Color:255,255,0,255>Equipment<Color:Default> to select your dual-sword combination.\nYou can pick one longsword (tachi) and one shortsword (kodachi) from\namong the ones you own.\n\nMake sure to experiment and find the best combination for each situation.",
+      "pl": "Naciśnij <Sign:36>, aby dobyć dwa miecze.\nNastępnie naciśnij <Sign:34>, aby dobyć jeden miecz, lub <Sign:35>, aby walczyć\nbez broni.\n\nNaciśnij <Sign:21> i wybierz <Color:255,255,0,255>Wyposażenie<Color:Default>, aby wybrać kombinację\ndwu mieczy.\nMożesz wybrać jeden długi miecz (tachi) i jeden krótki miecz (kodachi)\nspośród posiadanych.\n\nEksperymentuj i znajdź najlepszą kombinację dla każdej sytuacji."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 18,
+      "flg": 0,
+      "en": "Similarly to using a single sword, repeatedly press <Sign:2> for a series of rapid\nslashes and press <Sign:1> to deliver a cross-slash.\nDual sword attacks are generally faster than their single sword equivalents.\n\nPressing <Sign:2> after a chain of <Sign:1> slashes unleashes far-reaching finishing\nattacks unique to the dual sword style.\n\nUnlike single sword finishing attacks, dual sword finishing attacks do not\ncut through enemies, but they can be unleashed in any direction and are\ndamaging and forceful enough to overwhelm surrounding foes.\n\nWhen facing a large group of enemies in this style, it is best to plant\nyourself firmly in their midst and take them on headfirst.",
+      "pl": "Podobnie jak w przypadku używania jednego miecza, wielokrotnie naciskaj\n<Sign:2>, aby wykonać serię szybkich cięć, a <Sign:1>, aby zadać\ncios krzyżowy.\nAtaki dwoma mieczami są zazwyczaj szybsze niż ataki jednym mieczem.\n\nNaciskanie <Sign:2> po serii cięć <Sign:1> uwalnia dalekosiężne, ostateczne\nataki charakterystyczne dla stylu walki dwoma mieczami.\n\nW przeciwieństwie do ostatecznych ataków jednym mieczem, ostateczne ataki\ndwoma mieczami nie przecinają wrogów, ale mogą być wykonywane w dowolnym\nkierunku i są wystarczająco potężne, aby przytłoczyć otaczających wrogów.\n\nWalcząc w tym stylu z dużą grupą wrogów, najlepiej zakopać się w ich\nśrodku i stawić im czoła."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 19,
+      "flg": 0,
+      "en": "Hold <Sign:6> to guard against attacks with dual swords.\nUnlike the other styles, dual swords can block attacks from all directions.\n\nIn addition to the front, left, and right defense provided by guarding with\none sword, dual swords can even defend against attacks from <Color:255,255,0,255>behind<Color:Default>.\nHowever, guarding alone will not bring you victory.\n\nDo not rely on it against enemies whose attacks are forceful enough to\nbreak your guard. Focus instead on evading with <Sign:3>.\n\nNever forget that guarding is merely a means of surviving imminent danger.",
+      "pl": "Przytrzymaj <Sign:6>, aby bronić się przed atakami dwoma mieczami.\nW przeciwieństwie do innych stylów, dwa miecze mogą blokować ataki\nz wszystkich kierunków.\n\nOprócz obrony z przodu, lewej i prawej strony, zapewnianej przez\nobronę jednym mieczem, dwa miecze mogą nawet bronić się przed atakami\nz <Color:255,255,0,255>tyłu<Color:Default>.\nJednak sama obrona nie zapewni ci zwycięstwa.\n\nNie polegaj na niej przeciwko wrogom, których ataki są wystarczająco\nsilne, aby przełamać twoją obronę. Skup się raczej na unikaniu\nz pomocą <Sign:3>.\n\nPamiętaj, że obrona to jedynie środek przetrwania w bezpośrednim\nzagrożeniu."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 20,
+      "flg": 0,
+      "en": "Step 1: <Color:255,80,80,255>Acquire a painting<Color:Default>\nPaintings may be acquired as gifts, rewards, or through other means.\n\nStep 2: <Color:255,80,80,255>Find the subject of the painting<Color:Default>\nOnce you have the painting, look for <Color:255,255,0,255>something closely related to it<Color:Default>.\nIf the painting depicts an everyday animal, simply look for that animal.\nHowever, if the painting depicts a mythical creature or a mysterious object,\nyou may need to search far and wide for something connected to it.\n\nStep 3: <Color:255,80,80,255>Observe and receive inspiration to obtain a Secret Technique<Color:Default>\nWhen you are in the right spot, a \"Look\" prompt will appear in the\ntop-right corner of the screen. Then press <Sign:D> to begin the Revelation.\nIf you <Color:255,255,0,255>recognize the critical moments<Color:Default> and <Color:255,255,0,255>grasp the right inspiration within<Color:Default>\n<Color:255,255,0,255>your soul<Color:Default>, the name of a secret technique will emerge from the darkness...",
+      "pl": "Etap 1: <Color:255,80,80,255>Pozyskaj obraz<Color:Default>\nObrazy można zdobyć jako dary, nagrody lub w inny sposób.\n\nEtap 2: <Color:255,80,80,255>Znajdź temat obrazu<Color:Default>\nPo zdobyciu obrazu poszukaj <Color:255,255,0,255>czegoś z nim ściśle związanego<Color:Default>.\nJeśli obraz przedstawia pospolite zwierzę, po prostu go poszukaj.\nJeśli jednak obraz przedstawia mityczne stworzenie lub tajemniczy przedmiot,\nmoże będziesz musiał szukać daleko i szeroko czegoś z nim powiązanego.\n\nEtap 3: <Color:255,80,80,255>Obserwuj i czerp natchnienie, aby uzyskać Tajną Technikę<Color:Default>\nW odpowiednim miejscu na górnym prawym rogu ekranu pojawi się\npowiadomienie „Spójrz”. Następnie naciśnij <Sign:D>, aby rozpocząć Objawienie.\nJeśli <Color:255,255,0,255>rozpoznasz kluczowe momenty<Color:Default> i <Color:255,255,0,255>pojmiesz właściwe natchnienie<Color:Default>\n<Color:255,255,0,255>w swojej duszy<Color:Default>, z ciemności wyłoni się nazwa Tajnej Techniki..."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 21,
+      "flg": 0,
+      "en": "Equipping an odachi grants tremendous defensive power at the\ncost of its weight.\n\nGuarding with <Sign:6> will block all frontal attacks except those made with\ncomparable weapons. Be warned, however, that it cannot protect against\nexplosives and fire attacks.\n\nOdachi also destroy obstacles far more quickly than other weapons.\n\nStaying adaptive and switching weapons as the situation demands is key\nto surviving on the battlefield.",
+      "pl": "Wyposażenie odachi zapewnia ogromną siłę obrony kosztem jej wagi.\n\nBlokowanie <Sign:6> zatrzyma wszystkie frontalne ataki, z wyjątkiem tych\nzadawanych porównywalną bronią. Uważaj jednak, nie ochroni cię to\nprzed wybuchami i atakami ogniem.\n\nOdachi niszczą również przeszkody znacznie szybciej niż inna broń.\n\nKluczem do przetrwania na polu bitwy jest dostosowywanie się i zmiana\nbroń w zależności od sytuacji."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 22,
+      "flg": 0,
+      "en": "<Color:255,80,80,255>Tempering<Color:Default>: Strengthening a sword at a blacksmith.\nTempering a sword appends \"+1\" to its name, tempering it again yields \"+2\",\ntempering it a third time yields \"+3\", and so on... until the sword reaches\nits \"EX\" form, where it cannot be tempered any further.\nSome swords may reach their \"EX\" forms after just one tempering, and\nothers may be unable to be tempered at all.\n\n<Color:255,80,80,255>Forging<Color:Default>: Creating a new sword using a base weapon and materials.\nIf a lost technique is needed to forge a sword, a <Color:255,255,0,255>Forging Guide<Color:Default> containing\nthe requisite instructions is also needed.\n\nThese processes are limited to metal weapons, including tachi, kodachi,\nodachi, and kanabo. Speak to the Blacksmith in Rakugai to learn more.",
+      "pl": "<Color:255,80,80,255>Wzmacnianie<Color:Default>: Wzmocnienie miecza u kowala.\nWzmocnienie miecza dodaje „+1” do jego nazwy, kolejne wzmocnienie daje\n„+2”, trzecie wzmocnienie daje „+3” i tak dalej... aż miecz osiągnie\nformę „EX”, gdzie nie można go już wzmocnić.\nNiektóre miecze mogą osiągnąć formę „EX” już po jednym wzmocnieniu,\na inne w ogóle nie można wzmocnić.\n\n<Color:255,80,80,255>Kucie<Color:Default>: Tworzenie nowego miecza przy użyciu podstawowej broni\ni materiałów.\nJeśli do wykucia miecza potrzebna jest utracona technika, potrzebny\njest również <Color:255,255,0,255>Przewodnik Kucia<Color:Default> zawierający wymagane instrukcje.\n\nTe procesy dotyczą wyłącznie broni metalowej, w tym tachi, kodachi,\nodachi i kanabo. Porozmawiaj z Kowalem w Rakugai, aby dowiedzieć\nsię więcej."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 23,
+      "flg": 0,
+      "en": "Certain combinations of swords will grant increased Attack, Force, and Speed\nwhen wielded as a pair.\nThese special sets are called <Color:255,255,0,255>Dual Sword Combinations<Color:Default>.\n\nA clear indicator of a <Color:255,255,0,255>Dual Sword Combination<Color:Default> is when the tachi and kodachi\n<Color:255,255,0,255>bear the same name<Color:Default>. There are also combinations where the names appear\n<Color:255,255,0,255>very similar<Color:Default> or are <Color:255,255,0,255>polar opposites<Color:Default>.\n\nIf a single <Color:255,255,0,255>Forging Guide<Color:Default> contains instructions for both a tachi and kodachi,\nit is likely they form a <Color:255,255,0,255>Dual Sword Combination<Color:Default>.\nCarefully examine the weapon names on the <Color:255,255,0,255>Equipment<Color:Default> page for clues if the\npossible combinations are not clear from the <Color:255,255,0,255>Forging Guide<Color:Default>.",
+      "pl": "Niektóre kombinacje mieczy zapewnią zwiększoną siłę ataku, siłę\ni szybkość podczas używania ich w parze.\nTe specjalne zestawy nazywane są <Color:255,255,0,255>Kombinacjami Dwóch Mieczy<Color:Default>.\n\nOznaczeniem <Color:255,255,0,255>Kombinacji Dwóch Mieczy<Color:Default> jest sytuacja, gdy tachi i kodachi\n<Color:255,255,0,255>mają tę samą nazwę<Color:Default>. Istnieją również kombinacje, w których nazwy\nwydają się <Color:255,255,0,255>bardzo podobne<Color:Default> lub są <Color:255,255,0,255>biegunowo przeciwne<Color:Default>.\n\nJeśli jeden <Color:255,255,0,255>Przewodnik Kucia<Color:Default> zawiera instrukcje zarówno dla tachi, jak\ni kodachi, prawdopodobnie tworzą one <Color:255,255,0,255>Kombinację Dwóch Mieczy<Color:Default>.\nUważnie sprawdź nazwy broni na stronie <Color:255,255,0,255>Wyposażenia<Color:Default> pod kątem wskazówek,\njeśli możliwe kombinacje nie są jasne z <Color:255,255,0,255>Przewodnika Kucia<Color:Default>."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 24,
+      "flg": 0,
+      "en": "You may encounter <Color:255,255,0,255>flashing objects<Color:Default> during battle sequences.\nThis indicates the objects <Color:255,255,0,255>can be destroyed with weapon attacks<Color:Default>.\n\nWhen you approach these <Color:255,255,0,255>destructible objects<Color:Default>, most commonly chains\nand barriers, their <Color:255,255,0,255>name and remaining durability<Color:Default> will be displayed in the\nbottom-right corner of the screen.\n\nAttacking with odachi and other large weapons will destroy these objects\nquicker than if you were to attack with regular weapons. Keep this in mind.\n\nIt may be fairly obvious, but unarmed attacks cannot destroy them.",
+      "pl": "Podczas sekwencji bitewnych możesz natrafić na <Color:255,255,0,255>migoczące obiekty<Color:Default>.\nOznacza to, że obiekty te <Color:255,255,0,255>można zniszczyć atakami bronią<Color:Default>.\n\nKiedy zbliżysz się do tych <Color:255,255,0,255>niszczalnych obiektów<Color:Default>, najczęściej łańcuchów i barier, ich <Color:255,255,0,255>nazwa oraz pozostała wytrzymałość<Color:Default> zostaną wyświetlone w\nprawym dolnym rogu ekranu.\n\nAtakowanie odachi i innej dużej broni zniszczy te obiekty\nszybciej niż atakowanie zwykłą bronią. Miej to na uwadze.\n\nMoże to być oczywiste, ale ataki bez broni nie są w stanie ich zniszczyć."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 25,
+      "flg": 0,
+      "en": "Step 1: Collect a <Color:255,255,0,255>wanted poster<Color:Default> from the <Color:255,255,0,255>Banya's Notice Board<Color:Default>.\nStep 2: Go to the <Color:255,255,0,255>wanted man's location<Color:Default> stated on the poster.\nStep 3: Capture the wanted man.\nStep 4: Collect your bounty or other rewards, and return to Step 1!\n\nNote 1:\nIf you head to the wanted man's location at the wrong time of day,\nyou won't find him.\n\nNote 2:\nTo \"capture a wanted man alive\", you must <Color:255,255,0,255>deliver the final blow unarmed<Color:Default>.\nUsing weapons or other means to incapacitate them will not suffice.",
+      "pl": "Krok 1: Zbierz <Color:255,255,0,255>poszukiwany list<Color:Default> z <Color:255,255,0,255>Tablicy Ogłoszeń Banyi<Color:Default>.\nKrok 2: Udaj się w miejsce <Color:255,255,0,255>poszukiwanego mężczyzny<Color:Default> podane na liście.\nKrok 3: Uchwyć poszukiwanego mężczyznę.\nKrok 4: Zbierz nagrodę lub inne nagrody i wróć do kroku 1!\n\nUwaga 1:\nJeśli udasz się w miejsce poszukiwanego mężczyzny o złej porze dnia,\nnie go znajdziesz.\n\nUwaga 2:\nAby „uchwycić poszukiwanego mężczyznę żywego”, musisz <Color:255,255,0,255>zadać ostateczny\ncios bez broni<Color:Default>.\nUżycie broni lub innych środków do unieruchomienia go nie wystarczy."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 26,
+      "flg": 0,
+      "en": "Doshin are officers who patrol and police Rakugai.\nThey will pursue and apprehend anyone they find suspicious.\n\nNo matter how confident you are in your abilities, you should never\nchallenge a doshin. Defeating them yields neither experience nor items,\nso fighting one will only waste your time.\n\nYou should always outrun them or flee Rakugai altogether.\n\nDoshin patrol only the outskirts of Rakugai.\nTheir locations are also shown on the <Color:255,255,0,255>minimap<Color:Default>, so be sure to check it.",
+      "pl": "Doshin to oficerowie, którzy patrolują i pilnują porządku w Rakugai.\nŚcigają i aresztują każdego, kogo uznają za podejrzanego.\n\nNiezależnie od tego, jak bardzo jesteś pewny swoich umiejętności,\nnie powinieneś nigdy rzucać wyzwania doshinowi. Pokonanie go nie\ndaje doświadczenia ani przedmiotów, więc walka z nim to strata czasu.\n\nZawsze uciekaj przed nimi lub opuść Rakugai.\n\nDoshin patrolują tylko obrzeża Rakugai.\nIch lokalizacje są również wyświetlane na <Color:255,255,0,255>mini-mapie<Color:Default>, więc upewnij\nsię, że ją sprawdzisz."
+    },
+    {
+      "col": 2,
+      "col_name": "説明文",
+      "idx": 27,
+      "flg": 0,
+      "en": "It goes without saying that bombs must be handled with extreme care.\nTherefore, it would be wise to note the instructions listed below.\n\n※ Bombs should only be used to destroy obstacles that block your path\n　 which cannot be broken with ordinary attacks.\n\n※ While carrying a bomb on your back, press <Sign:33> to place it at your feet\n　 and light its fuse. Once lit, you will certainly be caught in the blast\n　 if you remain nearby, so you should <Color:255,255,0,255>leave the area quickly<Color:Default>.\n\n※ Naturally, coming into contact with <Color:255,255,0,255>torches<Color:Default>, <Color:255,255,0,255>fire arrows<Color:Default>, <Color:255,255,0,255>or any other<Color:Default>\n　 <Color:255,255,0,255>source of fire<Color:Default> will ignite the bomb and cause it to explode. Fire arrows\n　 can likely be blocked with <Color:255,255,0,255>proper defense.<Color:Default>",
+      "pl": "Nie trzeba dodawać, że z bombami należy obchodzić się nadzwyczaj ostrożnie.\nWarto zatem zapamiętać poniższe wskazówki.\n\n※ Bomby służą wyłącznie do niszczenia przeszkód blokujących drogę,\n　 których nie da się rozbić zwykłymi atakami.\n\n※ Niosąc bombę na plecach, naciśnij <Sign:33>, aby położyć ją pod nogami\n　 i podpalić lont. Gdy już płonie, wybuch na pewno cię dosięgnie,\n　 więc musisz <Color:255,255,0,255>szybko opuścić to miejsce<Color:Default>.\n\n※ Oczywiście kontakt z <Color:255,255,0,255>pochodniami<Color:Default>, <Color:255,255,0,255>ognistymi strzałami<Color:Default> lub <Color:255,255,0,255>innym<Color:Default>\n　 <Color:255,255,0,255>źródłem ognia<Color:Default> natychmiast zdetonuje bombę. Ogniste strzały\n　 można jednak zablokować <Color:255,255,0,255>odpowiednią gardą<Color:Default>."
+    }
+  ]
+}

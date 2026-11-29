@@ -1,0 +1,150 @@
+{
+  "file": "uid000204f8.msg",
+  "speakers_hint": [
+    "Samurai",
+    "StandM",
+    "Kiryu",
+    "Yayoi",
+    "01020535",
+    "0102059a",
+    "0102059b",
+    "dummy"
+  ],
+  "line_count": 19,
+  "word_count": 235,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ow-ow-ow~!\nWhat are you doing, Tatsuya-san!?",
+      "pl": "Au~! \nCo ty robisz, Tatsuya-san?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Cut the crap. I read Yayoi's letter.\nYou were going to kill her in revenge for rejecting you, weren't you?",
+      "pl": "Dość tego. Przeczytałem list Yayoi.\nChciałeś ją zabić w zemście za odrzucenie, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Huh!? N-No, you've got it all wrong!\nI'm the one who sent that letter!",
+      "pl": "Co?! N-Nie, wszystko się pomyliło!\nTo ja wysłałem ten list!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Goodness me...\nHe really slammed you down hard, didn't he?\nAre you all right? Did you break anything?",
+      "pl": "Och, Boże…\nNaprawdę cię mocno potraktował, co?\nNic ci nie złamało?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "W-What the...?",
+      "pl": "C-Co…?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...I'm sorry, but what's going on here?",
+      "pl": "...Przepraszam, ale co tu się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Well, that's the thing. I found out he's been chasing after a girl\nfrom another shop. So I got mad and... wanted to give him a\nlittle... punishment... You know how it is, right?",
+      "pl": "No więc, sprawa wygląda tak. Dowiedziałem się, że gania za\npanną z innego domu. Wkurzyłem się i… chciałem go trochę\nukarać… Wiesz, jak to jest, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "What do you mean, \"right\"!?\nI thought I was going to die!",
+      "pl": "Co masz na myśli przez „prawda”!?\nMyślałem, że umrę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "...So the letter didn't say \"Yayoi will be murdered,\" it actually said\n\"Yayoi is going to murder me\"...",
+      "pl": "...Czyli w liście nie było napisane „Yayoi zostanie\nzamordowana”, a tak naprawdę „Yayoi zamierza mnie\nzamordować”..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I-I'm sorry. I was in a panic when I wrote it.\nI didn't pay attention to my wording.",
+      "pl": "P-Przepraszam. Byłem w panice, kiedy to pisałem.\nNie zwróciłem uwagi na dobór słów."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I was so happy when you came to rescue me that I couldn't help\nbut run over to you, but then you suddenly attacked me...",
+      "pl": "Byłem tak szczęśliwy, że przyszedłeś mnie uratować, że nie\nmogłem się powstrzymać i pobiegłem do ciebie, a potem\nnagle na mnie zaatakowałeś…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...That was your happy face?",
+      "pl": "...To była twoja szczęśliwa twarz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "I'm so sorry, Tatsuya-han...\nBut I gotta say, you did a great job beating him up.\nIt was very satisfying.",
+      "pl": "Bardzo przepraszam, Tatsuya-han…\nAle muszę przyznać, świetnie go potłukłeś.\nTo było bardzo satysfakcjonujące."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Allow me to pay you for the job on his behalf.\nHere you go.",
+      "pl": "Pozwól, że zapłacę ci za to w jego imieniu.\nProszę bardzo."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got <Color:255,255,200,255>5,000文<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>5,000文<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Right, let's go!\nConsider this a lesson never to cheat on me again!",
+      "pl": "Dobrze, ruszajmy!\nNiech to będzie lekcja – więcej mnie nie zdradzaj!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Y-Yes...",
+      "pl": "T-Tak…"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got 1,000 EXP.",
+      "pl": "Otrzymałeś 1000 EXP."
+    }
+  ]
+}

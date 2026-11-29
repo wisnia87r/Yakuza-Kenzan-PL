@@ -1,0 +1,234 @@
+{
+  "file": "uid00b001c0.msg",
+  "speakers_hint": [
+    "Shirayuki"
+  ],
+  "line_count": 32,
+  "word_count": 166,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thanks for comin', Kiryu-han ⑮",
+      "pl": "Dzięki, że przyszedłeś, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "It didn't take ya long at all ⑮\nI'm so happy... ⑮",
+      "pl": "Nie zwlekałeś ani chwili ⑮\nJestem bardzo szczęśliwa... ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "So, where are ya takin' me?",
+      "pl": "Więc dokąd mnie zabierasz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "A ryotei?\nSounds good.",
+      "pl": "Ryotei?\nBrzmi dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Hatsukaze Kitchen?\nSounds good.",
+      "pl": "Kuchnia Hatsukaze?\nBrzmi dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I was just startin' to get hungry too ⑮",
+      "pl": "Ja też właśnie zgłodniałam ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Sushi?\nHmm... I'm not really in the mood for sushi...",
+      "pl": "Sushi?\nHmm... jakoś nie mam na nie ochoty..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Arigataya?\nHm, all right then.",
+      "pl": "Arigataya?\nHm, niech będzie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hi, Kiryu-han ⑮\nYou came to see me after all ⑮",
+      "pl": "Witaj, Kiryu-han ⑮\nNo proszę, jednak przyszedłeś ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'll be in your care today.",
+      "pl": "Dziś będę cię prosić o pomoc."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "So, where are ya takin' me?",
+      "pl": "Więc dokąd mnie zabierasz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "A ryotei?\nSounds good.",
+      "pl": "Ryotei?\nBrzmi dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Hatsukaze Kitchen?\nSounds good.",
+      "pl": "Kuchnia Hatsukaze?\nBrzmi nieźle."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "I was just startin' to get hungry too ⑮",
+      "pl": "Ja też właśnie zgłodniałam ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Sushi?\nHmm... I'm not really in the mood for sushi...",
+      "pl": "Sushi?\nHmm... jakoś nie mam ochoty na sushi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 16,
+      "en": "Arigataya?\nHm, all right then.",
+      "pl": "Arigataya?\nHm, niech będzie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Well then, shall we go?",
+      "pl": "No dobrze, ruszajmy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Koyoro Ryotei",
+      "pl": "Koyoro Ryotei"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hatsukaze Kitchen",
+      "pl": "Kuchnia Hatsukaze"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Sushi Ginya",
+      "pl": "Sushi Ginya"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Arigataya Market",
+      "pl": "Arigataya Market"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Koyoro Ryotei",
+      "pl": "Koyoro Ryotei"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Hatsukaze Kitchen",
+      "pl": "Kuchnia Hatsukaze"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Sushi Ginya",
+      "pl": "Sushi Ginya"
+    },
+    {
+      "g": 2,
+      "s": 3,
+      "m": 0,
+      "en": "Arigataya Market",
+      "pl": "Arigataya Market"
+    }
+  ]
+}

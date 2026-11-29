@@ -1,0 +1,376 @@
+{
+  "file": "uid017c03c5.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 52,
+  "word_count": 504,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well, just as I expected of you.\nYou've got the same spirit as Honda Tadakatsu of old...",
+      "pl": "No cóż, dokładnie tak, jak się spodziewałem.\nMasz ten sam duch co Honda Tadakatsu za dawnych\nczasów..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Look, old man, can you just tell me who you are?",
+      "pl": "Posłuchaj, starcze, czy możesz mi wreszcie powiedzieć,\nkim jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Those men earlier weren't just ordinary ronin.\nThey were highly skilled swordsmen.",
+      "pl": "Ci mężczyźni wcześniej nie byli zwykłymi roninami.\nByli wybitnymi mistrzami miecza."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Why were they after you?",
+      "pl": "Dlaczego oni cię ścigali?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hmm... Well.\nI don't remember, maybe I borrowed some money or something?",
+      "pl": "Hmm... Cóż.\nNie pamiętam, może gdzieś się zadłużyłem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Hahahaha...!",
+      "pl": "Hahahaha...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "This is no laughing matter!\nIf I wasn't with you, you'd be dead!",
+      "pl": "To nie czas na żarty!\nGdybym nie był z tobą, już byś nie żył!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Of course... I'm glad I had you with me.\nIt was the right decision to hire you.\nHahahaha!",
+      "pl": "Oczywiście... Cieszę się, że mnie wynająłeś.\nTo była dobra decyzja.\nHahahaha!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Anyway, the sun's starting to set.\nLet's head to Gion now.",
+      "pl": "Tak czy inaczej, słońce zaczyna zachodzić.\nPójdźmy teraz do Gion."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "What!? I can't believe I lost!!",
+      "pl": "Co!? Nie mogę uwierzyć, że przegrałem!!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You'd make quite a good military strategist!\nWell played.",
+      "pl": "Mógłbyś być całkiem niezłym strategiem wojskowym!\nDobrze zagrane."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Hahaha!\nThat was a good match!",
+      "pl": "Hahaha!\nTo była dobra partia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Hahahaha.\nVictory is truly a splendid feeling!",
+      "pl": "Hahahaha.\nZwycięstwo to naprawdę wspaniałe uczucie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Hmm...\nI can't believe I lost...",
+      "pl": "Hmm...\nNie mogę uwierzyć, że przegrałem..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "I've never lost to any of my vassals...\n*mutters*...",
+      "pl": "Nigdy nie przegrałem z żadnym ze swoich wasali...\n*mruczy*..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Hahahaha!\nYou were no match for me after all!\nI should have known!",
+      "pl": "Hahahaha!\nNie miałeś ze mną szans! Wiedziałem to!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Phew! I'm stuffed.\nWhy don't we play a game to work off that meal?",
+      "pl": "Uff! Jestem najedzony.\nMoże zagramy w coś, żeby to strawić?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You still want to go somewhere else?",
+      "pl": "Nadal chcesz gdzieś iść?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "I'm quite fond of shogi.\nWhy don't we play a round?",
+      "pl": "Bardzo lubię shogi.\nZagrajmy partię?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I guess there's no way I can refuse...",
+      "pl": "Wygląda na to, że nie mam wyboru..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Hmm... I'm starting to get hungry again.",
+      "pl": "Hmm... znowu zaczyna mnie głód doskwierać."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Of course! You can't go to Kansai without trying some udon!\nLet's go eat some!",
+      "pl": "Oczywiście! Nie można być w Kansai, nie spróbując udonu!\nChodźmy coś zjeść!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "Whoa! That was amazing!\nMy heart's still racing from the excitement!",
+      "pl": "O rany! To było niesamowite!\nSerce mi wciąż bije od emocji!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 4,
+      "en": "I was hoping to see the snake woman...\nWell, I guess what we saw was pretty interesting too.",
+      "pl": "Miałem nadzieję zobaczyć kobietę-węża...\nNo cóż, to, co zobaczyliśmy, też było całkiem\ninteresujące."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Wow...\nYou're quite the swordsman, Kiryu-dono.",
+      "pl": "Wow...\nPan jest naprawdę znakomitym szermierzem, Kiryu-dono."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "...Listen old man, what did you do to get men like that coming\nafter you?",
+      "pl": "...Posłuchaj, staruszku, co zrobiłeś, że tacy ludzie cię\nścigają?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "Eh? I haven't got a clue.",
+      "pl": "E? Nie mam pojęcia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "A-Anyway, forget about what just happened...\nI want to see the sights! Now then, where are we off to next?\nHahahaha.",
+      "pl": "A-A tak, zapomnijmy o tym, co się stało...\nChcę zwiedzać! No więc, dokąd teraz zmierzamy?\nHahahaha."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Hey, you could've been killed back there!\nHow can you be so carefree...",
+      "pl": "Mógłbyś przecież zginąć! Jak możesz być taki\nbeztroski..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "I've got it!",
+      "pl": "Już wiem!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "I hear there's misemono shows in Kyo!\nCome on! Let's go see one!",
+      "pl": "Słyszałem, że w Kioto odbywają się występy misemono!\nChodźmy na jeden!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "...Good grief...",
+      "pl": "...Boże uchowaj..."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 5,
+      "en": "Hehehe! I won!\nLooks like you did well, too!",
+      "pl": "Hehehe! Wygrałem!\nWygląda na to, że i tobie poszło całkiem nieźle!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 7,
+      "en": "Hehehe! I won!",
+      "pl": "Hehehe! Wygrałem!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 8,
+      "en": "Looks like you didn't win anything.\nOh well, victory is just a matter of luck.\nDon't worry about it.",
+      "pl": "Wygląda na to, że nic nie wygrałeś.\nNo cóż, zwycięstwo to kwestia szczęścia.\nNie przejmuj się."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 10,
+      "en": "Hmm......",
+      "pl": "Hmm......"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 11,
+      "en": "Why are you the only one winning?\nWhat a boring game!",
+      "pl": "Dlaczego tylko ty wygrywasz?\nCo za nudna gra!"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 12,
+      "en": "What?\nThe game's over already? ...How boring.",
+      "pl": "Co? Gra już się skończyła? ...Jakie znudzenie."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Well then. How about some entertainment?\nWhat do you like to do for fun?",
+      "pl": "W takim razie, co powiesz na jakąś rozrywkę?\nCo lubisz robić dla zabawy?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 1,
+      "en": "...I guess the only thing I really do is gambling.",
+      "pl": "...Wydaje się, że jedyne, co robię, to hazard."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 2,
+      "en": "Gambling, huh...\n...So you're a gambler, then?",
+      "pl": "Hazard, powiadasz...\n...Czyli jesteś hazardzistą?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 3,
+      "en": "No, I wouldn't say that...",
+      "pl": "Nie, nie powiedziałbym..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 4,
+      "en": "Well all right.\nLet's go gamble!",
+      "pl": "No dobrze, niech będzie.\nPójdźmy zagrać!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 5,
+      "en": "Do you like gambling?",
+      "pl": "Lubisz hazard?"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 6,
+      "en": "I've never done it before, but...\nThis could be a good chance to see how the common people live...\nN-No! Never mind! Forget I said anything!",
+      "pl": "Nigdy wcześniej tego nie robiłem, ale... Może to dobra okazja,\nby zobaczyć, jak żyją zwykli ludzie... N-Nie! Zapomnij o tym!\nUdawaj, że nic nie powiedziałem!"
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 7,
+      "en": "...?",
+      "pl": "...?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Listen, I don't mind showing you around Kyo, but I'm going to\nneed payment.",
+      "pl": "Posłuchaj, nie mam nic przeciwko pokazaniu ci Kioto, ale\nbędę\npotrzebował zapłaty."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 1,
+      "en": "Ho ho! Don't worry.\nYou'll be well rewarded.",
+      "pl": "Ho ho! Nie martw się.\nCzekają cię sowite nagrody."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 2,
+      "en": "Well, going by his appearance, he probably does have money...",
+      "pl": "Hm, sądząc po jego wyglądzie, pewnie ma pieniądze..."
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 3,
+      "en": "Now, where will you be taking me?",
+      "pl": "A dokąd mnie zabierzesz?"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 4,
+      "en": "...Actually, let's grab a bite to eat first.\nI'd love to eat some tasty dango.",
+      "pl": "...Właściwie, może najpierw coś zjedzmy.\nChętnie spróbowałbym pysznego dango."
+    }
+  ]
+}

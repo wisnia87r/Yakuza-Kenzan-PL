@@ -1,0 +1,25 @@
+{
+  "file": "uid008305a2.msg",
+  "speakers_hint": [
+    "Shinkichi",
+    "dummy"
+  ],
+  "line_count": 2,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "How about a... Oh, whoops!\nLooks like I'm all sold out!\nAh, sorry about that, folks!",
+      "pl": "Coś bym wam zaproponował... Ojej, przepraszam!\nWygląda na to, że wszystko już się rozeszło!\nPrzepraszam, państwo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Well, I'm off to gather some news!\nI can smell trouble in the air......!",
+      "pl": "No to idę poszukać nowinek!\nW powietrzu czuję kłopoty...!"
+    }
+  ]
+}

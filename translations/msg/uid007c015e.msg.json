@@ -1,0 +1,67 @@
+{
+  "file": "uid007c015e.msg",
+  "speakers_hint": [
+    "Bandit",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 85,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Eeek! W-What the hell are ya...!",
+      "pl": "Aaa! C-Co ty...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Where's Shishido Baiken!?",
+      "pl": "Gdzie jest Shishido Baiken?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "H-He's further inside...",
+      "pl": "J-Jest dalej w środku..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Get that gate open, now!",
+      "pl": "Otwórz tę bramę, natychmiast!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I-I can't do that.\nIf ya really wanna get through, you'll hafta cut the chain...",
+      "pl": "N-Nie mogę tego zrobić.\nJeśli naprawdę chcesz przejść, musisz przerwać łańcuch..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You may encounter <Color:255,255,0,255>flashing objects<Color:Default> during battle sequences.\nThis indicates they can be <Color:255,255,0,255>destroyed using a weapon<Color:Default>.",
+      "pl": "Podczas sekwencji walki możesz natrafić na <Color:255,255,0,255>migoczące\nobiekty<Color:Default>.\nWskazuje to, że można je <Color:255,255,0,255>zniszczyć bronią<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "They are especially vulnerable to attacks from <Color:255,255,0,255>large weapons<Color:Default>\nlike odachi and other types of greatswords.",
+      "pl": "Są szczególnie podatne na ataki z <Color:255,255,0,255>dużej broni<Color:Default>\ntakiej jak odachi i inne miecze dwuręczne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "When approaching such <Color:255,255,0,255>destructible objects<Color:Default>, their name and\nremaining durability will be displayed in the bottom-right corner\nof the screen.",
+      "pl": "Zbliżając się do takich <Color:255,255,0,255>obiektów do zniszczenia<Color:Default>, ich nazwa\ni pozostała wytrzymałość zostaną wyświetlone w prawym dolnym\nrogu ekranu."
+    }
+  ]
+}

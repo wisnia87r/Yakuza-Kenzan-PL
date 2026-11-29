@@ -1,0 +1,32 @@
+{
+  "file": "uid0002014d.msg",
+  "speakers_hint": [
+    "Arigataya Regular",
+    "Hungry Man"
+  ],
+  "line_count": 3,
+  "word_count": 17,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Wow! Arigataya has everything!",
+      "pl": "Och! Arigataya ma wszystko, czego tylko dusza zapragnie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Why don't we go grab some dango?",
+      "pl": "Może skoczymy po dango?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "C'mon, manju are just as good...",
+      "pl": "No weź, manju są równie dobre..."
+    }
+  ]
+}

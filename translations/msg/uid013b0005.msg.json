@@ -1,0 +1,48 @@
+{
+  "file": "uid013b0005.msg",
+  "speakers_hint": [
+    "Cho-han",
+    "Guessing the Number on One Die",
+    "Guessing the Numbers on Both Dice",
+    "Playing Against the House"
+  ],
+  "line_count": 5,
+  "word_count": 153,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Cho-han is a gambling game where players predict whether\nthe sum of a pair of rolled dice will be odd or even.",
+      "pl": "Cho-han to gra hazardowa, w której gracze obstawiają,\nczy suma wyrzuconych kości będzie nieparzysta, czy\nparzysta."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The payout is based on how much you and the other players\nwagered.",
+      "pl": "Wypłata zależy od tego, ile ty i inni gracze postawili."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "You can bet on what number will show on one of the two dice.\nIf you guess right, you can earn even more tags than by simply\nguessing odd or even.",
+      "pl": "Możesz też obstawiać, jaka liczba wypadnie na jednej\nz kości. Jeśli zgadniesz, możesz wygrać więcej żetonów niż\nobstawiając po prostu parzystość lub nieparzystość."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You can also bet on which numbers will show on both dice.\nIf you guess right, you get all of the money in the current pot.\n\nHowever, you must wager at least 20％ of the betting limit in\norder to make your bet.",
+      "pl": "Możesz także obstawiać, jakie liczby wypadną na obu\nkościach. Jeśli zgadniesz, zgarniasz całą pulę w obecnym\nrozdaniu.\n\nJednak musisz postawić co najmniej 20% limitu zakładu, aby\ndokonać obstawy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "After winning a bet, you can risk your current winnings in a\none-on-one game against the house.\n\nWhen playing the bet, you will guess either odd or even.\nGuess right, and you win double the tags you wagered.\nUp to five rolls are possible.",
+      "pl": "Po wygranej możesz zaryzykować obecne wygrane\nw pojedynczej grze przeciwko kasynu.\n\nW trakcie gry obstawiasz, czy suma będzie parzysta, czy\nnieparzysta. Jeśli zgadniesz, wygrywasz podwójną kwotę\npostawionych żetonów. Możliwe jest do pięciu rund."
+    }
+  ]
+}

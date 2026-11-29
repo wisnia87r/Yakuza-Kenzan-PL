@@ -1,0 +1,66 @@
+{
+  "file": "uid00100005.msg",
+  "speakers_hint": [
+    "test"
+  ],
+  "line_count": 8,
+  "word_count": 8,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid00100005.msg一枚絵テスト",
+      "pl": "Test obrazu"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "uid00100005.msg表示",
+      "pl": "Pokaż"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "uid00100005.msg非表示",
+      "pl": "Ukryj"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "uid00100005.msgクロスフェードテスト",
+      "pl": "Test przejścia"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "uid00100005.msg同じ絵だけど２枚目",
+      "pl": "Ten sam obraz, ale drugi"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "uid00100005.msg非表示",
+      "pl": "Ukryj"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "uid00100005.msgテロップ縦3倍",
+      "pl": "Napisy — wysokość potrójna"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "uid00100005.msg非表示",
+      "pl": "Ukryj"
+    }
+  ]
+}

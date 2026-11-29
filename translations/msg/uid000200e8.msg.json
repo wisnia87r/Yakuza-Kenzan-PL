@@ -1,0 +1,25 @@
+{
+  "file": "uid000200e8.msg",
+  "speakers_hint": [
+    "Troublemaker",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 13,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh...",
+      "pl": "Ugh..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Now stop resisting and come with me to the old man's place.",
+      "pl": "Przestań się opierać i chodź ze mną do starego."
+    }
+  ]
+}

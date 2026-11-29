@@ -1,0 +1,55 @@
+{
+  "file": "uid01020539.msg",
+  "speakers_hint": [
+    "Ronin",
+    "Kiryu",
+    "Roshu",
+    "0"
+  ],
+  "line_count": 6,
+  "word_count": 37,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... Damn you...",
+      "pl": "Ugh... Cholera..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Phew, 2両 just for one guy.\nThat was easy.",
+      "pl": "Uff, 2 ryo za jednego typa.\nTo było łatwe."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Hm? Who said there was only one?",
+      "pl": "Hm? Kto powiedział, że tylko jednego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "We're not out of the woods yet~!\nI'll leave you to it again. I'll be inside.",
+      "pl": "Jeszcze nie jesteśmy bezpieczni~!\nZostawiam cię znowu. Ja wracam do środka."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "......",
+      "pl": "......"
+    }
+  ]
+}

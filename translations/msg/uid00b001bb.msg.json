@@ -1,0 +1,565 @@
+{
+  "file": "uid00b001bb.msg",
+  "speakers_hint": [
+    "Hanamaru",
+    "Kiryu",
+    "Suzukaze"
+  ],
+  "line_count": 79,
+  "word_count": 541,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Well then, let's go back.",
+      "pl": "No dobrze, wróćmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Wait a second...\nI think I'm running a bit low on money...",
+      "pl": "Poczekaj chwilę...\nWygląda na to, że trochę brakuje mi pieniędzy..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Are you joking?\nLet's go inside already.",
+      "pl": "Żartujesz?\nWejdźmy już."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Sorry...",
+      "pl": "Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "What!?\nYa came here without any money?",
+      "pl": "Co!?\nPrzyszedłeś tutaj bez pieniędzy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "You're unbelievable!",
+      "pl": "Niewiarygodne!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "I'm going home!",
+      "pl": "Idę do domu!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "(I need to have more money on me next time...)",
+      "pl": "(Następnym razem muszę mieć więcej pieniędzy...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I've always wanted this ⑮",
+      "pl": "Zawsze chciałam to ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Glad to hear it...",
+      "pl": "Cieszę się, że to słyszę..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Thanks a lot, Kiryu-han ⑮",
+      "pl": "Dziękuję bardzo, Kiryu-han ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well then, shall we head back to Azamiya?",
+      "pl": "No dobrze, to może wrócimy do Azamiyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thank you, Kiryu-han.\nI'll treasure this.",
+      "pl": "Dziękuję, Kiryu-han.\nBędę to ceniła."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 13,
+      "en": "Well then, shall we head back to Azamiya?",
+      "pl": "No dobrze, to może wrócimy do Azamiyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Kiryu-han...\nI'm not sure what to do with this...",
+      "pl": "Kiryu-han...\nNie wiem, co z tym zrobić..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Huh? Is that so?\nWell, don't worry about it, just take it.",
+      "pl": "Hmm? Naprawdę?\nNo cóż, nie martw się tym, po prostu weź to."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "...Oh, well, thanks.\nI just remembered I have to do something, so I'll be leaving.",
+      "pl": "...Och, dziękuję.\nPrzypomniałam sobie, że muszę coś załatwić, więc już idę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "Come see me again sometime.",
+      "pl": "Odwiedź mnie kiedyś ponownie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 23,
+      "en": "(She didn't like my gift...)",
+      "pl": "(Nie podobał jej się mój podarunek...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "Huh?\nKiryu-han!?",
+      "pl": "Hmm?\nKiryu-han!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "...!?",
+      "pl": "...!?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "What are you doing in a place like this?",
+      "pl": "Co ty tu robisz w takim miejscu?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 31,
+      "en": "Kiryu-han, who is this?",
+      "pl": "Kiryu-han, kto to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "I'm Suzukaze of Yumejiya.\nWhat's the deal between you two?",
+      "pl": "Jestem Suzukaze z Yumejiya.\nCo was łączy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "I'm Hanamaru of Azamiya.",
+      "pl": "Jestem Hanamaru z Azamiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "We were out shopping together and now were headin' back\nto Azamiya.",
+      "pl": "Byliśmy razem na zakupach i teraz wracamy\ndo Azamiya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Ahaha.\nKiryu-han... ya really ought to be more careful when it comes to\nyour... late-night company...",
+      "pl": "Ahaha.\nKiryu-han... naprawdę powinieneś być bardziej ostrożny\nprzy wyborze nocnego towarzystwa..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Someone might get the wrong idea.\nAfter all, you're one of my valued patrons.",
+      "pl": "Ktoś może źle to zrozumieć.\nPrzecież jesteś jednym z moich cenionych gości."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Excuse me?\nHe's my regular!\nKiryu-han, what's the meaning of this?",
+      "pl": "Co pan mówi?\nOn jest moim stałym klientem!\nKiryu-han, co to ma znaczyć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "(This isn't good...)",
+      "pl": "(To nie wygląda dobrze...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "Aren't you taking this too seriously?",
+      "pl": "Czy nie bierzesz tego zbyt poważnie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "Huh?\nToo seriously...?",
+      "pl": "Hmm?\nZbyt poważnie...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "Ahahaha.\nIt seems you're the one who's been played here!",
+      "pl": "Ahahaha.\nWygląda na to, że to ciebie nabrano!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "N-No...",
+      "pl": "N-Nie..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "If you understand, then hurry up and get goin'.\nYou're in our way.",
+      "pl": "Jeśli rozumiesz, to pospiesz się i zmykaj.\nStoisz nam na drodze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "*sob*...\nI can't believe this...",
+      "pl": "*szloch*...\nNie mogę w to uwierzyć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "You're so mean, Kiryu-han!",
+      "pl": "Jesteś taki bezwzględny, Kiryu-han!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Don't ya think that was a bit too harsh?\nShe was cryin', you know...",
+      "pl": "Czy nie uważasz, że to było trochę za ostre?\nPrzecież płakała, wiesz..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 51,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 52,
+      "en": "Ah, it's whatever.",
+      "pl": "Ech, nic z tego."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 53,
+      "en": "Well then, shall we head back to Azamiya?",
+      "pl": "No dobrze, może wrócimy do Azamiyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 54,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 56,
+      "en": "I wanted to make her jealous.",
+      "pl": "Chciałem, żeby poczuła zazdrość."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 57,
+      "en": "Huh?\nYou mean...",
+      "pl": "Co masz na myśli...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 58,
+      "en": "Ahahaha!\nOh my, Kiryu-han, you're such a bad boy~ ⑮",
+      "pl": "Ahahaha!\nOch, Kiryu-han, jesteś strasznie niegrzeczny~ ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 59,
+      "en": "You didn't have to go that far just to get my attention ⑮",
+      "pl": "Nie musiałeś aż tak daleko, żeby zwrócić na mnie uwagę ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 60,
+      "en": "I've been waiting for you to come see me.",
+      "pl": "Czekałam, aż przyjdziesz mnie zobaczyć."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 61,
+      "en": "But... what about us?",
+      "pl": "Ale... co z nami?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 62,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 63,
+      "en": "I should be getting back now.\nNext time, just come see me like always, okay? ⑮",
+      "pl": "Powinnam już wracać. Następnym razem po prostu przyjdź,\njak zawsze, dobrze? ⑮"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 64,
+      "en": "Well then, see you.",
+      "pl": "No to do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 68,
+      "en": "*sob*...\nI can't believe this...",
+      "pl": "*szloch*...\nNie mogę w to uwierzyć..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 69,
+      "en": "I really thought I was your favorite... the one you liked the most...",
+      "pl": "Naprawdę myślałam, że jestem twoją ulubienicą... tą, którą\nlubisz najbardziej..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 70,
+      "en": "I hate you!\nI don't ever want to see your face again!",
+      "pl": "Nienawidzę cię!\nNigdy więcej nie chcę widzieć twojej twarzy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 72,
+      "en": "(What a disaster...)",
+      "pl": "(Co za klops...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 76,
+      "en": "We're just old friends.",
+      "pl": "Jesteśmy po prostu starymi znajomymi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 77,
+      "en": "Hey!\nDon't you try and weasel your way out with a line like that!",
+      "pl": "Hej!\nNie próbuj się wykręcać takimi słowami!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 78,
+      "en": "Yeah!\nDon't you dare lump me in with some common Osakan girl!",
+      "pl": "Tak!\nNie waż się mnie wrzucać do jednego worka z jakimiś\ndziewuchami z Osaki!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 79,
+      "en": "Huh!?\nThe hell is this woman sayin'!?",
+      "pl": "Co!?\nCo ta kobieta gada?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 80,
+      "en": "He's spending time with me right now, so quit your shameless\npoaching!",
+      "pl": "Spędza ze mną czas, więc przestańcie z tym bezwstydnym\nnabieraniem!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 81,
+      "en": "...Both of you, calm down.",
+      "pl": "...Oboje się uspokójcie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 82,
+      "en": "This is all because you had to go and say that, Kiryu-han!",
+      "pl": "To wszystko przez ciebie, Kiryu-han, i twoje słowa!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 83,
+      "en": "I really must be getting back now, but we will\nbe having a long talk about this next time!",
+      "pl": "Naprawdę muszę już iść, ale następnym razem długo o tym\nporozmawiamy!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 84,
+      "en": "Well then, goodbye!",
+      "pl": "W takim razie, do widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 88,
+      "en": "What's her problem...?",
+      "pl": "Co jej nawala...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 89,
+      "en": "Ah... I guess I'm just that popular now...",
+      "pl": "Ach... Wygląda na to, że jestem teraz całkiem sławny..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 90,
+      "en": "What kind of excuse is that!?\nI'm the only one for you, right?",
+      "pl": "Co to za wymówka!?\nJesteś tylko moja, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 91,
+      "en": "O-Of course you are...",
+      "pl": "O-Oczywiście, że tak..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 92,
+      "en": "For crying out loud...\nYou should really keep your flirting in check.",
+      "pl": "No na miłość boską...\nPowinieneś poskromić swój flirt."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 93,
+      "en": "Well then, shall we head back to Azamiya?",
+      "pl": "W takim razie, może wrócimy do Azamiyi?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 94,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Can't we all just be friends?",
+      "pl": "Czy nie możemy się po prostu dogadać?"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I wanted to make her jealous.",
+      "pl": "Chciałem ją zdenerwować."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "We're just old friends.",
+      "pl": "Jesteśmy po prostu starymi znajomymi."
+    }
+  ]
+}

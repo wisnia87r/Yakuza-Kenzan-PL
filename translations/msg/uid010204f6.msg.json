@@ -1,0 +1,33 @@
+{
+  "file": "uid010204f6.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Samurai",
+    "0"
+  ],
+  "line_count": 3,
+  "word_count": 17,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I'm here to save you!",
+      "pl": "Przybyłem cię uratować!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ah! Wahhhhh!",
+      "pl": "Ach! Aaaaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(He's running towards me...! I have to take him down!)",
+      "pl": "(Pędzi w moją stronę...! Muszę go powstrzymać!)"
+    }
+  ]
+}

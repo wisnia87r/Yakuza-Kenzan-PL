@@ -1,0 +1,60 @@
+{
+  "file": "uid010205a1.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Passerby",
+    "Hikobei",
+    "010203f7",
+    "Hikobei's Wife",
+    "0",
+    "StandGang",
+    "010203f6",
+    "dummy"
+  ],
+  "line_count": 6,
+  "word_count": 62,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Huh? What's going on...?)",
+      "pl": "(Co...? Co się dzieje...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "P-Please stop!",
+      "pl": "P-Proszę, przestań!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Shaddap! Dumbass!!\nKeep pissin' me off and I'll kill you with this sword!\nMy \"Drunken Blade\"!",
+      "pl": "Zamknij się! Głupku!!\nJeszcze raz mnie wyprowadzisz z równowagi, a skończysz\nprzez ten miecz! Mój „Pijacki Ostrz!”"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You! What do you think you're doing!?",
+      "pl": "Ty! Co ty wyprawiasz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Stop it already!\nHow many times are you gonna pull this crap in one day!?",
+      "pl": "Dosyć tego!\nIle razy mam dziś znosić te brednie?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Tch! Oh, it's you.\nUgh... I feel sick! I need a damn drink...\nYou got saved, buddy. Hahaha!",
+      "pl": "Tch! Ach, to ty.\nUgh... źle mi się robi! Potrzebuję czegoś do picia...\nMiałeś szczęście, kolego. Hahaha!"
+    }
+  ]
+}

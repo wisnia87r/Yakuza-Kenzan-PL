@@ -1,0 +1,61 @@
+{
+  "file": "uid018305c5.msg",
+  "speakers_hint": [
+    "Father",
+    "Daughter",
+    "dummy"
+  ],
+  "line_count": 7,
+  "word_count": 70,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "If you'll allow me, Samurai-sama.\nThank ya for protectin' my daughter.",
+      "pl": "Jeśli pozwolisz, Samurai-sama.\nDziękuję za opiekę nad moją córką."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You're the reason my father is still alive, Samurai-sama.\n...Ya have my deepest gratitude.",
+      "pl": "To dzięki tobie mój ojciec wciąż żyje, Samurai-sama.\n...Jestem ci głęboko wdzięczna."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Here's the offering us villagers prepared for the ghost.\nWe all agree you should have it.",
+      "pl": "To ofiara, którą przygotowaliśmy, mieszkańcy wioski, dla\nducha. Wszyscy zgadzamy się, że powinieneś ją przyjąć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got the <Color:255,255,200,255>Village's Offering<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ofiarę Wioski<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I hope you'll be able to make use of it somehow.\nThank ya once again.",
+      "pl": "Mam nadzieję, że znajdziesz jej jakieś zastosowanie.\nRaz jeszcze dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "...Yes, thank ya again, Samurai-sama.",
+      "pl": "...Tak, dziękuję jeszcze raz, Samurai-sama."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

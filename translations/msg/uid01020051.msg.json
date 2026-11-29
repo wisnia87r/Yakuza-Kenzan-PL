@@ -1,0 +1,52 @@
+{
+  "file": "uid01020051.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(So this is the legendary waterfall...)",
+      "pl": "(Więc to legendarne wodospady...)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Throw in the <Color:255,255,200,255>Dull Iron Sword<Color:Default>?",
+      "pl": "Rzucić tam <Color:255,255,200,255>Zardzewiały Miecz<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "(...Nothing happened.)",
+      "pl": "(...Nic się nie stało.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(This was to be expected...)",
+      "pl": "(Tak się spodziewałem...)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Throw it in and see what happens.",
+      "pl": "Rzućmy go i zobaczmy, co z tego wyniknie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'd never throw away a samurai's lifeblood!",
+      "pl": "Nigdy nie pozbędę się duszy samuraja!"
+    }
+  ]
+}

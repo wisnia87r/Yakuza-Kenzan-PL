@@ -1,0 +1,432 @@
+{
+  "file": "uid007c062a.msg",
+  "speakers_hint": [
+    "Get to the Top! Become a Star!",
+    "Kiryu",
+    "0"
+  ],
+  "line_count": 60,
+  "word_count": 563,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You weren't quite at your best tonight, Kiryu-san.\nAre you feeling all right?",
+      "pl": "Nie byłeś dziś w najwyższej formie, Kiryu-san.\nCzy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Well, that's how these things go sometimes...\nLet's do our best next time!",
+      "pl": "No cóż, tak czasem bywa...\nPostaramy się dać lepszy występ następnym razem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Nicely done, Kiryu-san!\nWe attracted a huge audience this time!",
+      "pl": "Świetna robota, Kiryu-san!\nPrzyciągnęliśmy ogromną publiczność tym razem!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "We're looking forward to working with you again!",
+      "pl": "Liczymy na ponowną współpracę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Wow! That's Kiryu-san for you!\nTonight was a blowout!!",
+      "pl": "Oho! To Kiryu-san, nie ma co!\nTo był prawdziwy triumf!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "The audience and all of us were blown away!\nI hope we'll get an encore next time, Kiryu-san!",
+      "pl": "Publiczność i my wszyscy byliśmy zachwyceni!\nMam nadzieję, że dostaniemy bis następnym razem,\nKiryu-san!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Congratulations, Kiryu-san!\nYou've finally become a thousand-ryo actor!",
+      "pl": "Gratulacje, Kiryu-san!\nZostałeś aktorem wartym tysiąca ryo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "Here's a small gift from Okuni-san and the rest of us!\nPlease take it!",
+      "pl": "To mały upominek od Okuni-san i od nas wszystkich!\nProszę, przyjmij go!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "You got a <Color:255,255,200,255>Star Parasol<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Gwiezdny Parasol<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You're probably addicted to acting now, aren't you?",
+      "pl": "Prawdopodobnie wkręciłeś się w aktorstwo, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Well, you're always welcome to perform with us, Kiryu-san!\nPlease come see us again!",
+      "pl": "Zawsze będziesz mile widziany na naszej scenie, Kiryu-san!\nOdwiedź nas ponownie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh! Kiryu-san!",
+      "pl": "Och! Kiryu-san!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Will you be appearing onstage tonight!?",
+      "pl": "Czy wystąpisz dziś wieczorem na scenie?!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Delight the audience by defeating the villains using only\nyour parasol until the music ends.\n\nEach time you defeat a villain, the audience will \"tip\" you\ndepending on how stylishly you took them out.\nYour goal is to collect as much of these tips as possible.",
+      "pl": "Zachwyć publiczność, pokonując złoczyńców wyłącznie za\npomocą\nparasola, aż muzyka się skończy.\n\nZa każdego pokonanego przeciwnika publiczność „datkuje” ci\nmonety, w zależności od tego, jak stylowo to zrobiłeś.\nTwoim celem jest zebranie jak największej ilości tych\ndatków."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Maybe another time.",
+      "pl": "Może innym razem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Oh... All right. I understand.\nI'll be waiting for you!",
+      "pl": "Och... Dobrze. Rozumiem.\nBędę na ciebie czekać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yes, I'll go onstage.",
+      "pl": "Tak, wyjdę na scenę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "All right! That's the spirit!\nThe show's just about to start!\nCome, this way!",
+      "pl": "Świetnie! Taki to duch!\nWystęp zaraz się rozpocznie!\nChodź, tą drogą!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hey, you!\nWait up a moment!",
+      "pl": "Hej, ty!\nZaczekaj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You're one of those actors from before...\nDo you need something from me?",
+      "pl": "Jesteś jednym z tych aktorów sprzed chwili...\nPotrzebujesz czegoś?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "No, I just wanted to thank you.",
+      "pl": "Nie, tylko chciałem ci podziękować."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Thank me? For what?",
+      "pl": "Podziękować? Za co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "You convinced Okuni-san to not give up!\nYour performance tonight inspired her.\nAnd us too, of course.",
+      "pl": "Przekonałeś Okuni-san, żeby nie rezygnowała!\nTwój występ dziś ją zainspirował.\nI nas również, oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "I see. That's good news.",
+      "pl": "Rozumiem. To dobra wiadomość."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Wow! Your acting was really impressive, and so innovative!\nI've never seen such an incredible performance in my life!",
+      "pl": "Wow! Twój występ był naprawdę imponujący i nowatorski!\nNigdy w życiu nie widziałem tak niesamowitego\nprzedstawienia!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "No, my acting was really...",
+      "pl": "Nie, moja gra była raczej..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "I'm totally in love with your acting!\nPlease tell me your name, if you don't mind!",
+      "pl": "Jestem całkowicie oczarowany twoim aktorstwem!\nCzy mógłbyś mi powiedzieć, jak masz na imię?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "......I'm Kiryu.",
+      "pl": "......Jestem Kiryu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Kiryu-san, then!\nWe're thinking of creating a play based off your performance!",
+      "pl": "Kiryu-san, zatem!\nRozważamy stworzenie sztuki opartej na twoim występie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "It'll be a fresh start for Okuni-san too.",
+      "pl": "To będzie też nowe otwarcie dla Okuni-san."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "All right. Good luck.",
+      "pl": "Dobrze. Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "Thank you!\nThe troupe plans to stay in town for a while longer.",
+      "pl": "Dziękujemy!\nTrupa planuje zostać w mieście jeszcze jakiś czas."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "Oh! Kiryu-san!\nWould you mind performing with us from time to time!?",
+      "pl": "Och! Kiryu-san!\nCzy nie zechciałbyś od czasu do czasu wystąpić z nami?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "Huh?",
+      "pl": "Huh?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I'm sure the audience would be ecstatic to see you again.\nIt would also be a great reference for creating our plays.",
+      "pl": "Jestem pewien, że publiczność byłaby zachwycona, widząc cię\nponownie. Byłoby to również świetne źródło inspiracji przy\ntworzeniu naszych sztuk."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "And I know Okuni-san would be happy to see you too!",
+      "pl": "I wiem, że Okuni-san również byłaby zadowolona, gdyby\ncię zobaczyć!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Well, I...",
+      "pl": "No cóż, ja…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "Ah! That'd be great!!\nYou can just drop in whenever you want!",
+      "pl": "Ach! To byłoby wspaniałe!\nMożesz wpaść, kiedy tylko chcesz!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Well, it's...",
+      "pl": "No cóż, to…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Kiryu-san, how's five percent of each night's sales as your fee!?\nI'll clear it with Okuni-san!",
+      "pl": "Kiryu-san, co powiesz na pięć procent od każdego\nwieczornego dochodu jako honorarium?\nPorozmawiam o tym z Okuni-san!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Well, I'm only...",
+      "pl": "No cóż, ja tylko…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Huh!? Five percent isn't enough!?\nUm... that's tricky... I can't really go higher than that...",
+      "pl": "Co!? Pięć procent to za mało!?\nEch… to trudne… Nie mogę dać więcej…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "Please consider doing it for five percent.",
+      "pl": "Proszę, rozważ to. Pięć procent powinno być\nwystarczające."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "I'm not that cheap of an actor.",
+      "pl": "Nie jestem aż takim aktorem za grosze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "Aw... Please don't be like that.",
+      "pl": "Och… Proszę, nie bądź taki."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Fine, fine...\nI get it. I'll help you.\nBut I don't need the money.",
+      "pl": "Dobrze, dobrze…\nRozumiem. Pomogę wam.\nAle nie potrzebuję pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "Huh!? We can't accept that...",
+      "pl": "Co!? Nie możemy tego przyjąć…"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "Think of it as my gift to you to help you start anew.\nI'll help you for free.",
+      "pl": "Potraktuj to jako mój prezent, żeby pomóc wam zacząć\nwszystko od nowa.\nPomogę wam za darmo."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "Really!? That would be amazing!\nWe'd be thrilled to have you!",
+      "pl": "Naprawdę!? To byłoby wspaniałe!\nBylibyśmy zachwyceni!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "Well then, whenever you're feeling up for it, just let me know!\nI'll be waiting here!",
+      "pl": "W takim razie, kiedy tylko będziesz gotów, daj mi znać!\nBędę czekał tutaj!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "Um, by \"whenever,\" I mean only at night.\nWe don't do matinees!",
+      "pl": "Ech, kiedy mówię „kiedy”, mam na myśli tylko wieczorem.\nNie gramy przedstawień popołudniowych!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "Okay, sure.",
+      "pl": "Dobrze, jasne."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Maybe another time.",
+      "pl": "Może innym razem."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I'll go onstage.",
+      "pl": "Wystąpię na scenie."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "View Tutorial",
+      "pl": "Zobacz Samouczek"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I'm not that cheap of an actor.",
+      "pl": "Nie jestem aż takim aktorem."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I don't need the money.",
+      "pl": "Nie potrzebuję pieniędzy."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I'm not that cheap of an actor.",
+      "pl": "Nie jestem aż takim aktorem."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I don't need the money.",
+      "pl": "Nie potrzebuję pieniędzy."
+    }
+  ]
+}

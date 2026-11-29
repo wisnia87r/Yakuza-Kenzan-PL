@@ -1,0 +1,39 @@
+{
+  "file": "uid0083023e.msg",
+  "speakers_hint": [
+    "Official",
+    "Daikan"
+  ],
+  "line_count": 4,
+  "word_count": 42,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Now then, it's time to announce the results.",
+      "pl": "A zatem nadszedł czas ogłosić wyniki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "The winner is... Senryoya!",
+      "pl": "Zwycięzcą jest... Senryoya!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Every shop put forth a fine effort, but Senryoya's sweets were\nsimply outstanding! I doubt anyone here will disagree.",
+      "pl": "Wszystkie sklepy włożyły w to sporo pracy, ale słodycze\nSenryoyi były\npo prostu wybitne! Wątpię, by ktoś się z tym nie zgodził."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "This concludes the competition.\nThank you all for gathering here today.",
+      "pl": "Tym samym konkurs dobiega końca.\nDziękuję wszystkim za przybycie."
+    }
+  ]
+}

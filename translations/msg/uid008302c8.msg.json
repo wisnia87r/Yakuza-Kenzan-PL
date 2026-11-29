@@ -1,0 +1,46 @@
+{
+  "file": "uid008302c8.msg",
+  "speakers_hint": [
+    "Traveler",
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 60,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "...What do you want?",
+      "pl": "...Czego chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "There's a dangerous tsujigiri on the loose in this area.\nYou'd better watch your back.",
+      "pl": "W tej okolicy grasuje niebezpieczny tsujigiri.\nLepiej uważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "...Thanks for warning me.\n...By the way, do you know who the tsujigiri is?",
+      "pl": "...Dziękuję za ostrzeżenie.\n...A wiesz może, kim jest ten tsujigiri?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "...Yeah. His name's \"Heinosuke of Karasuya.\"\nThere's a bounty on his head, so it's only a matter of time before\nhe's caught.",
+      "pl": "...Tak. Nazywa się „Heinosuke z Karasuyi”.\nNa jego głowę wyznaczono nagrodę, więc prędzej czy później\ngo złapią."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...I see. I'll be careful.",
+      "pl": "...Rozumiem. Będę ostrożny."
+    }
+  ]
+}

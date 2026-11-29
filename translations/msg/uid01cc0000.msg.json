@@ -1,0 +1,322 @@
+{
+  "file": "uid01cc0000.msg",
+  "speakers_hint": [
+    "Momochika",
+    "Asagiri",
+    "Momochika",
+    "Suzukaze",
+    "Kinuyo"
+  ],
+  "line_count": 44,
+  "word_count": 166,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Ugh, I'm exhausted!\nI give up!",
+      "pl": "Ugh, jestem wyczerpana!\nPoddaję się!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Ugh, I give up...!\nYou're so strong, Kiryu-han...",
+      "pl": "Ugh, poddaję się...! \nJesteś zbyt silny, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 7,
+      "m": 0,
+      "en": "Ugh, I'm tired...\nI give up!",
+      "pl": "Ugh, jestem zmęczona...\nPoddaję się!"
+    },
+    {
+      "g": 0,
+      "s": 8,
+      "m": 0,
+      "en": "Ugh, I lose.\nYou're so strong, Kiryu-han...",
+      "pl": "Ugh, przegrałam.\nJesteś zbyt silny, Kiryu-han..."
+    },
+    {
+      "g": 0,
+      "s": 9,
+      "m": 0,
+      "en": "I can't...\nPlease, have mercy.",
+      "pl": "Nie dam rady...\nProszę, okaż mi litość."
+    },
+    {
+      "g": 0,
+      "s": 10,
+      "m": 0,
+      "en": "You played fist (<Sign:2>) when the hakama was on the table.",
+      "pl": "Zagrałeś pięścią (<Sign:2>), gdy hakama leżała na stole."
+    },
+    {
+      "g": 0,
+      "s": 11,
+      "m": 0,
+      "en": "You played palm (<Sign:1>) when the hakama wasn't on the table.",
+      "pl": "Zagrałeś dłonią (<Sign:1>), gdy hakama nie leżała na stole."
+    },
+    {
+      "g": 0,
+      "s": 12,
+      "m": 0,
+      "en": "You held onto the hakama for more than 3 turns.",
+      "pl": "Przytrzymałeś hakama przez więcej niż 3 tury."
+    },
+    {
+      "g": 0,
+      "s": 13,
+      "m": 0,
+      "en": "You failed to make a move.",
+      "pl": "Nie wykonałeś ruchu."
+    },
+    {
+      "g": 0,
+      "s": 14,
+      "m": 0,
+      "en": "You made an incorrect move.",
+      "pl": "Wykonałeś nieprawidłowy ruch."
+    },
+    {
+      "g": 0,
+      "s": 15,
+      "m": 0,
+      "en": "You played fist (<Sign:2>) while holding the hakama.",
+      "pl": "Zagrałeś pięścią (<Sign:2>), trzymając hakama."
+    },
+    {
+      "g": 0,
+      "s": 16,
+      "m": 0,
+      "en": "You tried to pick up the hakama (<Sign:0>) when it wasn't on the table.",
+      "pl": "Próbowałeś podnieść hakama (<Sign:0>), gdy nie było ono na\nstole."
+    },
+    {
+      "g": 0,
+      "s": 17,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, jesteś gotów?"
+    },
+    {
+      "g": 0,
+      "s": 18,
+      "m": 0,
+      "en": "Would you like to play one more round?",
+      "pl": "Chcesz zagrać jeszcze jedną rundę?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice",
+      "pl": "Trening"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "(テスト)降参演出",
+      "pl": "(Test) Scena poddania się"
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "(テスト)勝利演出",
+      "pl": "(Test) Scena zwycięstwa"
+    },
+    {
+      "g": 1,
+      "s": 5,
+      "m": 0,
+      "en": "(テスト)負け演出",
+      "pl": "(Test) Scena porażki"
+    },
+    {
+      "g": 1,
+      "s": 6,
+      "m": 0,
+      "en": "(テスト)遊女変更",
+      "pl": "(Test) Zmiana yujo"
+    },
+    {
+      "g": 1,
+      "s": 7,
+      "m": 0,
+      "en": "(テスト)コース変更",
+      "pl": "(Test) Zmiana trasy"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Practice",
+      "pl": "Trening"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Practice",
+      "pl": "Trening"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Practice",
+      "pl": "Trening"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "Practice",
+      "pl": "Trening"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 5,
+      "s": 2,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "View the Rules",
+      "pl": "Zapoznaj się z zasadami"
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    }
+  ]
+}

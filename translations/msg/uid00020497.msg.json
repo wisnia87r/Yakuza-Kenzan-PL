@@ -1,0 +1,31 @@
+{
+  "file": "uid00020497.msg",
+  "speakers_hint": [
+    "Ninja #3"
+  ],
+  "line_count": 3,
+  "word_count": 56,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Kiryu-dono, did you know?",
+      "pl": "...Panie Kiryu, czy pan wiedział?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Many powerful people employ shinobi like us. The most well known\nare the Igamono, who served Tokugawa Ieyasu. Then there's the\nKogamono from Omi, who served the Oda and Toyotomi clans...",
+      "pl": "Wielu wpływowych ludzi zatrudnia shinobi takich jak my.\nNajbardziej znani są Igamono, którzy służyli Tokugawa Ieyasu.\nPotem Kogamono z Omi, którzy służyli klanom Oda i Toyotomi..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "There's rumors that <Color:255,255,0,255>Nankobo Tenkai<Color:Default>, a man who you're familiar\nwith, employs shinobi.\nWe don't have accurate information on that, however.",
+      "pl": "Krążą pogłoski, że <Color:255,255,0,255>Nankobo Tenkai<Color:Default>, człowiek, którego pan\nzna, zatrudnia shinobi.\nNie mamy jednak na to wiarygodnych informacji."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "file": "uid00b0005b.msg",
+  "speakers_hint": [
+    "Old Man"
+  ],
+  "line_count": 5,
+  "word_count": 111,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Ever since I retired, I've been spending my days here sipping tea.\nBut when I'm enjoying this beautiful view of the river, sometimes\nI feel the urge to take out my ink brush and paint something...",
+      "pl": "Odkąd przeszedłem na emeryturę, spędzam dni popijając herbatę.\nAle kiedy rozkoszuję się tym pięknym widokiem na rzekę, czasami\nprzejmuje mnie ochota, by sięgnąć po pędzel i coś namalować..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "In my youth I never more than dabbled in art, so I'm afraid my\nwork isn't very impressive. Yet somehow I think this painting of\nmine suits you well...",
+      "pl": "W młodości zajmowałem się sztuką jedynie amatorsko, więc\nobawiam się, że moje prace nie są zbyt imponujące. Mimo to\nmyślę, że ten obraz dobrze ci pasuje..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Wouldn't you agree?\nI know it's rather crude, but why don't you hold onto it?",
+      "pl": "Czyż się z tym zgadzasz?\nWiem, że jest dość szorstki, ale dlaczego byś go nie\nzatrzymał?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Painting of a Coiled Dragon<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Obraz Skręconego Smoka<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "The Kamo River isn't always so nice and calm.\nOn stormy days it bares its fangs, just like the dragon in the picture.",
+      "pl": "Rzeka Kamo nie zawsze jest tak spokojna i łagodna.\nW burzowe dni odsłania kły, podobnie jak smok na obrazku."
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "file": "uid01940000.msg",
+  "speakers_hint": [
+    "Hinagiku",
+    "Hanamaru",
+    "Shirayuki",
+    "Asagiri"
+  ],
+  "line_count": 16,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Mister.\nAre you ready?",
+      "pl": "Panie.\nCzy jest pan gotów?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Kiryu-han.\nAre you ready?",
+      "pl": "Kiryu-han.\nCzy jest pan gotów?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, czy jest pan gotów?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Kiryu-han, are you ready?",
+      "pl": "Kiryu-han, czy jest pan gotów?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Hear the Rules",
+      "pl": "Posłuchaj zasad"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Hear the Rules",
+      "pl": "Posłuchaj zasad"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Hear the Rules",
+      "pl": "Posłuchaj zasad"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Practice (5 Rounds)",
+      "pl": "Trening (5 rund)"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Start",
+      "pl": "Rozpocznij"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "Hear the Rules",
+      "pl": "Posłuchaj zasad"
+    }
+  ]
+}

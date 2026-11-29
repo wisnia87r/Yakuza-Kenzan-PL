@@ -1,0 +1,32 @@
+{
+  "file": "uid01b001be.msg",
+  "speakers_hint": [
+    "Shopkeeper",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 28,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Welcome.\nWhat would you like me to get for ya?",
+      "pl": "Witaj.\nCo podać, panie?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Thank you very much.\nI hope you'll visit us again.",
+      "pl": "Dziękuję serdecznie.\nMam nadzieję, że jeszcze do nas zajrzysz."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "(Hold on, I should buy her something here...)",
+      "pl": "(Zaczekaj, powinienem jej tu coś kupić...)"
+    }
+  ]
+}

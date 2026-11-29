@@ -1,0 +1,83 @@
+{
+  "file": "uid00b00121.msg",
+  "speakers_hint": [
+    "Chidoriya Owner",
+    "Kiryu",
+    "dummy",
+    "Himesuzume"
+  ],
+  "line_count": 10,
+  "word_count": 66,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thank you very much, sir.",
+      "pl": "Serdecznie dziękuję, panie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Um, is this Himesuzume?",
+      "pl": "Czy to Himesuzume?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Yes, that's right.",
+      "pl": "Tak, to prawda."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "She's, um... still a kamuro?",
+      "pl": "Czy ona wciąż jest kamuro?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yeah, that man was kind of an odd fellow.\nAnyway, thanks again for helping us.",
+      "pl": "Tak, ten człowiek był dziwny.\nTak czy inaczej, jeszcze raz dziękuję za pomoc."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Here's your payment.",
+      "pl": "Oto twoja zapłata."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got <Color:255,255,200,255>1両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>1 両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Thank you very much, Kiryu-san.",
+      "pl": "Dziękuję bardzo, Kiryu-san."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "(Well, I doubt she'd accept that man's offer to buy her freedom,\n even if he did have the money...)",
+      "pl": "(Wątpię, by przyjęła ofertę tego człowieka, nawet gdyby\nmiał pieniądze...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

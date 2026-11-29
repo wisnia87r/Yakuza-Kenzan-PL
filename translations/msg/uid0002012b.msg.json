@@ -1,0 +1,33 @@
+{
+  "file": "uid0002012b.msg",
+  "speakers_hint": [
+    "Tipsy Customer",
+    "Kiryu",
+    "Happy Customer"
+  ],
+  "line_count": 3,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Kiryu-san! How about a drink?",
+      "pl": "Kiryu-san! Może wypijemy coś dobrego?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Sorry, but... I'm a little busy right now...",
+      "pl": "Przepraszam, ale... jestem teraz trochę zajęty..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "What!? You're workin'?\nWell then, see ya later! Let's hang out sometime!",
+      "pl": "Co!? Pracujesz?! \nNo to do zobaczenia! Kiedyś się zobaczymy!"
+    }
+  ]
+}

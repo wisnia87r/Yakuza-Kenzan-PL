@@ -1,0 +1,45 @@
+{
+  "file": "touzoku00000004.msg",
+  "speakers_hint": [
+    "Merciless Bandit"
+  ],
+  "line_count": 5,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "C'mon, mister...\nDid ya really think ya could just stroll through here and leave in\none piece!?",
+      "pl": "No już, panie...\nNaprawdę myślałeś, że przejdziesz się tutaj i wyjdziesz\ncale z siebie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Not a chance! Now die!!!",
+      "pl": "Nie ma szans! Teraz giń!!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "P-Please, go right ahead.\nSorry for dirtying yer hands.",
+      "pl": "P-Proszę, śmiało.\nPrzepraszam, że ubrudziłem ci ręce."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "P-Please, go right ahead.",
+      "pl": "P-Proszę, śmiało."
+    }
+  ]
+}

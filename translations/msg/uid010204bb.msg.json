@@ -1,0 +1,157 @@
+{
+  "file": "uid010204bb.msg",
+  "speakers_hint": [
+    "Thug Oyabun",
+    "010204bc",
+    "010204bd",
+    "010204be",
+    "010204bf",
+    "Oshizu",
+    "Kichiemon",
+    "dummy"
+  ],
+  "line_count": 20,
+  "word_count": 162,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ugh... Y-You'll regret this...!",
+      "pl": "Ugh... Z-Za to pożałujesz...!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "K-Kichiemon-san! Kichiemon-san!",
+      "pl": "K-Kichiemon-san! Kichiemon-san!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Ugh... Oshizu... I'm sorry...\nI couldn't protect you...",
+      "pl": "Ugh... Oshizu... Przepraszam...\nNie udało mi się cię ochronić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...What are you talking about!?",
+      "pl": "...O czym ty mówisz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I went through all that trouble to buy that enchanted sword...\nBut when it mattered most, I ran out of money...\nI'm sorry... Oshizu...",
+      "pl": "Przeszedłem przez tyle trudów, żeby kupić ten zaczarowany\nmiecz... Ale gdy nadeszła najważniejsza chwila, zabrakło mi\npieniędzy... Przepraszam... Oshizu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...Yeah.",
+      "pl": "...Tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Oshizu... I was a fool.\nI thought money could buy anything...\nPower... and even love...",
+      "pl": "Oshizu... Byłem głupcem.\nMyślałem, że pieniądze mogą kupić wszystko...\nPotęgę... i nawet miłość..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "But, I was totally wrong...\nI can see that now...\nI'm not worthy of you...",
+      "pl": "Ale myliłem się całkowicie...\nWidzę to teraz...\nNie zasługuję na ciebie..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...That's not true!\nEven without that sword, you fought desperately to protect me!",
+      "pl": "...To nieprawda!\nNawet bez tego miecza walczyłeś zawzięcie, żeby mnie\nochronić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "Even though you got all beaten up...\nI... I'm happy that you tried to defend me...",
+      "pl": "Mimo że dostałeś tak poturbowany...\nJa... Jestem szczęśliwa, że próbowałeś mnie bronić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...O... Oshizu...",
+      "pl": "...O... Oshizu..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "Kichiemon-san...",
+      "pl": "Kichiemon-san..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Thank you for saving us.\nThis is for your trouble.",
+      "pl": "Dziękuję za uratowanie nas.\nTo za twoją pomoc."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got <Color:255,255,200,255>3両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>3両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Please take this too.",
+      "pl": "Proszę, weź to również."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got the <Color:255,255,200,255>Greedy Katana<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Chciwy Katana<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "I don't need that sword anymore.\nI'm sure it'll fetch a decent price if you sell it.\nPlease take it.",
+      "pl": "Nie potrzebuję już tego miecza. Jestem pewien, że dostaniesz\nza niego przyzwoitą cenę, jeśli go sprzedasz. Proszę,\nzabierz go."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Well then. Thank you for everything.",
+      "pl": "W takim razie. Dziękuję za wszystko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Thank you so much.",
+      "pl": "Bardzo dziękuję."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

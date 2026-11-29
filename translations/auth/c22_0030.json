@@ -1,0 +1,65 @@
+{
+  "cutscene": "c22_0030",
+  "par_file": "USRDIR/bin/auth/c22_0030/c22_0030.par",
+  "cmn_par": "C22_0030_cmn.par",
+  "line_count": 7,
+  "word_count": 43,
+  "entries": [
+    {
+      "track_offset": 23324,
+      "index": 0,
+      "start_frame": 512,
+      "end_frame": 650,
+      "en": "I-I'll do whatever you want!\nJust let me go!",
+      "pl": "R-Rozkaż, a ja zrobię wszystko!\nPo prostu mnie wypuść!"
+    },
+    {
+      "track_offset": 23324,
+      "index": 1,
+      "start_frame": 716,
+      "end_frame": 791,
+      "en": "Whatever I want, huh?",
+      "pl": "Wszystko, co sobie zażyczę, hmm?"
+    },
+    {
+      "track_offset": 23324,
+      "index": 2,
+      "start_frame": 833,
+      "end_frame": 888,
+      "en": "In that case...",
+      "pl": "W takim razie…"
+    },
+    {
+      "track_offset": 23324,
+      "index": 3,
+      "start_frame": 903,
+      "end_frame": 1021,
+      "en": "I'll forgive you if you eat a hundred\nof the Senryoya's sweets.",
+      "pl": "Daruję ci życie, jeśli zjesz sto\nsłodkości z Senryoya."
+    },
+    {
+      "track_offset": 23324,
+      "index": 4,
+      "start_frame": 1074,
+      "end_frame": 1124,
+      "en": "They're your favorite, right?",
+      "pl": "To twoje ulubione, prawda?"
+    },
+    {
+      "track_offset": 23324,
+      "index": 5,
+      "start_frame": 1125,
+      "end_frame": 1248,
+      "en": "A-A hundred of those disgusting things!?",
+      "pl": "S-Sto tych obrzydliwości!?"
+    },
+    {
+      "track_offset": 23324,
+      "index": 6,
+      "start_frame": 1262,
+      "end_frame": 1401,
+      "en": "Anything but that ^ please! ",
+      "pl": "Cokolwiek, byle nie to ^ błagam!"
+    }
+  ]
+}

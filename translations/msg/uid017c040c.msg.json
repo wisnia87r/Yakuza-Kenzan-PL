@@ -1,0 +1,24 @@
+{
+  "file": "uid017c040c.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 23,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Majima kidnapped Haruka...!?\n I have to get to <Color:255,200,200,255>Kiyomizudera<Color:Default> quickly!)",
+      "pl": "(Majima porwał Harukę…!?\nMuszę jak najszybciej dostać się do <Color:255,200,200,255>Kiyomizudery<Color:Default>!)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(I guess there's nothing else to do but take these two to Tsuruya.)",
+      "pl": "(Wydaje się, że nic innego nie pozostaje, jak zabrać ich\ndo Tsuruyi.)"
+    }
+  ]
+}

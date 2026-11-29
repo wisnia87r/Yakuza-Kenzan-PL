@@ -1,0 +1,192 @@
+{
+  "file": "uid017c0062.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 26,
+  "word_count": 113,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(I'm setting out for Yagyu Village tomorrow.\n I should get some rest.)",
+      "pl": "(Wyruszam do wioski Yagyu jutro.\nPowinienem się wyspać.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Do you want to rest instead of going out?",
+      "pl": "Wolisz odpocząć zamiast gdzieś wychodzić?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "(I'll rest for the night.)",
+      "pl": "(Odpocznę tej nocy.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Do you want to leave Gion?",
+      "pl": "Czy chcesz opuścić dzielnicę Gion?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(The duel's taking place tomorrow.\n I should get some rest.)",
+      "pl": "(Pojedynek odbędzie się jutro.\nPowinienem się wyspać.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Do you want to rest instead of going out?",
+      "pl": "Wolisz odpocząć zamiast gdzieś wychodzić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I'll rest for the night.)",
+      "pl": "(Odpocznę tej nocy.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Do you want to leave Gion?",
+      "pl": "Czy chcesz opuścić dzielnicę Gion?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Do you want to leave Gion?",
+      "pl": "Czy chcesz opuścić dzielnicę Gion?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Do you want to leave Gion?",
+      "pl": "Czy chcesz opuścić dzielnicę Gion?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "The back entrance to Gion is now available.\nYou can use it to go in and out of Gion.",
+      "pl": "Dostępne jest teraz tylne wejście do Gion.\nMożesz go użyć, aby swobodnie wchodzić i wychodzić."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Do you want to leave Gion?",
+      "pl": "Czy chcesz opuścić dzielnicę Gion?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

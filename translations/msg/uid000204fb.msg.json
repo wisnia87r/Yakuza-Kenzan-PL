@@ -1,0 +1,96 @@
+{
+  "file": "uid000204fb.msg",
+  "speakers_hint": [
+    "Yukizasaya Head Clerk",
+    "Kiryu",
+    "Letter"
+  ],
+  "line_count": 12,
+  "word_count": 163,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Tatsuya-han...\nI need ya to do me a little favor...",
+      "pl": "Tatsuya-han...\nPotrzebuję od ciebie małej przysługi..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hm? You mean a job?",
+      "pl": "Hm? Chodzi ci o robotę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Yes, I need ya to collect a debt for me.",
+      "pl": "Tak. Chcę, żebyś wyciągnął od kogoś dług."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "From who?",
+      "pl": "Od kogo?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "This customer ordered a huge amount of food and drink, and\nwhen it came time to pay the bill, he told us he couldn't.\nThen he ran off!",
+      "pl": "Ten klient zamówił ogromną ilość jedzenia i napojów, a\ngdy nadszedł czas na zapłatę, powiedział, że nie ma czym.\nPotem uciekł!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "He ran away...?\nThen how am I supposed to collect from him?",
+      "pl": "Uciekł...? \nJak mam więc odzyskać pieniądze?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Well, that's the thing...\nBefore he ran off, he left this letter behind.",
+      "pl": "No właśnie...\nZanim uciekł, zostawił ten list."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "\"If the best kakemawari in Gion comes to see me, I will pay the\n2両 bill. I'll be waiting outside the udon place in Rakugai.\"",
+      "pl": "\"Jeśli najlepszy kakemawari w Gion mnie odwiedzi, zapłacę\n2 ryo za rachunek. Będę czekał przed sklepem z udon\nw Rakugai.\""
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "So that's the situation.\nHe's a real oddball, but I can't just let him get away with this.",
+      "pl": "Tak wygląda sytuacja.\nTo prawdziwy dziwak, ale nie mogę mu tego darować."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "Everyone knows you're the best man in town, Tatsuya.\nSorry to put this on you, but could ya please go and collect\nthe bill for me?",
+      "pl": "Wszyscy wiedzą, że jesteś najlepszym człowiekiem w okolicy,\nTatsuya. Przepraszam, że cię w to wciągam, ale czy mógłbyś\npójść i ściągnąć mi ten dług?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "...All right. I'll take care of it.",
+      "pl": "...Dobrze. Zajmę się tym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "Thanks a lot!\nI'm countin' on ya!",
+      "pl": "Bardzo dziękuję!\nLiczę na ciebie!"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "file": "pac_ST_SHICHIYA.bin",
+  "count": 6,
+  "entries": [
+    {
+      "entry_idx": 1,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "I hope he shows up soon...",
+      "pl": "Mam nadzieję, że wkrótce się pojawi..."
+    },
+    {
+      "entry_idx": 12,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Take a good look around!",
+      "pl": "Rozglądaj się uważnie!"
+    },
+    {
+      "entry_idx": 15,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Somethin' like this will make her real happy!",
+      "pl": "Coś takiego ją naprawdę ucieszy!"
+    },
+    {
+      "entry_idx": 16,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hmph... I don't know about that...",
+      "pl": "Hm... Nie jestem tego pewien..."
+    },
+    {
+      "entry_idx": 17,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "They've got some really nice stuff here...",
+      "pl": "Mają tu naprawdę ładne rzeczy..."
+    },
+    {
+      "entry_idx": 21,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Decisions, decisions...",
+      "pl": "Co wybrać, co wybrać..."
+    }
+  ]
+}

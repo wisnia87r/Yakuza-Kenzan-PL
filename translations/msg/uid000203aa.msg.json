@@ -1,0 +1,147 @@
+{
+  "file": "uid000203aa.msg",
+  "speakers_hint": [
+    "Teahouse Proprietor",
+    "StandM",
+    "0",
+    "Kiryu",
+    "Shop"
+  ],
+  "line_count": 19,
+  "word_count": 345,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Thanks a lot for buying that surplus dried agar.\nI'll be able to buy the other ingredients I need now.",
+      "pl": "Bardzo dziękuję za zakup nadwyżki suszonego agar-agar.\nTeraz będę mógł kupić pozostałe potrzebne składniki."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "...I expected this summer would be brutally hot and tokoroten\njelly would sell like crazy. So I went ahead and bought a whole\nlotta dried agar, the ingredient used to make it.",
+      "pl": "...Spodziewałem się, że tego lata będzie bardzo gorąco i galaretka\ntokoroten będzie się świetnie sprzedawać. Więc od razu kupiłem\nmnóstwo suszonego agar-agar, który jest do niej używany."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Just as I predicted, there was a scorching heat wave and the\ntokoroten sold very well, but leavin' my daughter Omiyo in\ncharge of ordering the ingredients turned out to be a mistake.",
+      "pl": "Jak przewidziałem, przyszła upalna fala upałów i tokoroten\nświetnie się sprzedawał, ale powierzenie mojej córce Omiyo\nzadania zamawiania składników okazało się błędem."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "She messed up writin' the amounts and bought way too much,\nand now that it's autumn and summer's over, we can't possibly\nuse up all of it. We're stuck with a huge surplus.",
+      "pl": "Pomyliła się przy zapisywaniu ilości i kupiła tego za dużo,\na teraz, gdy nadeszła jesień i lato się skończyło, nie\njesteśmy zdolni zużyć tego wszystkiego. Mamy ogromną nadwyżkę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "Since it's dried, it's not like it'll spoil, but we're a poor teahouse\nand we'd like to sell it as soon as we can. We could really use\nthe money to buy other ingredients we need.",
+      "pl": "Ponieważ jest suszony, nie zepsuje się, ale jesteśmy biedną\nherbaciarnią i chcielibyśmy go sprzedać jak najszybciej.\nPotrzebujemy pieniędzy na zakup innych składników."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Samurai-sama, would ya be so kind as to help my teahouse by\nbuyin' out our surplus of <Color:255,255,200,255>Dried Agar<Color:Default> for the price of <Color:255,255,200,255>5,000文<Color:Default>?",
+      "pl": "Samuraju-sama, czy byłby pan tak uprzejmy i pomógł mojej\nherbaciarni,\nkupując naszą nadwyżkę <Color:255,255,200,255>Suszonego Agar-Agar<Color:Default> za cenę <Color:255,255,200,255>5,000文<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "...Sorry, I'm not interested.",
+      "pl": "...Przepraszam, nie jestem zainteresowany."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "I'm quite sorry for tryin' to push something like this on ya.\n...And I get it, there's not much use a samurai would have for\nsome dried agar.",
+      "pl": "Bardzo przepraszam, że próbowałem panu coś takiego wcisnąć.\n...I rozumiem, samurajowi nie przyda się suszony agar-agar."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "...I'd like to buy it, but I just don't have the money.",
+      "pl": "...Chciałbym go kupić, ale po prostu nie mam pieniędzy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "Let me say, I still really appreciate the thought.\nI'm not sure a samurai like yourself would have much use for\nthis dried agar, but please let me know if ya find the money.",
+      "pl": "Pozwól, że powiem, że bardzo doceniam tę myśl. Nie jestem\npewien, czy samurajowi takiemu jak pan przyda się ten suszony\nagar-agar, ale proszę dać znać, jeśli znajdzie pan środki."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "...I'll take it.",
+      "pl": "...Kupię go."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "You got <Color:255,255,200,255>Dried Agar<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Suszony Agar-Agar<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "I-I can't believe it! Thank you so much.\nTo think you'd buy it just to help keep my teahouse going...\nYou truly have a kind heart, Samurai-sama.",
+      "pl": "N-nie mogę w to uwierzyć! Bardzo dziękuję.\nŻe pan to kupił, żeby pomóc mojej herbaciarni…\nMa pan naprawdę dobre serce, Samuraju-sama."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "My daughter Omiyo ordered too much dried agar, which we\nwere usin' to make tokoroten. I want to sell our surplus so we\ncan buy other ingredients.",
+      "pl": "Moja córka Omiyo zamówiła za dużo suszonego agar-agar, który\nużywaliśmy do robienia tokoroten. Chcę sprzedać naszą\nnadwyżkę, aby kupić inne składniki."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "Samurai-sama, if you're willin' to help my teahouse, could ya find\nit in yourself to buy this surplus <Color:255,255,200,255>Dried Agar<Color:Default> for <Color:255,255,200,255>5,000文<Color:Default>?",
+      "pl": "Samuraju-sama, jeśli byłby pan skłonny pomóc mojej\nherbaciarni, czy mógłby pan znaleźć w sobie siłę, aby kupić tę\nnadwyżkę <Color:255,255,200,255>Suszonego Agar-Agar<Color:Default> za <Color:255,255,200,255>5,000文<Color:Default>?"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nic nie kupuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Buy",
+      "pl": "Kup"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Buy",
+      "pl": "Nic nie kupuj"
+    }
+  ]
+}

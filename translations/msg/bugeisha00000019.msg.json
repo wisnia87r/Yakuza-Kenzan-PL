@@ -1,0 +1,31 @@
+{
+  "file": "bugeisha00000019.msg",
+  "speakers_hint": [
+    "Assailant"
+  ],
+  "line_count": 3,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hmm! To adapt so swiftly to a surprise attack... I'm impressed.\nA bushi must keep his composure at all times.",
+      "pl": "Hmm! Szybko się przystosować do niespodziewanego ataku...\nJestem pod wrażeniem.\nBushi musi zachować zimną krew w każdej sytuacji."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I guess swords are better than guns after all...",
+      "pl": "Wygląda na to, że miecze są jednak lepsze od broni\npalnej..."
+    }
+  ]
+}

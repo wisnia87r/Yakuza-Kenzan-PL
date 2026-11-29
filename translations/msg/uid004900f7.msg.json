@@ -1,0 +1,60 @@
+{
+  "file": "uid004900f7.msg",
+  "speakers_hint": [
+    "Destitute Man",
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 94,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Games like shogi and mahjong are way too complicated for an\namateur like me. Even if the payout is good, you've no chance of\nwinning if you don't know the right moves.",
+      "pl": "Gry takie jak shogi i mahjong są zdecydowanie zbyt\nskomplikowane dla amatora jak ja. Nawet jeśli wygrana jest\nkusząca, nie masz szans, jeśli nie znasz odpowiednich ruchów."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I should've just stuck to good old cee-lo.\nThere, whether you win or lose is just a matter of luck.",
+      "pl": "Trzeba było zostać przy dobrej, starej grze w kości. Tam\nwygrana albo przegrana to po prostu kwestia szczęścia."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Why don't you just work hard and earn money honestly?",
+      "pl": "Może po prostu weź się do pracy i zarabiaj uczciwie?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Work...?\nWell, I guess I could.",
+      "pl": "Praca...? No cóż, chyba mógłbym."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "All right, I'll work hard and earn enough money to gamble!",
+      "pl": "Dobrze, popracuję i zarobię wystarczająco, by znowu\nzagrać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "That's not what I meant...",
+      "pl": "Nie o to mi chodziło..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "(Making money through gambling might be an option, I suppose...)",
+      "pl": "(Może zarabianie na grach to jednak opcja...)"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "cutscene": "c12_0010",
+  "par_file": "USRDIR/bin/auth/c12_0010/c12_0010.par",
+  "cmn_par": "C12_0010_cmn.par",
+  "line_count": 19,
+  "word_count": 128,
+  "entries": [
+    {
+      "track_offset": 34116,
+      "index": 1,
+      "start_frame": 382,
+      "end_frame": 460,
+      "en": "Hey, Kiryu.",
+      "pl": "Hej, Kiryu."
+    },
+    {
+      "track_offset": 34116,
+      "index": 2,
+      "start_frame": 461,
+      "end_frame": 545,
+      "en": "Ah, Ito-san...",
+      "pl": "Ach, Ito-san..."
+    },
+    {
+      "track_offset": 34116,
+      "index": 3,
+      "start_frame": 546,
+      "end_frame": 636,
+      "en": "What kind of reply is that?",
+      "pl": "Czy to wszystko, co masz do powiedzenia?"
+    },
+    {
+      "track_offset": 34116,
+      "index": 4,
+      "start_frame": 683,
+      "end_frame": 802,
+      "en": "Yoshino's retirement banquet is tonight.",
+      "pl": "Dziś wieczorem odbędzie się bankiet z okazji przejścia Yoshino na\nemeryturę."
+    },
+    {
+      "track_offset": 34116,
+      "index": 5,
+      "start_frame": 830,
+      "end_frame": 876,
+      "en": "I know...",
+      "pl": "Wiem..."
+    },
+    {
+      "track_offset": 34116,
+      "index": 6,
+      "start_frame": 912,
+      "end_frame": 1009,
+      "en": "Are you worried about Oharu?",
+      "pl": "Martwisz się o Oharu?"
+    },
+    {
+      "track_offset": 34116,
+      "index": 7,
+      "start_frame": 1128,
+      "end_frame": 1281,
+      "en": "She was gone by the time you got back\nfrom Yagyu Village, wasn't she?",
+      "pl": "Zniknęła, kiedy wróciłeś z wioski Yagyu, prawda?"
+    },
+    {
+      "track_offset": 34116,
+      "index": 8,
+      "start_frame": 1389,
+      "end_frame": 1499,
+      "en": "Have you been looking for her all week?",
+      "pl": "Szukasz jej już od całego tygodnia?"
+    },
+    {
+      "track_offset": 34116,
+      "index": 9,
+      "start_frame": 1521,
+      "end_frame": 1561,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 34116,
+      "index": 10,
+      "start_frame": 1574,
+      "end_frame": 1680,
+      "en": "From one end of Kyo to the other.",
+      "pl": "Przeszukiwałem całe Kioto."
+    },
+    {
+      "track_offset": 34116,
+      "index": 11,
+      "start_frame": 1705,
+      "end_frame": 1810,
+      "en": "So she's really gone.",
+      "pl": "Więc naprawdę odeszła..."
+    },
+    {
+      "track_offset": 34116,
+      "index": 12,
+      "start_frame": 1837,
+      "end_frame": 1953,
+      "en": "...No one's seen Haruka at all.",
+      "pl": "...Nikt nie widział Haruki."
+    },
+    {
+      "track_offset": 34116,
+      "index": 13,
+      "start_frame": 2054,
+      "end_frame": 2180,
+      "en": "Where could she have gone...?",
+      "pl": "Gdzie ona mogła się podziać...?"
+    },
+    {
+      "track_offset": 34116,
+      "index": 14,
+      "start_frame": 2197,
+      "end_frame": 2279,
+      "en": "Look, this is Oharu we're talking about.",
+      "pl": "Posłuchaj, mówimy o Oharu."
+    },
+    {
+      "track_offset": 34116,
+      "index": 15,
+      "start_frame": 2282,
+      "end_frame": 2417,
+      "en": "I'm sure she's out there trying her hardest\njust like she did when she came here.",
+      "pl": "Jestem pewien, że daje z siebie wszystko, tak jak wtedy, gdy tutaj\nprzybyła."
+    },
+    {
+      "track_offset": 34116,
+      "index": 16,
+      "start_frame": 2541,
+      "end_frame": 2680,
+      "en": "Come on, forget about Oharu for one night and have a drink.",
+      "pl": "No chodź, zapomnij o Oharu na jedną noc i napij się."
+    },
+    {
+      "track_offset": 34116,
+      "index": 17,
+      "start_frame": 2704,
+      "end_frame": 2781,
+      "en": "You and Yoshino are starting a new life together.",
+      "pl": "Ty i Yoshino zaczynacie nowe życie."
+    },
+    {
+      "track_offset": 34116,
+      "index": 18,
+      "start_frame": 2790,
+      "end_frame": 2952,
+      "en": "Koetsu and the others are waiting at the Tsuruya.\nDon't let them down, Kiryu.",
+      "pl": "Koetsu i reszta czekają w Tsuruya. Nie zawiedź ich, Kiryu."
+    },
+    {
+      "track_offset": 34116,
+      "index": 19,
+      "start_frame": 3022,
+      "end_frame": 3092,
+      "en": "All right.",
+      "pl": "Dobrze."
+    }
+  ]
+}

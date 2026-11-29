@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000016.msg",
+  "speakers_hint": [
+    "Entitled Deadbeat"
+  ],
+  "line_count": 6,
+  "word_count": 40,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Sorry, but I need some cash immediately.\nCould I borrow that sword for a moment?",
+      "pl": "Przepraszam, ale natychmiast potrzebuję trochę\npieniędzy.\nCzy mógłbym pożyczyć ten miecz na chwilę?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I ain't takin' no for an answer!!",
+      "pl": "Nie odbiorę odmowy!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Ow ow ow!\nI-I'm sorry!!",
+      "pl": "Auu, auu, auu!\nPrzepraszam!!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "This is all I've got, please forgive me!!",
+      "pl": "To wszystko, co mam, proszę, wybaczyć mi!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "I-I'm sorry!!",
+      "pl": "P-przepraszam!!"
+    }
+  ]
+}

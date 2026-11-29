@@ -1,0 +1,38 @@
+{
+  "file": "uid06830287.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 4,
+  "word_count": 32,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(Hmm...\n This could be useful for creating that flying machine.)",
+      "pl": "(Hmm...\n Może się to przydać przy budowie tej latającej\n maszyny.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You got a <Color:255,255,200,255>Rake<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>Grabie<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(A <Color:255,255,200,255>Rake<Color:Default>...)",
+      "pl": "(Grabie... <Color:255,255,200,255><Color:Default>)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Didn't Gyotensai say he was looking for something that's <Color:125,125,255,255>long,\n wooden, and has a split end<Color:Default>...?)",
+      "pl": "(Czy Gyotensai nie wspominał, że szuka czegoś <Color:125,125,255,255>długiego,\n drewnianego i z rozwidlonym końcem<Color:Default>?)"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "cutscene": "c12_0118",
+  "par_file": "USRDIR/bin/auth/c12_0118/c12_0118.par",
+  "cmn_par": "C12_0118_cmn.par",
+  "line_count": 22,
+  "word_count": 169,
+  "entries": [
+    {
+      "track_offset": 57720,
+      "index": 0,
+      "start_frame": 351,
+      "end_frame": 496,
+      "en": "H-How did he make it this far...!?",
+      "pl": "N-Jak mu się to udało...?!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 1,
+      "start_frame": 705,
+      "end_frame": 759,
+      "en": "Uncle Kaz!",
+      "pl": "Wujku Kaz!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 2,
+      "start_frame": 1005,
+      "end_frame": 1099,
+      "en": "Damn!",
+      "pl": "Cholera!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 3,
+      "start_frame": 1357,
+      "end_frame": 1427,
+      "en": "Miyamoto Musashi!",
+      "pl": "Miyamoto Musashi!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 4,
+      "start_frame": 1427,
+      "end_frame": 1540,
+      "en": "You are a swordsman unrivaled under the heavens!",
+      "pl": "Jesteś szermierzem nie mającym sobie równych pod niebem!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 5,
+      "start_frame": 1544,
+      "end_frame": 1690,
+      "en": "Stronger than even Kojiro!",
+      "pl": "Silniejszym nawet od Kojiro!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 6,
+      "start_frame": 1696,
+      "end_frame": 1896,
+      "en": "How about it? Why not join me in creating a new world?",
+      "pl": "Co ty na to? Może dołączysz do mnie w tworzeniu nowego świata?"
+    },
+    {
+      "track_offset": 57720,
+      "index": 7,
+      "start_frame": 2034,
+      "end_frame": 2239,
+      "en": "That's right... I'll make you the\nChief Swordmaster of the new Bakufu.",
+      "pl": "Tak... Uczynię cię Głównym Mistrzem Miecza nowego Bakufu."
+    },
+    {
+      "track_offset": 57720,
+      "index": 8,
+      "start_frame": 2242,
+      "end_frame": 2437,
+      "en": "You'd be the greatest swordsman in the realm!\n...Not a bad offer, wouldn't you say?",
+      "pl": "Byłbyś najwspanialszym szermierzem w całym kraju!\n...Niezła oferta, nieprawdaż?"
+    },
+    {
+      "track_offset": 57720,
+      "index": 9,
+      "start_frame": 2546,
+      "end_frame": 2675,
+      "en": "B-Being a Swordmaster's not enough!?\nH-How about your own castle!?",
+      "pl": "B-Bycie Mistrzem Miecza to za mało!? H-A co z własnym zamkiem?!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 10,
+      "start_frame": 2677,
+      "end_frame": 2862,
+      "en": "No, not just a castle! I'll give you your own domain!\nYou'll become a High Elder of the entire realm...!",
+      "pl": "Nie, nie tylko zamek! Oddam ci we władanie całą domenę!\nStaniesz się Starszym Radcą całego królestwa...!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 11,
+      "start_frame": 3026,
+      "end_frame": 3113,
+      "en": "Yes, that's better...",
+      "pl": "Tak, to lepsze..."
+    },
+    {
+      "track_offset": 57720,
+      "index": 12,
+      "start_frame": 3114,
+      "end_frame": 3262,
+      "en": "It's the shrewd men who rule this world, after all...",
+      "pl": "W tym świecie rządzą sprytni ludzie, w końcu..."
+    },
+    {
+      "track_offset": 57720,
+      "index": 13,
+      "start_frame": 3370,
+      "end_frame": 3435,
+      "en": "I will kill you.",
+      "pl": "Zabiję cię."
+    },
+    {
+      "track_offset": 57720,
+      "index": 14,
+      "start_frame": 3436,
+      "end_frame": 3528,
+      "en": "Huh!? Are you out of your mind!?",
+      "pl": "Co!? Czy oszalałeś?!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 15,
+      "start_frame": 3529,
+      "end_frame": 3641,
+      "en": "Killing me won't change the fate of this land!",
+      "pl": "Zabicie mnie nie zmieni losu tej ziemi!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 16,
+      "start_frame": 3644,
+      "end_frame": 3886,
+      "en": "I have followers all over the country.\nSoon you'll realize how powerful I really am...",
+      "pl": "Mam zwolenników w całym kraju.\nSzybko przekonasz się, jak potężny naprawdę jestem..."
+    },
+    {
+      "track_offset": 57720,
+      "index": 17,
+      "start_frame": 3893,
+      "end_frame": 3962,
+      "en": "I don't care!",
+      "pl": "Nie obchodzi mnie to!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 18,
+      "start_frame": 3974,
+      "end_frame": 4072,
+      "en": "...This is the path I believe in.",
+      "pl": "...To jest ścieżka, w którą wierzę."
+    },
+    {
+      "track_offset": 57720,
+      "index": 19,
+      "start_frame": 4506,
+      "end_frame": 4599,
+      "en": "You fool...",
+      "pl": "Głupcze..."
+    },
+    {
+      "track_offset": 57720,
+      "index": 20,
+      "start_frame": 4599,
+      "end_frame": 4796,
+      "en": "I'll just kill you myself!\nDo not underestimate the power of Nankobo Tenkai!",
+      "pl": "Sam cię zabiję!\nNie lekceważ potęgi Nankobo Tenkai!"
+    },
+    {
+      "track_offset": 57720,
+      "index": 21,
+      "start_frame": 4829,
+      "end_frame": 4957,
+      "en": "Die, Miyamoto Musashi!",
+      "pl": "Umrzyj, Miyamoto Musashi!"
+    }
+  ]
+}

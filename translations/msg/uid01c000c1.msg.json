@@ -1,0 +1,45 @@
+{
+  "file": "uid01c000c1.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 5,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...Shall I go inside?)",
+      "pl": "(Może powinienem wejść?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(All right, I'll go in and hear what he has to say.)",
+      "pl": "(Dobrze, wejdę i posłucham, co ma do powiedzenia.)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "(...Not yet.)",
+      "pl": "(...Jeszcze nie.)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Enter",
+      "pl": "Wejdź"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Hold Off",
+      "pl": "Poczekaj"
+    }
+  ]
+}

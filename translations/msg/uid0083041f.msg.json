@@ -1,0 +1,257 @@
+{
+  "file": "uid0083041f.msg",
+  "speakers_hint": [
+    "Gambler",
+    "Kiryu",
+    "Koi-koi: Introduction",
+    "Koi-koi: Deciding the Dealer",
+    "Koi-koi: Dealing the Cards",
+    "Koi-koi: Revealing and Collecting Cards",
+    "Koi-koi: Acquired Cards",
+    "Koi-koi: Forming Yaku",
+    "Koi-koi: Calling Koi",
+    "Koi-koi: Final Tally"
+  ],
+  "line_count": 34,
+  "word_count": 543,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hey bro. Up for a game of koi-koi?",
+      "pl": "Hej, brachu. Masz ochotę na partię koi-koi?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(Now's not the time to be playing games.\n I have to show this old man around.)",
+      "pl": "(Teraz nie czas na zabawy.\nMuszę zaprowadzić tego staruszka.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "<Color:255,200,200,255>Gambler Masagoro<Color:Default> has been added as an expert opponent.",
+      "pl": "<Color:255,200,200,255>Hazardzista Masagoro<Color:Default> został dodany jako wymagający\nprzeciwnik."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "<Color:255,200,200,255>Master Genbei<Color:Default> has been added as an advanced opponent.",
+      "pl": "<Color:255,200,200,255>Mistrz Genbei<Color:Default> został dodany jako zaawansowany\nprzeciwnik."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Ya need at least 100 tags to play koi-koi.\nYou can buy 'em from the guy behind me.",
+      "pl": "Potrzebujesz przynajmniej stu żetonów, żeby zagrać\nw koi-koi.\nMożesz je kupić od gościa za moimi plecami."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "Hey bro. Up for a game of koi-koi?",
+      "pl": "Hej, brachu. Masz ochotę na partię koi-koi?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 4,
+      "en": "Hey bro. Up for a game of koi-koi?",
+      "pl": "Hej, brachu. Masz ochotę na partię koi-koi?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "Who do you wanna play?",
+      "pl": "Z kim chcesz zagrać?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "All right.\nLet's get this show on the road!",
+      "pl": "Dobrze.\nZaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "All right.\nLet's get this show on the road!",
+      "pl": "Dobrze.\nZaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "All right.\nLet's get this show on the road!",
+      "pl": "Dobrze.\nZaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "All right.\nLet's get this show on the road!",
+      "pl": "Dobrze.\nZaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "All right. See ya.",
+      "pl": "Dobrze. Do zobaczenia."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "Koi-koi is a game played with a hanafuda deck where two players\ncompete for points by forming sets called \"yaku.\"\n\n*There are twelve card types (January to December)\n*Each type consists of four cards",
+      "pl": "Koi-koi to gra rozgrywana talią kart hanafuda, w której\ndwaj gracze\nrywalizują o punkty, tworząc zestawy zwane „yaku”.\n\n*W talii znajduje się dwanaście rodzajów kart (od stycznia\ndo grudnia)\n*Każdy rodzaj składa się z czterech kart"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "To begin with, a dealer is decided.\nTwo cards are placed face down, the player who chooses the card\nwith the earlier month will become the dealer.\n\nNote: The dealer takes the first turn of the game.",
+      "pl": "Na początku wyłania się rozdający.\nNa stół wykładane są dwie karty zakryte, a gracz, który\nwybierze kartę\nz wcześniejszym miesiącem, staje się rozdającym.\n\nUwaga: Rozdający wykonuje pierwszy ruch w grze."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "Next, eight cards are dealt to each player, and eight cards are\nplaced face up on the table. The remaining cards are placed in a pile.",
+      "pl": "Następnie każdemu graczowi rozdaje się osiem kart, a osiem\nkart\nląduje na stole odkrytych. Pozostałe karty tworzą talię."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "On your turn, pick one card from your hand to reveal on\nthe table.\n\nIf there is another card of the same type on the table:\nYou collect the pair.\nIf there is no other card of the same type on the table:\nYour card remains on the table.",
+      "pl": "W swojej turze wybierz jedną kartę z ręki i odkryj ją na\nstole.\n\nJeśli na stole znajduje się inna karta tego samego\nrodzaju:\nZbierasz parę.\nJeśli na stole nie ma innej karty tego samego rodzaju:\nTwoja karta pozostaje na stole."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "If there are two cards of the same type on the table:\nYou choose which pair to collect.\nIf there are three cards of the same type on the table:\nYou collect all four cards.\n\nAfter revealing a card, you immediately draw a card and\nplay that on the table, collecting a pair if possible.",
+      "pl": "Jeśli na stole znajdują się dwie karty tego samego\nrodzaju:\nWybierasz, którą parę zbierasz.\nJeśli na stole znajdują się trzy karty tego samego\nrodzaju:\nZbierasz wszystkie cztery karty.\n\nPo odkryciu karty natychmiast dobierasz kartę i\nwyrzucasz ją na stół, zbierając parę, jeśli to możliwe."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 20,
+      "en": "The cards you collect during a round are kept in your scoring\npile. You cannot play these cards to collect more from the table.\nThese are the cards used to form yaku.",
+      "pl": "Karty, które zbierzesz w rundzie, trzymasz w stercie\npunktowej. Nie możesz używać tych kart do zbierania kolejnych\nz stołu. Z nich tworzone są yaku."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 21,
+      "en": "Yaku are formed by making sets from acquired cards.\nEach yaku has its own predetermined point value.\n\nYou can <Color:0,255,255,255>check the yaku list<Color:Default> at any time during a game by\npressing <Sign:1> .",
+      "pl": "Yaku tworzy się, tworząc zestawy z zebranych kart.\nKażde yaku ma przypisaną określoną wartość punktową.\n\nMożesz <Color:0,255,255,255>sprawdzić listę yaku<Color:Default> w dowolnym momencie gry,\nnaciskając <Sign:1> ."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 22,
+      "en": "On forming a yaku, you can decide whether to continue\nthe round by calling \"<Color:0,255,255,255>koi<Color:Default>,\" or to end it.",
+      "pl": "Po ułożeniu yaku możesz zdecydować, czy kontynuować\nrundę, wypowiadając „<Color:0,255,255,255>koi<Color:Default>”, czy ją zakończyć."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 23,
+      "en": "Calling Koi:\nThe round continues, and you seek other sets.\nPassing on Koi:\nThe round ends, and you calculate the points for the sets\nyou hold.\n\n*Koi can be called multiple times",
+      "pl": "Wypowiadając „koi”:\nRunda trwa dalej, a ty szukasz kolejnych zestawów.\nRezygnując z „koi”:\nRunda się kończy i obliczasz punkty za posiadane\nzestawy.\n\n*Można wypowiadać „koi” wielokrotnie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 24,
+      "en": "Be aware that after calling koi, <Color:0,255,255,255>the yaku you have\nformed up to that point will become invalid<Color:Default> if:\n\n1. Your opponent forms a yaku and ends the round.\n2. You or your opponent form no further yaku.",
+      "pl": "Pamiętaj, że po wypowiedzeniu „koi”, <Color:0,255,255,255>ułożone przez\nciebie yaku stanie się nieważne<Color:Default>, jeśli:\n\n1. Twój przeciwnik ułoży yaku i zakończy rundę.\n2. Ty lub twój przeciwnik nie ułożycie żadnych dalszych\nyaku."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 25,
+      "en": "Games are played out over 3, 6, 9, or 12 rounds.\nAt the end of a game, the player with the highest points total\nis the winner.\n\nThe winners' payout is calculated according to the points difference\nbetween both players and the initial stake.",
+      "pl": "Partie rozgrywane są w 3, 6, 9 lub 12 rundach.\nNa koniec partii gracz z najwyższym łącznym wynikiem\nlub punktacją jest zwycięzcą.\n\nWypłata dla zwycięzcy obliczana jest na podstawie różnicy\npunktów między graczami oraz początkowej stawki."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Graj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Graj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Check the Rules",
+      "pl": "Sprawdź zasady"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Beginner: Foolish Yotaro",
+      "pl": "Początkujący: Głupi Yotaro"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Intermediate: Mediocre Heikichi",
+      "pl": "Średniozaawansowany: Przeciętny Heikichi"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "Advanced: Master Genbei",
+      "pl": "Zaawansowany: Mistrz Genbei"
+    },
+    {
+      "g": 3,
+      "s": 3,
+      "m": 0,
+      "en": "Expert: Gambler Masagoro",
+      "pl": "Ekspert: Hazardzista Masagoro"
+    },
+    {
+      "g": 3,
+      "s": 4,
+      "m": 0,
+      "en": "Go Back",
+      "pl": "Wróć"
+    }
+  ]
+}

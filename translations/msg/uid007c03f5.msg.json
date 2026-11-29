@@ -1,0 +1,67 @@
+{
+  "file": "uid007c03f5.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Boatman"
+  ],
+  "line_count": 8,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "I want to go to the port of Osaka.",
+      "pl": "Chcę dopłynąć do portu w Osace."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "My boat can't take ya that far, but you can get there by switchin'\nboats along the way.",
+      "pl": "Mój statek nie dopłynie tak daleko, ale możesz tam\ndotrzeć, przesiadając się po drodze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Will you be gettin' on?",
+      "pl": "Wsiądziesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "No, I'm fine for now.",
+      "pl": "Nie, na razie sobie poradzę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "All right then.",
+      "pl": "Dobrze zatem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Yes, let's go.",
+      "pl": "Tak, popłyńmy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Stay",
+      "pl": "Zostań"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Get On",
+      "pl": "Wsiadaj"
+    }
+  ]
+}

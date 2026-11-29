@@ -1,0 +1,47 @@
+{
+  "file": "uid0083028c.msg",
+  "speakers_hint": [
+    "Kota",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 43,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ughh... P-Please, have mercy...",
+      "pl": "Ugh... P-Proszę, okaż mi litość..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I-I know, I'll pay ya! You want money, right?\nHere, take it. Just let me go, yeah? Yeah?",
+      "pl": "W-Wiem, zapłacę! Chcesz pieniędzy, prawda?\nWeź, proszę. Po prostu mnie puść, dobrze? Dobrze?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "...That's the shrine money you just stole.\nYou can think about what you've done behind bars.",
+      "pl": "...To pieniądze zebrane w świątyni, które właśnie\nukradłeś.\nMożesz zastanowić się nad tym, co zrobiłeś, w więzieniu."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Ahhh!",
+      "pl": "Aaa!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got 1,000 EXP.",
+      "pl": "Zyskałeś 1000 punktów doświadczenia."
+    }
+  ]
+}

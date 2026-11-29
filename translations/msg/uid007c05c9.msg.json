@@ -1,0 +1,33 @@
+{
+  "file": "uid007c05c9.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Oyo",
+    "0"
+  ],
+  "line_count": 3,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Are you all right?",
+      "pl": "Czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Wow, you're so strong! Thanks for saving me.\nI give up...",
+      "pl": "Och, jesteś taki silny! Dziękuję, że mnie uratowałeś.\nPoddaję się..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Is what you thought I was going to say, wasn't it!?",
+      "pl": "...Myślałeś, że tak powiem, prawda?"
+    }
+  ]
+}

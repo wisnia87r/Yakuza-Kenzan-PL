@@ -1,0 +1,94 @@
+{
+  "file": "pac_ST_UDON.bin",
+  "count": 11,
+  "entries": [
+    {
+      "entry_idx": 27,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "How do I make this place thrive...",
+      "pl": "Jak sprawić, by to miejsce rozkwitło..."
+    },
+    {
+      "entry_idx": 30,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "Hmm...",
+      "pl": "Hmm..."
+    },
+    {
+      "entry_idx": 30,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 1,
+      "en": "Um...",
+      "pl": "Eee..."
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "My udon's still not ready?",
+      "pl": "Mój udon jeszcze nie gotowy?"
+    },
+    {
+      "entry_idx": 32,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Hey fella!\nHurry it up!",
+      "pl": "Hej, panie!\nPospiesz się!"
+    },
+    {
+      "entry_idx": 33,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "So tasty!!",
+      "pl": "Pyszne!!"
+    },
+    {
+      "entry_idx": 33,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "7-blend togarashi, huh...",
+      "pl": "Pyszne!!"
+    },
+    {
+      "entry_idx": 34,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Yum!",
+      "pl": "Mniam!"
+    },
+    {
+      "entry_idx": 34,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "I can't get enough of the spiciness!",
+      "pl": "Nie mogę się nasycić tej ostrości!"
+    },
+    {
+      "entry_idx": 36,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Hot!",
+      "pl": "Ostre!"
+    },
+    {
+      "entry_idx": 36,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "I love this flavor!",
+      "pl": "Uwielbiam ten smak!"
+    }
+  ]
+}

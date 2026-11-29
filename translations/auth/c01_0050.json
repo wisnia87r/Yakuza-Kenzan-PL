@@ -1,0 +1,65 @@
+{
+  "cutscene": "c01_0050",
+  "par_file": "USRDIR/bin/auth/c01_0050/c01_0050.par",
+  "cmn_par": "C01_0050_cmn.par",
+  "line_count": 7,
+  "word_count": 27,
+  "entries": [
+    {
+      "track_offset": 18496,
+      "index": 0,
+      "start_frame": 375,
+      "end_frame": 489,
+      "en": "Are we finished here, Miyamoto-dono?",
+      "pl": "Czy to już wszystko, Miyamoto-dono?"
+    },
+    {
+      "track_offset": 18496,
+      "index": 1,
+      "start_frame": 921,
+      "end_frame": 1010,
+      "en": "...The test is finished.",
+      "pl": "...Próba dobiegła końca."
+    },
+    {
+      "track_offset": 18496,
+      "index": 2,
+      "start_frame": 1039,
+      "end_frame": 1083,
+      "en": "You passed.",
+      "pl": "Zdałeś."
+    },
+    {
+      "track_offset": 18496,
+      "index": 3,
+      "start_frame": 1089,
+      "end_frame": 1149,
+      "en": "...What?",
+      "pl": "...Co?"
+    },
+    {
+      "track_offset": 18496,
+      "index": 4,
+      "start_frame": 1164,
+      "end_frame": 1230,
+      "en": "You passed, Miyamoto-dono.",
+      "pl": "Zdałeś, Miyamoto-dono."
+    },
+    {
+      "track_offset": 18496,
+      "index": 5,
+      "start_frame": 1238,
+      "end_frame": 1330,
+      "en": "We'll leave together tomorrow morning.",
+      "pl": "Wyruszamy razem jutro rano."
+    },
+    {
+      "track_offset": 18496,
+      "index": 6,
+      "start_frame": 1347,
+      "end_frame": 1426,
+      "en": "You should prepare for the journey ahead.",
+      "pl": "Przygotuj się na nadchodzącą podróż."
+    }
+  ]
+}

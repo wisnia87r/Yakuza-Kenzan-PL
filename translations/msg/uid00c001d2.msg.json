@@ -1,0 +1,39 @@
+{
+  "file": "uid00c001d2.msg",
+  "speakers_hint": [
+    "Man",
+    "Musashi"
+  ],
+  "line_count": 4,
+  "word_count": 68,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Have you ever been there?\nIf you're a real man, you gotta go at least once!",
+      "pl": "Byłeś kiedyś w tym miejscu?\nJeśli jesteś prawdziwym mężczyzną, musisz tam zajrzeć\nprzynajmniej raz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "What are you talking about?",
+      "pl": "O czym ty mówisz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I just got back from hanging out in Gion for the first time in a\nwhile, it's still as great as ever! It's like paradise on earth!",
+      "pl": "Właśnie wróciłem z Gion, gdzie nie byłem od dawna, i powiem\nci, że jest tak samo wspaniale jak zawsze! To istny raj na\nziemi!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Man, I wish I could stay there forever.\nMight just head back there right now, just for one more day...",
+      "pl": "Ach, gdybym mógł tam zostać na zawsze...\nMoże powinienem tam wrócić już teraz, choćby na jeden\ndzień..."
+    }
+  ]
+}

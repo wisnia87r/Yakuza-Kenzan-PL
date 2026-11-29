@@ -1,0 +1,172 @@
+{
+  "file": "uid007c0276.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Ageha"
+  ],
+  "line_count": 23,
+  "word_count": 119,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll be heading out now.",
+      "pl": "Dobrze, ruszam w drogę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Take care out there.",
+      "pl": "Uważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, Kazumanosuke-han...\nWould ya like to rest until morning?",
+      "pl": "Och, Kazumanosuke-han...\nCzy chcesz odpocząć do rana?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Sure, I think I will.",
+      "pl": "Tak, chyba tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "No, I think I'll stay out a bit longer.",
+      "pl": "Nie, wolę jeszcze trochę pochodzić po Kioto."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...I see.\nTake care out there.",
+      "pl": "...Rozumiem.\nUważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Of course.",
+      "pl": "Oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh, Kazumanosuke-han...\nWould ya like to rest until night?",
+      "pl": "Och, Kazumanosuke-han...\nCzy chcesz odpocząć do wieczora?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Sure, I think I will.",
+      "pl": "Tak, chyba tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "No, I think I'll stay out a bit longer.",
+      "pl": "Nie, wolę jeszcze trochę pochodzić po Kioto."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "...I see.\nTake care out there.",
+      "pl": "...Rozumiem.\nUważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Of course.",
+      "pl": "Oczywiście."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Oh, Kazumanosuke-han...\nWould ya like to rest until evening?",
+      "pl": "Och, Kazumanosuke-han...\nCzy chcesz odpocząć do zmierzchu?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Sure, I think I will.",
+      "pl": "Tak, chyba tak zrobię."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "No, I think I'll stay out a bit longer.",
+      "pl": "Nie, wolę jeszcze trochę pochodzić po Kioto."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "...I see.\nTake care out there.",
+      "pl": "...Rozumiem.\nUważaj na siebie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "Of course.",
+      "pl": "Oczywiście."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Morning",
+      "pl": "Odpocznij do rana"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Night",
+      "pl": "Odpocznij do nocy"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Rest",
+      "pl": "Nie odpoczywaj"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Rest Until Evening",
+      "pl": "Odpocznij do wieczora"
+    }
+  ]
+}

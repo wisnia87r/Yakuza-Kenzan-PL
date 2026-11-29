@@ -1,0 +1,43 @@
+{
+  "file": "uid017c0133.msg",
+  "speakers_hint": [],
+  "line_count": 5,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "New functions have been added to your bedroom.",
+      "pl": "Dodano nowe funkcje w twojej komnacie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You can now move items to the item box, and reminisce on\npast events.",
+      "pl": "Możesz teraz przenosić przedmioty do skrzyni i wspominać\nminione wydarzenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "You now have access to your bedroom.",
+      "pl": "Masz teraz dostęp do swojej komnaty."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Here you can save your game, and check your progress.",
+      "pl": "Tutaj możesz zapisać grę i sprawdzić postępy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Your health will recover while you're inside.",
+      "pl": "Twój stan zdrowia będzie się regenerował, dopóki tu\nbędziesz."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "file": "uid00c00057.msg",
+  "speakers_hint": [
+    "Old Man"
+  ],
+  "line_count": 3,
+  "word_count": 45,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Have you seen the Jizo statues around here?",
+      "pl": "Widziałeś te posągi Jizo rozsiane po okolicy?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "If you offer them some <Color:255,255,200,255>ohagi<Color:Default>, they'll bless you with a divine\nmessage.",
+      "pl": "Jeśli złożysz im w ofierze trochę <Color:255,255,200,255>ohagi<Color:Default>, pobłogosławią cię\nboską\nwiadomością."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Believe it or not, I once got a divine message that saved my life.\nWhy don't you go and give it a try yourself?",
+      "pl": "Wierz lub nie, kiedyś otrzymałem boską wiadomość, która\nuratowała mi życie.\nMoże i ty spróbujesz?"
+    }
+  ]
+}

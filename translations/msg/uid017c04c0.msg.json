@@ -1,0 +1,59 @@
+{
+  "file": "uid017c04c0.msg",
+  "speakers_hint": [
+    "Kiryu"
+  ],
+  "line_count": 7,
+  "word_count": 84,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You learned <Color:220,255,255,255>Mumyo Wasteland<Color:Default>.",
+      "pl": "Nauczyłeś się <Color:220,255,255,255>Pustkowia Mumyo<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A deadly slap performed on stunned enemies while unarmed.\nSends an opponent's consciousness into the otherworldly\n\"Mumyo Wasteland.\" Usable only by true masters of martial arts.",
+      "pl": "Śmiertelny cios wykonywany na oszołomionych przeciwnikach bez\nbroni. Wyrzuca świadomość w eteryczne „Pustkowia Mumyo”.\nDostępne tylko dla prawdziwych mistrzów sztuk walki."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(This request is from the proprietress of Sake Nakanokura,\n a sakaya in Gion. I'll go there and hear her out.)",
+      "pl": "(To prośba od właścicielki sake Nakanokura,\nsakayi w Gion. Pójdę tam i wysłucham ją.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Ebisuya... That's the pawn shop north of Gion Inari Shrine.)",
+      "pl": "(Ebisuya... To lombard na północ od świątyni Gion Inari.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(...What's this? A perfume sachet...?)",
+      "pl": "(...Co to? Woreczek perfum...?)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "(...Well, if the two of them made up, I suppose that's reward\n enough for me.)",
+      "pl": "(...No cóż, jeśli się pogodzili, to chyba wystarczy mi za\nto.)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 punktów doświadczenia."
+    }
+  ]
+}

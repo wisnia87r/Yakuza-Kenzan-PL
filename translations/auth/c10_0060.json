@@ -1,0 +1,105 @@
+{
+  "cutscene": "c10_0060",
+  "par_file": "USRDIR/bin/auth/c10_0060/c10_0060.par",
+  "cmn_par": "C10_0060_cmn.par",
+  "line_count": 12,
+  "word_count": 91,
+  "entries": [
+    {
+      "track_offset": 22208,
+      "index": 0,
+      "start_frame": 109,
+      "end_frame": 166,
+      "en": "...I see.",
+      "pl": "...Rozumiem."
+    },
+    {
+      "track_offset": 22208,
+      "index": 1,
+      "start_frame": 181,
+      "end_frame": 303,
+      "en": "In that case, I won't stop you.\nDo whatever you want.",
+      "pl": "W takim razie nie będę ci przeszkadzał.\nRób, co uważasz za stosowne."
+    },
+    {
+      "track_offset": 22208,
+      "index": 2,
+      "start_frame": 320,
+      "end_frame": 371,
+      "en": "Ito-san...",
+      "pl": "Ito-san..."
+    },
+    {
+      "track_offset": 22208,
+      "index": 3,
+      "start_frame": 400,
+      "end_frame": 541,
+      "en": "Kiryu, you really are a complete fool, aren't you!?",
+      "pl": "Kiryu, jesteś naprawdę kompletnym głupcem, prawda?!"
+    },
+    {
+      "track_offset": 22208,
+      "index": 4,
+      "start_frame": 545,
+      "end_frame": 676,
+      "en": "But, if you're determined to do this,\nthen go all out until you're satisfied.",
+      "pl": "Ale jeśli już się na to zdecydowałeś,\nto działaj do skutku, aż będziesz usatysfakcjonowany."
+    },
+    {
+      "track_offset": 22208,
+      "index": 5,
+      "start_frame": 685,
+      "end_frame": 730,
+      "en": "Right.",
+      "pl": "Jasne."
+    },
+    {
+      "track_offset": 22208,
+      "index": 6,
+      "start_frame": 744,
+      "end_frame": 878,
+      "en": "Don't worry, I won't cause any trouble for either of you.",
+      "pl": "Nie martw się, nie będę wam obu przeszkadzał."
+    },
+    {
+      "track_offset": 22208,
+      "index": 7,
+      "start_frame": 879,
+      "end_frame": 968,
+      "en": "Huh? Hey, what's with that kind of talk?",
+      "pl": "Co? Ej, co masz na myśli?"
+    },
+    {
+      "track_offset": 22208,
+      "index": 8,
+      "start_frame": 968,
+      "end_frame": 1076,
+      "en": "To hell with that. If you're doing this\nwe're sticking with you right to the end!",
+      "pl": "Nie obchodzi mnie to. Jeśli już to robisz,\nto będziemy z tobą do samego końca!"
+    },
+    {
+      "track_offset": 22208,
+      "index": 9,
+      "start_frame": 1077,
+      "end_frame": 1136,
+      "en": "Right, Koetsu-san?",
+      "pl": "Prawda, Koetsu-san?"
+    },
+    {
+      "track_offset": 22208,
+      "index": 10,
+      "start_frame": 1150,
+      "end_frame": 1315,
+      "en": "That's right...\nBesides, nothing beats being around you guys.",
+      "pl": "Masz rację...\nPoza tym, nie ma nic lepszego niż przebywanie z wami."
+    },
+    {
+      "track_offset": 22208,
+      "index": 11,
+      "start_frame": 1344,
+      "end_frame": 1487,
+      "en": "Don't get boring on me now, Kiryu.",
+      "pl": "Nie nudź mnie teraz, Kiryu."
+    }
+  ]
+}

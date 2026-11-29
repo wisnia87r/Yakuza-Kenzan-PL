@@ -1,0 +1,385 @@
+{
+  "file": "uid007c059a.msg",
+  "speakers_hint": [
+    "Merchant",
+    "StandM",
+    "Kiryu",
+    "0",
+    "dummy"
+  ],
+  "line_count": 53,
+  "word_count": 654,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Oh, it's you again. I've got something I want to talk to ya about.",
+      "pl": "O, znowu ty. Mam coś, o czym chciałbym z tobą pogadać."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I received another letter from that yujo I had a fight with.",
+      "pl": "Dostałem kolejny list od tej yujo, z którą się potykałem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "But this one was different from the ones I received before.\nIt was a surprisingly normal and humble letter...",
+      "pl": "Ale ten różnił się od poprzednich.\nBył zaskakująco normalny i pokorny…"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "I really want to see her again!",
+      "pl": "Naprawdę chcę ją znowu zobaczyć!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "...And I guess it's okay if it's playing right into her hands.",
+      "pl": "...I chyba nic złego się stanie, jeśli wpadnę jej w łapy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "I think I'm finally going to go and visit her.",
+      "pl": "Myślę, że w końcu ją odwiedzę."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "It's been a while since I last saw her, so maybe I'll buy her a\nperfume sachet as a gift.",
+      "pl": "Dawno jej nie widziałem, więc może kupię jej\nperfumowany woreczek jako prezent."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "See ya!",
+      "pl": "Do zobaczenia!"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "What's going on?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Oh, you're that guy from earlier.\nWell, you see, I received another letter from that yujo.",
+      "pl": "Ach, to ty, ten gość z wcześniej.\nSłuchaj, dostałem kolejny list od tej yujo."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "\"I'm not bringing in enough customers, so I'm about to be\n demoted. Please help me.\"",
+      "pl": "\"Nie przyprowadzam wystarczającej liczby klientów, więc\nzaraz\nzostanę zdegradowana. Proszę, pomóż mi.\""
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 4,
+      "en": "That's what it says, anyway. I wonder if it's really true...",
+      "pl": "Tak pisze, w każdym razie. Zastanawiam się, czy to prawda…"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 5,
+      "en": "\"When I think about you, I miss you so much I cannot focus\n on my work.\"",
+      "pl": "\"Kiedy o tobie myślę, tak bardzo za tobą tęsknię, że nie\nmogę\nskupić się na pracy.\""
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "That's what it says, anyway. I wonder if it's really true...",
+      "pl": "Tak pisze, w każdym razie. Zastanawiam się, czy to prawda…"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 7,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może powinieneś ją odwiedzić i się przekonać?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Haha, come on now.\nThat would be playing right into her hands.",
+      "pl": "Haha, daj spokój.\nTo byłaby gra na jej korzyść."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 9,
+      "en": "I figure it's a generic letter she sends to drive sales up,\nso I think I'll ignore it.",
+      "pl": "Stawiam, że to szablonowy list, który wysyła, żeby\nzwiększyć sprzedaż,\nwięc chyba go zignoruję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "I think she's being truthful.",
+      "pl": "Myślę, że mówi prawdę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "Is that so...",
+      "pl": "Naprawdę…"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "...I've heard that when a yujo gets demoted, she has to deal with\nthe worst kind of customers. I really do want to help her if she's\nin danger of being demoted, but...",
+      "pl": "...Słyszałem, że kiedy yujo zostaje zdegradowana, musi\nobsługiwać najgorszych klientów. Naprawdę chcę jej pomóc,\njeśli grozi jej degradacja, ale..."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 13,
+      "en": "She's pretty popular, so she'll probably be fine without me.",
+      "pl": "Jest całkiem popularna, więc prawdopodobnie sobie poradzi\nbez\nmojej pomocy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 14,
+      "en": "Anyway, I figure it's a generic letter she sends to drive sales up,\nso I think I'll ignore it.",
+      "pl": "W każdym razie, myślę, że to standardowy list, który\nwysyła,\naby zwiększyć sprzedaż, więc chyba go zignoruję."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 15,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 16,
+      "en": "Haha, I'm sure yujo send letters like this to clients all the time.",
+      "pl": "Haha, jestem pewien, że yujo wysyłają takie listy do\nklientów\ncały czas."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 17,
+      "en": "I figure it's a generic letter she sends to drive sales up,\nso I think I'll ignore it.",
+      "pl": "W każdym razie, myślę, że to standardowy list, który\nwysyła,\naby zwiększyć sprzedaż, więc chyba go zignoruję."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "What's wrong?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "Hm? To tell ya the truth, there's this yujo I'm really into, but we\nhad a big fight the other day.",
+      "pl": "Hm? Szczerze mówiąc, jest taka yujo, która mi się bardzo\npodoba, ale ostatnio się pokłóciliśmy."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 2,
+      "en": "I'm a merchant, but she said right to my face that she prefers\nsamurai over customers like myself.\nThat's when I lost my temper...",
+      "pl": "Jestem kupcem, a ona powiedziała mi prosto w twarz, że woli\nsamurajów ode mnie, jako klienta. Wtedy straciłem\ncierpliwość..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 3,
+      "en": "I haven't been to her place since, but I just got a letter from her.\nIt says...",
+      "pl": "Od tamtej pory u niej nie byłem, ale właśnie dostałem od\nniej\nlist. Brzmi on tak..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 5,
+      "en": "\"The truth is that I do like you, but I lied because I was\n embarrassed.\"",
+      "pl": "\"Prawdę mówiąc, lubię cię, ale skłamałam, bo się\nzawstydziłam.\""
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 6,
+      "en": "That's what it says, anyway. I wonder if it's really true...",
+      "pl": "Tak brzmi. Zastanawiam się, czy to naprawdę prawda..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 7,
+      "en": "\"I really do like samurai.\n But the truth is, I like you even more.\"",
+      "pl": "\"Naprawdę lubię samurajów.\nAle prawdę mówiąc, ty podobasz mi się jeszcze bardziej.\""
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 8,
+      "en": "That's what it says, anyway. I wonder if it's really true...",
+      "pl": "Tak brzmi. Zastanawiam się, czy to rzeczywiście prawda..."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 9,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może pójdź do niej i się dowiedz?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 10,
+      "en": "Haha, come on now.\nThat would be playing right into her hands.",
+      "pl": "Haha, daj spokój.\nTo byłaby gra w jej ręce."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 11,
+      "en": "Well, I came to Gion to get away from business and have fun.\nI think I'll just take it easy for now.",
+      "pl": "W końcu przyjechałem do Gion, żeby uciec od interesów i\npobawić się. Chyba po prostu odpocznę na razie."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 12,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 13,
+      "en": "But why would a yujo feel embarrassed about her own feelings?",
+      "pl": "Ale dlaczego yujo miałaby wstydzić się własnych uczuć?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 14,
+      "en": "Well, if she doesn't get embarrassed in front of other customers,\ndoesn't it mean something that she felt embarrassed in front of\nyou, of all people?",
+      "pl": "No cóż, jeśli nie wstydzi się przed innymi klientami,\nczy to nie znaczy, że zawstydziła się właśnie przed panem?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 15,
+      "en": "Haha... If that's the case, then that does cheer me up.",
+      "pl": "Haha... Jeśli tak jest, to poprawia mi humor."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 16,
+      "en": "Well, I came to Gion to get away from business and have fun.\nI think I'll just take it easy for now.",
+      "pl": "Przybyłem do Gion, by uciec od interesów i się zabawić.\nMyślę, że na razie odpocznę."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 17,
+      "en": "I think she's being truthful.\nWhy else would she admit to loving samurai in front of you?",
+      "pl": "Uważam, że mówi prawdę.\nDlaczego miałaby przyznać się przed tobą do miłości do\nsamurajów?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 18,
+      "en": "Haha... If that's the case, then that does cheer me up.",
+      "pl": "Haha... Jeśli tak jest, to poprawia mi humor."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 19,
+      "en": "Well, I came to Gion to get away from business and have fun.\nI think I'll just take it easy for now.",
+      "pl": "Przybyłem do Gion, by uciec od interesów i się zabawić.\nMyślę, że na razie odpocznę."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może sam do niej zajdziesz i się dowiedz?"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może sam do niej zajdziesz i się dowiedz?"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może sam do niej zajdziesz i się dowiesz?"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Why don't you go see her and find out?",
+      "pl": "Może sam do niej zajdziesz i się dowiesz?"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I think she's being truthful.",
+      "pl": "Uważam, że mówi prawdę."
+    }
+  ]
+}

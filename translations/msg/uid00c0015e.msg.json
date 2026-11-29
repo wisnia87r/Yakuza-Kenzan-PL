@@ -1,0 +1,60 @@
+{
+  "file": "uid00c0015e.msg",
+  "speakers_hint": [
+    "Man",
+    "Musashi"
+  ],
+  "line_count": 7,
+  "word_count": 107,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Looks like this is your first time in Rakugai.",
+      "pl": "Wygląda na to, że to twój pierwszy raz w Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Yeah, that's right...",
+      "pl": "Tak, masz rację..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "It mightn't be as fancy as Gion, but this town is surprisingly\nconvenient.",
+      "pl": "Może i nie jest tak wystawnie jak w Gion, ale to\nmiasteczko jest zaskakująco wygodne."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "If you want a meal, there udon joints and sakaya.\nAnd there's plenty of places to have fun too, like the shogi parlor,\nthe mahjong parlor, and the circus.",
+      "pl": "Jeśli chcesz coś zjeść, znajdziesz tu budki z udon i sklepy\nz sake. Do tego sporo miejsc, gdzie można się zabawić, jak\nsalon gier w shogi, salon gier w mahjong i cyrk."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Before you head back, you should stock up at the arms dealer,\nthe drug store, or the general store.\nBeing well-prepared makes for a peaceful journey.",
+      "pl": "Zanim wrócisz, zaopatrz się u zbrojmistrza, aptekarza lub\nw sklepie ogólnym.\nDobrze się przygotować, żeby podróż przebiegła spokojnie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "This place is actually pretty nice.",
+      "pl": "W sumie całkiem przyjemne miejsce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Hey, you get it!\nGoing to Gion just means getting ripped off.\nYou can have just as much fun in Rakugai!",
+      "pl": "Hej, łapiesz! \nChodzenie do Gion to tylko przepłacanie.\nW Rakugai można równie dobrze się bawić!"
+    }
+  ]
+}

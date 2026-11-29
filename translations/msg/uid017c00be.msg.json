@@ -1,0 +1,29 @@
+{
+  "file": "uid017c00be.msg",
+  "speakers_hint": [],
+  "line_count": 3,
+  "word_count": 26,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "P.S.",
+      "pl": "P.S."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "It would be a shame for you to visit Kyo in your current attire.",
+      "pl": "Żal by było, gdybyś przybył do Kioto w takim stroju."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I've prepared some clothes for you.\nYou'd best change into them.",
+      "pl": "Przygotowałem dla ciebie ubrania.\nLepiej w nie się przebrać."
+    }
+  ]
+}

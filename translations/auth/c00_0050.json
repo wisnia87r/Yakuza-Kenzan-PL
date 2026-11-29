@@ -1,0 +1,105 @@
+{
+  "cutscene": "c00_0050",
+  "par_file": "USRDIR/bin/auth/c00_0050/c00_0050.par",
+  "cmn_par": "C00_0050_cmn.par",
+  "line_count": 12,
+  "word_count": 67,
+  "entries": [
+    {
+      "track_offset": 31984,
+      "index": 0,
+      "start_frame": 40,
+      "end_frame": 133,
+      "en": "Huh? Looks like something is going on outside.",
+      "pl": "Hm? Wygląda na to, że coś się dzieje na zewnątrz."
+    },
+    {
+      "track_offset": 31984,
+      "index": 1,
+      "start_frame": 142,
+      "end_frame": 324,
+      "en": "Probably just another girl who was brought\nhere to be sold trying to run away.",
+      "pl": "Pewnie kolejna dziewczyna sprowadzona tutaj na sprzedaż próbuje\nuciec."
+    },
+    {
+      "track_offset": 31984,
+      "index": 2,
+      "start_frame": 324,
+      "end_frame": 402,
+      "en": "It's always the same...",
+      "pl": "Zawsze to samo..."
+    },
+    {
+      "track_offset": 31984,
+      "index": 3,
+      "start_frame": 431,
+      "end_frame": 503,
+      "en": "Well, I'm heading back to the shop.\nSee you later.",
+      "pl": "Dobra, wracam do lokalu.\nNa razie."
+    },
+    {
+      "track_offset": 31984,
+      "index": 4,
+      "start_frame": 503,
+      "end_frame": 545,
+      "en": "All right.",
+      "pl": "W porządku."
+    },
+    {
+      "track_offset": 31984,
+      "index": 5,
+      "start_frame": 945,
+      "end_frame": 1029,
+      "en": "Master! Master!",
+      "pl": "Mistrzu! Mistrzu!"
+    },
+    {
+      "track_offset": 31984,
+      "index": 6,
+      "start_frame": 1061,
+      "end_frame": 1106,
+      "en": "What?",
+      "pl": "Co?"
+    },
+    {
+      "track_offset": 31984,
+      "index": 7,
+      "start_frame": 1119,
+      "end_frame": 1158,
+      "en": "What's all the fuss about?",
+      "pl": "O co chodzi?"
+    },
+    {
+      "track_offset": 31984,
+      "index": 8,
+      "start_frame": 1158,
+      "end_frame": 1227,
+      "en": "There's a visitor for you at the gate!",
+      "pl": "Przy bramie czeka na ciebie gość!"
+    },
+    {
+      "track_offset": 31984,
+      "index": 9,
+      "start_frame": 1231,
+      "end_frame": 1271,
+      "en": "A visitor?",
+      "pl": "Gość?"
+    },
+    {
+      "track_offset": 31984,
+      "index": 10,
+      "start_frame": 1276,
+      "end_frame": 1336,
+      "en": "There's a serious commotion out there!",
+      "pl": "Zrobiło się tam niezłe zamieszanie!"
+    },
+    {
+      "track_offset": 31984,
+      "index": 11,
+      "start_frame": 1353,
+      "end_frame": 1404,
+      "en": "Please, come with me!",
+      "pl": "Proszę, chodź ze mną!"
+    }
+  ]
+}

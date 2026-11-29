@@ -1,0 +1,87 @@
+{
+  "file": "uid017c022c.msg",
+  "speakers_hint": [
+    "Swordsmanship 6: Zanshin",
+    "Swordsmanship 5: Guard Breaking",
+    "Swordsmanship 4: Defense",
+    "Swordsmanship 3: Finishing Blows",
+    "Musashi",
+    "Renzaburo",
+    "Swordsmanship 2: Combo Attacks",
+    "Swordsmanship 1: Drawing and Sheathing Swords"
+  ],
+  "line_count": 10,
+  "word_count": 164,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hold <Sign:1> after landing a finishing blow (<Sign:2>→<Sign:1>) to\nperform \"Zanshin,\" a special pose.\n\nDuring Zanshin, your <Color:109,193,240,255>Fighting Spirit<Color:Default> will gradually build up, which you\ncan then use to gain an advantage in fights.",
+      "pl": "Przytrzymaj <Sign:1> po zadaniu ostatecznego ciosu (<Sign:2>→<Sign:1>), aby\nwykonać „Zanshin” – specjalną pozę.\n\nPodczas Zanshin, Twój <Color:109,193,240,255>Duch Walki<Color:Default> będzie stopniowo\nwzrastał, co pozwoli Ci uzyskać przewagę w walce."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Press <Sign:0> to execute a kick attack that will break an enemy's guard.\n\nThis technique is effective against enemies with strong defense.",
+      "pl": "Naciśnij <Sign:0>, aby wykonać kopnięcie, które przełamie\ngardę przeciwnika.\n\nTa technika jest skuteczna przeciwko wrogom o silnej\nobronie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Hold <Sign:6> to guard yourself against frontal and lateral attacks.\n\nMost attacks can be blocked, but beware that more powerful\nattacks may knock you back.",
+      "pl": "Przytrzymaj <Sign:6>, aby bronić się przed atakami frontalnymi i\nbocznymi.\n\nWiększość ataków można zablokować, ale uważaj, ponieważ\nsilniejsze\nataki mogą Cię odepchnąć."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Press <Sign:1> while attacking with <Sign:2> to unleash a powerful slashing attack.\n\nThis move boasts high power and force, and depending on your\nopponent, it can break down their defense.",
+      "pl": "Naciśnij <Sign:1> podczas atakowania przy użyciu <Sign:2>, aby\nwykonać potężny atak cięciem.\n\nTen ruch charakteryzuje się dużą siłą i impetem, a\nw zależności od\nprzeciwnika, może przełamać jego obronę."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 0,
+      "en": "I'm going to show you a special technique of mine now, Renzaburo.\nSo watch carefully and be on your guard!",
+      "pl": "Teraz pokażę ci moją specjalną technikę, Renzaburo.\nUważnie obserwuj i bądź w gotowości!"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 1,
+      "en": "Huh!?\n...Wait, um...",
+      "pl": "Hu!?\n...Chwila, um..."
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 2,
+      "en": "What kind of answer was that!?",
+      "pl": "Co to za odpowiedź!?"
+    },
+    {
+      "g": 0,
+      "s": 4,
+      "m": 3,
+      "en": "...R-Right! Please show me!",
+      "pl": "...T-Tak! Proszę, pokaż mi!"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Press <Sign:2> repeatedly to perform a series of attacks.",
+      "pl": "Powtarzaj <Sign:2>, aby wykonać serię ataków."
+    },
+    {
+      "g": 0,
+      "s": 6,
+      "m": 0,
+      "en": "Press <Sign:34> to draw your sword.\nPress <Sign:35> to sheathe it.",
+      "pl": "Naciśnij <Sign:34>, aby dobyć miecz.\nNaciśnij <Sign:35>, aby go schować."
+    }
+  ]
+}

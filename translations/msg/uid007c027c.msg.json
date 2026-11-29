@@ -1,0 +1,74 @@
+{
+  "file": "uid007c027c.msg",
+  "speakers_hint": [
+    "Majima",
+    "Musashi"
+  ],
+  "line_count": 9,
+  "word_count": 48,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "What are ya doin'!?\nC'mon, we gotta go!",
+      "pl": "Co ty wyprawiasz!?\nNo chodź, musimy się stąd wynosić!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "R-Right.",
+      "pl": "T-Tak."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "The target's bedroom should be just down this hall.\nAre ya ready?",
+      "pl": "Sypialnia celu powinna być na końcu tego korytarza.\nGotów jesteś?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "No, not yet.",
+      "pl": "Nie, jeszcze nie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "I see.\nLet me know when you're ready.",
+      "pl": "Rozumiem.\nDaj znać, kiedy będziesz gotowy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Yeah. Let's get this over with.",
+      "pl": "Tak. Szybko to załatwmy."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Okay, let's go.",
+      "pl": "Dobrze, ruszajmy."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Not yet.",
+      "pl": "Jeszcze nie."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Let's get this over with.",
+      "pl": "Szybko to załatwmy."
+    }
+  ]
+}

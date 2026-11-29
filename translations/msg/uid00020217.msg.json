@@ -1,0 +1,54 @@
+{
+  "file": "uid00020217.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Wakashu",
+    "Head Clerk"
+  ],
+  "line_count": 6,
+  "word_count": 44,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "What's wrong?",
+      "pl": "Co się stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Ah, Master Kiryu! You've come at the perfect time!\nOur head clerk has suddenly fallen ill...",
+      "pl": "Ach, panie Kiryu! Przybyłeś w idealnym momencie!\nNasz główny urzędnik nagle zachorował..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That's terrible! Sir, are you okay?",
+      "pl": "Och, strasznie! Panie, czy wszystko w porządku?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "Ughhhh... M-My stomach...\nIt started hurting all of a sudden...",
+      "pl": "Ughhhh... M-Mój żołądek...\nZaczęło boleć nagle..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "We have to call a doctor right away!",
+      "pl": "Musimy natychmiast wezwać lekarza!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "Yes, sir!",
+      "pl": "Tak, panie!"
+    }
+  ]
+}

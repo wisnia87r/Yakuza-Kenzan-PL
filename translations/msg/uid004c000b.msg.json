@@ -1,0 +1,157 @@
+{
+  "file": "uid004c000b.msg",
+  "speakers_hint": [
+    "Receptionist"
+  ],
+  "line_count": 21,
+  "word_count": 131,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Good work out there.",
+      "pl": "Dobrze sobie poradziłeś."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Welcome.",
+      "pl": "Witaj."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "This is your first time visiting here, right?",
+      "pl": "Czy to twoja pierwsza wizyta u nas?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "These are the rules for the arena.\nPlease read over them carefully.",
+      "pl": "To zasady areny.\nPrzeczytaj je uważnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "Your registration is now complete.",
+      "pl": "Twoja rejestracja została zakończona."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "The effects of any equipped armor will be disabled.\nPlease be aware of that.",
+      "pl": "Efekty wszelkiej wyposażonej zbroi zostaną wyłączone.\nWeź to pod uwagę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Now then, please select a tournament.",
+      "pl": "Teraz wybierz turniej."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Good luck.",
+      "pl": "Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Please come back again.",
+      "pl": "Zwracaj do nas."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Welcome back.",
+      "pl": "Witaj ponownie."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "What would you like to do?",
+      "pl": "Co chcesz zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "The effects of any equipped armor will be disabled.\nPlease be aware of that.",
+      "pl": "Efekty wszelkiej wyposażonej zbroi zostaną wyłączone.\nWeź to pod uwagę."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 3,
+      "en": "Now then, please select a tournament.",
+      "pl": "Teraz wybierz turniej."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 6,
+      "en": "Good luck.",
+      "pl": "Powodzenia."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 8,
+      "en": "Please come back again.",
+      "pl": "Zwracaj do nas."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 10,
+      "en": "These are the rules of the Hozoin.",
+      "pl": "To zasady Hozoin."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 11,
+      "en": "These are the general rules of the Hozoin, there are also special\nrules for each tournament.",
+      "pl": "To ogólne zasady Hozoin. Każdy turniej ma również własne,\nspecyficzne przepisy."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 12,
+      "en": "These are the character profiles of all the other participants.",
+      "pl": "To profile wszystkich pozostałych uczestników."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Select A Tournament",
+      "pl": "Wybierz turniej"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "View Rules",
+      "pl": "Zobacz zasady"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "View Opponent Information",
+      "pl": "Wyświetl informacje o przeciwniku"
+    }
+  ]
+}

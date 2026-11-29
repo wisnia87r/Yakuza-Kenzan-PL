@@ -1,0 +1,38 @@
+{
+  "file": "pac_ST_KAJIYA.bin",
+  "count": 4,
+  "entries": [
+    {
+      "entry_idx": 19,
+      "group": 0,
+      "subgroup": 1,
+      "msg": 0,
+      "en": "*sigh*... What to do...",
+      "pl": "*wzdycha*... Co robić..."
+    },
+    {
+      "entry_idx": 45,
+      "group": 0,
+      "subgroup": 2,
+      "msg": 0,
+      "en": "//",
+      "pl": "//"
+    },
+    {
+      "entry_idx": 50,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "Seriously, please...\nI really, really, need this...",
+      "pl": "Naprawdę, proszę...\nBardzo tego potrzebuję..."
+    },
+    {
+      "entry_idx": 50,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 1,
+      "en": "Please, I'm beggin' ya!",
+      "pl": "Błagam cię!"
+    }
+  ]
+}

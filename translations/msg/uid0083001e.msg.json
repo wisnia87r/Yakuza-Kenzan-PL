@@ -1,0 +1,103 @@
+{
+  "file": "uid0083001e.msg",
+  "speakers_hint": [
+    "Manta",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 13,
+  "word_count": 158,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Mister! Do ya recognize what I'm holding?",
+      "pl": "Panie! Rozpoznajesz, co trzymam?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Yes. That's a \"kisho,\" right?",
+      "pl": "Tak. To „kisho”, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Not quite! Although it's a kisho, it's not from any old yujo...\nIt's a kisho written by Beniume-chan, pledging the love of\n\"The Purest in All of Gion\"! Kah hah hah!",
+      "pl": "Prawie! To kisho, ale nie od jakiejś zwykłej yujo...\nTo kisho od Beniume-chan, obietnica miłości od\n„Najczystszej w całym Gion”! Ha ha ha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "No, what is it?",
+      "pl": "No, co to jest?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Don't ya see!? It's a \"kisho\"! But not just from anyone, it's a\nkisho from Beniume-chan, \"The Purest in All of Gion\"!",
+      "pl": "Czyż nie widzisz!? To „kisho”! Ale nie od kogokolwiek, to\nkisho od Beniume-chan, „Najczystszej w całym Gion”!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "A written pledge of love from a girl of Gion to the man she's\nchosen as \"her one and only\"...!\nThat's a kisho...",
+      "pl": "Pisana obietnica miłości od dziewczyny z Gion do mężczyzny,\nktórego wybrała jako „tego jedynego”...! To kisho..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "I remember how Beniume-chan bashfully handed it over to me,\nwith her cheeks turning red...",
+      "pl": "Pamiętam, jak Beniume-chan zawstydzona podała mi je,\na jej policzki zarumieniły się..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Guh huh huh...! I can't stop laughing!",
+      "pl": "Hah hah ha...! Nie mogę przestać się śmiać!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "Oh man, I almost feel bad for Yosaburo.\nWell... perhaps he'll learn that love can be cruel sometimes...",
+      "pl": "Och, prawie mi go żal.\nNo cóż... może się nauczy, że miłość bywa okrutna..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "After all, strength is what makes a man! Kah hah hah!",
+      "pl": "W końcu to siła czyni mężczyznę! Ha ha ha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "(...Didn't Yosaburo also say he received a kisho from Beniume...?)",
+      "pl": "(...Czyż Yosaburo nie mówił też, że otrzymał kisho od\nBeniume...?)"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Yes.",
+      "pl": "Tak."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "No, what is it?",
+      "pl": "No, co to jest?"
+    }
+  ]
+}

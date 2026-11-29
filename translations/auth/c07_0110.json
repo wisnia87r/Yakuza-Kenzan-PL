@@ -1,0 +1,385 @@
+{
+  "cutscene": "c07_0110",
+  "par_file": "USRDIR/bin/auth/c07_0110/c07_0110.par",
+  "cmn_par": "C07_0110_cmn.par",
+  "line_count": 47,
+  "word_count": 249,
+  "entries": [
+    {
+      "track_offset": 121208,
+      "index": 0,
+      "start_frame": 543,
+      "end_frame": 689,
+      "en": "That sour-faced man is Itakura, the Kyoto Shoshidai.",
+      "pl": "Ten ponury jegomość to Itakura, przedstawiciel shogunatu w Kioto."
+    },
+    {
+      "track_offset": 121208,
+      "index": 1,
+      "start_frame": 698,
+      "end_frame": 781,
+      "en": "Here ya are, Itakura-sama.",
+      "pl": "Proszę, Itakura-sama."
+    },
+    {
+      "track_offset": 121208,
+      "index": 2,
+      "start_frame": 990,
+      "end_frame": 1116,
+      "en": "As expected, it looks like he's searching for someone.",
+      "pl": "Wygląda na to, że szuka kogoś."
+    },
+    {
+      "track_offset": 121208,
+      "index": 3,
+      "start_frame": 1131,
+      "end_frame": 1176,
+      "en": "Yeah...",
+      "pl": "Tak..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 4,
+      "start_frame": 1265,
+      "end_frame": 1373,
+      "en": "But there was no sign of Kojiro.",
+      "pl": "Ale nie ma śladu po Kojiro."
+    },
+    {
+      "track_offset": 121208,
+      "index": 5,
+      "start_frame": 1374,
+      "end_frame": 1479,
+      "en": "Yeah... Marume wasn't there either.",
+      "pl": "Ani po Marume."
+    },
+    {
+      "track_offset": 121208,
+      "index": 6,
+      "start_frame": 1499,
+      "end_frame": 1687,
+      "en": "Maybe they aren't attending the banquet at all.\nThey could be patrolling the building.",
+      "pl": "Może w ogóle nie przyszli na ucztę.\nByć może patrolują budynek."
+    },
+    {
+      "track_offset": 121208,
+      "index": 7,
+      "start_frame": 1795,
+      "end_frame": 1842,
+      "en": "P-Please stop!",
+      "pl": "P-Proszę, przestań!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 8,
+      "start_frame": 1863,
+      "end_frame": 1958,
+      "en": "What's the matter? You are a yujo, aren't you!?",
+      "pl": "Co się stało? Przecież jesteś yujo, nieprawdaż?"
+    },
+    {
+      "track_offset": 121208,
+      "index": 9,
+      "start_frame": 1959,
+      "end_frame": 1983,
+      "en": "No...!",
+      "pl": "Nie...!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 10,
+      "start_frame": 1984,
+      "end_frame": 2118,
+      "en": "Itakura-sensei, that girl's still a kamuro.",
+      "pl": "Itakura-sensei, ta dziewczyna wciąż jest kamuro."
+    },
+    {
+      "track_offset": 121208,
+      "index": 11,
+      "start_frame": 2119,
+      "end_frame": 2243,
+      "en": "If ya want company, there's Tayu Yoshino\nor any one of our tenjin...",
+      "pl": "Jeśli chcesz towarzystwa, jest Tayu Yoshino\nalbo któraś z naszych tenjin..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 12,
+      "start_frame": 2244,
+      "end_frame": 2281,
+      "en": "Shut up!",
+      "pl": "Zamknij się!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 13,
+      "start_frame": 2282,
+      "end_frame": 2369,
+      "en": "How dare a whore like you tell me what to do!?",
+      "pl": "Jak śmiesz, szuja, mi rozkazywać?!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 14,
+      "start_frame": 2370,
+      "end_frame": 2471,
+      "en": "You're spoiling my view, you ugly old hag!",
+      "pl": "Psujesz mi widok, stara wiedźmo!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 15,
+      "start_frame": 2472,
+      "end_frame": 2562,
+      "en": "I've had enough of your insolence!\nGet out of my sight!",
+      "pl": "Dostatecznie mam twojej bezczelności!\nWychodź mi z oczu!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 16,
+      "start_frame": 2622,
+      "end_frame": 2705,
+      "en": "M-My sincere apologies...",
+      "pl": "M-Najmocniej przepraszam..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 17,
+      "start_frame": 2951,
+      "end_frame": 3027,
+      "en": "I'm going to the toilet.",
+      "pl": "Idę do ubikacji."
+    },
+    {
+      "track_offset": 121208,
+      "index": 18,
+      "start_frame": 3058,
+      "end_frame": 3109,
+      "en": "You, come with me.",
+      "pl": "Ty, chodź ze mną."
+    },
+    {
+      "track_offset": 121208,
+      "index": 19,
+      "start_frame": 3110,
+      "end_frame": 3155,
+      "en": "Huh...?",
+      "pl": "Hę...?"
+    },
+    {
+      "track_offset": 121208,
+      "index": 20,
+      "start_frame": 3171,
+      "end_frame": 3225,
+      "en": "Itakura-sama! Wait...",
+      "pl": "Itakura-sama! Zaczekaj..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 21,
+      "start_frame": 3226,
+      "end_frame": 3271,
+      "en": "Be quiet.",
+      "pl": "Milcz."
+    },
+    {
+      "track_offset": 121208,
+      "index": 22,
+      "start_frame": 3278,
+      "end_frame": 3334,
+      "en": "Shut up and come with me!",
+      "pl": "Zamknij się i chodź ze mną!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 23,
+      "start_frame": 4066,
+      "end_frame": 4116,
+      "en": "Don't do it, Kiryu.",
+      "pl": "Nie rób tego, Kiryu."
+    },
+    {
+      "track_offset": 121208,
+      "index": 24,
+      "start_frame": 4130,
+      "end_frame": 4220,
+      "en": "Right now our priority is finding Kojiro and Marume.",
+      "pl": "Teraz naszym priorytetem jest odnalezienie Kojiro i Marume."
+    },
+    {
+      "track_offset": 121208,
+      "index": 25,
+      "start_frame": 4257,
+      "end_frame": 4339,
+      "en": "Let Yoshino take care of Haruka.",
+      "pl": "Pozwól Yoshino zaopiekować się Haruką."
+    },
+    {
+      "track_offset": 121208,
+      "index": 26,
+      "start_frame": 4654,
+      "end_frame": 4723,
+      "en": "H-Have you gone mad!?",
+      "pl": "Zwariowałeś!?"
+    },
+    {
+      "track_offset": 121208,
+      "index": 27,
+      "start_frame": 4725,
+      "end_frame": 4803,
+      "en": "Y-You think you can get away with this!?",
+      "pl": "M-Myślisz, że ci się to uda!?"
+    },
+    {
+      "track_offset": 121208,
+      "index": 28,
+      "start_frame": 4830,
+      "end_frame": 4892,
+      "en": "Don't worry.",
+      "pl": "Nie martw się."
+    },
+    {
+      "track_offset": 121208,
+      "index": 29,
+      "start_frame": 4924,
+      "end_frame": 4983,
+      "en": "...I won't leave any evidence.",
+      "pl": "...Nie zostawię śladu."
+    },
+    {
+      "track_offset": 121208,
+      "index": 30,
+      "start_frame": 5080,
+      "end_frame": 5172,
+      "en": "S-Sasaki... You bastard...!",
+      "pl": "S-Sasaki... Ty łajdaku...!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 31,
+      "start_frame": 5476,
+      "end_frame": 5558,
+      "en": "Sasaki Kojiro...!",
+      "pl": "Sasaki Kojiro...!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 32,
+      "start_frame": 5717,
+      "end_frame": 5773,
+      "en": "Oh...",
+      "pl": "Och..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 33,
+      "start_frame": 5789,
+      "end_frame": 5872,
+      "en": "This is a surprise.",
+      "pl": "To mnie zaskakuje."
+    },
+    {
+      "track_offset": 121208,
+      "index": 34,
+      "start_frame": 5889,
+      "end_frame": 5936,
+      "en": "Kojiro...",
+      "pl": "Kojiro..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 35,
+      "start_frame": 5959,
+      "end_frame": 6051,
+      "en": "You and I have unfinished business.",
+      "pl": "Mamy z tobą sprawę do załatwienia."
+    },
+    {
+      "track_offset": 121208,
+      "index": 36,
+      "start_frame": 6150,
+      "end_frame": 6203,
+      "en": "What's so funny!?",
+      "pl": "Co cię rozśmieszyło?!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 37,
+      "start_frame": 6228,
+      "end_frame": 6367,
+      "en": "...Are you sure you can afford to stand around and chat?",
+      "pl": "...Czy naprawdę myślisz, że masz czas na rozmowy?"
+    },
+    {
+      "track_offset": 121208,
+      "index": 38,
+      "start_frame": 6381,
+      "end_frame": 6491,
+      "en": "Oh no! Fire! Fire!",
+      "pl": "O nie! Pożar! Pożar!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 39,
+      "start_frame": 6494,
+      "end_frame": 6557,
+      "en": "What the hell are you up to!?",
+      "pl": "Co ty robisz?!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 40,
+      "start_frame": 6561,
+      "end_frame": 6676,
+      "en": "You'd better hurry up and rescue that little girl...",
+      "pl": "Lepiej pospiesz się i uratuj tę dziewczynkę..."
+    },
+    {
+      "track_offset": 121208,
+      "index": 41,
+      "start_frame": 6677,
+      "end_frame": 6776,
+      "en": "Or she'll burn to death along with Itakura.",
+      "pl": "Inaczej spłonie żywcem razem z Itakurą."
+    },
+    {
+      "track_offset": 121208,
+      "index": 42,
+      "start_frame": 6783,
+      "end_frame": 6887,
+      "en": "Kojiro, you bastard!",
+      "pl": "Kojiro, przeklęty łajdaku!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 43,
+      "start_frame": 6897,
+      "end_frame": 6968,
+      "en": "Kiryu, leave this to me!",
+      "pl": "Kiryu, zajmij się tym."
+    },
+    {
+      "track_offset": 121208,
+      "index": 44,
+      "start_frame": 6975,
+      "end_frame": 7047,
+      "en": "You go after Oharu and Marume!",
+      "pl": "Ty zajmij się Oharu i Marume!"
+    },
+    {
+      "track_offset": 121208,
+      "index": 45,
+      "start_frame": 7067,
+      "end_frame": 7127,
+      "en": "Right.",
+      "pl": "Dobrze."
+    },
+    {
+      "track_offset": 121208,
+      "index": 46,
+      "start_frame": 7231,
+      "end_frame": 7291,
+      "en": "Kojiro, prepare yourself!",
+      "pl": "Kojiro, przygotuj się!"
+    }
+  ]
+}

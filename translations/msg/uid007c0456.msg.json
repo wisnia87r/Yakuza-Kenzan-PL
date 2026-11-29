@@ -1,0 +1,369 @@
+{
+  "file": "uid007c0456.msg",
+  "speakers_hint": [
+    "Young Girl",
+    "Kiryu",
+    "Mother"
+  ],
+  "line_count": 51,
+  "word_count": 265,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh! You're back!\nThank goodness you're safe!",
+      "pl": "Och! Wróciłeś!\nNa szczęście jesteś cały i zdrowy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Here.",
+      "pl": "...Oto."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "You handed over the loan shark's <Color:255,255,200,255>Voided Contract<Color:Default>.",
+      "pl": "Przekazałeś <Color:255,255,200,255>Unieważnioną Umowę Pożyczki<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "T-This is...!?",
+      "pl": "T-To jest...!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You don't need to pay back any more interest.\n...The debt's cleared.",
+      "pl": "Nie musisz już spłacać żadnych odsetek.\n...Dług został umorzony."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "I-I can't believe it!\nT-Thank you so much!",
+      "pl": "N-Nie mogę w to uwierzyć!\nT-Dziękuję ci bardzo!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...I don't know how I can possibly repay you...",
+      "pl": "...Nie wiem, jak ci to kiedykolwiek wynagrodzić..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I don't need a reward.\nJust take good care of the baby.",
+      "pl": "Nie oczekuję nagrody.\nPo prostu dobrze zaopiekuj się dzieckiem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Y-Yes!",
+      "pl": "T-Tak!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "U-Um... would you do me the honor of naming him?",
+      "pl": "U-Um... czy zechciałby pan nadać mu imię?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I want him to grow up to be an honorable man like you.\nSomeone who isn't afraid to step in and help people in need.\nPlease!",
+      "pl": "Chcę, żeby dorósł na uczciwego człowieka, takiego jak pan.\nKogoś, kto nie boi się wstawiać się za potrzebującymi.\nProszę!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "...All right.",
+      "pl": "...Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "(Hm... What should he be called...?)",
+      "pl": "(Hm... Jak go nazwać...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "(I'll start with <Color:205,247,205,255>誠<Color:Default> (honesty), it's read as \"sei.\"\n And the suffix should be...)",
+      "pl": "(Zacznę od <Color:205,247,205,255>誠<Color:Default> (szczerość), czyta się \"sei\".\nA sufiks powinien być...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "(I'll start with <Color:205,247,205,255>信<Color:Default> (conviction), it's read as \"shin.\"\n And the suffix should be...)",
+      "pl": "(Zacznę od <Color:205,247,205,255>信<Color:Default> (przekonanie), czyta się \"shin\".\nA sufiks powinien być...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "(I'll start with <Color:205,247,205,255>良<Color:Default> (conscience), it's read as \"ryo.\"\n And the suffix should be...)",
+      "pl": "(Zacznę od <Color:205,247,205,255>良<Color:Default> (sumienie), czyta się \"ryo\".\nA sufiks powinien być...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "Call him <Color:205,247,205,255>誠之助<Color:Default> (Seinosuke).",
+      "pl": "Nazwij go <Color:205,247,205,255>誠之助<Color:Default> (Seinosuke)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "Seinosuke!",
+      "pl": "Seinosuke!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "Call him <Color:205,247,205,255>誠太郎<Color:Default> (Seitaro).",
+      "pl": "Nazwij go <Color:205,247,205,255>誠太郎<Color:Default> (Seitaro)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "Seitaro!",
+      "pl": "Seitaro!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "Call him <Color:205,247,205,255>誠兵衛<Color:Default> (Seibei).",
+      "pl": "Nazywaj go <Color:205,247,205,255>誠兵衛<Color:Default> (Seibei)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 22,
+      "en": "Seibei!",
+      "pl": "Seibei!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Call him <Color:205,247,205,255>信之助<Color:Default> (Shinnosuke).",
+      "pl": "Nazywaj go <Color:205,247,205,255>信之助<Color:Default> (Shinnosuke)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 24,
+      "en": "Shinnosuke!",
+      "pl": "Shinnosuke!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "Call him <Color:205,247,205,255>信太郎<Color:Default> (Shintaro).",
+      "pl": "Nazywaj go <Color:205,247,205,255>信太郎<Color:Default> (Shintaro)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 26,
+      "en": "Shintaro!",
+      "pl": "Shintaro!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "Call him <Color:205,247,205,255>信兵衛<Color:Default> (Shinbei).",
+      "pl": "Nazywaj go <Color:205,247,205,255>信兵衛<Color:Default> (Shinbei)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 28,
+      "en": "Shinbei!",
+      "pl": "Shinbei!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 29,
+      "en": "Call him <Color:205,247,205,255>良之助<Color:Default> (Ryonosuke).",
+      "pl": "Nazywaj go <Color:205,247,205,255>良之助<Color:Default> (Ryonosuke)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 30,
+      "en": "Ryonosuke!",
+      "pl": "Ryonosuke!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 31,
+      "en": "Call him <Color:205,247,205,255>良太郎<Color:Default> (Ryotaro).",
+      "pl": "Nazywaj go <Color:205,247,205,255>良太郎<Color:Default> (Ryotaro)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 32,
+      "en": "Ryotaro!",
+      "pl": "Ryotaro!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 33,
+      "en": "Call him <Color:205,247,205,255>良兵衛<Color:Default> (Ryobei).",
+      "pl": "Nazywaj go <Color:205,247,205,255>良兵衛<Color:Default> (Ryobei)."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 34,
+      "en": "Ryobei!",
+      "pl": "Ryobei!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 35,
+      "en": "...Thanks for giving my boy such a beautiful name.\nFrom now on, we'll try to make the best of our life together.",
+      "pl": "Dziękuję, że nadałeś mojemu synowi tak piękne imię.\nOd teraz postaramy się żyć razem jak najlepiej."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 36,
+      "en": "Please, take this as a token of my gratitude.",
+      "pl": "Proszę, przyjmij to jako znak mojej wdzięczności."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 37,
+      "en": "You got a <Color:255,255,200,255>Dosojin Stone<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kamień Dosojin<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 40,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Begin Name With 誠 (Sei)",
+      "pl": "Zacznij imię od 誠 (Sei)"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Begin Name With 信 (Shin)",
+      "pl": "Zacznij imię od 信 (Shin)"
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Begin Name With 良 (Ryo)",
+      "pl": "Zacznij imię od 良 (Ryo)"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "之助 (Nosuke)",
+      "pl": "之助 (Nosuke)"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "太郎 (Taro)",
+      "pl": "太郎 (Taro)"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "兵衛 (Bei)",
+      "pl": "兵衛 (Bei)"
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "之助 (Nosuke)",
+      "pl": "之助 (Nosuke)"
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "太郎 (Taro)",
+      "pl": "太郎 (Taro)"
+    },
+    {
+      "g": 3,
+      "s": 2,
+      "m": 0,
+      "en": "兵衛 (Bei)",
+      "pl": "兵衛 (Bei)"
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "之助 (Nosuke)",
+      "pl": "之助 (Nosuke)"
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "太郎 (Taro)",
+      "pl": "太郎 (Taro)"
+    },
+    {
+      "g": 4,
+      "s": 2,
+      "m": 0,
+      "en": "兵衛 (Bei)",
+      "pl": "兵衛 (Bei)"
+    }
+  ]
+}

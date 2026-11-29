@@ -1,0 +1,46 @@
+{
+  "file": "uid000204f2.msg",
+  "speakers_hint": [
+    "Amon",
+    "dummy"
+  ],
+  "line_count": 5,
+  "word_count": 49,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Damn it... Even with justice on my side...\nWhat... What more did I need!!??",
+      "pl": "Cholera jasna... Nawet mając sprawiedliwość po swojej\nstronie...\nCzego... Czego mi jeszcze brakowało!!?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Don't think you've won yet, Miyamoto Musashiiiii!!\nMy body may perish here, but my spirit will live on...\nto challenge you for all eternity!!",
+      "pl": "Nie myśl, że zwyciężyłeś, Miyamoto Musashiiiii!!\nMoje ciało może zginąć tutaj, lecz mój duch przetrwa...\nby rzucać ci wyzwanie przez wieczność!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "UGAAAAAHH!!......\n...*sputter*!!",
+      "pl": "UGAAAAAHH!!......\n...*charkot*!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got a <Color:255,255,200,255>Bullet-Cutter Kanemitsu<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Kanemitsu, Rozcinacz Kul<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got 15,000 EXP.",
+      "pl": "Otrzymałeś 15 000 EXP."
+    }
+  ]
+}

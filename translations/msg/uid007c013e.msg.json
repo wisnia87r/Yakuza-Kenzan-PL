@@ -1,0 +1,417 @@
+{
+  "file": "uid007c013e.msg",
+  "speakers_hint": [
+    "Informant",
+    "Kiryu"
+  ],
+  "line_count": 58,
+  "word_count": 603,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Lookin' for a travel permit?",
+      "pl": "Szukasz przepustki do podróży?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I'm not certain 'bout this info, but I've heard there's a master forger\nwho's often seen in <Color:255,200,200,255>Higashiyama Shopping District<Color:Default>, kinda near\nthe general store.",
+      "pl": "Nie jestem pewien tej informacji, ale słyszałem, że\nw <Color:255,200,200,255>Dzielnicy Handlowej Higashiyama<Color:Default>, niedaleko sklepu\nogólnego, można często spotkać mistrza fałszerstw."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "That area's kinda rough, so ya better watch yourself.",
+      "pl": "Tamte okolice są dość niebezpieczne, więc lepiej uważaj\nna siebie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "There's nothing I don't know.\nGo ahead, ask me anything!",
+      "pl": "Nie ma nic, czego bym nie wiedział.\nŚmiało, pytaj o co chcesz!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi coś o Gion."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You wanna learn about Gion?\nIn that case, that'll be 50文.",
+      "pl": "Chcesz dowiedzieć się czegoś o Gion?\nTo będzie kosztować 50文."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 4,
+      "en": "Huh? Ya sure 'bout that?",
+      "pl": "Co? Jesteś tego pewien?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 5,
+      "en": "You're lookin' a little light on cash there, sir!",
+      "pl": "Wyglądasz na nieco spieniężonego, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 6,
+      "en": "Mmm. That's 50文 all right. Thanks a bunch.\nYa wanted to know 'bout Gion, right?",
+      "pl": "Mmm. To rzeczywiście 50文. Wielkie dzięki.\nChciałeś wiedzieć coś o Gion, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 7,
+      "en": "Gion's like heaven on earth, man!",
+      "pl": "Gion to raj na ziemi, człowieku!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 8,
+      "en": "It's the best pleasure district in the west.\nThe sake is delicious and the women are beautiful!",
+      "pl": "To najlepsza dzielnica rozrywki na zachodzie.\nSake jest przepyszne, a kobiety piękne!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 9,
+      "en": "A man's gotta have some fun there at least once in his life, or\nelse he ain't really a man!",
+      "pl": "Mężczyzna powinien choć raz w życiu tam poszaleć, inaczej\nnie jest prawdziwym mężczyzną!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 10,
+      "en": "Gion's Main Street starts at the main gate and runs straight north,\nending at \"Tsuruya,\" the finest establishment in town.",
+      "pl": "Główna ulica Gion zaczyna się przy głównej bramie\ni biegnie prosto na północ,\nkończąc się w \"Tsuruya\", najsłynniejszym lokalu w mieście."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 11,
+      "en": "There are plenty of other ageya too, featurin' all kinds of yujo.",
+      "pl": "Jest tam wiele innych ageya, oferujących wszelkiego\nrodzaju yujo."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 12,
+      "en": "But be careful ya don't have too much fun and end up without a\nmon to your name!",
+      "pl": "Ale uważaj, żeby nie zabawić się za bardzo i nie zostać\nbez ani jednego mona!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 14,
+      "en": "Tell me about Rakugai.",
+      "pl": "Powiedz mi coś o Rakugai."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 15,
+      "en": "You wanna learn about Rakugai?\nIn that case, that'll be 50文.",
+      "pl": "Chcesz dowiedzieć się czegoś o Rakugai?\nTo będzie kosztować 50 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 17,
+      "en": "Mmm. That's 50文 all right. Thanks a bunch.\nYa wanted to know 'bout Rakugai, right?",
+      "pl": "Mmm. 50 mon, zgadza się. Wielkie dzięki.\nChciałeś wiedzieć coś o Rakugai, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 18,
+      "en": "Rakugai's mighty convenient, lemme tell ya!",
+      "pl": "Rakugai jest niezwykle wygodne, powiem ci!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 19,
+      "en": "This here's Shijo Avenue, and along it, you can find sakaya,\npharmacies, and even blacksmiths.",
+      "pl": "To ulica Shijo, a wzdłuż niej znajdziesz sklepy z sake,\napteki i kuźnie."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 20,
+      "en": "Even though it's a bustlin' town, there are some rough areas too,\nso you'd better stock up at the pharmacy and be prepared.",
+      "pl": "Choć to tętniące życiem miasto, znajdziesz tu i mroczne\nzakątki,\nwięc lepiej zaopatrz się w aptece i bądź przygotowany."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 21,
+      "en": "Once you've had your fill of walkin' around and start feelin' worn\nout, that's when ya hit up a local sakaya.",
+      "pl": "Kiedy nasycisz się już chodzeniem i poczujesz zmęczenie,\ntraf wtedy do lokalnego sakaya."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 22,
+      "en": "And then there's the blacksmith.\nA bushi like yourself oughta check it out at least once, right?\nIt's not like I've got much use for it.",
+      "pl": "A jest jeszcze kuźnik. Bushi taki jak ty powinien go odwiedzić\nprzynajmniej raz, prawda? Samo mnie to nie interesuje."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 24,
+      "en": "Tell me about Koetsu.",
+      "pl": "Powiedz mi o Koetsu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 25,
+      "en": "You wanna learn about the artist Hon'ami Koetsu?\nIn that case, that'll be 30文.",
+      "pl": "Chcesz dowiedzieć się o artyście Hon'ami Koetsu?\nW takim razie będzie to kosztować 30 mon."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 27,
+      "en": "Mmm. That's 30文 all right. Thanks a bunch.\nYa wanted to know 'bout Hon'ami Koetsu, right?",
+      "pl": "Mmm. 30 mon, zgadza się. Wielkie dzięki.\nChciałeś wiedzieć o Hon'ami Koetsu, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 28,
+      "en": "That guy's really something, y'know...",
+      "pl": "Ten człowiek to naprawdę kawał zbroja..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 29,
+      "en": "He's a talented man well-versed in a wide range of arts, includin'\ncalligraphy, painting, pottery, and the tea ceremony.\nHe lives in a large mansion over in Kawaramachi.",
+      "pl": "To utalentowany człowiek, znający się na wielu dziedzinach\nsztuki, w tym kaligrafii, malarstwie, ceramice i ceremonii\nparzenia herbaty. Mieszka w okazałej rezydencji w Kawaramachi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 30,
+      "en": "I hear he spends a lot of time in Gion, so I'd say he's quite the\nman of culture!",
+      "pl": "Słyszałem, że często bywa w Gion, więc można powiedzieć,\nże to prawdziwy człowiek kultury!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 32,
+      "en": "What can you tell me about travel permits...?",
+      "pl": "Co możesz mi powiedzieć o przepustkach...?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 33,
+      "en": "Travel permits?",
+      "pl": "Przepustki?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 34,
+      "en": "Well, they ain't easy to get a hold of.",
+      "pl": "Niełatwo je zdobyć, to ci powiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 35,
+      "en": "Don't ya already have one, sir?\nYou are a bushi, after all.",
+      "pl": "Czy pan już taką ma, sir?\nPrzecież jest pan bushi."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 36,
+      "en": "Well, in that case...\nIf you're desperate, there's always the option of forging one.",
+      "pl": "No to...\nJeśli jesteś zdesperowany, zawsze możesz ją podrobić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 37,
+      "en": "Forging one? You can do that!?",
+      "pl": "Podrobić? Potrafisz to zrobić?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 38,
+      "en": "You idiot! Keep your voice down!\nWhat if the officials overhear us!?",
+      "pl": "Głupie! Ścisz głos!\nCo, jeśli urzędnicy nas usłyszą?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 39,
+      "en": "...I don't deal in that sort of thing.",
+      "pl": "...Nie zajmuję się takimi sprawami."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 40,
+      "en": "But this is Rakugai.\nThey say there's nothing you can't get in this town.",
+      "pl": "Ale to Rakugai.\nMówią, że w tym mieście można wszystko załatwić."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 41,
+      "en": "I've heard of a master forger who lives 'round here...",
+      "pl": "Słyszałem o mistrzu fałszerzu, który mieszka gdzieś tu\nw pobliżu..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 42,
+      "en": "Word is he can forge just about any document perfectly...",
+      "pl": "Mówią, że potrafi idealnie podrobić każdy dokument..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 43,
+      "en": "A master forger, huh...\nWhere can I find him?",
+      "pl": "Mistrz fałszerstw, powiadasz...\nGdzie mogę go znaleźć?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 44,
+      "en": "I don't know for sure, but I think I heard something about him\nliving in the <Color:255,200,200,255>Higashiyama Shopping District<Color:Default>...",
+      "pl": "Nie wiem na pewno, ale słyszałem, że mieszka w <Color:255,200,200,255>Dzielnicy\nHandlowej Higashiyama<Color:Default>..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 45,
+      "en": "Where in the <Color:255,200,200,255>Higashiyama Shopping District<Color:Default>?",
+      "pl": "Gdzie dokładnie w <Color:255,200,200,255>Dzielnicy Handlowej Higashiyama<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 46,
+      "en": "I've been told he's often seen not too far from the general store.",
+      "pl": "Mówiono mi, że często można go spotkać niedaleko ogólnego\nsklepu."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 47,
+      "en": "Near the general store in <Color:255,200,200,255>Higashiyama Shopping District<Color:Default>.\nGot it.",
+      "pl": "W pobliżu ogólnego sklepu w <Color:255,200,200,255>Dzielnicy Handlowej\nHigashiyama<Color:Default>.\nRozumiem."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 48,
+      "en": "That area's kinda rough, so ya better watch yourself.",
+      "pl": "Tamte okolice są trochę niebezpieczne, więc lepiej się\npilnuj."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 50,
+      "en": "Come back and ask me if ya wanna know anything else.",
+      "pl": "Wróć, jeśli będziesz chciał o coś jeszcze zapytać."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Tell me about Gion.",
+      "pl": "Powiedz mi o Gion."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Tell me about Rakugai.",
+      "pl": "Powiedz mi o Rakugai."
+    },
+    {
+      "g": 1,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me about Koetsu.",
+      "pl": "Powiedz mi o Koetsu."
+    },
+    {
+      "g": 1,
+      "s": 3,
+      "m": 0,
+      "en": "Tell me about Travel Permits.",
+      "pl": "Powiedz mi o przepustkach podróżnych."
+    },
+    {
+      "g": 1,
+      "s": 4,
+      "m": 0,
+      "en": "Not now.",
+      "pl": "Nie teraz."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nic nie płać."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Płać."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nic nie płać."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Płać."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "Don't Pay",
+      "pl": "Nic nie płać."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "Pay",
+      "pl": "Płać."
+    }
+  ]
+}

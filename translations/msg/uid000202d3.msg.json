@@ -1,0 +1,25 @@
+{
+  "file": "uid000202d3.msg",
+  "speakers_hint": [
+    "Unsteady Man",
+    "Unsteady Man's Companion"
+  ],
+  "line_count": 2,
+  "word_count": 15,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I can't take it anymore! I need a drink!",
+      "pl": "Nie mogę już dłużej! Muszę się napić!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Hey! You're drinking way too much!",
+      "pl": "Hej! Pijesz już za dużo!"
+    }
+  ]
+}

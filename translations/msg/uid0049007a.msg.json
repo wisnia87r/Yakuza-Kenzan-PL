@@ -1,0 +1,39 @@
+{
+  "file": "uid0049007a.msg",
+  "speakers_hint": [
+    "Young Man",
+    "Grandmother"
+  ],
+  "line_count": 4,
+  "word_count": 50,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Y'know that old lady here who collapsed the other day?\nTurns out she had some real bad illness.",
+      "pl": "Wiesz, ta staruszka, co ostatnio tu upadła?\nOkazało się, że dopadła ją jakaś ciężka choroba."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "So what ended up happening to that woman?",
+      "pl": "A co się z nią stało?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Some kind soul took her in and took care of her.\nAt least she didn't kick the bucket...",
+      "pl": "Dobry człowiek ją przygarnął i się nią zaopiekował.\nPrzynajmniej nie dała za wygraną..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "That so? That's good to hear!",
+      "pl": "Rzeczywiście? Miło to słyszeć!"
+    }
+  ]
+}

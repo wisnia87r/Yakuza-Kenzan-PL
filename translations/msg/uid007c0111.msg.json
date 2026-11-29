@@ -1,0 +1,67 @@
+{
+  "file": "uid007c0111.msg",
+  "speakers_hint": [
+    "Tsuruya Okami",
+    "Kiryu"
+  ],
+  "line_count": 8,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "What is it with ya, callin' on me like this!?",
+      "pl": "Co ci się stało, że do mnie piszesz?!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "To be honest, I have a favor to ask of you.",
+      "pl": "Szczerze mówiąc, mam do ciebie jedną prośbę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A favor? What is it?",
+      "pl": "Prośbę? I co chcesz?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "It's about the banquet......",
+      "pl": "Chodzi o ucztę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Hey, hurry it up already!\nI've got my hands full gettin' the banquet hall ready!",
+      "pl": "Hej, no już, pospiesz się!\nJestem zajęta przygotowywaniem sali balowej!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Sure. Well, I'd like to reserve a room for tonight.",
+      "pl": "Jasne. Chciałbym zarezerwować pokój na dziś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "A room?",
+      "pl": "Pokój?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Yes. One of the tatami rooms where I can have a good view of\ntonight's banquet.",
+      "pl": "Tak. Jeden z pokoi z tatami, z którego będzie dobry widok\nna dzisiejszą ucztę."
+    }
+  ]
+}

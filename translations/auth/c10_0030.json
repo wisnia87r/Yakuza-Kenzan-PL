@@ -1,0 +1,49 @@
+{
+  "cutscene": "c10_0030",
+  "par_file": "USRDIR/bin/auth/c10_0030/c10_0030.par",
+  "cmn_par": "C10_0030_cmn.par",
+  "line_count": 5,
+  "word_count": 26,
+  "entries": [
+    {
+      "track_offset": 22856,
+      "index": 0,
+      "start_frame": 412,
+      "end_frame": 586,
+      "en": "...I was once a swordsman by the name of \"Ito Ittosai.\"",
+      "pl": "...Niegdyś byłem miecznikiem, znanym jako Ito Ittosai."
+    },
+    {
+      "track_offset": 22856,
+      "index": 1,
+      "start_frame": 613,
+      "end_frame": 693,
+      "en": "You were a swordsman?",
+      "pl": "Miecznik?"
+    },
+    {
+      "track_offset": 22856,
+      "index": 2,
+      "start_frame": 723,
+      "end_frame": 757,
+      "en": "Yeah.",
+      "pl": "Tak."
+    },
+    {
+      "track_offset": 22856,
+      "index": 3,
+      "start_frame": 758,
+      "end_frame": 898,
+      "en": "This man was a swordsman too.",
+      "pl": "Ten człowiek także władał mieczem."
+    },
+    {
+      "track_offset": 22856,
+      "index": 4,
+      "start_frame": 1032,
+      "end_frame": 1155,
+      "en": "Yes... He's Miyamoto Musashi.",
+      "pl": "Tak... To Miyamoto Musashi."
+    }
+  ]
+}

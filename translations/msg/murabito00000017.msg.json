@@ -1,0 +1,31 @@
+{
+  "file": "murabito00000017.msg",
+  "speakers_hint": [
+    "Resentful Assailant"
+  ],
+  "line_count": 3,
+  "word_count": 20,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "D-Damn it! I hate samurai!\nJust leave me the hell alone!",
+      "pl": "P-Porażka! Nienawidzę samurajów!\nZostaw mnie w spokoju!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Just leave me the hell alone!",
+      "pl": "Zostaw mnie w spokoju!"
+    }
+  ]
+}

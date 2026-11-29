@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02d6.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 30,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Heavy Sword - Karakuri Spin<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ciężki Miecz - Karakuri Wir<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique inspired by the free motion of a mechanical clock.\nIt can be performed when your Heat is at its maximum level.",
+      "pl": "Technika inspirowana swobodnym ruchem mechanicznego\nzegara.\nMożna ją wykonać, gdy pasek Heat jest pełny."
+    }
+  ]
+}

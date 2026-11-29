@@ -1,0 +1,74 @@
+{
+  "file": "uid017c01bb.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Musashi"
+  ],
+  "line_count": 9,
+  "word_count": 75,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "(No, I don't have time for storage lockers right now.)",
+      "pl": "(Nie mam teraz czasu na skrytki.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "(Storage lockers, huh...\n I don't have a key I can use right now...)",
+      "pl": "(Skrytki, mówisz...\nNie mam akurat klucza, który pasuje...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "(Storage lockers, huh...\n I don't have a key I can use right now...)",
+      "pl": "(Skrytki, mówisz...\nNie mam akurat klucza, który pasuje...)"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Using a key on its corresponding locker will grant you the item\nstored within.",
+      "pl": "Użycie klucza do odpowiedniej skrytki pozwoli ci zdobyć\nzachowaną w niej zawartość."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 2,
+      "en": "Keys can be found be picking them up or getting them from\nother people.",
+      "pl": "Klucze można znaleźć, podnosząc je lub otrzymując od\ninnych osób."
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 0,
+      "en": "Use <Color:255,255,200,255>Locker Key J-1<Color:Default>?",
+      "pl": "Użyć <Color:255,255,200,255>Klucza do Skrytki J-1<Color:Default>?"
+    },
+    {
+      "g": 0,
+      "s": 5,
+      "m": 1,
+      "en": "You used <Color:255,255,200,255>Locker Key J-1<Color:Default>.",
+      "pl": "Użyłeś <Color:255,255,200,255>Klucza do Skrytki J-1<Color:Default>."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "No",
+      "pl": "Nie"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Yes",
+      "pl": "Tak"
+    }
+  ]
+}

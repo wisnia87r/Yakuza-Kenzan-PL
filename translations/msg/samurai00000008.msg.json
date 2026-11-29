@@ -1,0 +1,45 @@
+{
+  "file": "samurai00000008.msg",
+  "speakers_hint": [
+    "Ill-Equipped Swordsman"
+  ],
+  "line_count": 5,
+  "word_count": 38,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "My sword's almost worn out...",
+      "pl": "Moja katana jest już prawie zużyta..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Heh heh heh, I guess that means I'll be taking yours!",
+      "pl": "Heh heh heh, chyba będę musiał ci ją wyrwać!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Agh! Now the blade's chipped even more!\nWhat am I going to do...",
+      "pl": "Agh! Ostrze jest jeszcze bardziej wyszczerbione!\nCo ja teraz zrobię..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "What am I going to do...",
+      "pl": "Co ja teraz zrobię..."
+    }
+  ]
+}

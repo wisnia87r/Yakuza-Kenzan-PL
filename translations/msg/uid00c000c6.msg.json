@@ -1,0 +1,132 @@
+{
+  "file": "uid00c000c6.msg",
+  "speakers_hint": [
+    "Old Man",
+    "Kiryu",
+    "018301f7",
+    "dummy"
+  ],
+  "line_count": 17,
+  "word_count": 186,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Mm. Hm? Ugh! *cough*. *cough*!\nUgh!",
+      "pl": "Mm. Hm? Och! *kaszel*. *kaszel*!\nOch!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...Phew.\nOh, it's you... Sorry, pay me no mind.",
+      "pl": "...Uff.\nAch, to ty... Nie zwracaj na mnie uwagi."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "At my age, even breathing's a struggle. Just got a frog in my\nthroat, that's all. Say... did you hear anything from those Jizo\nstatues I told you about?",
+      "pl": "W moim wieku nawet oddychanie to wyzwanie. Po prostu coś mi\nprzeszkadza w gardle, nic więcej. Powiedz... słyszałeś coś od\ntych posągów Jizo, o których ci wspominałem?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Yeah, but it ended abruptly before I was told anything important.",
+      "pl": "Tak, ale nagle się urwało, zanim zdążyłem usłyszeć coś\nważnego."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "I see... How unfortunate...",
+      "pl": "Rozumiem... Jakże niefortunne..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "(Huh!?)",
+      "pl": "(Co!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(...!? Is that rice and red bean paste on his mouth...!?)",
+      "pl": "(...!? Czy ma ryż z pastą z czerwonej fasoli na\nustach...!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Hm? Is something wrong?",
+      "pl": "Hm? Coś nie tak?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Old man... how about you finish that oracle for me...?",
+      "pl": "Staruszku... może dokończysz wreszcie to proroctwo dla\nmnie...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "W-What are you talking about!?\nI absolutely did not eat the <Color:255,255,200,255>ohagi<Color:Default> you offered!",
+      "pl": "C-Co ty wygadujesz!?\nZapewniam, nie zjadłem <Color:255,255,200,255>ohagi<Color:Default>, które mi\npodsunąłeś!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "...That's not what I asked.\nBesides, I can see rice and red bean paste on your mouth.",
+      "pl": "...Nie o to cię pytałem.\nPoza tym, widzę ryż i pastę z czerwonej fasoli na twoich\nustach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "...Huh? There's rice and red bean paste on my mouth...!?\nI-I-I'm so sorry...",
+      "pl": "...Hm? Ryż i pasta z czerwonej fasoli na moich\nustach...!?\nJ-J-Przepraszam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "It's just that... I've never been able to forget the taste of <Color:255,255,200,255>ohagi<Color:Default>.\nI desperately wanted to taste it one last time, that's all.",
+      "pl": "To tylko... nigdy nie potrafiłem zapomnieć smaku <Color:255,255,200,255>ohagi<Color:Default>.\nDesperacko chciałem poczuć go jeszcze raz, to wszystko."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "They're too expensive for someone like me to afford...\nH-Here, please take this as an apology.",
+      "pl": "Są zbyt drogie dla mnie...\nT-Proszę, przyjmij to jako przeprosiny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "You got an <Color:255,255,200,255>Amulet<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Amulet<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "Well then, I'll be taking my leave now.\nGoodbye!",
+      "pl": "W takim razie, wybacz i odchodzę.\nDo widzenia!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    }
+  ]
+}

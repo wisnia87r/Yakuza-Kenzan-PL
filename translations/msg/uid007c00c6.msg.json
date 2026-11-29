@@ -1,0 +1,46 @@
+{
+  "file": "uid007c00c6.msg",
+  "speakers_hint": [
+    "Mysterious Monk",
+    "Musashi"
+  ],
+  "line_count": 5,
+  "word_count": 46,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh! You're finally here.",
+      "pl": "Och! Wreszcie jesteś."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "What are you thinking?\nCalling me all the way out here.",
+      "pl": "Co cię podkusiło?\nŻe wzywam cię aż tutaj..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Well, you'll find out soon enough.\nNow then, let's go.",
+      "pl": "Zobaczymy, niedługo się przekonasz.\nNo więc, ruszajmy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Huh? We're going in here?\nIsn't this place a... yukaku...?",
+      "pl": "Hę? Wchodzimy tam?\nCzy to nie jest... dzielnica czerwonych latarni...?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "That's right. Enough with the questions.\nCome on, let's go already!",
+      "pl": "Dokładnie. Dość gadania.\nChodź już, nie traćmy czasu!"
+    }
+  ]
+}

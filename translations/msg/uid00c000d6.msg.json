@@ -1,0 +1,68 @@
+{
+  "file": "uid00c000d6.msg",
+  "speakers_hint": [
+    "Candyman",
+    "Kiryu",
+    "dummy"
+  ],
+  "line_count": 8,
+  "word_count": 123,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hello! Oh, it's y-you...!?\nLook, I've been doing business legitimately ever since we met!\nW-What kind of candy would ya like?",
+      "pl": "Witaj! O, to ty...!? Słuchaj, od czasu naszego spotkania\nprowadzę interesy uczciwie! C-Co byś chciał ze słodyczy?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I'm searching for ingredients for a foreign dessert called \"castella.\"\nDo you know of any ingredients like \"shoogar,\" \"seeryup,\" \"heg,\"\nor \"flawa\"?",
+      "pl": "Szukam składników do zagranicznego deseru zwanego \"castella\".\nCzy wiesz coś o takich rzeczach jak \"cukier\", \"syrop\", \"jaja\"\nalbo \"aromat\"?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "\"Shoogar,\" \"seeryup,\" \"heg,\" and \"flawa\"...\nAre ya sure? I've never heard any of those words before.\nBut, given that they're ingredients for a dessert, then maybe...",
+      "pl": "\"Cukier\", \"syrop\", \"jaja\" i \"aromat\"...\nCzy jesteś pewien? Nigdy nie słyszałem takich słów.\nAle skoro to składniki do deseru, to może..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "...Okay. I think \"seeryup\" is supposed to be \"syrup.\"\nIf that's the case, I'd be happy to let ya have some.",
+      "pl": "...Dobrze. Chyba \"syrop\" to po prostu \"syrop\".\nJeśli tak, to z przyjemnością ci go dam."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Yes, that would be great.",
+      "pl": "Tak, byłoby wspaniale."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "I wanna apologize for all the trouble I caused ya earlier.\nSo please, take this syrup for free.",
+      "pl": "Chcę przeprosić za kłopoty, które ci sprawiłem.\nProszę, weź ten syrop w ramach przeprosin."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "You got some <Color:255,255,200,255>Syrup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Syrop<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "Well then, I'll be off now.",
+      "pl": "No dobrze, ruszam w dalszą drogę."
+    }
+  ]
+}

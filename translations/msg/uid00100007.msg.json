@@ -1,0 +1,29 @@
+{
+  "file": "uid00100007.msg",
+  "speakers_hint": [],
+  "line_count": 3,
+  "word_count": 6,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "uid00100007.msgまる：<Sign:0>\r\nばつ：<Sign:3>",
+      "pl": "まる：<Sign:0>\r\nばつ：<Sign:3>"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "uid00100007.msgさんかく：<Sign:1>\r\nしかく：<Sign:2>",
+      "pl": "さんかく：<Sign:1>\r\nしかく：<Sign:2>"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "uid00100007.msg私に向かって<Sign:0>を押すと\r\n私は喋りはじめます。",
+      "pl": "Skieruj ku mnie <Sign:0>, a zacznę mówić."
+    }
+  ]
+}

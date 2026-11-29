@@ -1,0 +1,47 @@
+{
+  "file": "uid019c0150.msg",
+  "speakers_hint": [
+    "Doshin",
+    "Kiryu",
+    "3"
+  ],
+  "line_count": 5,
+  "word_count": 34,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Impossible... He got away...",
+      "pl": "Niemożliwe... Uciekł..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Stop right there!",
+      "pl": "Stój!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "(Damn, if I get caught and interrogated by the authorities,\n they could find out I'm Miyamoto Musashi.)",
+      "pl": "(Cholera, jeśli mnie złapią i przesłuchają, mogą odkryć,\nże jestem Miyamoto Musashim.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(I've no choice but to run away.)",
+      "pl": "(Nie mam innego wyjścia, muszę uciekać.)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "You're under arrest!",
+      "pl": "Jest pan aresztowany!"
+    }
+  ]
+}

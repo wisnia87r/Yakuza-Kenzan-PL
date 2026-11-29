@@ -1,0 +1,22 @@
+{
+  "file": "uid017c02cf.msg",
+  "speakers_hint": [],
+  "line_count": 2,
+  "word_count": 29,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You invented <Color:220,255,255,255>Hidden Blade - Ascending Fish<Color:Default>!",
+      "pl": "Wymyśliłeś <Color:220,255,255,255>Ukryty Cios - Wstający Karmazin<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "A technique that captures the beauty of a fish leaping up and\ndevouring its prey. It can be performed while rolling forward.",
+      "pl": "Technika, która oddaje piękno ryby wyskakującej z wody\ni pochłaniającej swoją ofiarę. Można ją wykonać podczas\nprzewrotu do przodu."
+    }
+  ]
+}

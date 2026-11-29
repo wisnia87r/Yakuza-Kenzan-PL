@@ -1,0 +1,25 @@
+{
+  "file": "uid01830342.msg",
+  "speakers_hint": [
+    "Man's Voice",
+    "Kiryu"
+  ],
+  "line_count": 2,
+  "word_count": 10,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Y'AHHHH!! H-Help meeee!!\nI-It's the Y-Yamanbaaaa!!",
+      "pl": "YAAAAH!! P-Pomocy!!\nJ-To Yamanbaaa!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "(The Yamanba...!? She's nearby!?)",
+      "pl": "(Yamanba...? Ona jest gdzieś niedaleko!?)"
+    }
+  ]
+}

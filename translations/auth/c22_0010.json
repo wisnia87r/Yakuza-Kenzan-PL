@@ -1,0 +1,97 @@
+{
+  "cutscene": "c22_0010",
+  "par_file": "USRDIR/bin/auth/c22_0010/c22_0010.par",
+  "cmn_par": "C22_0010_cmn.par",
+  "line_count": 11,
+  "word_count": 43,
+  "entries": [
+    {
+      "track_offset": 48908,
+      "index": 0,
+      "start_frame": 485,
+      "end_frame": 538,
+      "en": "This is......",
+      "pl": "To jest..."
+    },
+    {
+      "track_offset": 48908,
+      "index": 1,
+      "start_frame": 575,
+      "end_frame": 626,
+      "en": "Disgusting!",
+      "pl": "Obrzydliwe!"
+    },
+    {
+      "track_offset": 48908,
+      "index": 2,
+      "start_frame": 655,
+      "end_frame": 717,
+      "en": "What the hell is this!?",
+      "pl": "Co to, do diabła, jest?!"
+    },
+    {
+      "track_offset": 48908,
+      "index": 3,
+      "start_frame": 718,
+      "end_frame": 725,
+      "en": "What!?",
+      "pl": "Co?!"
+    },
+    {
+      "track_offset": 48908,
+      "index": 4,
+      "start_frame": 756,
+      "end_frame": 801,
+      "en": "Huh...!?",
+      "pl": "Hmm...?!"
+    },
+    {
+      "track_offset": 48908,
+      "index": 5,
+      "start_frame": 882,
+      "end_frame": 949,
+      "en": "This is awful!",
+      "pl": "To jest okropne!"
+    },
+    {
+      "track_offset": 48908,
+      "index": 6,
+      "start_frame": 961,
+      "end_frame": 1021,
+      "en": "You agree with me, right?",
+      "pl": "Zgadzasz się ze mną, prawda?"
+    },
+    {
+      "track_offset": 48908,
+      "index": 7,
+      "start_frame": 1055,
+      "end_frame": 1135,
+      "en": "No, um...",
+      "pl": "Nie, no..."
+    },
+    {
+      "track_offset": 48908,
+      "index": 8,
+      "start_frame": 1151,
+      "end_frame": 1284,
+      "en": "If you didn't know, Senryoya's sweets are of the highest quality.",
+      "pl": "Jeśli nie wiesz, słodycze Senryoyi są najwyższej jakości."
+    },
+    {
+      "track_offset": 48908,
+      "index": 9,
+      "start_frame": 1285,
+      "end_frame": 1409,
+      "en": "Well, I wouldn't expect a commoner to understand.",
+      "pl": "Cóż, nie spodziewałbym się, że plebej to zrozumie."
+    },
+    {
+      "track_offset": 48908,
+      "index": 10,
+      "start_frame": 1452,
+      "end_frame": 1547,
+      "en": "Thank you very much.",
+      "pl": "Dziękuję bardzo."
+    }
+  ]
+}

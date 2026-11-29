@@ -1,0 +1,52 @@
+{
+  "file": "uid00fa12aa.msg",
+  "speakers_hint": [
+    "Craftsman"
+  ],
+  "line_count": 6,
+  "word_count": 96,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Oh? Do ya need another bomb?\nHere, take it.",
+      "pl": "Oho? Potrzebujesz kolejnej bomby?\nTym razem weź, nie krępuj się."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hm? Ya want another bomb?\nYou can only carry one at a time.\nWhy don't ya go use that one and come back?",
+      "pl": "Hm? Chcesz znowu bombę?\nMożesz nosić tylko jedną naraz.\nMoże najpierw użyj tej, a potem wróć?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "Oh, you again.\nWhat's with the fundoshi?\nHm, the boss said it's okay for ya to use these?",
+      "pl": "A, znowu ty.\nCo ci po tym fundoshi?\nHm, szef kazał ci je dawać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "...Hey, you've already got a bomb.\nYou can only carry one at a time.\nWhy don't you go use that one and come back?",
+      "pl": "...Hej, już masz bombę.\nMożesz nosić tylko jedną naraz.\nMoże najpierw użyj tej, a potem wróć?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Oh, you again.\nWhat's with the fundoshi?\nHm, the boss said it's okay for ya to use these?",
+      "pl": "A, znowu ty.\nCo ci po tym fundoshi?\nHm, szef kazał ci je dawać?"
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 1,
+      "en": "Well then, take it.",
+      "pl": "No to proszę, bierz."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "file": "uid0002012d.msg",
+  "speakers_hint": [
+    "Apparent Bugeisha",
+    "Playboy"
+  ],
+  "line_count": 3,
+  "word_count": 22,
+  "entries": [
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "While everyone else is chasing women, I'll become the strongest\nman around!",
+      "pl": "Gdy inni gonią za kobietami, ja zostanę najsilniejszym\nmężczyzną w okolicy!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Chasing women is my training!",
+      "pl": "Gonitwa za kobietami to mój trening!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You're so full of yourself!",
+      "pl": "Masz naprawdę duże mniemanie o sobie!"
+    }
+  ]
+}

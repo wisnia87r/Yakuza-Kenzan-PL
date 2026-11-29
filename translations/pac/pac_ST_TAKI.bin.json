@@ -1,0 +1,14 @@
+{
+  "file": "pac_ST_TAKI.bin",
+  "count": 1,
+  "entries": [
+    {
+      "entry_idx": 18,
+      "group": 0,
+      "subgroup": 0,
+      "msg": 0,
+      "en": "H-Here I go!",
+      "pl": "H-No dobrze, zaczynam!"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "file": "uid007c0494.msg",
+  "speakers_hint": [
+    "Palanquin Carrier Tetsutaro",
+    "Kiryu"
+  ],
+  "line_count": 16,
+  "word_count": 136,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Yoshinosuke was heading to the sakaya the last time I saw him,\nso I think ya better start lookin' for him there. I'm countin' on ya!",
+      "pl": "Ostatni raz widziałem Yoshinosuke'go, jak szedł do\nsake-ya,\nwięc radzę ci go poszukać. Liczę na ciebie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "What's going on?",
+      "pl": "Co się dzieje?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Oh, it's you!",
+      "pl": "Och, to ty!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "...Well, ya see, that darn Yoshinosuke said he had something to\ntake care of and left our stand. But he still hasn't returned...",
+      "pl": "...No wiesz, ten Yoshinosuke powiedział, że musi coś\nzałatwić i wyszedł z naszego stoiska. Ale wciąż nie\nwrócił..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Ah, that's it!\nReal sorry to ask this of ya, but...",
+      "pl": "A, to o to chodzi!\nPrzepraszam, że cię o to proszę, ale..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "Could you please go and look for him?",
+      "pl": "Czy mógłbyś go poszukać?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "Oh, you're back.\nCould ya please find Yoshinosuke for me?",
+      "pl": "Och, wróciłeś.\nCzy mógłbyś znaleźć mi Yoshinosuke'go?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "Sorry, but I'm kind of busy right now...",
+      "pl": "Przepraszam, ale jestem teraz zajęty..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Oh... I see. I guess that's how it is...\nSorry to bother ya.",
+      "pl": "Och... Rozumiem. Chyba tak to jest...\nPrzepraszam, że zawracam ci głowę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "All right.",
+      "pl": "Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "Thanks a bunch!\nLast I saw Yoshinosuke, he was headed to the sakaya, so ya\nmight wanna start your search there.",
+      "pl": "Bardzo dziękuję!\nOstatni raz widziałem Yoshinosuke'go, jak szedł do\nsake-ya, więc może warto zacząć poszukiwania właśnie tam."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "The sakaya, got it.",
+      "pl": "Sake-ya, rozumiem."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Accept",
+      "pl": "Zaakceptuj"
+    }
+  ]
+}

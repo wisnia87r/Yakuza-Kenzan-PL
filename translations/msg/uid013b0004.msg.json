@@ -1,0 +1,74 @@
+{
+  "file": "uid013b0004.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Dealer"
+  ],
+  "line_count": 9,
+  "word_count": 73,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "...Hold it! You aren't cheating, are you?",
+      "pl": "Stój! Przecież nie oszukujesz, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "N-No, that's not the case at all...\nCome on now, sir, don't be like that...",
+      "pl": "N-Nie, wcale nie o to chodzi...\nNo proszę pana, nie bądź taki podejrzliwy..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "(He lost his cool...\n Looks like my instincts were dead on.)",
+      "pl": "(Stracił panowanie nad sobą...\nWygląda na to, że moje przeczucia mnie nie zawiodły.)"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 3,
+      "en": "W-Well then...\nLet's just start over, shall we?",
+      "pl": "W-W takim razie...\nMoże zaczniemy od nowa, co?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "What kind of baseless accusation is that?",
+      "pl": "Jakiż to bezpodstawny zarzut?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "......",
+      "pl": "......"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "(Guess I was wrong...)",
+      "pl": "(Wygląda na to, że się pomyliłem...)"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "Normally I'd make ya pay for something like that...\nBut I'll let it slide this time. Let's start over.",
+      "pl": "Zwykle bym cię za coś takiego ukarał...\nAle tym razem daruję. Zacznijmy od początku."
+    }
+  ]
+}

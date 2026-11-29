@@ -1,0 +1,25 @@
+{
+  "cutscene": "c07_0010",
+  "par_file": "USRDIR/bin/auth/c07_0010/c07_0010.par",
+  "cmn_par": "C07_0010_cmn.par",
+  "line_count": 2,
+  "word_count": 7,
+  "entries": [
+    {
+      "track_offset": 9964,
+      "index": 1,
+      "start_frame": 625,
+      "end_frame": 706,
+      "en": "Practicing alone again today?",
+      "pl": "Znowu ćwiczysz sam, widzę?"
+    },
+    {
+      "track_offset": 9964,
+      "index": 2,
+      "start_frame": 790,
+      "end_frame": 860,
+      "en": "You're certainly dedicated.",
+      "pl": "Widać, że jesteś oddany tej sztuce."
+    }
+  ]
+}

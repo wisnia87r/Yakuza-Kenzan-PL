@@ -1,0 +1,52 @@
+{
+  "file": "bugeisha00000011.msg",
+  "speakers_hint": [
+    "Discerning Bugeisha"
+  ],
+  "line_count": 6,
+  "word_count": 39,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Y-Your majestic stance!\nYou're no ordinary man, are you!?",
+      "pl": "N-Niesamowita postawa!\nNie jesteś zwykłym człowiekiem, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "Time to get a bit of practice in.\nHeed my challenge!",
+      "pl": "Czas trochę potrenować.\nPrzyjmij moje wyzwanie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "J-Just who the hell are you!?",
+      "pl": "Kim, do cholery, jesteś?!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "Things'll be different next time!",
+      "pl": "Następnym razem będzie po mojemu!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Zdobyłeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "Things'll be different next time!",
+      "pl": "Następnym razem będzie po mojemu!"
+    }
+  ]
+}

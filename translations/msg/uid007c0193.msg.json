@@ -1,0 +1,24 @@
+{
+  "file": "uid007c0193.msg",
+  "speakers_hint": [
+    "Woman"
+  ],
+  "line_count": 2,
+  "word_count": 25,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Hm? You're asking me what you should feed your dog?",
+      "pl": "Hm? Pytasz, czym nakarmić swojego psa?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "It doesn't really matter. Anything's fine.\nThe stray in my neighborhood eats whatever we eat.",
+      "pl": "Szczerze mówiąc, nie ma to większego znaczenia. Wszystko\nsię nada.\nPies błąkający się po okolicy je to, co my."
+    }
+  ]
+}

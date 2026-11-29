@@ -1,0 +1,131 @@
+{
+  "file": "uid007c0195.msg",
+  "speakers_hint": [
+    "Dog",
+    "Kiryu",
+    "017c02c4"
+  ],
+  "line_count": 17,
+  "word_count": 60,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Woof! Woof! Woof!",
+      "pl": "Hau! Hau! Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Hm? Is there something here?",
+      "pl": "Hm? Coś tu jest?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Dig here?",
+      "pl": "Kopać tutaj?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "(...No, I won't bother...)",
+      "pl": "(...Nie będę się tym przejmował...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "...*whimper*",
+      "pl": "...*szloch*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "(...Might as well see if there's something there...)",
+      "pl": "(...Może jednak warto zobaczyć, co tam jest...)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "*dig*... *dig*",
+      "pl": "*kopie*... *kopie*"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "W-What the...!!!",
+      "pl": "C-Co to...!!!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "You got a <Color:255,255,200,255>Broken Teacup<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Pękniętą Filiżankę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You got an <Color:255,255,200,255>Old Daiken<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Stary Daiken<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 21,
+      "en": "You got <Color:255,255,200,255>Jomon Pottery<Color:Default>!",
+      "pl": "Otrzymałeś <Color:255,255,200,255>Ceramikę Jomon<Color:Default>!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 23,
+      "en": "Woof!",
+      "pl": "Hau!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 25,
+      "en": "(...This little guy...\n Was this his way of saying thanks...?)",
+      "pl": "(...Ten mały urwis...\nCzy to był jego sposób na podziękowanie...?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 27,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Dig",
+      "pl": "Kop"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Dig",
+      "pl": "Nie grzeb"
+    }
+  ]
+}

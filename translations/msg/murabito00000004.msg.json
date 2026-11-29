@@ -1,0 +1,52 @@
+{
+  "file": "murabito00000004.msg",
+  "speakers_hint": [
+    "Protective Father"
+  ],
+  "line_count": 6,
+  "word_count": 33,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Hey, you!\nThat was your kid who hurt my little boy, right!?",
+      "pl": "Hej, ty!\nTo twój syn skrzywdził mojego, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "You're the parent! You take responsibility!",
+      "pl": "Jesteś rodzicem! Odpowiedz za to!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 0,
+      "en": "I-I was mistaken!!\nYou just looked so similar!",
+      "pl": "P-Pomyliłem się!\nWyglądaliście tak podobnie!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 1,
+      "en": "M-My apologies!",
+      "pl": "M-Przepraszam!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "You got <Color:255,255,200,255>%s<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>%s<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 3,
+      "m": 0,
+      "en": "M-My apologies!",
+      "pl": "M-Przepraszam!"
+    }
+  ]
+}

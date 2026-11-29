@@ -1,0 +1,53 @@
+{
+  "file": "uid00b0010f.msg",
+  "speakers_hint": [
+    "Suisen",
+    "Kiryu"
+  ],
+  "line_count": 6,
+  "word_count": 53,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Thank ya so much, Kiryu-san.\nPa got so excited 'bout the fields again, he went runnin' right out!",
+      "pl": "Dziękuję bardzo, Kiryu-san.\nTata znowu tak się rozgorączkował myśląc o polach,\nże od razu pobiegł!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "I see... That's good.",
+      "pl": "Rozumiem... Dobrze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "It ain't much, but this is my thanks for helpin' our family.",
+      "pl": "To niewiele, ale przyjmij to jako podziękowanie\nza pomoc dla mojej rodziny."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>3両<Color:Default>.",
+      "pl": "Otrzymałeś <Color:255,255,200,255>3両<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Well then.\nGotta work hard to earn my keep too!\nThank you!",
+      "pl": "No dobrze. Muszę też ciężko pracować, żeby zarobić na życie!\nDziękuję!"
+    }
+  ]
+}

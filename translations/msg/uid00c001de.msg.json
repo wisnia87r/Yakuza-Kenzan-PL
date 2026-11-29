@@ -1,0 +1,32 @@
+{
+  "file": "uid00c001de.msg",
+  "speakers_hint": [
+    "Astute Man",
+    "Musashi"
+  ],
+  "line_count": 3,
+  "word_count": 52,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "That kakemawari from Tsuruya...... what was his name again?\nThere's something different about that guy.",
+      "pl": "Ten kakemawari z Tsuruya... jak mu tam było?\nCoś mi się wydaje, że z tym gościem jest coś nie tak."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "...I wouldn't really know.\nWhat seems different about him?",
+      "pl": "...Szczerze mówiąc, nie wiem.\nCo konkretnie ci się wydaje innego?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "It's difficult to put into words.\nHe simply doesn't seem like your average man. Looking at how\nhe carries himself, it's hard to believe he's just a kakemawari.",
+      "pl": "Trudno to wyrazić słowami.\nPo prostu nie wygląda jak zwykły człowiek. Patrząc na to,\njak się porusza, trudno uwierzyć, że to tylko kakemawari."
+    }
+  ]
+}

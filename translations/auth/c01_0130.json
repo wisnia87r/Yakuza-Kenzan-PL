@@ -1,0 +1,33 @@
+{
+  "cutscene": "c01_0130",
+  "par_file": "USRDIR/bin/auth/c01_0130/c01_0130.par",
+  "cmn_par": "C01_0130_cmn.par",
+  "line_count": 3,
+  "word_count": 7,
+  "entries": [
+    {
+      "track_offset": 1392,
+      "index": 0,
+      "start_frame": 308,
+      "end_frame": 374,
+      "en": "W-Who goes there!?",
+      "pl": "K-Kto tam?!"
+    },
+    {
+      "track_offset": 1392,
+      "index": 1,
+      "start_frame": 374,
+      "end_frame": 448,
+      "en": "Who are you!?",
+      "pl": "Kim jesteś?!"
+    },
+    {
+      "track_offset": 1392,
+      "index": 2,
+      "start_frame": 498,
+      "end_frame": 558,
+      "en": "Attack!",
+      "pl": "Atak!"
+    }
+  ]
+}

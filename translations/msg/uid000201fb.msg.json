@@ -1,0 +1,32 @@
+{
+  "file": "uid000201fb.msg",
+  "speakers_hint": [
+    "Peeping Tom",
+    "Kiryu"
+  ],
+  "line_count": 3,
+  "word_count": 21,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Hah... hah...",
+      "pl": "Ha... ha..."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Give it up already!",
+      "pl": "Poddaj się już!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "D-Damn it!\nIf that's how it's gonna be, then I'm takin' you down with me!!",
+      "pl": "P-Cholera! \nSkoro tak ma być, to pójdziemy na dno razem!!"
+    }
+  ]
+}

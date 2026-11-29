@@ -1,0 +1,31 @@
+{
+  "file": "uid007c0225.msg",
+  "speakers_hint": [
+    "Man Who Succumbed"
+  ],
+  "line_count": 3,
+  "word_count": 80,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Ya wanna train?\nIf that's the case, I've got just the thing for ya.\nIt's a waterfall, believe it or not!",
+      "pl": "Chcesz potrenować?\nJeśli tak, mam coś idealnego dla ciebie.\nTo wodospad, uwierz mi!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Ya stand underneath the harsh downpour, tryin' to reject your\nworldly desires. It sounds easy, but it's tougher than you'd think.\nI tried it myself, but I failed pretty much instantly.",
+      "pl": "Stoisz pod lodowatym strumieniem, próbując odrzucić ziemskie\npożądania. Brzmi łatwo, ale jest trudniej, niż myślisz. Sam\nspróbowałem, ale zawiodłem niemal natychmiast."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Still, ya might be able to overcome your own temptations.\nThe waterfall's deep in the mountains, so it might be worth\ncheckin' out if you're in the area.",
+      "pl": "Mimo to, możesz pokonać własne pokusy.\nWodospad jest głęboko w górach, więc może warto go\nsprawdzić, jeśli będziesz w okolicy."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "file": "uid00c000a0.msg",
+  "speakers_hint": [
+    "Kumanosuke",
+    "Kiryu"
+  ],
+  "line_count": 11,
+  "word_count": 90,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Aaaahhh!!\nH-How could ya be so strong...",
+      "pl": "Aaaahhh!!\nN-Niemożliwe... Jest taki silny..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "You gave me your word, so let's have the money.",
+      "pl": "Dałeś słowo, więc pokaż pieniądze."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "Y-Yes! ...But, um...\nTo tell ya the truth, this is all I've got right now...",
+      "pl": "T-Tak! ...Ale, wiesz co...\nSzczerze mówiąc, to wszystko, co mam teraz..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "You got <Color:255,255,200,255>Kumanosuke's Payment<Color:Default>.",
+      "pl": "Masz <Color:255,255,200,255>Zapłatę od Kumanosuke<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "...2両?",
+      "pl": "...2 ryo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "What about the rest of your debts?",
+      "pl": "A co z resztą twoich długów?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "I-I'll go to each shop I owe money to and pay them off later.",
+      "pl": "Odwiedzę każdy sklep, któremu jestem winien, i spłacę\ndługi później."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "Fine.\nBut if I hear that you've been holding out again, I'll be back to\ncollect it personally.",
+      "pl": "Dobrze.\nAle jeśli usłyszę, że znowu coś ukrywasz, sam przyjdę po\nresztę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Y-Yes, sir!",
+      "pl": "T-Tak, panie!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Bwa ha ha!",
+      "pl": "Bwa ha ha!"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "I'm gonna make ya regret challenging me!\nLet's go!",
+      "pl": "Pożałujesz, że rzuciłeś mi wyzwanie!\nDo boju!"
+    }
+  ]
+}

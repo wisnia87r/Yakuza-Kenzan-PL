@@ -1,0 +1,510 @@
+{
+  "file": "uid008302de.msg",
+  "speakers_hint": [
+    "Tama",
+    "Cat-Owning Girl",
+    "dummy",
+    "Kiryu"
+  ],
+  "line_count": 71,
+  "word_count": 858,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "Meow... Meow ⑮ Meoo~oow ⑮",
+      "pl": "Miau... Miau ⑮ Miau~u ⑮"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Oh, Tama-chan ⑮\nI'm so glad you're safe!",
+      "pl": "Och, Tama-chan ⑮\nCieszę się, że jesteś bezpieczny!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 2,
+      "en": "I was worried that awful man might have killed her.\nThank ya so much, mister.",
+      "pl": "Bałem się, że ten okropny człowiek mógł ją zabić.\nBardzo dziękuję, panie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Here. It's not much, but please take this as thanks.",
+      "pl": "Proszę, to niewiele, ale przyjmij to jako podziękowanie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "You got a <Color:255,255,200,255>Dried Saury<Color:Default>.",
+      "pl": "Dostałeś <Color:255,255,200,255>Suszoną Sardelę<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Well, Tama-chan, shall we head home together?\nGoodbye, mister.",
+      "pl": "No dobrze, Tama-chan, wracajmy razem do domu?\nDo widzenia, panie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "You got 1,500 EXP.",
+      "pl": "Otrzymałeś 1500 PD."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 2,
+      "en": "My cat's a calico named Tama-chan, and she wears a collar that\nmatches the pattern on my kimono's obi.",
+      "pl": "Mój kot to trójkolorowa Tama-chan i nosi obrożę, która\npasuje do wzoru na moim obi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 3,
+      "en": "I hear the shamisen maker who kidnapped Tama-chan often \nspends his time on the <Color:255,200,200,255>Riverside Path<Color:Default>.",
+      "pl": "Słyszałem, że twórca shamisenów, który porwał Tama-chan,\nczęsto\nspędza czas na <Color:255,200,200,255>Ścieżce Nadbrzeżnej<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 4,
+      "en": "She likes being independent, but she's still a cherished member\nof our family. I hope she'll be returned soon.",
+      "pl": "Lubie niezależność, ale jest wciąż cennym członkiem\nrodziny. Mam nadzieję, że wkrótce wróci."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 5,
+      "en": "Have ya changed your mind about getting my cat back, mister?\nPlease rescue her before she gets turned into a shamisen.",
+      "pl": "Czy zmieniłeś zdanie w sprawie odzyskania mojego kota,\npanie?\nProszę, uratuj ją, zanim zamienią ją w shamisen."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 6,
+      "en": "My cat still hasn't come home, even though now's her mealtime.",
+      "pl": "Mój kot wciąż nie wrócił do domu, mimo że to pora\nkarmienia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 7,
+      "en": "She always comes back when she's hungry...\nMaybe she's still out playing somewhere...",
+      "pl": "Zawsze wraca, kiedy jest głodna...\nMoże gdzieś się jeszcze bawi..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 8,
+      "en": "My cat's a calico named Tama-chan, and she wears a collar that\nmatches the pattern on my kimono's obi.",
+      "pl": "Mój kot to trójkolorowa Tama-chan i nosi obrożę, która\npasuje do wzoru na moim obi."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 9,
+      "en": "Hey mister, have ya seen a cat that looks like her anywhere?",
+      "pl": "Hej, panie, widziałeś gdzieś kota, który wygląda jak ona?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 10,
+      "en": "...No, I haven't seen a cat like that.",
+      "pl": "...Nie, nie widziałem takiego kota."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 11,
+      "en": "All right then...\nShe's always come back by mealtime, so I can't help but worry.",
+      "pl": "Dobrze... \nZawsze wraca na posiłek, więc nie mogę się nie martwić."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 12,
+      "en": "I did see a cat that looks like her.",
+      "pl": "Widziałem kota, który wygląda jak ona."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 13,
+      "en": "Really?\nWhere did you see her? Do you remember?",
+      "pl": "Naprawdę?\nGdzie ją widziałeś? Pamiętasz?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 14,
+      "en": "...No.\nSorry, but I don't remember where I saw her.",
+      "pl": "...Nie.\nPrzepraszam, ale nie pamiętam, gdzie ją widziałem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 15,
+      "en": "I see...\nIf ya remember anything later, please tell me right away.\nOur cat Tama-chan's a cherished member of our family.",
+      "pl": "Rozumiem...\nJeśli sobie coś przypomnisz, proszę, powiedz mi od razu.\nNasz kot Tama-chan jest bardzo ważnym członkiem rodziny."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 16,
+      "en": "I remember seeing her.\nIt was back when some guy paid me to collect cats for him.",
+      "pl": "Pamiętam, że ją widziałem.\nTo było, kiedy pewien człowiek zapłacił mi za łapanie kotów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 17,
+      "en": "I caught a cat like you described and handed her over to him.\nI'm pretty sure he also said the cat with the collar matching your\nobi was his pet.",
+      "pl": "Złapałem kota takiego, jakiego opisałaś i oddałem go jemu.\nJestem prawie pewien, że powiedział też, że kot z obrożą\npasującą do twojej chusty był jego pupilem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 18,
+      "en": "What!? Is that really true!?\nIn that case, something horrible is gonna happen!",
+      "pl": "Co!? Czy to naprawdę prawda!?\nW takim razie wydarzy się coś strasznego!"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 19,
+      "en": "Tell me, did this man like to say \"nya\" a lot?",
+      "pl": "Powiedz mi, czy ten człowiek często mówił \"nya\"?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 20,
+      "en": "...Sorry, but I don't remember how he spoke.",
+      "pl": "...Przepraszam, ale nie pamiętam, jak mówił."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 21,
+      "en": "Is that so...\nIf he really did speak that way, then I might know who he is.",
+      "pl": "Tak... Jeśli naprawdę mówił w ten sposób, to mogę wiedzieć,\nkim on jest."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 22,
+      "en": "Well, if ya ever remember more about his manner of speaking,\nplease let me know right away.",
+      "pl": "No cóż, jeśli sobie jeszcze coś przypomnisz na temat jego\nsposobu mówienia, proszę, daj mi znać od razu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 23,
+      "en": "Yes, he did speak rather cat-like, and he said \"nya\" a lot.",
+      "pl": "Tak, mówił trochę jak kot i często powtarzał \"nya\"."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 24,
+      "en": "Then that was the shamisen maker Tsuchiura Keibun.\nI'm sure of it.",
+      "pl": "W takim razie to Tsuchiura Keibun, lutnik. \nJestem tego pewna."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 25,
+      "en": "In that case, he might've killed poor Tama-chan...!\n*sniff* *sniff*... Why, just why...",
+      "pl": "W takim razie mógł zabić biedną Tama-chan...!\n*szloch* *szloch*... Dlaczego, po co..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 26,
+      "en": "Don't you know what they make shamisens out of, mister?",
+      "pl": "Czy wiesz, z czego robi się shamiseny, panie?"
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 27,
+      "en": "...No, I don't.",
+      "pl": "...Nie, nie wiem."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 28,
+      "en": "Cat skin is one of the materials used to make shamisens.\nSo the man who asked you to collect cats was really just using\nyou to gather materials for his craft.",
+      "pl": "Skóra kota jest jednym z materiałów używanych do wyrobu\nshamisenów.\nWięc ten człowiek, który prosił cię o zbieranie kotów, po\nprostu cię wykorzystywał\ndo zbierania materiałów do swojej pracy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 29,
+      "en": "I know. Shamisens are made from a kind of skin...",
+      "pl": "Wiem. Shamiseny robi się z jakiejś skóry..."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 30,
+      "en": "...and that's human skin.",
+      "pl": "...a jest nią ludzka skóra."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 31,
+      "en": "That's wrong. It's cat skin.\nSo the man who asked you to collect cats was really just using\nyou to gather materials for his craft.",
+      "pl": "Źle. To skóra kota. Więc ten człowiek, który prosił cię\no zbieranie kotów, po prostu cię wykorzystywał do zbierania\nmateriałów do swojej pracy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 32,
+      "en": "...and that's peach skin.",
+      "pl": "...a jest nią skóra brzoskwini."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 33,
+      "en": "That's wrong. It's cat skin.\nSo the man who asked you to collect cats was really just using\nyou to gather materials for his craft.",
+      "pl": "Źle. To skóra kota. Więc ten człowiek, który prosił cię\no zbieranie kotów, po prostu cię wykorzystywał do zbierania\nmateriałów do swojej pracy."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 34,
+      "en": "...and that's cat skin.",
+      "pl": "...a jest nią skóra kota."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 35,
+      "en": "That's right.\nSo the man who asked you to collect cats was really just using\nyou to gather materials for his craft.",
+      "pl": "Dokładnie tak. Więc ten człowiek, który prosił cię o zbieranie\nkotów, wykorzystywał cię jedynie do zdobywania materiałów na\nswoje wyroby."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 36,
+      "en": "So that's what he was up to...!\nCome to think of it, he did take all the cats we collected back\nhome with him.",
+      "pl": "Więc to po to to robił...! Zastanawiając się nad tym,\nfaktycznie zabierał wszystkie zebrane koty do domu."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 37,
+      "en": "I thought he was just a cat lover...\nI never would've guessed he was actually a shamisen maker.",
+      "pl": "Myślałem, że to po prostu miłośnik kotów...\nNigdy bym nie przypuszczał, że w rzeczywistości jest\ntwórcą shamisenów."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 38,
+      "en": "Although he's somewhat known as a shamisen maker, there are\ndisturbing rumors going around that he steals people's pet cats\nto use as materials.",
+      "pl": "Choć jest znany jako twórca shamisenów, krążą niepokojące\npogłoski, że kradnie koty domowe, by wykorzystać je jako\nmateriały."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 39,
+      "en": "Apparently he thinks that because pet cats are fed more, their\nbelly skin produces better-sounding shamisens than strays do.",
+      "pl": "Podobno uważa, że koty domowe, będąc lepiej karmione, dają\nlepszą skórę brzuszka do produkcji shamisenów niż koty\nbezdomne."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 40,
+      "en": "I can't believe my poor cat fell into his clutches!\nSome of this is your fault too, mister, because you helped round\nup cats for him.",
+      "pl": "Nie mogę uwierzyć, że mój biedny kot wpadł w jego szpony!\nPan również ponosi część winy, bo pomagał mu zbierać koty."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 41,
+      "en": "So, if my cat's still alive, you should get her back for me.",
+      "pl": "Jeśli mój kot jeszcze żyje, proszę, sprowadź ją do mnie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 42,
+      "en": "...I was just doing the job that man hired me for.\nSo don't hold me responsible for retrieving your pet.\nI feel bad for your beloved cat, but I'm not getting involved.",
+      "pl": "...Wykonuję tylko zlecenie tego człowieka. Nie biorę\nodpowiedzialności za odzyskanie twojego pupila. Przykro mi\nz powodu twojego ukochanego kota, ale nie chcę brać w tym udziału."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 43,
+      "en": "If you manage to bring my cat back safely, I'll give ya a reward.\nSo please, help me out... I'm beggin' ya, mister.",
+      "pl": "Jeśli uda ci się bezpiecznie sprowadzić mojego kota,\nnagrodzę cię. Proszę, pomóż mi... błagam pana."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 44,
+      "en": "...My answer's still no.",
+      "pl": "...Moja odpowiedź się nie zmienia."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 45,
+      "en": "If that's how you're gonna be, then when my cat dies, she might\nreturn as a ghost to haunt ya. And I won't do anything about it.\nDon't so heartless... Just get her back to me, please.",
+      "pl": "Jeśli tak pozostaniesz, mój kot po śmierci może wrócić jako\nduch i cię nawiedzać. I nic z tym nie zrobię. Nie bądź taki\nbezwzględny... Po prostu sprowadź ją do mnie, proszę."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 46,
+      "en": "...All right, I'll get her back for you.",
+      "pl": "...Dobrze, sprowadzę ją dla ciebie."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 47,
+      "en": "Thank ya so much, mister.\nI hear the shamisen maker who kidnapped Tama-chan often \nspends his time on the <Color:255,200,200,255>Riverside Path<Color:Default>.",
+      "pl": "Dziękuję bardzo, panie. Słyszałem, że twórca shamisenów,\nktóry porwał Tama-chan, często spędza czas na <Color:255,200,200,255>Ścieżce\nNadbrzeżnej<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 2,
+      "m": 48,
+      "en": "I hope ya can bring Tama-chan back here safely.",
+      "pl": "Mam nadzieję, że sprowadzisz Tama-chan bezpiecznie."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "I'll get her back.",
+      "pl": "Sprowadzę ją."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odrzuć"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "I did see a cat that looks like her.",
+      "pl": "Widziałem kota, który wygląda jak ona."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "I haven't seen a cat like that.",
+      "pl": "Nie widziałem takiego kota."
+    },
+    {
+      "g": 3,
+      "s": 0,
+      "m": 0,
+      "en": "I remember.",
+      "pl": "Pamiętam."
+    },
+    {
+      "g": 3,
+      "s": 1,
+      "m": 0,
+      "en": "I don't remember.",
+      "pl": "Nie pamiętam."
+    },
+    {
+      "g": 4,
+      "s": 0,
+      "m": 0,
+      "en": "That's right.",
+      "pl": "Zgadza się."
+    },
+    {
+      "g": 4,
+      "s": 1,
+      "m": 0,
+      "en": "I don't remember.",
+      "pl": "Nie pamiętam."
+    },
+    {
+      "g": 5,
+      "s": 0,
+      "m": 0,
+      "en": "I know.",
+      "pl": "Wiem."
+    },
+    {
+      "g": 5,
+      "s": 1,
+      "m": 0,
+      "en": "I don't know.",
+      "pl": "Nie wiem."
+    },
+    {
+      "g": 6,
+      "s": 0,
+      "m": 0,
+      "en": "Human skin.",
+      "pl": "Skóra ludzka."
+    },
+    {
+      "g": 6,
+      "s": 1,
+      "m": 0,
+      "en": "Cat skin.",
+      "pl": "Skóra kociej."
+    },
+    {
+      "g": 6,
+      "s": 2,
+      "m": 0,
+      "en": "Peach skin.",
+      "pl": "Skóra brzoskwiniowa."
+    },
+    {
+      "g": 7,
+      "s": 0,
+      "m": 0,
+      "en": "I'll get her back.",
+      "pl": "Odzyskam ją."
+    },
+    {
+      "g": 7,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse",
+      "pl": "Odmów."
+    },
+    {
+      "g": 8,
+      "s": 0,
+      "m": 0,
+      "en": "All right, I'll get her back.",
+      "pl": "Dobrze, odzyskam ją."
+    },
+    {
+      "g": 8,
+      "s": 1,
+      "m": 0,
+      "en": "Refuse.",
+      "pl": "Odmów."
+    }
+  ]
+}

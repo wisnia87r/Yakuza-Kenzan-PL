@@ -1,0 +1,32 @@
+{
+  "file": "uid007c0496.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Sakaya Customer"
+  ],
+  "line_count": 3,
+  "word_count": 51,
+  "entries": [
+    {
+      "g": 0,
+      "s": 1,
+      "m": 0,
+      "en": "Did a palanquin carrier come in here?",
+      "pl": "Czy przejeżdżał tu tragarz?"
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 1,
+      "en": "Huh? The palanquin guy? Yeah, we were havin' a drink together\njust a little while ago.",
+      "pl": "Hm? Ten od nosideł? Tak, piliśmy razem sake jeszcze przed\nchwilą."
+    },
+    {
+      "g": 0,
+      "s": 1,
+      "m": 2,
+      "en": "That was until I told him the udon shop up the street serves the\nbest ippon udon around! He said he had to try it, so he left.",
+      "pl": "Aż do momentu, gdy powiedziałem mu, że najlepszy ippon\nudon w okolicy serwują w restauracji na końcu ulicy!\nPowiedział, że musi go spróbować i wyszedł."
+    }
+  ]
+}

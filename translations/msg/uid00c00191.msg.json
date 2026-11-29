@@ -1,0 +1,176 @@
+{
+  "file": "uid00c00191.msg",
+  "speakers_hint": [
+    "Gambler",
+    "Kiryu",
+    "Cee-lo: Introduction",
+    "Cee-lo: Points",
+    "Cee-lo: Special Combinations",
+    "Cee-lo: Game Play"
+  ],
+  "line_count": 23,
+  "word_count": 426,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hey, buddy! Wanna play some cee-lo?\nLooks like ya don't have any points.\nGo buy some at the front and come back.",
+      "pl": "Hej, towarzyszu! Masz ochotę na partyjkę w cee-lo?\nWygląda na to, że nie masz żadnych punktów.\nKup trochę na przodzie i wróć."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 3,
+      "en": "Hey, buddy! Wanna play some cee-lo?",
+      "pl": "Hej, towarzyszu! Masz ochotę na partyjkę w cee-lo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 4,
+      "en": "Hey, buddy! Wanna play some cee-lo?",
+      "pl": "Hej, towarzyszu! Masz ochotę na partyjkę w cee-lo?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 5,
+      "en": "Yeah, let's do it.",
+      "pl": "Jasne, zagramy."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "All right! Here we go!",
+      "pl": "Świetnie! Zaczynamy!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "No, not right now.",
+      "pl": "Nie, na razie nie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "All right.\nCome back some other time then.",
+      "pl": "Dobrze. \nWróć innym razem."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "Cee-lo is a four-player game played with three dice.\n\nStarting with the banker, each player rolls three dice.\nIn the event that two numbers match, the third, non-matching number\nbecomes the \"point.\"\nPlayers compete for the highest point.",
+      "pl": "Cee-lo to gra dla czterech osób, rozgrywana trzema\nkostkami.\n\nRozpoczynając od bankiera, każdy gracz rzuca trzema\nkostkami.\nJeśli wypadną dwie takie same liczby, trzecia, różniąca\nsię,\nzostaje \"punktem\".\nGracze rywalizują o najwyższy punkt."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "A point's numerical value determines its strength.\n6 is the strongest and 1 is the weakest. If you win with\npoints 1 through 6, the return is the same as your stake.",
+      "pl": "Wartość punktu określa jego siłę.\n6 jest najsilniejsze, a 1 najsłabsze. Jeśli wygrasz z\npunktami od 1 do 6, zwrot jest równy twojej stawce."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 12,
+      "en": "If you do not establish a point after three rolls, it is\ncounted as an automatic <Color:0,255,255,255>loss<Color:Default>. If any of the dice fly\nout of the bowl, it is counted as \"missing the pot,\"\nwhich is also an automatic <Color:0,255,255,255>loss<Color:Default>.",
+      "pl": "Jeśli nie uda ci się ustalić punktu po trzech rzutach,\njest to\nautomatyczna <Color:0,255,255,255>przegrana<Color:Default>. Jeśli któraś z kostek wyleci\npoza miskę, jest to \"przegrana miski\", co również jest\nautomatyczną\n<Color:0,255,255,255>przegraną<Color:Default>."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 13,
+      "en": "In addition to these regular rolls, there are a number of\nadditional combinations that hold special values.",
+      "pl": "Oprócz standardowych rzutów, istnieje kilka\ndodatkowych kombinacji o specjalnych wartościach."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 14,
+      "en": "Trips (Arashi):\n\tRolling three dice of the same number.\n\tTrips consisting of numbers 2 through 6 <Color:0,255,255,255>triple<Color:Default> your stake.\n\nAce Out (Pinzoro):\n\tTrips consisting of all 1's <Color:0,255,255,255>quintuple<Color:Default> your stake.",
+      "pl": "Trójki (Arashi):\n\tRzut trzema kostkami o tej samej liczbie.\n\tTrójki składające się z liczb od 2 do 6 <Color:0,255,255,255>potrajają<Color:Default> twoją\n\tstawkę.\n\nAs (Pinzoro):\n\tTrójki składające się z samych jedynek <Color:0,255,255,255>piątkują<Color:Default> twoją\n\tstawkę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "4-5-6 (Shigoro):\n\tRolling a combination of 4, 5, and 6.\n\t<Color:0,255,255,255>Doubles<Color:Default> your stake.",
+      "pl": "4-5-6 (Shigoro):\n\tRzut kombinacją 4, 5 i 6.\n\t<Color:0,255,255,255>Podwaja<Color:Default> twoją stawkę."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "1-2-3 (Hifumi):\n\tRolling a combination of 1, 2, and 3.\n\tResults in an automatic <Color:0,255,255,255>loss<Color:Default> of <Color:0,255,255,255>double<Color:Default> your stake.",
+      "pl": "1-2-3 (Hifumi): Rzut kombinacją 1, 2 i 3. Powoduje\nautomatyczną <Color:0,255,255,255>przegraną<Color:Default> w wysokości <Color:0,255,255,255>podwojonej<Color:Default> stawki."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "1.\tFirst, a banker is selected. The remaining players\n\tplace their bets, which the banker meets.",
+      "pl": "1. Najpierw wybiera się bankiera. Pozostali gracze\n\twnoszą swoje zakłady, które bankier pokrywa."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "2.\tThe banker rolls first, followed by each player.\n\tBets are settled after all rolls have been completed.\n\n\tHowever, the outcome of the game is <Color:0,255,255,255>decided on the spot<Color:Default> if\n\tthe banker rolls one of the combinations on the next page.",
+      "pl": "2. Bankier rzuca jako pierwszy, a następnie każdy\nz graczy.\n\tZakłady rozliczane są po zakończeniu wszystkich rzutów.\n\n\tJednak wynik gry jest <Color:0,255,255,255>rozstrzygany od razu<Color:Default>, jeśli\n\tbankier wyrzuci jedną z kombinacji na następnej stronie."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "　　A point of 6:　Banker wins same amount as the stake\n　　4-5-6:　　    Banker wins double the stake\t\n　　Trips:　　      Banker wins triple the stake\n　　Ace Out:　　  Banker wins quintuple the stake\t\n　　A point of 1:　Banker loses same amount as the stake\n　　No point:          Banker loses same amount as the stake\n　　Missed pot:　 Banker loses same amount as the stake\n　　1-2-3:             Banker loses double the stake",
+      "pl": "Punkt 6: Bankier wygrywa stawkę\n　　4-5-6:　　    Bankier wygrywa podwójną stawkę\t\n　　Trójki:　　      Bankier wygrywa potrójną stawkę\n　　As:　　  Bankier wygrywa pięciokrotną stawkę\t\n　　Punkt 1:　Bankier przegrywa stawkę\n　　Brak punktu:          Bankier przegrywa stawkę\n　　Przegrana pula:　 Bankier przegrywa stawkę\n　　1-2-3:             Bankier przegrywa podwójną stawkę"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 20,
+      "en": "3.\tWhen a round ends, the player to the banker's left\n\tbecomes the next banker. Like before, the banker rolls\n\tfirst, followed by the players, until the game is set.\n\n\tThe game ends when all players have been banker or if\n\ta player runs out of wooden tags.",
+      "pl": "3. Po zakończeniu rundy gracz po lewej stronie bankiera\nzostaje kolejnym bankierem. Jak poprzednio, bankier\nrzuca\n\tprzed innymi graczami, aż do zakończenia gry.\n\n\tGra kończy się, gdy wszyscy gracze pełnili rolę\n\tbankiera lub jeśli\ngraczowi zabraknie drewnianych żetonów."
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Play",
+      "pl": "Zagraj"
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Play",
+      "pl": "Nie graj"
+    },
+    {
+      "g": 2,
+      "s": 2,
+      "m": 0,
+      "en": "Tell me how the game works.",
+      "pl": "Wyjaśnij mi zasady gry."
+    }
+  ]
+}

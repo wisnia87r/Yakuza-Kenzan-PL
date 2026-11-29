@@ -1,0 +1,131 @@
+{
+  "file": "uid00c00066.msg",
+  "speakers_hint": [
+    "Kiryu",
+    "Shokichi",
+    "dummy"
+  ],
+  "line_count": 17,
+  "word_count": 276,
+  "entries": [
+    {
+      "g": 0,
+      "s": 0,
+      "m": 0,
+      "en": "(...!? Someone's exiting the back of Shokichi's house!\n Is that Shokichi!? Was he planning to run away while the debt\n collectors were fighting!?)",
+      "pl": "(...!? Ktoś wychodzi tyłem z domu Shokichiego!\nCzy to Shokichi!? Planował uciec, gdy windykatorzy się\nbili!?)"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 1,
+      "en": "Hehehe... Those debt collectors are a bunch of idiots!\nWhile they beat each other to a pulp, I'll quietly slip away...",
+      "pl": "Hehehe... Ci windykatorzy to banda idiotów!\nSkoro się nawzajem okładają, to po cichu zniknę..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 6,
+      "en": "Your luck's run out, Shokichi!\nYou may have fooled the others, but you can't fool me!\nNow pay back what you owe me!",
+      "pl": "Koniec twojej szczęśliwej passy, Shokichi!\nMoże i nabrałeś innych, ale mnie nie oszukasz!\nTeraz oddaj mi, co mi jesteś winien!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 7,
+      "en": "O-Oh well, you see...\nI don't actually have any money on me right now... h-honest...\nI have it stashed somewhere for safekeeping...",
+      "pl": "O-Och, no cóż... Wiesz co...\nNie mam teraz przy sobie pieniędzy... przysięgam...\nSchowałem je gdzieś dla bezpieczeństwa..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 8,
+      "en": "I-If you can just turn a blind eye this once, I promise I'll pay\nthe debt in full later...\nW-What do you say? Do we have a deal?",
+      "pl": "J-Jeśli tylko przymkniesz na to oko, obiecuję, że spłacę\ndług w całości później...\nC-Co ty na to? Dogadamy się?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 9,
+      "en": "Guess I have no other choice, I'll let you go.",
+      "pl": "Wygląda na to, że nie mam wyboru, pozwolę ci odejść."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 10,
+      "en": "T-Thank you very much.\nI'm so glad you believed what I said...\nYou're the debt collector for Azamiya, right?",
+      "pl": "D-Dziękuję bardzo.\nCieszę się, że uwierzyłeś w to, co powiedziałem...\nJesteś windykantem Azamiyi, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 11,
+      "en": "I'll get the money right now and head straight for Azamiya.\nPlease, go on ahead and wait for me there.\nNow, if you'll excuse me...",
+      "pl": "Zaraz przyniosę pieniądze i pojadę prosto do Azamiyi.\nProszę, idź już i poczekaj na mnie tam.\nPrzepraszam, jeśli przeszkadzam..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 15,
+      "en": "No, I'm not letting you go...",
+      "pl": "Nie, nie pozwolę ci odejść..."
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 16,
+      "en": "...D-Don't be so cruel!\n...Ah, I've got it! If you let me go, I'll pay back double the\namount I owe you, including interest!",
+      "pl": "...D-Nie bądź taki bezlitosny!\n...A, już wiem! Jeśli mnie wypuścisz, spłacę podwójnie\nwszystko, co ci jestem winien, wraz z odsetkami!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 17,
+      "en": "And to top it off, the interest payment will go directly into\nyour pocket, in secret of course!\nH-How does that sound? Good, right?",
+      "pl": "A na dodatek, odsetki trafią prosto do twojej kieszeni,\noczywiście w sekrecie!\nC-Jak ci się to podoba? Dobrze, prawda?"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 18,
+      "en": "You won't fool me, I'm not letting you go!",
+      "pl": "Nie dasz mi nabrać, nie wypuszczę cię!"
+    },
+    {
+      "g": 0,
+      "s": 0,
+      "m": 19,
+      "en": "N-No way... I can't believe you won't let me go...\nD-Damn it! I-I'm not afraid of you!\nI-I'll just have to beat you down!",
+      "pl": "N-Nie wierzę... Nie chcesz mnie wypuścić...\nD-Do diabła! N-Nie boję się ciebie!\nZ-Zmuszony będę cię pobić!"
+    },
+    {
+      "g": 1,
+      "s": 0,
+      "m": 0,
+      "en": "Let Him Go",
+      "pl": "Puść go."
+    },
+    {
+      "g": 1,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Let Him Go",
+      "pl": "Nie puszczaj go."
+    },
+    {
+      "g": 2,
+      "s": 0,
+      "m": 0,
+      "en": "Let Him Go After All",
+      "pl": "Puść go jednak."
+    },
+    {
+      "g": 2,
+      "s": 1,
+      "m": 0,
+      "en": "Don't Let Him Go After All",
+      "pl": "Nie wypuszczaj go jednak."
+    }
+  ]
+}
