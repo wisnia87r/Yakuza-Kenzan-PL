@@ -105,33 +105,6 @@ Zauważyłeś podczas gry literówkę, złą formę osobową (np. kobieta mówi 
 
 ---
 
-## 🔐 Ściągawka dla opiekuna repozytorium (`wisnia87r`)
-
-### Pierwsze wypchnięcie repozytorium i włączenie strony WWW (jednorazowo):
-1. Utwórz puste repozytorium **`Yakuza-Kenzan-PL`** (Public) na `https://github.com/new` (bez zaznaczania README/.gitignore).
-2. Wypchnij przygotowany lokalnie folder `Yakuza-Kenzan-PL`:
-   ```powershell
-   cd Yakuza-Kenzan-PL
-   git remote add origin https://github.com/wisnia87r/Yakuza-Kenzan-PL.git
-   git push -u origin main
-   ```
-3. Włącz **GitHub Pages**: wejdź w **Settings → Pages → Build and deployment → Source: `GitHub Actions`**. Po ok. 30 sekundach edytor zadziała pod adresem **`https://wisnia87r.github.io/Yakuza-Kenzan-PL/`**!
-4. Sprawdź uprawnienia **Actions**: wejdź w **Settings → Actions → General → Workflow permissions** i zaznacz **`Read and write permissions`** → Save.
-5. Utwórz (opcjonalnie) zieloną etykietę **`zaakceptowane`** w zakładce **Issues → Labels**.
-
-### Jak akceptować poprawki od społeczności (1 kliknięcie!):
-1. Otwórz nowe zgłoszenie w zakładce **Issues** — zobaczysz czytelną tabelkę **PRZED → PO**.
-2. Jeśli poprawki są w porządku:
-   * dodaj zgłoszeniu etykietę **`zaakceptowane`** (z prawej strony pod *Labels*) **ALBO** napisz w komentarzu `/akceptuj`.
-3. **GitHub Action zrobi całą resztę automatycznie:**
-   * sprawdzi, że to Ty zatwierdziłeś (obcy nie mogą uruchomić scalania!),
-   * zwaliduje tagi, kodowanie i limity gry,
-   * zapisze poprawki w `translations/`,
-   * przebuduje bazę strony WWW (`docs/data/`),
-   * zacommituje do `main` z podziękowaniem dla autora, zamknie Issue i zaktualizuje stronę GitHub Pages!
-
----
-
 ## 📜 Licencja i zastrzeżenie prawne
 * Narzędzia oraz pliki polskiego tłumaczenia udostępniane są na licencji **MIT**.
 * *Ryu ga Gotoku Kenzan! / Like a Dragon: Kenzan!* jest własnością firmy **SEGA / Ryu Ga Gotoku Studio**. To nieoficjalny projekt fanowski i nie zawiera żadnych plików gry objętych prawem autorskim.
