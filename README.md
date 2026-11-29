@@ -12,6 +12,9 @@
   <a href="#-instalacja-na-pc-krok-po-kroku-4-proste-kroki">
     <img src="https://img.shields.io/badge/📖_INSTALACJA_PC-KROK_PO_KROKU-e5b961?style=for-the-badge" alt="Instrukcja instalacji" />
   </a>
+  <a href="https://ko-fi.com/wisnia87r">
+    <img src="https://img.shields.io/badge/☕_POSTAW_MI_KAWĘ-KO--FI-FF5E5B?style=for-the-badge" alt="Postaw mi kawę na Ko-fi" />
+  </a>
 </p>
 
 # 龍 Like a Dragon: Kenzan! (Yakuza: Kenzan!) — Polskie Spolszczenie
@@ -92,6 +95,18 @@ Po sprawdzeniu i akceptacji poprawki automatycznie trafiają do głównego spols
 * **„Nie znaleziono Pythona w systemie”** → Uruchom ponownie instalator Pythona i upewnij się, że zaznaczyłeś **`Add python.exe to PATH`**.
 * **„W tym folderze nie ma podfolderu USRDIR/bin”** → Wskaż folder, w którym leży `Kenzan Launcher.exe` (i pamiętaj, żeby wcześniej wykonać Krok 1 — instalację w launcherze!).
 * **Windows SmartScreen ostrzega przed `.bat`** → Kliknij *„Więcej informacji → Uruchom mimo to”*.
+
+---
+
+## ☕ Podoba Ci się spolszczenie? Postaw mi kawę!
+
+Spolszczenie i wszystkie narzędzia udostępniam całkowicie za darmo. Jeśli dobrze się bawisz w polskim Kenzanie i chcesz wesprzeć dalszy rozwój projektu oraz kolejne poprawki, możesz symbolicznie postawić mi kawę na Ko-fi:
+
+<p align="left">
+  <a href="https://ko-fi.com/wisnia87r">
+    <img src="https://img.shields.io/badge/☕_Postaw_mi_kawę_na_Ko--fi-wisnia87r-FF5E5B?style=for-the-badge" alt="Postaw mi kawę na Ko-fi" />
+  </a>
+</p>
 
 ---
 
