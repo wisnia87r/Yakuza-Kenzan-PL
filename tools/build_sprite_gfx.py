@@ -292,36 +292,35 @@ def build_sprite_graphics():
                     f.write(dds_bytes)
                 synced_loose += 1
 
-    # Save visual verification contact sheets
-    cols = 3
-    rows = (len(act_previews) + cols - 1) // cols
-    sheet1 = Image.new("RGB", (cols * 270, rows * 84), (25, 25, 35))
-    dr1 = ImageDraw.Draw(sheet1)
-    for i, (name, im) in enumerate(act_previews):
-        r, c = divmod(i, cols)
-        x, y = c * 270 + 4, r * 84 + 16
-        bg = Image.new("RGBA", im.size, (25, 25, 35, 255))
-        bg.alpha_composite(im)
-        sheet1.paste(bg.convert("RGB"), (x, y))
-        dr1.text((x, r * 84 + 2), name.replace("2d_cf_action_asc_", ""), fill=(200, 220, 255))
-    p1 = os.path.join(SCRIPT_DIR, "pl_action_sprites_preview.png")
-    sheet1.save(p1)
+    if not getattr(sys, "frozen", False):
+        cols = 3
+        rows = (len(act_previews) + cols - 1) // cols
+        sheet1 = Image.new("RGB", (cols * 270, rows * 84), (25, 25, 35))
+        dr1 = ImageDraw.Draw(sheet1)
+        for i, (name, im) in enumerate(act_previews):
+            r, c = divmod(i, cols)
+            x, y = c * 270 + 4, r * 84 + 16
+            bg = Image.new("RGBA", im.size, (25, 25, 35, 255))
+            bg.alpha_composite(im)
+            sheet1.paste(bg.convert("RGB"), (x, y))
+            dr1.text((x, r * 84 + 2), name.replace("2d_cf_action_asc_", ""), fill=(200, 220, 255))
+        p1 = os.path.join(SCRIPT_DIR, "pl_action_sprites_preview.png")
+        sheet1.save(p1)
 
-    rows2 = (len(menu_previews) + cols - 1) // cols
-    sheet2 = Image.new("RGB", (cols * 270, rows2 * 56), (25, 25, 35))
-    dr2 = ImageDraw.Draw(sheet2)
-    for i, (name, im) in enumerate(menu_previews):
-        r, c = divmod(i, cols)
-        x, y = c * 270 + 4, r * 56 + 16
-        bg = Image.new("RGBA", im.size, (25, 25, 35, 255))
-        bg.alpha_composite(im)
-        sheet2.paste(bg.convert("RGB"), (x, y))
-        dr2.text((x, r * 56 + 2), name.replace("2d_cf_menu_asc_", ""), fill=(200, 220, 255))
-    p2 = os.path.join(SCRIPT_DIR, "pl_menu_asc_sprites_preview.png")
-    sheet2.save(p2)
+        rows2 = (len(menu_previews) + cols - 1) // cols
+        sheet2 = Image.new("RGB", (cols * 270, rows2 * 56), (25, 25, 35))
+        dr2 = ImageDraw.Draw(sheet2)
+        for i, (name, im) in enumerate(menu_previews):
+            r, c = divmod(i, cols)
+            x, y = c * 270 + 4, r * 56 + 16
+            bg = Image.new("RGBA", im.size, (25, 25, 35, 255))
+            bg.alpha_composite(im)
+            sheet2.paste(bg.convert("RGB"), (x, y))
+            dr2.text((x, r * 56 + 2), name.replace("2d_cf_menu_asc_", ""), fill=(200, 220, 255))
+        p2 = os.path.join(SCRIPT_DIR, "pl_menu_asc_sprites_preview.png")
+        sheet2.save(p2)
 
     print(f"[SPRITE] Patched {len(patched_dds)} sprites in sprite.par ({len(new_sp):,} B), synced {synced_loose} loose DDS to game/")
-    print(f"[SPRITE] Previews: {p1}, {p2}")
 
 
 if __name__ == "__main__":

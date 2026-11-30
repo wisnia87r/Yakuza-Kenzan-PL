@@ -14,10 +14,13 @@ game/
 *.mp4
 *.png
 
-# Python cache i środowiska wirtualne
+# Python cache, PyInstaller build i środowiska wirtualne
 __pycache__/
 *.pyc
 *.pyo
+build/
+dist/
+*.spec
 .venv/
 venv/
 .DS_Store

@@ -383,8 +383,9 @@ def build_title_graphics():
     rgb_img = bg.convert("RGB")
     for i in range(4):
         stacked.paste(rgb_img.crop((i * 1024, 0, (i + 1) * 1024, 128)), (0, i * 128))
-    preview_sel = os.path.join(SCRIPT_DIR, "title_menu_preview.png")
-    stacked.save(preview_sel)
+    if not getattr(sys, "frozen", False):
+        preview_sel = os.path.join(SCRIPT_DIR, "title_menu_preview.png")
+        stacked.save(preview_sel)
 
     # 2. Patch pj_title.par -> 2d_mn_firststart_button.dds ("PRESS START BUTTON" -> "NACIŚNIJ PRZYCISK START")
     pt_fe = next(fe for fe in cse_arc.files if fe.name.lower() == "pj_title.par")
@@ -411,8 +412,9 @@ def build_title_graphics():
 
     fbg = Image.new("RGBA", fimg.size, (20, 20, 30, 255))
     fbg.alpha_composite(fimg)
-    preview_fsb = os.path.join(SCRIPT_DIR, "press_start_preview.png")
-    fbg.convert("RGB").save(preview_fsb)
+    if not getattr(sys, "frozen", False):
+        preview_fsb = os.path.join(SCRIPT_DIR, "press_start_preview.png")
+        fbg.convert("RGB").save(preview_fsb)
 
     # 3. Patch 2d_cf_menu.dds (Pause Menu main buttons + Equipment/Pause sub-labels + red MAP banner!)
     menu_fe = next(fe for fe in cse_arc.files if fe.name.lower() == "2d_cf_menu.dds")
@@ -477,17 +479,17 @@ def build_title_graphics():
     menu_fe.dec_size = len(new_menu)
     menu_fe.comp_size = len(new_menu)
 
-    mbg = Image.new("RGBA", (1024, 512), (20, 20, 30, 255))
-    mbg.alpha_composite(mimg.crop((0, 512, 1024, 1024)))
-    preview_pause = os.path.join(SCRIPT_DIR, "pause_menu_preview.png")
-    mbg.convert("RGB").save(preview_pause)
+    if not getattr(sys, "frozen", False):
+        mbg = Image.new("RGBA", (1024, 512), (20, 20, 30, 255))
+        mbg.alpha_composite(mimg.crop((0, 512, 1024, 1024)))
+        preview_pause = os.path.join(SCRIPT_DIR, "pause_menu_preview.png")
+        mbg.convert("RGB").save(preview_pause)
 
     # Rebuild cse.par!
     new_cse = build_parc(cse_arc)
     with open(os.path.join(PATCH_ROOT, cse_rel), "wb") as f:
         f.write(new_cse)
     print(f"[GFX] Patched title + press_start + pause menu inside cse.par ({len(new_cse):,} bytes)")
-    print(f"[GFX] Previews saved: {preview_sel}, {preview_fsb}, {preview_pause}")
 
 
 if __name__ == "__main__":

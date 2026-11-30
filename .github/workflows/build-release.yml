@@ -1,0 +1,67 @@
+name: Budowanie i publikacja Instalatora EXE (GitHub Release)
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "instalator_gui.py"
+      - "tools/**"
+      - "translations/**"
+      - "assets/**"
+      - ".github/workflows/build-release.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Ustaw Pythona 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Zainstaluj Pillow i PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install Pillow pyinstaller
+
+      - name: Zbuduj samodzielny Yakuza-Kenzan-PL-Instalator.exe
+        run: |
+          pyinstaller --noconfirm --clean --onefile --windowed `
+            --name "Yakuza-Kenzan-PL-Instalator" `
+            --icon "assets\icon.ico" `
+            --add-data "translations;translations" `
+            --add-data "assets;assets" `
+            --paths "tools" `
+            --exclude-module numpy `
+            --exclude-module scipy `
+            --exclude-module matplotlib `
+            --exclude-module pandas `
+            --exclude-module unittest `
+            --exclude-module pydoc `
+            instalator_gui.py
+
+      - name: Opublikuj / zaktualizuj plik EXE w GitHub Releases (tag latest)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: "Yakuza: Kenzan! PL — Samodzielny Instalator (.exe)"
+          body: |
+            ### 🇵🇱 Samodzielny Instalator Spolszczenia Like a Dragon: Kenzan! PL (Windows)
+
+            **Nie wymaga instalowania Pythona ani rozpakowywania żadnych paczek!**
+
+            1. Pobierz plik **`Yakuza-Kenzan-PL-Instalator.exe`** poniżej.
+            2. Kliknij dwukrotnie *(jeśli Windows SmartScreen wyświetli ostrzeżenie dla niepodpisanego pliku — kliknij „Więcej informacji → Uruchom mimo to”)*.
+            3. Wskaż folder z zainstalowanym **Yakuza-Kenzan-Recomp** (ten, w którym leży `Kenzan Launcher.exe`) i kliknij **ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE**.
+
+            *Ta paczka buduje się automatycznie z najnowszych zaakceptowanych poprawek społeczności z gałęzi `main`.*
+          make_latest: true
+          files: |
+            dist/Yakuza-Kenzan-PL-Instalator.exe

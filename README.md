@@ -3,14 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/wisnia87r/Yakuza-Kenzan-PL/releases/latest/download/Yakuza-Kenzan-PL-Instalator.exe">
+    <img src="https://img.shields.io/badge/⬇_POBIERZ_INSTALATOR_PL-(.EXE_BEZ_PYTHONA)-2ea44f?style=for-the-badge" alt="Pobierz Instalator PL (.exe)" />
+  </a>
   <a href="https://wisnia87r.github.io/Yakuza-Kenzan-PL/">
     <img src="https://img.shields.io/badge/🌐_EDYTOR_SPOLSZCZENIA_WWW-OTWÓRZ_W_PRZEGLĄDARCE-d9463e?style=for-the-badge" alt="Edytor Spolszczenia WWW" />
-  </a>
-  <a href="https://github.com/wisnia87r/Yakuza-Kenzan-PL/archive/refs/heads/main.zip">
-    <img src="https://img.shields.io/badge/⬇_POBIERZ_SPOLSZCZENIE_PL-ZIP-2ea44f?style=for-the-badge" alt="Pobierz Spolszczenie PL" />
-  </a>
-  <a href="#-instalacja-na-pc-krok-po-kroku-4-proste-kroki">
-    <img src="https://img.shields.io/badge/📖_INSTALACJA_PC-KROK_PO_KROKU-e5b961?style=for-the-badge" alt="Instrukcja instalacji" />
   </a>
   <a href="https://ko-fi.com/wisnia87r">
     <img src="https://img.shields.io/badge/☕_POSTAW_MI_KAWĘ-KO--FI-FF5E5B?style=for-the-badge" alt="Postaw mi kawę na Ko-fi" />
@@ -23,11 +20,11 @@ Kompletne, społecznościowe spolszczenie gry **Like a Dragon: Kenzan! (*Ryu ga 
 
 * **100% gry po polsku** — ponad **42 400 linii**: cała fabuła, 159 przerywników filmowych, zadania poboczne, menu, przedmioty, umiejętności, słownik (151 haseł), listy, sklepy, samouczki i minigry.
 * **Pełna polska czcionka** (`ą ć ę ł ń ó ś ź ż`) + **przetłumaczone grafiki UI** (ekran tytułowy, menu pauzy, ikony akcji *Mów / Wejdź / Kup / Otwórz*).
-* **100% bezpieczne:** automatyczna kopia zapasowa oryginału i zero plików gry firmy SEGA w repozytorium.
+* **Samodzielny plik `.exe` (ZERO instalowania Pythona!)** — automatyczna kopia zapasowa oryginału i zero plików gry firmy SEGA w repozytorium.
 
 ---
 
-## 📖 Instalacja na PC krok po kroku (4 proste kroki)
+## 📖 Instalacja na PC krok po kroku (tylko 2 kroki — BEZ Pythona!)
 
 ### Co przygotować przed startem?
 Potrzebujesz **3 rzeczy**:
@@ -46,28 +43,20 @@ Potrzebujesz **3 rzeczy**:
 3. Wejdź w zakładkę **Install**, wskaż swoją kopię gry (`.iso` lub `PS3_GAME`) oraz pobraną **angielską łatkę** (`.7z` lub rozpakowany folder) i kliknij **Install**.
 4. Poczekaj kilka minut aż launcher skończy instalację — teraz gra działa już na PC w 60/120 FPS po angielsku. Zamknij launcher.
 
-### Krok 2: Zainstaluj darmowego Pythona (raz na zawsze)
-1. Pobierz Pythona: 👉 **[python.org/downloads](https://www.python.org/downloads/)**
-2. ⚠️ **NAJWAŻNIEJSZE:** Na pierwszym ekranie instalatora na samym dole **KONIECZNIE ZAZNACZ**:
-   > ✅ **`Add python.exe to PATH`**
-3. Kliknij **Install Now** i poczekaj do końca.
-
-### Krok 3: Pobierz i rozpakuj nasze spolszczenie PL
-1. Kliknij tutaj: 👉 **[Pobierz spolszczenie Yakuza-Kenzan-PL (ZIP)](https://github.com/wisnia87r/Yakuza-Kenzan-PL/archive/refs/heads/main.zip)**
-2. **Rozpakuj pobrany plik ZIP** do osobnego folderu (np. na Pulpit — nie uruchamiaj nic prosto ze środka ZIP-a!).
-
-### Krok 4: Kliknij i zainstaluj!
-1. Wejdź do rozpakowanego folderu i kliknij dwukrotnie **`Zainstaluj_Spolszczenie.bat`**.
-2. W oknie instalatora kliknij **`📂 Wybierz folder…`** i wskaż swój folder z **`Kenzan Launcher.exe`** (np. `C:\Games\Kenzan`).
-   * Pojawi się zielony napis **`✅ Wykryto grę... + wykryto silnik YakuzaKenzanRecomp`**.
-3. Kliknij duży czerwony przycisk **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
-4. Po ok. 20 sekundach pojawi się komunikat **„Sukces”**. Odpal **`Kenzan Launcher.exe` → Play** i graj po polsku!
+### Krok 2: Pobierz i odpal nasz Instalator `.exe` (1 plik, zero Pythona!)
+1. Pobierz gotowy plik instalatora:
+   👉 **[Pobierz Yakuza-Kenzan-PL-Instalator.exe](https://github.com/wisnia87r/Yakuza-Kenzan-PL/releases/latest/download/Yakuza-Kenzan-PL-Instalator.exe)** *(albo wejdź w zakładkę **[Releases](https://github.com/wisnia87r/Yakuza-Kenzan-PL/releases/latest)**)*
+2. Kliknij dwukrotnie **`Yakuza-Kenzan-PL-Instalator.exe`** *(jeśli Windows SmartScreen wyświetli ostrzeżenie dla niepodpisanego pliku — kliknij „Więcej informacji → Uruchom mimo to”)*.
+3. W oknie instalatora kliknij **`📂 Wybierz folder…`** i wskaż swój folder z **`Kenzan Launcher.exe`** (np. `C:\Games\Kenzan`).
+   * Pojawi się zielony napis **`✅ Wykryto grę... + wykryto silnik Yakuza-Kenzan-Recomp`**.
+4. Kliknij duży czerwony przycisk **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
+5. Po ok. **20 sekundach** pojawi się komunikat **„Sukces”**. Odpal **`Kenzan Launcher.exe` → Play** i graj po polsku!
 
 ---
 
 ### 🔄 Aktualizacja i ↺ Odinstalowanie
-* **Nowe poprawki społeczności:** otwórz `Zainstaluj_Spolszczenie.bat` → kliknij **`🔄 Pobierz najnowsze tłumaczenia z GitHuba`** → kliknij **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`**.
-* **Powrót do oryginału:** otwórz `Zainstaluj_Spolszczenie.bat` → kliknij **`↺ Przywróć oryginał`** (instalator przywróci pliki z automatycznej kopii zapasowej `_kopia_oryginalu_Kenzan_PL`).
+* **Nowe poprawki społeczności:** otwórz `Yakuza-Kenzan-PL-Instalator.exe` → kliknij **`🔄 Pobierz najnowsze tłumaczenia z GitHuba`** → kliknij **`🇵🇱 ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`** *(albo po prostu pobierz najnowszą wersję `.exe` z zakładki Releases)*.
+* **Powrót do oryginału:** otwórz `Yakuza-Kenzan-PL-Instalator.exe` → kliknij **`↺ Przywróć oryginał`** (instalator przywróci pliki z automatycznej kopii zapasowej `_kopia_oryginalu_Kenzan_PL`).
 
 ### ⌨️ Przydatne skróty w Yakuza-Kenzan-Recomp
 | Klawisz | Funkcja |
@@ -76,6 +65,17 @@ Potrzebujesz **3 rzeczy**:
 | **`F2`** | Menu ustawień portu (rozdzielczość, grafika, sterowanie) |
 | **`F3`** | Porównanie grafiki z oryginałem PS3 |
 | **`Alt + Enter`** | Pełny ekran |
+
+<details>
+<summary>🐧 Instalacja ze źródeł Pythona (opcjonalnie dla Linuxa / zaawansowanych)</summary>
+
+1. Pobierz repozytorium (`git clone https://github.com/wisnia87r/Yakuza-Kenzan-PL.git` lub [Download ZIP](https://github.com/wisnia87r/Yakuza-Kenzan-PL/archive/refs/heads/main.zip)).
+2. Zainstaluj zależność: `pip install Pillow`.
+3. Uruchom graficznie (`python instalator_gui.py` / `Zainstaluj_Spolszczenie.bat`) albo z linii poleceń:
+   ```bash
+   python tools/apply_all.py --game-dir "/sciezka/do/Yakuza-Kenzan-Recomp"
+   ```
+</details>
 
 ---
 
@@ -87,14 +87,13 @@ Nie musisz nic instalować ani znać programowania:
 3. Sprawdź podgląd w ramce dialogowej z gry i kliknij **`💾 Zapisz do listy poprawek`**.
 4. Kliknij u góry **`📤 Wyślij poprawki` → `🚀 Wyślij do akceptacji na GitHub`** i zatwierdź zgłoszenie (`Submit new issue`).
 
-Po sprawdzeniu i akceptacji poprawki automatycznie trafiają do głównego spolszczenia dla wszystkich graczy!
+Po sprawdzeniu i akceptacji poprawki automatycznie trafiają do głównego spolszczenia i nowej wersji instalatora `.exe`!
 
 ---
 
 ## 🛠 Szybkie rozwiązywanie problemów (FAQ)
-* **„Nie znaleziono Pythona w systemie”** → Uruchom ponownie instalator Pythona i upewnij się, że zaznaczyłeś **`Add python.exe to PATH`**.
+* **Windows SmartScreen / Defender ostrzega przed `.exe`** → Kliknij *„Więcej informacji → Uruchom mimo to”*. Instalator nie ma płatnego certyfikatu komercyjnego, ale jego 100% otwarty kod źródłowy leży w tym repozytorium, a sam plik `.exe` budowany jest automatycznie na serwerach GitHuba (zakładka *Actions*).
 * **„W tym folderze nie ma podfolderu USRDIR/bin”** → Wskaż folder, w którym leży `Kenzan Launcher.exe` (i pamiętaj, żeby wcześniej wykonać Krok 1 — instalację w launcherze!).
-* **Windows SmartScreen ostrzega przed `.bat`** → Kliknij *„Więcej informacji → Uruchom mimo to”*.
 
 ---
 
