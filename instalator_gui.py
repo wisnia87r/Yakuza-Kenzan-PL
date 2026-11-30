@@ -1,13 +1,9 @@
 """
-Graficzny Instalator Spolszczenia Like a Dragon: Kenzan! PL (Yakuza-Kenzan-Recomp / RPCS3).
-Działa zarówno jako samodzielny plik Windows (.exe — bez instalacji Pythona!), jak i ze źródeł .py:
-  - Wybór folderu z grą (z automatycznym wykrywaniem Yakuza-Kenzan-Recomp)
-  - 1-klikowa instalacja spolszczenia (czcionka PL + grafiki UI + teksty + EBOOT)
-  - Automatyczna kopia zapasowa oryginału i 1-klikowe przywracanie
-  - Pobieranie najnowszych zaakceptowanych poprawek prosto z GitHuba
-  - Szybki skrót do przeglądarkowego edytora poprawek społeczności
+Nowoczesny, graficzny Instalator Spolszczenia Like a Dragon: Kenzan! PL (HiDPI / CustomTkinter).
+Działa jako samodzielny plik Windows (.exe — bez instalacji Pythona!) oraz ze źródeł .py.
 """
 
+import ctypes
 import io
 import os
 import shutil
@@ -17,8 +13,10 @@ import traceback
 import urllib.request
 import webbrowser
 import zipfile
-import tkinter as tk
-from tkinter import filedialog, messagebox, scrolledtext, ttk
+from tkinter import filedialog, messagebox
+
+import customtkinter as ctk
+from PIL import Image, ImageDraw
 
 REPO_SLUG = "wisnia87r/Yakuza-Kenzan-PL"
 PAGES_URL = "https://wisnia87r.github.io/Yakuza-Kenzan-PL/"
@@ -31,7 +29,7 @@ TOOLS_DIR = os.path.join(BASE_DIR, "tools")
 if TOOLS_DIR not in sys.path:
     sys.path.insert(0, TOOLS_DIR)
 
-# Jawne importy dla PyInstallera, żeby spakował wszystkie moduły narzędzi
+# Jawne importy dla PyInstallera (spakowanie wszystkich modułów patchujących)
 import apply_all
 import build_font  # noqa: F401
 import build_sprite_gfx  # noqa: F401
@@ -45,8 +43,20 @@ import tables_lib  # noqa: F401
 from paths_config import USER_DATA_DIR, get_asset_path, get_translated_dir, resolve_game_paths
 
 
+# Wymuś ostrą obsługę HiDPI na Windows 10/11
+if sys.platform == "win32":
+    try:
+        ctypes.windll.shcore.SetProcessDpiAwareness(2)
+    except Exception:
+        try:
+            ctypes.windll.user32.SetProcessDPIAware()
+        except Exception:
+            pass
+
+
 class _GuiStream:
-    """Przekierowuje print() z wątku roboczego bezpośrednio do okienka logu GUI."""
+    """Przekierowuje stdout/stderr wątku roboczego do okienka logu oraz paska kroków."""
+
     def __init__(self, emit_fn):
         self.emit_fn = emit_fn
 
@@ -59,27 +69,74 @@ class _GuiStream:
         pass
 
 
-class KenzanInstallerApp:
-    def __init__(self, root: tk.Tk):
-        self.root = root
-        self.root.title("Yakuza: Kenzan! PL — Instalator Spolszczenia")
-        self.root.geometry("780x620")
-        self.root.minsize(690, 540)
-        self.root.configure(bg="#13161e")
+def _make_hero_banner(path: str, width: int = 860, height: int = 215):
+    """Kadruje banner.jpg z płynnym ciemnym przejściem u dołu (idealnie wtapia się w okno)."""
+    im = Image.open(path).convert("RGBA")
+    # Skaluj na szerokość 2x dla krystalicznej ostrości na monitorach 4K/HiDPI
+    hi_w, hi_h = width * 2, height * 2
+    src_w, src_h = im.size
+    target_ratio = hi_w / hi_h
+    src_ratio = src_w / src_h
+    if src_ratio < target_ratio:
+        # Za wysoki — przytnij góra/dół z zachowaniem tytułu i samuraja
+        new_h = int(src_w / target_ratio)
+        y0 = max(0, int((src_h - new_h) * 0.42))
+        im = im.crop((0, y0, src_w, y0 + new_h))
+    else:
+        new_w = int(src_h * target_ratio)
+        x0 = max(0, (src_w - new_w) // 2)
+        im = im.crop((x0, 0, x0 + new_w, src_h))
+    im = im.resize((hi_w, hi_h), Image.Resampling.LANCZOS)
+
+    # Płynny gradient na dole w kolor tła okna (#0e1118)
+    fade = Image.new("RGBA", (hi_w, hi_h), (0, 0, 0, 0))
+    fd = ImageDraw.Draw(fade)
+    fade_h = int(hi_h * 0.38)
+    for dy in range(fade_h):
+        t = dy / max(1, fade_h - 1)
+        alpha = int((t ** 1.7) * 255)
+        y = hi_h - fade_h + dy
+        fd.line([(0, y), (hi_w, y)], fill=(14, 17, 24, alpha))
+    merged = Image.alpha_composite(im, fade).convert("RGB")
+    return ctk.CTkImage(light_image=merged, dark_image=merged, size=(width, height))
+
+
+class KenzanInstallerApp(ctk.CTk):
+    def __init__(self):
+        super().__init__()
+        ctk.set_appearance_mode("dark")
+        ctk.set_default_color_theme("dark-blue")
+
+        self.title("Yakuza: Kenzan! PL — Instalator Spolszczenia")
+        self.geometry("860x710")
+        self.minsize(800, 660)
+        self.configure(fg_color="#0e1118")
 
         ico = get_asset_path(os.path.join("assets", "icon.ico"))
         if os.path.isfile(ico):
             try:
-                self.root.iconbitmap(ico)
+                self.iconbitmap(ico)
             except Exception:
                 pass
 
         self.busy = False
-        self.game_dir_var = tk.StringVar(value=self._guess_game_dir())
-        self.status_var = tk.StringVar(value="Wskaż folder gry Yakuza-Kenzan-Recomp, a następnie kliknij Zainstaluj.")
+        self.game_dir_var = ctk.StringVar(value=self._guess_game_dir())
+        self.status_var = ctk.StringVar(value="Gotowy — wskaż folder gry i kliknij Zainstaluj.")
+        self.step_labels = []
+        self._hero_img = None
 
         self._build_ui()
         self._validate_game_dir()
+        self._center_window()
+
+    def _center_window(self):
+        self.update_idletasks()
+        sw = self.winfo_screenwidth()
+        sh = self.winfo_screenheight()
+        w, h = 860, 710
+        x = max(0, (sw - w) // 2)
+        y = max(0, (sh - h) // 2 - 20)
+        self.geometry(f"{w}x{h}+{x}+{y}")
 
     def _guess_game_dir(self) -> str:
         exe_dir = os.path.dirname(sys.executable) if IS_FROZEN else os.path.dirname(os.path.abspath(__file__))
@@ -99,202 +156,278 @@ class KenzanInstallerApp:
         return ""
 
     def _build_ui(self):
-        bg = "#13161e"
-        card = "#1b202b"
-        fg = "#eef1f7"
-        muted = "#9ba5ba"
-        gold = "#e5b961"
-        accent = "#d9463e"
+        BG = "#0e1118"
+        CARD = "#161b26"
+        BORDER = "#283044"
+        GOLD = "#e5b961"
+        RED = "#d9463e"
+        RED_HOVER = "#ef5a52"
+        MUTED = "#94a0b8"
 
-        head = tk.Frame(self.root, bg="#191318", padx=20, pady=14)
-        head.pack(fill="x")
-        head_row = tk.Frame(head, bg="#191318")
-        head_row.pack(fill="x")
-        tk.Label(
-            head_row,
-            text="龍  Yakuza: Kenzan! — Polskie Spolszczenie",
-            font=("Segoe UI", 16, "bold"),
-            bg="#191318",
-            fg=fg,
-        ).pack(side="left")
-        tk.Button(
-            head_row,
-            text="☕ Postaw kawę",
-            command=lambda: webbrowser.open(KOFI_URL),
-            font=("Segoe UI", 9, "bold"),
-            bg="#352026",
-            fg="#ff9e9b",
-            activebackground="#4d2c35",
-            activeforeground="#fff",
-            relief="flat",
-            padx=10,
-            pady=4,
-            cursor="hand2",
-        ).pack(side="right")
-        tk.Label(
-            head,
-            text="Samodzielny instalator dla Yakuza-Kenzan-Recomp (PC) oraz RPCS3 · Bez Pythona · Automatyczna kopia zapasowa",
-            font=("Segoe UI", 9),
-            bg="#191318",
-            fg=muted,
-        ).pack(anchor="w", pady=(3, 0))
+        # 1. Hero banner na pełną szerokość
+        banner_path = get_asset_path(os.path.join("assets", "banner.jpg"))
+        if os.path.isfile(banner_path):
+            try:
+                self._hero_img = _make_hero_banner(banner_path, width=860, height=205)
+                hero_lbl = ctk.CTkLabel(self, text="", image=self._hero_img, fg_color=BG)
+                hero_lbl.pack(fill="x", padx=0, pady=0)
+            except Exception:
+                self._hero_img = None
 
-        body = tk.Frame(self.root, bg=bg, padx=20, pady=14)
-        body.pack(fill="both", expand=True)
+        if self._hero_img is None:
+            hdr = ctk.CTkFrame(self, fg_color="#191318", corner_radius=0, height=76)
+            hdr.pack(fill="x")
+            ctk.CTkLabel(
+                hdr,
+                text="龍  Yakuza: Kenzan! — Polskie Spolszczenie",
+                font=ctk.CTkFont("Segoe UI", 22, "bold"),
+                text_color="#f8f5ee",
+            ).pack(anchor="w", padx=24, pady=18)
 
-        # Krok 1: Wybór folderu gry
-        dir_card = tk.Frame(body, bg=card, padx=14, pady=12, highlightbackground="#2e3547", highlightthickness=1)
+        # Główny kontener z eleganckimi marginesami
+        main = ctk.CTkFrame(self, fg_color=BG, corner_radius=0)
+        main.pack(fill="both", expand=True, padx=24, pady=(6, 18))
+
+        # 2. Karta wyboru folderu gry
+        dir_card = ctk.CTkFrame(main, fg_color=CARD, border_color=BORDER, border_width=1, corner_radius=12)
         dir_card.pack(fill="x", pady=(0, 12))
 
-        tk.Label(
+        ctk.CTkLabel(
             dir_card,
-            text="KROK 1: Wskaż folder z grą Yakuza-Kenzan-Recomp (ten, w którym jest Kenzan Launcher.exe oraz foldery game i engine):",
-            font=("Segoe UI", 9, "bold"),
-            bg=card,
-            fg=gold,
-        ).pack(anchor="w", pady=(0, 6))
+            text="KROK 1  ·  Wskaż folder gry Yakuza-Kenzan-Recomp (z plikiem Kenzan Launcher.exe)",
+            font=ctk.CTkFont("Segoe UI", 12, "bold"),
+            text_color=GOLD,
+        ).pack(anchor="w", padx=16, pady=(12, 6))
 
-        row = tk.Frame(dir_card, bg=card)
-        row.pack(fill="x")
-        entry = tk.Entry(
-            row,
+        dir_row = ctk.CTkFrame(dir_card, fg_color="transparent")
+        dir_row.pack(fill="x", padx=16, pady=(0, 6))
+
+        self.dir_entry = ctk.CTkEntry(
+            dir_row,
             textvariable=self.game_dir_var,
-            font=("Segoe UI", 10),
-            bg="#0e1016",
-            fg=fg,
-            insertbackground=fg,
-            relief="flat",
-            highlightbackground="#394257",
-            highlightthickness=1,
+            placeholder_text=r"np. C:\Games\Kenzan",
+            font=ctk.CTkFont("Segoe UI", 13),
+            height=38,
+            fg_color="#0b0e14",
+            border_color="#343f56",
+            text_color="#f1f5f9",
+            corner_radius=8,
         )
-        entry.pack(side="left", fill="x", expand=True, ipady=6, padx=(0, 8))
-        entry.bind("<KeyRelease>", lambda _e: self._validate_game_dir())
+        self.dir_entry.pack(side="left", fill="x", expand=True, padx=(0, 10))
+        self.dir_entry.bind("<KeyRelease>", lambda _e: self._validate_game_dir())
 
-        tk.Button(
-            row,
-            text="📂 Wybierz folder…",
+        ctk.CTkButton(
+            dir_row,
+            text="Wybierz folder…",
             command=self._browse_dir,
-            font=("Segoe UI", 9, "bold"),
-            bg="#2b3346",
-            fg=fg,
-            activebackground="#3b455e",
-            activeforeground="#fff",
-            relief="flat",
-            padx=12,
-            pady=6,
-            cursor="hand2",
+            font=ctk.CTkFont("Segoe UI", 13, "bold"),
+            height=38,
+            width=145,
+            fg_color="#263044",
+            hover_color="#34425e",
+            border_color="#3b4966",
+            border_width=1,
+            corner_radius=8,
         ).pack(side="right")
 
-        self.dir_check_lbl = tk.Label(dir_card, text="", font=("Segoe UI", 9), bg=card, fg=muted)
-        self.dir_check_lbl.pack(anchor="w", pady=(6, 0))
+        self.dir_check_lbl = ctk.CTkLabel(
+            dir_card,
+            text="",
+            font=ctk.CTkFont("Segoe UI", 12),
+            text_color=MUTED,
+        )
+        self.dir_check_lbl.pack(anchor="w", padx=16, pady=(0, 11))
 
-        # Krok 2: Przyciski akcji
-        btn_card = tk.Frame(body, bg=bg)
-        btn_card.pack(fill="x", pady=(0, 12))
-
-        self.btn_install = tk.Button(
-            btn_card,
-            text="🇵🇱  ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE",
+        # 3. Główny przycisk instalacji + pasek akcji pobocznych
+        self.btn_install = ctk.CTkButton(
+            main,
+            text="ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE",
             command=self._run_install,
-            font=("Segoe UI", 11, "bold"),
-            bg=accent,
-            fg="#ffffff",
-            activebackground="#ef574f",
-            activeforeground="#ffffff",
-            relief="flat",
-            pady=11,
-            cursor="hand2",
+            font=ctk.CTkFont("Segoe UI", 15, "bold"),
+            height=48,
+            fg_color=RED,
+            hover_color=RED_HOVER,
+            border_color="#f2c97d",
+            border_width=1,
+            corner_radius=10,
         )
-        self.btn_install.pack(fill="x", pady=(0, 8))
+        self.btn_install.pack(fill="x", pady=(0, 10))
 
-        sub_row = tk.Frame(btn_card, bg=bg)
-        sub_row.pack(fill="x")
+        sub_row = ctk.CTkFrame(main, fg_color="transparent")
+        sub_row.pack(fill="x", pady=(0, 12))
+        sub_row.grid_columnconfigure((0, 1, 2, 3), weight=1, uniform="btns")
 
-        self.btn_update = tk.Button(
+        self.btn_update = ctk.CTkButton(
             sub_row,
-            text="🔄 Pobierz najnowsze tłumaczenia z GitHuba",
+            text="Aktualizuj z GitHuba",
             command=self._run_update_from_github,
-            font=("Segoe UI", 9, "bold"),
-            bg="#233044",
-            fg="#cfe4ff",
-            activebackground="#2f415c",
-            activeforeground="#fff",
-            relief="flat",
-            pady=8,
-            cursor="hand2",
+            font=ctk.CTkFont("Segoe UI", 12, "bold"),
+            height=36,
+            fg_color="#1c2a3e",
+            hover_color="#283c59",
+            border_color="#314a6e",
+            border_width=1,
+            text_color="#d6e7ff",
+            corner_radius=8,
         )
-        self.btn_update.pack(side="left", fill="x", expand=True, padx=(0, 6))
+        self.btn_update.grid(row=0, column=0, sticky="ew", padx=(0, 6))
 
-        self.btn_web = tk.Button(
+        self.btn_web = ctk.CTkButton(
             sub_row,
-            text="🌐 Popraw tłumaczenie (Edytor WWW)",
+            text="Edytor poprawek WWW",
             command=lambda: webbrowser.open(PAGES_URL),
-            font=("Segoe UI", 9, "bold"),
-            bg="#2b2720",
-            fg=gold,
-            activebackground="#3e3729",
-            activeforeground="#fff",
-            relief="flat",
-            pady=8,
-            cursor="hand2",
+            font=ctk.CTkFont("Segoe UI", 12, "bold"),
+            height=36,
+            fg_color="#29231b",
+            hover_color="#3c3326",
+            border_color="#5c4b31",
+            border_width=1,
+            text_color=GOLD,
+            corner_radius=8,
         )
-        self.btn_web.pack(side="left", fill="x", expand=True, padx=3)
+        self.btn_web.grid(row=0, column=1, sticky="ew", padx=3)
 
-        self.btn_restore = tk.Button(
+        self.btn_restore = ctk.CTkButton(
             sub_row,
-            text="↺ Przywróć oryginał",
+            text="Przywróć oryginał",
             command=self._run_restore,
-            font=("Segoe UI", 9),
-            bg="#2a1f24",
-            fg="#fca5a5",
-            activebackground="#3d2a32",
-            activeforeground="#fff",
-            relief="flat",
-            pady=8,
-            padx=12,
-            cursor="hand2",
+            font=ctk.CTkFont("Segoe UI", 12, "bold"),
+            height=36,
+            fg_color="#281c22",
+            hover_color="#3c2832",
+            border_color="#573443",
+            border_width=1,
+            text_color="#fca5a5",
+            corner_radius=8,
         )
-        self.btn_restore.pack(side="right", padx=(6, 0))
+        self.btn_restore.grid(row=0, column=2, sticky="ew", padx=3)
 
-        self.progress = ttk.Progressbar(body, mode="indeterminate")
-        self.progress.pack(fill="x", pady=(0, 6))
-
-        tk.Label(body, textvariable=self.status_var, font=("Segoe UI", 9), bg=bg, fg=muted).pack(anchor="w", pady=(0, 4))
-
-        self.log = scrolledtext.ScrolledText(
-            body,
-            font=("Consolas", 9),
-            bg="#0c0e13",
-            fg="#d8e0ef",
-            insertbackground="#fff",
-            relief="flat",
-            highlightbackground="#2c3345",
-            highlightthickness=1,
-            height=13,
+        self.btn_kofi = ctk.CTkButton(
+            sub_row,
+            text="Postaw kawę (Ko-fi)",
+            command=lambda: webbrowser.open(KOFI_URL),
+            font=ctk.CTkFont("Segoe UI", 12, "bold"),
+            height=36,
+            fg_color="#2c1d23",
+            hover_color="#452933",
+            border_color="#6e3a48",
+            border_width=1,
+            text_color="#ffb3b0",
+            corner_radius=8,
         )
-        self.log.pack(fill="both", expand=True)
-        src_note = f"Źródło tłumaczeń: {get_translated_dir()}\n"
-        self._log("Gotowy! Wskaż folder z Yakuza-Kenzan-Recomp i kliknij „ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE”.\n" + src_note)
+        self.btn_kofi.grid(row=0, column=3, sticky="ew", padx=(6, 0))
+
+        # 4. Pasek 4 etapów instalacji + progressbar
+        steps_card = ctk.CTkFrame(main, fg_color=CARD, border_color=BORDER, border_width=1, corner_radius=12)
+        steps_card.pack(fill="both", expand=True)
+
+        pills_row = ctk.CTkFrame(steps_card, fg_color="transparent")
+        pills_row.pack(fill="x", padx=14, pady=(12, 8))
+        pills_row.grid_columnconfigure((0, 1, 2, 3), weight=1, uniform="steps")
+
+        for i, title in enumerate(["1. Czcionka PL", "2. Grafiki menu", "3. Sprite'y akcji", "4. Teksty i EBOOT"]):
+            lbl = ctk.CTkLabel(
+                pills_row,
+                text=title,
+                font=ctk.CTkFont("Segoe UI", 11, "bold"),
+                fg_color="#10141e",
+                text_color=MUTED,
+                corner_radius=7,
+                height=28,
+            )
+            lbl.grid(row=0, column=i, sticky="ew", padx=4)
+            self.step_labels.append(lbl)
+
+        self.progress = ctk.CTkProgressBar(
+            steps_card,
+            height=8,
+            corner_radius=4,
+            fg_color="#0b0e14",
+            progress_color=GOLD,
+        )
+        self.progress.set(0)
+        self.progress.pack(fill="x", padx=16, pady=(0, 6))
+
+        status_row = ctk.CTkFrame(steps_card, fg_color="transparent")
+        status_row.pack(fill="x", padx=16, pady=(0, 6))
+        ctk.CTkLabel(
+            status_row,
+            textvariable=self.status_var,
+            font=ctk.CTkFont("Segoe UI", 12),
+            text_color="#cbd5e1",
+        ).pack(side="left")
+
+        self.log = ctk.CTkTextbox(
+            steps_card,
+            font=ctk.CTkFont("Consolas", 11),
+            fg_color="#0a0d12",
+            text_color="#cfd9ea",
+            border_color="#232b3c",
+            border_width=1,
+            corner_radius=8,
+            wrap="word",
+        )
+        self.log.pack(fill="both", expand=True, padx=14, pady=(0, 14))
+        self._log_ui(
+            f"Instalator gotowy! Źródło tłumaczeń: {get_translated_dir()}\n"
+            "Wskaż folder z Yakuza-Kenzan-Recomp i kliknij „ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE”.\n"
+        )
+
+    def _reset_steps(self):
+        for lbl in self.step_labels:
+            lbl.configure(fg_color="#10141e", text_color="#94a0b8")
+        self.progress.set(0)
+
+    def _set_step_state(self, idx: int, state: str):
+        if idx < 0 or idx >= len(self.step_labels):
+            return
+        if state == "active":
+            self.step_labels[idx].configure(fg_color="#382c16", text_color="#f6d280")
+        elif state == "done":
+            self.step_labels[idx].configure(fg_color="#143322", text_color="#6ee7b7")
 
     def _log(self, msg: str):
-        self.root.after(0, self._log_ui, msg)
+        self.after(0, self._log_ui, msg)
 
     def _log_ui(self, msg: str):
         self.log.insert("end", msg)
         self.log.see("end")
+        # Automatyczna aktualizacja 4 kroków postępu na podstawie komunikatów z apply_all
+        if "Krok 1/4" in msg:
+            self._set_step_state(0, "active")
+            self.progress.set(0.15)
+        elif "Krok 2/4" in msg:
+            self._set_step_state(0, "done")
+            self._set_step_state(1, "active")
+            self.progress.set(0.40)
+        elif "Krok 3/4" in msg:
+            self._set_step_state(1, "done")
+            self._set_step_state(2, "active")
+            self.progress.set(0.65)
+        elif "Krok 4/4" in msg:
+            self._set_step_state(2, "done")
+            self._set_step_state(3, "active")
+            self.progress.set(0.85)
+        elif "[SUKCES]" in msg:
+            for i in range(4):
+                self._set_step_state(i, "done")
+            self.progress.set(1.0)
 
-    def _set_busy(self, busy: bool, status: str = ""):
+    def _set_busy(self, busy: bool, status: str = "", indeterminate: bool = False):
         self.busy = busy
         state = "disabled" if busy else "normal"
         for b in (self.btn_install, self.btn_update, self.btn_restore):
             b.configure(state=state)
         if status:
             self.status_var.set(status)
-        if busy:
-            self.progress.start(12)
+        if busy and indeterminate:
+            self.progress.configure(mode="indeterminate")
+            self.progress.start()
         else:
             self.progress.stop()
-            self._validate_game_dir()
+            self.progress.configure(mode="determinate")
+            if not busy:
+                self._validate_game_dir()
 
     def _browse_dir(self):
         chosen = filedialog.askdirectory(title="Wybierz folder Yakuza-Kenzan-Recomp")
@@ -305,7 +438,7 @@ class KenzanInstallerApp:
     def _validate_game_dir(self) -> bool:
         raw = self.game_dir_var.get().strip()
         if not raw:
-            self.dir_check_lbl.configure(text="⚠ Nie wybrano jeszcze folderu gry.", fg="#f59e0b")
+            self.dir_check_lbl.configure(text="Nie wybrano jeszcze folderu gry — kliknij „Wybierz folder…”.", text_color="#f59e0b")
             return False
         patch_root, game_root, bkp_dir = resolve_game_paths(raw)
         usrdir_bin = os.path.join(patch_root, "USRDIR", "bin")
@@ -315,17 +448,17 @@ class KenzanInstallerApp:
         )
         has_bkp = os.path.isdir(bkp_dir)
         if has_usr:
-            extra = " + wykryto silnik Yakuza-Kenzan-Recomp (EBOOT_60/120)" if has_elf else " (tryb PS3_GAME / RPCS3)"
-            bkp_info = " · kopia zapasowa istnieje ✓" if has_bkp else " · kopia utworzy się automatycznie"
-            self.dir_check_lbl.configure(text=f"✅ Wykryto grę w: {patch_root}{extra}{bkp_info}", fg="#4ade80")
+            extra = " + silnik Yakuza-Kenzan-Recomp (EBOOT_60/120)" if has_elf else " (tryb PS3_GAME / RPCS3)"
+            bkp_info = " · kopia zapasowa gotowa" if has_bkp else " · kopia zapasowa utworzy się automatycznie"
+            self.dir_check_lbl.configure(text=f"Wykryto grę: {patch_root}{extra}{bkp_info}", text_color="#4ade80")
             return True
         self.dir_check_lbl.configure(
-            text="❌ W tym folderze nie ma podfolderu USRDIR/bin. Wybierz główny folder Yakuza-Kenzan-Recomp!",
-            fg="#f87171",
+            text="Nie znaleziono USRDIR/bin w tym folderze — wskaż główny katalog Yakuza-Kenzan-Recomp!",
+            text_color="#f87171",
         )
         return False
 
-    def _run_in_thread(self, fn, title: str, done_msg: str):
+    def _run_in_thread(self, fn, title: str, done_msg: str, indeterminate: bool = False):
         def worker():
             self._log(f"\n================ {title} ================\n")
             old_out, old_err = sys.stdout, sys.stderr
@@ -334,17 +467,19 @@ class KenzanInstallerApp:
             sys.stderr = stream
             try:
                 fn()
-                self._log(f"\n✅ {done_msg}\n")
-                self.root.after(0, lambda: messagebox.showinfo("Sukces", done_msg))
+                self._log(f"\n[OK] {done_msg}\n")
+                self.after(0, lambda: messagebox.showinfo("Gotowe!", done_msg))
             except Exception as ex:
                 tb = traceback.format_exc()
-                self._log(f"\n❌ Błąd: {ex}\n{tb}\n")
-                self.root.after(0, lambda e=str(ex): messagebox.showerror("Błąd", f"Wystąpił błąd:\n{e}"))
+                self._log(f"\n[BŁĄD] {ex}\n{tb}\n")
+                self.after(0, lambda e=str(ex): messagebox.showerror("Błąd", f"Wystąpił błąd:\n{e}"))
             finally:
                 sys.stdout, sys.stderr = old_out, old_err
-                self.root.after(0, lambda: self._set_busy(False, "Gotowy."))
+                self.after(0, lambda: self._set_busy(False, "Gotowy."))
 
-        self._set_busy(True, f"Trwa: {title}…")
+        if not indeterminate:
+            self._reset_steps()
+        self._set_busy(True, f"Trwa: {title}…", indeterminate=indeterminate)
         threading.Thread(target=worker, daemon=True).start()
 
     def _run_install(self):
@@ -357,7 +492,8 @@ class KenzanInstallerApp:
         self._run_in_thread(
             lambda: apply_all.run_all(gdir, restore=False, dry_run=False),
             "Instalacja spolszczenia Yakuza: Kenzan! PL",
-            "Spolszczenie zostało zainstalowane! Możesz uruchomić Kenzan Launcher i grać po polsku.",
+            "Spolszczenie zostało zainstalowane! Możesz odpalić Kenzan Launcher i grać po polsku.",
+            indeterminate=False,
         )
 
     def _run_restore(self):
@@ -373,6 +509,7 @@ class KenzanInstallerApp:
             lambda: apply_all.run_all(gdir, restore=True, dry_run=False),
             "Przywracanie oryginalnych plików gry",
             "Przywrócono oryginalne pliki gry z kopii zapasowej.",
+            indeterminate=True,
         )
 
     def _run_update_from_github(self):
@@ -385,7 +522,7 @@ class KenzanInstallerApp:
                 req = urllib.request.Request(MAIN_ZIP_URL, headers={"User-Agent": "KenzanPL-Installer"})
                 with urllib.request.urlopen(req, timeout=45) as resp:
                     raw = resp.read()
-                self._log(f"Pobrano paczkę ({len(raw) / (1024*1024):.1f} MB). Rozpakowywanie translations/…\n")
+                self._log(f"Pobrano paczkę ({len(raw) / (1024 * 1024):.1f} MB). Rozpakowywanie translations/…\n")
                 target_root = USER_DATA_DIR
                 zf = zipfile.ZipFile(io.BytesIO(raw))
                 updated = 0
@@ -403,10 +540,10 @@ class KenzanInstallerApp:
                             shutil.copyfileobj(src_f, dst_f)
                         updated += 1
                 self._log(
-                    f"✅ Zaktualizowano {updated} plików tłumaczeń w {os.path.join(target_root, 'translations')}!\n"
-                    "Teraz kliknij „ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE”, aby wgrać je do gry.\n"
+                    f"[OK] Zaktualizowano {updated} plików tłumaczeń w {os.path.join(target_root, 'translations')}!\n"
+                    "Kliknij teraz „ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE”, aby wgrać je do gry.\n"
                 )
-                self.root.after(
+                self.after(
                     0,
                     lambda: messagebox.showinfo(
                         "Pobrano aktualizację",
@@ -414,23 +551,21 @@ class KenzanInstallerApp:
                     ),
                 )
             except Exception as ex:
-                self._log(f"❌ Nie udało się pobrać z GitHuba: {ex}\n")
-                self.root.after(0, lambda e=str(ex): messagebox.showerror("Błąd aktualizacji", f"Nie udało się pobrać z GitHuba:\n{e}"))
+                self._log(f"[BŁĄD] Nie udało się pobrać z GitHuba: {ex}\n")
+                self.after(0, lambda e=str(ex): messagebox.showerror("Błąd aktualizacji", f"Nie udało się pobrać z GitHuba:\n{e}"))
             finally:
-                self.root.after(0, lambda: self._set_busy(False, "Gotowy."))
+                self.after(0, lambda: self._set_busy(False, "Gotowy."))
 
-        self._set_busy(True, "Pobieranie najnowszych tłumaczeń z GitHuba…")
+        self._set_busy(True, "Pobieranie najnowszych tłumaczeń z GitHuba…", indeterminate=True)
         threading.Thread(target=worker, daemon=True).start()
 
 
 def main():
-    # Tryb automatycznego testu z linii poleceń (dla CI / QA spakowanego .exe)
     if len(sys.argv) >= 3 and sys.argv[1] == "--cli-dry-run":
         apply_all.run_all(sys.argv[2], restore=False, dry_run=True)
         return
-    root = tk.Tk()
-    KenzanInstallerApp(root)
-    root.mainloop()
+    app = KenzanInstallerApp()
+    app.mainloop()
 
 
 if __name__ == "__main__":

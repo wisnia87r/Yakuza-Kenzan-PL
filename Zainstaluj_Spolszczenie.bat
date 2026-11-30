@@ -21,10 +21,10 @@ if errorlevel 1 (
     exit /b 1
 )
 
-python -c "import PIL" >nul 2>&1
+python -c "import PIL, customtkinter" >nul 2>&1
 if errorlevel 1 (
-    echo [INFO] Pierwsze uruchomienie — instaluje biblioteke graficzna Pillow...
-    python -m pip install --quiet Pillow
+    echo [INFO] Pierwsze uruchomienie — instaluje biblioteki graficzne (Pillow, CustomTkinter)...
+    python -m pip install --quiet Pillow customtkinter
     if errorlevel 1 (
         echo [BLAD] Nie udalo sie zainstalowac Pillow. Sprawdz polaczenie z internetem.
         pause

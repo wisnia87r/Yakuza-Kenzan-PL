@@ -26,10 +26,10 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Zainstaluj Pillow i PyInstaller
+      - name: Zainstaluj Pillow, CustomTkinter i PyInstaller
         run: |
           python -m pip install --upgrade pip
-          python -m pip install Pillow pyinstaller
+          python -m pip install Pillow customtkinter pyinstaller
 
       - name: Zbuduj samodzielny Yakuza-Kenzan-PL-Instalator.exe
         run: |
@@ -38,6 +38,7 @@ jobs:
             --icon "assets\icon.ico" `
             --add-data "translations;translations" `
             --add-data "assets;assets" `
+            --collect-data customtkinter `
             --paths "tools" `
             --exclude-module numpy `
             --exclude-module scipy `
