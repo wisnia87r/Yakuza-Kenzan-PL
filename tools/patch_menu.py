@@ -52,15 +52,26 @@ def patch_executable(src_abs: str, bkp_rel: str, menu_entries: list, is_raw_elf:
         return 0
 
     shift = -0xA00 if is_raw_elf else 0
-    bkp_path = backup_abs(src_abs, bkp_rel) if not dry_run else (
-        os.path.join(BACKUP_DIR, bkp_rel) if os.path.exists(os.path.join(BACKUP_DIR, bkp_rel)) else src_abs
-    )
-    with open(bkp_path, "rb") as f:
-        eb = bytearray(f.read())
-
     cave_start = SELF_CAVE_START + shift
     cave_end = SELF_CAVE_END + shift
     cave_base = SELF_CAVE_BASE + shift
+
+    # Jeśli aktualizacja launchera Yakuza-Kenzan-Recomp podmieniła EBOOT na świeżą,
+    # niezałataną wersję (pusta strefa cave == same zera), odśwież kopię zapasową,
+    # aby nigdy nie cofać nowszego silnika do starszego backupu!
+    bkp_dst = os.path.join(BACKUP_DIR, bkp_rel)
+    if not dry_run:
+        with open(src_abs, "rb") as f:
+            cur_raw = f.read()
+        if len(cur_raw) >= cave_end and all(b == 0 for b in cur_raw[cave_start:cave_end]):
+            os.makedirs(os.path.dirname(bkp_dst), exist_ok=True)
+            shutil.copy2(src_abs, bkp_dst)
+        bkp_path = backup_abs(src_abs, bkp_rel)
+    else:
+        bkp_path = bkp_dst if os.path.exists(bkp_dst) else src_abs
+
+    with open(bkp_path, "rb") as f:
+        eb = bytearray(f.read())
 
     assert all(b == 0 for b in eb[cave_start:cave_end]), f"{bkp_rel}: expected zero cave at 0x{cave_start:x}"
 

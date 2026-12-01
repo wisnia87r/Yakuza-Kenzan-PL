@@ -94,6 +94,7 @@ Po sprawdzeniu i akceptacji poprawki automatycznie trafiają do głównego spols
 ## 🛠 Szybkie rozwiązywanie problemów (FAQ)
 * **Windows SmartScreen / Defender ostrzega przed `.exe`** → Kliknij *„Więcej informacji → Uruchom mimo to”*. Instalator nie ma płatnego certyfikatu komercyjnego, ale jego 100% otwarty kod źródłowy leży w tym repozytorium, a sam plik `.exe` budowany jest automatycznie na serwerach GitHuba (zakładka *Actions*).
 * **„W tym folderze nie ma podfolderu USRDIR/bin”** → Wskaż folder, w którym leży `Kenzan Launcher.exe` (i pamiętaj, żeby wcześniej wykonać Krok 1 — instalację w launcherze!).
+* **Po aktualizacji Yakuza-Kenzan-Recomp rozjechały się odstępy w polskich literach (np. `stał o`) albo część menu wróciła na angielski** → Aktualizacja launchera nadpisuje pliki silnika `engine/EBOOT_60.elf` i `EBOOT_120.elf`, w których zapisany jest polski kerning czcionki. Wystarczy ponownie otworzyć **`Yakuza-Kenzan-PL-Instalator.exe`** i raz kliknąć **`ZAINSTALUJ / ZAKTUALIZUJ SPOLSZCZENIE`** (instalator automatycznie odświeży też kopię zapasową nowszego pliku!).
 
 ---
 
