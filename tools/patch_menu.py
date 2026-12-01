@@ -18,10 +18,27 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SCRIPT_DIR)
 
 from paths_config import BACKUP_DIR, GAME_INSTALL_ROOT, PATCH_ROOT, TRANSLATED_DIR
-from kenzan_lib import to_game_text
+from kenzan_lib import to_game_ascii, to_game_text
 from build_font import HANKAKU_POLISH_GLYPHS, VWF_TABLE_BASES
 
 MENU_JSON = os.path.join(TRANSLATED_DIR, "menu_eboot.json")
+
+# Wskaźniki (offsety SELF) wypisywane w systemowych oknach PS3 / Yakuza-Kenzan-Recomp
+# (cellSaveData / PARAM.SFO / cellMsgDialog), które NIE używają czcionki font.par gry!
+# Muszą być w czystym ASCII (bez mapowania 'ł'->'=', 'Ł'->'{'), inaczej w menu Zapisu/Wczytywania
+# widać "Rozdzia= 1" i "Poziom: {atwy".
+SYSTEM_DIALOG_PTRS = {
+    # Tytuły rozdziałów zapisywane do PARAM.SFO (Prolog, Rozdział 1..11, Finał)
+    0xE1968C, 0xE19690, 0xE19694, 0xE19698, 0xE1969C, 0xE196A0,
+    0xE196A4, 0xE196A8, 0xE196AC, 0xE196B0, 0xE196B4, 0xE196B8, 0xE196BC,
+    # Poziomy trudności używane w PARAM.SFO (Easy..Legend; menu w grze używa osobnych 0xe198e0..ec!)
+    0xE1972C, 0xE19730, 0xE19734, 0xE19738,
+    # Szablony opisu zapisu gry (Czas gry / Czas ukończenia / Poziom) i komunikaty systemowe zapisu
+    0xE187A4, 0xE187A8, 0xE187AC,
+    0xE187C0, 0xE187C4, 0xE187C8,
+    0xE17BD4, 0xE17BD8, 0xE17BDC, 0xE17BE0, 0xE17BE4, 0xE17BE8, 0xE17BEC, 0xE17BF0, 0xE17BF4,
+    0xB2AEA4, 0xB2AEB8,
+}
 
 # Free zero cave in phdr[8] (SELF offsets; raw ELF offsets are -0xA00)
 SELF_CAVE_START = 0xEE4000
@@ -98,9 +115,9 @@ def patch_executable(src_abs: str, bkp_rel: str, menu_entries: list, is_raw_elf:
         if not pl:
             continue
         expected_en = entry["en"]
-        ptr_offs = [(int(p, 16) if isinstance(p, str) else int(p)) + shift for p in entry["ptrs"]]
-
-        for poff in ptr_offs:
+        raw_self_ptrs = [(int(p, 16) if isinstance(p, str) else int(p)) for p in entry["ptrs"]]
+        for self_p in raw_self_ptrs:
+            poff = self_p + shift
             orig_va = struct.unpack(">I", eb[poff : poff + 4])[0]
             orig_foff = va_to_foff(orig_va, is_raw_elf=is_raw_elf)
             assert orig_foff is not None, f"{bkp_rel}: ptr@0x{poff:x} -> invalid va 0x{orig_va:x}"
@@ -110,19 +127,19 @@ def patch_executable(src_abs: str, bkp_rel: str, menu_entries: list, is_raw_elf:
                 f"{bkp_rel}: ptr@0x{poff:x} expected {expected_en!r}, got {actual_en!r}"
             )
 
-        encoded = to_game_text(pl).encode("cp932") + b"\x00"
-        if encoded in str_cache:
-            new_va = str_cache[encoded]
-        else:
-            if cave_pos % 4 != 0:
-                cave_pos += 4 - (cave_pos % 4)
-            assert cave_pos + len(encoded) <= cave_end, "Out of cave space!"
-            eb[cave_pos : cave_pos + len(encoded)] = encoded
-            new_va = CAVE_VA_BASE + (cave_pos - cave_base)
-            str_cache[encoded] = new_va
-            cave_pos += len(encoded)
+            enc_text = to_game_ascii(pl) if self_p in SYSTEM_DIALOG_PTRS else to_game_text(pl)
+            encoded = enc_text.encode("cp932") + b"\x00"
+            if encoded in str_cache:
+                new_va = str_cache[encoded]
+            else:
+                if cave_pos % 4 != 0:
+                    cave_pos += 4 - (cave_pos % 4)
+                assert cave_pos + len(encoded) <= cave_end, "Out of cave space!"
+                eb[cave_pos : cave_pos + len(encoded)] = encoded
+                new_va = CAVE_VA_BASE + (cave_pos - cave_base)
+                str_cache[encoded] = new_va
+                cave_pos += len(encoded)
 
-        for poff in ptr_offs:
             struct.pack_into(">I", eb, poff, new_va)
             patched_ptrs += 1
 
