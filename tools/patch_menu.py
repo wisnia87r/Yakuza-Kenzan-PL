@@ -18,8 +18,18 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SCRIPT_DIR)
 
 from paths_config import BACKUP_DIR, GAME_INSTALL_ROOT, PATCH_ROOT, TRANSLATED_DIR
-from kenzan_lib import to_game_ascii, to_game_text
+from kenzan_lib import to_game_text
 from build_font import HANKAKU_POLISH_GLYPHS, VWF_TABLE_BASES
+
+_PLAIN_ASCII_TABLE = str.maketrans(
+    "ąćęłńóśźżĄĆĘŁŃÓŚŹŻ„”’‘–—…",
+    "acelnoszzACELNOSZZ\"\"''--.",
+)
+
+
+def to_plain_ascii(text: str) -> str:
+    """Czyste ASCII bez remappingu font.par (dla okien systemowych PS3 / Recomp PARAM.SFO)."""
+    return text.translate(_PLAIN_ASCII_TABLE)
 
 MENU_JSON = os.path.join(TRANSLATED_DIR, "menu_eboot.json")
 
@@ -127,7 +137,7 @@ def patch_executable(src_abs: str, bkp_rel: str, menu_entries: list, is_raw_elf:
                 f"{bkp_rel}: ptr@0x{poff:x} expected {expected_en!r}, got {actual_en!r}"
             )
 
-            enc_text = to_game_ascii(pl) if self_p in SYSTEM_DIALOG_PTRS else to_game_text(pl)
+            enc_text = to_plain_ascii(pl) if self_p in SYSTEM_DIALOG_PTRS else to_game_text(pl)
             encoded = enc_text.encode("cp932") + b"\x00"
             if encoded in str_cache:
                 new_va = str_cache[encoded]
